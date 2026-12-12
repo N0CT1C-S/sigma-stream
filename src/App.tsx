@@ -25,11 +25,6 @@ import {
   Minimize2,
   PictureInPicture2,
 } from 'lucide-react';
-
-// ============================================================================
-// 1. HIERARCHICAL TYPESCRIPT DATA MODELS (MEDIA -> SEASON -> EPISODE -> STREAM)
-// ============================================================================
-
 export type StreamQuality = '1080p FHD' | '720p HD' | '480p SD';
 export type NavCategory =
   | 'Beranda'
@@ -38,7 +33,6 @@ export type NavCategory =
   | 'Σ SERIES'
   | 'Elitis'
   | 'Daftar Saya';
-
 export interface StreamSource {
   id?: string;
   serverName?: string;
@@ -49,7 +43,6 @@ export interface StreamSource {
   embedUrl?: string;
   disabled?: boolean;
 }
-
 export interface Episode {
   id: string;
   number: number;
@@ -59,7 +52,6 @@ export interface Episode {
   thumbnail: string;
   sources: StreamSource[];
 }
-
 export interface Season {
   id: string;
   seasonNumber: number;
@@ -67,7 +59,6 @@ export interface Season {
   year: number;
   episodes: Episode[];
 }
-
 export interface MediaItem {
   id: string;
   malId: number;
@@ -88,7 +79,6 @@ export interface MediaItem {
   trailerUrl?: string;
   seasons: Season[];
 }
-
 export interface WatchHistoryItem {
   mediaId: string;
   title: string;
@@ -102,7 +92,6 @@ export interface WatchHistoryItem {
   currentTimeSec: number;
   updatedAt: number;
 }
-
 interface ExternalEpisodeJsonEntry {
   number?: number;
   episode?: number;
@@ -119,38 +108,28 @@ interface ExternalEpisodeJsonEntry {
     embedUrl?: string;
   }>;
 }
-
 interface ExternalEpisodeJsonFile {
   title?: string;
   total?: number;
   episodes?: ExternalEpisodeJsonEntry[];
 }
-
-// ============================================================================
-// 2. CURATED CATALOG WITH FULL-COLOR ANIME ARTWORK & MULTI-RESOLUTION STREAMS
-// ============================================================================
-
 const VIDEO_POOL = {
   v1: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4',
   v2: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4',
   v3: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4',
   v4: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4',
 };
-
 function toGoogleDrivePreviewUrl(rawUrl?: string): string | null {
   const url = rawUrl?.trim();
   if (!url) return null;
-
   const fileIdMatch = url.match(/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/);
   if (fileIdMatch?.[1]) {
     return `https://drive.google.com/file/d/${fileIdMatch[1]}/preview`;
   }
-
   const openIdMatch = url.match(/[?&]id=([a-zA-Z0-9_-]+)/);
   if (openIdMatch?.[1] && url.includes('drive.google.com')) {
     return `https://drive.google.com/file/d/${openIdMatch[1]}/preview`;
   }
-
   if (
     url.includes('blogger.com/video.g') ||
     url.includes('/preview') ||
@@ -158,10 +137,8 @@ function toGoogleDrivePreviewUrl(rawUrl?: string): string | null {
   ) {
     return url;
   }
-
   return null;
 }
-
 async function fetchExternalEpisodeJson(
   jsonPath: string
 ): Promise<ExternalEpisodeJsonFile | null> {
@@ -175,7 +152,6 @@ async function fetchExternalEpisodeJson(
     return null;
   }
 }
-
 const buildSources = (
   primary: string,
   alt: string,
@@ -203,7 +179,6 @@ const buildSources = (
     embedUrl,
   },
 ];
-
 function mergeExternalEpisodesIntoMedia(
   items: MediaItem[],
   targetMediaId: string,
@@ -211,7 +186,6 @@ function mergeExternalEpisodesIntoMedia(
 ): MediaItem[] {
   const incomingList = Array.isArray(jsonData.episodes) ? jsonData.episodes : [];
   if (incomingList.length === 0) return items;
-
   const byNumber = new Map<number, ExternalEpisodeJsonEntry>();
   for (const entry of incomingList) {
     const epNum = Number(entry.number ?? entry.episode);
@@ -219,27 +193,21 @@ function mergeExternalEpisodesIntoMedia(
       byNumber.set(epNum, entry);
     }
   }
-
   if (byNumber.size === 0) return items;
-
   return items.map((item) => {
     if (item.id !== targetMediaId) return item;
-
     const maxEpFromJson = Math.max(...Array.from(byNumber.keys()));
     const targetTotal = Math.max(
       Number(jsonData.total) || 0,
       maxEpFromJson,
       item.seasons[0]?.episodes.length || 0
     );
-
     const updatedSeasons = item.seasons.map((season, sIdx) => {
       if (sIdx !== 0) return season;
-
       const mergedEpisodes: Episode[] = Array.from({ length: targetTotal }, (_, idx) => {
         const epNum = idx + 1;
         const baseEp = season.episodes[idx];
         const jsonEp = byNumber.get(epNum);
-
         const poolList = [VIDEO_POOL.v1, VIDEO_POOL.v2, VIDEO_POOL.v3, VIDEO_POOL.v4];
         const fallbackPrimary = baseEp?.sources?.[0]?.url || poolList[idx % poolList.length];
         const fallbackAlt =
@@ -255,7 +223,6 @@ function mergeExternalEpisodesIntoMedia(
         const resolvedPrimaryOrEmbed = resolvedEmbed || (rawPrimaryUrl ? directVideoUrl : '');
         const resolvedSecondaryUrl =
           altVideoUrl || resolvedPrimaryOrEmbed || fallbackAlt;
-
         const sources: StreamSource[] = baseEp?.sources?.length
           ? baseEp.sources.map((src, srcIdx) => {
               if (src.disabled) return src;
@@ -295,7 +262,6 @@ function mergeExternalEpisodesIntoMedia(
               resolvedSecondaryUrl,
               resolvedEmbed
             );
-
         return {
           id: baseEp?.id || `${item.id}-e${epNum}`,
           number: epNum,
@@ -310,26 +276,22 @@ function mergeExternalEpisodesIntoMedia(
           sources,
         };
       });
-
       const seasonName =
         jsonData.total && Number(jsonData.total) > 0
           ? `All Episodes (1 - ${Number(jsonData.total)})`
           : season.name;
-
       return {
         ...season,
         name: seasonName,
         episodes: mergedEpisodes,
       };
     });
-
     return {
       ...item,
       seasons: updatedSeasons,
     };
   });
 }
-
 const generateBulkEpisodes = (
   prefix: string,
   totalEpisodes: number,
@@ -362,7 +324,6 @@ const generateBulkEpisodes = (
     };
   });
 };
-
 const INITIAL_CATALOG: MediaItem[] = [
   {
     id: 'frieren',
@@ -847,7 +808,6 @@ const INITIAL_CATALOG: MediaItem[] = [
     ],
   },
 ];
-
 const HISTORY_KEY = 'sigma_stream_history';
 const MYLIST_KEY = 'sigma_stream_mylist';
 const ARTWORK_CACHE_KEY = 'sigma_stream_artwork_cache_v2';
@@ -861,17 +821,11 @@ const GENRE_FILTERS = [
   'Adventure',
   'Drama',
 ];
-
-// ============================================================================
-// 3. ANILIST GRAPHQL ARTWORK HYDRATION
-// ============================================================================
-
 type ArtworkMapEntry = {
   poster: string;
   banner: string;
   trailerUrl?: string;
 };
-
 function applyArtworkMap(
   items: MediaItem[],
   artMap: Record<number, ArtworkMapEntry>
@@ -881,7 +835,6 @@ function applyArtworkMap(
     if (!apiData) return item;
     const realPoster = apiData.poster || item.poster;
     const realBanner = apiData.banner || realPoster || item.banner;
-
     return {
       ...item,
       poster: realPoster,
@@ -897,7 +850,6 @@ function applyArtworkMap(
     };
   });
 }
-
 async function hydrateColoredAnimeArtwork(
   items: MediaItem[]
 ): Promise<MediaItem[]> {
@@ -910,13 +862,10 @@ async function hydrateColoredAnimeArtwork(
       }
     }
   } catch {
-    // Ignore sessionStorage errors
   }
-
   try {
     const malIds = items.map((i) => i.malId).filter((id) => id > 0);
     if (malIds.length === 0) return items;
-
     const query = `
       query ($ids: [Int]) {
         Page(perPage: 25) {
@@ -935,7 +884,6 @@ async function hydrateColoredAnimeArtwork(
         }
       }
     `;
-
     const res = await fetch('https://graphql.anilist.co', {
       method: 'POST',
       headers: {
@@ -944,7 +892,6 @@ async function hydrateColoredAnimeArtwork(
       },
       body: JSON.stringify({ query, variables: { ids: malIds } }),
     });
-
     if (!res.ok) return items;
     const json = await res.json();
     const mediaList: Array<{
@@ -953,7 +900,6 @@ async function hydrateColoredAnimeArtwork(
       coverImage?: { extraLarge?: string; large?: string };
       trailer?: { id?: string; site?: string };
     }> = json?.data?.Page?.media || [];
-
     const artMap: Record<number, ArtworkMapEntry> = {};
     for (const m of mediaList) {
       const poster = m.coverImage?.extraLarge || m.coverImage?.large || '';
@@ -966,24 +912,19 @@ async function hydrateColoredAnimeArtwork(
         artMap[m.idMal] = { poster, banner, trailerUrl };
       }
     }
-
     try {
       sessionStorage.setItem(ARTWORK_CACHE_KEY, JSON.stringify(artMap));
     } catch {
-      // Ignore storage quota errors
     }
-
     return applyArtworkMap(items, artMap);
   } catch {
     return items;
   }
 }
-
 type ParsedTrailer =
   | { kind: 'none' }
   | { kind: 'youtube'; youtubeId: string }
   | { kind: 'video'; videoUrl: string };
-
 function formatVideoTime(totalSeconds: number): string {
   if (!Number.isFinite(totalSeconds) || totalSeconds < 0) return '00:00';
   const hrs = Math.floor(totalSeconds / 3600);
@@ -993,11 +934,9 @@ function formatVideoTime(totalSeconds: number): string {
   const ss = String(secs).padStart(2, '0');
   return hrs > 0 ? `${hrs}:${mm}:${ss}` : `${mm}:${ss}`;
 }
-
 function parseTrailerUrl(rawUrl?: string): ParsedTrailer {
   const url = rawUrl?.trim();
   if (!url) return { kind: 'none' };
-
   const ytMatch = url.match(
     /(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtube-nocookie\.com\/embed\/|youtu\.be\/)([a-zA-Z0-9_-]{11})/
   );
@@ -1007,10 +946,8 @@ function parseTrailerUrl(rawUrl?: string): ParsedTrailer {
   if (/^[a-zA-Z0-9_-]{11}$/.test(url)) {
     return { kind: 'youtube', youtubeId: url };
   }
-
   return { kind: 'video', videoUrl: url };
 }
-
 interface YTPlayerInstance {
   playVideo: () => void;
   pauseVideo: () => void;
@@ -1023,7 +960,6 @@ interface YTPlayerInstance {
   getPlayerState: () => number;
   destroy: () => void;
 }
-
 declare global {
   interface Window {
     YT?: {
@@ -1046,21 +982,17 @@ declare global {
     onYouTubeIframeAPIReady?: () => void;
   }
 }
-
 let ytApiPromise: Promise<void> | null = null;
-
 function loadYouTubeIframeAPI(): Promise<void> {
   if (typeof window === 'undefined') return Promise.resolve();
   if (window.YT?.Player) return Promise.resolve();
   if (ytApiPromise) return ytApiPromise;
-
   ytApiPromise = new Promise((resolve) => {
     const prevCallback = window.onYouTubeIframeAPIReady;
     window.onYouTubeIframeAPIReady = () => {
       prevCallback?.();
       resolve();
     };
-
     if (!document.querySelector('script[src="https://www.youtube.com/iframe_api"]')) {
       const script = document.createElement('script');
       script.src = 'https://www.youtube.com/iframe_api';
@@ -1068,22 +1000,14 @@ function loadYouTubeIframeAPI(): Promise<void> {
       document.head.appendChild(script);
     }
   });
-
   return ytApiPromise;
 }
-
-// ============================================================================
-// 3B. RESILIENT ARTWORK IMAGE WITH THROTTLED JIKAN FALLBACK
-// ============================================================================
-
 const jikanCache = new Map<number, string>();
 let jikanQueueChain: Promise<void> = Promise.resolve();
-
 function fetchJikanArtworkThrottled(malId: number): Promise<string | null> {
   if (!malId || malId <= 0) return Promise.resolve(null);
   const cached = jikanCache.get(malId);
   if (cached) return Promise.resolve(cached);
-
   return new Promise((resolve) => {
     jikanQueueChain = jikanQueueChain.then(async () => {
       const again = jikanCache.get(malId);
@@ -1106,26 +1030,22 @@ function fetchJikanArtworkThrottled(malId: number): Promise<string | null> {
           }
         }
       } catch {
-        // Ignore network failure
       }
       resolve(null);
       await new Promise((r) => setTimeout(r, 380));
     });
   });
 }
-
 interface ArtworkImageProps {
   src: string;
   alt: string;
   malId?: number;
   className?: string;
 }
-
 function ArtworkImage({ src, alt, malId, className = '' }: ArtworkImageProps) {
   const [resolvedSrc, setResolvedSrc] = useState<string>(src);
   const [failed, setFailed] = useState<boolean>(false);
   const triedJikanRef = useRef<boolean>(false);
-
   const attemptJikanFallback = async () => {
     if (!triedJikanRef.current && malId && malId > 0) {
       triedJikanRef.current = true;
@@ -1138,7 +1058,6 @@ function ArtworkImage({ src, alt, malId, className = '' }: ArtworkImageProps) {
     }
     setFailed(true);
   };
-
   useEffect(() => {
     triedJikanRef.current = false;
     if (src) {
@@ -1149,9 +1068,7 @@ function ArtworkImage({ src, alt, malId, className = '' }: ArtworkImageProps) {
     } else {
       setFailed(true);
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [src, malId]);
-
   if (failed || !resolvedSrc) {
     return (
       <div className="w-full h-full flex flex-col items-center justify-center p-3 pt-10 text-center bg-gradient-to-br from-zinc-800 via-zinc-900 to-black">
@@ -1164,7 +1081,6 @@ function ArtworkImage({ src, alt, malId, className = '' }: ArtworkImageProps) {
       </div>
     );
   }
-
   return (
     <img
       src={resolvedSrc}
@@ -1176,11 +1092,6 @@ function ArtworkImage({ src, alt, malId, className = '' }: ArtworkImageProps) {
     />
   );
 }
-
-// ============================================================================
-// 4. NETFLIX-STYLE HORIZONTAL CAROUSEL ROW COMPONENT
-// ============================================================================
-
 interface CarouselRowProps {
   title: string;
   subtitle?: string;
@@ -1191,7 +1102,6 @@ interface CarouselRowProps {
   onPlay: (item: MediaItem) => void;
   onOpenDetail: (item: MediaItem) => void;
 }
-
 function NetflixCarouselRow({
   title,
   subtitle,
@@ -1203,9 +1113,7 @@ function NetflixCarouselRow({
   onOpenDetail,
 }: CarouselRowProps) {
   const rowRef = useRef<HTMLDivElement>(null);
-
   if (items.length === 0) return null;
-
   const slideRow = (direction: 'left' | 'right') => {
     if (!rowRef.current) return;
     const distance = Math.round(rowRef.current.clientWidth * 0.78);
@@ -1214,7 +1122,6 @@ function NetflixCarouselRow({
       behavior: 'smooth',
     });
   };
-
   return (
     <section className="relative group/row py-3 select-none">
       <div className="max-w-[1440px] mx-auto px-4 sm:px-10 mb-2.5 flex items-baseline justify-between">
@@ -1232,7 +1139,6 @@ function NetflixCarouselRow({
           Jelajahi Semua ›
         </span>
       </div>
-
       <div className="relative max-w-[1440px] mx-auto">
         <button
           onClick={() => slideRow('left')}
@@ -1241,7 +1147,6 @@ function NetflixCarouselRow({
         >
           <ChevronLeft className="w-6 h-6" />
         </button>
-
         <div
           ref={rowRef}
           className="flex items-stretch gap-3 sm:gap-4 overflow-x-auto no-scrollbar px-4 sm:px-10 py-3 scroll-smooth"
@@ -1253,7 +1158,6 @@ function NetflixCarouselRow({
               (acc, s) => acc + s.episodes.length,
               0
             );
-
             return (
               <div
                 key={item.id}
@@ -1278,7 +1182,6 @@ function NetflixCarouselRow({
                     {rankNumber}
                   </span>
                 )}
-
                 <div
                   onClick={() => onOpenDetail(item)}
                   className={`relative z-10 overflow-hidden rounded-xl bg-zinc-900 border border-white/10 group-hover/card:border-white/50 shadow-xl group-hover/card:shadow-[0_14px_38px_rgba(0,0,0,0.9)] transition-all duration-300 cursor-pointer ${
@@ -1292,17 +1195,14 @@ function NetflixCarouselRow({
                       malId={item.malId}
                       className="w-full h-full object-cover object-center transition-transform duration-500 group-hover/card:scale-110"
                     />
-
                     {item.isSigmaOriginal && (
                       <span className="absolute top-2 left-2 px-1.5 py-0.5 rounded bg-black/80 backdrop-blur-md border border-white/20 text-[9px] font-black tracking-widest text-white uppercase">
                         {item.type === 'Movie' ? 'Σ MOVIE' : 'Σ SERIES'}
                       </span>
                     )}
-
                     <span className="absolute top-2 right-2 px-1.5 py-0.5 rounded bg-black/75 backdrop-blur-md border border-white/15 text-[10px] font-bold text-white">
                       ★ {item.rating}
                     </span>
-
                     <div className="absolute inset-0 bg-gradient-to-t from-black via-black/65 to-transparent opacity-0 group-hover/card:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-3">
                       <div className="flex items-center justify-between gap-1.5 mb-2">
                         <div className="flex items-center gap-1.5">
@@ -1316,7 +1216,6 @@ function NetflixCarouselRow({
                           >
                             <Play className="w-4 h-4 fill-black ml-0.5" />
                           </button>
-
                           <button
                             onClick={(e) => {
                               e.stopPropagation();
@@ -1334,7 +1233,6 @@ function NetflixCarouselRow({
                             )}
                           </button>
                         </div>
-
                         <button
                           onClick={(e) => {
                             e.stopPropagation();
@@ -1346,7 +1244,6 @@ function NetflixCarouselRow({
                           <Info className="w-4 h-4" />
                         </button>
                       </div>
-
                       <h3 className="text-xs font-bold text-white truncate">
                         {item.title}
                       </h3>
@@ -1367,7 +1264,6 @@ function NetflixCarouselRow({
             );
           })}
         </div>
-
         <button
           onClick={() => slideRow('right')}
           aria-label="Geser Kanan"
@@ -1379,11 +1275,6 @@ function NetflixCarouselRow({
     </section>
   );
 }
-
-// ============================================================================
-// 4B. CUSTOM CINEMA MOBILE/DESKTOP VIDEO PLAYER COMPONENT
-// ============================================================================
-
 function Rewind10Icon({ className = 'w-7 h-7' }: { className?: string }) {
   return (
     <svg
@@ -1412,7 +1303,6 @@ function Rewind10Icon({ className = 'w-7 h-7' }: { className?: string }) {
     </svg>
   );
 }
-
 function Forward10Icon({ className = 'w-7 h-7' }: { className?: string }) {
   return (
     <svg
@@ -1441,7 +1331,6 @@ function Forward10Icon({ className = 'w-7 h-7' }: { className?: string }) {
     </svg>
   );
 }
-
 function AspectFillIcon({ className = 'w-5 h-5' }: { className?: string }) {
   return (
     <svg
@@ -1459,7 +1348,6 @@ function AspectFillIcon({ className = 'w-5 h-5' }: { className?: string }) {
     </svg>
   );
 }
-
 interface CinemaVideoPlayerProps {
   videoRef: React.RefObject<HTMLVideoElement | null>;
   streamCandidates: string[];
@@ -1476,9 +1364,7 @@ interface CinemaVideoPlayerProps {
   onEnded: () => void;
   onAllSourcesFailed: () => void;
 }
-
 const PLAYBACK_SPEEDS = [1, 1.25, 1.5, 2, 0.75];
-
 function CinemaVideoPlayer({
   videoRef,
   streamCandidates,
@@ -1497,7 +1383,6 @@ function CinemaVideoPlayer({
 }: CinemaVideoPlayerProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const hideTimerRef = useRef<number | null>(null);
-
   const [candidateIdx, setCandidateIdx] = useState<number>(0);
   const [isPlaying, setIsPlaying] = useState<boolean>(true);
   const [isMuted, setIsMuted] = useState<boolean>(false);
@@ -1509,11 +1394,9 @@ function CinemaVideoPlayer({
   const [speedIdx, setSpeedIdx] = useState<number>(0);
   const [showHud, setShowHud] = useState<boolean>(true);
   const [qualityMenuOpen, setQualityMenuOpen] = useState<boolean>(false);
-
   const activeSrc = streamCandidates[candidateIdx] || '';
   const playbackSpeed = PLAYBACK_SPEEDS[speedIdx] || 1;
   const shortQualityLabel = quality.split(' ')[0];
-
   const resetAutoHideTimer = () => {
     setShowHud(true);
     if (hideTimerRef.current !== null) {
@@ -1525,7 +1408,6 @@ function CinemaVideoPlayer({
       }
     }, 3200);
   };
-
   useEffect(() => {
     setCandidateIdx(0);
     setCurrentTime(0);
@@ -1533,7 +1415,6 @@ function CinemaVideoPlayer({
     setBufferedEnd(0);
     setShowHud(true);
   }, [streamCandidates]);
-
   useEffect(() => {
     const onFsChange = () => {
       setIsFullscreen(Boolean(document.fullscreenElement));
@@ -1546,7 +1427,6 @@ function CinemaVideoPlayer({
       }
     };
   }, []);
-
   const togglePlayPause = () => {
     const vid = videoRef.current;
     if (!vid) return;
@@ -1557,7 +1437,6 @@ function CinemaVideoPlayer({
     }
     resetAutoHideTimer();
   };
-
   const seekBySeconds = (delta: number) => {
     const vid = videoRef.current;
     if (!vid) return;
@@ -1567,7 +1446,6 @@ function CinemaVideoPlayer({
     setCurrentTime(nextTime);
     resetAutoHideTimer();
   };
-
   const handleScrub = (e: React.ChangeEvent<HTMLInputElement>) => {
     const vid = videoRef.current;
     const nextVal = Number.parseFloat(e.target.value);
@@ -1577,7 +1455,6 @@ function CinemaVideoPlayer({
     }
     resetAutoHideTimer();
   };
-
   const cyclePlaybackSpeed = () => {
     const nextIdx = (speedIdx + 1) % PLAYBACK_SPEEDS.length;
     setSpeedIdx(nextIdx);
@@ -1586,7 +1463,6 @@ function CinemaVideoPlayer({
     }
     resetAutoHideTimer();
   };
-
   const togglePictureInPicture = async () => {
     const vid = videoRef.current;
     if (!vid) return;
@@ -1597,11 +1473,9 @@ function CinemaVideoPlayer({
         await vid.requestPictureInPicture();
       }
     } catch {
-      // Ignore PiP restriction errors
     }
     resetAutoHideTimer();
   };
-
   const toggleFullscreen = async () => {
     const el = containerRef.current;
     if (!el) return;
@@ -1619,10 +1493,8 @@ function CinemaVideoPlayer({
     }
     resetAutoHideTimer();
   };
-
   const playedPercent = duration > 0 ? Math.min(100, (currentTime / duration) * 100) : 0;
   const bufferedPercent = duration > 0 ? Math.min(100, (bufferedEnd / duration) * 100) : 0;
-
   return (
     <div
       ref={containerRef}
@@ -1690,7 +1562,6 @@ function CinemaVideoPlayer({
           isFillMode ? 'object-cover' : 'object-contain'
         }`}
       />
-
       <div
         className={`absolute inset-0 flex flex-col justify-between p-3 sm:p-5 bg-gradient-to-t from-black/85 via-black/30 to-black/60 transition-opacity duration-300 ${
           showHud || !isPlaying
@@ -1717,7 +1588,6 @@ function CinemaVideoPlayer({
               <Volume2 className="w-4 h-4" />
             )}
           </button>
-
           <div className="flex items-center gap-3 sm:gap-4 text-white">
             <button
               type="button"
@@ -1728,7 +1598,6 @@ function CinemaVideoPlayer({
             >
               <PictureInPicture2 className="w-5 h-5" />
             </button>
-
             <button
               type="button"
               onClick={() => {
@@ -1741,7 +1610,6 @@ function CinemaVideoPlayer({
               <AspectFillIcon className="w-5 h-5" />
               <span>{isFillMode ? 'Fit' : 'Fill'}</span>
             </button>
-
             <button
               type="button"
               onClick={toggleFullscreen}
@@ -1757,7 +1625,6 @@ function CinemaVideoPlayer({
             </button>
           </div>
         </div>
-
         <div
           onClick={(e) => e.stopPropagation()}
           className="flex items-center justify-center gap-5 sm:gap-9 my-auto"
@@ -1775,7 +1642,6 @@ function CinemaVideoPlayer({
           >
             <SkipBack className="w-6 h-6 sm:w-7 sm:h-7 fill-current" />
           </button>
-
           <button
             type="button"
             onClick={() => seekBySeconds(-10)}
@@ -1784,7 +1650,6 @@ function CinemaVideoPlayer({
           >
             <Rewind10Icon className="w-7 h-7 sm:w-8 sm:h-8" />
           </button>
-
           <button
             type="button"
             onClick={togglePlayPause}
@@ -1800,7 +1665,6 @@ function CinemaVideoPlayer({
               <Play className="w-6 h-6 sm:w-7 sm:h-7 fill-black ml-1" />
             )}
           </button>
-
           <button
             type="button"
             onClick={() => seekBySeconds(10)}
@@ -1809,7 +1673,6 @@ function CinemaVideoPlayer({
           >
             <Forward10Icon className="w-7 h-7 sm:w-8 sm:h-8" />
           </button>
-
           <button
             type="button"
             disabled={!hasNextEpisode}
@@ -1824,13 +1687,11 @@ function CinemaVideoPlayer({
             <SkipForward className="w-6 h-6 sm:w-7 sm:h-7 fill-current" />
           </button>
         </div>
-
         <div onClick={(e) => e.stopPropagation()} className="space-y-2">
           <div className="flex items-center justify-between text-xs sm:text-sm font-bold text-white">
             <span className="tabular-nums tracking-tight drop-shadow">
               {formatVideoTime(currentTime)} / {formatVideoTime(duration)}
             </span>
-
             <div className="relative flex items-center gap-3.5 sm:gap-5">
               <div className="relative">
                 <button
@@ -1843,7 +1704,6 @@ function CinemaVideoPlayer({
                 >
                   {shortQualityLabel}
                 </button>
-
                 {qualityMenuOpen && (
                   <div className="absolute right-0 bottom-8 w-32 rounded-xl bg-zinc-950/95 backdrop-blur-xl border border-white/20 p-1 shadow-2xl z-30">
                     {availableQualities.map((q) => (
@@ -1866,7 +1726,6 @@ function CinemaVideoPlayer({
                   </div>
                 )}
               </div>
-
               <button
                 type="button"
                 onClick={cyclePlaybackSpeed}
@@ -1877,7 +1736,6 @@ function CinemaVideoPlayer({
               </button>
             </div>
           </div>
-
           <div className="relative w-full h-5 flex items-center group/scrub touch-none">
             <div className="w-full h-1.5 rounded-full bg-white/30 overflow-hidden relative">
               <div
@@ -1889,12 +1747,10 @@ function CinemaVideoPlayer({
                 className="absolute inset-y-0 left-0 bg-red-600 rounded-full"
               />
             </div>
-
             <div
               style={{ left: `calc(${playedPercent}% - 6px)` }}
               className="pointer-events-none absolute w-3 h-3 sm:w-3.5 sm:h-3.5 rounded-full bg-red-600 shadow-[0_0_10px_rgba(220,38,38,0.9)] transition-transform group-hover/scrub:scale-125"
             />
-
             <input
               type="range"
               min={0}
@@ -1911,23 +1767,16 @@ function CinemaVideoPlayer({
     </div>
   );
 }
-
-// ============================================================================
-// 5. MAIN Σ-STREAM APPLICATION (NETFLIX AUTHENTIC LAYOUT + MONOCHROME GLASS)
-// ============================================================================
-
 export default function App() {
   const [catalog, setCatalog] = useState<MediaItem[]>(INITIAL_CATALOG);
   const [activeNav, setActiveNav] = useState<NavCategory>('Beranda');
   const [selectedGenre, setSelectedGenre] = useState<string>('Semua');
   const [isScrolled, setIsScrolled] = useState<boolean>(false);
-
   const [searchOpen, setSearchOpen] = useState<boolean>(false);
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [notifOpen, setNotifOpen] = useState<boolean>(false);
   const [hasUnreadNotif, setHasUnreadNotif] = useState<boolean>(true);
   const [historyOpen, setHistoryOpen] = useState<boolean>(false);
-
   const [heroMuted, setHeroMuted] = useState<boolean>(true);
   const [heroSlideIdx, setHeroSlideIdx] = useState<number>(0);
   const [heroPaused, setHeroPaused] = useState<boolean>(false);
@@ -1935,7 +1784,6 @@ export default function App() {
   const [heroVideoReady, setHeroVideoReady] = useState<boolean>(false);
   const [heroYtPlaying, setHeroYtPlaying] = useState<boolean>(false);
   const [heroScrolledPast, setHeroScrolledPast] = useState<boolean>(false);
-
   const [detailMediaId, setDetailMediaId] = useState<string | null>(null);
   const [selectedDetailSeasonIdx, setSelectedDetailSeasonIdx] = useState<number>(0);
   const [playerState, setPlayerState] = useState<{
@@ -1945,7 +1793,6 @@ export default function App() {
     quality: StreamQuality;
     resumeAtSec: number;
   } | null>(null);
-
   const notifRef = useRef<HTMLDivElement>(null);
   const heroVideoRef = useRef<HTMLVideoElement>(null);
   const ytContainerRef = useRef<HTMLDivElement>(null);
@@ -1953,9 +1800,7 @@ export default function App() {
   const ytPlayingSinceRef = useRef<number | null>(null);
   const heroMutedRef = useRef<boolean>(true);
   const videoRef = useRef<HTMLVideoElement>(null);
-
   heroMutedRef.current = heroMuted;
-
   const [myListIds, setMyListIds] = useState<string[]>(() => {
     try {
       const saved = localStorage.getItem(MYLIST_KEY);
@@ -1964,7 +1809,6 @@ export default function App() {
       return ['jujutsu-kaisen', 'solo-leveling'];
     }
   });
-
   const [watchHistory, setWatchHistory] = useState<WatchHistoryItem[]>(() => {
     try {
       const saved = localStorage.getItem(HISTORY_KEY);
@@ -1973,25 +1817,20 @@ export default function App() {
       return [];
     }
   });
-
   useEffect(() => {
     let active = true;
-
     const loadCatalog = async () => {
       let currentCatalog = INITIAL_CATALOG;
-
       const externalJsonSources: Array<{ mediaId: string; jsonPath: string }> = [
         { mediaId: 'black-clover', jsonPath: '/black-clover.json' },
         { mediaId: 'solo-leveling', jsonPath: '/solo-leveling.json' },
       ];
-
       const fetchedEntries = await Promise.all(
         externalJsonSources.map(async (src) => ({
           mediaId: src.mediaId,
           data: await fetchExternalEpisodeJson(src.jsonPath),
         }))
       );
-
       for (const entry of fetchedEntries) {
         if (entry.data) {
           currentCatalog = mergeExternalEpisodesIntoMedia(
@@ -2001,25 +1840,19 @@ export default function App() {
           );
         }
       }
-
       if (active) {
         setCatalog(currentCatalog);
       }
-
       const hydrated = await hydrateColoredAnimeArtwork(currentCatalog);
-
       if (active) {
         setCatalog(hydrated);
       }
     };
-
     loadCatalog();
-
     return () => {
       active = false;
     };
   }, []);
-
   useEffect(() => {
     const onScroll = () => {
       setIsScrolled(window.scrollY > 24);
@@ -2028,7 +1861,6 @@ export default function App() {
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
-
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key !== 'Escape') return;
@@ -2048,7 +1880,6 @@ export default function App() {
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [playerState, detailMediaId, historyOpen, notifOpen, searchOpen, searchQuery]);
-
   useEffect(() => {
     const hasOverlay = Boolean(playerState || detailMediaId || historyOpen);
     document.body.style.overflow = hasOverlay ? 'hidden' : '';
@@ -2056,7 +1887,6 @@ export default function App() {
       document.body.style.overflow = '';
     };
   }, [playerState, detailMediaId, historyOpen]);
-
   useEffect(() => {
     if (!notifOpen) return;
     const handleOutsideClick = (e: MouseEvent) => {
@@ -2067,48 +1897,38 @@ export default function App() {
     document.addEventListener('mousedown', handleOutsideClick);
     return () => document.removeEventListener('mousedown', handleOutsideClick);
   }, [notifOpen]);
-
   useEffect(() => {
     try {
       localStorage.setItem(HISTORY_KEY, JSON.stringify(watchHistory));
     } catch {
-      // Ignore storage quota errors
     }
   }, [watchHistory]);
-
   useEffect(() => {
     try {
       localStorage.setItem(MYLIST_KEY, JSON.stringify(myListIds));
     } catch {
-      // Ignore storage quota errors
     }
   }, [myListIds]);
-
   const toggleMyList = (id: string) => {
     setMyListIds((prev) =>
       prev.includes(id) ? prev.filter((item) => item !== id) : [id, ...prev]
     );
   };
-
   const removeHistoryItem = (mediaId: string) => {
     setWatchHistory((prev) => prev.filter((item) => item.mediaId !== mediaId));
   };
-
   const clearAllHistory = () => {
     setWatchHistory([]);
   };
-
   const detailItem = useMemo(
     () => catalog.find((m) => m.id === detailMediaId) || null,
     [catalog, detailMediaId]
   );
-
   const activePlayerMedia = useMemo(
     () =>
       playerState ? catalog.find((m) => m.id === playerState.mediaId) || null : null,
     [catalog, playerState]
   );
-
   const startPlayback = (
     media: MediaItem,
     seasonIndex = 0,
@@ -2120,7 +1940,6 @@ export default function App() {
     const season = media.seasons[safeSeasonIdx];
     const safeEpIdx = Math.min(episodeIndex, Math.max(0, season.episodes.length - 1));
     const episode = season.episodes[safeEpIdx];
-
     setDetailMediaId(null);
     setHistoryOpen(false);
     setPlayerState({
@@ -2130,7 +1949,6 @@ export default function App() {
       quality,
       resumeAtSec,
     });
-
     setWatchHistory((prev) => {
       const existingSameEp = prev.find(
         (h) =>
@@ -2155,7 +1973,6 @@ export default function App() {
       return [entry, ...filtered].slice(0, 12);
     });
   };
-
   const handleChangeQuality = (nextQuality: StreamQuality) => {
     if (!playerState) return;
     const currentSec = videoRef.current?.currentTime || 0;
@@ -2165,12 +1982,10 @@ export default function App() {
       resumeAtSec: currentSec,
     });
   };
-
   const handleVideoTimeUpdate = () => {
     if (!playerState || !videoRef.current) return;
     const vid = videoRef.current;
     if (!vid.duration || Number.isNaN(vid.duration)) return;
-
     const pct = Math.min(
       100,
       Math.max(2, Math.round((vid.currentTime / vid.duration) * 100))
@@ -2188,7 +2003,6 @@ export default function App() {
       )
     );
   };
-
   const handleVideoEnded = () => {
     if (!playerState || !activePlayerMedia) return;
     const season = activePlayerMedia.seasons[playerState.seasonIndex];
@@ -2215,7 +2029,6 @@ export default function App() {
       );
     }
   };
-
   const filteredCatalog = useMemo(() => {
     return catalog.filter((item) => {
       if (selectedGenre !== 'Semua' && !item.genres.includes(selectedGenre)) {
@@ -2224,7 +2037,6 @@ export default function App() {
       return true;
     });
   }, [catalog, selectedGenre]);
-
   const searchResults = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     if (!q) return [];
@@ -2236,21 +2048,17 @@ export default function App() {
         item.genres.some((g) => g.toLowerCase().includes(q))
     );
   }, [catalog, searchQuery]);
-
   const heroSlides = useMemo(() => {
     const featured = [...catalog]
       .filter((c) => typeof c.rank === 'number' && c.rank <= 6)
       .sort((a, b) => (a.rank || 99) - (b.rank || 99));
     return featured.length > 0 ? featured : catalog.slice(0, 5);
   }, [catalog]);
-
   const activeHero = heroSlides[heroSlideIdx % heroSlides.length] || catalog[0];
-
   const parsedHeroTrailer = useMemo(
     () => parseTrailerUrl(activeHero?.trailerUrl),
     [activeHero?.trailerUrl]
   );
-
   const isOverlayBlockingHero = Boolean(
     playerState ||
       detailMediaId ||
@@ -2258,52 +2066,41 @@ export default function App() {
       searchQuery.trim() !== '' ||
       heroScrolledPast
   );
-
   useEffect(() => {
     setBannerDelayElapsed(false);
     setHeroVideoReady(false);
     setHeroYtPlaying(false);
-
     if (parsedHeroTrailer.kind === 'none' || isOverlayBlockingHero) {
       return;
     }
-
     const trailerDelayTimer = window.setTimeout(() => {
       setBannerDelayElapsed(true);
     }, 2200);
-
     return () => window.clearTimeout(trailerDelayTimer);
   }, [activeHero?.id, parsedHeroTrailer.kind, isOverlayBlockingHero]);
-
   useEffect(() => {
     setHeroYtPlaying(false);
     ytPlayingSinceRef.current = null;
     const container = ytContainerRef.current;
-
     if (parsedHeroTrailer.kind !== 'youtube' || isOverlayBlockingHero) {
       if (ytPlayerRef.current) {
         try {
           ytPlayerRef.current.destroy();
         } catch {
-          // Ignore destroy errors
         }
         ytPlayerRef.current = null;
       }
       if (container) container.innerHTML = '';
       return;
     }
-
     let cancelled = false;
     let verifyInterval: number | null = null;
-
     loadYouTubeIframeAPI().then(() => {
       if (cancelled || !ytContainerRef.current || !window.YT?.Player) return;
-
       ytContainerRef.current.innerHTML = '';
       const mountNode = document.createElement('div');
       mountNode.className = 'w-full h-full';
       ytContainerRef.current.appendChild(mountNode);
-
       const player = new window.YT.Player(mountNode, {
         videoId: parsedHeroTrailer.youtubeId,
         playerVars: {
@@ -2355,7 +2152,6 @@ export default function App() {
         },
       });
       ytPlayerRef.current = player;
-
       verifyInterval = window.setInterval(() => {
         if (cancelled || !ytPlayerRef.current) return;
         try {
@@ -2367,7 +2163,6 @@ export default function App() {
             ytPlayingSinceRef.current !== null
               ? Date.now() - ytPlayingSinceRef.current
               : 0;
-
           if (
             state === 1 &&
             currentSec > 3.8 &&
@@ -2383,7 +2178,6 @@ export default function App() {
         }
       }, 250);
     });
-
     return () => {
       cancelled = true;
       ytPlayingSinceRef.current = null;
@@ -2392,14 +2186,12 @@ export default function App() {
         try {
           ytPlayerRef.current.destroy();
         } catch {
-          // Ignore destroy errors
         }
         ytPlayerRef.current = null;
       }
       if (container) container.innerHTML = '';
     };
   }, [activeHero?.id, parsedHeroTrailer, isOverlayBlockingHero]);
-
   useEffect(() => {
     if (heroVideoRef.current) {
       heroVideoRef.current.muted = heroMuted;
@@ -2413,46 +2205,36 @@ export default function App() {
           ytPlayerRef.current.setVolume(85);
         }
       } catch {
-        // Ignore player state timing errors
       }
     }
   }, [heroMuted]);
-
   useEffect(() => {
     if (heroPaused || heroSlides.length <= 1 || isOverlayBlockingHero) {
       return;
     }
-
     const hasActiveTrailer = parsedHeroTrailer.kind !== 'none';
     const slideIntervalMs = hasActiveTrailer ? 24000 : 6000;
-
     const timer = window.setInterval(() => {
       setHeroSlideIdx((prev) => (prev + 1) % heroSlides.length);
     }, slideIntervalMs);
-
     return () => window.clearInterval(timer);
   }, [heroPaused, heroSlides.length, isOverlayBlockingHero, parsedHeroTrailer.kind]);
-
   const showNativeHeroVideo =
     parsedHeroTrailer.kind === 'video' &&
     !isOverlayBlockingHero &&
     bannerDelayElapsed &&
     heroVideoReady;
-
   const showYoutubeHeroVideo =
     parsedHeroTrailer.kind === 'youtube' &&
     !isOverlayBlockingHero &&
     bannerDelayElapsed &&
     heroYtPlaying;
-
   const goPrevHeroSlide = () => {
     setHeroSlideIdx((prev) => (prev - 1 + heroSlides.length) % heroSlides.length);
   };
-
   const goNextHeroSlide = () => {
     setHeroSlideIdx((prev) => (prev + 1) % heroSlides.length);
   };
-
   const top10Items = useMemo(() => {
     return [...filteredCatalog]
       .sort((a, b) => {
@@ -2463,12 +2245,10 @@ export default function App() {
       })
       .slice(0, 10);
   }, [filteredCatalog]);
-
   const sigmaSeriesItems: MediaItem[] = useMemo(
     () => filteredCatalog.filter((i: MediaItem) => i.isSigmaOriginal),
     [filteredCatalog]
   );
-
   const elitisItems = useMemo(
     () =>
       [...filteredCatalog]
@@ -2476,17 +2256,14 @@ export default function App() {
         .sort((a, b) => Number.parseFloat(b.rating) - Number.parseFloat(a.rating)),
     [filteredCatalog]
   );
-
   const animeItems = useMemo(
     () => filteredCatalog.filter((i) => i.type === 'Series'),
     [filteredCatalog]
   );
-
   const movieItems = useMemo(
     () => filteredCatalog.filter((i) => i.type === 'Movie'),
     [filteredCatalog]
   );
-
   const darkFantasyItems = useMemo(
     () =>
       filteredCatalog.filter(
@@ -2494,7 +2271,6 @@ export default function App() {
       ),
     [filteredCatalog]
   );
-
   const sciFiThrillerItems = useMemo(
     () =>
       filteredCatalog.filter(
@@ -2502,14 +2278,11 @@ export default function App() {
       ),
     [filteredCatalog]
   );
-
   const myListItems = useMemo(
     () => catalog.filter((i) => myListIds.includes(i.id)),
     [catalog, myListIds]
   );
-
   const heroInMyList = myListIds.includes(activeHero.id);
-
   const activeSeason =
     playerState && activePlayerMedia
       ? activePlayerMedia.seasons[playerState.seasonIndex]
@@ -2525,7 +2298,6 @@ export default function App() {
         null
       : null;
   const [streamUnavailable, setStreamUnavailable] = useState<boolean>(false);
-
   useEffect(() => {
     setStreamUnavailable(false);
   }, [
@@ -2535,19 +2307,16 @@ export default function App() {
     activeSource?.url,
     activeSource?.embedUrl,
   ]);
-
   const activeEmbedUrl = useMemo(() => {
     if (!activeSource) return null;
     if (activeSource.embedUrl) return activeSource.embedUrl;
     return toGoogleDrivePreviewUrl(activeSource.url);
   }, [activeSource]);
-
   const fallbackSampleUrl = useMemo(() => {
     const pool = [VIDEO_POOL.v1, VIDEO_POOL.v2, VIDEO_POOL.v3, VIDEO_POOL.v4];
     const epNumber = activeEpisode?.number || 1;
     return pool[(epNumber - 1) % pool.length];
   }, [activeEpisode?.number]);
-
   const resolvedStreamCandidates = useMemo(() => {
     if (!activeSource?.url) return [fallbackSampleUrl];
     const trimmed = activeSource.url.trim();
@@ -2559,7 +2328,6 @@ export default function App() {
     }
     return [fallbackSampleUrl];
   }, [activeSource, fallbackSampleUrl]);
-
   return (
     <div className="min-h-screen bg-[#070707] text-white font-sans antialiased selection:bg-white selection:text-black overflow-x-hidden">
       <style>{`
@@ -2573,10 +2341,7 @@ export default function App() {
           animation: heroSlideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
         }
       `}</style>
-
-      {/* ====================================================================
-          1. NETFLIX-STYLE STICKY MONOCHROME GLASS NAVBAR (Σ-STREAM)
-      ==================================================================== */}
+      {}
       <header
         className={`fixed top-0 inset-x-0 z-40 transition-all duration-500 ${
           isScrolled
@@ -2603,7 +2368,6 @@ export default function App() {
                 -Stream
               </span>
             </button>
-
             <nav className="hidden md:flex items-center gap-5 lg:gap-7">
               {(
                 [
@@ -2638,7 +2402,6 @@ export default function App() {
               })}
             </nav>
           </div>
-
           <div className="flex items-center gap-2.5 sm:gap-3.5">
             <div
               className={`flex items-center rounded-full border transition-all duration-300 ${
@@ -2675,7 +2438,6 @@ export default function App() {
                 </>
               )}
             </div>
-
             <button
               onClick={() => setHistoryOpen(true)}
               aria-label="Riwayat Tontonan"
@@ -2689,7 +2451,6 @@ export default function App() {
                 </span>
               )}
             </button>
-
             <div ref={notifRef} className="relative">
               <button
                 onClick={() => {
@@ -2704,7 +2465,6 @@ export default function App() {
                   <span className="absolute top-2 right-2 w-1.5 h-1.5 rounded-full bg-white" />
                 )}
               </button>
-
               {notifOpen && (
                 <div className="absolute right-0 mt-3 w-80 rounded-2xl bg-zinc-950/95 backdrop-blur-2xl border border-white/15 p-4 shadow-2xl z-50">
                   <div className="flex items-center justify-between pb-2.5 mb-2.5 border-b border-white/10">
@@ -2738,7 +2498,6 @@ export default function App() {
             </div>
           </div>
         </div>
-
         <div className="flex md:hidden items-center gap-2 overflow-x-auto no-scrollbar px-4 pb-2.5">
           {(
             [
@@ -2767,10 +2526,7 @@ export default function App() {
           ))}
         </div>
       </header>
-
-      {/* ====================================================================
-          SEARCH RESULTS VIEW
-      ==================================================================== */}
+      {}
       {searchQuery.trim() !== '' ? (
         <main className="max-w-[1440px] mx-auto px-4 sm:px-10 pt-28 pb-20 min-h-[85vh]">
           <div className="flex items-center justify-between mb-6">
@@ -2789,7 +2545,6 @@ export default function App() {
               Tutup Pencarian
             </button>
           </div>
-
           {searchResults.length === 0 ? (
             <div className="rounded-3xl bg-white/[0.03] border border-white/10 p-12 text-center">
               <p className="text-zinc-300 font-semibold">
@@ -2833,9 +2588,7 @@ export default function App() {
         </main>
       ) : (
         <>
-          {/* ================================================================
-              2. NETFLIX BILLBOARD HERO SLIDER
-          ================================================================ */}
+          {}
           <section
             onMouseEnter={() => setHeroPaused(true)}
             onMouseLeave={() => setHeroPaused(false)}
@@ -2860,7 +2613,6 @@ export default function App() {
                 />
               </div>
             )}
-
             {parsedHeroTrailer.kind === 'youtube' && !isOverlayBlockingHero && (
               <div
                 aria-hidden="true"
@@ -2872,7 +2624,6 @@ export default function App() {
                 />
               </div>
             )}
-
             <div
               aria-hidden="true"
               className={`absolute inset-0 bg-[#070707] pointer-events-none z-[1] transition-opacity duration-1000 ${
@@ -2898,10 +2649,8 @@ export default function App() {
                 );
               })}
             </div>
-
             <div className="absolute inset-0 bg-gradient-to-r from-[#070707] via-[#070707]/72 to-transparent z-[2]" />
             <div className="absolute inset-0 bg-gradient-to-t from-[#070707] via-[#070707]/25 to-black/40 z-[2]" />
-
             {heroSlides.length > 1 && (
               <>
                 <button
@@ -2920,7 +2669,6 @@ export default function App() {
                 </button>
               </>
             )}
-
             <div className="relative z-10 max-w-[1440px] mx-auto w-full px-4 sm:px-10 pt-24 pb-20">
               <div
                 key={activeHero.id}
@@ -2936,7 +2684,6 @@ export default function App() {
                       : 'SERIES ORIGINAL'}
                   </span>
                 </div>
-
                 <div>
                   <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white drop-shadow-[0_6px_30px_rgba(0,0,0,0.9)]">
                     {activeHero.title}
@@ -2946,7 +2693,6 @@ export default function App() {
                     {activeHero.studio.toUpperCase()}
                   </p>
                 </div>
-
                 <div className="flex items-center gap-3">
                   <div className="flex flex-col items-center justify-center w-9 h-9 rounded-md bg-white text-black font-black leading-none shadow-lg">
                     <span className="text-[8px] tracking-tighter">TOP</span>
@@ -2956,7 +2702,6 @@ export default function App() {
                     #{activeHero.rank || heroSlideIdx + 1} di Indonesia Hari Ini
                   </span>
                 </div>
-
                 <div className="flex flex-wrap items-center gap-2.5 text-xs sm:text-sm text-zinc-200">
                   <span className="text-zinc-300 font-semibold">{activeHero.year}</span>
                   <span className="px-2 py-0.5 rounded bg-white/10 border border-white/25 text-xs font-semibold">
@@ -2974,11 +2719,9 @@ export default function App() {
                     ★ {activeHero.rating}
                   </span>
                 </div>
-
                 <p className="text-xs sm:text-base text-zinc-200 leading-relaxed max-w-xl line-clamp-3 drop-shadow">
                   {activeHero.synopsis}
                 </p>
-
                 <div className="flex flex-wrap items-center gap-3 pt-1">
                   <button
                     onClick={() => startPlayback(activeHero, 0, 0, '1080p FHD')}
@@ -2987,7 +2730,6 @@ export default function App() {
                     <Play className="w-5 h-5 fill-black" />
                     <span>Putar</span>
                   </button>
-
                   <button
                     onClick={() => {
                       setDetailMediaId(activeHero.id);
@@ -2998,7 +2740,6 @@ export default function App() {
                     <Info className="w-5 h-5" />
                     <span>Info Selengkapnya</span>
                   </button>
-
                   <button
                     onClick={() => toggleMyList(activeHero.id)}
                     aria-label="Tambah ke Daftar Saya"
@@ -3011,7 +2752,6 @@ export default function App() {
                     )}
                   </button>
                 </div>
-
                 {heroSlides.length > 1 && (
                   <div className="flex items-center gap-2 pt-3">
                     {heroSlides.map((slide, idx) => {
@@ -3037,7 +2777,6 @@ export default function App() {
                 )}
               </div>
             </div>
-
             <div className="absolute right-4 sm:right-10 bottom-14 sm:bottom-20 z-20 flex items-center gap-2.5">
               <button
                 onClick={() => setHeroMuted((prev) => !prev)}
@@ -3058,10 +2797,7 @@ export default function App() {
               </div>
             </div>
           </section>
-
-          {/* ================================================================
-              3. GENRE FILTER PILL BAR & NETFLIX CAROUSEL ROWS
-          ================================================================ */}
+          {}
           <main className="relative z-20 -mt-8 sm:-mt-12 pb-20 space-y-4">
             <div className="max-w-[1440px] mx-auto px-4 sm:px-10">
               <div className="flex items-center gap-2 overflow-x-auto no-scrollbar py-2">
@@ -3087,7 +2823,6 @@ export default function App() {
                 })}
               </div>
             </div>
-
             {watchHistory.length > 0 && (
               <section className="max-w-[1440px] mx-auto px-4 sm:px-10 pt-2">
                 <div className="flex items-center justify-between gap-3 mb-3">
@@ -3108,7 +2843,6 @@ export default function App() {
                     <span>Hapus Semua</span>
                   </button>
                 </div>
-
                 <div className="flex items-stretch gap-3.5 overflow-x-auto no-scrollbar pb-4">
                   {watchHistory.map((hist) => {
                     const media = catalog.find((m) => m.id === hist.mediaId);
@@ -3139,7 +2873,6 @@ export default function App() {
                         >
                           <X className="w-3.5 h-3.5" />
                         </button>
-
                         <div className="relative aspect-video overflow-hidden bg-zinc-900">
                           <ArtworkImage
                             src={resolvedBanner}
@@ -3156,7 +2889,6 @@ export default function App() {
                             {hist.quality}
                           </span>
                         </div>
-
                         <div className="p-3">
                           <div className="flex items-center justify-between gap-2">
                             <p className="text-xs font-bold text-white truncate">
@@ -3182,7 +2914,6 @@ export default function App() {
                 </div>
               </section>
             )}
-
             {activeNav === 'Daftar Saya' ? (
               myListItems.length === 0 ? (
                 <div className="max-w-[1440px] mx-auto px-4 sm:px-10 py-10">
@@ -3238,7 +2969,6 @@ export default function App() {
                     </span>
                   </div>
                 </div>
-
                 {elitisItems.length === 0 ? (
                   <div className="max-w-[1440px] mx-auto px-4 sm:px-10 py-6">
                     <div className="rounded-2xl bg-white/[0.03] border border-white/10 p-8 text-center space-y-3">
@@ -3381,7 +3111,6 @@ export default function App() {
                     setSelectedDetailSeasonIdx(0);
                   }}
                 />
-
                 <NetflixCarouselRow
                   title="Eksklusif Σ SERIES"
                   subtitle="Kurasi serial unggulan dalam ekosistem Σ SERIES"
@@ -3394,7 +3123,6 @@ export default function App() {
                     setSelectedDetailSeasonIdx(0);
                   }}
                 />
-
                 <NetflixCarouselRow
                   title="Eksklusif Σ MOVIE"
                   subtitle="Film layar lebar pilihan dalam ekosistem Σ MOVIE"
@@ -3407,7 +3135,6 @@ export default function App() {
                     setSelectedDetailSeasonIdx(0);
                   }}
                 />
-
                 <NetflixCarouselRow
                   title="Trending Sekarang"
                   items={[...filteredCatalog].reverse()}
@@ -3419,7 +3146,6 @@ export default function App() {
                     setSelectedDetailSeasonIdx(0);
                   }}
                 />
-
                 <NetflixCarouselRow
                   title="Action & Dark Fantasy"
                   subtitle="Terinspirasi dari Jujutsu Kaisen"
@@ -3432,7 +3158,6 @@ export default function App() {
                     setSelectedDetailSeasonIdx(0);
                   }}
                 />
-
                 <NetflixCarouselRow
                   title="Sci-Fi & Thriller"
                   items={sciFiThrillerItems}
@@ -3444,7 +3169,6 @@ export default function App() {
                     setSelectedDetailSeasonIdx(0);
                   }}
                 />
-
                 {myListItems.length > 0 && (
                   <NetflixCarouselRow
                     title="Daftar Saya"
@@ -3463,10 +3187,7 @@ export default function App() {
           </main>
         </>
       )}
-
-      {/* ====================================================================
-          3B. WATCH HISTORY DRAWER MODAL
-      ==================================================================== */}
+      {}
       {historyOpen && (
         <div
           onClick={() => setHistoryOpen(false)}
@@ -3488,7 +3209,6 @@ export default function App() {
                   </p>
                 </div>
               </div>
-
               <div className="flex items-center gap-2">
                 {watchHistory.length > 0 && (
                   <button
@@ -3508,7 +3228,6 @@ export default function App() {
                 </button>
               </div>
             </div>
-
             <div className="flex-1 overflow-y-auto no-scrollbar py-4 space-y-3">
               {watchHistory.length === 0 ? (
                 <div className="h-full flex flex-col items-center justify-center text-center px-6 space-y-2">
@@ -3549,7 +3268,6 @@ export default function App() {
                           <Play className="w-5 h-5 text-white fill-white" />
                         </div>
                       </div>
-
                       <div className="flex-1 min-w-0">
                         <p className="text-xs font-bold text-white truncate">
                           {hist.title}
@@ -3569,7 +3287,6 @@ export default function App() {
                           </span>
                         </div>
                       </div>
-
                       <button
                         onClick={(e) => {
                           e.stopPropagation();
@@ -3589,10 +3306,7 @@ export default function App() {
           </div>
         </div>
       )}
-
-      {/* ====================================================================
-          4. AUTHENTIC NETFLIX DETAIL MODAL
-      ==================================================================== */}
+      {}
       {detailItem && (
         <div
           onClick={() => setDetailMediaId(null)}
@@ -3609,7 +3323,6 @@ export default function App() {
             >
               <X className="w-5 h-5" />
             </button>
-
             <div className="relative h-64 sm:h-96 w-full overflow-hidden">
               <ArtworkImage
                 src={detailItem.banner}
@@ -3618,7 +3331,6 @@ export default function App() {
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0c0c0c] via-[#0c0c0c]/35 to-transparent" />
-
               <div className="absolute bottom-5 left-5 right-5 sm:left-8 sm:right-8 space-y-3">
                 {detailItem.isSigmaOriginal && (
                   <span className="inline-block px-2.5 py-0.5 rounded bg-black/75 backdrop-blur-md border border-white/25 text-white text-[10px] font-black tracking-widest uppercase">
@@ -3657,7 +3369,6 @@ export default function App() {
                 </div>
               </div>
             </div>
-
             <div className="p-5 sm:p-8 space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div className="md:col-span-2 space-y-3">
@@ -3675,7 +3386,6 @@ export default function App() {
                     {detailItem.synopsis}
                   </p>
                 </div>
-
                 <div className="space-y-2 text-xs text-zinc-400 bg-white/[0.03] border border-white/10 rounded-2xl p-4">
                   <p>
                     <span className="text-zinc-500">Judul Asli:</span>{' '}
@@ -3691,7 +3401,6 @@ export default function App() {
                   </p>
                 </div>
               </div>
-
               <div className="space-y-4 pt-2 border-t border-white/10">
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <h3 className="text-base sm:text-lg font-bold text-white">
@@ -3715,7 +3424,6 @@ export default function App() {
                     </div>
                   )}
                 </div>
-
                 <div className="space-y-2.5">
                   {detailItem.seasons[selectedDetailSeasonIdx]?.episodes.map(
                     (ep, epIdx) => (
@@ -3734,7 +3442,6 @@ export default function App() {
                         <span className="w-6 text-center text-sm sm:text-base font-bold text-zinc-500 group-hover:text-white">
                           {ep.number}
                         </span>
-
                         <div className="relative w-28 sm:w-36 aspect-video rounded-xl overflow-hidden bg-zinc-900 flex-none">
                           <ArtworkImage
                             src={ep.thumbnail || detailItem.banner}
@@ -3746,7 +3453,6 @@ export default function App() {
                             <Play className="w-6 h-6 text-white fill-white" />
                           </div>
                         </div>
-
                         <div className="flex-1 min-w-0">
                           <div className="flex items-center justify-between gap-2">
                             <h4 className="text-xs sm:text-sm font-bold text-white truncate">
@@ -3769,10 +3475,7 @@ export default function App() {
           </div>
         </div>
       )}
-
-      {/* ====================================================================
-          5. THEATER STREAMING PLAYER OVERLAY
-      ==================================================================== */}
+      {}
       {playerState &&
         activePlayerMedia &&
         activeSeason &&
@@ -3790,12 +3493,10 @@ export default function App() {
                       <ChevronLeft className="w-4 h-4" />
                       <span>Kembali</span>
                     </button>
-
                     <span className="sm:hidden text-[10px] font-black px-2.5 py-1 rounded-full bg-white/10 border border-white/20 text-white uppercase tracking-wider">
                       {activePlayerMedia.type === 'Movie' ? 'Σ MOVIE' : 'Σ SERIES'}
                     </span>
                   </div>
-
                   <div className="min-w-0">
                     <div className="flex items-center gap-2 min-w-0">
                       <span className="hidden sm:inline-flex flex-none text-[10px] font-black px-2 py-0.5 rounded bg-white/10 border border-white/20 text-white uppercase tracking-wider">
@@ -3811,7 +3512,6 @@ export default function App() {
                     </p>
                   </div>
                 </div>
-
                 <div className="grid grid-cols-3 sm:inline-flex items-center gap-1 bg-white/[0.06] border border-white/10 p-1 rounded-full w-full sm:w-auto">
                   {activeEpisode.sources.map((src) => {
                     const isSelected = src.quality === playerState.quality;
@@ -3832,7 +3532,6 @@ export default function App() {
                 </div>
               </div>
             </div>
-
             <div className="max-w-[1440px] mx-auto w-full px-4 sm:px-8 py-4 sm:py-6 grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-6 flex-1">
               <div className="lg:col-span-2 space-y-3 sm:space-y-4">
                 <div className="relative aspect-video w-full rounded-2xl overflow-hidden bg-black border border-white/15 shadow-[0_20px_70px_rgba(0,0,0,0.95)]">
@@ -3897,7 +3596,6 @@ export default function App() {
                     </div>
                   )}
                 </div>
-
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 sm:p-4 rounded-2xl bg-white/[0.04] border border-white/10">
                   <div className="flex items-center justify-between sm:justify-start gap-3 text-xs text-zinc-300">
                     <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white/10 font-semibold text-white">
@@ -3908,7 +3606,6 @@ export default function App() {
                       Bitrate: {activeSource.bitrate}
                     </span>
                   </div>
-
                   {playerState.episodeIndex + 1 < activeSeason.episodes.length && (
                     <button
                       onClick={() =>
@@ -3928,7 +3625,6 @@ export default function App() {
                   )}
                 </div>
               </div>
-
               <div className="rounded-2xl bg-white/[0.03] border border-white/10 p-4 flex flex-col max-h-[600px]">
                 <div className="flex items-center justify-between pb-3 mb-3 border-b border-white/10">
                   <span className="text-xs font-bold uppercase tracking-wider text-white flex items-center gap-2">
@@ -3944,7 +3640,6 @@ export default function App() {
                     Instant Switch
                   </span>
                 </div>
-
                 {activePlayerMedia.seasons.length > 1 && (
                   <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-3 mb-3 border-b border-white/10">
                     {activePlayerMedia.seasons.map((s, idx) => (
@@ -3970,7 +3665,6 @@ export default function App() {
                     ))}
                   </div>
                 )}
-
                 <div className="space-y-2 overflow-y-auto no-scrollbar pr-1">
                   {activeSeason.episodes.map((ep, idx) => {
                     const isCurrent = idx === playerState.episodeIndex;
@@ -4020,10 +3714,7 @@ export default function App() {
             </div>
           </div>
         )}
-
-      {/* ====================================================================
-          6. Σ SERIES & Σ MOVIE ECOSYSTEM FOOTER
-      ==================================================================== */}
+      {}
       <footer className="border-t border-white/10 bg-[#050505]">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-10 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
           <div className="flex items-center gap-2.5">
