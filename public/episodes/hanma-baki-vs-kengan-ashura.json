@@ -1,0 +1,36 @@
+{
+  "id": "hanma-baki-vs-kengan-ashura",
+  "title": "Hanma Baki vs. Kengan Ashura",
+  "total": 1,
+  "episodes": [
+    {
+      "number": 1,
+      "title": "New Episode Episode 1",
+      "duration": "24m",
+      "synopsis": "Hanma Baki vs. Kengan Ashura — New Episode Episode 1",
+      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1793855819-2738-142881.jpg?resize=247,350",
+      "url": "https://terabox.com/sharing/embed?surl=ek6cTf8nPlVzfsOh9Sh5TA&resolution=720",
+      "embedUrl": "https://terabox.com/sharing/embed?surl=ek6cTf8nPlVzfsOh9Sh5TA&resolution=720",
+      "servers": [
+        {
+          "serverName": "Server Default 720p",
+          "quality": "720p HD",
+          "url": "https://terabox.com/sharing/embed?surl=ek6cTf8nPlVzfsOh9Sh5TA&resolution=720",
+          "embedUrl": "https://terabox.com/sharing/embed?surl=ek6cTf8nPlVzfsOh9Sh5TA&resolution=720"
+        },
+        {
+          "serverName": "LK21 P2P",
+          "quality": "1080p FHD",
+          "url": "https://videonode.de/iframe3/p2p/bavgPf4VPrxPI5McziUzKA",
+          "embedUrl": "https://videonode.de/iframe3/p2p/bavgPf4VPrxPI5McziUzKA"
+        },
+        {
+          "serverName": "LK21 HYDRAX",
+          "quality": "1080p FHD",
+          "url": "https://videonode.de/iframe3/hydrax/oC5MxjIUI_Wt4b--NqIr1A",
+          "embedUrl": "https://videonode.de/iframe3/hydrax/oC5MxjIUI_Wt4b--NqIr1A"
+        }
+      ]
+    }
+  ]
+}

@@ -1,856 +1,656 @@
 {
-  "title": "Black Clover",
-  "total": 170,
+  "title": "Black Clover Season 2",
+  "total": 11,
   "episodes": [
     {
       "number": 1,
       "title": "Episode 1",
-      "url": "https://drive.google.com/file/d/1F4ISm0rzVBGGvAUxI1mmg9epykT26dB8/view?usp=sharing"
+      "url": "https://mega.nz/embed/SnZVmQZJ#nHxAq5Y_JdXsAUdCZL6B4QCZwA7IAldrb8XJVS2_95Q",
+      "embedUrl": "https://mega.nz/embed/SnZVmQZJ#nHxAq5Y_JdXsAUdCZL6B4QCZwA7IAldrb8XJVS2_95Q",
+      "url720p": "https://mega.nz/embed/SnZVmQZJ#nHxAq5Y_JdXsAUdCZL6B4QCZwA7IAldrb8XJVS2_95Q",
+      "url480p": "https://mega.nz/embed/GrQESIqR#ZI7YDsWTc-Xx5S0srSKToB_SW33h1C5aOpsQTh-gIMc",
+      "servers": [
+        {
+          "serverName": "Mega 720p",
+          "quality": "720p HD",
+          "url": "https://mega.nz/embed/SnZVmQZJ#nHxAq5Y_JdXsAUdCZL6B4QCZwA7IAldrb8XJVS2_95Q",
+          "embedUrl": "https://mega.nz/embed/SnZVmQZJ#nHxAq5Y_JdXsAUdCZL6B4QCZwA7IAldrb8XJVS2_95Q"
+        },
+        {
+          "serverName": "Vidhide 720p",
+          "quality": "720p HD",
+          "url": "https://odvidhide.com/embed/ql6l99huog0c",
+          "embedUrl": "https://odvidhide.com/embed/ql6l99huog0c"
+        },
+        {
+          "serverName": "Mega 480p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/GrQESIqR#ZI7YDsWTc-Xx5S0srSKToB_SW33h1C5aOpsQTh-gIMc",
+          "embedUrl": "https://mega.nz/embed/GrQESIqR#ZI7YDsWTc-Xx5S0srSKToB_SW33h1C5aOpsQTh-gIMc"
+        },
+        {
+          "serverName": "Vidhide 480p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/swoatqa2q3qn",
+          "embedUrl": "https://odvidhide.com/embed/swoatqa2q3qn"
+        },
+        {
+          "serverName": "Mega 360p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/Cmx2laqR#O8V9a7DIs7KI_QNhNIVDcqovudqIXa5slVnD4wUE5vk",
+          "embedUrl": "https://mega.nz/embed/Cmx2laqR#O8V9a7DIs7KI_QNhNIVDcqovudqIXa5slVnD4wUE5vk"
+        },
+        {
+          "serverName": "Vidhide 360p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/qmbhyiapvo4o",
+          "embedUrl": "https://odvidhide.com/embed/qmbhyiapvo4o"
+        }
+      ]
     },
     {
       "number": 2,
       "title": "Episode 2",
-      "url": "https://drive.google.com/file/d/1lIrKOLW3qbO5EVKccHWw-nfuim6wgI5r/view?usp=sharing"
+      "url": "https://mega.nz/embed/mqpnHA7I#K7RkXVo5eZF7WEtabx8-wUwShpP98wSSj-AGPXjVheU",
+      "embedUrl": "https://mega.nz/embed/mqpnHA7I#K7RkXVo5eZF7WEtabx8-wUwShpP98wSSj-AGPXjVheU",
+      "url720p": "https://mega.nz/embed/mqpnHA7I#K7RkXVo5eZF7WEtabx8-wUwShpP98wSSj-AGPXjVheU",
+      "url480p": "https://mega.nz/embed/W2oTGSZb#3Ob9TF55brVa4wfWci4e9KU9EcfvVkoqq5elsZA2IKE",
+      "servers": [
+        {
+          "serverName": "Mega 720p",
+          "quality": "720p HD",
+          "url": "https://mega.nz/embed/mqpnHA7I#K7RkXVo5eZF7WEtabx8-wUwShpP98wSSj-AGPXjVheU",
+          "embedUrl": "https://mega.nz/embed/mqpnHA7I#K7RkXVo5eZF7WEtabx8-wUwShpP98wSSj-AGPXjVheU"
+        },
+        {
+          "serverName": "Vidhide 720p",
+          "quality": "720p HD",
+          "url": "https://odvidhide.com/embed/z9e85v43z9m0",
+          "embedUrl": "https://odvidhide.com/embed/z9e85v43z9m0"
+        },
+        {
+          "serverName": "Mega 480p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/W2oTGSZb#3Ob9TF55brVa4wfWci4e9KU9EcfvVkoqq5elsZA2IKE",
+          "embedUrl": "https://mega.nz/embed/W2oTGSZb#3Ob9TF55brVa4wfWci4e9KU9EcfvVkoqq5elsZA2IKE"
+        },
+        {
+          "serverName": "Vidhide 480p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/pt9gp24u2sh6",
+          "embedUrl": "https://odvidhide.com/embed/pt9gp24u2sh6"
+        },
+        {
+          "serverName": "Mega 360p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/KrIx1bKS#qXhJt_EsKXngztLop3VZHQAggWQOPTNcecr6BewA2NY",
+          "embedUrl": "https://mega.nz/embed/KrIx1bKS#qXhJt_EsKXngztLop3VZHQAggWQOPTNcecr6BewA2NY"
+        },
+        {
+          "serverName": "Vidhide 360p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/rd8ltw75znes",
+          "embedUrl": "https://odvidhide.com/embed/rd8ltw75znes"
+        }
+      ]
     },
     {
       "number": 3,
       "title": "Episode 3",
-      "url": ""
+      "url": "https://mega.nz/embed/2ahUlLrT#rscVe1bqHFohHF8tCZYiE0ukhOed0Z-nFxzGHpci1U8",
+      "embedUrl": "https://mega.nz/embed/2ahUlLrT#rscVe1bqHFohHF8tCZYiE0ukhOed0Z-nFxzGHpci1U8",
+      "url720p": "https://mega.nz/embed/2ahUlLrT#rscVe1bqHFohHF8tCZYiE0ukhOed0Z-nFxzGHpci1U8",
+      "url480p": "https://mega.nz/embed/yLJy3S7Q#-YnXWaE3I7lnlhgdZUISBV_RkLwuxunXNeIEC-QjMFk",
+      "servers": [
+        {
+          "serverName": "Mega 720p",
+          "quality": "720p HD",
+          "url": "https://mega.nz/embed/2ahUlLrT#rscVe1bqHFohHF8tCZYiE0ukhOed0Z-nFxzGHpci1U8",
+          "embedUrl": "https://mega.nz/embed/2ahUlLrT#rscVe1bqHFohHF8tCZYiE0ukhOed0Z-nFxzGHpci1U8"
+        },
+        {
+          "serverName": "Vidhide 720p",
+          "quality": "720p HD",
+          "url": "https://odvidhide.com/embed/6rglr67rwap2",
+          "embedUrl": "https://odvidhide.com/embed/6rglr67rwap2"
+        },
+        {
+          "serverName": "Mega 480p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/yLJy3S7Q#-YnXWaE3I7lnlhgdZUISBV_RkLwuxunXNeIEC-QjMFk",
+          "embedUrl": "https://mega.nz/embed/yLJy3S7Q#-YnXWaE3I7lnlhgdZUISBV_RkLwuxunXNeIEC-QjMFk"
+        },
+        {
+          "serverName": "Vidhide 480p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/l9zj66kr6v2a",
+          "embedUrl": "https://odvidhide.com/embed/l9zj66kr6v2a"
+        },
+        {
+          "serverName": "Mega 360p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/mGYWBZYR#K-ADPyVssvpF4-PRKUOIJdhNIiLnRoLnl0-VnzpSLMQ",
+          "embedUrl": "https://mega.nz/embed/mGYWBZYR#K-ADPyVssvpF4-PRKUOIJdhNIiLnRoLnl0-VnzpSLMQ"
+        },
+        {
+          "serverName": "Vidhide 360p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/7wts5w1seiyk",
+          "embedUrl": "https://odvidhide.com/embed/7wts5w1seiyk"
+        }
+      ]
     },
     {
       "number": 4,
       "title": "Episode 4",
-      "url": ""
+      "url": "https://mega.nz/embed/8J9WyK5A#vtlL0-yg76XFHpu7FkAHIE3_1LEUzTSWgJQuKFPTOcM",
+      "embedUrl": "https://mega.nz/embed/8J9WyK5A#vtlL0-yg76XFHpu7FkAHIE3_1LEUzTSWgJQuKFPTOcM",
+      "url720p": "https://mega.nz/embed/8J9WyK5A#vtlL0-yg76XFHpu7FkAHIE3_1LEUzTSWgJQuKFPTOcM",
+      "url480p": "https://mega.nz/embed/JAkhlB4K#oF0dM5I_44vC9Z9aYnlqFs-inNaOVXlDKxS7xN4udn4",
+      "servers": [
+        {
+          "serverName": "Mega 720p",
+          "quality": "720p HD",
+          "url": "https://mega.nz/embed/8J9WyK5A#vtlL0-yg76XFHpu7FkAHIE3_1LEUzTSWgJQuKFPTOcM",
+          "embedUrl": "https://mega.nz/embed/8J9WyK5A#vtlL0-yg76XFHpu7FkAHIE3_1LEUzTSWgJQuKFPTOcM"
+        },
+        {
+          "serverName": "Filedon 720p",
+          "quality": "720p HD",
+          "url": "https://filedon.co/embed/aSMQjfWrLQ",
+          "embedUrl": "https://filedon.co/embed/aSMQjfWrLQ"
+        },
+        {
+          "serverName": "Vidhide 720p",
+          "quality": "720p HD",
+          "url": "https://odvidhide.com/embed/p8mu7xxmg8ie",
+          "embedUrl": "https://odvidhide.com/embed/p8mu7xxmg8ie"
+        },
+        {
+          "serverName": "Mega 480p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/JAkhlB4K#oF0dM5I_44vC9Z9aYnlqFs-inNaOVXlDKxS7xN4udn4",
+          "embedUrl": "https://mega.nz/embed/JAkhlB4K#oF0dM5I_44vC9Z9aYnlqFs-inNaOVXlDKxS7xN4udn4"
+        },
+        {
+          "serverName": "Filedon 480p",
+          "quality": "480p SD",
+          "url": "https://filedon.co/embed/ACGSrQjlHw",
+          "embedUrl": "https://filedon.co/embed/ACGSrQjlHw"
+        },
+        {
+          "serverName": "Vidhide 480p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/a9iio8s6wxkw",
+          "embedUrl": "https://odvidhide.com/embed/a9iio8s6wxkw"
+        },
+        {
+          "serverName": "Mega 360p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/pYdnxRTT#Uz-Obiz3DZCQx6ldIFqg_Zgj9jiPtvmkeUGA_QaO0nc",
+          "embedUrl": "https://mega.nz/embed/pYdnxRTT#Uz-Obiz3DZCQx6ldIFqg_Zgj9jiPtvmkeUGA_QaO0nc"
+        },
+        {
+          "serverName": "Filedon 360p",
+          "quality": "480p SD",
+          "url": "https://filedon.co/embed/zn906DkemE",
+          "embedUrl": "https://filedon.co/embed/zn906DkemE"
+        },
+        {
+          "serverName": "Vidhide 360p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/74ve9g3r4jei",
+          "embedUrl": "https://odvidhide.com/embed/74ve9g3r4jei"
+        }
+      ]
     },
     {
       "number": 5,
       "title": "Episode 5",
-      "url": ""
+      "url": "https://mega.nz/embed/oM1BiZyB#2JbgRZW96mdj0ggVp_sM9tQW_1gV-H1j9MF8QLLKp60",
+      "embedUrl": "https://mega.nz/embed/oM1BiZyB#2JbgRZW96mdj0ggVp_sM9tQW_1gV-H1j9MF8QLLKp60",
+      "url720p": "https://mega.nz/embed/oM1BiZyB#2JbgRZW96mdj0ggVp_sM9tQW_1gV-H1j9MF8QLLKp60",
+      "url480p": "https://mega.nz/embed/sN9RBaxa#OpDzGdq3foxdwOaMkCGigQ7tjehnfz7WaFinQ1t4oo8",
+      "servers": [
+        {
+          "serverName": "Mega 720p",
+          "quality": "720p HD",
+          "url": "https://mega.nz/embed/oM1BiZyB#2JbgRZW96mdj0ggVp_sM9tQW_1gV-H1j9MF8QLLKp60",
+          "embedUrl": "https://mega.nz/embed/oM1BiZyB#2JbgRZW96mdj0ggVp_sM9tQW_1gV-H1j9MF8QLLKp60"
+        },
+        {
+          "serverName": "Filedon 720p",
+          "quality": "720p HD",
+          "url": "https://filedon.co/embed/rRIbRFLlmG",
+          "embedUrl": "https://filedon.co/embed/rRIbRFLlmG"
+        },
+        {
+          "serverName": "Vidhide 720p",
+          "quality": "720p HD",
+          "url": "https://odvidhide.com/embed/be7dch4usrem",
+          "embedUrl": "https://odvidhide.com/embed/be7dch4usrem"
+        },
+        {
+          "serverName": "Mega 480p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/sN9RBaxa#OpDzGdq3foxdwOaMkCGigQ7tjehnfz7WaFinQ1t4oo8",
+          "embedUrl": "https://mega.nz/embed/sN9RBaxa#OpDzGdq3foxdwOaMkCGigQ7tjehnfz7WaFinQ1t4oo8"
+        },
+        {
+          "serverName": "Filedon 480p",
+          "quality": "480p SD",
+          "url": "https://filedon.co/embed/ngMduI7TCl",
+          "embedUrl": "https://filedon.co/embed/ngMduI7TCl"
+        },
+        {
+          "serverName": "Vidhide 480p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/pctw7ksot13m",
+          "embedUrl": "https://odvidhide.com/embed/pctw7ksot13m"
+        },
+        {
+          "serverName": "Mega 360p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/0ZNxTbDY#SogQ1DGfQJcVK_PpdRZfzzOnAvyPjWJxyy8B0EyizSM",
+          "embedUrl": "https://mega.nz/embed/0ZNxTbDY#SogQ1DGfQJcVK_PpdRZfzzOnAvyPjWJxyy8B0EyizSM"
+        },
+        {
+          "serverName": "Filedon 360p",
+          "quality": "480p SD",
+          "url": "https://filedon.co/embed/1AqWa7dHI5",
+          "embedUrl": "https://filedon.co/embed/1AqWa7dHI5"
+        },
+        {
+          "serverName": "Vidhide 360p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/5efv57sm0mx7",
+          "embedUrl": "https://odvidhide.com/embed/5efv57sm0mx7"
+        }
+      ]
     },
     {
       "number": 6,
       "title": "Episode 6",
-      "url": ""
+      "url": "https://mega.nz/embed/LzZRxLpJ#hHLeizKxY64rgBZ3DEVuHa3jTGRS1RBylZA8qNFP4_M",
+      "embedUrl": "https://mega.nz/embed/LzZRxLpJ#hHLeizKxY64rgBZ3DEVuHa3jTGRS1RBylZA8qNFP4_M",
+      "url720p": "https://mega.nz/embed/LzZRxLpJ#hHLeizKxY64rgBZ3DEVuHa3jTGRS1RBylZA8qNFP4_M",
+      "url480p": "https://mega.nz/embed/zvJFlC5B#0D3YcBjWp5QNCh0TGb9tGyTZqJ_FKYDRG2Ga8IY2qW0",
+      "servers": [
+        {
+          "serverName": "Mega 720p",
+          "quality": "720p HD",
+          "url": "https://mega.nz/embed/LzZRxLpJ#hHLeizKxY64rgBZ3DEVuHa3jTGRS1RBylZA8qNFP4_M",
+          "embedUrl": "https://mega.nz/embed/LzZRxLpJ#hHLeizKxY64rgBZ3DEVuHa3jTGRS1RBylZA8qNFP4_M"
+        },
+        {
+          "serverName": "Filedon 720p",
+          "quality": "720p HD",
+          "url": "https://filedon.co/embed/C6zJnllAor",
+          "embedUrl": "https://filedon.co/embed/C6zJnllAor"
+        },
+        {
+          "serverName": "Vidhide 720p",
+          "quality": "720p HD",
+          "url": "https://odvidhide.com/embed/dayrku873bzy",
+          "embedUrl": "https://odvidhide.com/embed/dayrku873bzy"
+        },
+        {
+          "serverName": "Mega 480p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/zvJFlC5B#0D3YcBjWp5QNCh0TGb9tGyTZqJ_FKYDRG2Ga8IY2qW0",
+          "embedUrl": "https://mega.nz/embed/zvJFlC5B#0D3YcBjWp5QNCh0TGb9tGyTZqJ_FKYDRG2Ga8IY2qW0"
+        },
+        {
+          "serverName": "Filedon 480p",
+          "quality": "480p SD",
+          "url": "https://filedon.co/embed/PSV4yTTO1T",
+          "embedUrl": "https://filedon.co/embed/PSV4yTTO1T"
+        },
+        {
+          "serverName": "Vidhide 480p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/15pd97l3xa1j",
+          "embedUrl": "https://odvidhide.com/embed/15pd97l3xa1j"
+        },
+        {
+          "serverName": "Mega 360p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/GvZFiZCQ#3u3pa6JGkGJ-bxphYK5c8bVPoEsKS8c7WTBLZSMD5r0",
+          "embedUrl": "https://mega.nz/embed/GvZFiZCQ#3u3pa6JGkGJ-bxphYK5c8bVPoEsKS8c7WTBLZSMD5r0"
+        },
+        {
+          "serverName": "Filedon 360p",
+          "quality": "480p SD",
+          "url": "https://filedon.co/embed/DE09EDiQ1o",
+          "embedUrl": "https://filedon.co/embed/DE09EDiQ1o"
+        },
+        {
+          "serverName": "Vidhide 360p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/uchm14vtgjak",
+          "embedUrl": "https://odvidhide.com/embed/uchm14vtgjak"
+        }
+      ]
     },
     {
       "number": 7,
       "title": "Episode 7",
-      "url": ""
+      "url": "https://mega.nz/embed/60RFADoK#z5coLS-tTBvATj_BBNcaxEkHaujvyvfy2aCg8uVEymE",
+      "embedUrl": "https://mega.nz/embed/60RFADoK#z5coLS-tTBvATj_BBNcaxEkHaujvyvfy2aCg8uVEymE",
+      "url720p": "https://mega.nz/embed/60RFADoK#z5coLS-tTBvATj_BBNcaxEkHaujvyvfy2aCg8uVEymE",
+      "url480p": "https://mega.nz/embed/HsxXBIgA#yYt-Lvb6-p3QQlw7QIKKKpiwXM_Nhaif__fnAACZYpk",
+      "servers": [
+        {
+          "serverName": "Mega 720p",
+          "quality": "720p HD",
+          "url": "https://mega.nz/embed/60RFADoK#z5coLS-tTBvATj_BBNcaxEkHaujvyvfy2aCg8uVEymE",
+          "embedUrl": "https://mega.nz/embed/60RFADoK#z5coLS-tTBvATj_BBNcaxEkHaujvyvfy2aCg8uVEymE"
+        },
+        {
+          "serverName": "Filedon 720p",
+          "quality": "720p HD",
+          "url": "https://filedon.co/embed/2HquI6y5bK",
+          "embedUrl": "https://filedon.co/embed/2HquI6y5bK"
+        },
+        {
+          "serverName": "Vidhide 720p",
+          "quality": "720p HD",
+          "url": "https://odvidhide.com/embed/7fcr9imk21mk",
+          "embedUrl": "https://odvidhide.com/embed/7fcr9imk21mk"
+        },
+        {
+          "serverName": "Mega 480p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/HsxXBIgA#yYt-Lvb6-p3QQlw7QIKKKpiwXM_Nhaif__fnAACZYpk",
+          "embedUrl": "https://mega.nz/embed/HsxXBIgA#yYt-Lvb6-p3QQlw7QIKKKpiwXM_Nhaif__fnAACZYpk"
+        },
+        {
+          "serverName": "Filedon 480p",
+          "quality": "480p SD",
+          "url": "https://filedon.co/embed/ptYYenABNo",
+          "embedUrl": "https://filedon.co/embed/ptYYenABNo"
+        },
+        {
+          "serverName": "Vidhide 480p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/6x4yxnwat0mk",
+          "embedUrl": "https://odvidhide.com/embed/6x4yxnwat0mk"
+        },
+        {
+          "serverName": "Mega 360p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/r0QFDIgC#1O8akZmQ5Yoh-Rbwj7fm51fQQtAa0kKdnCeGrG1Ksl8",
+          "embedUrl": "https://mega.nz/embed/r0QFDIgC#1O8akZmQ5Yoh-Rbwj7fm51fQQtAa0kKdnCeGrG1Ksl8"
+        },
+        {
+          "serverName": "Filedon 360p",
+          "quality": "480p SD",
+          "url": "https://filedon.co/embed/9B8vJjIBvc",
+          "embedUrl": "https://filedon.co/embed/9B8vJjIBvc"
+        },
+        {
+          "serverName": "Vidhide 360p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/zb4w7xzsvvf8",
+          "embedUrl": "https://odvidhide.com/embed/zb4w7xzsvvf8"
+        }
+      ]
     },
     {
       "number": 8,
       "title": "Episode 8",
-      "url": ""
+      "url": "https://mega.nz/embed/ThZkUCZa#d_8J55nQP-vkHa1iVueyWSC4bZZs_PmyEbYbRcElpv8",
+      "embedUrl": "https://mega.nz/embed/ThZkUCZa#d_8J55nQP-vkHa1iVueyWSC4bZZs_PmyEbYbRcElpv8",
+      "url720p": "https://mega.nz/embed/ThZkUCZa#d_8J55nQP-vkHa1iVueyWSC4bZZs_PmyEbYbRcElpv8",
+      "url480p": "https://mega.nz/embed/2xQHwabJ#cDrcVzPpMWhtAS4OG0UyvUeOjyMCgUDCCIMmbYp-KWk",
+      "servers": [
+        {
+          "serverName": "Mega 720p",
+          "quality": "720p HD",
+          "url": "https://mega.nz/embed/ThZkUCZa#d_8J55nQP-vkHa1iVueyWSC4bZZs_PmyEbYbRcElpv8",
+          "embedUrl": "https://mega.nz/embed/ThZkUCZa#d_8J55nQP-vkHa1iVueyWSC4bZZs_PmyEbYbRcElpv8"
+        },
+        {
+          "serverName": "Filedon 720p",
+          "quality": "720p HD",
+          "url": "https://filedon.co/embed/WhZj2tRpRe",
+          "embedUrl": "https://filedon.co/embed/WhZj2tRpRe"
+        },
+        {
+          "serverName": "Vidhide 720p",
+          "quality": "720p HD",
+          "url": "https://odvidhide.com/embed/ch878fb4qd27",
+          "embedUrl": "https://odvidhide.com/embed/ch878fb4qd27"
+        },
+        {
+          "serverName": "Mega 480p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/2xQHwabJ#cDrcVzPpMWhtAS4OG0UyvUeOjyMCgUDCCIMmbYp-KWk",
+          "embedUrl": "https://mega.nz/embed/2xQHwabJ#cDrcVzPpMWhtAS4OG0UyvUeOjyMCgUDCCIMmbYp-KWk"
+        },
+        {
+          "serverName": "Filedon 480p",
+          "quality": "480p SD",
+          "url": "https://filedon.co/embed/8aBlAnvSNk",
+          "embedUrl": "https://filedon.co/embed/8aBlAnvSNk"
+        },
+        {
+          "serverName": "Vidhide 480p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/wxetdqam6bip",
+          "embedUrl": "https://odvidhide.com/embed/wxetdqam6bip"
+        },
+        {
+          "serverName": "Mega 360p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/TsJX2TSa#d3PIO-sBX2tP4fcHfxku-OGRxJdvelF60olvzi1f8fE",
+          "embedUrl": "https://mega.nz/embed/TsJX2TSa#d3PIO-sBX2tP4fcHfxku-OGRxJdvelF60olvzi1f8fE"
+        },
+        {
+          "serverName": "Filedon 360p",
+          "quality": "480p SD",
+          "url": "https://filedon.co/embed/lgGkdTrc2T",
+          "embedUrl": "https://filedon.co/embed/lgGkdTrc2T"
+        },
+        {
+          "serverName": "Vidhide 360p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/9yz8zirjtin6",
+          "embedUrl": "https://odvidhide.com/embed/9yz8zirjtin6"
+        }
+      ]
     },
     {
       "number": 9,
       "title": "Episode 9",
-      "url": ""
+      "url": "https://mega.nz/embed/DtpiAZyD#cP4X5KL0Uz8GCQKUGwwN8wrKAwMAgH6vDnB6oaygwe8",
+      "embedUrl": "https://mega.nz/embed/DtpiAZyD#cP4X5KL0Uz8GCQKUGwwN8wrKAwMAgH6vDnB6oaygwe8",
+      "url720p": "https://mega.nz/embed/DtpiAZyD#cP4X5KL0Uz8GCQKUGwwN8wrKAwMAgH6vDnB6oaygwe8",
+      "url480p": "https://mega.nz/embed/6wBVhKZS#J40rNWS2QstPhFfcdHwMKbFdaKDxHYEnmIQZiS0RsxM",
+      "servers": [
+        {
+          "serverName": "Mega 720p",
+          "quality": "720p HD",
+          "url": "https://mega.nz/embed/DtpiAZyD#cP4X5KL0Uz8GCQKUGwwN8wrKAwMAgH6vDnB6oaygwe8",
+          "embedUrl": "https://mega.nz/embed/DtpiAZyD#cP4X5KL0Uz8GCQKUGwwN8wrKAwMAgH6vDnB6oaygwe8"
+        },
+        {
+          "serverName": "Filedon 720p",
+          "quality": "720p HD",
+          "url": "https://filedon.co/embed/MiiAAB9qRW",
+          "embedUrl": "https://filedon.co/embed/MiiAAB9qRW"
+        },
+        {
+          "serverName": "Vidhide 720p",
+          "quality": "720p HD",
+          "url": "https://odvidhide.com/embed/nv3ryj3xbujl",
+          "embedUrl": "https://odvidhide.com/embed/nv3ryj3xbujl"
+        },
+        {
+          "serverName": "Mega 480p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/6wBVhKZS#J40rNWS2QstPhFfcdHwMKbFdaKDxHYEnmIQZiS0RsxM",
+          "embedUrl": "https://mega.nz/embed/6wBVhKZS#J40rNWS2QstPhFfcdHwMKbFdaKDxHYEnmIQZiS0RsxM"
+        },
+        {
+          "serverName": "Filedon 480p",
+          "quality": "480p SD",
+          "url": "https://filedon.co/embed/8TjYCy2hTu",
+          "embedUrl": "https://filedon.co/embed/8TjYCy2hTu"
+        },
+        {
+          "serverName": "Vidhide 480p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/fmmfl9hkkfr0",
+          "embedUrl": "https://odvidhide.com/embed/fmmfl9hkkfr0"
+        },
+        {
+          "serverName": "Mega 360p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/GhoVAIwb#AJfi50grZgObuhAv0B4ZPN7njq1lrZqloJqlPXzrTtg",
+          "embedUrl": "https://mega.nz/embed/GhoVAIwb#AJfi50grZgObuhAv0B4ZPN7njq1lrZqloJqlPXzrTtg"
+        },
+        {
+          "serverName": "Filedon 360p",
+          "quality": "480p SD",
+          "url": "https://filedon.co/embed/qSvRQ2EZyF",
+          "embedUrl": "https://filedon.co/embed/qSvRQ2EZyF"
+        },
+        {
+          "serverName": "Vidhide 360p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/fkbp4u3xljm3",
+          "embedUrl": "https://odvidhide.com/embed/fkbp4u3xljm3"
+        }
+      ]
     },
     {
       "number": 10,
       "title": "Episode 10",
-      "url": ""
+      "url": "https://mega.nz/embed/BEog0KCJ#LpCXoaTD46ts0Qpv0tzLlIBY_WM18dMDNiChEtIJwEY",
+      "embedUrl": "https://mega.nz/embed/BEog0KCJ#LpCXoaTD46ts0Qpv0tzLlIBY_WM18dMDNiChEtIJwEY",
+      "url720p": "https://mega.nz/embed/BEog0KCJ#LpCXoaTD46ts0Qpv0tzLlIBY_WM18dMDNiChEtIJwEY",
+      "url480p": "https://mega.nz/embed/4EIE2RLB#pZOAcEVE2_Y2deGl_dG64JcWUhLFjPTXfmCEDI3gAug",
+      "servers": [
+        {
+          "serverName": "Mega 720p",
+          "quality": "720p HD",
+          "url": "https://mega.nz/embed/BEog0KCJ#LpCXoaTD46ts0Qpv0tzLlIBY_WM18dMDNiChEtIJwEY",
+          "embedUrl": "https://mega.nz/embed/BEog0KCJ#LpCXoaTD46ts0Qpv0tzLlIBY_WM18dMDNiChEtIJwEY"
+        },
+        {
+          "serverName": "Filedon 720p",
+          "quality": "720p HD",
+          "url": "https://filedon.co/embed/bLhv2QB7Na",
+          "embedUrl": "https://filedon.co/embed/bLhv2QB7Na"
+        },
+        {
+          "serverName": "Vidhide 720p",
+          "quality": "720p HD",
+          "url": "https://odvidhide.com/embed/s2s3ctzhijz3",
+          "embedUrl": "https://odvidhide.com/embed/s2s3ctzhijz3"
+        },
+        {
+          "serverName": "Mega 480p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/4EIE2RLB#pZOAcEVE2_Y2deGl_dG64JcWUhLFjPTXfmCEDI3gAug",
+          "embedUrl": "https://mega.nz/embed/4EIE2RLB#pZOAcEVE2_Y2deGl_dG64JcWUhLFjPTXfmCEDI3gAug"
+        },
+        {
+          "serverName": "Filedon 480p",
+          "quality": "480p SD",
+          "url": "https://filedon.co/embed/YjNEKUdh9U",
+          "embedUrl": "https://filedon.co/embed/YjNEKUdh9U"
+        },
+        {
+          "serverName": "Vidhide 480p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/0ito1r5et9me",
+          "embedUrl": "https://odvidhide.com/embed/0ito1r5et9me"
+        },
+        {
+          "serverName": "Mega 360p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/BQgRTBJA#TSZibK5Czg59BiVbvJ7sLOrvlRujTnDFceOJ-CVMUoY",
+          "embedUrl": "https://mega.nz/embed/BQgRTBJA#TSZibK5Czg59BiVbvJ7sLOrvlRujTnDFceOJ-CVMUoY"
+        },
+        {
+          "serverName": "Filedon 360p",
+          "quality": "480p SD",
+          "url": "https://filedon.co/embed/5i60E4S4ip",
+          "embedUrl": "https://filedon.co/embed/5i60E4S4ip"
+        },
+        {
+          "serverName": "Vidhide 360p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/zms8hkhatinc",
+          "embedUrl": "https://odvidhide.com/embed/zms8hkhatinc"
+        }
+      ]
     },
     {
       "number": 11,
       "title": "Episode 11",
-      "url": ""
-    },
-    {
-      "number": 12,
-      "title": "Episode 12",
-      "url": ""
-    },
-    {
-      "number": 13,
-      "title": "Episode 13",
-      "url": ""
-    },
-    {
-      "number": 14,
-      "title": "Episode 14",
-      "url": ""
-    },
-    {
-      "number": 15,
-      "title": "Episode 15",
-      "url": ""
-    },
-    {
-      "number": 16,
-      "title": "Episode 16",
-      "url": ""
-    },
-    {
-      "number": 17,
-      "title": "Episode 17",
-      "url": ""
-    },
-    {
-      "number": 18,
-      "title": "Episode 18",
-      "url": ""
-    },
-    {
-      "number": 19,
-      "title": "Episode 19",
-      "url": ""
-    },
-    {
-      "number": 20,
-      "title": "Episode 20",
-      "url": ""
-    },
-    {
-      "number": 21,
-      "title": "Episode 21",
-      "url": ""
-    },
-    {
-      "number": 22,
-      "title": "Episode 22",
-      "url": ""
-    },
-    {
-      "number": 23,
-      "title": "Episode 23",
-      "url": ""
-    },
-    {
-      "number": 24,
-      "title": "Episode 24",
-      "url": ""
-    },
-    {
-      "number": 25,
-      "title": "Episode 25",
-      "url": ""
-    },
-    {
-      "number": 26,
-      "title": "Episode 26",
-      "url": ""
-    },
-    {
-      "number": 27,
-      "title": "Episode 27",
-      "url": ""
-    },
-    {
-      "number": 28,
-      "title": "Episode 28",
-      "url": ""
-    },
-    {
-      "number": 29,
-      "title": "Episode 29",
-      "url": ""
-    },
-    {
-      "number": 30,
-      "title": "Episode 30",
-      "url": ""
-    },
-    {
-      "number": 31,
-      "title": "Episode 31",
-      "url": ""
-    },
-    {
-      "number": 32,
-      "title": "Episode 32",
-      "url": ""
-    },
-    {
-      "number": 33,
-      "title": "Episode 33",
-      "url": ""
-    },
-    {
-      "number": 34,
-      "title": "Episode 34",
-      "url": ""
-    },
-    {
-      "number": 35,
-      "title": "Episode 35",
-      "url": ""
-    },
-    {
-      "number": 36,
-      "title": "Episode 36",
-      "url": ""
-    },
-    {
-      "number": 37,
-      "title": "Episode 37",
-      "url": ""
-    },
-    {
-      "number": 38,
-      "title": "Episode 38",
-      "url": ""
-    },
-    {
-      "number": 39,
-      "title": "Episode 39",
-      "url": ""
-    },
-    {
-      "number": 40,
-      "title": "Episode 40",
-      "url": ""
-    },
-    {
-      "number": 41,
-      "title": "Episode 41",
-      "url": ""
-    },
-    {
-      "number": 42,
-      "title": "Episode 42",
-      "url": ""
-    },
-    {
-      "number": 43,
-      "title": "Episode 43",
-      "url": ""
-    },
-    {
-      "number": 44,
-      "title": "Episode 44",
-      "url": ""
-    },
-    {
-      "number": 45,
-      "title": "Episode 45",
-      "url": ""
-    },
-    {
-      "number": 46,
-      "title": "Episode 46",
-      "url": ""
-    },
-    {
-      "number": 47,
-      "title": "Episode 47",
-      "url": ""
-    },
-    {
-      "number": 48,
-      "title": "Episode 48",
-      "url": ""
-    },
-    {
-      "number": 49,
-      "title": "Episode 49",
-      "url": ""
-    },
-    {
-      "number": 50,
-      "title": "Episode 50",
-      "url": ""
-    },
-    {
-      "number": 51,
-      "title": "Episode 51",
-      "url": ""
-    },
-    {
-      "number": 52,
-      "title": "Episode 52",
-      "url": ""
-    },
-    {
-      "number": 53,
-      "title": "Episode 53",
-      "url": ""
-    },
-    {
-      "number": 54,
-      "title": "Episode 54",
-      "url": ""
-    },
-    {
-      "number": 55,
-      "title": "Episode 55",
-      "url": ""
-    },
-    {
-      "number": 56,
-      "title": "Episode 56",
-      "url": ""
-    },
-    {
-      "number": 57,
-      "title": "Episode 57",
-      "url": ""
-    },
-    {
-      "number": 58,
-      "title": "Episode 58",
-      "url": ""
-    },
-    {
-      "number": 59,
-      "title": "Episode 59",
-      "url": ""
-    },
-    {
-      "number": 60,
-      "title": "Episode 60",
-      "url": ""
-    },
-    {
-      "number": 61,
-      "title": "Episode 61",
-      "url": ""
-    },
-    {
-      "number": 62,
-      "title": "Episode 62",
-      "url": ""
-    },
-    {
-      "number": 63,
-      "title": "Episode 63",
-      "url": ""
-    },
-    {
-      "number": 64,
-      "title": "Episode 64",
-      "url": ""
-    },
-    {
-      "number": 65,
-      "title": "Episode 65",
-      "url": ""
-    },
-    {
-      "number": 66,
-      "title": "Episode 66",
-      "url": ""
-    },
-    {
-      "number": 67,
-      "title": "Episode 67",
-      "url": ""
-    },
-    {
-      "number": 68,
-      "title": "Episode 68",
-      "url": ""
-    },
-    {
-      "number": 69,
-      "title": "Episode 69",
-      "url": ""
-    },
-    {
-      "number": 70,
-      "title": "Episode 70",
-      "url": ""
-    },
-    {
-      "number": 71,
-      "title": "Episode 71",
-      "url": ""
-    },
-    {
-      "number": 72,
-      "title": "Episode 72",
-      "url": ""
-    },
-    {
-      "number": 73,
-      "title": "Episode 73",
-      "url": ""
-    },
-    {
-      "number": 74,
-      "title": "Episode 74",
-      "url": ""
-    },
-    {
-      "number": 75,
-      "title": "Episode 75",
-      "url": ""
-    },
-    {
-      "number": 76,
-      "title": "Episode 76",
-      "url": ""
-    },
-    {
-      "number": 77,
-      "title": "Episode 77",
-      "url": ""
-    },
-    {
-      "number": 78,
-      "title": "Episode 78",
-      "url": ""
-    },
-    {
-      "number": 79,
-      "title": "Episode 79",
-      "url": ""
-    },
-    {
-      "number": 80,
-      "title": "Episode 80",
-      "url": ""
-    },
-    {
-      "number": 81,
-      "title": "Episode 81",
-      "url": ""
-    },
-    {
-      "number": 82,
-      "title": "Episode 82",
-      "url": ""
-    },
-    {
-      "number": 83,
-      "title": "Episode 83",
-      "url": ""
-    },
-    {
-      "number": 84,
-      "title": "Episode 84",
-      "url": ""
-    },
-    {
-      "number": 85,
-      "title": "Episode 85",
-      "url": ""
-    },
-    {
-      "number": 86,
-      "title": "Episode 86",
-      "url": ""
-    },
-    {
-      "number": 87,
-      "title": "Episode 87",
-      "url": ""
-    },
-    {
-      "number": 88,
-      "title": "Episode 88",
-      "url": ""
-    },
-    {
-      "number": 89,
-      "title": "Episode 89",
-      "url": ""
-    },
-    {
-      "number": 90,
-      "title": "Episode 90",
-      "url": ""
-    },
-    {
-      "number": 91,
-      "title": "Episode 91",
-      "url": ""
-    },
-    {
-      "number": 92,
-      "title": "Episode 92",
-      "url": ""
-    },
-    {
-      "number": 93,
-      "title": "Episode 93",
-      "url": ""
-    },
-    {
-      "number": 94,
-      "title": "Episode 94",
-      "url": ""
-    },
-    {
-      "number": 95,
-      "title": "Episode 95",
-      "url": ""
-    },
-    {
-      "number": 96,
-      "title": "Episode 96",
-      "url": ""
-    },
-    {
-      "number": 97,
-      "title": "Episode 97",
-      "url": ""
-    },
-    {
-      "number": 98,
-      "title": "Episode 98",
-      "url": ""
-    },
-    {
-      "number": 99,
-      "title": "Episode 99",
-      "url": ""
-    },
-    {
-      "number": 100,
-      "title": "Episode 100",
-      "url": ""
-    },
-    {
-      "number": 101,
-      "title": "Episode 101",
-      "url": ""
-    },
-    {
-      "number": 102,
-      "title": "Episode 102",
-      "url": ""
-    },
-    {
-      "number": 103,
-      "title": "Episode 103",
-      "url": ""
-    },
-    {
-      "number": 104,
-      "title": "Episode 104",
-      "url": ""
-    },
-    {
-      "number": 105,
-      "title": "Episode 105",
-      "url": ""
-    },
-    {
-      "number": 106,
-      "title": "Episode 106",
-      "url": ""
-    },
-    {
-      "number": 107,
-      "title": "Episode 107",
-      "url": ""
-    },
-    {
-      "number": 108,
-      "title": "Episode 108",
-      "url": ""
-    },
-    {
-      "number": 109,
-      "title": "Episode 109",
-      "url": ""
-    },
-    {
-      "number": 110,
-      "title": "Episode 110",
-      "url": ""
-    },
-    {
-      "number": 111,
-      "title": "Episode 111",
-      "url": ""
-    },
-    {
-      "number": 112,
-      "title": "Episode 112",
-      "url": ""
-    },
-    {
-      "number": 113,
-      "title": "Episode 113",
-      "url": ""
-    },
-    {
-      "number": 114,
-      "title": "Episode 114",
-      "url": ""
-    },
-    {
-      "number": 115,
-      "title": "Episode 115",
-      "url": ""
-    },
-    {
-      "number": 116,
-      "title": "Episode 116",
-      "url": ""
-    },
-    {
-      "number": 117,
-      "title": "Episode 117",
-      "url": ""
-    },
-    {
-      "number": 118,
-      "title": "Episode 118",
-      "url": ""
-    },
-    {
-      "number": 119,
-      "title": "Episode 119",
-      "url": ""
-    },
-    {
-      "number": 120,
-      "title": "Episode 120",
-      "url": ""
-    },
-    {
-      "number": 121,
-      "title": "Episode 121",
-      "url": ""
-    },
-    {
-      "number": 122,
-      "title": "Episode 122",
-      "url": ""
-    },
-    {
-      "number": 123,
-      "title": "Episode 123",
-      "url": ""
-    },
-    {
-      "number": 124,
-      "title": "Episode 124",
-      "url": ""
-    },
-    {
-      "number": 125,
-      "title": "Episode 125",
-      "url": ""
-    },
-    {
-      "number": 126,
-      "title": "Episode 126",
-      "url": ""
-    },
-    {
-      "number": 127,
-      "title": "Episode 127",
-      "url": ""
-    },
-    {
-      "number": 128,
-      "title": "Episode 128",
-      "url": ""
-    },
-    {
-      "number": 129,
-      "title": "Episode 129",
-      "url": ""
-    },
-    {
-      "number": 130,
-      "title": "Episode 130",
-      "url": ""
-    },
-    {
-      "number": 131,
-      "title": "Episode 131",
-      "url": ""
-    },
-    {
-      "number": 132,
-      "title": "Episode 132",
-      "url": ""
-    },
-    {
-      "number": 133,
-      "title": "Episode 133",
-      "url": ""
-    },
-    {
-      "number": 134,
-      "title": "Episode 134",
-      "url": ""
-    },
-    {
-      "number": 135,
-      "title": "Episode 135",
-      "url": ""
-    },
-    {
-      "number": 136,
-      "title": "Episode 136",
-      "url": ""
-    },
-    {
-      "number": 137,
-      "title": "Episode 137",
-      "url": ""
-    },
-    {
-      "number": 138,
-      "title": "Episode 138",
-      "url": ""
-    },
-    {
-      "number": 139,
-      "title": "Episode 139",
-      "url": ""
-    },
-    {
-      "number": 140,
-      "title": "Episode 140",
-      "url": ""
-    },
-    {
-      "number": 141,
-      "title": "Episode 141",
-      "url": ""
-    },
-    {
-      "number": 142,
-      "title": "Episode 142",
-      "url": ""
-    },
-    {
-      "number": 143,
-      "title": "Episode 143",
-      "url": ""
-    },
-    {
-      "number": 144,
-      "title": "Episode 144",
-      "url": ""
-    },
-    {
-      "number": 145,
-      "title": "Episode 145",
-      "url": ""
-    },
-    {
-      "number": 146,
-      "title": "Episode 146",
-      "url": ""
-    },
-    {
-      "number": 147,
-      "title": "Episode 147",
-      "url": ""
-    },
-    {
-      "number": 148,
-      "title": "Episode 148",
-      "url": ""
-    },
-    {
-      "number": 149,
-      "title": "Episode 149",
-      "url": ""
-    },
-    {
-      "number": 150,
-      "title": "Episode 150",
-      "url": ""
-    },
-    {
-      "number": 151,
-      "title": "Episode 151",
-      "url": ""
-    },
-    {
-      "number": 152,
-      "title": "Episode 152",
-      "url": ""
-    },
-    {
-      "number": 153,
-      "title": "Episode 153",
-      "url": ""
-    },
-    {
-      "number": 154,
-      "title": "Episode 154",
-      "url": ""
-    },
-    {
-      "number": 155,
-      "title": "Episode 155",
-      "url": ""
-    },
-    {
-      "number": 156,
-      "title": "Episode 156",
-      "url": ""
-    },
-    {
-      "number": 157,
-      "title": "Episode 157",
-      "url": ""
-    },
-    {
-      "number": 158,
-      "title": "Episode 158",
-      "url": ""
-    },
-    {
-      "number": 159,
-      "title": "Episode 159",
-      "url": ""
-    },
-    {
-      "number": 160,
-      "title": "Episode 160",
-      "url": ""
-    },
-    {
-      "number": 161,
-      "title": "Episode 161",
-      "url": ""
-    },
-    {
-      "number": 162,
-      "title": "Episode 162",
-      "url": ""
-    },
-    {
-      "number": 163,
-      "title": "Episode 163",
-      "url": ""
-    },
-    {
-      "number": 164,
-      "title": "Episode 164",
-      "url": ""
-    },
-    {
-      "number": 165,
-      "title": "Episode 165",
-      "url": ""
-    },
-    {
-      "number": 166,
-      "title": "Episode 166",
-      "url": ""
-    },
-    {
-      "number": 167,
-      "title": "Episode 167",
-      "url": ""
-    },
-    {
-      "number": 168,
-      "title": "Episode 168",
-      "url": ""
-    },
-    {
-      "number": 169,
-      "title": "Episode 169",
-      "url": ""
-    },
-    {
-      "number": 170,
-      "title": "Episode 170",
-      "url": ""
+      "url": "https://mega.nz/embed/YipTUCbS#W-3hiTLMxFWfN1lGeZr7wVx0ptdd1qWrjfLLY5Q8NIU",
+      "embedUrl": "https://mega.nz/embed/YipTUCbS#W-3hiTLMxFWfN1lGeZr7wVx0ptdd1qWrjfLLY5Q8NIU",
+      "url720p": "https://mega.nz/embed/YipTUCbS#W-3hiTLMxFWfN1lGeZr7wVx0ptdd1qWrjfLLY5Q8NIU",
+      "url480p": "https://mega.nz/embed/JqpH2LID#7vJVZye5alLgTwmDsM6d_5VZ6cLh9SMeXX-tQA60dDs",
+      "servers": [
+        {
+          "serverName": "Mega 720p",
+          "quality": "720p HD",
+          "url": "https://mega.nz/embed/YipTUCbS#W-3hiTLMxFWfN1lGeZr7wVx0ptdd1qWrjfLLY5Q8NIU",
+          "embedUrl": "https://mega.nz/embed/YipTUCbS#W-3hiTLMxFWfN1lGeZr7wVx0ptdd1qWrjfLLY5Q8NIU"
+        },
+        {
+          "serverName": "Filedon 720p",
+          "quality": "720p HD",
+          "url": "https://filedon.co/embed/ySoLjrrB68",
+          "embedUrl": "https://filedon.co/embed/ySoLjrrB68"
+        },
+        {
+          "serverName": "Vidhide 720p",
+          "quality": "720p HD",
+          "url": "https://odvidhide.com/embed/l8v6ld21v325",
+          "embedUrl": "https://odvidhide.com/embed/l8v6ld21v325"
+        },
+        {
+          "serverName": "Mega 480p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/JqpH2LID#7vJVZye5alLgTwmDsM6d_5VZ6cLh9SMeXX-tQA60dDs",
+          "embedUrl": "https://mega.nz/embed/JqpH2LID#7vJVZye5alLgTwmDsM6d_5VZ6cLh9SMeXX-tQA60dDs"
+        },
+        {
+          "serverName": "Filedon 480p",
+          "quality": "480p SD",
+          "url": "https://filedon.co/embed/1iozua9rwi",
+          "embedUrl": "https://filedon.co/embed/1iozua9rwi"
+        },
+        {
+          "serverName": "Vidhide 480p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/8xvj6ynb1sbv",
+          "embedUrl": "https://odvidhide.com/embed/8xvj6ynb1sbv"
+        },
+        {
+          "serverName": "Mega 360p",
+          "quality": "480p SD",
+          "url": "https://mega.nz/embed/wmZWBB5b#QzRMFJsImyLOhQkeXQESR4xt4VkLjVNGGgmM6WLrXsk",
+          "embedUrl": "https://mega.nz/embed/wmZWBB5b#QzRMFJsImyLOhQkeXQESR4xt4VkLjVNGGgmM6WLrXsk"
+        },
+        {
+          "serverName": "Filedon 360p",
+          "quality": "480p SD",
+          "url": "https://filedon.co/embed/UYtOYM852J",
+          "embedUrl": "https://filedon.co/embed/UYtOYM852J"
+        },
+        {
+          "serverName": "Vidhide 360p",
+          "quality": "480p SD",
+          "url": "https://odvidhide.com/embed/ti3ll97iv9r2",
+          "embedUrl": "https://odvidhide.com/embed/ti3ll97iv9r2"
+        }
+      ]
     }
   ]
 }

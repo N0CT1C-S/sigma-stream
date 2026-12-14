@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo, useRef } from 'react';
+import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import {
   Play,
   Info,
@@ -24,7 +24,39 @@ import {
   Maximize2,
   Minimize2,
   PictureInPicture2,
+  AlertTriangle,
+  Server,
+  ExternalLink,
+  ShieldCheck,
 } from 'lucide-react';
+
+export interface OfficialLink {
+  name: string;
+  url: string;
+}
+
+const officialLinksCache = new Map<number, OfficialLink[]>();
+
+export async function fetchOfficialStreamingLinks(malId: number): Promise<OfficialLink[]> {
+  if (!malId || malId <= 0) return [];
+  const cached = officialLinksCache.get(malId);
+  if (cached) return cached;
+
+  try {
+    const res = await fetch(`https://api.jikan.moe/v4/anime/${malId}/external`);
+    if (!res.ok) return [];
+    const json = await res.json();
+    const allowed = /youtube|muse|ani-one|crunchyroll|bilibili|netflix/i;
+    const filtered: OfficialLink[] = (json.data || []).filter((item: OfficialLink) =>
+      allowed.test(item.name)
+    );
+    officialLinksCache.set(malId, filtered);
+    return filtered;
+  } catch {
+    return [];
+  }
+}
+
 export type StreamQuality = '1080p FHD' | '720p HD' | '480p SD';
 export type NavCategory =
   | 'Beranda'
@@ -33,6 +65,7 @@ export type NavCategory =
   | 'Σ SERIES'
   | 'Elitis'
   | 'Daftar Saya';
+
 export interface StreamSource {
   id?: string;
   serverName?: string;
@@ -41,8 +74,10 @@ export interface StreamSource {
   bitrate: string;
   url: string;
   embedUrl?: string;
+  isOfficial?: boolean;
   disabled?: boolean;
 }
+
 export interface Episode {
   id: string;
   number: number;
@@ -52,6 +87,7 @@ export interface Episode {
   thumbnail: string;
   sources: StreamSource[];
 }
+
 export interface Season {
   id: string;
   seasonNumber: number;
@@ -59,9 +95,11 @@ export interface Season {
   year: number;
   episodes: Episode[];
 }
+
 export interface MediaItem {
   id: string;
   malId: number;
+  anilistId?: number;
   title: string;
   japaneseTitle: string;
   type: 'Series' | 'Movie';
@@ -77,8 +115,10 @@ export interface MediaItem {
   banner: string;
   poster: string;
   trailerUrl?: string;
+  totalEpisodes?: number;
   seasons: Season[];
 }
+
 export interface WatchHistoryItem {
   mediaId: string;
   title: string;
@@ -92,6 +132,38 @@ export interface WatchHistoryItem {
   currentTimeSec: number;
   updatedAt: number;
 }
+
+interface ExternalCatalogEntry {
+  id: string;
+  malId?: number;
+  anilistId?: number;
+  title: string;
+  japaneseTitle?: string;
+  type?: 'Series' | 'Movie' | string;
+  rating?: string | number;
+  maturity?: '13+' | '16+' | '18+';
+  year?: number;
+  studio?: string;
+  status?: 'Ongoing' | 'Completed' | string;
+  rank?: number;
+  isSigmaOriginal?: boolean;
+  genres?: string[];
+  synopsis?: string;
+  banner?: string;
+  poster?: string;
+  trailerUrl?: string;
+  totalEpisodes?: number;
+  seasons?: Season[];
+}
+
+interface ExternalEpisodeServerEntry {
+  serverName?: string;
+  quality?: StreamQuality | string;
+  url: string;
+  embedUrl?: string;
+  isOfficial?: boolean;
+}
+
 interface ExternalEpisodeJsonEntry {
   number?: number;
   episode?: number;
@@ -102,26 +174,138 @@ interface ExternalEpisodeJsonEntry {
   url?: string;
   embedUrl?: string;
   url720p?: string;
-  servers?: Array<{
-    serverName?: string;
-    url: string;
-    embedUrl?: string;
-  }>;
+  url480p?: string;
+  servers?: ExternalEpisodeServerEntry[];
 }
+
 interface ExternalEpisodeJsonFile {
+  id?: string;
   title?: string;
   total?: number;
   episodes?: ExternalEpisodeJsonEntry[];
 }
+
 const VIDEO_POOL = {
   v1: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4',
   v2: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4',
   v3: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4',
   v4: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4',
 };
-function toGoogleDrivePreviewUrl(rawUrl?: string): string | null {
+
+const JJK_S1_EPISODE_TITLES: Record<number, string> = {
+  1: 'Ryomen Sukuna',
+  2: 'Untuk Diriku Sendiri',
+  3: 'Gadis Baja',
+  4: 'Rahim Terkutuk Harus Mati',
+  5: 'Rahim Terkutuk Harus Mati -II-',
+  6: 'Setelah Hujan',
+  7: 'Serangan Mendadak',
+  8: 'Kebosanan',
+  9: 'Ikan Kecil dan Pembalasan Denda',
+  10: 'Transfigurasi Tanpa Bentuk',
+  11: 'Pikiran Sempit',
+  12: 'Untukmu Suatu Hari Nanti',
+  13: 'Sampai Jumpa Besok',
+  14: 'Pertukaran Sekolah Saudara Kyoto -Pertarungan Tim 0-',
+  15: 'Pertukaran Sekolah Saudara Kyoto -Pertarungan Tim 1-',
+  16: 'Pertukaran Sekolah Saudara Kyoto -Pertarungan Tim 2-',
+  17: 'Pertukaran Sekolah Saudara Kyoto -Pertarungan Tim 3-',
+  18: 'Orang Bijak',
+  19: 'Kilatan Hitam (Black Flash)',
+  20: 'Di Luar Standar',
+  21: 'Jujutsu Koshien',
+  22: 'Asal-Usul Kepatuhan Buta',
+  23: 'Asal-Usul Kepatuhan Buta -2-',
+  24: 'Kaki Tangan',
+};
+
+function isBlackCloverS2(id?: string, title?: string): boolean {
+  const combined = `${id || ''} ${title || ''}`.toLowerCase();
+  return (
+    combined.includes('black-clover') ||
+    combined.includes('black clover s2') ||
+    combined.includes('black clover season 2') ||
+    combined.includes('black clover 2nd season')
+  );
+}
+
+function normalizeQualityLabel(raw?: string): StreamQuality | null {
+  if (!raw) return null;
+  const lower = raw.toLowerCase();
+  if (lower.includes('1080') || lower.includes('4k') || lower.includes('fhd')) {
+    return '1080p FHD';
+  }
+  if (lower.includes('720') || lower.includes('hd')) {
+    return '720p HD';
+  }
+  if (lower.includes('480') || lower.includes('360') || lower.includes('sd')) {
+    return '480p SD';
+  }
+  return null;
+}
+
+function detectServerBrand(url?: string, explicitName?: string): string {
+  const lowerCombined = `${explicitName || ''} ${url || ''}`.toLowerCase();
+  if (
+    lowerCombined.includes('muse indonesia') ||
+    lowerCombined.includes('youtube.com') ||
+    lowerCombined.includes('youtube-nocookie.com') ||
+    lowerCombined.includes('youtu.be')
+  ) {
+    return 'Muse Indonesia';
+  }
+  if (explicitName && explicitName.trim()) {
+    return (
+      explicitName
+        .replace(/\s*(1080p|720p|480p|360p|4k).*$/i, '')
+        .trim() || explicitName.trim()
+    );
+  }
+  const lower = (url || '').toLowerCase();
+  if (lower.includes('yourupload')) return 'Yourupload';
+  if (lower.includes('vidhide')) return 'Vidhide';
+  if (lower.includes('filedon')) return 'Filedon';
+  if (lower.includes('pixeldrain') || lower.includes('pdrain')) return 'Pixeldrain';
+  if (lower.includes('krakenfiles.com')) return 'Krakenfiles';
+  if (lower.includes('mega.nz')) return 'Mega';
+  if (lower.includes('blogger.com') || lower.includes('blogspot.com')) return 'Blogspot';
+  if (lower.includes('drive.google.com')) return 'Google Drive';
+  return 'Sub Indo';
+}
+
+function getBitrateByQuality(q: StreamQuality): string {
+  if (q === '1080p FHD') return '8.4 Mbps';
+  if (q === '720p HD') return '4.2 Mbps';
+  return '1.8 Mbps';
+}
+
+function resolveEmbedUrl(rawUrl?: string): string | null {
   const url = rawUrl?.trim();
   if (!url) return null;
+
+  const ytMatch = url.match(
+    /(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtube-nocookie\.com\/embed\/|youtu\.be\/)([a-zA-Z0-9_-]{11})/
+  );
+  if (ytMatch?.[1]) {
+    return `https://www.youtube-nocookie.com/embed/${ytMatch[1]}?rel=0`;
+  }
+
+  const krakenViewMatch = url.match(/krakenfiles\.com\/view\/([a-zA-Z0-9_-]+)/i);
+  if (krakenViewMatch?.[1]) {
+    return `https://krakenfiles.com/embed-video/${krakenViewMatch[1]}`;
+  }
+  if (/krakenfiles\.com\/embed-video\//i.test(url)) {
+    return url;
+  }
+
+  const megaFileMatch = url.match(/mega\.nz\/file\/([^/?#]+#[^/?#]+)/i);
+  if (megaFileMatch?.[1]) {
+    return `https://mega.nz/embed/${megaFileMatch[1]}`;
+  }
+  if (/mega\.nz\/embed\//i.test(url)) {
+    return url;
+  }
+
   const fileIdMatch = url.match(/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/);
   if (fileIdMatch?.[1]) {
     return `https://drive.google.com/file/d/${fileIdMatch[1]}/preview`;
@@ -130,32 +314,37 @@ function toGoogleDrivePreviewUrl(rawUrl?: string): string | null {
   if (openIdMatch?.[1] && url.includes('drive.google.com')) {
     return `https://drive.google.com/file/d/${openIdMatch[1]}/preview`;
   }
+
   if (
     url.includes('blogger.com/video.g') ||
     url.includes('/preview') ||
-    url.includes('/embed')
+    url.includes('/embed') ||
+    !/\.(mp4|webm|ogg|m3u8)(\?|#|$)/i.test(url)
   ) {
-    return url;
+    if (/^https?:\/\//i.test(url)) {
+      return url;
+    }
   }
   return null;
 }
-async function fetchExternalEpisodeJson(
-  jsonPath: string
-): Promise<ExternalEpisodeJsonFile | null> {
+
+async function fetchExternalJson<T>(jsonPath: string): Promise<T | null> {
   try {
     const resp = await fetch(`${jsonPath}?t=${Date.now()}`, {
       cache: 'no-store',
     });
     if (!resp.ok) return null;
-    return (await resp.json()) as ExternalEpisodeJsonFile;
+    return (await resp.json()) as T;
   } catch {
     return null;
   }
 }
+
 const buildSources = (
   primary: string,
   alt: string,
-  embedUrl?: string
+  embedUrl?: string,
+  lowRes?: string
 ): StreamSource[] => [
   {
     quality: '1080p FHD',
@@ -175,10 +364,154 @@ const buildSources = (
     quality: '480p SD',
     label: 'Hemat Data • 480p',
     bitrate: '1.8 Mbps',
-    url: primary,
+    url: lowRes || alt || primary,
     embedUrl,
   },
 ];
+
+function cleanEpisodeTitle(
+  rawTitle: string | undefined,
+  mediaId: string,
+  epNum: number,
+  fallbackTitle?: string
+): string {
+  const cleaned = (rawTitle || '')
+    .replace(/\s+/g, ' ')
+    .replace(/^\d+\s+/, '')
+    .replace(/^(Jujutsu Kaisen|Black Clover(\s*2nd\s*Season|\s*Season\s*\d+)?|Solo Leveling)\s*/i, '')
+    .replace(/\s*Subtitle Indonesia.*$/i, '')
+    .trim();
+
+  const isGenericEpTitle = !cleaned || /^episode\s*\d+(\.\d+)?$/i.test(cleaned);
+
+  if (mediaId === 'jujutsu-kaisen' && isGenericEpTitle && JJK_S1_EPISODE_TITLES[epNum]) {
+    return JJK_S1_EPISODE_TITLES[epNum];
+  }
+  if (!isGenericEpTitle) {
+    return cleaned;
+  }
+  return fallbackTitle || `Episode ${epNum}`;
+}
+
+function normalizeExternalCatalogEntry(entry: ExternalCatalogEntry): MediaItem {
+  const safeType: 'Series' | 'Movie' = entry.type === 'Movie' ? 'Movie' : 'Series';
+  const safeStatus: 'Ongoing' | 'Completed' =
+    entry.status === 'Completed' ? 'Completed' : 'Ongoing';
+  const totalEpCount = Math.max(1, Number(entry.totalEpisodes) || 1);
+  const year = Number(entry.year) || new Date().getFullYear();
+  const isBcS2 = isBlackCloverS2(entry.id, entry.title);
+
+  const defaultSeasons: Season[] =
+    Array.isArray(entry.seasons) && entry.seasons.length > 0
+      ? entry.seasons
+      : [
+          {
+            id: `${entry.id}-s1`,
+            seasonNumber: 1,
+            name:
+              safeType === 'Movie'
+                ? 'Full Movie'
+                : `All Episodes (1 - ${totalEpCount})`,
+            year,
+            episodes: Array.from({ length: totalEpCount }, (_, idx) => {
+              const epNum = idx + 1;
+              return {
+                id: `${entry.id}-e${epNum}`,
+                number: epNum,
+                title: `Episode ${epNum}`,
+                duration: safeType === 'Movie' ? '1j 45m' : '24m',
+                synopsis: `${entry.title} — Episode ${epNum}.`,
+                thumbnail: entry.banner || entry.poster || '',
+                sources: buildSources(VIDEO_POOL.v1, VIDEO_POOL.v2),
+              };
+            }),
+          },
+        ];
+
+  return {
+    id: entry.id,
+    malId: isBcS2 ? 0 : Number(entry.malId) || 0,
+    anilistId: isBcS2 ? 195604 : Number(entry.anilistId) || undefined,
+    title: entry.title,
+    japaneseTitle: entry.japaneseTitle || entry.title,
+    type: safeType,
+    rating: String(entry.rating || '8.5'),
+    maturity: entry.maturity || '13+',
+    year,
+    studio: entry.studio || 'Unknown Studio',
+    status: safeStatus,
+    rank: entry.rank,
+    isSigmaOriginal: entry.isSigmaOriginal ?? true,
+    genres:
+      Array.isArray(entry.genres) && entry.genres.length > 0
+        ? entry.genres
+        : ['Action'],
+    synopsis: entry.synopsis || `Nonton ${entry.title} Subtitle Indonesia.`,
+    banner: isBcS2 ? '' : entry.banner || entry.poster || '',
+    poster: isBcS2 ? '' : entry.poster || entry.banner || '',
+    trailerUrl: entry.trailerUrl,
+    totalEpisodes: totalEpCount,
+    seasons: defaultSeasons,
+  };
+}
+
+function mergeCatalogEntries(
+  scrapedList: ExternalCatalogEntry[],
+  fallbackCatalog: MediaItem[]
+): MediaItem[] {
+  const normalizedScraped = scrapedList
+    .filter((item) => Boolean(item?.id && item?.title))
+    .map(normalizeExternalCatalogEntry);
+
+  if (normalizedScraped.length === 0) {
+    return fallbackCatalog;
+  }
+
+  const normalizeKey = (title: string) =>
+    title
+      .toLowerCase()
+      .replace(/\b(subtitle indonesia|sub indo|2nd season|season 2|s2)\b/g, '')
+      .replace(/[^a-z0-9]/g, '');
+
+  const mergedMap = new Map<string, MediaItem>();
+  const seenMalIds = new Set<number>();
+  const seenTitleKeys = new Set<string>();
+
+  for (const item of normalizedScraped) {
+    mergedMap.set(item.id, item);
+    if (item.malId > 0) seenMalIds.add(item.malId);
+    seenTitleKeys.add(normalizeKey(item.title));
+  }
+
+  for (const baseItem of fallbackCatalog) {
+    const existing = mergedMap.get(baseItem.id);
+    if (existing) {
+      const isBcS2 = isBlackCloverS2(existing.id, existing.title);
+      mergedMap.set(baseItem.id, {
+        ...baseItem,
+        ...existing,
+        malId: isBcS2 ? 0 : existing.malId || baseItem.malId,
+        anilistId: isBcS2 ? 195604 : existing.anilistId || baseItem.anilistId,
+        banner: isBcS2 ? '' : existing.banner || baseItem.banner,
+        poster: isBcS2 ? '' : existing.poster || baseItem.poster,
+        trailerUrl: existing.trailerUrl || baseItem.trailerUrl,
+        seasons: existing.seasons.length > 0 ? existing.seasons : baseItem.seasons,
+      });
+    } else {
+      const isSameMal = baseItem.malId > 0 && seenMalIds.has(baseItem.malId);
+      const isSameTitle = seenTitleKeys.has(normalizeKey(baseItem.title));
+      if (!isSameMal && !isSameTitle) {
+        mergedMap.set(baseItem.id, baseItem);
+      }
+    }
+  }
+
+  return Array.from(mergedMap.values()).map((item, idx) => ({
+    ...item,
+    rank: idx + 1,
+  }));
+}
+
 function mergeExternalEpisodesIntoMedia(
   items: MediaItem[],
   targetMediaId: string,
@@ -186,6 +519,7 @@ function mergeExternalEpisodesIntoMedia(
 ): MediaItem[] {
   const incomingList = Array.isArray(jsonData.episodes) ? jsonData.episodes : [];
   if (incomingList.length === 0) return items;
+
   const byNumber = new Map<number, ExternalEpisodeJsonEntry>();
   for (const entry of incomingList) {
     const epNum = Number(entry.number ?? entry.episode);
@@ -194,78 +528,127 @@ function mergeExternalEpisodesIntoMedia(
     }
   }
   if (byNumber.size === 0) return items;
+
   return items.map((item) => {
     if (item.id !== targetMediaId) return item;
+
     const maxEpFromJson = Math.max(...Array.from(byNumber.keys()));
     const targetTotal = Math.max(
       Number(jsonData.total) || 0,
       maxEpFromJson,
       item.seasons[0]?.episodes.length || 0
     );
+
     const updatedSeasons = item.seasons.map((season, sIdx) => {
       if (sIdx !== 0) return season;
+
       const mergedEpisodes: Episode[] = Array.from({ length: targetTotal }, (_, idx) => {
         const epNum = idx + 1;
         const baseEp = season.episodes[idx];
         const jsonEp = byNumber.get(epNum);
-        const poolList = [VIDEO_POOL.v1, VIDEO_POOL.v2, VIDEO_POOL.v3, VIDEO_POOL.v4];
-        const fallbackPrimary = baseEp?.sources?.[0]?.url || poolList[idx % poolList.length];
-        const fallbackAlt =
-          baseEp?.sources?.[1]?.url || poolList[(idx + 1) % poolList.length];
-        const rawPrimaryUrl = (jsonEp?.url || '').trim();
-        const rawEmbedUrl = (jsonEp?.embedUrl || '').trim();
-        const resolvedEmbed =
-          toGoogleDrivePreviewUrl(rawPrimaryUrl) ||
-          toGoogleDrivePreviewUrl(rawEmbedUrl) ||
-          (rawEmbedUrl || undefined);
-        const directVideoUrl = !resolvedEmbed && rawPrimaryUrl ? rawPrimaryUrl : fallbackPrimary;
-        const altVideoUrl = (jsonEp?.url720p || '').trim();
-        const resolvedPrimaryOrEmbed = resolvedEmbed || (rawPrimaryUrl ? directVideoUrl : '');
-        const resolvedSecondaryUrl =
-          altVideoUrl || resolvedPrimaryOrEmbed || fallbackAlt;
-        const sources: StreamSource[] = baseEp?.sources?.length
-          ? baseEp.sources.map((src, srcIdx) => {
-              if (src.disabled) return src;
-              const matchedServer = jsonEp?.servers?.[srcIdx];
-              if (matchedServer?.url) {
-                const matchedEmbed =
-                  toGoogleDrivePreviewUrl(matchedServer.embedUrl || matchedServer.url) ||
-                  matchedServer.embedUrl ||
-                  (!/\.(mp4|webm|ogg|m3u8)(\?|#|$)/i.test(matchedServer.url)
-                    ? matchedServer.url
-                    : undefined);
-                return {
-                  ...src,
-                  serverName: matchedServer.serverName || src.serverName,
-                  url: matchedEmbed || matchedServer.url,
-                  embedUrl: matchedEmbed,
-                };
-              }
-              if (!resolvedPrimaryOrEmbed && !altVideoUrl) {
-                return src;
-              }
-              if (srcIdx === 0 || srcIdx === 3) {
-                return {
-                  ...src,
-                  url: resolvedPrimaryOrEmbed || resolvedSecondaryUrl,
-                  embedUrl: resolvedEmbed || src.embedUrl,
-                };
-              }
-              return {
-                ...src,
-                url: resolvedSecondaryUrl,
-                embedUrl: resolvedEmbed || src.embedUrl,
-              };
-            })
-          : buildSources(
-              resolvedPrimaryOrEmbed || fallbackPrimary,
-              resolvedSecondaryUrl,
-              resolvedEmbed
-            );
+
+        const jsonServers = Array.isArray(jsonEp?.servers)
+          ? jsonEp.servers.filter((srv) => Boolean(srv?.embedUrl || srv?.url))
+          : [];
+
+        let sources: StreamSource[] = [];
+
+        if (jsonServers.length > 0) {
+          sources = jsonServers.map((srv, sIndex) => {
+            const candidateUrl = (srv.embedUrl || srv.url).trim();
+            const matchedEmbed = resolveEmbedUrl(candidateUrl) || undefined;
+            const q =
+              normalizeQualityLabel(String(srv.quality || '')) ||
+              normalizeQualityLabel(srv.serverName || '') ||
+              '720p HD';
+            const brand = detectServerBrand(candidateUrl, srv.serverName);
+            const isOfficial =
+              Boolean(srv.isOfficial) ||
+              brand === 'Muse Indonesia' ||
+              /youtube\.com|youtube-nocookie\.com|youtu\.be/i.test(candidateUrl);
+            const rawResMatch = (srv.serverName || '').match(/(1080p|720p|480p|360p)/i);
+            const shortRes = rawResMatch ? rawResMatch[1] : q.split(' ')[0];
+
+            return {
+              id: `${item.id}-e${epNum}-srv${sIndex}`,
+              serverName:
+                srv.serverName ||
+                (isOfficial ? `Muse Indonesia Resmi ${shortRes}` : `${brand} ${shortRes}`),
+              quality: q,
+              label: isOfficial ? `Muse Indonesia • ${shortRes}` : `${brand} • ${shortRes}`,
+              bitrate: getBitrateByQuality(q),
+              url: matchedEmbed || candidateUrl,
+              embedUrl: matchedEmbed,
+              isOfficial,
+            };
+          });
+        } else {
+          const poolList = [VIDEO_POOL.v1, VIDEO_POOL.v2, VIDEO_POOL.v3, VIDEO_POOL.v4];
+          const fallbackPrimary = baseEp?.sources?.[0]?.url || poolList[idx % poolList.length];
+          const fallbackAlt =
+            baseEp?.sources?.[1]?.url || poolList[(idx + 1) % poolList.length];
+
+          const rawPrimaryUrl = (jsonEp?.url || '').trim();
+          const rawEmbedUrl = (jsonEp?.embedUrl || '').trim();
+          const resolvedEmbed =
+            resolveEmbedUrl(rawPrimaryUrl) ||
+            resolveEmbedUrl(rawEmbedUrl) ||
+            (rawEmbedUrl || undefined);
+          const directVideoUrl = !resolvedEmbed && rawPrimaryUrl ? rawPrimaryUrl : fallbackPrimary;
+          const altVideoUrl = (jsonEp?.url720p || '').trim();
+          const lowVideoUrl = (jsonEp?.url480p || '').trim();
+          const resolvedPrimaryOrEmbed = resolvedEmbed || (rawPrimaryUrl ? directVideoUrl : '');
+          const resolvedSecondaryUrl =
+            resolveEmbedUrl(altVideoUrl) || altVideoUrl || resolvedPrimaryOrEmbed || fallbackAlt;
+          const resolvedLowUrl =
+            resolveEmbedUrl(lowVideoUrl) || lowVideoUrl || resolvedSecondaryUrl;
+
+          const baseSources: StreamSource[] = baseEp?.sources?.length
+            ? baseEp.sources
+            : buildSources(
+                resolvedPrimaryOrEmbed || fallbackPrimary,
+                resolvedSecondaryUrl,
+                resolvedEmbed,
+                resolvedLowUrl
+              );
+
+          sources = baseSources.map((src) => {
+            if (src.disabled || (!resolvedPrimaryOrEmbed && !altVideoUrl && !lowVideoUrl)) {
+              return src;
+            }
+            const chosenUrl =
+              src.quality === '1080p FHD'
+                ? resolvedPrimaryOrEmbed || resolvedSecondaryUrl
+                : src.quality === '720p HD'
+                ? resolvedSecondaryUrl
+                : resolvedLowUrl;
+            const chosenEmbed = resolveEmbedUrl(chosenUrl) || resolvedEmbed || src.embedUrl;
+            const brand = detectServerBrand(chosenEmbed || chosenUrl);
+            const isOfficial =
+              brand === 'Muse Indonesia' ||
+              /youtube\.com|youtube-nocookie\.com|youtu\.be/i.test(chosenEmbed || chosenUrl);
+            const shortRes = src.quality.split(' ')[0];
+
+            return {
+              ...src,
+              serverName: isOfficial ? `Muse Indonesia Resmi ${shortRes}` : brand,
+              label:
+                isOfficial
+                  ? `Muse Indonesia • ${shortRes}`
+                  : brand !== 'Sub Indo'
+                  ? `${brand} • ${shortRes}`
+                  : src.label,
+              url: chosenEmbed || chosenUrl,
+              embedUrl: chosenEmbed,
+              isOfficial,
+            };
+          });
+        }
+
         return {
           id: baseEp?.id || `${item.id}-e${epNum}`,
           number: epNum,
-          title: (jsonEp?.title || '').trim() || baseEp?.title || `Episode ${epNum}`,
+          title: cleanEpisodeTitle(jsonEp?.title, item.id, epNum, baseEp?.title),
           duration: (jsonEp?.duration || '').trim() || baseEp?.duration || '24m',
           synopsis:
             (jsonEp?.synopsis || '').trim() ||
@@ -276,22 +659,29 @@ function mergeExternalEpisodesIntoMedia(
           sources,
         };
       });
+
       const seasonName =
-        jsonData.total && Number(jsonData.total) > 0
+        isBlackCloverS2(item.id, item.title)
+          ? `Season 2 On-Going (1 - ${targetTotal})`
+          : jsonData.total && Number(jsonData.total) > 0
           ? `All Episodes (1 - ${Number(jsonData.total)})`
           : season.name;
+
       return {
         ...season,
         name: seasonName,
         episodes: mergedEpisodes,
       };
     });
+
     return {
       ...item,
+      totalEpisodes: targetTotal,
       seasons: updatedSeasons,
     };
   });
 }
+
 const generateBulkEpisodes = (
   prefix: string,
   totalEpisodes: number,
@@ -324,6 +714,7 @@ const generateBulkEpisodes = (
     };
   });
 };
+
 const INITIAL_CATALOG: MediaItem[] = [
   {
     id: 'frieren',
@@ -473,52 +864,20 @@ const INITIAL_CATALOG: MediaItem[] = [
         seasonNumber: 1,
         name: 'Season 1',
         year: 2020,
-        episodes: [
-          {
-            id: 'jjk-s1-e1',
-            number: 1,
-            title: 'Ryomen Sukuna',
+        episodes: Array.from({ length: 24 }, (_, idx) => {
+          const epNum = idx + 1;
+          const pool = [VIDEO_POOL.v1, VIDEO_POOL.v2, VIDEO_POOL.v3, VIDEO_POOL.v4];
+          return {
+            id: `jjk-s1-e${epNum}`,
+            number: epNum,
+            title: JJK_S1_EPISODE_TITLES[epNum] || `Episode ${epNum}`,
             duration: '24m',
-            synopsis:
-              'Yuji Itadori menemukan benda terkutuk tingkat khusus yang tersegel di sekolahnya dan berhadapan dengan Megumi Fushiguro.',
+            synopsis: `Jujutsu Kaisen Season 1 — Episode ${epNum}: ${JJK_S1_EPISODE_TITLES[epNum] || ''}.`,
             thumbnail:
               'https://s4.anilist.co/file/anilistcdn/media/anime/banner/113415-jQBSkxWAAk83.jpg',
-            sources: buildSources(VIDEO_POOL.v1, VIDEO_POOL.v2),
-          },
-          {
-            id: 'jjk-s1-e2',
-            number: 2,
-            title: 'Untuk Diriku Sendiri',
-            duration: '24m',
-            synopsis:
-              'Satoru Gojo menguji tekad Yuji sebelum membawanya menuju eksekusi tertunda di SMA Jujutsu Tokyo.',
-            thumbnail:
-              'https://s4.anilist.co/file/anilistcdn/media/anime/banner/113415-jQBSkxWAAk83.jpg',
-            sources: buildSources(VIDEO_POOL.v2, VIDEO_POOL.v3),
-          },
-          {
-            id: 'jjk-s1-e3',
-            number: 3,
-            title: 'Gadis Baja',
-            duration: '24m',
-            synopsis:
-              'Nobara Kugisaki tiba di Tokyo dan langsung menjalani misi pembersihan roh kutukan di gedung terbengkalai Roppongi.',
-            thumbnail:
-              'https://s4.anilist.co/file/anilistcdn/media/anime/banner/113415-jQBSkxWAAk83.jpg',
-            sources: buildSources(VIDEO_POOL.v3, VIDEO_POOL.v1),
-          },
-          {
-            id: 'jjk-s1-e4',
-            number: 4,
-            title: 'Rahim Terkutuk Harus Mati',
-            duration: '24m',
-            synopsis:
-              'Tim tahun pertama terjebak di dalam wilayah perluasan domain milik kutukan tingkat khusus di pusat penahanan.',
-            thumbnail:
-              'https://s4.anilist.co/file/anilistcdn/media/anime/banner/113415-jQBSkxWAAk83.jpg',
-            sources: buildSources(VIDEO_POOL.v4, VIDEO_POOL.v2),
-          },
-        ],
+            sources: buildSources(pool[idx % pool.length], pool[(idx + 1) % pool.length]),
+          };
+        }),
       },
       {
         id: 'jjk-s2',
@@ -734,35 +1093,33 @@ const INITIAL_CATALOG: MediaItem[] = [
   },
   {
     id: 'black-clover',
-    malId: 34572,
-    title: 'Black Clover',
-    japaneseTitle: 'ブラッククローバー',
+    malId: 0,
+    anilistId: 195604,
+    title: 'Black Clover S2',
+    japaneseTitle: 'ブラッククローバー 第2期',
     type: 'Series',
-    rating: '8.5',
+    rating: '8.8',
     maturity: '13+',
-    year: 2021,
-    studio: 'Pierrot',
-    status: 'Completed',
+    year: 2026,
+    studio: 'Studio Pierrot',
+    status: 'Ongoing',
     rank: 9,
     isSigmaOriginal: true,
     genres: ['Action', 'Adventure', 'Dark Fantasy'],
     synopsis:
-      'Asta, seorang anak laki-laki yang terlahir tanpa sedikit pun kekuatan sihir di dunia penuh penyihir, bertekad menjadi Kaisar Sihir bersama rival sekaligus saudaranya, Yuno.',
+      'Asta dan para Ksatria Sihir Kerajaan Clover menyerbu Kerajaan Spade untuk menyelamatkan para kapten yang diculik Dark Triad di musim kedua yang sedang tayang.',
     banner: '',
     poster: '',
     trailerUrl: 'https://www.youtube.com/watch?v=ScKdFRBJhyY',
     seasons: [
       {
-        id: 'bc-s1',
-        seasonNumber: 1,
-        name: 'All Episodes (1 - 170)',
-        year: 2017,
-        episodes: generateBulkEpisodes('bc', 170, {
-          1: 'Asta dan Yuno',
-          2: 'Sumpah Anak Laki-Laki',
-          3: 'Menuju Ibu Kota Kerajaan Clover!',
-          100: 'Kami Tidak Akan Kalah Darimu',
-          170: 'Masa Depan yang Jauh',
+        id: 'bc-s2',
+        seasonNumber: 2,
+        name: 'Season 2 On-Going',
+        year: 2026,
+        episodes: generateBulkEpisodes('bc', 11, {
+          1: 'Episode 1',
+          2: 'Episode 2',
         }),
       },
     ],
@@ -808,10 +1165,11 @@ const INITIAL_CATALOG: MediaItem[] = [
     ],
   },
 ];
+
 const HISTORY_KEY = 'sigma_stream_history';
 const MYLIST_KEY = 'sigma_stream_mylist';
-const ARTWORK_CACHE_KEY = 'sigma_stream_artwork_cache_v2';
-const GENRE_FILTERS = [
+const ARTWORK_CACHE_KEY = 'sigma_stream_artwork_cache_v3';
+const DEFAULT_GENRES = [
   'Semua',
   'Action',
   'Dark Fantasy',
@@ -821,17 +1179,25 @@ const GENRE_FILTERS = [
   'Adventure',
   'Drama',
 ];
+
 type ArtworkMapEntry = {
   poster: string;
   banner: string;
   trailerUrl?: string;
 };
+
+function getArtworkCacheKey(item: MediaItem): string {
+  if (item.anilistId && item.anilistId > 0) return `al:${item.anilistId}`;
+  if (item.malId && item.malId > 0) return `mal:${item.malId}`;
+  return `id:${item.id}`;
+}
+
 function applyArtworkMap(
   items: MediaItem[],
-  artMap: Record<number, ArtworkMapEntry>
+  artMap: Record<string, ArtworkMapEntry>
 ): MediaItem[] {
   return items.map((item) => {
-    const apiData = artMap[item.malId];
+    const apiData = artMap[getArtworkCacheKey(item)] || artMap[String(item.malId)];
     if (!apiData) return item;
     const realPoster = apiData.poster || item.poster;
     const realBanner = apiData.banner || realPoster || item.banner;
@@ -850,27 +1216,166 @@ function applyArtworkMap(
     };
   });
 }
+
 async function hydrateColoredAnimeArtwork(
   items: MediaItem[]
 ): Promise<MediaItem[]> {
+  let currentItems = items;
+  let cachedMap: Record<string, ArtworkMapEntry> = {};
+
   try {
     const cachedRaw = sessionStorage.getItem(ARTWORK_CACHE_KEY);
     if (cachedRaw) {
-      const parsedCache: Record<number, ArtworkMapEntry> = JSON.parse(cachedRaw);
-      if (Object.keys(parsedCache).length > 0) {
-        return applyArtworkMap(items, parsedCache);
+      cachedMap = JSON.parse(cachedRaw);
+      if (Object.keys(cachedMap).length > 0) {
+        currentItems = applyArtworkMap(currentItems, cachedMap);
       }
     }
-  } catch {
-  }
+  } catch {}
+
+  const artMap: Record<string, ArtworkMapEntry> = { ...cachedMap };
+  let updated = false;
+
   try {
-    const malIds = items.map((i) => i.malId).filter((id) => id > 0);
-    if (malIds.length === 0) return items;
-    const query = `
-      query ($ids: [Int]) {
-        Page(perPage: 25) {
-          media(idMal_in: $ids, type: ANIME) {
-            idMal
+    const missingAnilistItems = currentItems.filter(
+      (i) =>
+        i.anilistId &&
+        i.anilistId > 0 &&
+        (!artMap[`al:${i.anilistId}`] || !i.banner || !i.poster || !i.trailerUrl)
+    );
+    if (missingAnilistItems.length > 0) {
+      const alIds = Array.from(
+        new Set(missingAnilistItems.map((i) => i.anilistId as number))
+      );
+      const alQuery = `
+        query ($ids: [Int]) {
+          Page(perPage: 50) {
+            media(id_in: $ids, type: ANIME) {
+              id
+              bannerImage
+              coverImage {
+                extraLarge
+                large
+              }
+              trailer {
+                id
+                site
+              }
+            }
+          }
+        }
+      `;
+      const res = await fetch('https://graphql.anilist.co', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({ query: alQuery, variables: { ids: alIds } }),
+      });
+      if (res.ok) {
+        const json = await res.json();
+        const mediaList: Array<{
+          id: number;
+          bannerImage?: string;
+          coverImage?: { extraLarge?: string; large?: string };
+          trailer?: { id?: string; site?: string };
+        }> = json?.data?.Page?.media || [];
+        for (const m of mediaList) {
+          const poster = m.coverImage?.extraLarge || m.coverImage?.large || '';
+          const banner = m.bannerImage || poster;
+          const trailerUrl =
+            m.trailer?.site?.toLowerCase() === 'youtube' && m.trailer?.id
+              ? `https://www.youtube.com/watch?v=${m.trailer.id}`
+              : undefined;
+          if (poster || banner || trailerUrl) {
+            artMap[`al:${m.id}`] = { poster, banner, trailerUrl };
+            updated = true;
+          }
+        }
+      }
+    }
+
+    const missingMalIds = Array.from(
+      new Set(
+        currentItems
+          .filter(
+            (i) =>
+              !i.anilistId &&
+              i.malId > 0 &&
+              (!artMap[`mal:${i.malId}`] || !i.banner || !i.poster || !i.trailerUrl)
+          )
+          .map((i) => i.malId)
+      )
+    );
+
+    for (let offset = 0; offset < missingMalIds.length; offset += 50) {
+      const batchIds = missingMalIds.slice(offset, offset + 50);
+      const query = `
+        query ($ids: [Int]) {
+          Page(perPage: 50) {
+            media(idMal_in: $ids, type: ANIME) {
+              idMal
+              bannerImage
+              coverImage {
+                extraLarge
+                large
+              }
+              trailer {
+                id
+                site
+              }
+            }
+          }
+        }
+      `;
+      const res = await fetch('https://graphql.anilist.co', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({ query, variables: { ids: batchIds } }),
+      });
+      if (res.ok) {
+        const json = await res.json();
+        const mediaList: Array<{
+          idMal: number;
+          bannerImage?: string;
+          coverImage?: { extraLarge?: string; large?: string };
+          trailer?: { id?: string; site?: string };
+        }> = json?.data?.Page?.media || [];
+
+        for (const m of mediaList) {
+          const poster = m.coverImage?.extraLarge || m.coverImage?.large || '';
+          const banner = m.bannerImage || poster;
+          const trailerUrl =
+            m.trailer?.site?.toLowerCase() === 'youtube' && m.trailer?.id
+              ? `https://www.youtube.com/watch?v=${m.trailer.id}`
+              : undefined;
+          if (poster || banner || trailerUrl) {
+            artMap[`mal:${m.idMal}`] = { poster, banner, trailerUrl };
+            updated = true;
+          }
+        }
+      }
+    }
+
+    const missingByTitle = currentItems
+      .filter(
+        (i) =>
+          !i.anilistId &&
+          (!i.malId || i.malId <= 0) &&
+          !artMap[`id:${i.id}`] &&
+          (!i.poster || !i.banner)
+      )
+      .slice(0, 35);
+
+    if (missingByTitle.length > 0) {
+      const aliases = missingByTitle
+        .map(
+          (_, idx) => `
+          m${idx}: Media(search: $s${idx}, type: ANIME) {
             bannerImage
             coverImage {
               extraLarge
@@ -881,50 +1386,63 @@ async function hydrateColoredAnimeArtwork(
               site
             }
           }
-        }
-      }
-    `;
-    const res = await fetch('https://graphql.anilist.co', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        Accept: 'application/json',
-      },
-      body: JSON.stringify({ query, variables: { ids: malIds } }),
-    });
-    if (!res.ok) return items;
-    const json = await res.json();
-    const mediaList: Array<{
-      idMal: number;
-      bannerImage?: string;
-      coverImage?: { extraLarge?: string; large?: string };
-      trailer?: { id?: string; site?: string };
-    }> = json?.data?.Page?.media || [];
-    const artMap: Record<number, ArtworkMapEntry> = {};
-    for (const m of mediaList) {
-      const poster = m.coverImage?.extraLarge || m.coverImage?.large || '';
-      const banner = m.bannerImage || poster;
-      const trailerUrl =
-        m.trailer?.site?.toLowerCase() === 'youtube' && m.trailer?.id
-          ? `https://www.youtube.com/watch?v=${m.trailer.id}`
-          : undefined;
-      if (poster || banner || trailerUrl) {
-        artMap[m.idMal] = { poster, banner, trailerUrl };
+        `
+        )
+        .join('\n');
+
+      const varDefs = missingByTitle.map((_, idx) => `$s${idx}: String`).join(', ');
+      const variables: Record<string, string> = {};
+      missingByTitle.forEach((item, idx) => {
+        variables[`s${idx}`] = item.title
+          .replace(/\b(subtitle indonesia|sub indo|bd|uncensored)\b/gi, '')
+          .trim();
+      });
+
+      const titleQuery = `query (${varDefs}) { ${aliases} }`;
+      const res = await fetch('https://graphql.anilist.co', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({ query: titleQuery, variables }),
+      });
+      if (res.ok) {
+        const json = await res.json();
+        const dataObj = json?.data || {};
+        missingByTitle.forEach((item, idx) => {
+          const m = dataObj[`m${idx}`];
+          if (!m) return;
+          const poster = m.coverImage?.extraLarge || m.coverImage?.large || '';
+          const banner = m.bannerImage || poster;
+          const trailerUrl =
+            m.trailer?.site?.toLowerCase() === 'youtube' && m.trailer?.id
+              ? `https://www.youtube.com/watch?v=${m.trailer.id}`
+              : undefined;
+          if (poster || banner || trailerUrl) {
+            artMap[`id:${item.id}`] = { poster, banner, trailerUrl };
+            updated = true;
+          }
+        });
       }
     }
-    try {
-      sessionStorage.setItem(ARTWORK_CACHE_KEY, JSON.stringify(artMap));
-    } catch {
+
+    if (updated) {
+      try {
+        sessionStorage.setItem(ARTWORK_CACHE_KEY, JSON.stringify(artMap));
+      } catch {}
     }
-    return applyArtworkMap(items, artMap);
+    return applyArtworkMap(currentItems, artMap);
   } catch {
-    return items;
+    return applyArtworkMap(currentItems, artMap);
   }
 }
+
 type ParsedTrailer =
   | { kind: 'none' }
   | { kind: 'youtube'; youtubeId: string }
   | { kind: 'video'; videoUrl: string };
+
 function formatVideoTime(totalSeconds: number): string {
   if (!Number.isFinite(totalSeconds) || totalSeconds < 0) return '00:00';
   const hrs = Math.floor(totalSeconds / 3600);
@@ -934,6 +1452,7 @@ function formatVideoTime(totalSeconds: number): string {
   const ss = String(secs).padStart(2, '0');
   return hrs > 0 ? `${hrs}:${mm}:${ss}` : `${mm}:${ss}`;
 }
+
 function parseTrailerUrl(rawUrl?: string): ParsedTrailer {
   const url = rawUrl?.trim();
   if (!url) return { kind: 'none' };
@@ -948,6 +1467,7 @@ function parseTrailerUrl(rawUrl?: string): ParsedTrailer {
   }
   return { kind: 'video', videoUrl: url };
 }
+
 interface YTPlayerInstance {
   playVideo: () => void;
   pauseVideo: () => void;
@@ -960,6 +1480,7 @@ interface YTPlayerInstance {
   getPlayerState: () => number;
   destroy: () => void;
 }
+
 declare global {
   interface Window {
     YT?: {
@@ -982,6 +1503,7 @@ declare global {
     onYouTubeIframeAPIReady?: () => void;
   }
 }
+
 let ytApiPromise: Promise<void> | null = null;
 function loadYouTubeIframeAPI(): Promise<void> {
   if (typeof window === 'undefined') return Promise.resolve();
@@ -1002,6 +1524,7 @@ function loadYouTubeIframeAPI(): Promise<void> {
   });
   return ytApiPromise;
 }
+
 const jikanCache = new Map<number, string>();
 let jikanQueueChain: Promise<void> = Promise.resolve();
 function fetchJikanArtworkThrottled(malId: number): Promise<string | null> {
@@ -1029,19 +1552,20 @@ function fetchJikanArtworkThrottled(malId: number): Promise<string | null> {
             return;
           }
         }
-      } catch {
-      }
+      } catch {}
       resolve(null);
       await new Promise((r) => setTimeout(r, 380));
     });
   });
 }
+
 interface ArtworkImageProps {
   src: string;
   alt: string;
   malId?: number;
   className?: string;
 }
+
 function ArtworkImage({ src, alt, malId, className = '' }: ArtworkImageProps) {
   const [resolvedSrc, setResolvedSrc] = useState<string>(src);
   const [failed, setFailed] = useState<boolean>(false);
@@ -1092,6 +1616,7 @@ function ArtworkImage({ src, alt, malId, className = '' }: ArtworkImageProps) {
     />
   );
 }
+
 interface CarouselRowProps {
   title: string;
   subtitle?: string;
@@ -1102,6 +1627,7 @@ interface CarouselRowProps {
   onPlay: (item: MediaItem) => void;
   onOpenDetail: (item: MediaItem) => void;
 }
+
 function NetflixCarouselRow({
   title,
   subtitle,
@@ -1154,10 +1680,9 @@ function NetflixCarouselRow({
           {items.map((item, idx) => {
             const inMyList = myListIds.includes(item.id);
             const rankNumber = idx + 1;
-            const totalEpisodes = item.seasons.reduce(
-              (acc, s) => acc + s.episodes.length,
-              0
-            );
+            const totalEpisodes =
+              item.totalEpisodes ||
+              item.seasons.reduce((acc, s) => acc + s.episodes.length, 0);
             return (
               <div
                 key={item.id}
@@ -1275,6 +1800,7 @@ function NetflixCarouselRow({
     </section>
   );
 }
+
 function Rewind10Icon({ className = 'w-7 h-7' }: { className?: string }) {
   return (
     <svg
@@ -1303,6 +1829,7 @@ function Rewind10Icon({ className = 'w-7 h-7' }: { className?: string }) {
     </svg>
   );
 }
+
 function Forward10Icon({ className = 'w-7 h-7' }: { className?: string }) {
   return (
     <svg
@@ -1331,6 +1858,7 @@ function Forward10Icon({ className = 'w-7 h-7' }: { className?: string }) {
     </svg>
   );
 }
+
 function AspectFillIcon({ className = 'w-5 h-5' }: { className?: string }) {
   return (
     <svg
@@ -1348,6 +1876,7 @@ function AspectFillIcon({ className = 'w-5 h-5' }: { className?: string }) {
     </svg>
   );
 }
+
 interface CinemaVideoPlayerProps {
   videoRef: React.RefObject<HTMLVideoElement | null>;
   streamCandidates: string[];
@@ -1364,7 +1893,9 @@ interface CinemaVideoPlayerProps {
   onEnded: () => void;
   onAllSourcesFailed: () => void;
 }
+
 const PLAYBACK_SPEEDS = [1, 1.25, 1.5, 2, 0.75];
+
 function CinemaVideoPlayer({
   videoRef,
   streamCandidates,
@@ -1397,6 +1928,7 @@ function CinemaVideoPlayer({
   const activeSrc = streamCandidates[candidateIdx] || '';
   const playbackSpeed = PLAYBACK_SPEEDS[speedIdx] || 1;
   const shortQualityLabel = quality.split(' ')[0];
+
   const resetAutoHideTimer = () => {
     setShowHud(true);
     if (hideTimerRef.current !== null) {
@@ -1408,6 +1940,7 @@ function CinemaVideoPlayer({
       }
     }, 3200);
   };
+
   useEffect(() => {
     setCandidateIdx(0);
     setCurrentTime(0);
@@ -1415,6 +1948,7 @@ function CinemaVideoPlayer({
     setBufferedEnd(0);
     setShowHud(true);
   }, [streamCandidates]);
+
   useEffect(() => {
     const onFsChange = () => {
       setIsFullscreen(Boolean(document.fullscreenElement));
@@ -1427,6 +1961,7 @@ function CinemaVideoPlayer({
       }
     };
   }, []);
+
   const togglePlayPause = () => {
     const vid = videoRef.current;
     if (!vid) return;
@@ -1437,6 +1972,7 @@ function CinemaVideoPlayer({
     }
     resetAutoHideTimer();
   };
+
   const seekBySeconds = (delta: number) => {
     const vid = videoRef.current;
     if (!vid) return;
@@ -1446,6 +1982,7 @@ function CinemaVideoPlayer({
     setCurrentTime(nextTime);
     resetAutoHideTimer();
   };
+
   const handleScrub = (e: React.ChangeEvent<HTMLInputElement>) => {
     const vid = videoRef.current;
     const nextVal = Number.parseFloat(e.target.value);
@@ -1455,6 +1992,7 @@ function CinemaVideoPlayer({
     }
     resetAutoHideTimer();
   };
+
   const cyclePlaybackSpeed = () => {
     const nextIdx = (speedIdx + 1) % PLAYBACK_SPEEDS.length;
     setSpeedIdx(nextIdx);
@@ -1463,6 +2001,7 @@ function CinemaVideoPlayer({
     }
     resetAutoHideTimer();
   };
+
   const togglePictureInPicture = async () => {
     const vid = videoRef.current;
     if (!vid) return;
@@ -1472,10 +2011,10 @@ function CinemaVideoPlayer({
       } else if (document.pictureInPictureEnabled) {
         await vid.requestPictureInPicture();
       }
-    } catch {
-    }
+    } catch {}
     resetAutoHideTimer();
   };
+
   const toggleFullscreen = async () => {
     const el = containerRef.current;
     if (!el) return;
@@ -1493,8 +2032,10 @@ function CinemaVideoPlayer({
     }
     resetAutoHideTimer();
   };
+
   const playedPercent = duration > 0 ? Math.min(100, (currentTime / duration) * 100) : 0;
   const bufferedPercent = duration > 0 ? Math.min(100, (bufferedEnd / duration) * 100) : 0;
+
   return (
     <div
       ref={containerRef}
@@ -1767,8 +2308,20 @@ function CinemaVideoPlayer({
     </div>
   );
 }
+
 export default function App() {
   const [catalog, setCatalog] = useState<MediaItem[]>(INITIAL_CATALOG);
+  const [viewCounts, setViewCounts] = useState<Record<string, number>>({});
+
+  useEffect(() => {
+    fetch("/api/views")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (d && d.views && typeof d.views === "object") setViewCounts(d.views);
+      })
+      .catch(() => {});
+  }, []);
+  const [isRefreshing, setIsRefreshing] = useState<boolean>(true);
   const [activeNav, setActiveNav] = useState<NavCategory>('Beranda');
   const [selectedGenre, setSelectedGenre] = useState<string>('Semua');
   const [isScrolled, setIsScrolled] = useState<boolean>(false);
@@ -1786,6 +2339,15 @@ export default function App() {
   const [heroScrolledPast, setHeroScrolledPast] = useState<boolean>(false);
   const [detailMediaId, setDetailMediaId] = useState<string | null>(null);
   const [selectedDetailSeasonIdx, setSelectedDetailSeasonIdx] = useState<number>(0);
+  const [selectedServerIdx, setSelectedServerIdx] = useState<number>(0);
+  const [serverSourceFilter, setServerSourceFilter] = useState<
+    'ALL' | 'MUSE' | 'OTAKUDESU' | 'SAMEHADAKU'
+  >('ALL');
+  const [officialLinksByMalId, setOfficialLinksByMalId] = useState<
+    Record<number, OfficialLink[]>
+  >({});
+  const [loadingEpisodesFor, setLoadingEpisodesFor] = useState<string | null>(null);
+  const [qualityWarning, setQualityWarning] = useState<string | null>(null);
   const [playerState, setPlayerState] = useState<{
     mediaId: string;
     seasonIndex: number;
@@ -1793,6 +2355,8 @@ export default function App() {
     quality: StreamQuality;
     resumeAtSec: number;
   } | null>(null);
+
+  const loadedEpisodeIdsRef = useRef<Set<string>>(new Set());
   const notifRef = useRef<HTMLDivElement>(null);
   const heroVideoRef = useRef<HTMLVideoElement>(null);
   const ytContainerRef = useRef<HTMLDivElement>(null);
@@ -1801,6 +2365,7 @@ export default function App() {
   const heroMutedRef = useRef<boolean>(true);
   const videoRef = useRef<HTMLVideoElement>(null);
   heroMutedRef.current = heroMuted;
+
   const [myListIds, setMyListIds] = useState<string[]>(() => {
     try {
       const saved = localStorage.getItem(MYLIST_KEY);
@@ -1809,6 +2374,7 @@ export default function App() {
       return ['jujutsu-kaisen', 'solo-leveling'];
     }
   });
+
   const [watchHistory, setWatchHistory] = useState<WatchHistoryItem[]>(() => {
     try {
       const saved = localStorage.getItem(HISTORY_KEY);
@@ -1817,18 +2383,76 @@ export default function App() {
       return [];
     }
   });
+
+  const catalogRef = useRef<MediaItem[]>(catalog);
+  useEffect(() => {
+    catalogRef.current = catalog;
+  }, [catalog]);
+  const pendingEpisodeRequestsRef = useRef(new Map());
+
+  const ensureEpisodesLoaded = useCallback(
+    async (mediaId: string): Promise<MediaItem | null> => {
+      if (!mediaId) return null;
+      if (loadedEpisodeIdsRef.current.has(mediaId)) {
+        return catalogRef.current.find((m) => m.id === mediaId) || null;
+      }
+
+      const existingReq = pendingEpisodeRequestsRef.current.get(mediaId);
+      if (existingReq) {
+        return existingReq;
+      }
+
+      const req = (async () => {
+        setLoadingEpisodesFor(mediaId);
+        try {
+          const epJson = await fetchExternalJson<ExternalEpisodeJsonFile>(
+            `/episodes/${mediaId}.json`
+          );
+          if (epJson) {
+            loadedEpisodeIdsRef.current.add(mediaId);
+          }
+
+          if (epJson && Array.isArray(epJson.episodes) && epJson.episodes.length > 0) {
+            let updatedMedia: MediaItem | null = null;
+            setCatalog((prev) => {
+              const next = mergeExternalEpisodesIntoMedia(prev, mediaId, epJson);
+              updatedMedia = next.find((m) => m.id === mediaId) || null;
+              return next;
+            });
+            return updatedMedia;
+          }
+          return catalogRef.current.find((m) => m.id === mediaId) || null;
+        } finally {
+          pendingEpisodeRequestsRef.current.delete(mediaId);
+          setLoadingEpisodesFor((prev) => (prev === mediaId ? null : prev));
+        }
+      })();
+
+      pendingEpisodeRequestsRef.current.set(mediaId, req);
+      return req;
+    },
+    []
+  );
+
   useEffect(() => {
     let active = true;
     const loadCatalog = async () => {
-      let currentCatalog = INITIAL_CATALOG;
-      const externalJsonSources: Array<{ mediaId: string; jsonPath: string }> = [
+      const externalCatalog = await fetchExternalJson<ExternalCatalogEntry[]>(
+        '/catalog.json'
+      );
+      let currentCatalog = Array.isArray(externalCatalog)
+        ? mergeCatalogEntries(externalCatalog, INITIAL_CATALOG)
+        : INITIAL_CATALOG;
+
+      const legacyJsonSources: Array<{ mediaId: string; jsonPath: string }> = [
         { mediaId: 'black-clover', jsonPath: '/black-clover.json' },
         { mediaId: 'solo-leveling', jsonPath: '/solo-leveling.json' },
+        { mediaId: 'jujutsu-kaisen', jsonPath: '/jujutsu-kaisen.json' },
       ];
       const fetchedEntries = await Promise.all(
-        externalJsonSources.map(async (src) => ({
+        legacyJsonSources.map(async (src) => ({
           mediaId: src.mediaId,
-          data: await fetchExternalEpisodeJson(src.jsonPath),
+          data: await fetchExternalJson<ExternalEpisodeJsonFile>(src.jsonPath),
         }))
       );
       for (const entry of fetchedEntries) {
@@ -1840,9 +2464,14 @@ export default function App() {
           );
         }
       }
+
       if (active) {
         setCatalog(currentCatalog);
+        window.setTimeout(() => {
+          if (active) setIsRefreshing(false);
+        }, 500);
       }
+
       const hydrated = await hydrateColoredAnimeArtwork(currentCatalog);
       if (active) {
         setCatalog(hydrated);
@@ -1853,6 +2482,13 @@ export default function App() {
       active = false;
     };
   }, []);
+
+  useEffect(() => {
+    if (detailMediaId) {
+      ensureEpisodesLoaded(detailMediaId);
+    }
+  }, [detailMediaId, ensureEpisodesLoaded]);
+
   useEffect(() => {
     const onScroll = () => {
       setIsScrolled(window.scrollY > 24);
@@ -1861,6 +2497,7 @@ export default function App() {
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
+
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key !== 'Escape') return;
@@ -1880,6 +2517,7 @@ export default function App() {
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [playerState, detailMediaId, historyOpen, notifOpen, searchOpen, searchQuery]);
+
   useEffect(() => {
     const hasOverlay = Boolean(playerState || detailMediaId || historyOpen);
     document.body.style.overflow = hasOverlay ? 'hidden' : '';
@@ -1887,6 +2525,7 @@ export default function App() {
       document.body.style.overflow = '';
     };
   }, [playerState, detailMediaId, historyOpen]);
+
   useEffect(() => {
     if (!notifOpen) return;
     const handleOutsideClick = (e: MouseEvent) => {
@@ -1897,75 +2536,139 @@ export default function App() {
     document.addEventListener('mousedown', handleOutsideClick);
     return () => document.removeEventListener('mousedown', handleOutsideClick);
   }, [notifOpen]);
+
   useEffect(() => {
     try {
       localStorage.setItem(HISTORY_KEY, JSON.stringify(watchHistory));
-    } catch {
-    }
+    } catch {}
   }, [watchHistory]);
+
   useEffect(() => {
     try {
       localStorage.setItem(MYLIST_KEY, JSON.stringify(myListIds));
-    } catch {
-    }
+    } catch {}
   }, [myListIds]);
+
+  useEffect(() => {
+    if (!qualityWarning) return;
+    const timer = window.setTimeout(() => setQualityWarning(null), 4000);
+    return () => window.clearTimeout(timer);
+  }, [qualityWarning]);
+
   const toggleMyList = (id: string) => {
     setMyListIds((prev) =>
       prev.includes(id) ? prev.filter((item) => item !== id) : [id, ...prev]
     );
   };
+
   const removeHistoryItem = (mediaId: string) => {
     setWatchHistory((prev) => prev.filter((item) => item.mediaId !== mediaId));
   };
+
   const clearAllHistory = () => {
     setWatchHistory([]);
   };
+
   const detailItem = useMemo(
     () => catalog.find((m) => m.id === detailMediaId) || null,
     [catalog, detailMediaId]
   );
+
   const activePlayerMedia = useMemo(
     () =>
       playerState ? catalog.find((m) => m.id === playerState.mediaId) || null : null,
     [catalog, playerState]
   );
-  const startPlayback = (
+
+  useEffect(() => {
+    const targetMalId = detailItem?.malId || activePlayerMedia?.malId || 0;
+    if (!targetMalId || targetMalId <= 0) return;
+    if (officialLinksByMalId[targetMalId]) return;
+
+    let cancelled = false;
+    fetchOfficialStreamingLinks(targetMalId).then((links) => {
+      if (!cancelled) {
+        setOfficialLinksByMalId((prev) => ({ ...prev, [targetMalId]: links }));
+      }
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [detailItem?.malId, activePlayerMedia?.malId, officialLinksByMalId]);
+
+  const startPlayback = async (
     media: MediaItem,
     seasonIndex = 0,
     episodeIndex = 0,
-    quality: StreamQuality = '1080p FHD',
+    requestedQuality: StreamQuality = '720p HD',
     resumeAtSec = 0
   ) => {
-    const safeSeasonIdx = Math.min(seasonIndex, Math.max(0, media.seasons.length - 1));
-    const season = media.seasons[safeSeasonIdx];
+    fetch(`/api/views/${encodeURIComponent(media.id)}`, { method: "POST" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (d && typeof d.count === "number") {
+          setViewCounts((prev) => ({ ...prev, [media.id]: d.count }));
+        }
+      })
+      .catch(() => {});
+    const resolvedMedia = (await ensureEpisodesLoaded(media.id)) || media;
+    const safeSeasonIdx = Math.min(
+      seasonIndex,
+      Math.max(0, resolvedMedia.seasons.length - 1)
+    );
+    const season = resolvedMedia.seasons[safeSeasonIdx];
     const safeEpIdx = Math.min(episodeIndex, Math.max(0, season.episodes.length - 1));
     const episode = season.episodes[safeEpIdx];
+
+    const has1080 = episode.sources.some((s) => s.quality === '1080p FHD' && !s.disabled);
+    const has720 = episode.sources.some((s) => s.quality === '720p HD' && !s.disabled);
+
+    let effectiveQuality: StreamQuality = requestedQuality;
+    if (requestedQuality === '1080p FHD' && !has1080) {
+      effectiveQuality = has720 ? '720p HD' : episode.sources[0]?.quality || '720p HD';
+    }
+
+    const officialSrvIdx = episode.sources.findIndex(
+      (s) => s.isOfficial && !s.disabled
+    );
+    const initialSrvIdx =
+      officialSrvIdx >= 0
+        ? officialSrvIdx
+        : episode.sources.findIndex((s) => s.quality === effectiveQuality && !s.disabled);
+
     setDetailMediaId(null);
     setHistoryOpen(false);
+    setQualityWarning(null);
+    setServerSourceFilter('ALL');
+    setSelectedServerIdx(initialSrvIdx >= 0 ? initialSrvIdx : 0);
     setPlayerState({
-      mediaId: media.id,
+      mediaId: resolvedMedia.id,
       seasonIndex: safeSeasonIdx,
       episodeIndex: safeEpIdx,
-      quality,
+      quality:
+        officialSrvIdx >= 0
+          ? episode.sources[officialSrvIdx].quality
+          : effectiveQuality,
       resumeAtSec,
     });
+
     setWatchHistory((prev) => {
       const existingSameEp = prev.find(
         (h) =>
-          h.mediaId === media.id &&
+          h.mediaId === resolvedMedia.id &&
           h.seasonIndex === safeSeasonIdx &&
           h.episodeIndex === safeEpIdx
       );
-      const filtered = prev.filter((h) => h.mediaId !== media.id);
+      const filtered = prev.filter((h) => h.mediaId !== resolvedMedia.id);
       const entry: WatchHistoryItem = {
-        mediaId: media.id,
-        title: media.title,
-        banner: media.banner,
+        mediaId: resolvedMedia.id,
+        title: resolvedMedia.title,
+        banner: resolvedMedia.banner,
         seasonIndex: safeSeasonIdx,
         episodeIndex: safeEpIdx,
         episodeNumber: episode.number,
         episodeTitle: episode.title,
-        quality,
+        quality: effectiveQuality,
         progressPercent: existingSameEp ? existingSameEp.progressPercent : 5,
         currentTimeSec: resumeAtSec,
         updatedAt: Date.now(),
@@ -1973,8 +2676,49 @@ export default function App() {
       return [entry, ...filtered].slice(0, 12);
     });
   };
+
+  const activeSeason =
+    playerState && activePlayerMedia
+      ? activePlayerMedia.seasons[playerState.seasonIndex]
+      : null;
+
+  const activeEpisode =
+    activeSeason && playerState
+      ? activeSeason.episodes[playerState.episodeIndex] ?? null
+      : null;
+
+  const has1080pAvailable = useMemo(
+    () =>
+      Boolean(
+        activeEpisode?.sources.some((s) => s.quality === '1080p FHD' && !s.disabled)
+      ),
+    [activeEpisode]
+  );
+
   const handleChangeQuality = (nextQuality: StreamQuality) => {
-    if (!playerState) return;
+    if (!playerState || !activeEpisode) return;
+
+    if (nextQuality === '1080p FHD' && !has1080pAvailable) {
+      setQualityWarning(
+        'Resolusi 1080p FHD tidak tersedia untuk episode ini. Pemutaran tetap di 720p HD.'
+      );
+      const fallback720Idx = activeEpisode.sources.findIndex(
+        (s) => s.quality === '720p HD' && !s.disabled
+      );
+      if (fallback720Idx >= 0) {
+        setSelectedServerIdx(fallback720Idx);
+      }
+      setPlayerState((prev) => (prev ? { ...prev, quality: '720p HD' } : prev));
+      return;
+    }
+
+    setQualityWarning(null);
+    const matchingIdx = activeEpisode.sources.findIndex(
+      (s) => s.quality === nextQuality && !s.disabled
+    );
+    if (matchingIdx >= 0) {
+      setSelectedServerIdx(matchingIdx);
+    }
     const currentSec = videoRef.current?.currentTime || 0;
     setPlayerState({
       ...playerState,
@@ -1982,6 +2726,7 @@ export default function App() {
       resumeAtSec: currentSec,
     });
   };
+
   const handleVideoTimeUpdate = () => {
     if (!playerState || !videoRef.current) return;
     const vid = videoRef.current;
@@ -2003,6 +2748,7 @@ export default function App() {
       )
     );
   };
+
   const handleVideoEnded = () => {
     if (!playerState || !activePlayerMedia) return;
     const season = activePlayerMedia.seasons[playerState.seasonIndex];
@@ -2029,6 +2775,17 @@ export default function App() {
       );
     }
   };
+
+  const genreFilters = useMemo(() => {
+    const genreSet = new Set<string>(DEFAULT_GENRES.slice(1));
+    for (const item of catalog) {
+      for (const g of item.genres) {
+        if (g) genreSet.add(g);
+      }
+    }
+    return ['Semua', ...Array.from(genreSet)];
+  }, [catalog]);
+
   const filteredCatalog = useMemo(() => {
     return catalog.filter((item) => {
       if (selectedGenre !== 'Semua' && !item.genres.includes(selectedGenre)) {
@@ -2037,6 +2794,7 @@ export default function App() {
       return true;
     });
   }, [catalog, selectedGenre]);
+
   const searchResults = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     if (!q) return [];
@@ -2048,17 +2806,45 @@ export default function App() {
         item.genres.some((g) => g.toLowerCase().includes(q))
     );
   }, [catalog, searchQuery]);
+
   const heroSlides = useMemo(() => {
-    const featured = [...catalog]
-      .filter((c) => typeof c.rank === 'number' && c.rank <= 6)
-      .sort((a, b) => (a.rank || 99) - (b.rank || 99));
-    return featured.length > 0 ? featured : catalog.slice(0, 5);
-  }, [catalog]);
+    const isWideHdBanner = (url?: string) =>
+      Boolean(url && (url.includes("/banner/") || url.includes("bannerImage")));
+
+    const byPopularity = [...catalog].sort((a, b) => {
+      const vA = viewCounts[a.id] || 0;
+      const vB = viewCounts[b.id] || 0;
+      if (vB !== vA) return vB - vA;
+      if (a.type !== b.type) return a.type === "Series" ? -1 : 1;
+      return 0;
+    });
+
+    const hdWithTrailer = byPopularity.filter(
+      (c) => isWideHdBanner(c.banner) && Boolean(c.trailerUrl)
+    );
+    if (hdWithTrailer.length >= 4) {
+      return hdWithTrailer.slice(0, 6);
+    }
+
+    const withTrailer = byPopularity.filter((c) => Boolean(c.trailerUrl));
+    if (withTrailer.length > 0) {
+      const merged = [...hdWithTrailer];
+      for (const item of withTrailer) {
+        if (!merged.some((m) => m.id === item.id)) merged.push(item);
+        if (merged.length >= 6) break;
+      }
+      return merged;
+    }
+
+    return byPopularity.slice(0, 6);
+  }, [catalog, viewCounts]);
+
   const activeHero = heroSlides[heroSlideIdx % heroSlides.length] || catalog[0];
   const parsedHeroTrailer = useMemo(
     () => parseTrailerUrl(activeHero?.trailerUrl),
     [activeHero?.trailerUrl]
   );
+
   const isOverlayBlockingHero = Boolean(
     playerState ||
       detailMediaId ||
@@ -2066,6 +2852,7 @@ export default function App() {
       searchQuery.trim() !== '' ||
       heroScrolledPast
   );
+
   useEffect(() => {
     setBannerDelayElapsed(false);
     setHeroVideoReady(false);
@@ -2078,6 +2865,7 @@ export default function App() {
     }, 2200);
     return () => window.clearTimeout(trailerDelayTimer);
   }, [activeHero?.id, parsedHeroTrailer.kind, isOverlayBlockingHero]);
+
   useEffect(() => {
     setHeroYtPlaying(false);
     ytPlayingSinceRef.current = null;
@@ -2086,8 +2874,7 @@ export default function App() {
       if (ytPlayerRef.current) {
         try {
           ytPlayerRef.current.destroy();
-        } catch {
-        }
+        } catch {}
         ytPlayerRef.current = null;
       }
       if (container) container.innerHTML = '';
@@ -2185,13 +2972,13 @@ export default function App() {
       if (ytPlayerRef.current) {
         try {
           ytPlayerRef.current.destroy();
-        } catch {
-        }
+        } catch {}
         ytPlayerRef.current = null;
       }
       if (container) container.innerHTML = '';
     };
   }, [activeHero?.id, parsedHeroTrailer, isOverlayBlockingHero]);
+
   useEffect(() => {
     if (heroVideoRef.current) {
       heroVideoRef.current.muted = heroMuted;
@@ -2204,10 +2991,10 @@ export default function App() {
           ytPlayerRef.current.unMute();
           ytPlayerRef.current.setVolume(85);
         }
-      } catch {
-      }
+      } catch {}
     }
   }, [heroMuted]);
+
   useEffect(() => {
     if (heroPaused || heroSlides.length <= 1 || isOverlayBlockingHero) {
       return;
@@ -2219,6 +3006,7 @@ export default function App() {
     }, slideIntervalMs);
     return () => window.clearInterval(timer);
   }, [heroPaused, heroSlides.length, isOverlayBlockingHero, parsedHeroTrailer.kind]);
+
   const showNativeHeroVideo =
     parsedHeroTrailer.kind === 'video' &&
     !isOverlayBlockingHero &&
@@ -2229,26 +3017,33 @@ export default function App() {
     !isOverlayBlockingHero &&
     bannerDelayElapsed &&
     heroYtPlaying;
+
   const goPrevHeroSlide = () => {
     setHeroSlideIdx((prev) => (prev - 1 + heroSlides.length) % heroSlides.length);
   };
   const goNextHeroSlide = () => {
     setHeroSlideIdx((prev) => (prev + 1) % heroSlides.length);
   };
+
   const top10Items = useMemo(() => {
     return [...filteredCatalog]
       .sort((a, b) => {
-        const rankA = typeof a.rank === 'number' ? a.rank : 999;
-        const rankB = typeof b.rank === 'number' ? b.rank : 999;
+        const vA = viewCounts[a.id] || 0;
+        const vB = viewCounts[b.id] || 0;
+        if (vB !== vA) return vB - vA;
+        const rankA = typeof a.rank === "number" ? a.rank : 999;
+        const rankB = typeof b.rank === "number" ? b.rank : 999;
         if (rankA !== rankB) return rankA - rankB;
         return Number.parseFloat(b.rating) - Number.parseFloat(a.rating);
       })
       .slice(0, 10);
-  }, [filteredCatalog]);
+  }, [filteredCatalog, viewCounts]);
+
   const sigmaSeriesItems: MediaItem[] = useMemo(
     () => filteredCatalog.filter((i: MediaItem) => i.isSigmaOriginal),
     [filteredCatalog]
   );
+
   const elitisItems = useMemo(
     () =>
       [...filteredCatalog]
@@ -2256,14 +3051,17 @@ export default function App() {
         .sort((a, b) => Number.parseFloat(b.rating) - Number.parseFloat(a.rating)),
     [filteredCatalog]
   );
+
   const animeItems = useMemo(
     () => filteredCatalog.filter((i) => i.type === 'Series'),
     [filteredCatalog]
   );
+
   const movieItems = useMemo(
     () => filteredCatalog.filter((i) => i.type === 'Movie'),
     [filteredCatalog]
   );
+
   const darkFantasyItems = useMemo(
     () =>
       filteredCatalog.filter(
@@ -2271,6 +3069,7 @@ export default function App() {
       ),
     [filteredCatalog]
   );
+
   const sciFiThrillerItems = useMemo(
     () =>
       filteredCatalog.filter(
@@ -2278,25 +3077,22 @@ export default function App() {
       ),
     [filteredCatalog]
   );
+
   const myListItems = useMemo(
     () => catalog.filter((i) => myListIds.includes(i.id)),
     [catalog, myListIds]
   );
+
   const heroInMyList = myListIds.includes(activeHero.id);
-  const activeSeason =
-    playerState && activePlayerMedia
-      ? activePlayerMedia.seasons[playerState.seasonIndex]
-      : null;
-  const activeEpisode =
-    activeSeason && playerState
-      ? activeSeason.episodes[playerState.episodeIndex] ?? null
-      : null;
+
   const activeSource =
     activeEpisode && playerState
-      ? activeEpisode.sources.find((source) => source.quality === playerState.quality) ??
+      ? activeEpisode.sources[selectedServerIdx] ??
+        activeEpisode.sources.find((source) => source.quality === playerState.quality) ??
         activeEpisode.sources[0] ??
         null
       : null;
+
   const [streamUnavailable, setStreamUnavailable] = useState<boolean>(false);
   useEffect(() => {
     setStreamUnavailable(false);
@@ -2304,23 +3100,29 @@ export default function App() {
     playerState?.seasonIndex,
     playerState?.episodeIndex,
     playerState?.quality,
+    selectedServerIdx,
     activeSource?.url,
     activeSource?.embedUrl,
   ]);
+
   const activeEmbedUrl = useMemo(() => {
     if (!activeSource) return null;
-    if (activeSource.embedUrl) return activeSource.embedUrl;
-    return toGoogleDrivePreviewUrl(activeSource.url);
+    if (activeSource.embedUrl) {
+      return resolveEmbedUrl(activeSource.embedUrl) || activeSource.embedUrl;
+    }
+    return resolveEmbedUrl(activeSource.url);
   }, [activeSource]);
+
   const fallbackSampleUrl = useMemo(() => {
     const pool = [VIDEO_POOL.v1, VIDEO_POOL.v2, VIDEO_POOL.v3, VIDEO_POOL.v4];
     const epNumber = activeEpisode?.number || 1;
     return pool[(epNumber - 1) % pool.length];
   }, [activeEpisode?.number]);
+
   const resolvedStreamCandidates = useMemo(() => {
     if (!activeSource?.url) return [fallbackSampleUrl];
     const trimmed = activeSource.url.trim();
-    if (toGoogleDrivePreviewUrl(trimmed)) {
+    if (resolveEmbedUrl(trimmed)) {
       return [fallbackSampleUrl];
     }
     if (/^https?:\/\//i.test(trimmed)) {
@@ -2328,6 +3130,26 @@ export default function App() {
     }
     return [fallbackSampleUrl];
   }, [activeSource, fallbackSampleUrl]);
+
+  const availableQualityButtons = useMemo<StreamQuality[]>(() => {
+    if (!activeEpisode) return [];
+    const activeSources = activeEpisode.sources.filter((s) => !s.disabled);
+    const uniqueEmbeds = new Set(activeSources.map((s) => (s.embedUrl || s.url || "").trim()).filter(Boolean));
+    if (uniqueEmbeds.size <= 1) return [];
+    const order: StreamQuality[] = ['1080p FHD', '720p HD', '480p SD'];
+    return order.filter((q) => activeSources.some((s) => s.quality === q));
+  }, [activeEpisode]);
+
+  const detailOfficialLinks =
+    detailItem && detailItem.malId > 0
+      ? officialLinksByMalId[detailItem.malId] || []
+      : [];
+
+  const playerOfficialLinks =
+    activePlayerMedia && activePlayerMedia.malId > 0
+      ? officialLinksByMalId[activePlayerMedia.malId] || []
+      : [];
+
   return (
     <div className="min-h-screen bg-[#070707] text-white font-sans antialiased selection:bg-white selection:text-black overflow-x-hidden">
       <style>{`
@@ -2337,11 +3159,35 @@ export default function App() {
           0% { opacity: 0; transform: translateY(14px); }
           100% { opacity: 1; transform: translateY(0); }
         }
+        @keyframes refreshSweep {
+          0% { transform: translateX(-100%); }
+          100% { transform: translateX(220%); }
+        }
         .animate-hero-content {
           animation: heroSlideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
         }
+        .animate-refresh-bar {
+          animation: refreshSweep 1.1s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+        }
       `}</style>
-      {}
+      <div
+        aria-hidden={!isRefreshing}
+        className={`fixed inset-0 z-[60] bg-[#060606] flex flex-col items-center justify-center transition-all duration-700 ease-out ${
+          isRefreshing
+            ? "opacity-100 scale-100 pointer-events-auto"
+            : "opacity-0 scale-105 pointer-events-none"
+        }`}
+      >
+        <div className="flex flex-col items-center gap-4">
+          <div className="flex items-center gap-1 text-3xl sm:text-4xl font-black tracking-tight text-white">
+            <span>Σ</span>
+            <span className="tracking-[0.14em]">-Stream</span>
+          </div>
+          <div className="w-40 h-[2px] rounded-full bg-white/15 overflow-hidden relative">
+            <div className="absolute inset-y-0 left-0 w-1/2 rounded-full bg-white shadow-[0_0_12px_#fff] animate-refresh-bar" />
+          </div>
+        </div>
+      </div>
       <header
         className={`fixed top-0 inset-x-0 z-40 transition-all duration-500 ${
           isScrolled
@@ -2472,24 +3318,16 @@ export default function App() {
                       Rilis Baru Σ-Stream
                     </span>
                     <span className="text-[10px] px-2 py-0.5 rounded bg-white/10 text-zinc-300">
-                      Σ SERIES
+                      {catalog.length} Judul
                     </span>
                   </div>
                   <div className="space-y-3 text-xs">
                     <div className="p-2.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] transition">
                       <p className="font-semibold text-white">
-                        Jujutsu Kaisen • Season 2
+                        Katalog {catalog.length} Anime Aktif
                       </p>
                       <p className="text-zinc-400 mt-0.5">
-                        Episode baru tersedia dalam 1080p FHD Sub Indo.
-                      </p>
-                    </div>
-                    <div className="p-2.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] transition">
-                      <p className="font-semibold text-white">
-                        Solo Leveling • Σ SERIES
-                      </p>
-                      <p className="text-zinc-400 mt-0.5">
-                        Masuk peringkat #5 Top 10 di Σ-Stream hari ini.
+                        Terhubung dengan Muse Indonesia (YouTube Resmi) & tautan platform resmi.
                       </p>
                     </div>
                   </div>
@@ -2526,7 +3364,6 @@ export default function App() {
           ))}
         </div>
       </header>
-      {}
       {searchQuery.trim() !== '' ? (
         <main className="max-w-[1440px] mx-auto px-4 sm:px-10 pt-28 pb-20 min-h-[85vh]">
           <div className="flex items-center justify-between mb-6">
@@ -2551,7 +3388,7 @@ export default function App() {
                 Tidak ada judul yang cocok dengan “{searchQuery}”.
               </p>
               <p className="text-xs text-zinc-500 mt-1">
-                Coba cari kata kunci lain seperti Jujutsu Kaisen, Solo Leveling, atau MAPPA.
+                Coba cari kata kunci lain seperti Jujutsu Kaisen, Solo Leveling, atau Black Clover.
               </p>
             </div>
           ) : (
@@ -2588,7 +3425,6 @@ export default function App() {
         </main>
       ) : (
         <>
-          {}
           <section
             onMouseEnter={() => setHeroPaused(true)}
             onMouseLeave={() => setHeroPaused(false)}
@@ -2710,10 +3546,10 @@ export default function App() {
                   <span>
                     {activeHero.type === 'Movie'
                       ? 'Movie'
-                      : `${activeHero.seasons.length} Season`}
+                      : `${activeHero.totalEpisodes || activeHero.seasons.reduce((a, s) => a + s.episodes.length, 0)} Episode`}
                   </span>
                   <span className="px-2 py-0.5 rounded bg-black/60 border border-white/25 text-[11px] font-bold tracking-wider">
-                    1080p FHD
+                    720p HD
                   </span>
                   <span className="px-2 py-0.5 rounded bg-black/60 border border-white/25 text-[11px] font-bold">
                     ★ {activeHero.rating}
@@ -2724,7 +3560,7 @@ export default function App() {
                 </p>
                 <div className="flex flex-wrap items-center gap-3 pt-1">
                   <button
-                    onClick={() => startPlayback(activeHero, 0, 0, '1080p FHD')}
+                    onClick={() => startPlayback(activeHero, 0, 0, '720p HD')}
                     className="flex items-center gap-2.5 px-6 sm:px-8 py-3 rounded-md bg-white hover:bg-zinc-200 text-black font-bold text-sm sm:text-base transition-all duration-200 shadow-[0_8px_30px_rgba(255,255,255,0.22)] active:scale-95 cursor-pointer"
                   >
                     <Play className="w-5 h-5 fill-black" />
@@ -2797,7 +3633,6 @@ export default function App() {
               </div>
             </div>
           </section>
-          {}
           <main className="relative z-20 -mt-8 sm:-mt-12 pb-20 space-y-4">
             <div className="max-w-[1440px] mx-auto px-4 sm:px-10">
               <div className="flex items-center gap-2 overflow-x-auto no-scrollbar py-2">
@@ -2805,7 +3640,7 @@ export default function App() {
                   <SlidersHorizontal className="w-3.5 h-3.5" />
                   <span>Genre</span>
                 </div>
-                {GENRE_FILTERS.map((genre) => {
+                {genreFilters.map((genre) => {
                   const active = selectedGenre === genre;
                   return (
                     <button
@@ -2942,7 +3777,7 @@ export default function App() {
                   items={myListItems}
                   myListIds={myListIds}
                   onToggleMyList={toggleMyList}
-                  onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
+                  onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
                   onOpenDetail={(item) => {
                     setDetailMediaId(item.id);
                     setSelectedDetailSeasonIdx(0);
@@ -2961,7 +3796,7 @@ export default function App() {
                         Koleksi Elitis — Rating Tertinggi (★ 8.8+)
                       </h2>
                       <p className="text-xs text-zinc-400 mt-1">
-                        Kurasi eksklusif anime & movie dengan skor tertinggi dan kualitas animasi terbaik di Σ-Stream.
+                        Pilihan anime & movie dengan skor tertinggi dan kualitas animasi terbaik di Σ-Stream.
                       </p>
                     </div>
                     <span className="text-xs font-bold px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-white self-start sm:self-center">
@@ -2991,7 +3826,7 @@ export default function App() {
                     items={elitisItems}
                     myListIds={myListIds}
                     onToggleMyList={toggleMyList}
-                    onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
+                    onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
                     onOpenDetail={(item) => {
                       setDetailMediaId(item.id);
                       setSelectedDetailSeasonIdx(0);
@@ -3017,11 +3852,11 @@ export default function App() {
               ) : (
                 <NetflixCarouselRow
                   title="Eksklusif Σ SERIES"
-                  subtitle="Kurasi unggulan ekosistem Σ SERIES"
+                  subtitle="Pilihan serial unggulan Σ-Stream"
                   items={sigmaSeriesItems}
                   myListIds={myListIds}
                   onToggleMyList={toggleMyList}
-                  onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
+                  onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
                   onOpenDetail={(item) => {
                     setDetailMediaId(item.id);
                     setSelectedDetailSeasonIdx(0);
@@ -3046,11 +3881,12 @@ export default function App() {
               ) : (
                 <>
                   <NetflixCarouselRow
-                    title="Anime Series Populer"
+                    title="Semua Anime Series"
+                    subtitle={`${animeItems.length} judul tersedia`}
                     items={animeItems}
                     myListIds={myListIds}
                     onToggleMyList={toggleMyList}
-                    onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
+                    onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
                     onOpenDetail={(item) => {
                       setDetailMediaId(item.id);
                       setSelectedDetailSeasonIdx(0);
@@ -3061,7 +3897,7 @@ export default function App() {
                     items={darkFantasyItems}
                     myListIds={myListIds}
                     onToggleMyList={toggleMyList}
-                    onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
+                    onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
                     onOpenDetail={(item) => {
                       setDetailMediaId(item.id);
                       setSelectedDetailSeasonIdx(0);
@@ -3090,7 +3926,7 @@ export default function App() {
                   items={movieItems}
                   myListIds={myListIds}
                   onToggleMyList={toggleMyList}
-                  onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
+                  onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
                   onOpenDetail={(item) => {
                     setDetailMediaId(item.id);
                     setSelectedDetailSeasonIdx(0);
@@ -3105,7 +3941,19 @@ export default function App() {
                   items={top10Items}
                   myListIds={myListIds}
                   onToggleMyList={toggleMyList}
-                  onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
+                  onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
+                  onOpenDetail={(item) => {
+                    setDetailMediaId(item.id);
+                    setSelectedDetailSeasonIdx(0);
+                  }}
+                />
+                <NetflixCarouselRow
+                  title="Rilis Terbaru & On-Going"
+                  subtitle={`${filteredCatalog.length} judul di katalog`}
+                  items={filteredCatalog}
+                  myListIds={myListIds}
+                  onToggleMyList={toggleMyList}
+                  onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
                   onOpenDetail={(item) => {
                     setDetailMediaId(item.id);
                     setSelectedDetailSeasonIdx(0);
@@ -3113,11 +3961,11 @@ export default function App() {
                 />
                 <NetflixCarouselRow
                   title="Eksklusif Σ SERIES"
-                  subtitle="Kurasi serial unggulan dalam ekosistem Σ SERIES"
+                  subtitle="Serial unggulan Σ-Stream"
                   items={sigmaSeriesItems.filter((i) => i.type === 'Series')}
                   myListIds={myListIds}
                   onToggleMyList={toggleMyList}
-                  onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
+                  onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
                   onOpenDetail={(item) => {
                     setDetailMediaId(item.id);
                     setSelectedDetailSeasonIdx(0);
@@ -3125,22 +3973,11 @@ export default function App() {
                 />
                 <NetflixCarouselRow
                   title="Eksklusif Σ MOVIE"
-                  subtitle="Film layar lebar pilihan dalam ekosistem Σ MOVIE"
+                  subtitle="Film layar lebar pilihan Σ-Stream"
                   items={sigmaSeriesItems.filter((i) => i.type === 'Movie')}
                   myListIds={myListIds}
                   onToggleMyList={toggleMyList}
-                  onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
-                  onOpenDetail={(item) => {
-                    setDetailMediaId(item.id);
-                    setSelectedDetailSeasonIdx(0);
-                  }}
-                />
-                <NetflixCarouselRow
-                  title="Trending Sekarang"
-                  items={[...filteredCatalog].reverse()}
-                  myListIds={myListIds}
-                  onToggleMyList={toggleMyList}
-                  onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
+                  onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
                   onOpenDetail={(item) => {
                     setDetailMediaId(item.id);
                     setSelectedDetailSeasonIdx(0);
@@ -3148,11 +3985,11 @@ export default function App() {
                 />
                 <NetflixCarouselRow
                   title="Action & Dark Fantasy"
-                  subtitle="Terinspirasi dari Jujutsu Kaisen"
+                  subtitle="Pertarungan epik & dunia sihir"
                   items={darkFantasyItems}
                   myListIds={myListIds}
                   onToggleMyList={toggleMyList}
-                  onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
+                  onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
                   onOpenDetail={(item) => {
                     setDetailMediaId(item.id);
                     setSelectedDetailSeasonIdx(0);
@@ -3163,7 +4000,7 @@ export default function App() {
                   items={sciFiThrillerItems}
                   myListIds={myListIds}
                   onToggleMyList={toggleMyList}
-                  onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
+                  onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
                   onOpenDetail={(item) => {
                     setDetailMediaId(item.id);
                     setSelectedDetailSeasonIdx(0);
@@ -3175,7 +4012,7 @@ export default function App() {
                     items={myListItems}
                     myListIds={myListIds}
                     onToggleMyList={toggleMyList}
-                    onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
+                    onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
                     onOpenDetail={(item) => {
                       setDetailMediaId(item.id);
                       setSelectedDetailSeasonIdx(0);
@@ -3187,7 +4024,6 @@ export default function App() {
           </main>
         </>
       )}
-      {}
       {historyOpen && (
         <div
           onClick={() => setHistoryOpen(false)}
@@ -3306,7 +4142,6 @@ export default function App() {
           </div>
         </div>
       )}
-      {}
       {detailItem && (
         <div
           onClick={() => setDetailMediaId(null)}
@@ -3343,7 +4178,7 @@ export default function App() {
                 <div className="flex flex-wrap items-center gap-3 pt-1">
                   <button
                     onClick={() =>
-                      startPlayback(detailItem, selectedDetailSeasonIdx, 0, '1080p FHD')
+                      startPlayback(detailItem, selectedDetailSeasonIdx, 0, '720p HD')
                     }
                     className="flex items-center gap-2 px-6 py-2.5 rounded-md bg-white hover:bg-zinc-200 text-black font-bold text-sm transition cursor-pointer"
                   >
@@ -3385,6 +4220,35 @@ export default function App() {
                   <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
                     {detailItem.synopsis}
                   </p>
+                  {detailOfficialLinks.length > 0 && (
+                    <div className="pt-2 space-y-2">
+                      <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-emerald-400">
+                        <ShieldCheck className="w-3.5 h-3.5" />
+                        <span>Platform Streaming Resmi</span>
+                      </div>
+                      <div className="flex flex-wrap items-center gap-2">
+                        {detailOfficialLinks.map((link) => {
+                          const isMuse = /muse|youtube/i.test(link.name);
+                          return (
+                            <a
+                              key={`${link.name}-${link.url}`}
+                              href={link.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold border transition ${
+                                isMuse
+                                  ? 'bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border-emerald-400/40'
+                                  : 'bg-white/[0.06] hover:bg-white/15 text-zinc-200 border-white/15'
+                              }`}
+                            >
+                              <span>{isMuse ? `Muse Indonesia / ${link.name}` : link.name}</span>
+                              <ExternalLink className="w-3 h-3" />
+                            </a>
+                          );
+                        })}
+                      </div>
+                    </div>
+                  )}
                 </div>
                 <div className="space-y-2 text-xs text-zinc-400 bg-white/[0.03] border border-white/10 rounded-2xl p-4">
                   <p>
@@ -3403,9 +4267,16 @@ export default function App() {
               </div>
               <div className="space-y-4 pt-2 border-t border-white/10">
                 <div className="flex flex-wrap items-center justify-between gap-3">
-                  <h3 className="text-base sm:text-lg font-bold text-white">
-                    Daftar Episode
-                  </h3>
+                  <div className="flex items-center gap-2.5">
+                    <h3 className="text-base sm:text-lg font-bold text-white">
+                      Daftar Episode
+                    </h3>
+                    {loadingEpisodesFor === detailItem.id && (
+                      <span className="text-[11px] px-2.5 py-0.5 rounded-full bg-white/10 text-zinc-300 animate-pulse">
+                        Memuat episode...
+                      </span>
+                    )}
+                  </div>
                   {detailItem.seasons.length > 1 && (
                     <div className="flex items-center gap-2">
                       {detailItem.seasons.map((s, idx) => (
@@ -3426,48 +4297,58 @@ export default function App() {
                 </div>
                 <div className="space-y-2.5">
                   {detailItem.seasons[selectedDetailSeasonIdx]?.episodes.map(
-                    (ep, epIdx) => (
-                      <div
-                        key={ep.id}
-                        onClick={() =>
-                          startPlayback(
-                            detailItem,
-                            selectedDetailSeasonIdx,
-                            epIdx,
-                            '1080p FHD'
-                          )
-                        }
-                        className="group flex items-center gap-3.5 sm:gap-5 p-3 rounded-2xl bg-white/[0.03] hover:bg-white/[0.09] border border-white/5 hover:border-white/25 transition cursor-pointer"
-                      >
-                        <span className="w-6 text-center text-sm sm:text-base font-bold text-zinc-500 group-hover:text-white">
-                          {ep.number}
-                        </span>
-                        <div className="relative w-28 sm:w-36 aspect-video rounded-xl overflow-hidden bg-zinc-900 flex-none">
-                          <ArtworkImage
-                            src={ep.thumbnail || detailItem.banner}
-                            alt={ep.title}
-                            malId={detailItem.malId}
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                          />
-                          <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
-                            <Play className="w-6 h-6 text-white fill-white" />
+                    (ep, epIdx) => {
+                      const hasOfficialMuse = ep.sources.some((s) => s.isOfficial);
+                      return (
+                        <div
+                          key={ep.id}
+                          onClick={() =>
+                            startPlayback(
+                              detailItem,
+                              selectedDetailSeasonIdx,
+                              epIdx,
+                              '720p HD'
+                            )
+                          }
+                          className="group flex items-center gap-3.5 sm:gap-5 p-3 rounded-2xl bg-white/[0.03] hover:bg-white/[0.09] border border-white/5 hover:border-white/25 transition cursor-pointer"
+                        >
+                          <span className="w-6 text-center text-sm sm:text-base font-bold text-zinc-500 group-hover:text-white">
+                            {ep.number}
+                          </span>
+                          <div className="relative w-28 sm:w-36 aspect-video rounded-xl overflow-hidden bg-zinc-900 flex-none">
+                            <ArtworkImage
+                              src={ep.thumbnail || detailItem.banner}
+                              alt={ep.title}
+                              malId={detailItem.malId}
+                              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                            />
+                            <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+                              <Play className="w-6 h-6 text-white fill-white" />
+                            </div>
+                          </div>
+                          <div className="flex-1 min-w-0">
+                            <div className="flex items-center justify-between gap-2">
+                              <div className="flex items-center gap-2 min-w-0">
+                                <h4 className="text-xs sm:text-sm font-bold text-white truncate">
+                                  {ep.title}
+                                </h4>
+                                {hasOfficialMuse && (
+                                  <span className="flex-none px-1.5 py-0.5 rounded bg-emerald-500/20 border border-emerald-400/40 text-[9px] font-black text-emerald-300 uppercase">
+                                    Muse ID
+                                  </span>
+                                )}
+                              </div>
+                              <span className="text-[11px] text-zinc-400 flex-none">
+                                {ep.duration}
+                              </span>
+                            </div>
+                            <p className="text-[11px] sm:text-xs text-zinc-400 line-clamp-2 mt-1">
+                              {ep.synopsis}
+                            </p>
                           </div>
                         </div>
-                        <div className="flex-1 min-w-0">
-                          <div className="flex items-center justify-between gap-2">
-                            <h4 className="text-xs sm:text-sm font-bold text-white truncate">
-                              {ep.title}
-                            </h4>
-                            <span className="text-[11px] text-zinc-400 flex-none">
-                              {ep.duration}
-                            </span>
-                          </div>
-                          <p className="text-[11px] sm:text-xs text-zinc-400 line-clamp-2 mt-1">
-                            {ep.synopsis}
-                          </p>
-                        </div>
-                      </div>
-                    )
+                      );
+                    }
                   )}
                 </div>
               </div>
@@ -3475,7 +4356,6 @@ export default function App() {
           </div>
         </div>
       )}
-      {}
       {playerState &&
         activePlayerMedia &&
         activeSeason &&
@@ -3505,6 +4385,12 @@ export default function App() {
                       <h2 className="text-base sm:text-lg font-black text-white truncate">
                         {activePlayerMedia.title}
                       </h2>
+                      {activeSource.isOfficial && (
+                        <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-emerald-500/20 border border-emerald-400/40 text-[10px] font-black text-emerald-300 uppercase">
+                          <ShieldCheck className="w-3 h-3" />
+                          <span>Resmi</span>
+                        </span>
+                      )}
                     </div>
                     <p className="text-xs text-zinc-400 truncate mt-0.5">
                       {activeSeason.name} • Ep {activeEpisode.number}:{' '}
@@ -3512,32 +4398,49 @@ export default function App() {
                     </p>
                   </div>
                 </div>
-                <div className="grid grid-cols-3 sm:inline-flex items-center gap-1 bg-white/[0.06] border border-white/10 p-1 rounded-full w-full sm:w-auto">
-                  {activeEpisode.sources.map((src) => {
-                    const isSelected = src.quality === playerState.quality;
+                {availableQualityButtons.length > 1 && (<div className="grid grid-cols-3 sm:inline-flex items-center gap-1 bg-white/[0.06] border border-white/10 p-1 rounded-full w-full sm:w-auto">
+                  {availableQualityButtons.map((q) => {
+                    const isSelected = q === playerState.quality;
+                    const isLocked1080 = q === '1080p FHD' && !has1080pAvailable;
                     return (
                       <button
-                        key={src.quality}
-                        onClick={() => handleChangeQuality(src.quality)}
+                        key={q}
+                        onClick={() => handleChangeQuality(q)}
                         className={`px-3 py-1.5 sm:py-1 rounded-full text-[11px] font-bold text-center whitespace-nowrap transition cursor-pointer ${
                           isSelected
                             ? 'bg-white text-black shadow-sm'
+                            : isLocked1080
+                            ? 'text-zinc-500 hover:text-amber-300'
                             : 'text-zinc-300 hover:text-white'
                         }`}
                       >
-                        {src.quality}
+                        {q}
                       </button>
                     );
                   })}
-                </div>
+                </div>)}
               </div>
+              {qualityWarning && (
+                <div className="mt-3 flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl bg-amber-500/15 border border-amber-400/40 text-amber-200 text-xs">
+                  <div className="flex items-center gap-2">
+                    <AlertTriangle className="w-4 h-4 text-amber-400 flex-none" />
+                    <span>{qualityWarning}</span>
+                  </div>
+                  <button
+                    onClick={() => setQualityWarning(null)}
+                    className="text-amber-300 hover:text-white cursor-pointer"
+                  >
+                    <X className="w-3.5 h-3.5" />
+                  </button>
+                </div>
+              )}
             </div>
             <div className="max-w-[1440px] mx-auto w-full px-4 sm:px-8 py-4 sm:py-6 grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-6 flex-1">
               <div className="lg:col-span-2 space-y-3 sm:space-y-4">
                 <div className="relative aspect-video w-full rounded-2xl overflow-hidden bg-black border border-white/15 shadow-[0_20px_70px_rgba(0,0,0,0.95)]">
                   {activeEmbedUrl ? (
                     <iframe
-                      key={activeEmbedUrl}
+                      key={`${activeEmbedUrl}-${selectedServerIdx}`}
                       src={activeEmbedUrl}
                       title={`${activePlayerMedia.title} - Episode ${activeEpisode.number}`}
                       allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
@@ -3550,7 +4453,9 @@ export default function App() {
                       streamCandidates={resolvedStreamCandidates}
                       poster=""
                       quality={playerState.quality}
-                      availableQualities={activeEpisode.sources.map((s) => s.quality)}
+                      availableQualities={activeEpisode.sources
+                        .filter((s) => !(s.quality === '1080p FHD' && !has1080pAvailable))
+                        .map((s) => s.quality)}
                       resumeAtSec={playerState.resumeAtSec}
                       hasPrevEpisode={playerState.episodeIndex > 0}
                       hasNextEpisode={
@@ -3588,14 +4493,156 @@ export default function App() {
                     />
                   )}
                   {streamUnavailable && !activeEmbedUrl && (
-                    <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-black/85 text-center px-6">
+                    <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-black/85 text-center px-6">
                       <p className="text-sm font-bold text-white">Video tidak dapat diputar</p>
                       <p className="text-xs text-zinc-400">
-                        Semua server gagal dimuat. Coba ganti kualitas atau episode lain.
+                        Coba ganti server di bawah atau putar langsung melalui platform resmi.
                       </p>
+                      {playerOfficialLinks.length > 0 && (
+                        <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
+                          {playerOfficialLinks.map((link) => (
+                            <a
+                              key={`${link.name}-${link.url}`}
+                              href={link.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-emerald-500 text-black text-xs font-black hover:bg-emerald-400 transition"
+                            >
+                              <span>Tonton di {link.name}</span>
+                              <ExternalLink className="w-3.5 h-3.5" />
+                            </a>
+                          ))}
+                        </div>
+                      )}
                     </div>
                   )}
                 </div>
+
+                {(activeEpisode.sources.length > 0 || playerOfficialLinks.length > 0) && (() => {
+                  const hasMuse = activeEpisode.sources.some((s) => s.isOfficial);
+                  const hasOtaku = activeEpisode.sources.some((s) =>
+                    (s.serverName || '').toLowerCase().includes('[otakudesu]')
+                  );
+                  const hasSameha = activeEpisode.sources.some((s) =>
+                    (s.serverName || '').toLowerCase().includes('[samehadaku]')
+                  );
+                  const indexedSources = activeEpisode.sources
+                    .map((srv, originalIdx) => ({ srv, originalIdx }))
+                    .filter(({ srv }) => {
+                      const name = (srv.serverName || '').toLowerCase();
+                      if (serverSourceFilter === 'MUSE') {
+                        return Boolean(srv.isOfficial);
+                      }
+                      if (serverSourceFilter === 'OTAKUDESU') {
+                        return name.includes('[otakudesu]');
+                      }
+                      if (serverSourceFilter === 'SAMEHADAKU') {
+                        return name.includes('[samehadaku]');
+                      }
+                      return true;
+                    });
+
+                  return (
+                    <div className="p-3.5 sm:p-4 rounded-2xl bg-white/[0.04] border border-white/10 space-y-3">
+                      <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-zinc-400">
+                        <span className="inline-flex items-center gap-1.5 font-bold text-zinc-200">
+                          <Server className="w-3.5 h-3.5" />
+                          <span>
+                            Pilih Server ({indexedSources.length}/{activeEpisode.sources.length})
+                          </span>
+                        </span>
+                        {(hasMuse || hasOtaku || hasSameha) && (
+                          <div className="flex items-center gap-1 bg-black/50 p-1 rounded-lg border border-white/10">
+                            {(
+                              [
+                                { id: 'ALL', label: 'Semua' },
+                                ...(hasMuse
+                                  ? [{ id: 'MUSE', label: 'Muse ID (Resmi)' }]
+                                  : []),
+                                ...(hasOtaku
+                                  ? [{ id: 'OTAKUDESU', label: 'Otakudesu' }]
+                                  : []),
+                                ...(hasSameha
+                                  ? [{ id: 'SAMEHADAKU', label: 'Samehadaku' }]
+                                  : []),
+                              ] as Array<{
+                                id: 'ALL' | 'MUSE' | 'OTAKUDESU' | 'SAMEHADAKU';
+                                label: string;
+                              }>
+                            ).map((tab) => (
+                              <button
+                                key={tab.id}
+                                onClick={() => setServerSourceFilter(tab.id)}
+                                className={`px-2.5 py-1 rounded-md text-[11px] font-bold transition cursor-pointer ${
+                                  serverSourceFilter === tab.id
+                                    ? 'bg-white text-black'
+                                    : 'text-zinc-400 hover:text-white'
+                                }`}
+                              >
+                                {tab.label}
+                              </button>
+                            ))}
+                          </div>
+                        )}
+                      </div>
+
+                      <div className="flex flex-wrap items-center gap-2 max-h-36 overflow-y-auto no-scrollbar">
+                        {indexedSources.map(({ srv, originalIdx }) => {
+                          const isCurrentServer = originalIdx === selectedServerIdx;
+                          const cleanLabel = (srv.serverName || srv.label).replace(
+                            /^\[(Otakudesu|Samehadaku)\]\s*/i,
+                            ''
+                          );
+                          return (
+                            <button
+                              key={srv.id || `${srv.serverName || srv.label}-${originalIdx}`}
+                              onClick={() => {
+                                setSelectedServerIdx(originalIdx);
+                                setQualityWarning(null);
+                                setPlayerState((prev) =>
+                                  prev ? { ...prev, quality: srv.quality } : prev
+                                );
+                              }}
+                              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold border transition cursor-pointer ${
+                                isCurrentServer
+                                  ? 'bg-white text-black border-white shadow-sm'
+                                  : srv.isOfficial
+                                  ? 'bg-emerald-500/15 text-emerald-300 border-emerald-400/40 hover:bg-emerald-500/25'
+                                  : 'bg-white/[0.06] text-zinc-300 border-white/10 hover:bg-white/15 hover:text-white'
+                              }`}
+                            >
+                              {srv.isOfficial && <ShieldCheck className="w-3.5 h-3.5" />}
+                              <span>{cleanLabel}</span>
+                            </button>
+                          );
+                        })}
+                      </div>
+
+                      {playerOfficialLinks.length > 0 && (
+                        <div className="pt-2 border-t border-white/10 flex flex-wrap items-center justify-between gap-2">
+                          <span className="text-[11px] font-semibold text-zinc-400">
+                            Tautan Platform Resmi:
+                          </span>
+                          <div className="flex flex-wrap items-center gap-1.5">
+                            {playerOfficialLinks.map((link) => (
+                              <a
+                                key={`${link.name}-${link.url}`}
+                                href={link.url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-white/[0.06] hover:bg-white/15 border border-white/15 text-[11px] font-bold text-zinc-200 transition"
+                              >
+                                <span>{link.name}</span>
+                                <ExternalLink className="w-3 h-3" />
+                              </a>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+                    </div>
+                  );
+                })()}
+
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 sm:p-4 rounded-2xl bg-white/[0.04] border border-white/10">
                   <div className="flex items-center justify-between sm:justify-start gap-3 text-xs text-zinc-300">
                     <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white/10 font-semibold text-white">
@@ -3668,6 +4715,7 @@ export default function App() {
                 <div className="space-y-2 overflow-y-auto no-scrollbar pr-1">
                   {activeSeason.episodes.map((ep, idx) => {
                     const isCurrent = idx === playerState.episodeIndex;
+                    const hasMuseEp = ep.sources.some((s) => s.isOfficial);
                     return (
                       <button
                         key={ep.id}
@@ -3696,7 +4744,14 @@ export default function App() {
                           {ep.number}
                         </span>
                         <div className="min-w-0 flex-1">
-                          <p className="text-xs truncate">{ep.title}</p>
+                          <div className="flex items-center gap-1.5">
+                            <p className="text-xs truncate">{ep.title}</p>
+                            {hasMuseEp && !isCurrent && (
+                              <span className="flex-none px-1.5 py-0.2 rounded bg-emerald-500/20 text-emerald-300 text-[9px] font-black">
+                                MUSE
+                              </span>
+                            )}
+                          </div>
                           <p
                             className={`text-[10px] mt-0.5 ${
                               isCurrent ? 'text-zinc-700' : 'text-zinc-400'
@@ -3714,38 +4769,15 @@ export default function App() {
             </div>
           </div>
         )}
-      {}
       <footer className="border-t border-white/10 bg-[#050505]">
-        <div className="max-w-[1440px] mx-auto px-4 sm:px-10 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
-          <div className="flex items-center gap-2.5">
-            <span className="font-black text-sm tracking-wider text-white">
-              Σ-Stream
-            </span>
-            <span className="text-zinc-600">•</span>
-            <span className="font-semibold text-zinc-400">
-              Σ SERIES & Σ MOVIE Ecosystem
-            </span>
-          </div>
-          <div className="flex flex-wrap items-center justify-center gap-4 text-zinc-400">
-            <button
-              onClick={() => {
-                setActiveNav('Elitis');
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-              }}
-              className="hover:text-white transition cursor-pointer"
-            >
-              Kurasi Elitis
-            </button>
-            <span>•</span>
-            <button
-              onClick={() => setHistoryOpen(true)}
-              className="hover:text-white transition cursor-pointer"
-            >
-              Riwayat Tontonan ({watchHistory.length})
-            </button>
-            <span>•</span>
-            <span>Monochrome Glass UI • Powered by AniList</span>
-          </div>
+        <div className="max-w-[1440px] mx-auto px-4 sm:px-10 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
+          <span className="font-black text-sm tracking-wider text-white">Σ-Stream</span>
+          <button
+            onClick={() => setHistoryOpen(true)}
+            className="text-zinc-400 hover:text-white transition cursor-pointer"
+          >
+            Riwayat Tontonan ({watchHistory.length})
+          </button>
         </div>
       </footer>
     </div>

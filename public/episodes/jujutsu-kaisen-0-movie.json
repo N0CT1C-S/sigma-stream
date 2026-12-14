@@ -1,0 +1,24 @@
+{
+  "id": "jujutsu-kaisen-0-movie",
+  "title": "Jujutsu Kaisen 0 Movie",
+  "total": 1,
+  "episodes": [
+    {
+      "number": 1,
+      "title": "Full Movie Subtitle Indonesia",
+      "duration": "1j 45m",
+      "synopsis": "Yuta Okkotsu adalah siswa SMA yang dihantui oleh arwah terkutuk teman masa kecilnya, Rika Orimoto. Satoru Gojo membawanya ke SMA Jujutsu Tokyo untuk belajar mengendalikan kutukan tersebut.",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131573-rPlmo13313.jpg",
+      "servers": [
+        {
+          "serverName": "[Movie HD] Acefile 1080p",
+          "quality": "1080p FHD",
+          "url": "https://acefile.co/player/85417660/",
+          "embedUrl": "https://acefile.co/player/85417660/"
+        }
+      ],
+      "url": "https://acefile.co/player/85417660/",
+      "embedUrl": "https://acefile.co/player/85417660/"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "another-world",
+  "title": "Another World",
+  "total": 1,
+  "episodes": [
+    {
+      "number": 1,
+      "title": "Another World",
+      "duration": "110m",
+      "synopsis": "Spin-off dari anime movie Hello World, bercerita tentang pertemuan antara Naomi Katagaki dengan Ruri Ichigyou semasa SMA.",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx111733-0nvIm7cJ7BGq.jpg",
+      "url": "https://videonode.de/iframe3/p2p/Yi9khj7v-9diul1i9E3JKQ",
+      "embedUrl": "https://videonode.de/iframe3/p2p/Yi9khj7v-9diul1i9E3JKQ",
+      "servers": [
+        {
+          "serverName": "LK21 P2P",
+          "quality": "1080p FHD",
+          "url": "https://videonode.de/iframe3/p2p/Yi9khj7v-9diul1i9E3JKQ",
+          "embedUrl": "https://videonode.de/iframe3/p2p/Yi9khj7v-9diul1i9E3JKQ"
+        },
+        {
+          "serverName": "LK21 CAST",
+          "quality": "1080p FHD",
+          "url": "https://videonode.de/iframe3/cast/q9RR9Tlrh7tG3WFHyF3w-A",
+          "embedUrl": "https://videonode.de/iframe3/cast/q9RR9Tlrh7tG3WFHyF3w-A"
+        },
+        {
+          "serverName": "LK21 HYDRAX",
+          "quality": "1080p FHD",
+          "url": "https://videonode.de/iframe3/hydrax/zSrfWXlWGFxr9es61WYIMA",
+          "embedUrl": "https://videonode.de/iframe3/hydrax/zSrfWXlWGFxr9es61WYIMA"
+        }
+      ]
+    }
+  ]
+}
