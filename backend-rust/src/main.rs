@@ -1,12 +1,14 @@
 use axum::{
-    extract::Query,
+    extract::{Path, Query},
     http::{header, StatusCode},
     response::IntoResponse,
     routing::get,
     Json, Router,
 };
 use serde::{Deserialize, Serialize};
+use serde_json::Value;
 use std::fs;
+use std::path::PathBuf;
 use tower_http::cors::CorsLayer;
 
 #[derive(Serialize)]
@@ -20,11 +22,46 @@ struct ProxyQuery {
     url: String,
 }
 
+fn public_dir() -> PathBuf {
+    let local = PathBuf::from("../public");
+    if local.exists() {
+        local
+    } else {
+        PathBuf::from("public")
+    }
+}
+
 async fn health() -> Json<HealthResponse> {
     Json(HealthResponse {
         status: "ok".to_string(),
         service: "sigma-stream-backend".to_string(),
     })
+}
+
+async fn get_catalog() -> impl IntoResponse {
+    let path = public_dir().join("catalog.json");
+    match fs::read_to_string(path) {
+        Ok(raw) => match serde_json::from_str::<Value>(&raw) {
+            Ok(data) => (StatusCode::OK, Json(data)).into_response(),
+            Err(_) => (StatusCode::INTERNAL_SERVER_ERROR, "catalog.json rusak").into_response(),
+        },
+        Err(_) => (StatusCode::NOT_FOUND, "catalog.json tidak ditemukan").into_response(),
+    }
+}
+
+async fn get_episodes(Path(id): Path<String>) -> impl IntoResponse {
+    let safe_id: String = id
+        .chars()
+        .filter(|c| c.is_ascii_alphanumeric() || *c == '-' || *c == '_')
+        .collect();
+    let path = public_dir().join("episodes").join(format!("{}.json", safe_id));
+    match fs::read_to_string(path) {
+        Ok(raw) => match serde_json::from_str::<Value>(&raw) {
+            Ok(data) => (StatusCode::OK, Json(data)).into_response(),
+            Err(_) => (StatusCode::INTERNAL_SERVER_ERROR, "file episode rusak").into_response(),
+        },
+        Err(_) => (StatusCode::NOT_FOUND, "episode tidak ditemukan").into_response(),
+    }
 }
 
 async fn list_titles() -> impl IntoResponse {
@@ -64,6 +101,8 @@ async fn proxy_stream(Query(params): Query<ProxyQuery>) -> impl IntoResponse {
 async fn main() {
     let app = Router::new()
         .route("/api/health", get(health))
+        .route("/api/catalog", get(get_catalog))
+        .route("/api/episodes/{id}", get(get_episodes))
         .route("/api/titles", get(list_titles))
         .route("/api/proxy", get(proxy_stream))
         .layer(CorsLayer::permissive());
