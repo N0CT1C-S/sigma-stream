@@ -1,10 +1,10 @@
 {
   "id": "yowaki-max",
   "title": "Yowaki Max",
-  "total": 10,
+  "total": 12,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "Yowaki Max Episode 1 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yowaki Max — Yowaki Max Episode 1 Subtitle Indonesia",
@@ -14,7 +14,7 @@
       "servers": []
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "Yowaki Max Episode 2 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yowaki Max — Yowaki Max Episode 2 Subtitle Indonesia",
@@ -24,7 +24,7 @@
       "servers": []
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "Yowaki Max Episode 3 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yowaki Max — Yowaki Max Episode 3 Subtitle Indonesia",
@@ -34,7 +34,7 @@
       "servers": []
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "Yowaki Max Episode 4 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yowaki Max — Yowaki Max Episode 4 Subtitle Indonesia",
@@ -44,7 +44,7 @@
       "servers": []
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "Yowaki Max Episode 5 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yowaki Max — Yowaki Max Episode 5 Subtitle Indonesia",
@@ -54,7 +54,7 @@
       "servers": []
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "Yowaki Max Episode 6 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yowaki Max — Yowaki Max Episode 6 Subtitle Indonesia",
@@ -64,7 +64,7 @@
       "servers": []
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "Yowaki Max Episode 7 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yowaki Max — Yowaki Max Episode 7 Subtitle Indonesia",
@@ -74,7 +74,7 @@
       "servers": []
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "Yowaki Max Episode 8 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yowaki Max — Yowaki Max Episode 8 Subtitle Indonesia",
@@ -84,7 +84,7 @@
       "servers": []
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "Yowaki Max Episode 9 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yowaki Max — Yowaki Max Episode 9 Subtitle Indonesia",
@@ -94,7 +94,7 @@
       "servers": []
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "Yowaki Max Episode 10 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yowaki Max — Yowaki Max Episode 10 Subtitle Indonesia",
@@ -102,6 +102,40 @@
       "url": "",
       "embedUrl": "",
       "servers": []
+    },
+    {
+      "number": 11.0,
+      "title": "11 Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta Episode 11 Subtitle Indonesia Sub December 13, 2026",
+      "duration": "24m",
+      "synopsis": "Yowaki Max — 11 Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta Episode 11 Subtitle Indonesia Sub December 13, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200455-P3XStRQMJ7Di.png",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dw9F8zN_uJY8Bxd5H3eDh75Aq1q5XWBa2Jn8I1cUY7mmpB_8Iu6M00T77WS1wBr3kRJ7gl94pj6-VnjJ1UHL4UqvPbA5Xh36cJ_LIa2H_ipP6lkasEsUxRf_kYn6bq0R_fQewA",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw9F8zN_uJY8Bxd5H3eDh75Aq1q5XWBa2Jn8I1cUY7mmpB_8Iu6M00T77WS1wBr3kRJ7gl94pj6-VnjJ1UHL4UqvPbA5Xh36cJ_LIa2H_ipP6lkasEsUxRf_kYn6bq0R_fQewA",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dw9F8zN_uJY8Bxd5H3eDh75Aq1q5XWBa2Jn8I1cUY7mmpB_8Iu6M00T77WS1wBr3kRJ7gl94pj6-VnjJ1UHL4UqvPbA5Xh36cJ_LIa2H_ipP6lkasEsUxRf_kYn6bq0R_fQewA",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw9F8zN_uJY8Bxd5H3eDh75Aq1q5XWBa2Jn8I1cUY7mmpB_8Iu6M00T77WS1wBr3kRJ7gl94pj6-VnjJ1UHL4UqvPbA5Xh36cJ_LIa2H_ipP6lkasEsUxRf_kYn6bq0R_fQewA"
+        }
+      ]
+    },
+    {
+      "number": 12.0,
+      "title": "12 Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta Episode 12 Subtitle Indonesia Sub December 20, 2026",
+      "duration": "24m",
+      "synopsis": "Yowaki Max — 12 Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta Episode 12 Subtitle Indonesia Sub December 20, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200455-P3XStRQMJ7Di.png",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxyCqWFTZOQmwe4BrAj3dGz5yN2iEvnaozM7OKtGa68jN2MGlL_BNBQzpujUEDe3YgoQ65g698nrhQy1KBFaIqU35L_jZjTf2nt0TnoU0kJIe3e4wjzti1Sq05vqEqroQerxtM",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxyCqWFTZOQmwe4BrAj3dGz5yN2iEvnaozM7OKtGa68jN2MGlL_BNBQzpujUEDe3YgoQ65g698nrhQy1KBFaIqU35L_jZjTf2nt0TnoU0kJIe3e4wjzti1Sq05vqEqroQerxtM",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxyCqWFTZOQmwe4BrAj3dGz5yN2iEvnaozM7OKtGa68jN2MGlL_BNBQzpujUEDe3YgoQ65g698nrhQy1KBFaIqU35L_jZjTf2nt0TnoU0kJIe3e4wjzti1Sq05vqEqroQerxtM",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxyCqWFTZOQmwe4BrAj3dGz5yN2iEvnaozM7OKtGa68jN2MGlL_BNBQzpujUEDe3YgoQ65g698nrhQy1KBFaIqU35L_jZjTf2nt0TnoU0kJIe3e4wjzti1Sq05vqEqroQerxtM"
+        }
+      ]
     }
   ]
 }

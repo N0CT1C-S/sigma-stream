@@ -4,7 +4,7 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "Yani Neko Episode 1 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yani Neko — Yani Neko Episode 1 Subtitle Indonesia",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "Yani Neko Episode 2 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yani Neko — Yani Neko Episode 2 Subtitle Indonesia",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "Yani Neko Episode 3 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yani Neko — Yani Neko Episode 3 Subtitle Indonesia",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "Yani Neko Episode 4 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yani Neko — Yani Neko Episode 4 Subtitle Indonesia",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "Yani Neko Episode 5 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yani Neko — Yani Neko Episode 5 Subtitle Indonesia",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "Yani Neko Episode 6 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yani Neko — Yani Neko Episode 6 Subtitle Indonesia",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "Yani Neko Episode 7 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yani Neko — Yani Neko Episode 7 Subtitle Indonesia",
@@ -123,54 +123,89 @@
       ]
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "Yani Neko Episode 8 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yani Neko — Yani Neko Episode 8 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Yani-Neko.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dyKEEdwK0oHFYcKf_lNyillUkuXzm6ZdxXqK3XSnd-8pw1mH0kUNtQ2_ahWeaTyCVzETj_N_pMuwAl9btwqYcBL7ktxNR0w8TerTbfPf528j7dpALV6CquJY9BYYrun8aoVF2_8",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyKEEdwK0oHFYcKf_lNyillUkuXzm6ZdxXqK3XSnd-8pw1mH0kUNtQ2_ahWeaTyCVzETj_N_pMuwAl9btwqYcBL7ktxNR0w8TerTbfPf528j7dpALV6CquJY9BYYrun8aoVF2_8",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyKEEdwK0oHFYcKf_lNyillUkuXzm6ZdxXqK3XSnd-8pw1mH0kUNtQ2_ahWeaTyCVzETj_N_pMuwAl9btwqYcBL7ktxNR0w8TerTbfPf528j7dpALV6CquJY9BYYrun8aoVF2_8",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyKEEdwK0oHFYcKf_lNyillUkuXzm6ZdxXqK3XSnd-8pw1mH0kUNtQ2_ahWeaTyCVzETj_N_pMuwAl9btwqYcBL7ktxNR0w8TerTbfPf528j7dpALV6CquJY9BYYrun8aoVF2_8"
+        }
+      ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "Yani Neko Episode 9 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yani Neko — Yani Neko Episode 9 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Yani-Neko.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwy03INDUvhJf7IoUPKZV3C167XewdOUIbK8t5Rn37BOrtJtFMO-NHQYQ2wNE6n96TeuhS0CYNThNPkm0BK70QeJ2y5recI24VYnPSdF8aTdU0LKlKQMsNFaXEGcxT0OUJPRcn2",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwy03INDUvhJf7IoUPKZV3C167XewdOUIbK8t5Rn37BOrtJtFMO-NHQYQ2wNE6n96TeuhS0CYNThNPkm0BK70QeJ2y5recI24VYnPSdF8aTdU0LKlKQMsNFaXEGcxT0OUJPRcn2",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwy03INDUvhJf7IoUPKZV3C167XewdOUIbK8t5Rn37BOrtJtFMO-NHQYQ2wNE6n96TeuhS0CYNThNPkm0BK70QeJ2y5recI24VYnPSdF8aTdU0LKlKQMsNFaXEGcxT0OUJPRcn2",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwy03INDUvhJf7IoUPKZV3C167XewdOUIbK8t5Rn37BOrtJtFMO-NHQYQ2wNE6n96TeuhS0CYNThNPkm0BK70QeJ2y5recI24VYnPSdF8aTdU0LKlKQMsNFaXEGcxT0OUJPRcn2"
+        }
+      ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "Yani Neko Episode 10 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yani Neko — Yani Neko Episode 10 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Yani-Neko.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dx8WE3l-BlOtSKVSpUDhEBydDhMPbo_9OdbBgRSsmGgwlY-6jYtPNR157gILbVkj9e5KJ-Qjl2Nz0wqpH3SCcFNtL0pSHztZcHQQweyjXb9P-R1r-ZN8iXpBvzhtktsAJwWZ7Y7",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx8WE3l-BlOtSKVSpUDhEBydDhMPbo_9OdbBgRSsmGgwlY-6jYtPNR157gILbVkj9e5KJ-Qjl2Nz0wqpH3SCcFNtL0pSHztZcHQQweyjXb9P-R1r-ZN8iXpBvzhtktsAJwWZ7Y7",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dx8WE3l-BlOtSKVSpUDhEBydDhMPbo_9OdbBgRSsmGgwlY-6jYtPNR157gILbVkj9e5KJ-Qjl2Nz0wqpH3SCcFNtL0pSHztZcHQQweyjXb9P-R1r-ZN8iXpBvzhtktsAJwWZ7Y7",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx8WE3l-BlOtSKVSpUDhEBydDhMPbo_9OdbBgRSsmGgwlY-6jYtPNR157gILbVkj9e5KJ-Qjl2Nz0wqpH3SCcFNtL0pSHztZcHQQweyjXb9P-R1r-ZN8iXpBvzhtktsAJwWZ7Y7"
+        }
+      ]
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "Yani Neko Episode 11 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yani Neko — Yani Neko Episode 11 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Yani-Neko.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxIE-sFai1ThlTFJeMzriBWGEWpwwAYJOuvzhPtPt_c8WSonWpsr_dL-eY4dOi-43H8_zRy_QrjUhr55LxkGPqRMIxYLcUlNpPKH1SMO88PBYflafSG02UScNuH2C-7ybU6_SI",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxIE-sFai1ThlTFJeMzriBWGEWpwwAYJOuvzhPtPt_c8WSonWpsr_dL-eY4dOi-43H8_zRy_QrjUhr55LxkGPqRMIxYLcUlNpPKH1SMO88PBYflafSG02UScNuH2C-7ybU6_SI",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxIE-sFai1ThlTFJeMzriBWGEWpwwAYJOuvzhPtPt_c8WSonWpsr_dL-eY4dOi-43H8_zRy_QrjUhr55LxkGPqRMIxYLcUlNpPKH1SMO88PBYflafSG02UScNuH2C-7ybU6_SI",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxIE-sFai1ThlTFJeMzriBWGEWpwwAYJOuvzhPtPt_c8WSonWpsr_dL-eY4dOi-43H8_zRy_QrjUhr55LxkGPqRMIxYLcUlNpPKH1SMO88PBYflafSG02UScNuH2C-7ybU6_SI"
+        }
+      ]
     },
     {
-      "number": 12,
+      "number": 12.0,
       "title": "Yani Neko Episode 12 (End) Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yani Neko — Yani Neko Episode 12 (End) Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Yani-Neko.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dx6IjKE1AjGYT8Ch9aLvpGGXNiu_q_VZ2S0QbCEUHLc1r2f72cdqPzt2MgVJE_rzXc-tZk1gxtWlLdvCaAh1mvbuLeLDvFmdrn7aSpFG7puFTpA_zm6f2WRaaSxZQVmBmYZE90",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx6IjKE1AjGYT8Ch9aLvpGGXNiu_q_VZ2S0QbCEUHLc1r2f72cdqPzt2MgVJE_rzXc-tZk1gxtWlLdvCaAh1mvbuLeLDvFmdrn7aSpFG7puFTpA_zm6f2WRaaSxZQVmBmYZE90",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dx6IjKE1AjGYT8Ch9aLvpGGXNiu_q_VZ2S0QbCEUHLc1r2f72cdqPzt2MgVJE_rzXc-tZk1gxtWlLdvCaAh1mvbuLeLDvFmdrn7aSpFG7puFTpA_zm6f2WRaaSxZQVmBmYZE90",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx6IjKE1AjGYT8Ch9aLvpGGXNiu_q_VZ2S0QbCEUHLc1r2f72cdqPzt2MgVJE_rzXc-tZk1gxtWlLdvCaAh1mvbuLeLDvFmdrn7aSpFG7puFTpA_zm6f2WRaaSxZQVmBmYZE90"
+        }
+      ]
     }
   ]
 }

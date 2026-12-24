@@ -4,124 +4,208 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "Dead Account Episode 1 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Dead Account — Dead Account Episode 1 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154192.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCovgxMqKoyg/UPIe7uHVv3IpCR/h9bbIL4i5cdZ4YBkH9+Lnn9DyAjq5h8XADg9nieaV6wEsUu4vLrq77hwxpmp2j9hCfRB3k9oIskcYeqtcHHdd7YjWqrSi3lHu6pB4I89EYapPZm3r6K8zDaIfExBOKITCBnKC1RyOrrOHf2V5NNVMFnAqYjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq",
+      "embedUrl": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCovgxMqKoyg/UPIe7uHVv3IpCR/h9bbIL4i5cdZ4YBkH9+Lnn9DyAjq5h8XADg9nieaV6wEsUu4vLrq77hwxpmp2j9hCfRB3k9oIskcYeqtcHHdd7YjWqrSi3lHu6pB4I89EYapPZm3r6K8zDaIfExBOKITCBnKC1RyOrrOHf2V5NNVMFnAqYjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCovgxMqKoyg/UPIe7uHVv3IpCR/h9bbIL4i5cdZ4YBkH9+Lnn9DyAjq5h8XADg9nieaV6wEsUu4vLrq77hwxpmp2j9hCfRB3k9oIskcYeqtcHHdd7YjWqrSi3lHu6pB4I89EYapPZm3r6K8zDaIfExBOKITCBnKC1RyOrrOHf2V5NNVMFnAqYjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq",
+          "embedUrl": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCovgxMqKoyg/UPIe7uHVv3IpCR/h9bbIL4i5cdZ4YBkH9+Lnn9DyAjq5h8XADg9nieaV6wEsUu4vLrq77hwxpmp2j9hCfRB3k9oIskcYeqtcHHdd7YjWqrSi3lHu6pB4I89EYapPZm3r6K8zDaIfExBOKITCBnKC1RyOrrOHf2V5NNVMFnAqYjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq"
+        }
+      ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "Dead Account Episode 2 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Dead Account — Dead Account Episode 2 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154192.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dzol453CfV16-MBncCP4ud6xahOwTSavwMUHSEpUYDlBbY5EWHL47nC6nK9gBY5pIuUO51z8_qCcwrSn82apG3U6oIBPAw-zfUnbuePY4RgzB4cF0EBAjeYjiESMUZh03QsVdpK",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzol453CfV16-MBncCP4ud6xahOwTSavwMUHSEpUYDlBbY5EWHL47nC6nK9gBY5pIuUO51z8_qCcwrSn82apG3U6oIBPAw-zfUnbuePY4RgzB4cF0EBAjeYjiESMUZh03QsVdpK",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzol453CfV16-MBncCP4ud6xahOwTSavwMUHSEpUYDlBbY5EWHL47nC6nK9gBY5pIuUO51z8_qCcwrSn82apG3U6oIBPAw-zfUnbuePY4RgzB4cF0EBAjeYjiESMUZh03QsVdpK",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzol453CfV16-MBncCP4ud6xahOwTSavwMUHSEpUYDlBbY5EWHL47nC6nK9gBY5pIuUO51z8_qCcwrSn82apG3U6oIBPAw-zfUnbuePY4RgzB4cF0EBAjeYjiESMUZh03QsVdpK"
+        }
+      ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "Dead Account Episode 3 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Dead Account — Dead Account Episode 3 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154192.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwJkalh05FhvgkJ00olbJLBj-AErV_ApuXgoAThSGycHw-IdDKolR7xw911cWZqjJayAl79TA-zZ2brNrKKQn2VHGDHHxxi8og14PlKbwk3ob_P_qX2DNJNyj6gjObQYUvNNKsH",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwJkalh05FhvgkJ00olbJLBj-AErV_ApuXgoAThSGycHw-IdDKolR7xw911cWZqjJayAl79TA-zZ2brNrKKQn2VHGDHHxxi8og14PlKbwk3ob_P_qX2DNJNyj6gjObQYUvNNKsH",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwJkalh05FhvgkJ00olbJLBj-AErV_ApuXgoAThSGycHw-IdDKolR7xw911cWZqjJayAl79TA-zZ2brNrKKQn2VHGDHHxxi8og14PlKbwk3ob_P_qX2DNJNyj6gjObQYUvNNKsH",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwJkalh05FhvgkJ00olbJLBj-AErV_ApuXgoAThSGycHw-IdDKolR7xw911cWZqjJayAl79TA-zZ2brNrKKQn2VHGDHHxxi8og14PlKbwk3ob_P_qX2DNJNyj6gjObQYUvNNKsH"
+        }
+      ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "Dead Account Episode 4 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Dead Account — Dead Account Episode 4 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154192.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dx5zCFUKM7Gmqbtg1RuqZ9xTKzWzAKs8QzdVNWPJFzhPLd1nU5QLqGnjiMHTjq2imnZbqsvI8RnqGXyU4jpggBp2pJmdbjXibR3jt8hWCZcgqoffkgOojiudbGwp1MzaTREFhk",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx5zCFUKM7Gmqbtg1RuqZ9xTKzWzAKs8QzdVNWPJFzhPLd1nU5QLqGnjiMHTjq2imnZbqsvI8RnqGXyU4jpggBp2pJmdbjXibR3jt8hWCZcgqoffkgOojiudbGwp1MzaTREFhk",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dx5zCFUKM7Gmqbtg1RuqZ9xTKzWzAKs8QzdVNWPJFzhPLd1nU5QLqGnjiMHTjq2imnZbqsvI8RnqGXyU4jpggBp2pJmdbjXibR3jt8hWCZcgqoffkgOojiudbGwp1MzaTREFhk",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx5zCFUKM7Gmqbtg1RuqZ9xTKzWzAKs8QzdVNWPJFzhPLd1nU5QLqGnjiMHTjq2imnZbqsvI8RnqGXyU4jpggBp2pJmdbjXibR3jt8hWCZcgqoffkgOojiudbGwp1MzaTREFhk"
+        }
+      ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "Dead Account Episode 5 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Dead Account — Dead Account Episode 5 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154192.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dzC-LEa2tDX74DiTY1pDx7szsWXSvZqw01Kc6damA8Ly7BmPN8dXQ7vkrCEvAaNjzUuVGrNzMd1i0Vyx7M6huyyYbZ64K0FSULoaPf7F7RH-pTCMpMP2D1MiBTqZDsBWPeD-TA",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzC-LEa2tDX74DiTY1pDx7szsWXSvZqw01Kc6damA8Ly7BmPN8dXQ7vkrCEvAaNjzUuVGrNzMd1i0Vyx7M6huyyYbZ64K0FSULoaPf7F7RH-pTCMpMP2D1MiBTqZDsBWPeD-TA",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzC-LEa2tDX74DiTY1pDx7szsWXSvZqw01Kc6damA8Ly7BmPN8dXQ7vkrCEvAaNjzUuVGrNzMd1i0Vyx7M6huyyYbZ64K0FSULoaPf7F7RH-pTCMpMP2D1MiBTqZDsBWPeD-TA",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzC-LEa2tDX74DiTY1pDx7szsWXSvZqw01Kc6damA8Ly7BmPN8dXQ7vkrCEvAaNjzUuVGrNzMd1i0Vyx7M6huyyYbZ64K0FSULoaPf7F7RH-pTCMpMP2D1MiBTqZDsBWPeD-TA"
+        }
+      ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "Dead Account Episode 6 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Dead Account — Dead Account Episode 6 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154192.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxs8H0CdUvrwCJGK6Xu0BZaceeR7pNMQR_jqGALq-g1cq-3meo4fuJK5XywKiDejQWmqwXxHOwuT6YVhcSy16-btASuQThWucLO2Ty-dTIm2XeeOaCjUO9IR2AEA8mL_LWRdmM",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxs8H0CdUvrwCJGK6Xu0BZaceeR7pNMQR_jqGALq-g1cq-3meo4fuJK5XywKiDejQWmqwXxHOwuT6YVhcSy16-btASuQThWucLO2Ty-dTIm2XeeOaCjUO9IR2AEA8mL_LWRdmM",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxs8H0CdUvrwCJGK6Xu0BZaceeR7pNMQR_jqGALq-g1cq-3meo4fuJK5XywKiDejQWmqwXxHOwuT6YVhcSy16-btASuQThWucLO2Ty-dTIm2XeeOaCjUO9IR2AEA8mL_LWRdmM",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxs8H0CdUvrwCJGK6Xu0BZaceeR7pNMQR_jqGALq-g1cq-3meo4fuJK5XywKiDejQWmqwXxHOwuT6YVhcSy16-btASuQThWucLO2Ty-dTIm2XeeOaCjUO9IR2AEA8mL_LWRdmM"
+        }
+      ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "Dead Account Episode 7 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Dead Account — Dead Account Episode 7 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154192.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxq6nzzuX-9QfuCUuLKdxQtVxfDuoUk9uItoEMK4RFdxeoNSAHTaob-Ro0yuR7wNjlB6xiqHxqVB9kmZTKiwZm_yUTR5JFl9VW4_BHilFo0RaNCvrSbWV5Zsr6Xj_0uwMbDql0",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxq6nzzuX-9QfuCUuLKdxQtVxfDuoUk9uItoEMK4RFdxeoNSAHTaob-Ro0yuR7wNjlB6xiqHxqVB9kmZTKiwZm_yUTR5JFl9VW4_BHilFo0RaNCvrSbWV5Zsr6Xj_0uwMbDql0",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxq6nzzuX-9QfuCUuLKdxQtVxfDuoUk9uItoEMK4RFdxeoNSAHTaob-Ro0yuR7wNjlB6xiqHxqVB9kmZTKiwZm_yUTR5JFl9VW4_BHilFo0RaNCvrSbWV5Zsr6Xj_0uwMbDql0",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxq6nzzuX-9QfuCUuLKdxQtVxfDuoUk9uItoEMK4RFdxeoNSAHTaob-Ro0yuR7wNjlB6xiqHxqVB9kmZTKiwZm_yUTR5JFl9VW4_BHilFo0RaNCvrSbWV5Zsr6Xj_0uwMbDql0"
+        }
+      ]
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "Dead Account Episode 8 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Dead Account — Dead Account Episode 8 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154192.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dyg-JBJsBeQ16K0tz7G75rvW2JfNWcWCp6PXUHiYcpY-93xE_H8lcME6M2g3HLWbJYnjf7Jh5px7E23zKzUOaT_Iw9H2bHaR0MYGYqiU4X8p8A1kPSD-KfR9y1RKSxT2lY4ck0o",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyg-JBJsBeQ16K0tz7G75rvW2JfNWcWCp6PXUHiYcpY-93xE_H8lcME6M2g3HLWbJYnjf7Jh5px7E23zKzUOaT_Iw9H2bHaR0MYGYqiU4X8p8A1kPSD-KfR9y1RKSxT2lY4ck0o",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyg-JBJsBeQ16K0tz7G75rvW2JfNWcWCp6PXUHiYcpY-93xE_H8lcME6M2g3HLWbJYnjf7Jh5px7E23zKzUOaT_Iw9H2bHaR0MYGYqiU4X8p8A1kPSD-KfR9y1RKSxT2lY4ck0o",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyg-JBJsBeQ16K0tz7G75rvW2JfNWcWCp6PXUHiYcpY-93xE_H8lcME6M2g3HLWbJYnjf7Jh5px7E23zKzUOaT_Iw9H2bHaR0MYGYqiU4X8p8A1kPSD-KfR9y1RKSxT2lY4ck0o"
+        }
+      ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "Dead Account Episode 9 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Dead Account — Dead Account Episode 9 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154192.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwnnYeDcWV6C8FkqrshnbERJXIrN7OnElrDB044epEvSIMC9weGfqCxd8YWjTcIUqQXcEhI1zqZCtQFnet-9rBqCbKUuIHKnzSgYuAo93IXHfkII1XYScODVI1qBdQGYMmd388",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwnnYeDcWV6C8FkqrshnbERJXIrN7OnElrDB044epEvSIMC9weGfqCxd8YWjTcIUqQXcEhI1zqZCtQFnet-9rBqCbKUuIHKnzSgYuAo93IXHfkII1XYScODVI1qBdQGYMmd388",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwnnYeDcWV6C8FkqrshnbERJXIrN7OnElrDB044epEvSIMC9weGfqCxd8YWjTcIUqQXcEhI1zqZCtQFnet-9rBqCbKUuIHKnzSgYuAo93IXHfkII1XYScODVI1qBdQGYMmd388",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwnnYeDcWV6C8FkqrshnbERJXIrN7OnElrDB044epEvSIMC9weGfqCxd8YWjTcIUqQXcEhI1zqZCtQFnet-9rBqCbKUuIHKnzSgYuAo93IXHfkII1XYScODVI1qBdQGYMmd388"
+        }
+      ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "Dead Account Episode 10 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Dead Account — Dead Account Episode 10 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154192.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwYWZZtj_7dTFGdwfx09OQ-2BCCBG7S3aOGhRJ4eJktrd7LNpcoXbbAotToX60gy2_ZFmP73jg2fW5MEAH0Gd4tBRCueC6357UwUkg2cwGLmbzNM72yGtc8He_4DyO6ljPQwVo",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwYWZZtj_7dTFGdwfx09OQ-2BCCBG7S3aOGhRJ4eJktrd7LNpcoXbbAotToX60gy2_ZFmP73jg2fW5MEAH0Gd4tBRCueC6357UwUkg2cwGLmbzNM72yGtc8He_4DyO6ljPQwVo",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwYWZZtj_7dTFGdwfx09OQ-2BCCBG7S3aOGhRJ4eJktrd7LNpcoXbbAotToX60gy2_ZFmP73jg2fW5MEAH0Gd4tBRCueC6357UwUkg2cwGLmbzNM72yGtc8He_4DyO6ljPQwVo",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwYWZZtj_7dTFGdwfx09OQ-2BCCBG7S3aOGhRJ4eJktrd7LNpcoXbbAotToX60gy2_ZFmP73jg2fW5MEAH0Gd4tBRCueC6357UwUkg2cwGLmbzNM72yGtc8He_4DyO6ljPQwVo"
+        }
+      ]
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "Dead Account Episode 11 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Dead Account — Dead Account Episode 11 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154192.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dyDbxdVotjB1ZjY3Oa4H852wTsUCMzmjwxLA7Aud5om-Dik_rFGLs27eJyi3b1TvO3UzrYOjrmDkDxMoZr2_SYzkInd_XJz857zljV2Yp_Bic40gDNzAJVl6CCyIdIMKPgZQBg&origin=",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyDbxdVotjB1ZjY3Oa4H852wTsUCMzmjwxLA7Aud5om-Dik_rFGLs27eJyi3b1TvO3UzrYOjrmDkDxMoZr2_SYzkInd_XJz857zljV2Yp_Bic40gDNzAJVl6CCyIdIMKPgZQBg&origin=",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyDbxdVotjB1ZjY3Oa4H852wTsUCMzmjwxLA7Aud5om-Dik_rFGLs27eJyi3b1TvO3UzrYOjrmDkDxMoZr2_SYzkInd_XJz857zljV2Yp_Bic40gDNzAJVl6CCyIdIMKPgZQBg&origin=",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyDbxdVotjB1ZjY3Oa4H852wTsUCMzmjwxLA7Aud5om-Dik_rFGLs27eJyi3b1TvO3UzrYOjrmDkDxMoZr2_SYzkInd_XJz857zljV2Yp_Bic40gDNzAJVl6CCyIdIMKPgZQBg&origin="
+        }
+      ]
     },
     {
-      "number": 12,
+      "number": 12.0,
       "title": "Dead Account Episode 12 (End) Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Dead Account — Dead Account Episode 12 (End) Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154192.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dzaFgEQiRSbz_1qNhj57aCHKJj_51BREOVsraOmPKRrcme5fwVpa0hxWIRZ-Ffxcoj1yeTHCOz_6t66PtdsGMTKskUgMCRskqHqw_x7KsrQj2TY7VWf_7950u-aNJg8feu3PkNa&origin=k",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzaFgEQiRSbz_1qNhj57aCHKJj_51BREOVsraOmPKRrcme5fwVpa0hxWIRZ-Ffxcoj1yeTHCOz_6t66PtdsGMTKskUgMCRskqHqw_x7KsrQj2TY7VWf_7950u-aNJg8feu3PkNa&origin=k",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzaFgEQiRSbz_1qNhj57aCHKJj_51BREOVsraOmPKRrcme5fwVpa0hxWIRZ-Ffxcoj1yeTHCOz_6t66PtdsGMTKskUgMCRskqHqw_x7KsrQj2TY7VWf_7950u-aNJg8feu3PkNa&origin=k",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzaFgEQiRSbz_1qNhj57aCHKJj_51BREOVsraOmPKRrcme5fwVpa0hxWIRZ-Ffxcoj1yeTHCOz_6t66PtdsGMTKskUgMCRskqHqw_x7KsrQj2TY7VWf_7950u-aNJg8feu3PkNa&origin=k"
+        }
+      ]
     }
   ]
 }

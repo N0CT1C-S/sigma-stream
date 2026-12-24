@@ -1,10 +1,10 @@
 {
   "id": "zombie-sagashitemasu",
   "title": "#Zombie Sagashitemasu",
-  "total": 10,
+  "total": 11,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "Episode 1",
       "duration": "24m",
       "synopsis": "#Zombie Sagashitemasu — Episode 1.",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "Episode 2",
       "duration": "24m",
       "synopsis": "#Zombie Sagashitemasu — Episode 2.",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "Episode 3",
       "duration": "24m",
       "synopsis": "#Zombie Sagashitemasu — Episode 3.",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "Episode 4",
       "duration": "24m",
       "synopsis": "#Zombie Sagashitemasu — Episode 4.",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "Episode 5",
       "duration": "24m",
       "synopsis": "#Zombie Sagashitemasu — Episode 5.",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "Episode 6",
       "duration": "24m",
       "synopsis": "#Zombie Sagashitemasu — Episode 6.",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "Episode 7",
       "duration": "24m",
       "synopsis": "#Zombie Sagashitemasu — Episode 7.",
@@ -123,7 +123,7 @@
       ]
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "Episode 8",
       "duration": "24m",
       "synopsis": "#Zombie Sagashitemasu — Episode 8.",
@@ -140,7 +140,7 @@
       ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "Episode 9",
       "duration": "24m",
       "synopsis": "#Zombie Sagashitemasu — Episode 9.",
@@ -157,7 +157,7 @@
       ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "Episode 10",
       "duration": "24m",
       "synopsis": "#Zombie Sagashitemasu — Episode 10.",
@@ -170,6 +170,23 @@
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzZ6R7H_1R8rMMj8m0y52kJ0r19YPZntFYwjR5F5WIezh2WF1yPo2VsfR8hC9Cf3B4oSmBOjaZnhFxwp9v1xpuETw9F4dEIWbHDEl4RyoppNqM5-xlWUkgo5T5jPf36m3aFr1Y",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzZ6R7H_1R8rMMj8m0y52kJ0r19YPZntFYwjR5F5WIezh2WF1yPo2VsfR8hC9Cf3B4oSmBOjaZnhFxwp9v1xpuETw9F4dEIWbHDEl4RyoppNqM5-xlWUkgo5T5jPf36m3aFr1Y"
+        }
+      ]
+    },
+    {
+      "number": 11.0,
+      "title": "11 #Zombie Sagashitemasu Episode 11 Subtitle Indonesia Sub December 19, 2026",
+      "duration": "24m",
+      "synopsis": "#Zombie Sagashitemasu — 11 #Zombie Sagashitemasu Episode 11 Subtitle Indonesia Sub December 19, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199007-8R1HsnflnHJE.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxi-rv_P9Xe-SqX7TYSMWGc_ngThY7gqNKK3hV7X1DJc9ir2DGjLZn7L1S7PgqsVMUNmu4g90_G1EONwBQobrHK0fk6RePYLWF3HipdNl_JLEkyWzYsuYDLXrJM324yt0_oaOTu",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxi-rv_P9Xe-SqX7TYSMWGc_ngThY7gqNKK3hV7X1DJc9ir2DGjLZn7L1S7PgqsVMUNmu4g90_G1EONwBQobrHK0fk6RePYLWF3HipdNl_JLEkyWzYsuYDLXrJM324yt0_oaOTu",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxi-rv_P9Xe-SqX7TYSMWGc_ngThY7gqNKK3hV7X1DJc9ir2DGjLZn7L1S7PgqsVMUNmu4g90_G1EONwBQobrHK0fk6RePYLWF3HipdNl_JLEkyWzYsuYDLXrJM324yt0_oaOTu",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxi-rv_P9Xe-SqX7TYSMWGc_ngThY7gqNKK3hV7X1DJc9ir2DGjLZn7L1S7PgqsVMUNmu4g90_G1EONwBQobrHK0fk6RePYLWF3HipdNl_JLEkyWzYsuYDLXrJM324yt0_oaOTu"
         }
       ]
     }

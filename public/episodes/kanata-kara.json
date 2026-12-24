@@ -1,10 +1,10 @@
 {
   "id": "kanata-kara",
   "title": "Kanata kara",
-  "total": 11,
+  "total": 12,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "1 Kanata kara Episode 1 Subtitle Indonesia Sub November 9, 2026",
       "duration": "24m",
       "synopsis": "Kanata kara — 1 Kanata kara Episode 1 Subtitle Indonesia Sub November 9, 2026",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "2 Kanata kara Episode 2 Subtitle Indonesia Sub November 9, 2026",
       "duration": "24m",
       "synopsis": "Kanata kara — 2 Kanata kara Episode 2 Subtitle Indonesia Sub November 9, 2026",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "3 Kanata kara Episode 3 Subtitle Indonesia Sub November 9, 2026",
       "duration": "24m",
       "synopsis": "Kanata kara — 3 Kanata kara Episode 3 Subtitle Indonesia Sub November 9, 2026",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "4 Kanata kara Episode 4 Subtitle Indonesia Sub November 9, 2026",
       "duration": "24m",
       "synopsis": "Kanata kara — 4 Kanata kara Episode 4 Subtitle Indonesia Sub November 9, 2026",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "5 Kanata kara Episode 5 Subtitle Indonesia Sub November 9, 2026",
       "duration": "24m",
       "synopsis": "Kanata kara — 5 Kanata kara Episode 5 Subtitle Indonesia Sub November 9, 2026",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "6 Kanata kara Episode 6 Subtitle Indonesia Sub November 9, 2026",
       "duration": "24m",
       "synopsis": "Kanata kara — 6 Kanata kara Episode 6 Subtitle Indonesia Sub November 9, 2026",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "7 Kanata kara Episode 7 Subtitle Indonesia Sub November 9, 2026",
       "duration": "24m",
       "synopsis": "Kanata kara — 7 Kanata kara Episode 7 Subtitle Indonesia Sub November 9, 2026",
@@ -123,7 +123,7 @@
       ]
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "8 Kanata kara Episode 8 Subtitle Indonesia Sub November 22, 2026",
       "duration": "24m",
       "synopsis": "Kanata kara — 8 Kanata kara Episode 8 Subtitle Indonesia Sub November 22, 2026",
@@ -140,7 +140,7 @@
       ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "9 Kanata kara Episode 9 Subtitle Indonesia Sub November 23, 2026",
       "duration": "24m",
       "synopsis": "Kanata kara — 9 Kanata kara Episode 9 Subtitle Indonesia Sub November 23, 2026",
@@ -157,7 +157,7 @@
       ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "10 Kanata kara Episode 10 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "Kanata kara — 10 Kanata kara Episode 10 Subtitle Indonesia Sub December 7, 2026",
@@ -174,7 +174,7 @@
       ]
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "New Episode Episode 11",
       "duration": "24m",
       "synopsis": "Kanata kara — New Episode Episode 11",
@@ -187,6 +187,23 @@
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyW8TBLyy0rKI-DLL1-yZD4PTWtqvpE4NDFGO4E-l15t_6pZZUGQal87BZ357FSVNEajHvrGkrgCDXJWhYe0zslfg-EJXRj_7UvZ206klIsTreNWwr9yyZ_3QB7VHPJXjON5Q",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyW8TBLyy0rKI-DLL1-yZD4PTWtqvpE4NDFGO4E-l15t_6pZZUGQal87BZ357FSVNEajHvrGkrgCDXJWhYe0zslfg-EJXRj_7UvZ206klIsTreNWwr9yyZ_3QB7VHPJXjON5Q"
+        }
+      ]
+    },
+    {
+      "number": 12.0,
+      "title": "12 Kanata kara Episode 12 Subtitle Indonesia Sub December 20, 2026",
+      "duration": "24m",
+      "synopsis": "Kanata kara — 12 Kanata kara Episode 12 Subtitle Indonesia Sub December 20, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209463-Yxk2q10RXgg8.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dzr-XRfnksQXgRVFQIgvikYuA-t0WDR5LlWYaStOgCXUxz4L22anW81EqfDdf429jwNAzB5ff4qgLor8LHgv1VsPpl7iyuYYxWiY6aTygXx_bex9TPefR-zDloWwU2YbxF9O98H",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzr-XRfnksQXgRVFQIgvikYuA-t0WDR5LlWYaStOgCXUxz4L22anW81EqfDdf429jwNAzB5ff4qgLor8LHgv1VsPpl7iyuYYxWiY6aTygXx_bex9TPefR-zDloWwU2YbxF9O98H",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzr-XRfnksQXgRVFQIgvikYuA-t0WDR5LlWYaStOgCXUxz4L22anW81EqfDdf429jwNAzB5ff4qgLor8LHgv1VsPpl7iyuYYxWiY6aTygXx_bex9TPefR-zDloWwU2YbxF9O98H",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzr-XRfnksQXgRVFQIgvikYuA-t0WDR5LlWYaStOgCXUxz4L22anW81EqfDdf429jwNAzB5ff4qgLor8LHgv1VsPpl7iyuYYxWiY6aTygXx_bex9TPefR-zDloWwU2YbxF9O98H"
         }
       ]
     }

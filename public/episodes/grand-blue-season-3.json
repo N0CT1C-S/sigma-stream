@@ -4,7 +4,7 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "Grand Blue Season 3 Episode 1 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Grand Blue Season 3 — Grand Blue Season 3 Episode 1 Subtitle Indonesia",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "Grand Blue Season 3 Episode 2 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Grand Blue Season 3 — Grand Blue Season 3 Episode 2 Subtitle Indonesia",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "Grand Blue Season 3 Episode 3 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Grand Blue Season 3 — Grand Blue Season 3 Episode 3 Subtitle Indonesia",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "Grand Blue Season 3 Episode 4 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Grand Blue Season 3 — Grand Blue Season 3 Episode 4 Subtitle Indonesia",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "Grand Blue Season 3 Episode 5 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Grand Blue Season 3 — Grand Blue Season 3 Episode 5 Subtitle Indonesia",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "Grand Blue Season 3 Episode 6 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Grand Blue Season 3 — Grand Blue Season 3 Episode 6 Subtitle Indonesia",
@@ -106,64 +106,106 @@
       ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "Grand Blue Season 3 Episode 7 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Grand Blue Season 3 — Grand Blue Season 3 Episode 7 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158194.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dybZqkagaZZsEqFloCBlQFIMoA3S9sXWhuY5DsNjefdPQUVYvZPpsRY4m96qS5MCdFAxfKoqT0VX4VIGIvAgdlgu_c5rsLpWotYGNV_-xwZWtoOZl0xz9-VMgmowHqkOKtDufCP",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dybZqkagaZZsEqFloCBlQFIMoA3S9sXWhuY5DsNjefdPQUVYvZPpsRY4m96qS5MCdFAxfKoqT0VX4VIGIvAgdlgu_c5rsLpWotYGNV_-xwZWtoOZl0xz9-VMgmowHqkOKtDufCP",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dybZqkagaZZsEqFloCBlQFIMoA3S9sXWhuY5DsNjefdPQUVYvZPpsRY4m96qS5MCdFAxfKoqT0VX4VIGIvAgdlgu_c5rsLpWotYGNV_-xwZWtoOZl0xz9-VMgmowHqkOKtDufCP",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dybZqkagaZZsEqFloCBlQFIMoA3S9sXWhuY5DsNjefdPQUVYvZPpsRY4m96qS5MCdFAxfKoqT0VX4VIGIvAgdlgu_c5rsLpWotYGNV_-xwZWtoOZl0xz9-VMgmowHqkOKtDufCP"
+        }
+      ]
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "Grand Blue Season 3 Episode 8 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Grand Blue Season 3 — Grand Blue Season 3 Episode 8 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158194.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwMwXwfbabvEeDk4ZJR15Ih-Ouy-0BQ54NJiOQM8-YWuz0OH0OnmeLMM7ZAMqeKBVOj3GgxBXb8vCjb0xfY4Y9F5UWEpK-ptJz0JBFv9pfRF47ZrrYrnoCuDQFAwpDSUcicssPA",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwMwXwfbabvEeDk4ZJR15Ih-Ouy-0BQ54NJiOQM8-YWuz0OH0OnmeLMM7ZAMqeKBVOj3GgxBXb8vCjb0xfY4Y9F5UWEpK-ptJz0JBFv9pfRF47ZrrYrnoCuDQFAwpDSUcicssPA",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwMwXwfbabvEeDk4ZJR15Ih-Ouy-0BQ54NJiOQM8-YWuz0OH0OnmeLMM7ZAMqeKBVOj3GgxBXb8vCjb0xfY4Y9F5UWEpK-ptJz0JBFv9pfRF47ZrrYrnoCuDQFAwpDSUcicssPA",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwMwXwfbabvEeDk4ZJR15Ih-Ouy-0BQ54NJiOQM8-YWuz0OH0OnmeLMM7ZAMqeKBVOj3GgxBXb8vCjb0xfY4Y9F5UWEpK-ptJz0JBFv9pfRF47ZrrYrnoCuDQFAwpDSUcicssPA"
+        }
+      ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "Grand Blue Season 3 Episode 9 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Grand Blue Season 3 — Grand Blue Season 3 Episode 9 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158194.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dyQW8KXw72U9u7-34_jeamQAeeAk08OPk8axzJLXR9d-blehYYVc7LPHwBmZQLGaXLxxQZLoNn7JG29yYTZhEkFw7OIajPP29n5ctpkP_SpuoX_0m3RDGJ6sOp-mVM_DLmhlg",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyQW8KXw72U9u7-34_jeamQAeeAk08OPk8axzJLXR9d-blehYYVc7LPHwBmZQLGaXLxxQZLoNn7JG29yYTZhEkFw7OIajPP29n5ctpkP_SpuoX_0m3RDGJ6sOp-mVM_DLmhlg",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyQW8KXw72U9u7-34_jeamQAeeAk08OPk8axzJLXR9d-blehYYVc7LPHwBmZQLGaXLxxQZLoNn7JG29yYTZhEkFw7OIajPP29n5ctpkP_SpuoX_0m3RDGJ6sOp-mVM_DLmhlg",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyQW8KXw72U9u7-34_jeamQAeeAk08OPk8axzJLXR9d-blehYYVc7LPHwBmZQLGaXLxxQZLoNn7JG29yYTZhEkFw7OIajPP29n5ctpkP_SpuoX_0m3RDGJ6sOp-mVM_DLmhlg"
+        }
+      ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "Grand Blue Season 3 Episode 10 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Grand Blue Season 3 — Grand Blue Season 3 Episode 10 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158194.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwQWBrEuNYwixoWWO38iGYzj1nL3PozScnw-yTEJ0jnW2dEdmK4_RPfYrIBj8cym6aoqxCgMpWv1h1_zwehBhyojDa3gLb9TcOe1tl24Cd-TF95cx2hje2Tr1o30M3q0_ZjL3k",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwQWBrEuNYwixoWWO38iGYzj1nL3PozScnw-yTEJ0jnW2dEdmK4_RPfYrIBj8cym6aoqxCgMpWv1h1_zwehBhyojDa3gLb9TcOe1tl24Cd-TF95cx2hje2Tr1o30M3q0_ZjL3k",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwQWBrEuNYwixoWWO38iGYzj1nL3PozScnw-yTEJ0jnW2dEdmK4_RPfYrIBj8cym6aoqxCgMpWv1h1_zwehBhyojDa3gLb9TcOe1tl24Cd-TF95cx2hje2Tr1o30M3q0_ZjL3k",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwQWBrEuNYwixoWWO38iGYzj1nL3PozScnw-yTEJ0jnW2dEdmK4_RPfYrIBj8cym6aoqxCgMpWv1h1_zwehBhyojDa3gLb9TcOe1tl24Cd-TF95cx2hje2Tr1o30M3q0_ZjL3k"
+        }
+      ]
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "Grand Blue Season 3 Episode 11 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Grand Blue Season 3 — Grand Blue Season 3 Episode 11 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158194.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwSJcM0FDO_0rsRToOhTlb10WjEI2ATx4mJ-pIlZ4toHnbgLf2TWJv30Oup2apT5b2Of_aNQ27WeScDfnQUgK69eU-8_EPxilr0QWUtlPZccIs8cAJuVq8Qwq0Rh-rsY5o0dqg",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwSJcM0FDO_0rsRToOhTlb10WjEI2ATx4mJ-pIlZ4toHnbgLf2TWJv30Oup2apT5b2Of_aNQ27WeScDfnQUgK69eU-8_EPxilr0QWUtlPZccIs8cAJuVq8Qwq0Rh-rsY5o0dqg",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwSJcM0FDO_0rsRToOhTlb10WjEI2ATx4mJ-pIlZ4toHnbgLf2TWJv30Oup2apT5b2Of_aNQ27WeScDfnQUgK69eU-8_EPxilr0QWUtlPZccIs8cAJuVq8Qwq0Rh-rsY5o0dqg",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwSJcM0FDO_0rsRToOhTlb10WjEI2ATx4mJ-pIlZ4toHnbgLf2TWJv30Oup2apT5b2Of_aNQ27WeScDfnQUgK69eU-8_EPxilr0QWUtlPZccIs8cAJuVq8Qwq0Rh-rsY5o0dqg"
+        }
+      ]
     },
     {
-      "number": 12,
+      "number": 12.0,
       "title": "Grand Blue Season 3 Episode 12 (End) Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Grand Blue Season 3 — Grand Blue Season 3 Episode 12 (End) Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158194.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxkqcVoc-njmhNrL9tXyAc-JbPCSvnvuhkC9m_r-8Bl2u83c_MTlmAh2FoZPfzDBhZOd1gUd3ffBJI2Kviii0EelXaJ_HXEZrmolpD7JyqvRnuOOxixv5g07cEC-5DAnMtjBk7k",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxkqcVoc-njmhNrL9tXyAc-JbPCSvnvuhkC9m_r-8Bl2u83c_MTlmAh2FoZPfzDBhZOd1gUd3ffBJI2Kviii0EelXaJ_HXEZrmolpD7JyqvRnuOOxixv5g07cEC-5DAnMtjBk7k",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxkqcVoc-njmhNrL9tXyAc-JbPCSvnvuhkC9m_r-8Bl2u83c_MTlmAh2FoZPfzDBhZOd1gUd3ffBJI2Kviii0EelXaJ_HXEZrmolpD7JyqvRnuOOxixv5g07cEC-5DAnMtjBk7k",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxkqcVoc-njmhNrL9tXyAc-JbPCSvnvuhkC9m_r-8Bl2u83c_MTlmAh2FoZPfzDBhZOd1gUd3ffBJI2Kviii0EelXaJ_HXEZrmolpD7JyqvRnuOOxixv5g07cEC-5DAnMtjBk7k"
+        }
+      ]
     }
   ]
 }

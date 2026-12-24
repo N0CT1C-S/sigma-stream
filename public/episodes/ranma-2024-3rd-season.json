@@ -1,10 +1,10 @@
 {
   "id": "ranma-2024-3rd-season",
   "title": "Ranma ½ (2024) 3rd Season",
-  "total": 11,
+  "total": 12,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "1 Ranma ½ (2024) 3rd Season Episode 1 Subtitle Indonesia Sub October 31, 2026",
       "duration": "24m",
       "synopsis": "Ranma ½ (2024) 3rd Season — 1 Ranma ½ (2024) 3rd Season Episode 1 Subtitle Indonesia Sub October 31, 2026",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "2 Ranma ½ (2024) 3rd Season Episode 2 Subtitle Indonesia Sub October 31, 2026",
       "duration": "24m",
       "synopsis": "Ranma ½ (2024) 3rd Season — 2 Ranma ½ (2024) 3rd Season Episode 2 Subtitle Indonesia Sub October 31, 2026",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "3 Ranma ½ (2024) 3rd Season Episode 3 Subtitle Indonesia Sub October 31, 2026",
       "duration": "24m",
       "synopsis": "Ranma ½ (2024) 3rd Season — 3 Ranma ½ (2024) 3rd Season Episode 3 Subtitle Indonesia Sub October 31, 2026",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "4 Ranma ½ (2024) 3rd Season Episode 4 Subtitle Indonesia Sub October 31, 2026",
       "duration": "24m",
       "synopsis": "Ranma ½ (2024) 3rd Season — 4 Ranma ½ (2024) 3rd Season Episode 4 Subtitle Indonesia Sub October 31, 2026",
@@ -72,17 +72,24 @@
       ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "5 Ranma ½ (2024) 3rd Season Episode 5 Subtitle Indonesia Sub October 31, 2026",
       "duration": "24m",
       "synopsis": "Ranma ½ (2024) 3rd Season — 5 Ranma ½ (2024) 3rd Season Episode 5 Subtitle Indonesia Sub October 31, 2026",
       "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375941-1225-159199.jpg?resize=247,350",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dz1VLDsc25EZheEmLJP-7HHdlTkNBzCPAJJuSFdU76EWyog7Ouy_SKwEtj9k88fHOsy2iNJQfWLkVODYqSMOAHNFk6t9Q_VJ8-ICuD1Sj9PzMAyMbiq7h8ye-eB2FbKVUZMt6y6",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz1VLDsc25EZheEmLJP-7HHdlTkNBzCPAJJuSFdU76EWyog7Ouy_SKwEtj9k88fHOsy2iNJQfWLkVODYqSMOAHNFk6t9Q_VJ8-ICuD1Sj9PzMAyMbiq7h8ye-eB2FbKVUZMt6y6",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dz1VLDsc25EZheEmLJP-7HHdlTkNBzCPAJJuSFdU76EWyog7Ouy_SKwEtj9k88fHOsy2iNJQfWLkVODYqSMOAHNFk6t9Q_VJ8-ICuD1Sj9PzMAyMbiq7h8ye-eB2FbKVUZMt6y6",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz1VLDsc25EZheEmLJP-7HHdlTkNBzCPAJJuSFdU76EWyog7Ouy_SKwEtj9k88fHOsy2iNJQfWLkVODYqSMOAHNFk6t9Q_VJ8-ICuD1Sj9PzMAyMbiq7h8ye-eB2FbKVUZMt6y6"
+        }
+      ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "6 Ranma ½ (2024) 3rd Season Episode 6 Subtitle Indonesia Sub November 7, 2026",
       "duration": "24m",
       "synopsis": "Ranma ½ (2024) 3rd Season — 6 Ranma ½ (2024) 3rd Season Episode 6 Subtitle Indonesia Sub November 7, 2026",
@@ -99,7 +106,7 @@
       ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "7 Ranma ½ (2024) 3rd Season Episode 7 Subtitle Indonesia Sub November 14, 2026",
       "duration": "24m",
       "synopsis": "Ranma ½ (2024) 3rd Season — 7 Ranma ½ (2024) 3rd Season Episode 7 Subtitle Indonesia Sub November 14, 2026",
@@ -116,7 +123,7 @@
       ]
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "8 Ranma ½ (2024) 3rd Season Episode 8 Subtitle Indonesia Sub November 21, 2026",
       "duration": "24m",
       "synopsis": "Ranma ½ (2024) 3rd Season — 8 Ranma ½ (2024) 3rd Season Episode 8 Subtitle Indonesia Sub November 21, 2026",
@@ -133,7 +140,7 @@
       ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "9 Ranma ½ (2024) 3rd Season Episode 9 Subtitle Indonesia Sub November 28, 2026",
       "duration": "24m",
       "synopsis": "Ranma ½ (2024) 3rd Season — 9 Ranma ½ (2024) 3rd Season Episode 9 Subtitle Indonesia Sub November 28, 2026",
@@ -150,7 +157,7 @@
       ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "10 Ranma ½ (2024) 3rd Season Episode 10 Subtitle Indonesia Sub December 5, 2026",
       "duration": "24m",
       "synopsis": "Ranma ½ (2024) 3rd Season — 10 Ranma ½ (2024) 3rd Season Episode 10 Subtitle Indonesia Sub December 5, 2026",
@@ -167,7 +174,7 @@
       ]
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "New Episode Episode 11",
       "duration": "24m",
       "synopsis": "Ranma ½ (2024) 3rd Season — New Episode Episode 11",
@@ -180,6 +187,23 @@
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzAVtDMVKYPL4pOhtZen3OwWkrJFlMCZT5TxO6U69fPu14j8PmMiVfcj8bm5TSG_Sy9zqTYlYObaPXNvs3HqzB9GglVL2YzcBLPt5KQr16NqZFKElFlGIJApf7eubQPJ3sgP7yU",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzAVtDMVKYPL4pOhtZen3OwWkrJFlMCZT5TxO6U69fPu14j8PmMiVfcj8bm5TSG_Sy9zqTYlYObaPXNvs3HqzB9GglVL2YzcBLPt5KQr16NqZFKElFlGIJApf7eubQPJ3sgP7yU"
+        }
+      ]
+    },
+    {
+      "number": 12.0,
+      "title": "12 Ranma ½ (2024) 3rd Season Episode 12 Subtitle Indonesia Sub December 19, 2026",
+      "duration": "24m",
+      "synopsis": "Ranma ½ (2024) 3rd Season — 12 Ranma ½ (2024) 3rd Season Episode 12 Subtitle Indonesia Sub December 19, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209872-RBeVPqwejHFp.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxwR6Cdiy87vEj8imvkNiK0pyzWM0UefavtAz4MaqY4u4FKm9zOwcDS2orHM4IY_7-lQeV59msdoKEY1OefnitrISPzjrNyJ7025QiBcPNnUIicv93e-4cFF-m9iQWh8BAw1aU",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxwR6Cdiy87vEj8imvkNiK0pyzWM0UefavtAz4MaqY4u4FKm9zOwcDS2orHM4IY_7-lQeV59msdoKEY1OefnitrISPzjrNyJ7025QiBcPNnUIicv93e-4cFF-m9iQWh8BAw1aU",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxwR6Cdiy87vEj8imvkNiK0pyzWM0UefavtAz4MaqY4u4FKm9zOwcDS2orHM4IY_7-lQeV59msdoKEY1OefnitrISPzjrNyJ7025QiBcPNnUIicv93e-4cFF-m9iQWh8BAw1aU",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxwR6Cdiy87vEj8imvkNiK0pyzWM0UefavtAz4MaqY4u4FKm9zOwcDS2orHM4IY_7-lQeV59msdoKEY1OefnitrISPzjrNyJ7025QiBcPNnUIicv93e-4cFF-m9iQWh8BAw1aU"
         }
       ]
     }

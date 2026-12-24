@@ -1,10 +1,10 @@
 {
   "id": "shuiro-no-kamen",
   "title": "Shuiro no Kamen",
-  "total": 10,
+  "total": 11,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "1 Shuiro no Kamen Episode 1 Subtitle Indonesia Sub October 31, 2026",
       "duration": "24m",
       "synopsis": "Shuiro no Kamen — 1 Shuiro no Kamen Episode 1 Subtitle Indonesia Sub October 31, 2026",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "2 Shuiro no Kamen Episode 2 Subtitle Indonesia Sub October 31, 2026",
       "duration": "24m",
       "synopsis": "Shuiro no Kamen — 2 Shuiro no Kamen Episode 2 Subtitle Indonesia Sub October 31, 2026",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "3 Shuiro no Kamen Episode 3 Subtitle Indonesia Sub October 31, 2026",
       "duration": "24m",
       "synopsis": "Shuiro no Kamen — 3 Shuiro no Kamen Episode 3 Subtitle Indonesia Sub October 31, 2026",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "4 Shuiro no Kamen Episode 4 Subtitle Indonesia Sub October 31, 2026",
       "duration": "24m",
       "synopsis": "Shuiro no Kamen — 4 Shuiro no Kamen Episode 4 Subtitle Indonesia Sub October 31, 2026",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "5 Shuiro no Kamen Episode 5 Subtitle Indonesia Sub November 7, 2026",
       "duration": "24m",
       "synopsis": "Shuiro no Kamen — 5 Shuiro no Kamen Episode 5 Subtitle Indonesia Sub November 7, 2026",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "6 Shuiro no Kamen Episode 6 Subtitle Indonesia Sub November 14, 2026",
       "duration": "24m",
       "synopsis": "Shuiro no Kamen — 6 Shuiro no Kamen Episode 6 Subtitle Indonesia Sub November 14, 2026",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "7 Shuiro no Kamen Episode 7 Subtitle Indonesia Sub November 21, 2026",
       "duration": "24m",
       "synopsis": "Shuiro no Kamen — 7 Shuiro no Kamen Episode 7 Subtitle Indonesia Sub November 21, 2026",
@@ -123,7 +123,7 @@
       ]
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "8 Shuiro no Kamen Episode 8 Subtitle Indonesia Sub November 28, 2026",
       "duration": "24m",
       "synopsis": "Shuiro no Kamen — 8 Shuiro no Kamen Episode 8 Subtitle Indonesia Sub November 28, 2026",
@@ -140,7 +140,7 @@
       ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "9 Shuiro no Kamen Episode 9 Subtitle Indonesia Sub December 5, 2026",
       "duration": "24m",
       "synopsis": "Shuiro no Kamen — 9 Shuiro no Kamen Episode 9 Subtitle Indonesia Sub December 5, 2026",
@@ -157,7 +157,7 @@
       ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "New Episode Episode 10",
       "duration": "24m",
       "synopsis": "Shuiro no Kamen — New Episode Episode 10",
@@ -170,6 +170,23 @@
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwL9yFgEZbIgDsDg7JFnzEojrKyrHSmTEPgZvVucUhVtoKegJN4wUIN5oxV92fnjSZ4zGIt1J3DTlksceEd2DIOw9oA9C0uhckdLh-lS_PhBjiVsVfNtSkHRrpR70TGOnawKlM",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwL9yFgEZbIgDsDg7JFnzEojrKyrHSmTEPgZvVucUhVtoKegJN4wUIN5oxV92fnjSZ4zGIt1J3DTlksceEd2DIOw9oA9C0uhckdLh-lS_PhBjiVsVfNtSkHRrpR70TGOnawKlM"
+        }
+      ]
+    },
+    {
+      "number": 11.0,
+      "title": "11 Shuiro no Kamen Episode 11 Subtitle Indonesia Sub December 19, 2026",
+      "duration": "24m",
+      "synopsis": "Shuiro no Kamen — 11 Shuiro no Kamen Episode 11 Subtitle Indonesia Sub December 19, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195571-fvj7u5GI7BRT.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dzHsnAuqHLItbixZoRytKK-nq_3bIme8em73UuD1_JIcV3C7djBu7QLkBgidRZRJwgURdLpJvd53y6UMvhPdFQnU7Dct3-wsRUeh6gRfm95ou6ScPl3xoJAOCUdGm8jjJKHlB0f",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzHsnAuqHLItbixZoRytKK-nq_3bIme8em73UuD1_JIcV3C7djBu7QLkBgidRZRJwgURdLpJvd53y6UMvhPdFQnU7Dct3-wsRUeh6gRfm95ou6ScPl3xoJAOCUdGm8jjJKHlB0f",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzHsnAuqHLItbixZoRytKK-nq_3bIme8em73UuD1_JIcV3C7djBu7QLkBgidRZRJwgURdLpJvd53y6UMvhPdFQnU7Dct3-wsRUeh6gRfm95ou6ScPl3xoJAOCUdGm8jjJKHlB0f",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzHsnAuqHLItbixZoRytKK-nq_3bIme8em73UuD1_JIcV3C7djBu7QLkBgidRZRJwgURdLpJvd53y6UMvhPdFQnU7Dct3-wsRUeh6gRfm95ou6ScPl3xoJAOCUdGm8jjJKHlB0f"
         }
       ]
     }

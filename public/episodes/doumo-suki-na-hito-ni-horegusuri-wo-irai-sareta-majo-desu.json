@@ -1,10 +1,10 @@
 {
   "id": "doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu",
   "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
-  "total": 11,
+  "total": 12,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "Episode 1",
       "duration": "24m",
       "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 1.",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "Episode 2",
       "duration": "24m",
       "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 2.",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "Episode 3",
       "duration": "24m",
       "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 3.",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "Episode 4",
       "duration": "24m",
       "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 4.",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "Episode 5",
       "duration": "24m",
       "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 5.",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "Episode 6",
       "duration": "24m",
       "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 6.",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "Episode 7",
       "duration": "24m",
       "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 7.",
@@ -123,7 +123,7 @@
       ]
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "Episode 8",
       "duration": "24m",
       "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 8.",
@@ -140,7 +140,7 @@
       ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "Episode 9",
       "duration": "24m",
       "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 9.",
@@ -157,7 +157,7 @@
       ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "Episode 10",
       "duration": "24m",
       "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 10.",
@@ -174,7 +174,7 @@
       ]
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "Episode 11",
       "duration": "24m",
       "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 11.",
@@ -187,6 +187,23 @@
           "quality": "720p HD",
           "url": "https://upbolt.to/e/xs8wqrh08919",
           "embedUrl": "https://upbolt.to/e/xs8wqrh08919"
+        }
+      ]
+    },
+    {
+      "number": 12.0,
+      "title": "12 Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. Episode 12 Subtitle Indonesia Sub December 21, 2026",
+      "duration": "24m",
+      "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — 12 Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. Episode 12 Subtitle Indonesia Sub December 21, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207191-VgkIzfH92WoZ.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dzGtCPv2tUEKYLGZck1TM9vkjeRMC_-lArDUx0HjdqrJTrlq8M_tN_H6qGRKxiWRbueuvo0HBQjWac1iYOmxaKOodnsTtYBrAut_F3YgBpzse8OL8Oa4Gczs0vYVGLzGqDj57Dk",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzGtCPv2tUEKYLGZck1TM9vkjeRMC_-lArDUx0HjdqrJTrlq8M_tN_H6qGRKxiWRbueuvo0HBQjWac1iYOmxaKOodnsTtYBrAut_F3YgBpzse8OL8Oa4Gczs0vYVGLzGqDj57Dk",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzGtCPv2tUEKYLGZck1TM9vkjeRMC_-lArDUx0HjdqrJTrlq8M_tN_H6qGRKxiWRbueuvo0HBQjWac1iYOmxaKOodnsTtYBrAut_F3YgBpzse8OL8Oa4Gczs0vYVGLzGqDj57Dk",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzGtCPv2tUEKYLGZck1TM9vkjeRMC_-lArDUx0HjdqrJTrlq8M_tN_H6qGRKxiWRbueuvo0HBQjWac1iYOmxaKOodnsTtYBrAut_F3YgBpzse8OL8Oa4Gczs0vYVGLzGqDj57Dk"
         }
       ]
     }

@@ -4,134 +4,225 @@
   "total": 13,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 1 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 1 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCrvH99hosMsdIPM6/zC0LdEoCB8RdKXcDY8M8pYLcixyxBL3SCNQcE6K5xDxTk7m3ZSCiEctMq8Ojt/ar16jZ3jh+E8DfEGygD/YkZVN+i3cygdqTu2jynKyyeA/KQc6E84l1OhMsMjbL62j/yIMl+EdOKfHVHLjBjx+TiZnbREMpebO1tP6YjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq",
+      "embedUrl": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCrvH99hosMsdIPM6/zC0LdEoCB8RdKXcDY8M8pYLcixyxBL3SCNQcE6K5xDxTk7m3ZSCiEctMq8Ojt/ar16jZ3jh+E8DfEGygD/YkZVN+i3cygdqTu2jynKyyeA/KQc6E84l1OhMsMjbL62j/yIMl+EdOKfHVHLjBjx+TiZnbREMpebO1tP6YjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCrvH99hosMsdIPM6/zC0LdEoCB8RdKXcDY8M8pYLcixyxBL3SCNQcE6K5xDxTk7m3ZSCiEctMq8Ojt/ar16jZ3jh+E8DfEGygD/YkZVN+i3cygdqTu2jynKyyeA/KQc6E84l1OhMsMjbL62j/yIMl+EdOKfHVHLjBjx+TiZnbREMpebO1tP6YjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq",
+          "embedUrl": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCrvH99hosMsdIPM6/zC0LdEoCB8RdKXcDY8M8pYLcixyxBL3SCNQcE6K5xDxTk7m3ZSCiEctMq8Ojt/ar16jZ3jh+E8DfEGygD/YkZVN+i3cygdqTu2jynKyyeA/KQc6E84l1OhMsMjbL62j/yIMl+EdOKfHVHLjBjx+TiZnbREMpebO1tP6YjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq"
+        }
+      ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 2 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 2 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://blogger.com/video.g?token=AD6v5dwtAIWCuMyvXD5nD3_awC2Tnugs2KlZ2ivxfP4_PL96MDqtSawflVxzLg3wXp07DV8roTgD2kJrpohD4sXbu6ynEi8zKQc44C2JLnRATbOdNnsmmnMrX7VOnqWYxcssrpB44EA",
+      "embedUrl": "https://blogger.com/video.g?token=AD6v5dwtAIWCuMyvXD5nD3_awC2Tnugs2KlZ2ivxfP4_PL96MDqtSawflVxzLg3wXp07DV8roTgD2kJrpohD4sXbu6ynEi8zKQc44C2JLnRATbOdNnsmmnMrX7VOnqWYxcssrpB44EA",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://blogger.com/video.g?token=AD6v5dwtAIWCuMyvXD5nD3_awC2Tnugs2KlZ2ivxfP4_PL96MDqtSawflVxzLg3wXp07DV8roTgD2kJrpohD4sXbu6ynEi8zKQc44C2JLnRATbOdNnsmmnMrX7VOnqWYxcssrpB44EA",
+          "embedUrl": "https://blogger.com/video.g?token=AD6v5dwtAIWCuMyvXD5nD3_awC2Tnugs2KlZ2ivxfP4_PL96MDqtSawflVxzLg3wXp07DV8roTgD2kJrpohD4sXbu6ynEi8zKQc44C2JLnRATbOdNnsmmnMrX7VOnqWYxcssrpB44EA"
+        }
+      ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 3 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 3 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dytKicsWPWBDcQrxLgR2Y6_6kaFbAPLxHlNTZhWQxEWb5fk_DC5ilWGROu2ZJHPdoSe-6uN4X5jUF2E3K4E2pRCfzqjNaF-5CbOlYPMUzinUrCLE6QRkFWmEqZHIJxp98dUX3lX",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dytKicsWPWBDcQrxLgR2Y6_6kaFbAPLxHlNTZhWQxEWb5fk_DC5ilWGROu2ZJHPdoSe-6uN4X5jUF2E3K4E2pRCfzqjNaF-5CbOlYPMUzinUrCLE6QRkFWmEqZHIJxp98dUX3lX",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dytKicsWPWBDcQrxLgR2Y6_6kaFbAPLxHlNTZhWQxEWb5fk_DC5ilWGROu2ZJHPdoSe-6uN4X5jUF2E3K4E2pRCfzqjNaF-5CbOlYPMUzinUrCLE6QRkFWmEqZHIJxp98dUX3lX",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dytKicsWPWBDcQrxLgR2Y6_6kaFbAPLxHlNTZhWQxEWb5fk_DC5ilWGROu2ZJHPdoSe-6uN4X5jUF2E3K4E2pRCfzqjNaF-5CbOlYPMUzinUrCLE6QRkFWmEqZHIJxp98dUX3lX"
+        }
+      ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 4 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 4 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dzKDJC_4ARrZZVlAs9hCKLUWWtd3EwQj5ECXIQKSJjosCZ3BdoeesAhkwbq1nh64g-RqaMM9GBjCe2RtdWd1Zc820G6-pQGfdHiHCUMdSy53WcUBqTzwygmHg82iauPT89Lqm0",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzKDJC_4ARrZZVlAs9hCKLUWWtd3EwQj5ECXIQKSJjosCZ3BdoeesAhkwbq1nh64g-RqaMM9GBjCe2RtdWd1Zc820G6-pQGfdHiHCUMdSy53WcUBqTzwygmHg82iauPT89Lqm0",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzKDJC_4ARrZZVlAs9hCKLUWWtd3EwQj5ECXIQKSJjosCZ3BdoeesAhkwbq1nh64g-RqaMM9GBjCe2RtdWd1Zc820G6-pQGfdHiHCUMdSy53WcUBqTzwygmHg82iauPT89Lqm0",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzKDJC_4ARrZZVlAs9hCKLUWWtd3EwQj5ECXIQKSJjosCZ3BdoeesAhkwbq1nh64g-RqaMM9GBjCe2RtdWd1Zc820G6-pQGfdHiHCUMdSy53WcUBqTzwygmHg82iauPT89Lqm0"
+        }
+      ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 5 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 5 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dw7cXARvFpsIQk-rrkT3hM_nIYcKHS30N0e4XoErZDuJAgvFAnuswi_doMkKA2z1-Ou-miQDm3TaCH5abXpVkvPNS7GIl6s8NydXFas79GrEcjK2Ctr7J02Z4TV7eZkR0PTn6w",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw7cXARvFpsIQk-rrkT3hM_nIYcKHS30N0e4XoErZDuJAgvFAnuswi_doMkKA2z1-Ou-miQDm3TaCH5abXpVkvPNS7GIl6s8NydXFas79GrEcjK2Ctr7J02Z4TV7eZkR0PTn6w",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dw7cXARvFpsIQk-rrkT3hM_nIYcKHS30N0e4XoErZDuJAgvFAnuswi_doMkKA2z1-Ou-miQDm3TaCH5abXpVkvPNS7GIl6s8NydXFas79GrEcjK2Ctr7J02Z4TV7eZkR0PTn6w",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw7cXARvFpsIQk-rrkT3hM_nIYcKHS30N0e4XoErZDuJAgvFAnuswi_doMkKA2z1-Ou-miQDm3TaCH5abXpVkvPNS7GIl6s8NydXFas79GrEcjK2Ctr7J02Z4TV7eZkR0PTn6w"
+        }
+      ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 6 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 6 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://blogger.com/video.g?token=AD6v5dzl6cQMdwDYg6jqJxXhd5-Y2Zb1_hJRGLnuE8s2KW5gzOBX070tGcwy41stauizsOZSwoyy7yf94c1eVvOZDOTvCwofTFJxGZ0rfTRfCHgemXUIQ0Jr7Pv-5l6B6sUfHhUeefI",
+      "embedUrl": "https://blogger.com/video.g?token=AD6v5dzl6cQMdwDYg6jqJxXhd5-Y2Zb1_hJRGLnuE8s2KW5gzOBX070tGcwy41stauizsOZSwoyy7yf94c1eVvOZDOTvCwofTFJxGZ0rfTRfCHgemXUIQ0Jr7Pv-5l6B6sUfHhUeefI",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://blogger.com/video.g?token=AD6v5dzl6cQMdwDYg6jqJxXhd5-Y2Zb1_hJRGLnuE8s2KW5gzOBX070tGcwy41stauizsOZSwoyy7yf94c1eVvOZDOTvCwofTFJxGZ0rfTRfCHgemXUIQ0Jr7Pv-5l6B6sUfHhUeefI",
+          "embedUrl": "https://blogger.com/video.g?token=AD6v5dzl6cQMdwDYg6jqJxXhd5-Y2Zb1_hJRGLnuE8s2KW5gzOBX070tGcwy41stauizsOZSwoyy7yf94c1eVvOZDOTvCwofTFJxGZ0rfTRfCHgemXUIQ0Jr7Pv-5l6B6sUfHhUeefI"
+        }
+      ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 7 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 7 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dzNcRw3UxfXFVcLIc73eCqLmSjjyR7m74n368sxEkMuqkQzd3P8Je-xTqv9HRkoOvKvSpKsiFB7Yn3VJxNp1FK0H3ZF74LyCaTHmlK5OMP-eo8XgJBBzrETMAW8fhi9bYDGPpNl",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzNcRw3UxfXFVcLIc73eCqLmSjjyR7m74n368sxEkMuqkQzd3P8Je-xTqv9HRkoOvKvSpKsiFB7Yn3VJxNp1FK0H3ZF74LyCaTHmlK5OMP-eo8XgJBBzrETMAW8fhi9bYDGPpNl",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzNcRw3UxfXFVcLIc73eCqLmSjjyR7m74n368sxEkMuqkQzd3P8Je-xTqv9HRkoOvKvSpKsiFB7Yn3VJxNp1FK0H3ZF74LyCaTHmlK5OMP-eo8XgJBBzrETMAW8fhi9bYDGPpNl",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzNcRw3UxfXFVcLIc73eCqLmSjjyR7m74n368sxEkMuqkQzd3P8Je-xTqv9HRkoOvKvSpKsiFB7Yn3VJxNp1FK0H3ZF74LyCaTHmlK5OMP-eo8XgJBBzrETMAW8fhi9bYDGPpNl"
+        }
+      ]
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 8 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 8 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwKQx7xveoRBHbkNalKCUnp46TkuoeNimA10qspSXNcA32436AZb2yrVtd5xmlTgDTgoZllnbwetFJLuOlcQsFruFLT3TqXxsFtftF8MRCVJVBIpuvSKgeNGPXfiFFxmeWBQWkM",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwKQx7xveoRBHbkNalKCUnp46TkuoeNimA10qspSXNcA32436AZb2yrVtd5xmlTgDTgoZllnbwetFJLuOlcQsFruFLT3TqXxsFtftF8MRCVJVBIpuvSKgeNGPXfiFFxmeWBQWkM",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwKQx7xveoRBHbkNalKCUnp46TkuoeNimA10qspSXNcA32436AZb2yrVtd5xmlTgDTgoZllnbwetFJLuOlcQsFruFLT3TqXxsFtftF8MRCVJVBIpuvSKgeNGPXfiFFxmeWBQWkM",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwKQx7xveoRBHbkNalKCUnp46TkuoeNimA10qspSXNcA32436AZb2yrVtd5xmlTgDTgoZllnbwetFJLuOlcQsFruFLT3TqXxsFtftF8MRCVJVBIpuvSKgeNGPXfiFFxmeWBQWkM"
+        }
+      ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 9 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 9 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxKSJETQg4SNOQheebWLzbxMP1yTy_M6OvdnZiawuyzkvoFqY-FomZnf_3L4w5RwLll1Qmq-4-Kb3pbTJT-tU6rovfCVt4V7_NLPNUW8y6Gf0oBBZ-b10fAlPnkHQChIEh_-D8",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxKSJETQg4SNOQheebWLzbxMP1yTy_M6OvdnZiawuyzkvoFqY-FomZnf_3L4w5RwLll1Qmq-4-Kb3pbTJT-tU6rovfCVt4V7_NLPNUW8y6Gf0oBBZ-b10fAlPnkHQChIEh_-D8",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxKSJETQg4SNOQheebWLzbxMP1yTy_M6OvdnZiawuyzkvoFqY-FomZnf_3L4w5RwLll1Qmq-4-Kb3pbTJT-tU6rovfCVt4V7_NLPNUW8y6Gf0oBBZ-b10fAlPnkHQChIEh_-D8",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxKSJETQg4SNOQheebWLzbxMP1yTy_M6OvdnZiawuyzkvoFqY-FomZnf_3L4w5RwLll1Qmq-4-Kb3pbTJT-tU6rovfCVt4V7_NLPNUW8y6Gf0oBBZ-b10fAlPnkHQChIEh_-D8"
+        }
+      ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 10 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 10 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dy2Yr6w7Z2p70SzD6cL0g5nn8Od0s-1IHZrY7VFo10ZxPUalhjsFeLryEmTVbVoSb-8MFhPHW6UJc5lYvespD378tKLH7OOcOmylfStunIdTm1lfukedlhkvNVYOWhGdYVEJyA",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy2Yr6w7Z2p70SzD6cL0g5nn8Od0s-1IHZrY7VFo10ZxPUalhjsFeLryEmTVbVoSb-8MFhPHW6UJc5lYvespD378tKLH7OOcOmylfStunIdTm1lfukedlhkvNVYOWhGdYVEJyA",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dy2Yr6w7Z2p70SzD6cL0g5nn8Od0s-1IHZrY7VFo10ZxPUalhjsFeLryEmTVbVoSb-8MFhPHW6UJc5lYvespD378tKLH7OOcOmylfStunIdTm1lfukedlhkvNVYOWhGdYVEJyA",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy2Yr6w7Z2p70SzD6cL0g5nn8Od0s-1IHZrY7VFo10ZxPUalhjsFeLryEmTVbVoSb-8MFhPHW6UJc5lYvespD378tKLH7OOcOmylfStunIdTm1lfukedlhkvNVYOWhGdYVEJyA"
+        }
+      ]
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 11 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 11 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dzU35GYudcHTS8asQbPkXADA_GMbmOAfUostK_ZhUk5vtOo948mUWWMrpnrXNmRDXL97SKLYQCjb0zWMmWVjVLP0UilwUm6mUlLSI1Z1orR8lrtWa0F6JNcpGCG-2-HGPsWt2eg&origin=",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzU35GYudcHTS8asQbPkXADA_GMbmOAfUostK_ZhUk5vtOo948mUWWMrpnrXNmRDXL97SKLYQCjb0zWMmWVjVLP0UilwUm6mUlLSI1Z1orR8lrtWa0F6JNcpGCG-2-HGPsWt2eg&origin=",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzU35GYudcHTS8asQbPkXADA_GMbmOAfUostK_ZhUk5vtOo948mUWWMrpnrXNmRDXL97SKLYQCjb0zWMmWVjVLP0UilwUm6mUlLSI1Z1orR8lrtWa0F6JNcpGCG-2-HGPsWt2eg&origin=",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzU35GYudcHTS8asQbPkXADA_GMbmOAfUostK_ZhUk5vtOo948mUWWMrpnrXNmRDXL97SKLYQCjb0zWMmWVjVLP0UilwUm6mUlLSI1Z1orR8lrtWa0F6JNcpGCG-2-HGPsWt2eg&origin="
+        }
+      ]
     },
     {
-      "number": 12,
+      "number": 12.0,
       "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 12 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 12 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxqcboOx3V81rmorojVHis4CgyFSSV97Ualla_wJzjXoU9q4ls6BH0PWs4pYWAvVg7nCSpEUbbroIoRDrD98nTkg33hkNytYg-n3fwNGuDRKU3wOwL3qDMy0GHZ7pbSUpRwGMY&origin=",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqcboOx3V81rmorojVHis4CgyFSSV97Ualla_wJzjXoU9q4ls6BH0PWs4pYWAvVg7nCSpEUbbroIoRDrD98nTkg33hkNytYg-n3fwNGuDRKU3wOwL3qDMy0GHZ7pbSUpRwGMY&origin=",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxqcboOx3V81rmorojVHis4CgyFSSV97Ualla_wJzjXoU9q4ls6BH0PWs4pYWAvVg7nCSpEUbbroIoRDrD98nTkg33hkNytYg-n3fwNGuDRKU3wOwL3qDMy0GHZ7pbSUpRwGMY&origin=",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqcboOx3V81rmorojVHis4CgyFSSV97Ualla_wJzjXoU9q4ls6BH0PWs4pYWAvVg7nCSpEUbbroIoRDrD98nTkg33hkNytYg-n3fwNGuDRKU3wOwL3qDMy0GHZ7pbSUpRwGMY&origin="
+        }
+      ]
     },
     {
-      "number": 13,
+      "number": 13.0,
       "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 13 (End) Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 13 (End) Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxYGfOElB5etsdWhyL3yJJJj0Q3puShJCSZFzyacWEU7AhAqzgWfFQPNEta8HrVJNfFLWbK2EFq-fcRmEXKe5MKnp64tW8ApxowOQhLEcikXutyBka1Yo7Q6sQ8J8kbTfdn4qQ&origin=",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxYGfOElB5etsdWhyL3yJJJj0Q3puShJCSZFzyacWEU7AhAqzgWfFQPNEta8HrVJNfFLWbK2EFq-fcRmEXKe5MKnp64tW8ApxowOQhLEcikXutyBka1Yo7Q6sQ8J8kbTfdn4qQ&origin=",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxYGfOElB5etsdWhyL3yJJJj0Q3puShJCSZFzyacWEU7AhAqzgWfFQPNEta8HrVJNfFLWbK2EFq-fcRmEXKe5MKnp64tW8ApxowOQhLEcikXutyBka1Yo7Q6sQ8J8kbTfdn4qQ&origin=",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxYGfOElB5etsdWhyL3yJJJj0Q3puShJCSZFzyacWEU7AhAqzgWfFQPNEta8HrVJNfFLWbK2EFq-fcRmEXKe5MKnp64tW8ApxowOQhLEcikXutyBka1Yo7Q6sQ8J8kbTfdn4qQ&origin="
+        }
+      ]
     }
   ]
 }

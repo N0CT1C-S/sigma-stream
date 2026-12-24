@@ -1,127 +1,228 @@
 {
   "id": "niwatori-fighter",
   "title": "Niwatori Fighter",
-  "total": 12,
+  "total": 13,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "Niwatori Fighter Episode 1 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Niwatori Fighter — Niwatori Fighter Episode 1 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/03/150983.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxgbfrq95YC8nyRwgJ2oU1tkW36vSUhyZ6fLi6W6oDcTkxz0qgv5PmvF7CQSfegpfokf4oRjULbdKQ08v6BCANeoCQ_wxq9mLxi2seZ5JHnliG7MKyDEHPw1i_bIinyF8k4jFo&origin=",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxgbfrq95YC8nyRwgJ2oU1tkW36vSUhyZ6fLi6W6oDcTkxz0qgv5PmvF7CQSfegpfokf4oRjULbdKQ08v6BCANeoCQ_wxq9mLxi2seZ5JHnliG7MKyDEHPw1i_bIinyF8k4jFo&origin=",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxgbfrq95YC8nyRwgJ2oU1tkW36vSUhyZ6fLi6W6oDcTkxz0qgv5PmvF7CQSfegpfokf4oRjULbdKQ08v6BCANeoCQ_wxq9mLxi2seZ5JHnliG7MKyDEHPw1i_bIinyF8k4jFo&origin=",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxgbfrq95YC8nyRwgJ2oU1tkW36vSUhyZ6fLi6W6oDcTkxz0qgv5PmvF7CQSfegpfokf4oRjULbdKQ08v6BCANeoCQ_wxq9mLxi2seZ5JHnliG7MKyDEHPw1i_bIinyF8k4jFo&origin="
+        }
+      ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "Niwatori Fighter Episode 2 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Niwatori Fighter — Niwatori Fighter Episode 2 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/03/150983.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwBoz5DzIrpkgC-Iw-OmQFkCTzv4ClA4R9gpIFH-CrjfXfPj0lnetJlCQsVmDUK9Z_pEpgtTGC1d8uDCvq7y4g_hN4MMDTze0A--8F5jNc2Fi-S5_mvafoTPpZYml0-lx03HqU&origin=",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwBoz5DzIrpkgC-Iw-OmQFkCTzv4ClA4R9gpIFH-CrjfXfPj0lnetJlCQsVmDUK9Z_pEpgtTGC1d8uDCvq7y4g_hN4MMDTze0A--8F5jNc2Fi-S5_mvafoTPpZYml0-lx03HqU&origin=",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwBoz5DzIrpkgC-Iw-OmQFkCTzv4ClA4R9gpIFH-CrjfXfPj0lnetJlCQsVmDUK9Z_pEpgtTGC1d8uDCvq7y4g_hN4MMDTze0A--8F5jNc2Fi-S5_mvafoTPpZYml0-lx03HqU&origin=",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwBoz5DzIrpkgC-Iw-OmQFkCTzv4ClA4R9gpIFH-CrjfXfPj0lnetJlCQsVmDUK9Z_pEpgtTGC1d8uDCvq7y4g_hN4MMDTze0A--8F5jNc2Fi-S5_mvafoTPpZYml0-lx03HqU&origin="
+        }
+      ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "Niwatori Fighter Episode 3 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Niwatori Fighter — Niwatori Fighter Episode 3 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/03/150983.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxh5lFbph4mM94QNfKdTj5J7S_eiqpXSWiCUYuhLH0lTEpjWR9fZZh2LKHCK-jDgH4jB7q-A-lLU0c3bc1H4puIWauhNvC6qS2scN0CR0MXFSiBnz8fv3ceaVrsCS1v-RVljvxZ&origin=",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxh5lFbph4mM94QNfKdTj5J7S_eiqpXSWiCUYuhLH0lTEpjWR9fZZh2LKHCK-jDgH4jB7q-A-lLU0c3bc1H4puIWauhNvC6qS2scN0CR0MXFSiBnz8fv3ceaVrsCS1v-RVljvxZ&origin=",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxh5lFbph4mM94QNfKdTj5J7S_eiqpXSWiCUYuhLH0lTEpjWR9fZZh2LKHCK-jDgH4jB7q-A-lLU0c3bc1H4puIWauhNvC6qS2scN0CR0MXFSiBnz8fv3ceaVrsCS1v-RVljvxZ&origin=",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxh5lFbph4mM94QNfKdTj5J7S_eiqpXSWiCUYuhLH0lTEpjWR9fZZh2LKHCK-jDgH4jB7q-A-lLU0c3bc1H4puIWauhNvC6qS2scN0CR0MXFSiBnz8fv3ceaVrsCS1v-RVljvxZ&origin="
+        }
+      ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "Niwatori Fighter Episode 4 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Niwatori Fighter — Niwatori Fighter Episode 4 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/03/150983.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dzZ9rdsZm-vpNvDixFd7WRQZGaRSmvsgsRjAl_vNqnpg036Z8XF4PbRiH8AtHU1OiNHVqDLhe9Jsl1wWLSm02kz2YiFxTlpIby71YYS76fPgMFqyNjay8OWKMgbD0k1dnpZeE8&origin=",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzZ9rdsZm-vpNvDixFd7WRQZGaRSmvsgsRjAl_vNqnpg036Z8XF4PbRiH8AtHU1OiNHVqDLhe9Jsl1wWLSm02kz2YiFxTlpIby71YYS76fPgMFqyNjay8OWKMgbD0k1dnpZeE8&origin=",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzZ9rdsZm-vpNvDixFd7WRQZGaRSmvsgsRjAl_vNqnpg036Z8XF4PbRiH8AtHU1OiNHVqDLhe9Jsl1wWLSm02kz2YiFxTlpIby71YYS76fPgMFqyNjay8OWKMgbD0k1dnpZeE8&origin=",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzZ9rdsZm-vpNvDixFd7WRQZGaRSmvsgsRjAl_vNqnpg036Z8XF4PbRiH8AtHU1OiNHVqDLhe9Jsl1wWLSm02kz2YiFxTlpIby71YYS76fPgMFqyNjay8OWKMgbD0k1dnpZeE8&origin="
+        }
+      ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "Niwatori Fighter Episode 5 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Niwatori Fighter — Niwatori Fighter Episode 5 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/03/150983.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dyrJW-Hu457r3reTnJnp13WXbtoYhl3BCIwA3Ar_3bbbvR9KSy0Mnttevhr0j8xhdseiQpi4R6BHN2iDAMZHZWrYfZ4vocVVkGNr-FjL_Kv32jMlL-MIie7CDnbpSdxFxxzd0k",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyrJW-Hu457r3reTnJnp13WXbtoYhl3BCIwA3Ar_3bbbvR9KSy0Mnttevhr0j8xhdseiQpi4R6BHN2iDAMZHZWrYfZ4vocVVkGNr-FjL_Kv32jMlL-MIie7CDnbpSdxFxxzd0k",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyrJW-Hu457r3reTnJnp13WXbtoYhl3BCIwA3Ar_3bbbvR9KSy0Mnttevhr0j8xhdseiQpi4R6BHN2iDAMZHZWrYfZ4vocVVkGNr-FjL_Kv32jMlL-MIie7CDnbpSdxFxxzd0k",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyrJW-Hu457r3reTnJnp13WXbtoYhl3BCIwA3Ar_3bbbvR9KSy0Mnttevhr0j8xhdseiQpi4R6BHN2iDAMZHZWrYfZ4vocVVkGNr-FjL_Kv32jMlL-MIie7CDnbpSdxFxxzd0k"
+        }
+      ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "Niwatori Fighter Episode 6 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Niwatori Fighter — Niwatori Fighter Episode 6 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/03/150983.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxqM7b0vvHsUMA4xhS8JhZ2jsJMq4o8QGl6dfUDxXPRuna4nfpuFGQPRlK4sMguFW-ulHgZYiLGhrJTUPCXDRvpZqvpWoA_GDUAq5AaPrl9ay2MK64GSE4sC7f4jig6X2rhnEk&origin=",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqM7b0vvHsUMA4xhS8JhZ2jsJMq4o8QGl6dfUDxXPRuna4nfpuFGQPRlK4sMguFW-ulHgZYiLGhrJTUPCXDRvpZqvpWoA_GDUAq5AaPrl9ay2MK64GSE4sC7f4jig6X2rhnEk&origin=",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxqM7b0vvHsUMA4xhS8JhZ2jsJMq4o8QGl6dfUDxXPRuna4nfpuFGQPRlK4sMguFW-ulHgZYiLGhrJTUPCXDRvpZqvpWoA_GDUAq5AaPrl9ay2MK64GSE4sC7f4jig6X2rhnEk&origin=",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqM7b0vvHsUMA4xhS8JhZ2jsJMq4o8QGl6dfUDxXPRuna4nfpuFGQPRlK4sMguFW-ulHgZYiLGhrJTUPCXDRvpZqvpWoA_GDUAq5AaPrl9ay2MK64GSE4sC7f4jig6X2rhnEk&origin="
+        }
+      ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "Niwatori Fighter Episode 7 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Niwatori Fighter — Niwatori Fighter Episode 7 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/03/150983.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dytIw41dDRhMrQkxQzjzCWDvyj9rmFKYfwjjRiyBw1iZBmTuhIv68U9u9KhC7ajWTiMDcduP-Us0zCCmCWJ25CPIyKZfqbnXPJNNFKuzNv20OcFzh8NvdqFb_sXPHHy5zLSKQs&origin=",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dytIw41dDRhMrQkxQzjzCWDvyj9rmFKYfwjjRiyBw1iZBmTuhIv68U9u9KhC7ajWTiMDcduP-Us0zCCmCWJ25CPIyKZfqbnXPJNNFKuzNv20OcFzh8NvdqFb_sXPHHy5zLSKQs&origin=",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dytIw41dDRhMrQkxQzjzCWDvyj9rmFKYfwjjRiyBw1iZBmTuhIv68U9u9KhC7ajWTiMDcduP-Us0zCCmCWJ25CPIyKZfqbnXPJNNFKuzNv20OcFzh8NvdqFb_sXPHHy5zLSKQs&origin=",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dytIw41dDRhMrQkxQzjzCWDvyj9rmFKYfwjjRiyBw1iZBmTuhIv68U9u9KhC7ajWTiMDcduP-Us0zCCmCWJ25CPIyKZfqbnXPJNNFKuzNv20OcFzh8NvdqFb_sXPHHy5zLSKQs&origin="
+        }
+      ]
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "Niwatori Fighter Episode 8 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Niwatori Fighter — Niwatori Fighter Episode 8 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/03/150983.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dyRJbkSMcSZwbLBS6aQgNR2V7U26pVaQ7y8nns-BFl-dBlmUzv9WcUHEymmeJtL4CE_O7b_0ss2VH_S0dDpWF2QNdHx8OeC2cFvVyXF3FdYs-xCR_I-Ci1qQHAnEEY9VGjNHCE",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyRJbkSMcSZwbLBS6aQgNR2V7U26pVaQ7y8nns-BFl-dBlmUzv9WcUHEymmeJtL4CE_O7b_0ss2VH_S0dDpWF2QNdHx8OeC2cFvVyXF3FdYs-xCR_I-Ci1qQHAnEEY9VGjNHCE",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyRJbkSMcSZwbLBS6aQgNR2V7U26pVaQ7y8nns-BFl-dBlmUzv9WcUHEymmeJtL4CE_O7b_0ss2VH_S0dDpWF2QNdHx8OeC2cFvVyXF3FdYs-xCR_I-Ci1qQHAnEEY9VGjNHCE",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyRJbkSMcSZwbLBS6aQgNR2V7U26pVaQ7y8nns-BFl-dBlmUzv9WcUHEymmeJtL4CE_O7b_0ss2VH_S0dDpWF2QNdHx8OeC2cFvVyXF3FdYs-xCR_I-Ci1qQHAnEEY9VGjNHCE"
+        }
+      ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "Niwatori Fighter Episode 9 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Niwatori Fighter — Niwatori Fighter Episode 9 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/03/150983.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dyC260y07T4XF3CqyZUn0cg9GLzXCyyBr-3E2-U7ABZPvxStLEx-j2H44xvpy8GBVsE-b8kabyFr_etZsZViDNtKkgkPLP_mHfavj9lMCsH5Xe9SKH2xXYcJe5a0PHmg48z_X4",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyC260y07T4XF3CqyZUn0cg9GLzXCyyBr-3E2-U7ABZPvxStLEx-j2H44xvpy8GBVsE-b8kabyFr_etZsZViDNtKkgkPLP_mHfavj9lMCsH5Xe9SKH2xXYcJe5a0PHmg48z_X4",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyC260y07T4XF3CqyZUn0cg9GLzXCyyBr-3E2-U7ABZPvxStLEx-j2H44xvpy8GBVsE-b8kabyFr_etZsZViDNtKkgkPLP_mHfavj9lMCsH5Xe9SKH2xXYcJe5a0PHmg48z_X4",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyC260y07T4XF3CqyZUn0cg9GLzXCyyBr-3E2-U7ABZPvxStLEx-j2H44xvpy8GBVsE-b8kabyFr_etZsZViDNtKkgkPLP_mHfavj9lMCsH5Xe9SKH2xXYcJe5a0PHmg48z_X4"
+        }
+      ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "Niwatori Fighter Episode 10 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Niwatori Fighter — Niwatori Fighter Episode 10 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/03/150983.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dypCsEpb98W7f0qi5bwEWUXk7FxQ8KhG1xU4Y8eUiYMHa3ObmgVLAQSeTpvVB66lGDQO047hTNjh_pJEcOtSRN6qH9FAb54mRYpPTXqhzN0sMcGqSOr4HlrfNHmSeunSPbrywI",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dypCsEpb98W7f0qi5bwEWUXk7FxQ8KhG1xU4Y8eUiYMHa3ObmgVLAQSeTpvVB66lGDQO047hTNjh_pJEcOtSRN6qH9FAb54mRYpPTXqhzN0sMcGqSOr4HlrfNHmSeunSPbrywI",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dypCsEpb98W7f0qi5bwEWUXk7FxQ8KhG1xU4Y8eUiYMHa3ObmgVLAQSeTpvVB66lGDQO047hTNjh_pJEcOtSRN6qH9FAb54mRYpPTXqhzN0sMcGqSOr4HlrfNHmSeunSPbrywI",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dypCsEpb98W7f0qi5bwEWUXk7FxQ8KhG1xU4Y8eUiYMHa3ObmgVLAQSeTpvVB66lGDQO047hTNjh_pJEcOtSRN6qH9FAb54mRYpPTXqhzN0sMcGqSOr4HlrfNHmSeunSPbrywI"
+        }
+      ]
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "Niwatori Fighter Episode 11 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Niwatori Fighter — Niwatori Fighter Episode 11 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/03/150983.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dx7wuvolqX1wmDRVZ4dVXE0q8PTbq2cC8w6VA9V98HRaqLDtAAhgm4RCnyj6V1L0wlrSvr3g9XMqBWUHySetG6aUT3lbEcTHHHfZdt1sjCTEUSmB6vd2Gd2fF6IeumTkY3YRYo",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx7wuvolqX1wmDRVZ4dVXE0q8PTbq2cC8w6VA9V98HRaqLDtAAhgm4RCnyj6V1L0wlrSvr3g9XMqBWUHySetG6aUT3lbEcTHHHfZdt1sjCTEUSmB6vd2Gd2fF6IeumTkY3YRYo",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dx7wuvolqX1wmDRVZ4dVXE0q8PTbq2cC8w6VA9V98HRaqLDtAAhgm4RCnyj6V1L0wlrSvr3g9XMqBWUHySetG6aUT3lbEcTHHHfZdt1sjCTEUSmB6vd2Gd2fF6IeumTkY3YRYo",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx7wuvolqX1wmDRVZ4dVXE0q8PTbq2cC8w6VA9V98HRaqLDtAAhgm4RCnyj6V1L0wlrSvr3g9XMqBWUHySetG6aUT3lbEcTHHHfZdt1sjCTEUSmB6vd2Gd2fF6IeumTkY3YRYo"
+        }
+      ]
     },
     {
-      "number": 12,
+      "number": 12.0,
       "title": "Niwatori Fighter Episode 12 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Niwatori Fighter — Niwatori Fighter Episode 12 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/03/150983.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwwVTe5iRCXJJylxr2J8lHoXDB4BqJds0uduCCaandOQHOg0kf6ZrN_I2hpKd7eK7VHb_JUzc8h6rtBM_lnZiLhMYxJR2JzxzH7kzGC14Ldl27AnlbTBlDLt3drm6L74H2fsww",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwwVTe5iRCXJJylxr2J8lHoXDB4BqJds0uduCCaandOQHOg0kf6ZrN_I2hpKd7eK7VHb_JUzc8h6rtBM_lnZiLhMYxJR2JzxzH7kzGC14Ldl27AnlbTBlDLt3drm6L74H2fsww",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwwVTe5iRCXJJylxr2J8lHoXDB4BqJds0uduCCaandOQHOg0kf6ZrN_I2hpKd7eK7VHb_JUzc8h6rtBM_lnZiLhMYxJR2JzxzH7kzGC14Ldl27AnlbTBlDLt3drm6L74H2fsww",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwwVTe5iRCXJJylxr2J8lHoXDB4BqJds0uduCCaandOQHOg0kf6ZrN_I2hpKd7eK7VHb_JUzc8h6rtBM_lnZiLhMYxJR2JzxzH7kzGC14Ldl27AnlbTBlDLt3drm6L74H2fsww"
+        }
+      ]
+    },
+    {
+      "number": 13.0,
+      "title": "13 Niwatori Fighter Episode 13 Subtitle Indonesia Sub June 6, 2026",
+      "duration": "24m",
+      "synopsis": "Niwatori Fighter — 13 Niwatori Fighter Episode 13 Subtitle Indonesia Sub June 6, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx179813-cLHpUPV1IiEm.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwwVTe5iRCXJJylxr2J8lHoXDB4BqJds0uduCCaandOQHOg0kf6ZrN_I2hpKd7eK7VHb_JUzc8h6rtBM_lnZiLhMYxJR2JzxzH7kzGC14Ldl27AnlbTBlDLt3drm6L74H2fsww",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwwVTe5iRCXJJylxr2J8lHoXDB4BqJds0uduCCaandOQHOg0kf6ZrN_I2hpKd7eK7VHb_JUzc8h6rtBM_lnZiLhMYxJR2JzxzH7kzGC14Ldl27AnlbTBlDLt3drm6L74H2fsww",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwwVTe5iRCXJJylxr2J8lHoXDB4BqJds0uduCCaandOQHOg0kf6ZrN_I2hpKd7eK7VHb_JUzc8h6rtBM_lnZiLhMYxJR2JzxzH7kzGC14Ldl27AnlbTBlDLt3drm6L74H2fsww",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwwVTe5iRCXJJylxr2J8lHoXDB4BqJds0uduCCaandOQHOg0kf6ZrN_I2hpKd7eK7VHb_JUzc8h6rtBM_lnZiLhMYxJR2JzxzH7kzGC14Ldl27AnlbTBlDLt3drm6L74H2fsww"
+        }
+      ]
     }
   ]
 }

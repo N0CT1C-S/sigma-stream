@@ -4,7 +4,7 @@
   "total": 11,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 1 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 1 Subtitle Indonesia",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 2 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 2 Subtitle Indonesia",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 3 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 3 Subtitle Indonesia",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 4 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 4 Subtitle Indonesia",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 5 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 5 Subtitle Indonesia",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 6 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 6 Subtitle Indonesia",
@@ -106,54 +106,89 @@
       ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 7 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 7 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158341-1.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxtVkuu750CM4hFfXuvlgCwqum58Tda_YSc_vZKusQp1HGSRe4bmZxYugWJt-RDIqnZgBNTwMSiEF13kJDdy0qlmk4R2YM5x90vAVwVp--GNRkzD3o8g7aVUnS8lRZLtETxvRs4",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxtVkuu750CM4hFfXuvlgCwqum58Tda_YSc_vZKusQp1HGSRe4bmZxYugWJt-RDIqnZgBNTwMSiEF13kJDdy0qlmk4R2YM5x90vAVwVp--GNRkzD3o8g7aVUnS8lRZLtETxvRs4",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxtVkuu750CM4hFfXuvlgCwqum58Tda_YSc_vZKusQp1HGSRe4bmZxYugWJt-RDIqnZgBNTwMSiEF13kJDdy0qlmk4R2YM5x90vAVwVp--GNRkzD3o8g7aVUnS8lRZLtETxvRs4",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxtVkuu750CM4hFfXuvlgCwqum58Tda_YSc_vZKusQp1HGSRe4bmZxYugWJt-RDIqnZgBNTwMSiEF13kJDdy0qlmk4R2YM5x90vAVwVp--GNRkzD3o8g7aVUnS8lRZLtETxvRs4"
+        }
+      ]
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 8 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 8 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158341-1.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dySmPjYZsYWY0AL7izZk-gOdt_m7wurWA_4Mkn5xo41zDAUJuvXxYDZrmpu94gzSEK724S_BeKKQmVIgj5OGLyM-nQ8TsZzdIDokOHU7Mi96zEoAYlGTVQ56AAg7I7saoDBk3o",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dySmPjYZsYWY0AL7izZk-gOdt_m7wurWA_4Mkn5xo41zDAUJuvXxYDZrmpu94gzSEK724S_BeKKQmVIgj5OGLyM-nQ8TsZzdIDokOHU7Mi96zEoAYlGTVQ56AAg7I7saoDBk3o",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dySmPjYZsYWY0AL7izZk-gOdt_m7wurWA_4Mkn5xo41zDAUJuvXxYDZrmpu94gzSEK724S_BeKKQmVIgj5OGLyM-nQ8TsZzdIDokOHU7Mi96zEoAYlGTVQ56AAg7I7saoDBk3o",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dySmPjYZsYWY0AL7izZk-gOdt_m7wurWA_4Mkn5xo41zDAUJuvXxYDZrmpu94gzSEK724S_BeKKQmVIgj5OGLyM-nQ8TsZzdIDokOHU7Mi96zEoAYlGTVQ56AAg7I7saoDBk3o"
+        }
+      ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 9 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 9 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158341-1.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dzlx57CkLVPt7WJpX1GUQX6CqiV6DxHr1Nu8T1Pef08obXsRLQc5zQkIXrQyy18zDfBwME5uqLLrSCPSUISM17pP8yiwDMWL7FyhF_3gol1xo7r1Qa61rjbYeU5W6VJHKvp-PI",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzlx57CkLVPt7WJpX1GUQX6CqiV6DxHr1Nu8T1Pef08obXsRLQc5zQkIXrQyy18zDfBwME5uqLLrSCPSUISM17pP8yiwDMWL7FyhF_3gol1xo7r1Qa61rjbYeU5W6VJHKvp-PI",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzlx57CkLVPt7WJpX1GUQX6CqiV6DxHr1Nu8T1Pef08obXsRLQc5zQkIXrQyy18zDfBwME5uqLLrSCPSUISM17pP8yiwDMWL7FyhF_3gol1xo7r1Qa61rjbYeU5W6VJHKvp-PI",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzlx57CkLVPt7WJpX1GUQX6CqiV6DxHr1Nu8T1Pef08obXsRLQc5zQkIXrQyy18zDfBwME5uqLLrSCPSUISM17pP8yiwDMWL7FyhF_3gol1xo7r1Qa61rjbYeU5W6VJHKvp-PI"
+        }
+      ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 10 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 10 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158341-1.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dzY8rBcTjr1Zj9fRYWyYAA0puwsY_z1VtajyYK7usWTo5BlD243kM-fYRLlot9e0pPZ2AqxtLaOP0jFL51o7BLU5EnRz9MrFcYzNHgGn2FiDwt0GdKZPpdlR3xRuZWXaG7WQA1b",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzY8rBcTjr1Zj9fRYWyYAA0puwsY_z1VtajyYK7usWTo5BlD243kM-fYRLlot9e0pPZ2AqxtLaOP0jFL51o7BLU5EnRz9MrFcYzNHgGn2FiDwt0GdKZPpdlR3xRuZWXaG7WQA1b",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzY8rBcTjr1Zj9fRYWyYAA0puwsY_z1VtajyYK7usWTo5BlD243kM-fYRLlot9e0pPZ2AqxtLaOP0jFL51o7BLU5EnRz9MrFcYzNHgGn2FiDwt0GdKZPpdlR3xRuZWXaG7WQA1b",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzY8rBcTjr1Zj9fRYWyYAA0puwsY_z1VtajyYK7usWTo5BlD243kM-fYRLlot9e0pPZ2AqxtLaOP0jFL51o7BLU5EnRz9MrFcYzNHgGn2FiDwt0GdKZPpdlR3xRuZWXaG7WQA1b"
+        }
+      ]
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 11 (End) Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 11 (End) Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158341-1.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://draft.blogger.com/video.g?token=AD6v5dzaVf_m1mwwt4DDMebvDfAyJGOJ6WbpSGCoO5y35emwdjAPljR0rTgm6FAbwC-AbB8yrbmLyP5eH91sz47rODnCKMlo-EXM2TzhklHaAabgcQfNctGJmjoGmu5jQNkHZwH-vkKh&origin=klapataru.blogspot.com",
+      "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dzaVf_m1mwwt4DDMebvDfAyJGOJ6WbpSGCoO5y35emwdjAPljR0rTgm6FAbwC-AbB8yrbmLyP5eH91sz47rODnCKMlo-EXM2TzhklHaAabgcQfNctGJmjoGmu5jQNkHZwH-vkKh&origin=klapataru.blogspot.com",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://draft.blogger.com/video.g?token=AD6v5dzaVf_m1mwwt4DDMebvDfAyJGOJ6WbpSGCoO5y35emwdjAPljR0rTgm6FAbwC-AbB8yrbmLyP5eH91sz47rODnCKMlo-EXM2TzhklHaAabgcQfNctGJmjoGmu5jQNkHZwH-vkKh&origin=klapataru.blogspot.com",
+          "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dzaVf_m1mwwt4DDMebvDfAyJGOJ6WbpSGCoO5y35emwdjAPljR0rTgm6FAbwC-AbB8yrbmLyP5eH91sz47rODnCKMlo-EXM2TzhklHaAabgcQfNctGJmjoGmu5jQNkHZwH-vkKh&origin=klapataru.blogspot.com"
+        }
+      ]
     }
   ]
 }

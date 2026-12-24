@@ -4,7 +4,7 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "1 FX Senshi Kurumi-chan Episode 1 Subtitle Indonesia Sub October 31, 2026",
       "duration": "24m",
       "synopsis": "FX Senshi Kurumi-chan — 1 FX Senshi Kurumi-chan Episode 1 Subtitle Indonesia Sub October 31, 2026",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "2 FX Senshi Kurumi-chan Episode 2 Subtitle Indonesia Sub October 31, 2026",
       "duration": "24m",
       "synopsis": "FX Senshi Kurumi-chan — 2 FX Senshi Kurumi-chan Episode 2 Subtitle Indonesia Sub October 31, 2026",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "3 FX Senshi Kurumi-chan Episode 3 Subtitle Indonesia Sub October 31, 2026",
       "duration": "24m",
       "synopsis": "FX Senshi Kurumi-chan — 3 FX Senshi Kurumi-chan Episode 3 Subtitle Indonesia Sub October 31, 2026",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "4 FX Senshi Kurumi-chan Episode 4 Subtitle Indonesia Sub October 31, 2026",
       "duration": "24m",
       "synopsis": "FX Senshi Kurumi-chan — 4 FX Senshi Kurumi-chan Episode 4 Subtitle Indonesia Sub October 31, 2026",
@@ -72,17 +72,24 @@
       ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "5 FX Senshi Kurumi-chan Episode 5 Subtitle Indonesia Sub October 31, 2026",
       "duration": "24m",
       "synopsis": "FX Senshi Kurumi-chan — 5 FX Senshi Kurumi-chan Episode 5 Subtitle Indonesia Sub October 31, 2026",
       "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376763-1451-160253.jpg?resize=247,350",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dw239s3PrjcehBgoaSvM-c0LcVw0EoinL6ehvQfFNSTWYGxKp5jdMw0nLyV_uRF0Tmr4cMAX-wezgFpxtsgbgWKYkOjS5VvbaL6k3T2A9T9JSxwgyzjAIMZ0yOejV0IRhRGXir-",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw239s3PrjcehBgoaSvM-c0LcVw0EoinL6ehvQfFNSTWYGxKp5jdMw0nLyV_uRF0Tmr4cMAX-wezgFpxtsgbgWKYkOjS5VvbaL6k3T2A9T9JSxwgyzjAIMZ0yOejV0IRhRGXir-",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dw239s3PrjcehBgoaSvM-c0LcVw0EoinL6ehvQfFNSTWYGxKp5jdMw0nLyV_uRF0Tmr4cMAX-wezgFpxtsgbgWKYkOjS5VvbaL6k3T2A9T9JSxwgyzjAIMZ0yOejV0IRhRGXir-",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw239s3PrjcehBgoaSvM-c0LcVw0EoinL6ehvQfFNSTWYGxKp5jdMw0nLyV_uRF0Tmr4cMAX-wezgFpxtsgbgWKYkOjS5VvbaL6k3T2A9T9JSxwgyzjAIMZ0yOejV0IRhRGXir-"
+        }
+      ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "6 FX Senshi Kurumi-chan Episode 6 Subtitle Indonesia Sub November 5, 2026",
       "duration": "24m",
       "synopsis": "FX Senshi Kurumi-chan — 6 FX Senshi Kurumi-chan Episode 6 Subtitle Indonesia Sub November 5, 2026",
@@ -99,7 +106,7 @@
       ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "7 FX Senshi Kurumi-chan Episode 7 Subtitle Indonesia Sub November 12, 2026",
       "duration": "24m",
       "synopsis": "FX Senshi Kurumi-chan — 7 FX Senshi Kurumi-chan Episode 7 Subtitle Indonesia Sub November 12, 2026",
@@ -116,7 +123,7 @@
       ]
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "8 FX Senshi Kurumi-chan Episode 8 Subtitle Indonesia Sub November 19, 2026",
       "duration": "24m",
       "synopsis": "FX Senshi Kurumi-chan — 8 FX Senshi Kurumi-chan Episode 8 Subtitle Indonesia Sub November 19, 2026",
@@ -133,7 +140,7 @@
       ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "9 FX Senshi Kurumi-chan Episode 9 Subtitle Indonesia Sub November 26, 2026",
       "duration": "24m",
       "synopsis": "FX Senshi Kurumi-chan — 9 FX Senshi Kurumi-chan Episode 9 Subtitle Indonesia Sub November 26, 2026",
@@ -150,7 +157,7 @@
       ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "10 FX Senshi Kurumi-chan Episode 10 Subtitle Indonesia Sub December 3, 2026",
       "duration": "24m",
       "synopsis": "FX Senshi Kurumi-chan — 10 FX Senshi Kurumi-chan Episode 10 Subtitle Indonesia Sub December 3, 2026",
@@ -167,7 +174,7 @@
       ]
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "11 FX Senshi Kurumi-chan Episode 11 Subtitle Indonesia Sub December 10, 2026",
       "duration": "24m",
       "synopsis": "FX Senshi Kurumi-chan — 11 FX Senshi Kurumi-chan Episode 11 Subtitle Indonesia Sub December 10, 2026",
@@ -184,7 +191,7 @@
       ]
     },
     {
-      "number": 12,
+      "number": 12.0,
       "title": "New Episode Episode 12",
       "duration": "24m",
       "synopsis": "FX Senshi Kurumi-chan — New Episode Episode 12",

@@ -1,10 +1,10 @@
 {
   "id": "hell-mode",
   "title": "Hell Mode",
-  "total": 12,
+  "total": 13,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "Hell Mode Episode 1 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Hell Mode — Hell Mode Episode 1 Subtitle Indonesia",
@@ -14,7 +14,7 @@
       "servers": []
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "Hell Mode Episode 2 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Hell Mode — Hell Mode Episode 2 Subtitle Indonesia",
@@ -24,7 +24,7 @@
       "servers": []
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "Hell Mode Episode 3 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Hell Mode — Hell Mode Episode 3 Subtitle Indonesia",
@@ -34,7 +34,7 @@
       "servers": []
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "Hell Mode Episode 4 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Hell Mode — Hell Mode Episode 4 Subtitle Indonesia",
@@ -44,7 +44,7 @@
       "servers": []
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "Hell Mode Episode 5 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Hell Mode — Hell Mode Episode 5 Subtitle Indonesia",
@@ -54,7 +54,7 @@
       "servers": []
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "Hell Mode Episode 6 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Hell Mode — Hell Mode Episode 6 Subtitle Indonesia",
@@ -64,7 +64,7 @@
       "servers": []
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "Hell Mode Episode 7 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Hell Mode — Hell Mode Episode 7 Subtitle Indonesia",
@@ -74,7 +74,7 @@
       "servers": []
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "Hell Mode Episode 8 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Hell Mode — Hell Mode Episode 8 Subtitle Indonesia",
@@ -84,7 +84,7 @@
       "servers": []
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "Hell Mode Episode 9 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Hell Mode — Hell Mode Episode 9 Subtitle Indonesia",
@@ -94,7 +94,7 @@
       "servers": []
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "Hell Mode Episode 10 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Hell Mode — Hell Mode Episode 10 Subtitle Indonesia",
@@ -104,7 +104,7 @@
       "servers": []
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "Hell Mode Episode 11 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Hell Mode — Hell Mode Episode 11 Subtitle Indonesia",
@@ -114,7 +114,7 @@
       "servers": []
     },
     {
-      "number": 12,
+      "number": 12.0,
       "title": "Hell Mode Episode 12 (End) Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Hell Mode — Hell Mode Episode 12 (End) Subtitle Indonesia",
@@ -122,6 +122,23 @@
       "url": "",
       "embedUrl": "",
       "servers": []
+    },
+    {
+      "number": 13.0,
+      "title": "13 Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season Episode 13 Subtitle Indonesia Sub September 24, 2026",
+      "duration": "24m",
+      "synopsis": "Hell Mode — 13 Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season Episode 13 Subtitle Indonesia Sub September 24, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185262-95wbx3Y9hCwm.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxmUoBUaomMa9yu1Bv0-alEQPaQEIGPKrAJBWa4U2a3IN3HOhvRus0tPzvYvjyNW1Mxmnb4Gz32-ea3WxLWIZg26g2TPpfL5c8CzetADIpKcO9jfdx8jyXzOiPpdpFrome5v8tF",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxmUoBUaomMa9yu1Bv0-alEQPaQEIGPKrAJBWa4U2a3IN3HOhvRus0tPzvYvjyNW1Mxmnb4Gz32-ea3WxLWIZg26g2TPpfL5c8CzetADIpKcO9jfdx8jyXzOiPpdpFrome5v8tF",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxmUoBUaomMa9yu1Bv0-alEQPaQEIGPKrAJBWa4U2a3IN3HOhvRus0tPzvYvjyNW1Mxmnb4Gz32-ea3WxLWIZg26g2TPpfL5c8CzetADIpKcO9jfdx8jyXzOiPpdpFrome5v8tF",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxmUoBUaomMa9yu1Bv0-alEQPaQEIGPKrAJBWa4U2a3IN3HOhvRus0tPzvYvjyNW1Mxmnb4Gz32-ea3WxLWIZg26g2TPpfL5c8CzetADIpKcO9jfdx8jyXzOiPpdpFrome5v8tF"
+        }
+      ]
     }
   ]
 }

@@ -4,7 +4,7 @@
   "total": 26,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "Liar Game Episode 1 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 1 Subtitle Indonesia",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "Liar Game Episode 2 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 2 Subtitle Indonesia",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "Liar Game Episode 3 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 3 Subtitle Indonesia",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "Liar Game Episode 4 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 4 Subtitle Indonesia",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "Liar Game Episode 5 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 5 Subtitle Indonesia",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "Liar Game Episode 6 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 6 Subtitle Indonesia",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "Liar Game Episode 7 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 7 Subtitle Indonesia",
@@ -123,7 +123,7 @@
       ]
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "Liar Game Episode 8 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 8 Subtitle Indonesia",
@@ -140,7 +140,7 @@
       ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "Liar Game Episode 9 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 9 Subtitle Indonesia",
@@ -157,7 +157,7 @@
       ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "Liar Game Episode 10 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 10 Subtitle Indonesia",
@@ -174,7 +174,7 @@
       ]
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "Liar Game Episode 11 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 11 Subtitle Indonesia",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "number": 12,
+      "number": 12.0,
       "title": "Liar Game Episode 12 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 12 Subtitle Indonesia",
@@ -208,7 +208,7 @@
       ]
     },
     {
-      "number": 13,
+      "number": 13.0,
       "title": "Liar Game Episode 13 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 13 Subtitle Indonesia",
@@ -225,7 +225,7 @@
       ]
     },
     {
-      "number": 14,
+      "number": 14.0,
       "title": "Liar Game Episode 14 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 14 Subtitle Indonesia",
@@ -242,7 +242,7 @@
       ]
     },
     {
-      "number": 15,
+      "number": 15.0,
       "title": "Liar Game Episode 15 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 15 Subtitle Indonesia",
@@ -259,7 +259,7 @@
       ]
     },
     {
-      "number": 16,
+      "number": 16.0,
       "title": "Liar Game Episode 16 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 16 Subtitle Indonesia",
@@ -276,7 +276,7 @@
       ]
     },
     {
-      "number": 17,
+      "number": 17.0,
       "title": "Liar Game Episode 17 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 17 Subtitle Indonesia",
@@ -293,7 +293,7 @@
       ]
     },
     {
-      "number": 18,
+      "number": 18.0,
       "title": "Liar Game Episode 18 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 18 Subtitle Indonesia",
@@ -310,7 +310,7 @@
       ]
     },
     {
-      "number": 19,
+      "number": 19.0,
       "title": "Liar Game Episode 19 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 19 Subtitle Indonesia",
@@ -327,74 +327,123 @@
       ]
     },
     {
-      "number": 20,
+      "number": 20.0,
       "title": "Liar Game Episode 20 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 20 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/LIAR-GAME.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://draft.blogger.com/video.g?token=AD6v5dz-_P5xmDlL6fwcmdR8-b2sUqb6KBAYMmNUWBsBkyMkU2y5dkyS_x9KcRdbke3TQgbAn0Kxx-Y1ndQ5BXXh_UxY0nNJLIsBjOqgOG4e-ziegd6MQFA9tFFHubhzhx48uAkTs7Po&origin=",
+      "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dz-_P5xmDlL6fwcmdR8-b2sUqb6KBAYMmNUWBsBkyMkU2y5dkyS_x9KcRdbke3TQgbAn0Kxx-Y1ndQ5BXXh_UxY0nNJLIsBjOqgOG4e-ziegd6MQFA9tFFHubhzhx48uAkTs7Po&origin=",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://draft.blogger.com/video.g?token=AD6v5dz-_P5xmDlL6fwcmdR8-b2sUqb6KBAYMmNUWBsBkyMkU2y5dkyS_x9KcRdbke3TQgbAn0Kxx-Y1ndQ5BXXh_UxY0nNJLIsBjOqgOG4e-ziegd6MQFA9tFFHubhzhx48uAkTs7Po&origin=",
+          "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dz-_P5xmDlL6fwcmdR8-b2sUqb6KBAYMmNUWBsBkyMkU2y5dkyS_x9KcRdbke3TQgbAn0Kxx-Y1ndQ5BXXh_UxY0nNJLIsBjOqgOG4e-ziegd6MQFA9tFFHubhzhx48uAkTs7Po&origin="
+        }
+      ]
     },
     {
-      "number": 21,
+      "number": 21.0,
       "title": "Liar Game Episode 21 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 21 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/LIAR-GAME.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dz6aSWypqo2z9Sv8ayFH5_YnKDSQ122jnDqvfYDnesymR2jNA8kEHwLLqObvI4SvZo3IU1Ox0CAZvnSAxjJCQ6RRETF8BwdPUTGzNQvA6NayOlAVy5AFLyXLzeL3eZf0kZjbg",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz6aSWypqo2z9Sv8ayFH5_YnKDSQ122jnDqvfYDnesymR2jNA8kEHwLLqObvI4SvZo3IU1Ox0CAZvnSAxjJCQ6RRETF8BwdPUTGzNQvA6NayOlAVy5AFLyXLzeL3eZf0kZjbg",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dz6aSWypqo2z9Sv8ayFH5_YnKDSQ122jnDqvfYDnesymR2jNA8kEHwLLqObvI4SvZo3IU1Ox0CAZvnSAxjJCQ6RRETF8BwdPUTGzNQvA6NayOlAVy5AFLyXLzeL3eZf0kZjbg",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz6aSWypqo2z9Sv8ayFH5_YnKDSQ122jnDqvfYDnesymR2jNA8kEHwLLqObvI4SvZo3IU1Ox0CAZvnSAxjJCQ6RRETF8BwdPUTGzNQvA6NayOlAVy5AFLyXLzeL3eZf0kZjbg"
+        }
+      ]
     },
     {
-      "number": 22,
+      "number": 22.0,
       "title": "Liar Game Episode 22 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 22 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/LIAR-GAME.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dyroVGc7OITlkL9tVWfOxpapeCeM64id3e_8iioIEG-Atgyv0QmHxP7aOmOmU_LZXwvxZPLqu3_6seAYk62row36fce9G2DaK0MvAzfTKU0MEpXqOVBdfOCrMveR9ixJsp-rfgQ",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyroVGc7OITlkL9tVWfOxpapeCeM64id3e_8iioIEG-Atgyv0QmHxP7aOmOmU_LZXwvxZPLqu3_6seAYk62row36fce9G2DaK0MvAzfTKU0MEpXqOVBdfOCrMveR9ixJsp-rfgQ",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyroVGc7OITlkL9tVWfOxpapeCeM64id3e_8iioIEG-Atgyv0QmHxP7aOmOmU_LZXwvxZPLqu3_6seAYk62row36fce9G2DaK0MvAzfTKU0MEpXqOVBdfOCrMveR9ixJsp-rfgQ",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyroVGc7OITlkL9tVWfOxpapeCeM64id3e_8iioIEG-Atgyv0QmHxP7aOmOmU_LZXwvxZPLqu3_6seAYk62row36fce9G2DaK0MvAzfTKU0MEpXqOVBdfOCrMveR9ixJsp-rfgQ"
+        }
+      ]
     },
     {
-      "number": 23,
+      "number": 23.0,
       "title": "Liar Game Episode 23 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 23 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/LIAR-GAME.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dylvQnZOmou9D1X3SxuO1gsdhl8zbe6hMaRfwlxeka-sEba_DD3eT2DzMhGHJKMx7_AeswGZzaGD5tSxtN20wW6DmkAYZJ56NGhrlOHTdICVPHsBxPfrjiL7f09pA_cUiocVSs",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dylvQnZOmou9D1X3SxuO1gsdhl8zbe6hMaRfwlxeka-sEba_DD3eT2DzMhGHJKMx7_AeswGZzaGD5tSxtN20wW6DmkAYZJ56NGhrlOHTdICVPHsBxPfrjiL7f09pA_cUiocVSs",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dylvQnZOmou9D1X3SxuO1gsdhl8zbe6hMaRfwlxeka-sEba_DD3eT2DzMhGHJKMx7_AeswGZzaGD5tSxtN20wW6DmkAYZJ56NGhrlOHTdICVPHsBxPfrjiL7f09pA_cUiocVSs",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dylvQnZOmou9D1X3SxuO1gsdhl8zbe6hMaRfwlxeka-sEba_DD3eT2DzMhGHJKMx7_AeswGZzaGD5tSxtN20wW6DmkAYZJ56NGhrlOHTdICVPHsBxPfrjiL7f09pA_cUiocVSs"
+        }
+      ]
     },
     {
-      "number": 24,
+      "number": 24.0,
       "title": "Liar Game Episode 24 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 24 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/LIAR-GAME.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dy3VnnXBfgUwb80bg_Jd6s9CwaVIw8OyAxK-RCEuIaERxvO84sYaQtFgtpgLp3v24Tk7BZfCekyLZwdSIfTI1CVx59-Gkd230pcASJlncgqGLs01oJh1ldJbwM9e41k6ABwqVk",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy3VnnXBfgUwb80bg_Jd6s9CwaVIw8OyAxK-RCEuIaERxvO84sYaQtFgtpgLp3v24Tk7BZfCekyLZwdSIfTI1CVx59-Gkd230pcASJlncgqGLs01oJh1ldJbwM9e41k6ABwqVk",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dy3VnnXBfgUwb80bg_Jd6s9CwaVIw8OyAxK-RCEuIaERxvO84sYaQtFgtpgLp3v24Tk7BZfCekyLZwdSIfTI1CVx59-Gkd230pcASJlncgqGLs01oJh1ldJbwM9e41k6ABwqVk",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy3VnnXBfgUwb80bg_Jd6s9CwaVIw8OyAxK-RCEuIaERxvO84sYaQtFgtpgLp3v24Tk7BZfCekyLZwdSIfTI1CVx59-Gkd230pcASJlncgqGLs01oJh1ldJbwM9e41k6ABwqVk"
+        }
+      ]
     },
     {
-      "number": 25,
+      "number": 25.0,
       "title": "Liar Game Episode 25 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 25 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/LIAR-GAME.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxapEwaZRFXnRGpbzNyOPsMlvSIcorrbUVhQNlURRBUZYcoyrxGXmEF3IwnBpO4XJLyoxI5sF_Xd4sXuAidWshwSCWhJ_fDFdpDKEEtHkqrzZPrv_4PNuOiYw1tgR6BqjdTR5M",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxapEwaZRFXnRGpbzNyOPsMlvSIcorrbUVhQNlURRBUZYcoyrxGXmEF3IwnBpO4XJLyoxI5sF_Xd4sXuAidWshwSCWhJ_fDFdpDKEEtHkqrzZPrv_4PNuOiYw1tgR6BqjdTR5M",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxapEwaZRFXnRGpbzNyOPsMlvSIcorrbUVhQNlURRBUZYcoyrxGXmEF3IwnBpO4XJLyoxI5sF_Xd4sXuAidWshwSCWhJ_fDFdpDKEEtHkqrzZPrv_4PNuOiYw1tgR6BqjdTR5M",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxapEwaZRFXnRGpbzNyOPsMlvSIcorrbUVhQNlURRBUZYcoyrxGXmEF3IwnBpO4XJLyoxI5sF_Xd4sXuAidWshwSCWhJ_fDFdpDKEEtHkqrzZPrv_4PNuOiYw1tgR6BqjdTR5M"
+        }
+      ]
     },
     {
-      "number": 26,
+      "number": 26.0,
       "title": "Liar Game Episode 26 (End) Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Liar Game — Liar Game Episode 26 (End) Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/LIAR-GAME.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dyaYnVc-SYLz976iWnpbYUMZss9VGLp1UewJTgaQAFpM5ge8xXQpsOVQcNCTIe6-ZRnikRrVsWrHzCyPDbqU2UxFfCLXvuX6ytCtGlT6P2EjilDN2uTWCgf82VFBHhmpiMfE8E&origin=jkjlkljl.blogspot.com",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyaYnVc-SYLz976iWnpbYUMZss9VGLp1UewJTgaQAFpM5ge8xXQpsOVQcNCTIe6-ZRnikRrVsWrHzCyPDbqU2UxFfCLXvuX6ytCtGlT6P2EjilDN2uTWCgf82VFBHhmpiMfE8E&origin=jkjlkljl.blogspot.com",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyaYnVc-SYLz976iWnpbYUMZss9VGLp1UewJTgaQAFpM5ge8xXQpsOVQcNCTIe6-ZRnikRrVsWrHzCyPDbqU2UxFfCLXvuX6ytCtGlT6P2EjilDN2uTWCgf82VFBHhmpiMfE8E&origin=jkjlkljl.blogspot.com",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyaYnVc-SYLz976iWnpbYUMZss9VGLp1UewJTgaQAFpM5ge8xXQpsOVQcNCTIe6-ZRnikRrVsWrHzCyPDbqU2UxFfCLXvuX6ytCtGlT6P2EjilDN2uTWCgf82VFBHhmpiMfE8E&origin=jkjlkljl.blogspot.com"
+        }
+      ]
     }
   ]
 }

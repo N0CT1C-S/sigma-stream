@@ -1,10 +1,10 @@
 {
   "id": "sora-wa-akai-kawa-no-hotori",
   "title": "Sora wa Akai Kawa no Hotori",
-  "total": 23,
+  "total": 24,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 1 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 1 Subtitle Indonesia",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 2 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 2 Subtitle Indonesia",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 3 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 3 Subtitle Indonesia",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 4 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 4 Subtitle Indonesia",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 5 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 5 Subtitle Indonesia",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 6 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 6 Subtitle Indonesia",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 7 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 7 Subtitle Indonesia",
@@ -116,27 +116,41 @@
       "servers": []
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 8 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 8 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Sora-wa-Akai-Kawa-no-Hotori-Sub.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxKFdjJc3SQeTr_Y3lCszfDFv1prCxbm0DzKulXyKqu-OW8qXihsrL4b_kU34WtSEC4WHgn7FrXKrocOfxCeH2_ZUzpIyFQ7aTczAEfq1zTV4s7CrO1JE2famAth5Q-l3VV3S7c&origin=jkjjl.blogspot.com",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxKFdjJc3SQeTr_Y3lCszfDFv1prCxbm0DzKulXyKqu-OW8qXihsrL4b_kU34WtSEC4WHgn7FrXKrocOfxCeH2_ZUzpIyFQ7aTczAEfq1zTV4s7CrO1JE2famAth5Q-l3VV3S7c&origin=jkjjl.blogspot.com",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxKFdjJc3SQeTr_Y3lCszfDFv1prCxbm0DzKulXyKqu-OW8qXihsrL4b_kU34WtSEC4WHgn7FrXKrocOfxCeH2_ZUzpIyFQ7aTczAEfq1zTV4s7CrO1JE2famAth5Q-l3VV3S7c&origin=jkjjl.blogspot.com",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxKFdjJc3SQeTr_Y3lCszfDFv1prCxbm0DzKulXyKqu-OW8qXihsrL4b_kU34WtSEC4WHgn7FrXKrocOfxCeH2_ZUzpIyFQ7aTczAEfq1zTV4s7CrO1JE2famAth5Q-l3VV3S7c&origin=jkjjl.blogspot.com"
+        }
+      ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 9 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 9 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Sora-wa-Akai-Kawa-no-Hotori-Sub.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwHUUo7lWwNrlv3lGuwPUB73G0ujrGyBIaC-JvosPzxnvVWwcUUlHJ0X8ilx8pBBqmq9DDvzyVpDGAC7wFMm6sMW2QyAQDGBMoorLvCB1vVRcefpdiET9Jb-rr2dBYyKla7JCJM&origin=jkjlljl.blogspot.com",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwHUUo7lWwNrlv3lGuwPUB73G0ujrGyBIaC-JvosPzxnvVWwcUUlHJ0X8ilx8pBBqmq9DDvzyVpDGAC7wFMm6sMW2QyAQDGBMoorLvCB1vVRcefpdiET9Jb-rr2dBYyKla7JCJM&origin=jkjlljl.blogspot.com",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwHUUo7lWwNrlv3lGuwPUB73G0ujrGyBIaC-JvosPzxnvVWwcUUlHJ0X8ilx8pBBqmq9DDvzyVpDGAC7wFMm6sMW2QyAQDGBMoorLvCB1vVRcefpdiET9Jb-rr2dBYyKla7JCJM&origin=jkjlljl.blogspot.com",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwHUUo7lWwNrlv3lGuwPUB73G0ujrGyBIaC-JvosPzxnvVWwcUUlHJ0X8ilx8pBBqmq9DDvzyVpDGAC7wFMm6sMW2QyAQDGBMoorLvCB1vVRcefpdiET9Jb-rr2dBYyKla7JCJM&origin=jkjlljl.blogspot.com"
+        }
+      ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 10 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 10 Subtitle Indonesia",
@@ -146,134 +160,242 @@
       "servers": []
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 11 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 11 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Sora-wa-Akai-Kawa-no-Hotori-Sub.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dzI6REQOqI3EPynK45RcaMxoWsz5jKs_s6RDeKd6uW1NkrMi2uZb9Gp3nv3rV5NGuJDdrZ-L_9LznH9hlGKnHICDNbsb3cyu2cYyuXRJorohZ0-DIvs23vZOAI3SuHcECS46cRl&origin=jkjkljl.blogspot.com",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzI6REQOqI3EPynK45RcaMxoWsz5jKs_s6RDeKd6uW1NkrMi2uZb9Gp3nv3rV5NGuJDdrZ-L_9LznH9hlGKnHICDNbsb3cyu2cYyuXRJorohZ0-DIvs23vZOAI3SuHcECS46cRl&origin=jkjkljl.blogspot.com",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzI6REQOqI3EPynK45RcaMxoWsz5jKs_s6RDeKd6uW1NkrMi2uZb9Gp3nv3rV5NGuJDdrZ-L_9LznH9hlGKnHICDNbsb3cyu2cYyuXRJorohZ0-DIvs23vZOAI3SuHcECS46cRl&origin=jkjkljl.blogspot.com",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzI6REQOqI3EPynK45RcaMxoWsz5jKs_s6RDeKd6uW1NkrMi2uZb9Gp3nv3rV5NGuJDdrZ-L_9LznH9hlGKnHICDNbsb3cyu2cYyuXRJorohZ0-DIvs23vZOAI3SuHcECS46cRl&origin=jkjkljl.blogspot.com"
+        }
+      ]
     },
     {
-      "number": 12,
+      "number": 12.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 12 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 12 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Sora-wa-Akai-Kawa-no-Hotori-Sub.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwpPN3bRK7kdyeH7brNdgEPJm_V9jtNdnsTx4aew-7qkzmzZfGgsloiASmNA6W7sk2OM4XccgUj17RBendewspn2YszRHFRqpxFbzt-30j_Jyu79OO1aKVX6vlR7Sg3-0I8qYQ&origin=jkjlkljl.blogspot.com",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpPN3bRK7kdyeH7brNdgEPJm_V9jtNdnsTx4aew-7qkzmzZfGgsloiASmNA6W7sk2OM4XccgUj17RBendewspn2YszRHFRqpxFbzt-30j_Jyu79OO1aKVX6vlR7Sg3-0I8qYQ&origin=jkjlkljl.blogspot.com",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwpPN3bRK7kdyeH7brNdgEPJm_V9jtNdnsTx4aew-7qkzmzZfGgsloiASmNA6W7sk2OM4XccgUj17RBendewspn2YszRHFRqpxFbzt-30j_Jyu79OO1aKVX6vlR7Sg3-0I8qYQ&origin=jkjlkljl.blogspot.com",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpPN3bRK7kdyeH7brNdgEPJm_V9jtNdnsTx4aew-7qkzmzZfGgsloiASmNA6W7sk2OM4XccgUj17RBendewspn2YszRHFRqpxFbzt-30j_Jyu79OO1aKVX6vlR7Sg3-0I8qYQ&origin=jkjlkljl.blogspot.com"
+        }
+      ]
     },
     {
-      "number": 13,
+      "number": 13.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 13 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 13 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Sora-wa-Akai-Kawa-no-Hotori-Sub.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dy9dhpg9R17S0zir1nB7hVOFXX-fdyIkcc76cvtI4T8JIv5LIRIal01ULAFvli5sMGX1iAwvzUODMISfcL4JW6ehnQZwGF3NpWw-O03P4Yc9P9NFCHE3fUgU2IMuEt61nfxZnw&origin=jkljl.blogspot.com",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy9dhpg9R17S0zir1nB7hVOFXX-fdyIkcc76cvtI4T8JIv5LIRIal01ULAFvli5sMGX1iAwvzUODMISfcL4JW6ehnQZwGF3NpWw-O03P4Yc9P9NFCHE3fUgU2IMuEt61nfxZnw&origin=jkljl.blogspot.com",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dy9dhpg9R17S0zir1nB7hVOFXX-fdyIkcc76cvtI4T8JIv5LIRIal01ULAFvli5sMGX1iAwvzUODMISfcL4JW6ehnQZwGF3NpWw-O03P4Yc9P9NFCHE3fUgU2IMuEt61nfxZnw&origin=jkljl.blogspot.com",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy9dhpg9R17S0zir1nB7hVOFXX-fdyIkcc76cvtI4T8JIv5LIRIal01ULAFvli5sMGX1iAwvzUODMISfcL4JW6ehnQZwGF3NpWw-O03P4Yc9P9NFCHE3fUgU2IMuEt61nfxZnw&origin=jkljl.blogspot.com"
+        }
+      ]
     },
     {
-      "number": 14,
+      "number": 14.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 14 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 14 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Sora-wa-Akai-Kawa-no-Hotori-Sub.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dy9dhpg9R17S0zir1nB7hVOFXX-fdyIkcc76cvtI4T8JIv5LIRIal01ULAFvli5sMGX1iAwvzUODMISfcL4JW6ehnQZwGF3NpWw-O03P4Yc9P9NFCHE3fUgU2IMuEt61nfxZnw&origin=jkljl.blogspot.com",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy9dhpg9R17S0zir1nB7hVOFXX-fdyIkcc76cvtI4T8JIv5LIRIal01ULAFvli5sMGX1iAwvzUODMISfcL4JW6ehnQZwGF3NpWw-O03P4Yc9P9NFCHE3fUgU2IMuEt61nfxZnw&origin=jkljl.blogspot.com",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dy9dhpg9R17S0zir1nB7hVOFXX-fdyIkcc76cvtI4T8JIv5LIRIal01ULAFvli5sMGX1iAwvzUODMISfcL4JW6ehnQZwGF3NpWw-O03P4Yc9P9NFCHE3fUgU2IMuEt61nfxZnw&origin=jkljl.blogspot.com",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy9dhpg9R17S0zir1nB7hVOFXX-fdyIkcc76cvtI4T8JIv5LIRIal01ULAFvli5sMGX1iAwvzUODMISfcL4JW6ehnQZwGF3NpWw-O03P4Yc9P9NFCHE3fUgU2IMuEt61nfxZnw&origin=jkljl.blogspot.com"
+        }
+      ]
     },
     {
-      "number": 15,
+      "number": 15.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 15 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 15 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Sora-wa-Akai-Kawa-no-Hotori-Sub.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://play.xtwap.top/cepat2.php?url=CrgmKo%252FLkHy7cMvfMZ%252BBGPEii4VmuV5tMsrod8fsaTTF9rGioHcqTDvMtmwZRdjq56OJfVKkcFEUCexVST16U30xwB75w0MmY4u%252BJmsmGNneRr6me%252BuoJFi8FffCkWLJBhIMktklaS1kmTW6gT2tS8Y%252B8WpQpBr3rE9mc4LdSyuy8FfHG5DfjuHeZ1u%252FFyrRe%252F2mxaQ%253D",
+      "embedUrl": "https://play.xtwap.top/cepat2.php?url=CrgmKo%252FLkHy7cMvfMZ%252BBGPEii4VmuV5tMsrod8fsaTTF9rGioHcqTDvMtmwZRdjq56OJfVKkcFEUCexVST16U30xwB75w0MmY4u%252BJmsmGNneRr6me%252BuoJFi8FffCkWLJBhIMktklaS1kmTW6gT2tS8Y%252B8WpQpBr3rE9mc4LdSyuy8FfHG5DfjuHeZ1u%252FFyrRe%252F2mxaQ%253D",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://play.xtwap.top/cepat2.php?url=CrgmKo%252FLkHy7cMvfMZ%252BBGPEii4VmuV5tMsrod8fsaTTF9rGioHcqTDvMtmwZRdjq56OJfVKkcFEUCexVST16U30xwB75w0MmY4u%252BJmsmGNneRr6me%252BuoJFi8FffCkWLJBhIMktklaS1kmTW6gT2tS8Y%252B8WpQpBr3rE9mc4LdSyuy8FfHG5DfjuHeZ1u%252FFyrRe%252F2mxaQ%253D",
+          "embedUrl": "https://play.xtwap.top/cepat2.php?url=CrgmKo%252FLkHy7cMvfMZ%252BBGPEii4VmuV5tMsrod8fsaTTF9rGioHcqTDvMtmwZRdjq56OJfVKkcFEUCexVST16U30xwB75w0MmY4u%252BJmsmGNneRr6me%252BuoJFi8FffCkWLJBhIMktklaS1kmTW6gT2tS8Y%252B8WpQpBr3rE9mc4LdSyuy8FfHG5DfjuHeZ1u%252FFyrRe%252F2mxaQ%253D"
+        }
+      ]
     },
     {
-      "number": 16,
+      "number": 16.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 16 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 16 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Sora-wa-Akai-Kawa-no-Hotori-Sub.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://play.xtwap.top/cepat2.php?url=KQ2RnfiQbRx8alYtdECGtQMqBFalQPjbm0OO9ghLJWc%252BZ384Q7AGvIpcuj6ejB3L2l5E6lWalvOPcQR6Nw71g01GlEAP%252F6k9bKPnlLfQrD1zAZavJFZMKG0dphUcdWbyt4QRIkoHFxRbnGOLUmlxSWC6%252BdcodWqHHEKFwjqZuPKzHOzxwL%252Bx7cwKz4B7SNKeM3HE8fU%253D",
+      "embedUrl": "https://play.xtwap.top/cepat2.php?url=KQ2RnfiQbRx8alYtdECGtQMqBFalQPjbm0OO9ghLJWc%252BZ384Q7AGvIpcuj6ejB3L2l5E6lWalvOPcQR6Nw71g01GlEAP%252F6k9bKPnlLfQrD1zAZavJFZMKG0dphUcdWbyt4QRIkoHFxRbnGOLUmlxSWC6%252BdcodWqHHEKFwjqZuPKzHOzxwL%252Bx7cwKz4B7SNKeM3HE8fU%253D",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://play.xtwap.top/cepat2.php?url=KQ2RnfiQbRx8alYtdECGtQMqBFalQPjbm0OO9ghLJWc%252BZ384Q7AGvIpcuj6ejB3L2l5E6lWalvOPcQR6Nw71g01GlEAP%252F6k9bKPnlLfQrD1zAZavJFZMKG0dphUcdWbyt4QRIkoHFxRbnGOLUmlxSWC6%252BdcodWqHHEKFwjqZuPKzHOzxwL%252Bx7cwKz4B7SNKeM3HE8fU%253D",
+          "embedUrl": "https://play.xtwap.top/cepat2.php?url=KQ2RnfiQbRx8alYtdECGtQMqBFalQPjbm0OO9ghLJWc%252BZ384Q7AGvIpcuj6ejB3L2l5E6lWalvOPcQR6Nw71g01GlEAP%252F6k9bKPnlLfQrD1zAZavJFZMKG0dphUcdWbyt4QRIkoHFxRbnGOLUmlxSWC6%252BdcodWqHHEKFwjqZuPKzHOzxwL%252Bx7cwKz4B7SNKeM3HE8fU%253D"
+        }
+      ]
     },
     {
-      "number": 17,
+      "number": 17.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 17 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 17 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Sora-wa-Akai-Kawa-no-Hotori-Sub.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://vkspeed.com/embed-d3aclco567ov.html",
+      "embedUrl": "https://vkspeed.com/embed-d3aclco567ov.html",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://vkspeed.com/embed-d3aclco567ov.html",
+          "embedUrl": "https://vkspeed.com/embed-d3aclco567ov.html"
+        }
+      ]
     },
     {
-      "number": 18,
+      "number": 18.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 18 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 18 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Sora-wa-Akai-Kawa-no-Hotori-Sub.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://upbolt.to/e/8c0b3mpccq0q",
+      "embedUrl": "https://upbolt.to/e/8c0b3mpccq0q",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://upbolt.to/e/8c0b3mpccq0q",
+          "embedUrl": "https://upbolt.to/e/8c0b3mpccq0q"
+        }
+      ]
     },
     {
-      "number": 19,
+      "number": 19.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 19 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 19 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Sora-wa-Akai-Kawa-no-Hotori-Sub.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://play.xtwap.top/cepat2.php?url=8XJcAXhLWob6oqc0irlZIkJa29T64Rmc0Iiex%252F8ghvlTkXjeNOA677g8n%252F%252BQGZe5R1mcnkCWS44HkyAGeOsf3K5HtUs3WTj%252FX532RKvtbAPlfcURnCKn3yxztUEKXHaIAb9BPH%252FBLei8n0WbzwW4CXz48R%252BMGIAadMw6Lt31X%252BJE8OQRelMKIly67JBOl%252F6ShD4nReQ%253D",
+      "embedUrl": "https://play.xtwap.top/cepat2.php?url=8XJcAXhLWob6oqc0irlZIkJa29T64Rmc0Iiex%252F8ghvlTkXjeNOA677g8n%252F%252BQGZe5R1mcnkCWS44HkyAGeOsf3K5HtUs3WTj%252FX532RKvtbAPlfcURnCKn3yxztUEKXHaIAb9BPH%252FBLei8n0WbzwW4CXz48R%252BMGIAadMw6Lt31X%252BJE8OQRelMKIly67JBOl%252F6ShD4nReQ%253D",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://play.xtwap.top/cepat2.php?url=8XJcAXhLWob6oqc0irlZIkJa29T64Rmc0Iiex%252F8ghvlTkXjeNOA677g8n%252F%252BQGZe5R1mcnkCWS44HkyAGeOsf3K5HtUs3WTj%252FX532RKvtbAPlfcURnCKn3yxztUEKXHaIAb9BPH%252FBLei8n0WbzwW4CXz48R%252BMGIAadMw6Lt31X%252BJE8OQRelMKIly67JBOl%252F6ShD4nReQ%253D",
+          "embedUrl": "https://play.xtwap.top/cepat2.php?url=8XJcAXhLWob6oqc0irlZIkJa29T64Rmc0Iiex%252F8ghvlTkXjeNOA677g8n%252F%252BQGZe5R1mcnkCWS44HkyAGeOsf3K5HtUs3WTj%252FX532RKvtbAPlfcURnCKn3yxztUEKXHaIAb9BPH%252FBLei8n0WbzwW4CXz48R%252BMGIAadMw6Lt31X%252BJE8OQRelMKIly67JBOl%252F6ShD4nReQ%253D"
+        }
+      ]
     },
     {
-      "number": 20,
+      "number": 20.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 20 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 20 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Sora-wa-Akai-Kawa-no-Hotori-Sub.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://upbolt.to/e/m0g4726k7dzz",
+      "embedUrl": "https://upbolt.to/e/m0g4726k7dzz",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://upbolt.to/e/m0g4726k7dzz",
+          "embedUrl": "https://upbolt.to/e/m0g4726k7dzz"
+        }
+      ]
     },
     {
-      "number": 21,
+      "number": 21.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 21 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 21 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Sora-wa-Akai-Kawa-no-Hotori-Sub.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://upbolt.to/e/dn88sheuxpv2",
+      "embedUrl": "https://upbolt.to/e/dn88sheuxpv2",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://upbolt.to/e/dn88sheuxpv2",
+          "embedUrl": "https://upbolt.to/e/dn88sheuxpv2"
+        }
+      ]
     },
     {
-      "number": 22,
+      "number": 22.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 22 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 22 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Sora-wa-Akai-Kawa-no-Hotori-Sub.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://upbolt.to/e/wz747as3cp4m",
+      "embedUrl": "https://upbolt.to/e/wz747as3cp4m",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://upbolt.to/e/wz747as3cp4m",
+          "embedUrl": "https://upbolt.to/e/wz747as3cp4m"
+        }
+      ]
     },
     {
-      "number": 23,
+      "number": 23.0,
       "title": "Sora wa Akai Kawa no Hotori Episode 23 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 23 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Sora-wa-Akai-Kawa-no-Hotori-Sub.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://upbolt.to/e/nodg42rs1jqz",
+      "embedUrl": "https://upbolt.to/e/nodg42rs1jqz",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://upbolt.to/e/nodg42rs1jqz",
+          "embedUrl": "https://upbolt.to/e/nodg42rs1jqz"
+        }
+      ]
+    },
+    {
+      "number": 24.0,
+      "title": "24 Sora wa Akai Kawa no Hotori Episode 24 Subtitle Indonesia Sub December 15, 2026",
+      "duration": "24m",
+      "synopsis": "Sora wa Akai Kawa no Hotori — 24 Sora wa Akai Kawa no Hotori Episode 24 Subtitle Indonesia Sub December 15, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207809-cpS7CAyjN7iP.jpg",
+      "url": "https://upbolt.to/e/cmc6tb7b7ws1",
+      "embedUrl": "https://upbolt.to/e/cmc6tb7b7ws1",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://upbolt.to/e/cmc6tb7b7ws1",
+          "embedUrl": "https://upbolt.to/e/cmc6tb7b7ws1"
+        }
+      ]
     }
   ]
 }

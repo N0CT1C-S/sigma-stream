@@ -1,10 +1,10 @@
 {
   "id": "saikyosoubi",
   "title": "Saikyosoubi",
-  "total": 10,
+  "total": 12,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "Saikyosoubi Episode 1 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyosoubi — Saikyosoubi Episode 1 Subtitle Indonesia",
@@ -14,7 +14,7 @@
       "servers": []
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "Saikyosoubi Episode 2 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyosoubi — Saikyosoubi Episode 2 Subtitle Indonesia",
@@ -24,7 +24,7 @@
       "servers": []
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "Saikyosoubi Episode 3 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyosoubi — Saikyosoubi Episode 3 Subtitle Indonesia",
@@ -34,7 +34,7 @@
       "servers": []
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "Saikyosoubi Episode 4 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyosoubi — Saikyosoubi Episode 4 Subtitle Indonesia",
@@ -44,7 +44,7 @@
       "servers": []
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "Saikyosoubi Episode 5 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyosoubi — Saikyosoubi Episode 5 Subtitle Indonesia",
@@ -54,7 +54,7 @@
       "servers": []
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "Saikyosoubi Episode 6 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyosoubi — Saikyosoubi Episode 6 Subtitle Indonesia",
@@ -64,7 +64,7 @@
       "servers": []
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "Saikyosoubi Episode 7 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyosoubi — Saikyosoubi Episode 7 Subtitle Indonesia",
@@ -74,7 +74,7 @@
       "servers": []
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "Saikyosoubi Episode 8 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyosoubi — Saikyosoubi Episode 8 Subtitle Indonesia",
@@ -84,7 +84,7 @@
       "servers": []
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "Saikyosoubi Episode 9 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyosoubi — Saikyosoubi Episode 9 Subtitle Indonesia",
@@ -94,7 +94,7 @@
       "servers": []
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "Saikyosoubi Episode 10 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyosoubi — Saikyosoubi Episode 10 Subtitle Indonesia",
@@ -102,6 +102,40 @@
       "url": "",
       "embedUrl": "",
       "servers": []
+    },
+    {
+      "number": 11.0,
+      "title": "11 Black Clover 2nd Season Episode 11 Subtitle Indonesia Sub December 12, 2026",
+      "duration": "24m",
+      "synopsis": "Saikyosoubi — 11 Black Clover 2nd Season Episode 11 Subtitle Indonesia Sub December 12, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
+      "url": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH",
+      "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH",
+          "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH"
+        }
+      ]
+    },
+    {
+      "number": 12.0,
+      "title": "12 Black Clover 2nd Season Episode 12 Subtitle Indonesia Sub December 19, 2026",
+      "duration": "24m",
+      "synopsis": "Saikyosoubi — 12 Black Clover 2nd Season Episode 12 Subtitle Indonesia Sub December 19, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF"
+        }
+      ]
     }
   ]
 }

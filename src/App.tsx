@@ -2406,7 +2406,7 @@ export default function App() {
         setLoadingEpisodesFor(mediaId);
         try {
           const epJson = await fetchExternalJson<ExternalEpisodeJsonFile>(
-            `http://localhost:5060/api/episodes/${mediaId}`
+            `/api/episodes/${mediaId}`
           );
           if (epJson) {
             loadedEpisodeIdsRef.current.add(mediaId);
@@ -2438,7 +2438,7 @@ export default function App() {
     let active = true;
     const loadCatalog = async () => {
       const externalCatalog = await fetchExternalJson<ExternalCatalogEntry[]>(
-        'http://localhost:5060/api/catalog'
+        '/api/catalog'
       );
       let currentCatalog = Array.isArray(externalCatalog)
         ? mergeCatalogEntries(externalCatalog, INITIAL_CATALOG)

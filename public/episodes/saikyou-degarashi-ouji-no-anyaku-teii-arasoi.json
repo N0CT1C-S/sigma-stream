@@ -4,7 +4,7 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 1 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi — Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 1 Subtitle Indonesia",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 2 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi — Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 2 Subtitle Indonesia",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 3 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi — Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 3 Subtitle Indonesia",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 4 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi — Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 4 Subtitle Indonesia",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 5 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi — Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 5 Subtitle Indonesia",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 6 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi — Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 6 Subtitle Indonesia",
@@ -106,64 +106,106 @@
       ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 7 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi — Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 7 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Saikyou-Degarashi-Ouji-no-Anyaku-Teii-Arasoi.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxHzTxQXXGAAmG3hf2V5abpuFIQ2cNmI6QmBrbvA7Vc-wBrD1ols9QqURe3DqQwXel4ErOTMJAH3jOmTEXalnQHZfbGBgiexdxx1KKm2xGJgLcJDIlOGrYfnj0zjhMFaxbiz75Q",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxHzTxQXXGAAmG3hf2V5abpuFIQ2cNmI6QmBrbvA7Vc-wBrD1ols9QqURe3DqQwXel4ErOTMJAH3jOmTEXalnQHZfbGBgiexdxx1KKm2xGJgLcJDIlOGrYfnj0zjhMFaxbiz75Q",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxHzTxQXXGAAmG3hf2V5abpuFIQ2cNmI6QmBrbvA7Vc-wBrD1ols9QqURe3DqQwXel4ErOTMJAH3jOmTEXalnQHZfbGBgiexdxx1KKm2xGJgLcJDIlOGrYfnj0zjhMFaxbiz75Q",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxHzTxQXXGAAmG3hf2V5abpuFIQ2cNmI6QmBrbvA7Vc-wBrD1ols9QqURe3DqQwXel4ErOTMJAH3jOmTEXalnQHZfbGBgiexdxx1KKm2xGJgLcJDIlOGrYfnj0zjhMFaxbiz75Q"
+        }
+      ]
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 8 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi — Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 8 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Saikyou-Degarashi-Ouji-no-Anyaku-Teii-Arasoi.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dw1miKMQvd4SqySr9i64LDiooupYMgnzo1KmjsAM8HdqFOjMyjyAa8sUYvHoqbWKXh3ZpC2a5Ti30MdXARD7fnENQtHLNVKyAUxauQrMj2ihatbozaAFX_FF9Bc_6IMlluk-Mc",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw1miKMQvd4SqySr9i64LDiooupYMgnzo1KmjsAM8HdqFOjMyjyAa8sUYvHoqbWKXh3ZpC2a5Ti30MdXARD7fnENQtHLNVKyAUxauQrMj2ihatbozaAFX_FF9Bc_6IMlluk-Mc",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dw1miKMQvd4SqySr9i64LDiooupYMgnzo1KmjsAM8HdqFOjMyjyAa8sUYvHoqbWKXh3ZpC2a5Ti30MdXARD7fnENQtHLNVKyAUxauQrMj2ihatbozaAFX_FF9Bc_6IMlluk-Mc",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw1miKMQvd4SqySr9i64LDiooupYMgnzo1KmjsAM8HdqFOjMyjyAa8sUYvHoqbWKXh3ZpC2a5Ti30MdXARD7fnENQtHLNVKyAUxauQrMj2ihatbozaAFX_FF9Bc_6IMlluk-Mc"
+        }
+      ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 9 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi — Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 9 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Saikyou-Degarashi-Ouji-no-Anyaku-Teii-Arasoi.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dyd5343bp-cFgXNmhN8Y-CDP3I_MikTyPIVpYL2LluieFQp6GqQNIDtfs5SnuqnobXIGzYEE6xgrSg23gfmz8T1EpXw_jlZiuBeraXXuD_C92lcU6W_YAmuygNFRcfNCL11QQ",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyd5343bp-cFgXNmhN8Y-CDP3I_MikTyPIVpYL2LluieFQp6GqQNIDtfs5SnuqnobXIGzYEE6xgrSg23gfmz8T1EpXw_jlZiuBeraXXuD_C92lcU6W_YAmuygNFRcfNCL11QQ",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyd5343bp-cFgXNmhN8Y-CDP3I_MikTyPIVpYL2LluieFQp6GqQNIDtfs5SnuqnobXIGzYEE6xgrSg23gfmz8T1EpXw_jlZiuBeraXXuD_C92lcU6W_YAmuygNFRcfNCL11QQ",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyd5343bp-cFgXNmhN8Y-CDP3I_MikTyPIVpYL2LluieFQp6GqQNIDtfs5SnuqnobXIGzYEE6xgrSg23gfmz8T1EpXw_jlZiuBeraXXuD_C92lcU6W_YAmuygNFRcfNCL11QQ"
+        }
+      ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 10 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi — Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 10 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Saikyou-Degarashi-Ouji-no-Anyaku-Teii-Arasoi.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dzfRpzKeIZJb-vRpcJJHE87crtaPF4N0TmNDim95ppyKm2OMuzgH-6Rwo2nL6WAeEpII963fGX87R1s48Fjg5h5BMcInLBGbEWn0aSJWzoESQjxe3JKr4BQsxxzKfQ49YllEZc",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzfRpzKeIZJb-vRpcJJHE87crtaPF4N0TmNDim95ppyKm2OMuzgH-6Rwo2nL6WAeEpII963fGX87R1s48Fjg5h5BMcInLBGbEWn0aSJWzoESQjxe3JKr4BQsxxzKfQ49YllEZc",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzfRpzKeIZJb-vRpcJJHE87crtaPF4N0TmNDim95ppyKm2OMuzgH-6Rwo2nL6WAeEpII963fGX87R1s48Fjg5h5BMcInLBGbEWn0aSJWzoESQjxe3JKr4BQsxxzKfQ49YllEZc",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzfRpzKeIZJb-vRpcJJHE87crtaPF4N0TmNDim95ppyKm2OMuzgH-6Rwo2nL6WAeEpII963fGX87R1s48Fjg5h5BMcInLBGbEWn0aSJWzoESQjxe3JKr4BQsxxzKfQ49YllEZc"
+        }
+      ]
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 11 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi — Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 11 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Saikyou-Degarashi-Ouji-no-Anyaku-Teii-Arasoi.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dyqezKbPVMYVFN8UCg0KN4Wr2doyhy9SPLXcOnpUDx3L6Yp8bJzVnW075Wb3Pbi-T5XKqtZYlgEl9MsOer9fCOTD_6dyGEDKK5HRvaLGriURzOYlUqxVv2DNXlBgmfFknIkogY",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyqezKbPVMYVFN8UCg0KN4Wr2doyhy9SPLXcOnpUDx3L6Yp8bJzVnW075Wb3Pbi-T5XKqtZYlgEl9MsOer9fCOTD_6dyGEDKK5HRvaLGriURzOYlUqxVv2DNXlBgmfFknIkogY",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyqezKbPVMYVFN8UCg0KN4Wr2doyhy9SPLXcOnpUDx3L6Yp8bJzVnW075Wb3Pbi-T5XKqtZYlgEl9MsOer9fCOTD_6dyGEDKK5HRvaLGriURzOYlUqxVv2DNXlBgmfFknIkogY",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyqezKbPVMYVFN8UCg0KN4Wr2doyhy9SPLXcOnpUDx3L6Yp8bJzVnW075Wb3Pbi-T5XKqtZYlgEl9MsOer9fCOTD_6dyGEDKK5HRvaLGriURzOYlUqxVv2DNXlBgmfFknIkogY"
+        }
+      ]
     },
     {
-      "number": 12,
+      "number": 12.0,
       "title": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 12 (End) Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi — Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 12 (End) Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Saikyou-Degarashi-Ouji-no-Anyaku-Teii-Arasoi.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwpC5Jb5TfLxlBqgfqx3vlT95f9uVx68vgFHrFZPfJ5OIXN7HasF450K3ljiVylSLmsr0flDiS4o93_zFfFK0FEQYUvwDYjawMgFPDHRPtUrfjBAkb-yvjF71pvdEy2EvCU1_U",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpC5Jb5TfLxlBqgfqx3vlT95f9uVx68vgFHrFZPfJ5OIXN7HasF450K3ljiVylSLmsr0flDiS4o93_zFfFK0FEQYUvwDYjawMgFPDHRPtUrfjBAkb-yvjF71pvdEy2EvCU1_U",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwpC5Jb5TfLxlBqgfqx3vlT95f9uVx68vgFHrFZPfJ5OIXN7HasF450K3ljiVylSLmsr0flDiS4o93_zFfFK0FEQYUvwDYjawMgFPDHRPtUrfjBAkb-yvjF71pvdEy2EvCU1_U",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpC5Jb5TfLxlBqgfqx3vlT95f9uVx68vgFHrFZPfJ5OIXN7HasF450K3ljiVylSLmsr0flDiS4o93_zFfFK0FEQYUvwDYjawMgFPDHRPtUrfjBAkb-yvjF71pvdEy2EvCU1_U"
+        }
+      ]
     }
   ]
 }

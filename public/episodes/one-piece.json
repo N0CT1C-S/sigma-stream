@@ -1,10 +1,10 @@
 {
   "id": "one-piece",
   "title": "One Piece",
-  "total": 31,
+  "total": 35,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "1090 One Piece Episode 1090 Subtitle Indonesia Sub November 25, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1090 One Piece Episode 1090 Subtitle Indonesia Sub November 25, 2026",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "1091 One Piece Episode 1091 Subtitle Indonesia Sub November 25, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1091 One Piece Episode 1091 Subtitle Indonesia Sub November 25, 2026",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "1092 One Piece Episode 1092 Subtitle Indonesia Sub November 25, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1092 One Piece Episode 1092 Subtitle Indonesia Sub November 25, 2026",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "1093 One Piece Episode 1093 Subtitle Indonesia Sub November 25, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1093 One Piece Episode 1093 Subtitle Indonesia Sub November 25, 2026",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "1094 One Piece Episode 1094 Subtitle Indonesia Sub November 25, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1094 One Piece Episode 1094 Subtitle Indonesia Sub November 25, 2026",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "1095 One Piece Episode 1095 Subtitle Indonesia Sub November 25, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1095 One Piece Episode 1095 Subtitle Indonesia Sub November 25, 2026",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "1096 One Piece Episode 1096 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1096 One Piece Episode 1096 Subtitle Indonesia Sub December 7, 2026",
@@ -123,7 +123,7 @@
       ]
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "1097 One Piece Episode 1097 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1097 One Piece Episode 1097 Subtitle Indonesia Sub December 7, 2026",
@@ -140,7 +140,7 @@
       ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "1098 One Piece Episode 1098 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1098 One Piece Episode 1098 Subtitle Indonesia Sub December 7, 2026",
@@ -157,7 +157,7 @@
       ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "1099 One Piece Episode 1099 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1099 One Piece Episode 1099 Subtitle Indonesia Sub December 7, 2026",
@@ -174,7 +174,7 @@
       ]
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "1100 One Piece Episode 1100 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1100 One Piece Episode 1100 Subtitle Indonesia Sub December 7, 2026",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "number": 12,
+      "number": 12.0,
       "title": "1101 One Piece Episode 1101 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1101 One Piece Episode 1101 Subtitle Indonesia Sub December 7, 2026",
@@ -208,7 +208,7 @@
       ]
     },
     {
-      "number": 13,
+      "number": 13.0,
       "title": "1102 One Piece Episode 1102 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1102 One Piece Episode 1102 Subtitle Indonesia Sub December 7, 2026",
@@ -225,7 +225,7 @@
       ]
     },
     {
-      "number": 14,
+      "number": 14.0,
       "title": "1103 One Piece Episode 1103 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1103 One Piece Episode 1103 Subtitle Indonesia Sub December 7, 2026",
@@ -242,7 +242,7 @@
       ]
     },
     {
-      "number": 15,
+      "number": 15.0,
       "title": "1104 One Piece Episode 1104 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1104 One Piece Episode 1104 Subtitle Indonesia Sub December 7, 2026",
@@ -259,7 +259,7 @@
       ]
     },
     {
-      "number": 16,
+      "number": 16.0,
       "title": "1105 One Piece Episode 1105 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1105 One Piece Episode 1105 Subtitle Indonesia Sub December 7, 2026",
@@ -276,7 +276,7 @@
       ]
     },
     {
-      "number": 17,
+      "number": 17.0,
       "title": "1106 One Piece Episode 1106 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1106 One Piece Episode 1106 Subtitle Indonesia Sub December 7, 2026",
@@ -293,7 +293,7 @@
       ]
     },
     {
-      "number": 18,
+      "number": 18.0,
       "title": "1107 One Piece Episode 1107 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1107 One Piece Episode 1107 Subtitle Indonesia Sub December 7, 2026",
@@ -310,7 +310,7 @@
       ]
     },
     {
-      "number": 19,
+      "number": 19.0,
       "title": "1108 One Piece Episode 1108 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1108 One Piece Episode 1108 Subtitle Indonesia Sub December 7, 2026",
@@ -327,7 +327,7 @@
       ]
     },
     {
-      "number": 20,
+      "number": 20.0,
       "title": "1109 One Piece Episode 1109 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1109 One Piece Episode 1109 Subtitle Indonesia Sub December 7, 2026",
@@ -344,7 +344,7 @@
       ]
     },
     {
-      "number": 21,
+      "number": 21.0,
       "title": "1110 One Piece Episode 1110 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1110 One Piece Episode 1110 Subtitle Indonesia Sub December 7, 2026",
@@ -361,7 +361,7 @@
       ]
     },
     {
-      "number": 22,
+      "number": 22.0,
       "title": "1111 One Piece Episode 1111 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1111 One Piece Episode 1111 Subtitle Indonesia Sub December 7, 2026",
@@ -378,7 +378,7 @@
       ]
     },
     {
-      "number": 23,
+      "number": 23.0,
       "title": "1112 One Piece Episode 1112 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1112 One Piece Episode 1112 Subtitle Indonesia Sub December 7, 2026",
@@ -395,7 +395,7 @@
       ]
     },
     {
-      "number": 24,
+      "number": 24.0,
       "title": "1113 One Piece Episode 1113 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1113 One Piece Episode 1113 Subtitle Indonesia Sub December 7, 2026",
@@ -412,7 +412,7 @@
       ]
     },
     {
-      "number": 25,
+      "number": 25.0,
       "title": "1114 One Piece Episode 1114 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1114 One Piece Episode 1114 Subtitle Indonesia Sub December 7, 2026",
@@ -429,7 +429,7 @@
       ]
     },
     {
-      "number": 26,
+      "number": 26.0,
       "title": "1115 One Piece Episode 1115 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1115 One Piece Episode 1115 Subtitle Indonesia Sub December 7, 2026",
@@ -446,7 +446,7 @@
       ]
     },
     {
-      "number": 27,
+      "number": 27.0,
       "title": "1116 One Piece Episode 1116 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1116 One Piece Episode 1116 Subtitle Indonesia Sub December 7, 2026",
@@ -463,7 +463,7 @@
       ]
     },
     {
-      "number": 28,
+      "number": 28.0,
       "title": "1117 One Piece Episode 1117 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1117 One Piece Episode 1117 Subtitle Indonesia Sub December 7, 2026",
@@ -480,7 +480,7 @@
       ]
     },
     {
-      "number": 29,
+      "number": 29.0,
       "title": "1118 One Piece Episode 1118 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1118 One Piece Episode 1118 Subtitle Indonesia Sub December 7, 2026",
@@ -497,7 +497,7 @@
       ]
     },
     {
-      "number": 30,
+      "number": 30.0,
       "title": "1119 One Piece Episode 1119 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "One Piece — 1119 One Piece Episode 1119 Subtitle Indonesia Sub December 7, 2026",
@@ -514,7 +514,7 @@
       ]
     },
     {
-      "number": 31,
+      "number": 31.0,
       "title": "New Episode Episode 1120",
       "duration": "24m",
       "synopsis": "One Piece — New Episode Episode 1120",
@@ -527,6 +527,74 @@
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dygrxL8i-Vuh1S2zGwk8pEAYG-P5zOFtC5AasY1xrmk2OAIpjZ58DCfToPBeX4v_07ql6Sl92ddiLNQoYnizI6K4vrh3cTAJ2zF_kHDfbW5eP-UkIk46SXeflpzgDek29BAqt4",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dygrxL8i-Vuh1S2zGwk8pEAYG-P5zOFtC5AasY1xrmk2OAIpjZ58DCfToPBeX4v_07ql6Sl92ddiLNQoYnizI6K4vrh3cTAJ2zF_kHDfbW5eP-UkIk46SXeflpzgDek29BAqt4"
+        }
+      ]
+    },
+    {
+      "number": 1170.0,
+      "title": "One Piece Episode 1170 Subtitle Indonesia",
+      "duration": "24m",
+      "synopsis": "One Piece — One Piece Episode 1170 Subtitle Indonesia",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21-ELSYx3yMPcKM.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwhguRePvrH8GJyFCrRohAFkjQeu8Fmf6pazRm1_vTHz1mZjrXh2wQMdPmA2gGm7ScQ2zH-u4BViYb_EJHVtPcQluie28wiY7eTYpxtUi6jnXj5VxJVO8XBa_svgM5uoY8qbbI",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwhguRePvrH8GJyFCrRohAFkjQeu8Fmf6pazRm1_vTHz1mZjrXh2wQMdPmA2gGm7ScQ2zH-u4BViYb_EJHVtPcQluie28wiY7eTYpxtUi6jnXj5VxJVO8XBa_svgM5uoY8qbbI",
+      "servers": [
+        {
+          "serverName": "[Otakudesu] Default 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwhguRePvrH8GJyFCrRohAFkjQeu8Fmf6pazRm1_vTHz1mZjrXh2wQMdPmA2gGm7ScQ2zH-u4BViYb_EJHVtPcQluie28wiY7eTYpxtUi6jnXj5VxJVO8XBa_svgM5uoY8qbbI",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwhguRePvrH8GJyFCrRohAFkjQeu8Fmf6pazRm1_vTHz1mZjrXh2wQMdPmA2gGm7ScQ2zH-u4BViYb_EJHVtPcQluie28wiY7eTYpxtUi6jnXj5VxJVO8XBa_svgM5uoY8qbbI"
+        }
+      ]
+    },
+    {
+      "number": 1171.0,
+      "title": "One Piece Episode 1171 Subtitle Indonesia",
+      "duration": "24m",
+      "synopsis": "One Piece — One Piece Episode 1171 Subtitle Indonesia",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21-ELSYx3yMPcKM.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dyWR8duZyjqZkF6jjuAKpu2CkFha4cYrOkmLMNAxeU3TAxbIORIzMDtsXLy5AbwHybxKfuHyyZkDZW1o82fOlzp-hiomP1cr-_7gaITSO7dk6RPG6i7SUV3AcYIUJn_zscglJo",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyWR8duZyjqZkF6jjuAKpu2CkFha4cYrOkmLMNAxeU3TAxbIORIzMDtsXLy5AbwHybxKfuHyyZkDZW1o82fOlzp-hiomP1cr-_7gaITSO7dk6RPG6i7SUV3AcYIUJn_zscglJo",
+      "servers": [
+        {
+          "serverName": "[Otakudesu] Default 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyWR8duZyjqZkF6jjuAKpu2CkFha4cYrOkmLMNAxeU3TAxbIORIzMDtsXLy5AbwHybxKfuHyyZkDZW1o82fOlzp-hiomP1cr-_7gaITSO7dk6RPG6i7SUV3AcYIUJn_zscglJo",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyWR8duZyjqZkF6jjuAKpu2CkFha4cYrOkmLMNAxeU3TAxbIORIzMDtsXLy5AbwHybxKfuHyyZkDZW1o82fOlzp-hiomP1cr-_7gaITSO7dk6RPG6i7SUV3AcYIUJn_zscglJo"
+        }
+      ]
+    },
+    {
+      "number": 1172.0,
+      "title": "One Piece Episode 1172 Subtitle Indonesia",
+      "duration": "24m",
+      "synopsis": "One Piece — One Piece Episode 1172 Subtitle Indonesia",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21-ELSYx3yMPcKM.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dy7A6OMgO7gXx3yTTJGq91OESg4eC6CmH0jsoGeMrEvHsePgpLyOzVE8hnxQhgNC8BOQtbfuiD3XrDYBtAeKK5bjv9UB5921oclG100STgoh10IYkQYPgnmqbdxGYGzGYFXBDA",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy7A6OMgO7gXx3yTTJGq91OESg4eC6CmH0jsoGeMrEvHsePgpLyOzVE8hnxQhgNC8BOQtbfuiD3XrDYBtAeKK5bjv9UB5921oclG100STgoh10IYkQYPgnmqbdxGYGzGYFXBDA",
+      "servers": [
+        {
+          "serverName": "[Otakudesu] Default 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dy7A6OMgO7gXx3yTTJGq91OESg4eC6CmH0jsoGeMrEvHsePgpLyOzVE8hnxQhgNC8BOQtbfuiD3XrDYBtAeKK5bjv9UB5921oclG100STgoh10IYkQYPgnmqbdxGYGzGYFXBDA",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy7A6OMgO7gXx3yTTJGq91OESg4eC6CmH0jsoGeMrEvHsePgpLyOzVE8hnxQhgNC8BOQtbfuiD3XrDYBtAeKK5bjv9UB5921oclG100STgoh10IYkQYPgnmqbdxGYGzGYFXBDA"
+        }
+      ]
+    },
+    {
+      "number": 1173.0,
+      "title": "One Piece Episode 1173 Subtitle Indonesia",
+      "duration": "24m",
+      "synopsis": "One Piece — One Piece Episode 1173 Subtitle Indonesia",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21-ELSYx3yMPcKM.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dw80ZCTDO0AcyVJtOWQk6Fp9vBkMLfeYXZHB9S_FT3MCCABPw4pUfm9BjAFPbDj3ISXf-2PrLfLa5AiV8S40-bZTenkPhyUBHUL_9u8VKdUNZGgXPh__TszM4a1vjZ9xB9pXRs-&origin=odongoing2deredesu.blogspot.com",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw80ZCTDO0AcyVJtOWQk6Fp9vBkMLfeYXZHB9S_FT3MCCABPw4pUfm9BjAFPbDj3ISXf-2PrLfLa5AiV8S40-bZTenkPhyUBHUL_9u8VKdUNZGgXPh__TszM4a1vjZ9xB9pXRs-&origin=odongoing2deredesu.blogspot.com",
+      "servers": [
+        {
+          "serverName": "[Otakudesu] Default 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dw80ZCTDO0AcyVJtOWQk6Fp9vBkMLfeYXZHB9S_FT3MCCABPw4pUfm9BjAFPbDj3ISXf-2PrLfLa5AiV8S40-bZTenkPhyUBHUL_9u8VKdUNZGgXPh__TszM4a1vjZ9xB9pXRs-&origin=odongoing2deredesu.blogspot.com",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw80ZCTDO0AcyVJtOWQk6Fp9vBkMLfeYXZHB9S_FT3MCCABPw4pUfm9BjAFPbDj3ISXf-2PrLfLa5AiV8S40-bZTenkPhyUBHUL_9u8VKdUNZGgXPh__TszM4a1vjZ9xB9pXRs-&origin=odongoing2deredesu.blogspot.com"
         }
       ]
     }

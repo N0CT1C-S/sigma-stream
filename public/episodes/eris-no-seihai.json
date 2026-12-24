@@ -4,124 +4,208 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "Eris no Seihai Episode 1 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Eris no Seihai — Eris no Seihai Episode 1 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHvSWGvhx4Daur+rNCmdy9J8/khoy1i4/bbFEYl85uheFyLBSAbLn70IplpgqnfxQOKDCJX3OKJmi/TJca8nmwY0UOIADliEjcDqEOWYKrZQnWTDF8ljdRFSdMYt105i7gcDV6zF3rBnFyAHHdlQumeAkWND459ekZ7HcnT+FZUHNPNWYIZMw/E9stdIR2rbX9CPdWv5xYeuFX3U3DyNDy864enHweKRxUfBOD+s+urVrQzxoVLBQYGHroAuJ2j+aUR7H3JEc12ZGY3PpUDw1SjI=",
+      "embedUrl": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHvSWGvhx4Daur+rNCmdy9J8/khoy1i4/bbFEYl85uheFyLBSAbLn70IplpgqnfxQOKDCJX3OKJmi/TJca8nmwY0UOIADliEjcDqEOWYKrZQnWTDF8ljdRFSdMYt105i7gcDV6zF3rBnFyAHHdlQumeAkWND459ekZ7HcnT+FZUHNPNWYIZMw/E9stdIR2rbX9CPdWv5xYeuFX3U3DyNDy864enHweKRxUfBOD+s+urVrQzxoVLBQYGHroAuJ2j+aUR7H3JEc12ZGY3PpUDw1SjI=",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHvSWGvhx4Daur+rNCmdy9J8/khoy1i4/bbFEYl85uheFyLBSAbLn70IplpgqnfxQOKDCJX3OKJmi/TJca8nmwY0UOIADliEjcDqEOWYKrZQnWTDF8ljdRFSdMYt105i7gcDV6zF3rBnFyAHHdlQumeAkWND459ekZ7HcnT+FZUHNPNWYIZMw/E9stdIR2rbX9CPdWv5xYeuFX3U3DyNDy864enHweKRxUfBOD+s+urVrQzxoVLBQYGHroAuJ2j+aUR7H3JEc12ZGY3PpUDw1SjI=",
+          "embedUrl": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHvSWGvhx4Daur+rNCmdy9J8/khoy1i4/bbFEYl85uheFyLBSAbLn70IplpgqnfxQOKDCJX3OKJmi/TJca8nmwY0UOIADliEjcDqEOWYKrZQnWTDF8ljdRFSdMYt105i7gcDV6zF3rBnFyAHHdlQumeAkWND459ekZ7HcnT+FZUHNPNWYIZMw/E9stdIR2rbX9CPdWv5xYeuFX3U3DyNDy864enHweKRxUfBOD+s+urVrQzxoVLBQYGHroAuJ2j+aUR7H3JEc12ZGY3PpUDw1SjI="
+        }
+      ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "Eris no Seihai Episode 2 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Eris no Seihai — Eris no Seihai Episode 2 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dyFaQH_zuxPSLrF_I15v7TB52HCHlr6gC1qCo5w-Z3Sw90DNbAt94aCozyDLnLBRzoDt1B6qRSC6BOEWaxu2czNqvPWj19AU2YSvLZe0K93SU84F6dMKPbozYck85la7__SxjAz",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyFaQH_zuxPSLrF_I15v7TB52HCHlr6gC1qCo5w-Z3Sw90DNbAt94aCozyDLnLBRzoDt1B6qRSC6BOEWaxu2czNqvPWj19AU2YSvLZe0K93SU84F6dMKPbozYck85la7__SxjAz",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyFaQH_zuxPSLrF_I15v7TB52HCHlr6gC1qCo5w-Z3Sw90DNbAt94aCozyDLnLBRzoDt1B6qRSC6BOEWaxu2czNqvPWj19AU2YSvLZe0K93SU84F6dMKPbozYck85la7__SxjAz",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyFaQH_zuxPSLrF_I15v7TB52HCHlr6gC1qCo5w-Z3Sw90DNbAt94aCozyDLnLBRzoDt1B6qRSC6BOEWaxu2czNqvPWj19AU2YSvLZe0K93SU84F6dMKPbozYck85la7__SxjAz"
+        }
+      ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "Eris no Seihai Episode 3 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Eris no Seihai — Eris no Seihai Episode 3 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dzybWPrRPHokMOjciaggKkfMkpHyJP_LN4rgzQZUgaCKC7JktHhSDautC_56MND2Qz6FKPWt-5rQ8cSHuIHMDwQv9Uni0FcN_sNHdPSGn6W0W_CgdCqs6905l8m3jXElgIexPg",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzybWPrRPHokMOjciaggKkfMkpHyJP_LN4rgzQZUgaCKC7JktHhSDautC_56MND2Qz6FKPWt-5rQ8cSHuIHMDwQv9Uni0FcN_sNHdPSGn6W0W_CgdCqs6905l8m3jXElgIexPg",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzybWPrRPHokMOjciaggKkfMkpHyJP_LN4rgzQZUgaCKC7JktHhSDautC_56MND2Qz6FKPWt-5rQ8cSHuIHMDwQv9Uni0FcN_sNHdPSGn6W0W_CgdCqs6905l8m3jXElgIexPg",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzybWPrRPHokMOjciaggKkfMkpHyJP_LN4rgzQZUgaCKC7JktHhSDautC_56MND2Qz6FKPWt-5rQ8cSHuIHMDwQv9Uni0FcN_sNHdPSGn6W0W_CgdCqs6905l8m3jXElgIexPg"
+        }
+      ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "Eris no Seihai Episode 4 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Eris no Seihai — Eris no Seihai Episode 4 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dx5lU87LvLZ4dIKMFwGIxjdqHJOfAZyP8lB0w9VUZsBidxSutA3ylZTitHatIyxtfCvt05ngS_eGa1mSMqYgitg5J3lCAmmeReFNah0PO74Twfq9IMgXwtOwnynxA_Fx5zo4SI",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx5lU87LvLZ4dIKMFwGIxjdqHJOfAZyP8lB0w9VUZsBidxSutA3ylZTitHatIyxtfCvt05ngS_eGa1mSMqYgitg5J3lCAmmeReFNah0PO74Twfq9IMgXwtOwnynxA_Fx5zo4SI",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dx5lU87LvLZ4dIKMFwGIxjdqHJOfAZyP8lB0w9VUZsBidxSutA3ylZTitHatIyxtfCvt05ngS_eGa1mSMqYgitg5J3lCAmmeReFNah0PO74Twfq9IMgXwtOwnynxA_Fx5zo4SI",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx5lU87LvLZ4dIKMFwGIxjdqHJOfAZyP8lB0w9VUZsBidxSutA3ylZTitHatIyxtfCvt05ngS_eGa1mSMqYgitg5J3lCAmmeReFNah0PO74Twfq9IMgXwtOwnynxA_Fx5zo4SI"
+        }
+      ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "Eris no Seihai Episode 5 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Eris no Seihai — Eris no Seihai Episode 5 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dyIRwtTzepbIBcxbZVdFcah1xL6_5ZsIBxPIQCzvwz4GtzEd-g1jMKVNij_gIdUkild8VMZTLeLpZver78hdvt73yqOc8zxUAJAZYWizVqSqaHe90_hKeUSUmGbzl7QwPIeuxk",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyIRwtTzepbIBcxbZVdFcah1xL6_5ZsIBxPIQCzvwz4GtzEd-g1jMKVNij_gIdUkild8VMZTLeLpZver78hdvt73yqOc8zxUAJAZYWizVqSqaHe90_hKeUSUmGbzl7QwPIeuxk",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyIRwtTzepbIBcxbZVdFcah1xL6_5ZsIBxPIQCzvwz4GtzEd-g1jMKVNij_gIdUkild8VMZTLeLpZver78hdvt73yqOc8zxUAJAZYWizVqSqaHe90_hKeUSUmGbzl7QwPIeuxk",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyIRwtTzepbIBcxbZVdFcah1xL6_5ZsIBxPIQCzvwz4GtzEd-g1jMKVNij_gIdUkild8VMZTLeLpZver78hdvt73yqOc8zxUAJAZYWizVqSqaHe90_hKeUSUmGbzl7QwPIeuxk"
+        }
+      ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "Eris no Seihai Episode 6 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Eris no Seihai — Eris no Seihai Episode 6 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dx3PhJwhZgEccJA2cijkSq0br0Rb7kBefRbwR3fOKrswSIJfh4cbStqptuzNoxDcZOcIFOuEytA1NyWTwziKq-jIJjQNK86MQQKobR4ln_hlpLk2ztEM1tMcy8hHYYZs_oBh2A",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx3PhJwhZgEccJA2cijkSq0br0Rb7kBefRbwR3fOKrswSIJfh4cbStqptuzNoxDcZOcIFOuEytA1NyWTwziKq-jIJjQNK86MQQKobR4ln_hlpLk2ztEM1tMcy8hHYYZs_oBh2A",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dx3PhJwhZgEccJA2cijkSq0br0Rb7kBefRbwR3fOKrswSIJfh4cbStqptuzNoxDcZOcIFOuEytA1NyWTwziKq-jIJjQNK86MQQKobR4ln_hlpLk2ztEM1tMcy8hHYYZs_oBh2A",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx3PhJwhZgEccJA2cijkSq0br0Rb7kBefRbwR3fOKrswSIJfh4cbStqptuzNoxDcZOcIFOuEytA1NyWTwziKq-jIJjQNK86MQQKobR4ln_hlpLk2ztEM1tMcy8hHYYZs_oBh2A"
+        }
+      ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "Eris no Seihai Episode 7 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Eris no Seihai — Eris no Seihai Episode 7 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxxmDbm6MyPxClI2cfVBHVPH6z17ex5qlymAIfgdHQm6ys6wZXBw-nCSEnmBITWCK5t_Wr-KLsCmBY-WR-_Fvseq-HV_H9g1UpGzWQEpHDn8UtG2ld-Pl57Lg_eDsZmntx-7Aw",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxxmDbm6MyPxClI2cfVBHVPH6z17ex5qlymAIfgdHQm6ys6wZXBw-nCSEnmBITWCK5t_Wr-KLsCmBY-WR-_Fvseq-HV_H9g1UpGzWQEpHDn8UtG2ld-Pl57Lg_eDsZmntx-7Aw",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxxmDbm6MyPxClI2cfVBHVPH6z17ex5qlymAIfgdHQm6ys6wZXBw-nCSEnmBITWCK5t_Wr-KLsCmBY-WR-_Fvseq-HV_H9g1UpGzWQEpHDn8UtG2ld-Pl57Lg_eDsZmntx-7Aw",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxxmDbm6MyPxClI2cfVBHVPH6z17ex5qlymAIfgdHQm6ys6wZXBw-nCSEnmBITWCK5t_Wr-KLsCmBY-WR-_Fvseq-HV_H9g1UpGzWQEpHDn8UtG2ld-Pl57Lg_eDsZmntx-7Aw"
+        }
+      ]
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "Eris no Seihai Episode 8 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Eris no Seihai — Eris no Seihai Episode 8 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dyVlCC4fdHqIXQCJDQmmzXpUGcu1T-78SWccrI5P4NBzYRDgWbXgQDci-KTGu8MV2zsCIAkvydRwGAft3y_zx0iNbyuv9TvAl-zg-toaVk_EuVIY5LasFnrjUOAMi84ivDlxsih",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyVlCC4fdHqIXQCJDQmmzXpUGcu1T-78SWccrI5P4NBzYRDgWbXgQDci-KTGu8MV2zsCIAkvydRwGAft3y_zx0iNbyuv9TvAl-zg-toaVk_EuVIY5LasFnrjUOAMi84ivDlxsih",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyVlCC4fdHqIXQCJDQmmzXpUGcu1T-78SWccrI5P4NBzYRDgWbXgQDci-KTGu8MV2zsCIAkvydRwGAft3y_zx0iNbyuv9TvAl-zg-toaVk_EuVIY5LasFnrjUOAMi84ivDlxsih",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyVlCC4fdHqIXQCJDQmmzXpUGcu1T-78SWccrI5P4NBzYRDgWbXgQDci-KTGu8MV2zsCIAkvydRwGAft3y_zx0iNbyuv9TvAl-zg-toaVk_EuVIY5LasFnrjUOAMi84ivDlxsih"
+        }
+      ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "Eris no Seihai Episode 9 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Eris no Seihai — Eris no Seihai Episode 9 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwV2jU33d-nXt-X90sCWsGv5-mwy6ncIdwJKxY4zmD7o7LsiLTumbs9um-gh6poaaBG1vw-_i4QFfsT9aSY2pj2-R-VBAk-9-3N6kyop6XxK1ucY2UD6Tb0ImyZTt_h81woLvQ",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwV2jU33d-nXt-X90sCWsGv5-mwy6ncIdwJKxY4zmD7o7LsiLTumbs9um-gh6poaaBG1vw-_i4QFfsT9aSY2pj2-R-VBAk-9-3N6kyop6XxK1ucY2UD6Tb0ImyZTt_h81woLvQ",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwV2jU33d-nXt-X90sCWsGv5-mwy6ncIdwJKxY4zmD7o7LsiLTumbs9um-gh6poaaBG1vw-_i4QFfsT9aSY2pj2-R-VBAk-9-3N6kyop6XxK1ucY2UD6Tb0ImyZTt_h81woLvQ",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwV2jU33d-nXt-X90sCWsGv5-mwy6ncIdwJKxY4zmD7o7LsiLTumbs9um-gh6poaaBG1vw-_i4QFfsT9aSY2pj2-R-VBAk-9-3N6kyop6XxK1ucY2UD6Tb0ImyZTt_h81woLvQ"
+        }
+      ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "Eris no Seihai Episode 10 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Eris no Seihai — Eris no Seihai Episode 10 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dy_cDc-TpNaIPE2EbT5JZFgCBpqr9vPQAP7NsbU5kCyfKFoE8MKLHOeKjcQ8A0aYqbXOUo_1tm58VxR-sF6Bh5ACf4Lh2XNv7rh_k_UX7rL_y6NkxUqRBGOb0PfCZY7qc5X7XA",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy_cDc-TpNaIPE2EbT5JZFgCBpqr9vPQAP7NsbU5kCyfKFoE8MKLHOeKjcQ8A0aYqbXOUo_1tm58VxR-sF6Bh5ACf4Lh2XNv7rh_k_UX7rL_y6NkxUqRBGOb0PfCZY7qc5X7XA",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dy_cDc-TpNaIPE2EbT5JZFgCBpqr9vPQAP7NsbU5kCyfKFoE8MKLHOeKjcQ8A0aYqbXOUo_1tm58VxR-sF6Bh5ACf4Lh2XNv7rh_k_UX7rL_y6NkxUqRBGOb0PfCZY7qc5X7XA",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy_cDc-TpNaIPE2EbT5JZFgCBpqr9vPQAP7NsbU5kCyfKFoE8MKLHOeKjcQ8A0aYqbXOUo_1tm58VxR-sF6Bh5ACf4Lh2XNv7rh_k_UX7rL_y6NkxUqRBGOb0PfCZY7qc5X7XA"
+        }
+      ]
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "Eris no Seihai Episode 11 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Eris no Seihai — Eris no Seihai Episode 11 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dyK4igHhA8TRM22n7lnEILb0r84sdX9mlZJPZ_3IdrAH1cXvRf5t2-qh6bcVLPNlJkrBLgefIqAEnnR-8cJSw8t-YTqhnI2r_IidVSjDEimnMzQm-YHFvx8Ew_3fWfNIGDk4dG_",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyK4igHhA8TRM22n7lnEILb0r84sdX9mlZJPZ_3IdrAH1cXvRf5t2-qh6bcVLPNlJkrBLgefIqAEnnR-8cJSw8t-YTqhnI2r_IidVSjDEimnMzQm-YHFvx8Ew_3fWfNIGDk4dG_",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyK4igHhA8TRM22n7lnEILb0r84sdX9mlZJPZ_3IdrAH1cXvRf5t2-qh6bcVLPNlJkrBLgefIqAEnnR-8cJSw8t-YTqhnI2r_IidVSjDEimnMzQm-YHFvx8Ew_3fWfNIGDk4dG_",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyK4igHhA8TRM22n7lnEILb0r84sdX9mlZJPZ_3IdrAH1cXvRf5t2-qh6bcVLPNlJkrBLgefIqAEnnR-8cJSw8t-YTqhnI2r_IidVSjDEimnMzQm-YHFvx8Ew_3fWfNIGDk4dG_"
+        }
+      ]
     },
     {
-      "number": 12,
+      "number": 12.0,
       "title": "Eris no Seihai Episode 12 (End) Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Eris no Seihai — Eris no Seihai Episode 12 (End) Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxtF_GiomBX7Gp3-EQ39H1AlCLaNPqj3iZkxa2dcLWjVwuJJbKmIjT2fTAaDAxNl3WoFndZgFVWxb1Zu3WHsiVXRTz80hFTYUQKsX-Le-sJF3uzSYbE-HKzaijOmTFQyavfqqk&origin=",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxtF_GiomBX7Gp3-EQ39H1AlCLaNPqj3iZkxa2dcLWjVwuJJbKmIjT2fTAaDAxNl3WoFndZgFVWxb1Zu3WHsiVXRTz80hFTYUQKsX-Le-sJF3uzSYbE-HKzaijOmTFQyavfqqk&origin=",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxtF_GiomBX7Gp3-EQ39H1AlCLaNPqj3iZkxa2dcLWjVwuJJbKmIjT2fTAaDAxNl3WoFndZgFVWxb1Zu3WHsiVXRTz80hFTYUQKsX-Le-sJF3uzSYbE-HKzaijOmTFQyavfqqk&origin=",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxtF_GiomBX7Gp3-EQ39H1AlCLaNPqj3iZkxa2dcLWjVwuJJbKmIjT2fTAaDAxNl3WoFndZgFVWxb1Zu3WHsiVXRTz80hFTYUQKsX-Le-sJF3uzSYbE-HKzaijOmTFQyavfqqk&origin="
+        }
+      ]
     }
   ]
 }

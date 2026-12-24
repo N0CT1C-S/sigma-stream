@@ -1,10 +1,10 @@
 {
   "id": "gensou-suikoden",
   "title": "Gensou Suikoden",
-  "total": 11,
+  "total": 12,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "1 Gensou Suikoden Episode 1 Subtitle Indonesia Sub October 31, 2026",
       "duration": "24m",
       "synopsis": "Gensou Suikoden — 1 Gensou Suikoden Episode 1 Subtitle Indonesia Sub October 31, 2026",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "2 Gensou Suikoden Episode 2 Subtitle Indonesia Sub October 31, 2026",
       "duration": "24m",
       "synopsis": "Gensou Suikoden — 2 Gensou Suikoden Episode 2 Subtitle Indonesia Sub October 31, 2026",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "3 Gensou Suikoden Episode 3 Subtitle Indonesia Sub October 31, 2026",
       "duration": "24m",
       "synopsis": "Gensou Suikoden — 3 Gensou Suikoden Episode 3 Subtitle Indonesia Sub October 31, 2026",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "4 Gensou Suikoden Episode 4 Subtitle Indonesia Sub October 31, 2026",
       "duration": "24m",
       "synopsis": "Gensou Suikoden — 4 Gensou Suikoden Episode 4 Subtitle Indonesia Sub October 31, 2026",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "5 Gensou Suikoden Episode 5 Subtitle Indonesia Sub November 3, 2026",
       "duration": "24m",
       "synopsis": "Gensou Suikoden — 5 Gensou Suikoden Episode 5 Subtitle Indonesia Sub November 3, 2026",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "6 Gensou Suikoden Episode 6 Subtitle Indonesia Sub November 10, 2026",
       "duration": "24m",
       "synopsis": "Gensou Suikoden — 6 Gensou Suikoden Episode 6 Subtitle Indonesia Sub November 10, 2026",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "7 Gensou Suikoden Episode 7 Subtitle Indonesia Sub November 17, 2026",
       "duration": "24m",
       "synopsis": "Gensou Suikoden — 7 Gensou Suikoden Episode 7 Subtitle Indonesia Sub November 17, 2026",
@@ -123,7 +123,7 @@
       ]
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "8 Gensou Suikoden Episode 8 Subtitle Indonesia Sub November 24, 2026",
       "duration": "24m",
       "synopsis": "Gensou Suikoden — 8 Gensou Suikoden Episode 8 Subtitle Indonesia Sub November 24, 2026",
@@ -140,7 +140,7 @@
       ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "9 Gensou Suikoden Episode 9 Subtitle Indonesia Sub December 1, 2026",
       "duration": "24m",
       "synopsis": "Gensou Suikoden — 9 Gensou Suikoden Episode 9 Subtitle Indonesia Sub December 1, 2026",
@@ -157,7 +157,7 @@
       ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "10 Gensou Suikoden Episode 10 Subtitle Indonesia Sub December 8, 2026",
       "duration": "24m",
       "synopsis": "Gensou Suikoden — 10 Gensou Suikoden Episode 10 Subtitle Indonesia Sub December 8, 2026",
@@ -174,7 +174,7 @@
       ]
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "New Episode Episode 11",
       "duration": "24m",
       "synopsis": "Gensou Suikoden — New Episode Episode 11",
@@ -187,6 +187,23 @@
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dw3q61YuGrfjZ9VfgCuD8U4GcPc-DyvX3B6trwyeYoczdq7_q6Oiuwf7a9pyEdMDFwIYjovHEEXKiJmx5OcOVc1U2dwnUdHSJq4SIHN0H40sNrgtNNZ_BLXHBYhysXxzgdyGXA",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw3q61YuGrfjZ9VfgCuD8U4GcPc-DyvX3B6trwyeYoczdq7_q6Oiuwf7a9pyEdMDFwIYjovHEEXKiJmx5OcOVc1U2dwnUdHSJq4SIHN0H40sNrgtNNZ_BLXHBYhysXxzgdyGXA"
+        }
+      ]
+    },
+    {
+      "number": 12.0,
+      "title": "12 Gensou Suikoden Episode 12 Subtitle Indonesia Sub December 22, 2026",
+      "duration": "24m",
+      "synopsis": "Gensou Suikoden — 12 Gensou Suikoden Episode 12 Subtitle Indonesia Sub December 22, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187316-jucYCojVTjSY.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwmPSlLXnYENrRtrknIiVo8HiEbbsBW4O10PezMtk0q7ZhQwv7RJ_oymCo-Mq53svJSleGjmYP49qJng8nizWQ-Xgf1ppckWj8DiI1lAT8szXk3VkoNOAu6dXzrYaqt30E4zSM",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwmPSlLXnYENrRtrknIiVo8HiEbbsBW4O10PezMtk0q7ZhQwv7RJ_oymCo-Mq53svJSleGjmYP49qJng8nizWQ-Xgf1ppckWj8DiI1lAT8szXk3VkoNOAu6dXzrYaqt30E4zSM",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwmPSlLXnYENrRtrknIiVo8HiEbbsBW4O10PezMtk0q7ZhQwv7RJ_oymCo-Mq53svJSleGjmYP49qJng8nizWQ-Xgf1ppckWj8DiI1lAT8szXk3VkoNOAu6dXzrYaqt30E4zSM",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwmPSlLXnYENrRtrknIiVo8HiEbbsBW4O10PezMtk0q7ZhQwv7RJ_oymCo-Mq53svJSleGjmYP49qJng8nizWQ-Xgf1ppckWj8DiI1lAT8szXk3VkoNOAu6dXzrYaqt30E4zSM"
         }
       ]
     }

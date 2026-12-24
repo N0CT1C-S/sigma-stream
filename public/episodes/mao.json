@@ -4,7 +4,7 @@
   "total": 26,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "Mao Episode 1 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 1 Subtitle Indonesia",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "Mao Episode 2 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 2 Subtitle Indonesia",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "Mao Episode 3 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 3 Subtitle Indonesia",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "Mao Episode 4 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 4 Subtitle Indonesia",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "Mao Episode 5 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 5 Subtitle Indonesia",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "Mao Episode 6 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 6 Subtitle Indonesia",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "Mao Episode 7 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 7 Subtitle Indonesia",
@@ -123,7 +123,7 @@
       ]
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "Mao Episode 8 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 8 Subtitle Indonesia",
@@ -140,17 +140,24 @@
       ]
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "Mao Episode 9 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 9 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/Mao.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxfzGH2H-lPw9RAszDudIG6lOcGjFW7nn3zGU2o9QD_GIJ536T4TglrH186FdXpsK0Y0XupiHNNsrwn2KWouyApgCJYBsozeTGjV7R-C-6kVHUxv35O1-HX_532otSxS7DQ_CSN",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxfzGH2H-lPw9RAszDudIG6lOcGjFW7nn3zGU2o9QD_GIJ536T4TglrH186FdXpsK0Y0XupiHNNsrwn2KWouyApgCJYBsozeTGjV7R-C-6kVHUxv35O1-HX_532otSxS7DQ_CSN",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxfzGH2H-lPw9RAszDudIG6lOcGjFW7nn3zGU2o9QD_GIJ536T4TglrH186FdXpsK0Y0XupiHNNsrwn2KWouyApgCJYBsozeTGjV7R-C-6kVHUxv35O1-HX_532otSxS7DQ_CSN",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxfzGH2H-lPw9RAszDudIG6lOcGjFW7nn3zGU2o9QD_GIJ536T4TglrH186FdXpsK0Y0XupiHNNsrwn2KWouyApgCJYBsozeTGjV7R-C-6kVHUxv35O1-HX_532otSxS7DQ_CSN"
+        }
+      ]
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "Mao Episode 10 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 10 Subtitle Indonesia",
@@ -167,7 +174,7 @@
       ]
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "Mao Episode 11 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 11 Subtitle Indonesia",
@@ -184,7 +191,7 @@
       ]
     },
     {
-      "number": 12,
+      "number": 12.0,
       "title": "Mao Episode 12 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 12 Subtitle Indonesia",
@@ -201,7 +208,7 @@
       ]
     },
     {
-      "number": 13,
+      "number": 13.0,
       "title": "Mao Episode 13 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 13 Subtitle Indonesia",
@@ -218,7 +225,7 @@
       ]
     },
     {
-      "number": 14,
+      "number": 14.0,
       "title": "Mao Episode 14 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 14 Subtitle Indonesia",
@@ -235,7 +242,7 @@
       ]
     },
     {
-      "number": 15,
+      "number": 15.0,
       "title": "Mao Episode 15 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 15 Subtitle Indonesia",
@@ -252,7 +259,7 @@
       ]
     },
     {
-      "number": 16,
+      "number": 16.0,
       "title": "Mao Episode 16 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 16 Subtitle Indonesia",
@@ -269,7 +276,7 @@
       ]
     },
     {
-      "number": 17,
+      "number": 17.0,
       "title": "Mao Episode 17 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 17 Subtitle Indonesia",
@@ -286,7 +293,7 @@
       ]
     },
     {
-      "number": 18,
+      "number": 18.0,
       "title": "Mao Episode 18 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 18 Subtitle Indonesia",
@@ -303,7 +310,7 @@
       ]
     },
     {
-      "number": 19,
+      "number": 19.0,
       "title": "Mao Episode 19 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 19 Subtitle Indonesia",
@@ -320,7 +327,7 @@
       ]
     },
     {
-      "number": 20,
+      "number": 20.0,
       "title": "Mao Episode 20 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 20 Subtitle Indonesia",
@@ -337,64 +344,106 @@
       ]
     },
     {
-      "number": 21,
+      "number": 21.0,
       "title": "Mao Episode 21 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 21 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/Mao.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwx-Ymv0JQcYoWxad78FJZI3LIW3aw8Im0lPDf5N1zTnoB30JZ3VfiGjb0T-JqyXywGCuthZ5Tqo1l3Cugm-XmaeLYfFzNq-dzt5bFdcqRDUiz-atZINYFyyltJs4glr6oa_v4",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwx-Ymv0JQcYoWxad78FJZI3LIW3aw8Im0lPDf5N1zTnoB30JZ3VfiGjb0T-JqyXywGCuthZ5Tqo1l3Cugm-XmaeLYfFzNq-dzt5bFdcqRDUiz-atZINYFyyltJs4glr6oa_v4",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwx-Ymv0JQcYoWxad78FJZI3LIW3aw8Im0lPDf5N1zTnoB30JZ3VfiGjb0T-JqyXywGCuthZ5Tqo1l3Cugm-XmaeLYfFzNq-dzt5bFdcqRDUiz-atZINYFyyltJs4glr6oa_v4",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwx-Ymv0JQcYoWxad78FJZI3LIW3aw8Im0lPDf5N1zTnoB30JZ3VfiGjb0T-JqyXywGCuthZ5Tqo1l3Cugm-XmaeLYfFzNq-dzt5bFdcqRDUiz-atZINYFyyltJs4glr6oa_v4"
+        }
+      ]
     },
     {
-      "number": 22,
+      "number": 22.0,
       "title": "Mao Episode 22 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 22 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/Mao.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dx5e2kynUyUVcVt1FnawagHdODBRAJySBWP4zrtZc-ZlOhyrg8lEFEUtiD_P2YXiWxQMJr-pjPWs5Bj_8aiygrYHosEGGS39c6k_KVZ8px9J70N9wrwIg4huOLiTH0qtMpms3az",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx5e2kynUyUVcVt1FnawagHdODBRAJySBWP4zrtZc-ZlOhyrg8lEFEUtiD_P2YXiWxQMJr-pjPWs5Bj_8aiygrYHosEGGS39c6k_KVZ8px9J70N9wrwIg4huOLiTH0qtMpms3az",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dx5e2kynUyUVcVt1FnawagHdODBRAJySBWP4zrtZc-ZlOhyrg8lEFEUtiD_P2YXiWxQMJr-pjPWs5Bj_8aiygrYHosEGGS39c6k_KVZ8px9J70N9wrwIg4huOLiTH0qtMpms3az",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx5e2kynUyUVcVt1FnawagHdODBRAJySBWP4zrtZc-ZlOhyrg8lEFEUtiD_P2YXiWxQMJr-pjPWs5Bj_8aiygrYHosEGGS39c6k_KVZ8px9J70N9wrwIg4huOLiTH0qtMpms3az"
+        }
+      ]
     },
     {
-      "number": 23,
+      "number": 23.0,
       "title": "Mao Episode 23 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 23 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/Mao.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwsE-lYhDa_mdMElH_R5-sFSaBx2uAIRn0UEc7Y0kSx7tCyg-1rnzK-ERDxMu1gO6kBC7iuWSlDrAeMS8OAKasMCcu-zx-yufE-JmN6CRr8qWlnth8_Aw44RKvTOlD12jHSbOLm",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwsE-lYhDa_mdMElH_R5-sFSaBx2uAIRn0UEc7Y0kSx7tCyg-1rnzK-ERDxMu1gO6kBC7iuWSlDrAeMS8OAKasMCcu-zx-yufE-JmN6CRr8qWlnth8_Aw44RKvTOlD12jHSbOLm",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwsE-lYhDa_mdMElH_R5-sFSaBx2uAIRn0UEc7Y0kSx7tCyg-1rnzK-ERDxMu1gO6kBC7iuWSlDrAeMS8OAKasMCcu-zx-yufE-JmN6CRr8qWlnth8_Aw44RKvTOlD12jHSbOLm",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwsE-lYhDa_mdMElH_R5-sFSaBx2uAIRn0UEc7Y0kSx7tCyg-1rnzK-ERDxMu1gO6kBC7iuWSlDrAeMS8OAKasMCcu-zx-yufE-JmN6CRr8qWlnth8_Aw44RKvTOlD12jHSbOLm"
+        }
+      ]
     },
     {
-      "number": 24,
+      "number": 24.0,
       "title": "Mao Episode 24 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 24 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/Mao.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwm9cPZmn3In9-4XqLwjDR5a7UCJcyNXUGDh8Klcd3bCWPXtZxri_PwNn6d5XS3B25wFsARmgU7ie3oQkSxgJS-SKTnVf8voEkayqRFCsfY9ND44_rFkvg9ZIU6VNw4DuDAHVU",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwm9cPZmn3In9-4XqLwjDR5a7UCJcyNXUGDh8Klcd3bCWPXtZxri_PwNn6d5XS3B25wFsARmgU7ie3oQkSxgJS-SKTnVf8voEkayqRFCsfY9ND44_rFkvg9ZIU6VNw4DuDAHVU",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwm9cPZmn3In9-4XqLwjDR5a7UCJcyNXUGDh8Klcd3bCWPXtZxri_PwNn6d5XS3B25wFsARmgU7ie3oQkSxgJS-SKTnVf8voEkayqRFCsfY9ND44_rFkvg9ZIU6VNw4DuDAHVU",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwm9cPZmn3In9-4XqLwjDR5a7UCJcyNXUGDh8Klcd3bCWPXtZxri_PwNn6d5XS3B25wFsARmgU7ie3oQkSxgJS-SKTnVf8voEkayqRFCsfY9ND44_rFkvg9ZIU6VNw4DuDAHVU"
+        }
+      ]
     },
     {
-      "number": 25,
+      "number": 25.0,
       "title": "Mao Episode 25 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 25 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/Mao.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dyznnBfQeBccTj2kDeMaJDjGpRaHOTFhTGdgBWHq1-_aVB63US0JCIrZbP_43ylc5YMUYfxypwokUIsMShGng3yi4Nqg7GEKO3Wj5VXNTWiYXnIIaasJiF5Glduz6dq3CsofsI",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyznnBfQeBccTj2kDeMaJDjGpRaHOTFhTGdgBWHq1-_aVB63US0JCIrZbP_43ylc5YMUYfxypwokUIsMShGng3yi4Nqg7GEKO3Wj5VXNTWiYXnIIaasJiF5Glduz6dq3CsofsI",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyznnBfQeBccTj2kDeMaJDjGpRaHOTFhTGdgBWHq1-_aVB63US0JCIrZbP_43ylc5YMUYfxypwokUIsMShGng3yi4Nqg7GEKO3Wj5VXNTWiYXnIIaasJiF5Glduz6dq3CsofsI",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyznnBfQeBccTj2kDeMaJDjGpRaHOTFhTGdgBWHq1-_aVB63US0JCIrZbP_43ylc5YMUYfxypwokUIsMShGng3yi4Nqg7GEKO3Wj5VXNTWiYXnIIaasJiF5Glduz6dq3CsofsI"
+        }
+      ]
     },
     {
-      "number": 26,
+      "number": 26.0,
       "title": "Mao Episode 26 (End) Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Mao — Mao Episode 26 (End) Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/Mao.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.blogger.com/video.g?token=AD6v5dxvxG1V_ZdjApaX4pJ3cn5ilIGJoeb87r18U213_xlyT9sQlrvpY4lK7b5P0STiNmGlil6WizZB8CefcgSxbuzrdID_JRXRrymGUbS5snZj0cX8kVIa7jOnjCO_EJ8JzwwXAIc",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxvxG1V_ZdjApaX4pJ3cn5ilIGJoeb87r18U213_xlyT9sQlrvpY4lK7b5P0STiNmGlil6WizZB8CefcgSxbuzrdID_JRXRrymGUbS5snZj0cX8kVIa7jOnjCO_EJ8JzwwXAIc",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxvxG1V_ZdjApaX4pJ3cn5ilIGJoeb87r18U213_xlyT9sQlrvpY4lK7b5P0STiNmGlil6WizZB8CefcgSxbuzrdID_JRXRrymGUbS5snZj0cX8kVIa7jOnjCO_EJ8JzwwXAIc",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxvxG1V_ZdjApaX4pJ3cn5ilIGJoeb87r18U213_xlyT9sQlrvpY4lK7b5P0STiNmGlil6WizZB8CefcgSxbuzrdID_JRXRrymGUbS5snZj0cX8kVIa7jOnjCO_EJ8JzwwXAIc"
+        }
+      ]
     }
   ]
 }
