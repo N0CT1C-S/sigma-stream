@@ -89,9 +89,9 @@ async fn main() {
             continue;
         }
 
-        let poster = obj.get("poster").and_then(|v| v.as_str()).unwrap_or("");
-        let banner = obj.get("banner").and_then(|v| v.as_str()).unwrap_or("");
-        let synopsis = obj.get("synopsis").and_then(|v| v.as_str()).unwrap_or("");
+        let poster = obj.get("poster").and_then(|v| v.as_str()).unwrap_or("").to_string();
+        let banner = obj.get("banner").and_then(|v| v.as_str()).unwrap_or("").to_string();
+        let synopsis = obj.get("synopsis").and_then(|v| v.as_str()).unwrap_or("").to_string();
         let has_mal = obj.get("malId").and_then(|v| v.as_u64()).unwrap_or(0) > 0;
 
         let needs_meta = force
@@ -99,7 +99,7 @@ async fn main() {
             || banner.is_empty()
             || synopsis.len() < 40
             || synopsis.starts_with("Nonton ")
-            || is_english_synopsis(synopsis)
+            || is_english_synopsis(&synopsis)
             || !has_mal;
 
         if !needs_meta {
@@ -172,7 +172,7 @@ async fn main() {
 
         if let Some(desc) = m.get("description").and_then(|v| v.as_str()) {
             let clean_desc = re_tag.replace_all(desc, " ").split_whitespace().collect::<Vec<_>>().join(" ");
-            if !clean_desc.is_empty() && (force || synopsis.len() < 40 || synopsis.starts_with("Nonton ") || is_english_synopsis(synopsis)) {
+            if !clean_desc.is_empty() && (force || synopsis.len() < 40 || synopsis.starts_with("Nonton ") || is_english_synopsis(&synopsis)) {
                 let final_syn = translate_to_id(&client, &clean_desc).await.unwrap_or(clean_desc);
                 obj.insert("synopsis".to_string(), json!(final_syn));
                 changed = true;
