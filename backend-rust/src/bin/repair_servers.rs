@@ -12,6 +12,18 @@ use std::sync::Arc;
 use tokio::fs;
 use tokio::sync::{Mutex, Semaphore};
 
+const DEAD_HOSTS: &[&str] = &[
+    "turbovidhls.com",
+    "turbovid",
+    "desustream",
+    "desudrive",
+    "odstream",
+    "safelinku",
+    "ouo.io",
+    "bit.ly",
+    "tinyurl",
+];
+
 #[derive(Debug, Clone, Serialize, Deserialize)]
 struct Server {
     #[serde(rename = "serverName")]
@@ -41,6 +53,11 @@ struct EpisodeFile {
     title: String,
     total: usize,
     episodes: Vec<Episode>,
+}
+
+fn is_dead(url: &str) -> bool {
+    let lower = url.to_lowercase();
+    DEAD_HOSTS.iter().any(|h| lower.contains(h))
 }
 
 fn build_client() -> Client {
@@ -128,8 +145,7 @@ fn encode_query(input: &str) -> String {
 
 fn to_embed_url(raw: &str) -> String {
     let u = raw.trim();
-    let blocked = Regex::new(r"(?i)desustream|desudrive|odstream|safelinku|ouo\.io|bit\.ly|tinyurl").unwrap();
-    if u.is_empty() || !u.starts_with("http") || blocked.is_match(u) {
+    if u.is_empty() || !u.starts_with("http") || is_dead(u) {
         return String::new();
     }
     let re_gd = Regex::new(r"drive\.google\.com/(?:file/d/|open\?id=)([a-zA-Z0-9_-]+)").unwrap();
@@ -431,17 +447,41 @@ async fn main() {
         handles.push(tokio::spawn(async move {
             let Ok(ep_raw) = fs::read_to_string(&fp).await else { return };
             let Ok(mut ep_data) = serde_json::from_str::<EpisodeFile>(&ep_raw) else { return };
+
+            let mut cleaned_any = false;
+            for ep in &mut ep_data.episodes {
+                let before = ep.servers.len();
+                ep.servers.retain(|s| !s.embed_url.is_empty() && !is_dead(&s.embed_url));
+                if ep.servers.len() != before {
+                    cleaned_any = true;
+                    if let Some(first) = ep.servers.first() {
+                        ep.url = first.embed_url.clone();
+                        ep.embed_url = first.embed_url.clone();
+                    } else {
+                        ep.url.clear();
+                        ep.embed_url.clear();
+                    }
+                }
+            }
+
             let needed: HashSet<i64> = ep_data
                 .episodes
                 .iter()
-                .filter(|e| e.servers.iter().filter(|s| !s.embed_url.is_empty()).count() == 0)
+                .filter(|e| e.servers.is_empty())
                 .map(|e| e.number as i64)
                 .collect();
+
             if needed.is_empty() {
+                if cleaned_any {
+                    if let Ok(json_str) = serde_json::to_string_pretty(&ep_data) {
+                        let _ = fs::write(&fp, json_str).await;
+                    }
+                }
                 return;
             }
+
             let _permit = sem.acquire().await.unwrap();
-            println!("[REPAIR] {} ({}/{} ep kosong)...", title, needed.len(), ep_data.episodes.len());
+            println!("[REPAIR] {} ({}/{} ep kosong/mati)...", title, needed.len(), ep_data.episodes.len());
 
             let mut found: HashMap<i64, Vec<Server>> = HashMap::new();
             for name in ["NontonAnimeID", "Kuronime", "Samehadaku"] {
@@ -463,24 +503,25 @@ async fn main() {
                 }
             }
 
-            if !found.is_empty() {
-                let mut added = 0usize;
-                for ep in &mut ep_data.episodes {
-                    if ep.servers.is_empty() {
-                        if let Some(srvs) = found.get(&(ep.number as i64)) {
-                            if !srvs.is_empty() {
-                                ep.url = srvs[0].embed_url.clone();
-                                ep.embed_url = srvs[0].embed_url.clone();
-                                ep.servers = srvs.clone();
-                                added += 1;
-                            }
+            let mut added = 0usize;
+            for ep in &mut ep_data.episodes {
+                if ep.servers.is_empty() {
+                    if let Some(srvs) = found.get(&(ep.number as i64)) {
+                        if !srvs.is_empty() {
+                            ep.url = srvs[0].embed_url.clone();
+                            ep.embed_url = srvs[0].embed_url.clone();
+                            ep.servers = srvs.clone();
+                            added += 1;
                         }
                     }
                 }
+            }
+
+            if added > 0 || cleaned_any {
+                if let Ok(json_str) = serde_json::to_string_pretty(&ep_data) {
+                    let _ = fs::write(&fp, json_str).await;
+                }
                 if added > 0 {
-                    if let Ok(json_str) = serde_json::to_string_pretty(&ep_data) {
-                        let _ = fs::write(&fp, json_str).await;
-                    }
                     *fixed_titles.lock().await += 1;
                     *fixed_eps.lock().await += added;
                     println!("  => TERISI {} episode baru!", added);
