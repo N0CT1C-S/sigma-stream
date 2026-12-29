@@ -21,7 +21,7 @@ jobs:
       - name: Run ongoing updater
         run: node scripts/pipeline/update_ongoing.mjs
 
-      - name: Commit & push if changed
+      - name: Commit and push if changed
         run: |
           if [ -n "$(git status --porcelain public/)" ]; then
             git config user.name "github-actions[bot]"
