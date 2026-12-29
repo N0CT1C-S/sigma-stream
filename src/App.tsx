@@ -1842,36 +1842,47 @@ function CinemaVideoPlayer({
     }, 3200);
   };
 
+  const streamCandidatesKey = streamCandidates.join('|');
+  const onAllSourcesFailedRef = useRef(onAllSourcesFailed);
+  onAllSourcesFailedRef.current = onAllSourcesFailed;
+
   useEffect(() => {
     setCandidateIdx(0);
     setCurrentTime(0);
     setDuration(0);
     setBufferedEnd(0);
     setShowHud(true);
-  }, [streamCandidates]);
+  }, [streamCandidatesKey]);
 
   useEffect(() => {
     const video = videoRef.current;
     if (!video || !activeSrc) return;
     if (!isHlsSource) return;
-    if (!Hls.isSupported()) return;
+    if (!Hls.isSupported()) {
+      video.src = activeSrc;
+      video.play().catch(() => {});
+      return;
+    }
 
     const hls = new Hls({ enableWorker: true, lowLatencyMode: false });
     hls.loadSource(activeSrc);
     hls.attachMedia(video);
+    hls.on(Hls.Events.MANIFEST_PARSED, () => {
+      video.play().catch(() => {});
+    });
     hls.on(Hls.Events.ERROR, (_evt, data) => {
       if (data?.fatal) {
         if (candidateIdx + 1 < streamCandidates.length) {
           setCandidateIdx((prev) => prev + 1);
         } else {
-          onAllSourcesFailed();
+          onAllSourcesFailedRef.current();
         }
       }
     });
     return () => {
       hls.destroy();
     };
-  }, [activeSrc, isHlsSource, candidateIdx, streamCandidates, onAllSourcesFailed]);
+  }, [activeSrc, isHlsSource, candidateIdx, streamCandidates.length]);
 
   useEffect(() => {
     const onFsChange = () => {
