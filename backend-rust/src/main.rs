@@ -275,7 +275,7 @@ async fn extract_stream(Query(params): Query<ExtractQuery>) -> impl IntoResponse
         }
     };
 
-    let re = regex::Regex::new(r#"src:\s*"(https?://[^"]+\.mp4[^"]*)""#).unwrap();
+    let re = regex::Regex::new(r#"(?:<video[^>]+src=|src:\s*)"(https?://[^"]+\.mp4[^"]*)""#).unwrap();
     if let Some(cap) = re.captures(&html) {
         let direct = cap[1].to_string();
         let proxy_url = format!("/api/proxy?url={}", urlencoding::encode(&direct));
