@@ -1,0 +1,1284 @@
+{
+ "report": [
+  {
+   "id": "jujutsu-kaisen-season-2",
+   "eps": 23,
+   "with1080": 0,
+   "maxNum": 23
+  },
+  {
+   "id": "sousou-no-frieren-season-2",
+   "eps": 10,
+   "with1080": 10,
+   "maxNum": 10
+  },
+  {
+   "id": "bleach-sennen-kessen-hen-kashin-tan",
+   "eps": 10,
+   "with1080": 10,
+   "maxNum": 10
+  },
+  {
+   "id": "one-piece",
+   "eps": 1180,
+   "with1080": 100,
+   "maxNum": 1180
+  },
+  {
+   "id": "black-clover-2nd-season",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "spy-x-family-season-3",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "kaijuu-8-gou",
+   "eps": 12,
+   "with1080": 11,
+   "maxNum": 12
+  },
+  {
+   "id": "zombie-sagashitemasu",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "jujutsu-kaisen-0-movie",
+   "eps": 1,
+   "with1080": 1,
+   "maxNum": 1
+  },
+  {
+   "id": "ao-ashi-season-2",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "ao-no-hako-season-2",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "ao-no-miburo-serizawa-ansatsu-hen",
+   "eps": 14,
+   "with1080": 14,
+   "maxNum": 14
+  },
+  {
+   "id": "battle-spirits-re-zekkai-no-kuu",
+   "eps": 11,
+   "with1080": 11,
+   "maxNum": 11
+  },
+  {
+   "id": "black-torch",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "chitose-kun-wa-ramune-bin-no-naka-part-2",
+   "eps": 11,
+   "with1080": 11,
+   "maxNum": 11
+  },
+  {
+   "id": "choujun-choujou-senpai",
+   "eps": 8,
+   "with1080": 8,
+   "maxNum": 8
+  },
+  {
+   "id": "demons-crest",
+   "eps": 7,
+   "with1080": 6,
+   "maxNum": 9
+  },
+  {
+   "id": "diamond-no-ace-act-ii-second-season-part-2",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "dorohedoro-season-2",
+   "eps": 11,
+   "with1080": 11,
+   "maxNum": 11
+  },
+  {
+   "id": "doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "tokyo-revengers-santen-sensou-hen",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "hotaru-no-yomeiri",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "seitokai-ni-mo-ana-wa-aru",
+   "eps": 11,
+   "with1080": 11,
+   "maxNum": 11
+  },
+  {
+   "id": "mouse-cursor-de-genjitsu-wo-sousa-dekiru-you-ni-natta-node-onna-no-ko-wo-ippai-click-shimaasu",
+   "eps": 6,
+   "with1080": 5,
+   "maxNum": 6
+  },
+  {
+   "id": "tempal-item-no-chikara",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "steel-ball-run-jojo-no-kimyou-na-bouken",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "dragon-ball-super-beerus",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru",
+   "eps": 26,
+   "with1080": 25,
+   "maxNum": 26
+  },
+  {
+   "id": "kusuriya-no-hitorigoto-3rd-season",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "yasei-no-last-boss-ga-arawareta-2nd-season",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "romelia-senki",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "tensei-shita-daiseijo-wa-seijo-de-aru-koto-wo-hitakakusu",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "shuiro-no-kamen",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "tougen-anki-nikko-kegon-no-taki-hen",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "hyouken-no-majutsushi-ga-sekai-wo-suberu-ii",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "tetsuryou-meet-with-tetsudou-musume",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "kizu-darake-seijo-yori-houfuku-wo-komete-season-2",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "koori-no-jouheki-2nd-season",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "watashi-no-shiawase-na-kekkon-special",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "juuou-mujin-dandivine",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "gachiakuta",
+   "eps": 24,
+   "with1080": 24,
+   "maxNum": 24
+  },
+  {
+   "id": "gaikotsu-kishi-sama-tadaima-isekai-e-odekakechuu-ii",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "golden-kamuy-saishuushou",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "hanma-baki-vs-kengan-ashura",
+   "eps": 1,
+   "with1080": 1,
+   "maxNum": 1
+  },
+  {
+   "id": "jujutsu-kaisen-shimetsu-kaiyuu-zenpen",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "kaijuu-8-gou-2nd-season",
+   "eps": 13,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "magic-knight-rayearth-2026",
+   "eps": 10,
+   "with1080": 10,
+   "maxNum": 10
+  },
+  {
+   "id": "toaru-anbu-no-item",
+   "eps": 11,
+   "with1080": 11,
+   "maxNum": 11
+  },
+  {
+   "id": "marronnier-oukoku-no-shichinin-no-kishi",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "vertex-force",
+   "eps": 12,
+   "with1080": 11,
+   "maxNum": 12
+  },
+  {
+   "id": "ranma-2024-3rd-season",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "kashita-maryoku-wa-revo-barai-de-kyousei-choushuu",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "yozakura-san-chi-no-daisakusen-2nd-season-part-2",
+   "eps": 23,
+   "with1080": 23,
+   "maxNum": 23
+  },
+  {
+   "id": "ojisan-wa-kawaii-mono-ga-osuki",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "mezametara-saikyou-soubi-to-uchuusenmochi-datta-node-ikkodate-mezashite-youhei-toshite-jiyuu-ni-ikitai",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "yowaki-max-reijou-nanoni-ratsuwan-konyakusha-sama-no-kake-ni-notte-shimatta",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "tensei-kizoku-kantei-skill-de-nariagaru-3rd-season",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "tank-chair",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "kanata-kara",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "mahou-shoujo-ikusei-keikaku-restart",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "tensei-goblin-dakedo-shitsumon-aru",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "psyren",
+   "eps": 10,
+   "with1080": 10,
+   "maxNum": 10
+  },
+  {
+   "id": "hotel-inhumans-2nd-season",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "shiotaiou-no-satou-san-ga-ore-ni-dake-amai",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "gensou-suikoden",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "sekai-saikyou-no-majo-hajimemashita",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "sasaki-to-pii-chan-season-2",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "tantei-wa-mou-shindeiru-season-2",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "tensei-shitara-ken-deshita-ii",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "kikansha-no-mahou-wa-tokubetsu-desu-2nd-season",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "fx-senshi-kurumi-chan",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "magical-explorer",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "uchi-no-otouto-domo-ga-sumimasen",
+   "eps": 24,
+   "with1080": 24,
+   "maxNum": 24
+  },
+  {
+   "id": "tensei-shitara-ken-deshita-season-2",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "sora-wa-akai-kawa-no-hotori",
+   "eps": 21,
+   "with1080": 18,
+   "maxNum": 21
+  },
+  {
+   "id": "chii-fuyo",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "kyouran-reijou-nia-liston",
+   "eps": 9,
+   "with1080": 8,
+   "maxNum": 11
+  },
+  {
+   "id": "yowaki-max",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "saikyosoubi",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "keroro-gunsou-2026",
+   "eps": 11,
+   "with1080": 11,
+   "maxNum": 11
+  },
+  {
+   "id": "seihantai-na-kimi-to-boku-season-2",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "honzuki-no-gekokujou-season-4",
+   "eps": 24,
+   "with1080": 24,
+   "maxNum": 24
+  },
+  {
+   "id": "nige-jouzu-no-wakagimi-season-2",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "re-zero-kara-hajimeru-isekai-seikatsu-season-4",
+   "eps": 19,
+   "with1080": 19,
+   "maxNum": 19
+  },
+  {
+   "id": "clevatess-ii-majuu-no-ou-to-itsuwari-no-yuusha-denshou",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "kimi-ga-shinu-made-koi-wo-shitai",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "liar-game",
+   "eps": 26,
+   "with1080": 26,
+   "maxNum": 26
+  },
+  {
+   "id": "nijusseiki-denki-mokuroku",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "mushoku-tensei-isekai-ittara-honki-dasu-season-3",
+   "eps": 14,
+   "with1080": 13,
+   "maxNum": 14
+  },
+  {
+   "id": "digimon-beatbreak",
+   "eps": 49,
+   "with1080": 49,
+   "maxNum": 49
+  },
+  {
+   "id": "mao",
+   "eps": 26,
+   "with1080": 26,
+   "maxNum": 26
+  },
+  {
+   "id": "mairimashita-iruma-kun-season-4",
+   "eps": 24,
+   "with1080": 24,
+   "maxNum": 24
+  },
+  {
+   "id": "hell-mode-season-2",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "tensei-shitara-slime-datta-ken-season-4",
+   "eps": 24,
+   "with1080": 24,
+   "maxNum": 24
+  },
+  {
+   "id": "yani-neko",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "otome-game-sekai-wa-mob-ni-kibishii-sekai-desu-s2",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "katainaka-no-ossan-kensei-ni-naru-season-2",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "grand-blue-season-3",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "buchigire-reijou-wa-houfuku-wo-chikaimashita",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "tenkou-saki-no-seiso-karen-na-bishoujo-ga-mukashi-danshi-to-omotte-issho-ni-asonda-osananajimi-datta-ken",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "saikyou-degarashi-ouji-no-anyaku-teii-arasoi",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "toumei-na-yoru-ni-kakeru-kimi-to-me-ni-mienai-koi-wo-shita",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "sekai-saikyou-no-kouei",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "kuroneko-to-majo-no-kyoushitsu",
+   "eps": 24,
+   "with1080": 24,
+   "maxNum": 24
+  },
+  {
+   "id": "futsutsuka-na-akujo-dewa-gozaimasu-ga",
+   "eps": 11,
+   "with1080": 11,
+   "maxNum": 11
+  },
+  {
+   "id": "mahou-shoujo-lyrical-nanoha-exceeds",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "tenmaku-no-jaadugar",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "needy-girl-overdose",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "yuusha-no-kuzu",
+   "eps": 24,
+   "with1080": 24,
+   "maxNum": 24
+  },
+  {
+   "id": "reincarnation-no-kaben",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "dr-stone-science-future-part-3",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "otaku-ni-yasashii-gal-wa-inai",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "the-beginning-after-the-end-season-2",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "kami-no-niwatsuki-kusunoki-tei",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "mata-korosarete-shimatta-no-desu-ne-tantei-sama",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "niwatori-fighter",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "ichijouma-mankitsugurashi",
+   "eps": 11,
+   "with1080": 11,
+   "maxNum": 11
+  },
+  {
+   "id": "jingai-kyoushitsu-no-ningengirai-kyoushi",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "enen-no-shouboutai-san-no-shou-part-2",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "darwin-jihen",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "yuusha-party-ni-kawaii-ko-ga-ita-node-kokuhaku-shitemita",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "chitose-kun-wa-ramune-bin-no-naka",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "vigilante-boku-no-hero-academia-illegals-season-2",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "himesama-goumon-no-jikan-desu-season-2",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "seihantai-na-kimi-to-boku",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "ikoku-nikki",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "jigokuraku-season-2",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "fumetsu-no-anata-e-season-3",
+   "eps": 22,
+   "with1080": 22,
+   "maxNum": 22
+  },
+  {
+   "id": "kaya-chan-wa-kowakunai",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "uruwashi-no-yoi-no-tsuki",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "si-vis-the-sound-of-heroes",
+   "eps": 24,
+   "with1080": 24,
+   "maxNum": 24
+  },
+  {
+   "id": "fate-strange-fake",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "dead-account",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "trigun-stargaze",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "tensei-shitara-dragon-no-tamago-datta",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "dark-moon-tsuki-no-saidan",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "hell-mode",
+   "eps": 13,
+   "with1080": 12,
+   "maxNum": 13
+  },
+  {
+   "id": "tamon-kun-ima-docchi",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "eris-no-seihai",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "omae-gotoki-ga-maou-ni-kateru-to-omouna",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "mf-ghost-season-3",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "yuusha-kei-ni-shosu-choubatsu-yuusha-9004-tai-keimu-kiroku",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "jigoku-sensei-nube-2025-part-2",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "odayaka-kizoku-no-kyuuka-no-susume",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "gnosia",
+   "eps": 21,
+   "with1080": 21,
+   "maxNum": 21
+  },
+  {
+   "id": "medalist-season-2",
+   "eps": 9,
+   "with1080": 9,
+   "maxNum": 9
+  },
+  {
+   "id": "chanto-suenai-kyuuketsuki-chan",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "yano-kun-no-futsuu-no-hibi",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "watashi-ga-koibito-ni-nareru-wake-nai-jan-muri-muri-2026",
+   "eps": 5,
+   "with1080": 0,
+   "maxNum": 5
+  },
+  {
+   "id": "kaguya-sama-wa-kokurasetai-otona-e-no-kaidan",
+   "eps": 2,
+   "with1080": 2,
+   "maxNum": 2
+  },
+  {
+   "id": "kimi-to-koete-koi-ni-naru",
+   "eps": 12,
+   "with1080": 10,
+   "maxNum": 12
+  },
+  {
+   "id": "egao-no-taenai-shokuba-desu",
+   "eps": 13,
+   "with1080": 2,
+   "maxNum": 13
+  },
+  {
+   "id": "mofa-gongzhu-de-xiao-fannao",
+   "eps": 16,
+   "with1080": 16,
+   "maxNum": 16
+  },
+  {
+   "id": "one-punch-man-season-3",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "kingdom-season-6",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "yomi-no-tsugai",
+   "eps": 24,
+   "with1080": 24,
+   "maxNum": 24
+  },
+  {
+   "id": "youjo-senki-season-2",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "koko-wa-ore-ni-makasete-saki-ni-ike-to-itte-kara-10-nen-ga-tattara-densetsu-ni-natteita",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "mujikaku-seijo-wa-kyou-mo-muishiki-ni-chikara-wo-tare-nagasu",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "tai-ari-deshita-ojousama-wa-kakutou-game-nante-shinai",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "super-no-ura-de-yani-suu-futari",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "saijo-no-osewa",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "world-is-dancing",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "otome-kaijuu-caram-liser",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "sayonara-lara",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "oni-no-hanayome",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "hyakkano-kimi-no-koto-ga-daidaidaidaidaisuki-na-100-nin-no-kanojo-season-3",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "ryoumin-0-nin-start-no-henkyou-ryoushu-sama",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "hanazakari-no-kimitachi-e-season-2",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "lv999-no-murabito",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "rakudai-kenja-no-gakuin-musou-nidome-no-tensei-s-rank-cheat-majutsushi-boukenroku",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "neko-to-ryuu",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "megami-isekai-tensei-nani-ni-naritai-desu-ka-ore-yuusha-no-rokkotsu-de",
+   "eps": 12,
+   "with1080": 11,
+   "maxNum": 12
+  },
+  {
+   "id": "snowball-earth",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "marriagetoxin",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "nippon-sangoku",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "replica-datte-koi-wo-suru",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "koori-no-jouheki",
+   "eps": 14,
+   "with1080": 14,
+   "maxNum": 14
+  },
+  {
+   "id": "hidarikiki-no-eren",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "heroine-seijo-iie-all-works-maid-desu-hokori",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "bang-dream-yume-mita",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "tsue-to-tsurugi-no-wistoria-season-2",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 12
+  },
+  {
+   "id": "yozakura-san-chi-no-daisakusen-season-2",
+   "eps": 23,
+   "with1080": 23,
+   "maxNum": 23
+  },
+  {
+   "id": "shunkashuutou-daikousha-haru-no-mai",
+   "eps": 14,
+   "with1080": 14,
+   "maxNum": 14
+  },
+  {
+   "id": "yowayowa-sensei",
+   "eps": 12,
+   "with1080": 8,
+   "maxNum": 12
+  },
+  {
+   "id": "sword-art-online-movie-ordinal-scale",
+   "eps": 1,
+   "with1080": 1,
+   "maxNum": 1
+  },
+  {
+   "id": "kuroshitsuji-movie-book-of-the-atlantic",
+   "eps": 1,
+   "with1080": 0,
+   "maxNum": 1
+  },
+  {
+   "id": "kuroshitsuji-midori-no-majo-hen",
+   "eps": 13,
+   "with1080": 13,
+   "maxNum": 13
+  },
+  {
+   "id": "kuroshitsuji-kishuku-gakkou-hen",
+   "eps": 11,
+   "with1080": 11,
+   "maxNum": 11
+  },
+  {
+   "id": "another-world",
+   "eps": 3,
+   "with1080": 1,
+   "maxNum": 3
+  },
+  {
+   "id": "kuroshitsuji-ii",
+   "eps": 18,
+   "with1080": 0,
+   "maxNum": 18
+  },
+  {
+   "id": "dark-summoner-to-dekiteiru",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "izure-saikyou-no-renkinjutsushi",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "jujutsu-kaisen",
+   "eps": 24,
+   "with1080": 12,
+   "maxNum": 24
+  },
+  {
+   "id": "kimi-no-na-wa-bd",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "kuroshitsuji",
+   "eps": 25,
+   "with1080": 0,
+   "maxNum": 25
+  },
+  {
+   "id": "no-game-no-life-bd",
+   "eps": 12,
+   "with1080": 0,
+   "maxNum": 12
+  },
+  {
+   "id": "no-game-no-life-zero-bd",
+   "eps": 1,
+   "with1080": 0,
+   "maxNum": 1
+  },
+  {
+   "id": "one-punch-man",
+   "eps": 24,
+   "with1080": 24,
+   "maxNum": 24
+  },
+  {
+   "id": "kanojo-no-tomodachi",
+   "eps": 12,
+   "with1080": 8,
+   "maxNum": 12
+  },
+  {
+   "id": "dreamland",
+   "eps": 10,
+   "with1080": 0,
+   "maxNum": 10
+  },
+  {
+   "id": "ore-dake-level-up-na-ken-season-2-arise-from-the-shadow",
+   "eps": 13,
+   "with1080": 0,
+   "maxNum": 13
+  },
+  {
+   "id": "kami-wa-game-ni-ueteiru",
+   "eps": 13,
+   "with1080": 12,
+   "maxNum": 13
+  },
+  {
+   "id": "shuumatsu-train-doko-e-iku",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "tensei-shitara-dainana-ouji-datta-node-kimama-ni-majutsu-wo-kiwamemasu",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "tensei-shitara-dainana-ouji-datta-node-kimama-ni-majutsu-wo-kiwamemasu-2nd-season",
+   "eps": 12,
+   "with1080": 12,
+   "maxNum": 12
+  },
+  {
+   "id": "meitantei-conan-movie-29-highway-no-datenshi",
+   "eps": 1,
+   "with1080": 1,
+   "maxNum": 1
+  },
+  {
+   "id": "cyberpunk-edgerunners-2",
+   "eps": 10,
+   "with1080": 10,
+   "maxNum": 10
+  }
+ ],
+ "unresolvedThumbs": [
+  {
+   "id": "kaijuu-8-gou-2nd-season",
+   "n": 12,
+   "cands": 0,
+   "servers": [
+    {
+     "q": "720p HD",
+     "u": "https://storage.animekita.org/ro/4811-1759019152272.mp4",
+     "e": "https://storage.animekita.org/ro/4811-1759019152272.mp4"
+    }
+   ]
+  }
+ ]
+}

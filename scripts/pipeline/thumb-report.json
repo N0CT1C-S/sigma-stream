@@ -1,0 +1,1901 @@
+[
+ {
+  "id": "jujutsu-kaisen-season-2",
+  "count": 23,
+  "usedNN": 23,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "sousou-no-frieren-season-2",
+  "count": 10,
+  "usedNN": 10,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "bleach-sennen-kessen-hen-kashin-tan",
+  "count": 10,
+  "usedNN": 10,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "one-piece",
+  "count": 1180,
+  "usedNN": 1167,
+  "usedTv": 13,
+  "miss": 0,
+  "tvPool": 1180,
+  "hasTv": true
+ },
+ {
+  "id": "black-clover-2nd-season",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "spy-x-family-season-3",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "kaijuu-8-gou",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "zombie-sagashitemasu",
+  "count": 11,
+  "usedNN": 11,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 11,
+  "hasTv": true
+ },
+ {
+  "id": "jujutsu-kaisen-0-movie",
+  "count": 1,
+  "usedNN": 1,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "ao-ashi-season-2",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "ao-no-hako-season-2",
+  "count": 11,
+  "usedNN": 11,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "ao-no-miburo-serizawa-ansatsu-hen",
+  "count": 14,
+  "usedNN": 0,
+  "usedTv": 14,
+  "miss": 0,
+  "tvPool": 14,
+  "hasTv": true
+ },
+ {
+  "id": "battle-spirits-re-zekkai-no-kuu",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "black-torch",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "chitose-kun-wa-ramune-bin-no-naka-part-2",
+  "count": 7,
+  "usedNN": 7,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "choujun-choujou-senpai",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "demons-crest",
+  "count": 6,
+  "usedNN": 6,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 4,
+  "hasTv": true
+ },
+ {
+  "id": "diamond-no-ace-act-ii-second-season-part-2",
+  "count": 12,
+  "usedNN": 0,
+  "usedTv": 12,
+  "miss": 0,
+  "tvPool": 51,
+  "hasTv": true
+ },
+ {
+  "id": "dorohedoro-season-2",
+  "count": 11,
+  "usedNN": 11,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "tokyo-revengers-santen-sensou-hen",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "hotaru-no-yomeiri",
+  "count": 11,
+  "usedNN": 11,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 11,
+  "hasTv": true
+ },
+ {
+  "id": "seitokai-ni-mo-ana-wa-aru",
+  "count": 11,
+  "usedNN": 11,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "mouse-cursor-de-genjitsu-wo-sousa-dekiru-you-ni-natta-node-onna-no-ko-wo-ippai-click-shimaasu",
+  "count": 5,
+  "usedNN": 5,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "tempal-item-no-chikara",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "steel-ball-run-jojo-no-kimyou-na-bouken",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "dragon-ball-super-beerus",
+  "count": 7,
+  "usedNN": 7,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 11,
+  "hasTv": true
+ },
+ {
+  "id": "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru",
+  "count": 25,
+  "usedNN": 25,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 26,
+  "hasTv": true
+ },
+ {
+  "id": "kusuriya-no-hitorigoto-3rd-season",
+  "count": 10,
+  "usedNN": 10,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "yasei-no-last-boss-ga-arawareta-2nd-season",
+  "count": 11,
+  "usedNN": 11,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "romelia-senki",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "tensei-shita-daiseijo-wa-seijo-de-aru-koto-wo-hitakakusu",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "shuiro-no-kamen",
+  "count": 11,
+  "usedNN": 11,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 11,
+  "hasTv": true
+ },
+ {
+  "id": "tougen-anki-nikko-kegon-no-taki-hen",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "hyouken-no-majutsushi-ga-sekai-wo-suberu-ii",
+  "count": 9,
+  "usedNN": 9,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "tetsuryou-meet-with-tetsudou-musume",
+  "count": 9,
+  "usedNN": 9,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 11,
+  "hasTv": true
+ },
+ {
+  "id": "kizu-darake-seijo-yori-houfuku-wo-komete-season-2",
+  "count": 10,
+  "usedNN": 10,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "koori-no-jouheki-2nd-season",
+  "count": 9,
+  "usedNN": 9,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "watashi-no-shiawase-na-kekkon-special",
+  "count": 3,
+  "usedNN": 0,
+  "usedTv": 3,
+  "miss": 0,
+  "tvPool": 25,
+  "hasTv": true
+ },
+ {
+  "id": "juuou-mujin-dandivine",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "gachiakuta",
+  "count": 24,
+  "usedNN": 24,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 24,
+  "hasTv": true
+ },
+ {
+  "id": "gaikotsu-kishi-sama-tadaima-isekai-e-odekakechuu-ii",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "golden-kamuy-saishuushou",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "hanma-baki-vs-kengan-ashura",
+  "count": 1,
+  "usedNN": 1,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 39,
+  "hasTv": true
+ },
+ {
+  "id": "jujutsu-kaisen-shimetsu-kaiyuu-zenpen",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "kaijuu-8-gou-2nd-season",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "magic-knight-rayearth-2026",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "toaru-anbu-no-item",
+  "count": 9,
+  "usedNN": 9,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 10,
+  "hasTv": true
+ },
+ {
+  "id": "marronnier-oukoku-no-shichinin-no-kishi",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "vertex-force",
+  "count": 7,
+  "usedNN": 7,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "ranma-2024-3rd-season",
+  "count": 12,
+  "usedNN": 7,
+  "usedTv": 5,
+  "miss": 0,
+  "tvPool": 5,
+  "hasTv": true
+ },
+ {
+  "id": "kashita-maryoku-wa-revo-barai-de-kyousei-choushuu",
+  "count": 7,
+  "usedNN": 7,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "yozakura-san-chi-no-daisakusen-2nd-season-part-2",
+  "count": 23,
+  "usedNN": 20,
+  "usedTv": 3,
+  "miss": 0,
+  "tvPool": 23,
+  "hasTv": true
+ },
+ {
+  "id": "ojisan-wa-kawaii-mono-ga-osuki",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "mezametara-saikyou-soubi-to-uchuusenmochi-datta-node-ikkodate-mezashite-youhei-toshite-jiyuu-ni-ikitai",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku",
+  "count": 7,
+  "usedNN": 7,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 11,
+  "hasTv": true
+ },
+ {
+  "id": "yowaki-max-reijou-nanoni-ratsuwan-konyakusha-sama-no-kake-ni-notte-shimatta",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "tensei-kizoku-kantei-skill-de-nariagaru-3rd-season",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "tank-chair",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "kanata-kara",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "mahou-shoujo-ikusei-keikaku-restart",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "tensei-goblin-dakedo-shitsumon-aru",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "psyren",
+  "count": 3,
+  "usedNN": 3,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 9,
+  "hasTv": true
+ },
+ {
+  "id": "hotel-inhumans-2nd-season",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "shiotaiou-no-satou-san-ga-ore-ni-dake-amai",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "gensou-suikoden",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "sekai-saikyou-no-majo-hajimemashita",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "sasaki-to-pii-chan-season-2",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "tantei-wa-mou-shindeiru-season-2",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "tensei-shitara-ken-deshita-ii",
+  "count": 9,
+  "usedNN": 9,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen",
+  "count": 9,
+  "usedNN": 9,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "kikansha-no-mahou-wa-tokubetsu-desu-2nd-season",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "fx-senshi-kurumi-chan",
+  "count": 9,
+  "usedNN": 9,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "magical-explorer",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "uchi-no-otouto-domo-ga-sumimasen",
+  "count": 24,
+  "usedNN": 24,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 24,
+  "hasTv": true
+ },
+ {
+  "id": "tensei-shitara-ken-deshita-season-2",
+  "count": 9,
+  "usedNN": 9,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "sora-wa-akai-kawa-no-hotori",
+  "count": 21,
+  "usedNN": 21,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 24,
+  "hasTv": true
+ },
+ {
+  "id": "chii-fuyo",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "kyouran-reijou-nia-liston",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "yowaki-max",
+  "count": 8,
+  "usedNN": 8,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "saikyosoubi",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "keroro-gunsou-2026",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "seihantai-na-kimi-to-boku-season-2",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "honzuki-no-gekokujou-season-4",
+  "count": 24,
+  "usedNN": 0,
+  "usedTv": 24,
+  "miss": 0,
+  "tvPool": 24,
+  "hasTv": true
+ },
+ {
+  "id": "nige-jouzu-no-wakagimi-season-2",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "re-zero-kara-hajimeru-isekai-seikatsu-season-4",
+  "count": 19,
+  "usedNN": 19,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "clevatess-ii-majuu-no-ou-to-itsuwari-no-yuusha-denshou",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "kimi-ga-shinu-made-koi-wo-shitai",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "liar-game",
+  "count": 26,
+  "usedNN": 26,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "nijusseiki-denki-mokuroku",
+  "count": 13,
+  "usedNN": 11,
+  "usedTv": 2,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "mushoku-tensei-isekai-ittara-honki-dasu-season-3",
+  "count": 14,
+  "usedNN": 14,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "digimon-beatbreak",
+  "count": 37,
+  "usedNN": 35,
+  "usedTv": 2,
+  "miss": 0,
+  "tvPool": 49,
+  "hasTv": true
+ },
+ {
+  "id": "mao",
+  "count": 26,
+  "usedNN": 26,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "mairimashita-iruma-kun-season-4",
+  "count": 24,
+  "usedNN": 23,
+  "usedTv": 1,
+  "miss": 0,
+  "tvPool": 24,
+  "hasTv": true
+ },
+ {
+  "id": "hell-mode-season-2",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "tensei-shitara-slime-datta-ken-season-4",
+  "count": 24,
+  "usedNN": 24,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "yani-neko",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "otome-game-sekai-wa-mob-ni-kibishii-sekai-desu-s2",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "katainaka-no-ossan-kensei-ni-naru-season-2",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "grand-blue-season-3",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "buchigire-reijou-wa-houfuku-wo-chikaimashita",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "tenkou-saki-no-seiso-karen-na-bishoujo-ga-mukashi-danshi-to-omotte-issho-ni-asonda-osananajimi-datta-ken",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "saikyou-degarashi-ouji-no-anyaku-teii-arasoi",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "toumei-na-yoru-ni-kakeru-kimi-to-me-ni-mienai-koi-wo-shita",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "sekai-saikyou-no-kouei",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "kuroneko-to-majo-no-kyoushitsu",
+  "count": 24,
+  "usedNN": 24,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 24,
+  "hasTv": true
+ },
+ {
+  "id": "futsutsuka-na-akujo-dewa-gozaimasu-ga",
+  "count": 11,
+  "usedNN": 11,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "mahou-shoujo-lyrical-nanoha-exceeds",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "tenmaku-no-jaadugar",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "needy-girl-overdose",
+  "count": 10,
+  "usedNN": 10,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "yuusha-no-kuzu",
+  "count": 24,
+  "usedNN": 24,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 24,
+  "hasTv": true
+ },
+ {
+  "id": "reincarnation-no-kaben",
+  "count": 13,
+  "usedNN": 12,
+  "usedTv": 1,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "dr-stone-science-future-part-3",
+  "count": 13,
+  "usedNN": 12,
+  "usedTv": 1,
+  "miss": 0,
+  "tvPool": 94,
+  "hasTv": true
+ },
+ {
+  "id": "otaku-ni-yasashii-gal-wa-inai",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "the-beginning-after-the-end-season-2",
+  "count": 12,
+  "usedNN": 0,
+  "usedTv": 12,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "kami-no-niwatsuki-kusunoki-tei",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "mata-korosarete-shimatta-no-desu-ne-tantei-sama",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "niwatori-fighter",
+  "count": 12,
+  "usedNN": 11,
+  "usedTv": 0,
+  "miss": 1,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "ichijouma-mankitsugurashi",
+  "count": 5,
+  "usedNN": 5,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "jingai-kyoushitsu-no-ningengirai-kyoushi",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "enen-no-shouboutai-san-no-shou-part-2",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "darwin-jihen",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 9,
+  "hasTv": true
+ },
+ {
+  "id": "yuusha-party-ni-kawaii-ko-ga-ita-node-kokuhaku-shitemita",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "chitose-kun-wa-ramune-bin-no-naka",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 24,
+  "hasTv": true
+ },
+ {
+  "id": "vigilante-boku-no-hero-academia-illegals-season-2",
+  "count": 13,
+  "usedNN": 4,
+  "usedTv": 9,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "himesama-goumon-no-jikan-desu-season-2",
+  "count": 12,
+  "usedNN": 6,
+  "usedTv": 6,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "seihantai-na-kimi-to-boku",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "ikoku-nikki",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "jigokuraku-season-2",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "fumetsu-no-anata-e-season-3",
+  "count": 22,
+  "usedNN": 21,
+  "usedTv": 1,
+  "miss": 0,
+  "tvPool": 22,
+  "hasTv": true
+ },
+ {
+  "id": "kaya-chan-wa-kowakunai",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "uruwashi-no-yoi-no-tsuki",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "si-vis-the-sound-of-heroes",
+  "count": 24,
+  "usedNN": 24,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 24,
+  "hasTv": true
+ },
+ {
+  "id": "fate-strange-fake",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "dead-account",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "trigun-stargaze",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 24,
+  "hasTv": true
+ },
+ {
+  "id": "tensei-shitara-dragon-no-tamago-datta",
+  "count": 12,
+  "usedNN": 11,
+  "usedTv": 0,
+  "miss": 1,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "dark-moon-tsuki-no-saidan",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "hell-mode",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "tamon-kun-ima-docchi",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "eris-no-seihai",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "omae-gotoki-ga-maou-ni-kateru-to-omouna",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "mf-ghost-season-3",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "yuusha-kei-ni-shosu-choubatsu-yuusha-9004-tai-keimu-kiroku",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "jigoku-sensei-nube-2025-part-2",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "odayaka-kizoku-no-kyuuka-no-susume",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "gnosia",
+  "count": 21,
+  "usedNN": 21,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 21,
+  "hasTv": true
+ },
+ {
+  "id": "medalist-season-2",
+  "count": 9,
+  "usedNN": 0,
+  "usedTv": 9,
+  "miss": 0,
+  "tvPool": 9,
+  "hasTv": true
+ },
+ {
+  "id": "chanto-suenai-kyuuketsuki-chan",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "yano-kun-no-futsuu-no-hibi",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "watashi-ga-koibito-ni-nareru-wake-nai-jan-muri-muri-2026",
+  "count": 5,
+  "usedNN": 0,
+  "usedTv": 5,
+  "miss": 0,
+  "tvPool": 8,
+  "hasTv": true
+ },
+ {
+  "id": "kaguya-sama-wa-kokurasetai-otona-e-no-kaidan",
+  "count": 2,
+  "usedNN": 0,
+  "usedTv": 2,
+  "miss": 0,
+  "tvPool": 37,
+  "hasTv": true
+ },
+ {
+  "id": "kimi-to-koete-koi-ni-naru",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "egao-no-taenai-shokuba-desu",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "mofa-gongzhu-de-xiao-fannao",
+  "count": 16,
+  "usedNN": 16,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 16,
+  "hasTv": true
+ },
+ {
+  "id": "one-punch-man-season-3",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "kingdom-season-6",
+  "count": 13,
+  "usedNN": 8,
+  "usedTv": 5,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "yomi-no-tsugai",
+  "count": 24,
+  "usedNN": 24,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 24,
+  "hasTv": true
+ },
+ {
+  "id": "youjo-senki-season-2",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "koko-wa-ore-ni-makasete-saki-ni-ike-to-itte-kara-10-nen-ga-tattara-densetsu-ni-natteita",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "mujikaku-seijo-wa-kyou-mo-muishiki-ni-chikara-wo-tare-nagasu",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "tai-ari-deshita-ojousama-wa-kakutou-game-nante-shinai",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "super-no-ura-de-yani-suu-futari",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "saijo-no-osewa",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "world-is-dancing",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "otome-kaijuu-caram-liser",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "sayonara-lara",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "oni-no-hanayome",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "hyakkano-kimi-no-koto-ga-daidaidaidaidaisuki-na-100-nin-no-kanojo-season-3",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "ryoumin-0-nin-start-no-henkyou-ryoushu-sama",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "hanazakari-no-kimitachi-e-season-2",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "lv999-no-murabito",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "rakudai-kenja-no-gakuin-musou-nidome-no-tensei-s-rank-cheat-majutsushi-boukenroku",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "neko-to-ryuu",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "megami-isekai-tensei-nani-ni-naritai-desu-ka-ore-yuusha-no-rokkotsu-de",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "snowball-earth",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "marriagetoxin",
+  "count": 13,
+  "usedNN": 12,
+  "usedTv": 1,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "nippon-sangoku",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 1,
+  "hasTv": true
+ },
+ {
+  "id": "replica-datte-koi-wo-suru",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "koori-no-jouheki",
+  "count": 14,
+  "usedNN": 14,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 14,
+  "hasTv": true
+ },
+ {
+  "id": "hidarikiki-no-eren",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "heroine-seijo-iie-all-works-maid-desu-hokori",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "bang-dream-yume-mita",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "tsue-to-tsurugi-no-wistoria-season-2",
+  "count": 12,
+  "usedNN": 10,
+  "usedTv": 2,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "yozakura-san-chi-no-daisakusen-season-2",
+  "count": 23,
+  "usedNN": 20,
+  "usedTv": 3,
+  "miss": 0,
+  "tvPool": 23,
+  "hasTv": true
+ },
+ {
+  "id": "shunkashuutou-daikousha-haru-no-mai",
+  "count": 14,
+  "usedNN": 14,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 14,
+  "hasTv": true
+ },
+ {
+  "id": "yowayowa-sensei",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "sword-art-online-movie-ordinal-scale",
+  "count": 1,
+  "usedNN": 0,
+  "usedTv": 1,
+  "miss": 0,
+  "tvPool": 96,
+  "hasTv": true
+ },
+ {
+  "id": "kuroshitsuji-movie-book-of-the-atlantic",
+  "count": 1,
+  "usedNN": 1,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "kuroshitsuji-midori-no-majo-hen",
+  "count": 13,
+  "usedNN": 0,
+  "usedTv": 13,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "kuroshitsuji-kishuku-gakkou-hen",
+  "count": 11,
+  "usedNN": 0,
+  "usedTv": 11,
+  "miss": 0,
+  "tvPool": 11,
+  "hasTv": true
+ },
+ {
+  "id": "another-world",
+  "count": 3,
+  "usedNN": 3,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "kuroshitsuji-ii",
+  "count": 18,
+  "usedNN": 18,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "dark-summoner-to-dekiteiru",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "izure-saikyou-no-renkinjutsushi",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "jujutsu-kaisen",
+  "count": 20,
+  "usedNN": 0,
+  "usedTv": 20,
+  "miss": 0,
+  "tvPool": 59,
+  "hasTv": true
+ },
+ {
+  "id": "kimi-no-na-wa-bd",
+  "count": 1,
+  "usedNN": 1,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 14,
+  "hasTv": true
+ },
+ {
+  "id": "kuroshitsuji",
+  "count": 25,
+  "usedNN": 0,
+  "usedTv": 25,
+  "miss": 0,
+  "tvPool": 70,
+  "hasTv": true
+ },
+ {
+  "id": "no-game-no-life-bd",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "no-game-no-life-zero-bd",
+  "count": 1,
+  "usedNN": 0,
+  "usedTv": 1,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "one-punch-man",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 36,
+  "hasTv": true
+ },
+ {
+  "id": "kanojo-no-tomodachi",
+  "count": 8,
+  "usedNN": 7,
+  "usedTv": 0,
+  "miss": 1,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "dreamland",
+  "count": 10,
+  "usedNN": 4,
+  "usedTv": 6,
+  "miss": 0,
+  "tvPool": 6,
+  "hasTv": true
+ },
+ {
+  "id": "ore-dake-level-up-na-ken-season-2-arise-from-the-shadow",
+  "count": 13,
+  "usedNN": 0,
+  "usedTv": 13,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "kami-wa-game-ni-ueteiru",
+  "count": 13,
+  "usedNN": 13,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 13,
+  "hasTv": true
+ },
+ {
+  "id": "shuumatsu-train-doko-e-iku",
+  "count": 13,
+  "usedNN": 1,
+  "usedTv": 12,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "tensei-shitara-dainana-ouji-datta-node-kimama-ni-majutsu-wo-kiwamemasu",
+  "count": 12,
+  "usedNN": 12,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 24,
+  "hasTv": true
+ },
+ {
+  "id": "tensei-shitara-dainana-ouji-datta-node-kimama-ni-majutsu-wo-kiwamemasu-2nd-season",
+  "count": 12,
+  "usedNN": 0,
+  "usedTv": 12,
+  "miss": 0,
+  "tvPool": 12,
+  "hasTv": true
+ },
+ {
+  "id": "meitantei-conan-movie-29-highway-no-datenshi",
+  "count": 1,
+  "usedNN": 1,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ },
+ {
+  "id": "cyberpunk-edgerunners-2",
+  "count": 10,
+  "usedNN": 10,
+  "usedTv": 0,
+  "miss": 0,
+  "tvPool": 0,
+  "hasTv": true
+ }
+]
