@@ -161,6 +161,10 @@ async fn proxy_stream(Query(params): Query<ProxyQuery>, req: Request) -> impl In
         .get(&params.url)
         .headers(proxy_headers(req.headers()));
 
+    if params.url.contains("mp4upload.com") {
+        builder = builder.header(reqwest::header::REFERER, "https://www.mp4upload.com/");
+    }
+
     if let Some(r) = &range {
         if let Ok(v) = reqwest::header::HeaderValue::from_str(r) {
             builder = builder.header(reqwest::header::RANGE, v);
@@ -169,7 +173,7 @@ async fn proxy_stream(Query(params): Query<ProxyQuery>, req: Request) -> impl In
 
     let resp = match builder.send().await {
         Ok(r) => r,
-        Err(_) => return StatusCode::BAD_GATEWAY.into_response(),
+        Err(e) => { eprintln!("proxy err: {e:?}"); return StatusCode::BAD_GATEWAY.into_response(); },
     };
 
     let status = StatusCode::from_u16(resp.status().as_u16()).unwrap_or(StatusCode::BAD_GATEWAY);
@@ -203,7 +207,9 @@ async fn proxy_stream(Query(params): Query<ProxyQuery>, req: Request) -> impl In
         }
     } else {
         let mut headers = HeaderMap::new();
-        if let Some(v) = resp.headers().get(reqwest::header::CONTENT_TYPE) {
+        if params.url.contains(".mp4") {
+            headers.insert(header::CONTENT_TYPE, HeaderValue::from_static("video/mp4"));
+        } else if let Some(v) = resp.headers().get(reqwest::header::CONTENT_TYPE) {
             if let Ok(v) = HeaderValue::from_bytes(v.as_bytes()) {
                 headers.insert(header::CONTENT_TYPE, v);
             }
