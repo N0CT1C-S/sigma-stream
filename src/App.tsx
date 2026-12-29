@@ -3008,8 +3008,12 @@ export default function App() {
 
   const rawEmbedUrl = useMemo(() => {
     if (!activeSource) return null;
-    if (activeSource.embedUrl) {
-      return resolveEmbedUrl(activeSource.embedUrl) || activeSource.embedUrl;
+    const cand = activeSource.embedUrl || "";
+    if (cand && (cand.startsWith("/api/proxy") || /\.m3u8(\?|#|$)/i.test(cand))) {
+      return null;
+    }
+    if (cand) {
+      return resolveEmbedUrl(cand) || cand;
     }
     return resolveEmbedUrl(activeSource.url);
   }, [activeSource]);
@@ -3047,6 +3051,9 @@ export default function App() {
     const trimmed = activeSource.url.trim();
     if (!/^https?:\/\//i.test(trimmed)) return [];
     if (resolveEmbedUrl(trimmed)) return [];
+    if (trimmed.startsWith("/api/proxy")) {
+      return [trimmed];
+    }
     if (/\.m3u8(\?|#|$)/i.test(trimmed)) {
       return [`/api/proxy?url=${encodeURIComponent(trimmed)}`];
     }
