@@ -3057,11 +3057,20 @@ export default function App() {
       : null;
 
   const [streamUnavailable, setStreamUnavailable] = useState<boolean>(false);
+  const [failedServerIndices, setFailedServerIndices] = useState<number[]>([]);
+  const [extractRetryKey, setExtractRetryKey] = useState<number>(0);
+  const [extractRetriedForIdx, setExtractRetriedForIdx] = useState<number | null>(null);
+
+  useEffect(() => {
+    setFailedServerIndices([]);
+    setExtractRetriedForIdx(null);
+    setExtractRetryKey(0);
+    setStreamUnavailable(false);
+  }, [playerState?.mediaId, playerState?.seasonIndex, playerState?.episodeIndex]);
+
   useEffect(() => {
     setStreamUnavailable(false);
   }, [
-    playerState?.seasonIndex,
-    playerState?.episodeIndex,
     playerState?.quality,
     selectedServerIdx,
     activeSource?.url,
@@ -3080,35 +3089,104 @@ export default function App() {
     return resolveEmbedUrl(activeSource.url);
   }, [activeSource]);
 
+  const extractTargetUrl = useMemo(() => {
+    if (!activeSource) return null;
+    if (rawEmbedUrl && /(mp4upload|blogger)\.com/i.test(rawEmbedUrl)) {
+      return rawEmbedUrl;
+    }
+    const rawUrl = (activeSource.url || "").trim();
+    if (/mp4upload\.com/i.test(rawUrl)) {
+      if (rawUrl.startsWith("/api/proxy?url=")) {
+        try {
+          const decoded = decodeURIComponent(rawUrl.slice("/api/proxy?url=".length).split("&")[0]);
+          if (/mp4upload\.com/i.test(decoded)) return decoded;
+        } catch {}
+      }
+      return rawUrl;
+    }
+    return null;
+  }, [activeSource, rawEmbedUrl]);
+
+  const isMp4UploadSource = useMemo(
+    () => Boolean(extractTargetUrl && /mp4upload\.com/i.test(extractTargetUrl)),
+    [extractTargetUrl]
+  );
+
+  const pickFallbackServerIndex = useMemo(() => {
+    return (excludeIndices: number[]): number | null => {
+      if (!activeEpisode?.sources?.length) return null;
+      const candidates = activeEpisode.sources
+        .map((srv, idx) => ({ srv, idx }))
+        .filter(({ srv, idx }) => !srv.disabled && !excludeIndices.includes(idx));
+      if (candidates.length === 0) return null;
+      const bcdn = candidates.find(({ srv }) =>
+        /b-cdn\.net/i.test(`${srv.url || ""} ${srv.embedUrl || ""} ${srv.serverName || ""}`)
+      );
+      if (bcdn) return bcdn.idx;
+      const nonMp4Upload = candidates.find(
+        ({ srv }) =>
+          !/mp4upload\.com/i.test(`${srv.url || ""} ${srv.embedUrl || ""} ${srv.serverName || ""}`)
+      );
+      if (nonMp4Upload) return nonMp4Upload.idx;
+      return candidates[0].idx;
+    };
+  }, [activeEpisode]);
+
+  const triggerServerFallback = (currentIdx: number) => {
+    const nextFailed = failedServerIndices.includes(currentIdx)
+      ? failedServerIndices
+      : [...failedServerIndices, currentIdx];
+    setFailedServerIndices(nextFailed);
+    const fallbackIdx = pickFallbackServerIndex(nextFailed);
+    if (fallbackIdx !== null && activeEpisode?.sources[fallbackIdx]) {
+      const nextSrv = activeEpisode.sources[fallbackIdx];
+      setSelectedServerIdx(fallbackIdx);
+      setPlayerState((p) => (p ? { ...p, quality: nextSrv.quality } : p));
+      setStreamUnavailable(false);
+    } else {
+      setStreamUnavailable(true);
+    }
+  };
+
   const [extractedUrl, setExtractedUrl] = useState<string | null>(null);
   const [extracting, setExtracting] = useState(false);
 
   useEffect(() => {
     let cancelled = false;
     setExtractedUrl(null);
-    if (!rawEmbedUrl || !/(mp4upload|blogger)\.com/i.test(rawEmbedUrl)) {
+    if (!extractTargetUrl) {
       setExtracting(false);
       return;
     }
     setExtracting(true);
-    fetch(`/api/extract?url=${encodeURIComponent(rawEmbedUrl)}`)
+    fetch(`/api/extract?url=${encodeURIComponent(extractTargetUrl)}`)
       .then((r) => (r.ok ? r.json() : null))
       .then((d) => {
-        if (!cancelled && d?.proxyUrl) setExtractedUrl(d.proxyUrl);
+        if (cancelled) return;
+        if (d?.proxyUrl) {
+          setExtractedUrl(d.proxyUrl);
+        } else if (isMp4UploadSource) {
+          triggerServerFallback(selectedServerIdx);
+        }
       })
-      .catch(() => {})
+      .catch(() => {
+        if (!cancelled && isMp4UploadSource) {
+          triggerServerFallback(selectedServerIdx);
+        }
+      })
       .finally(() => {
         if (!cancelled) setExtracting(false);
       });
     return () => {
       cancelled = true;
     };
-  }, [rawEmbedUrl]);
+  }, [extractTargetUrl, extractRetryKey, isMp4UploadSource, selectedServerIdx]);
 
   const activeEmbedUrl = extracting || extractedUrl ? null : rawEmbedUrl;
 
   const resolvedStreamCandidates = useMemo(() => {
     if (extractedUrl) return [extractedUrl];
+    if (extracting) return [];
     if (!activeSource?.url) return [];
     const trimmed = activeSource.url.trim();
     if (trimmed.startsWith("/api/proxy")) {
@@ -3120,7 +3198,7 @@ export default function App() {
       return [`/api/proxy?url=${encodeURIComponent(trimmed)}`];
     }
     return [trimmed];
-  }, [activeSource, extractedUrl]);
+  }, [activeSource, extractedUrl, extracting]);
 
   const availableQualityButtons = useMemo<StreamQuality[]>(() => {
     if (!activeEpisode) return [];
@@ -4522,7 +4600,18 @@ export default function App() {
                       onSelectQuality={handleChangeQuality}
                       onTimeUpdate={handleVideoTimeUpdate}
                       onEnded={handleVideoEnded}
-                      onAllSourcesFailed={() => setStreamUnavailable(true)}
+                      onAllSourcesFailed={() => {
+                        if (
+                          isMp4UploadSource &&
+                          extractTargetUrl &&
+                          extractRetriedForIdx !== selectedServerIdx
+                        ) {
+                          setExtractRetriedForIdx(selectedServerIdx);
+                          setExtractRetryKey((k) => k + 1);
+                          return;
+                        }
+                        triggerServerFallback(selectedServerIdx);
+                      }}
                     />
                   )}
                   {streamUnavailable && !activeEmbedUrl && (

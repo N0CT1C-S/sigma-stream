@@ -5,188 +5,570 @@
   "episodes": [
     {
       "number": 1.0,
-      "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 1 Subtitle Indonesia",
+      "title": "Meskipun Aku Seorang Penjahat yang Tidak Kompeten",
       "duration": "24m",
-      "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158341-1.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwyUlIweZJsq4qi6Y0dfMN7yICe9NWJhstzgYrGrm1EuC9STAiQau8H50o56fJLhJwEGa3zgYj3eR1LB-3LvRutJpTcmhFo1UfAV9eQpjACW0KcBlrwLHAGwFbDns4JoLx742U&origin=desudesudesuongosdesu.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwyUlIweZJsq4qi6Y0dfMN7yICe9NWJhstzgYrGrm1EuC9STAiQau8H50o56fJLhJwEGa3zgYj3eR1LB-3LvRutJpTcmhFo1UfAV9eQpjACW0KcBlrwLHAGwFbDns4JoLx742U&origin=desudesudesuongosdesu.blogspot.com",
+      "synopsis": "Pada malam Festival Double Sevens, Gadis Kou Reirin terpaksa bertukar tubuh dengan Shu Keigetsu yang sangat dibencinya. Namun, Reirin bersukacita atas kenyataan itu...?",
+      "thumbnail": "https://image.tmdb.org/t/p/original/wyMVCJ4pBiZRI67KU704UFEBueJ.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbfe9ecb3-255e-4efb-8e34-ef35ad877832%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbfe9ecb3-255e-4efb-8e34-ef35ad877832%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/bfe9ecb3-255e-4efb-8e34-ef35ad877832/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbfe9ecb3-255e-4efb-8e34-ef35ad877832%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/s55gzeta01ia",
+          "embedUrl": "https://www.mp4upload.com/embed-s55gzeta01ia.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/m74xuyt43y0b",
+          "embedUrl": "https://www.mp4upload.com/embed-m74xuyt43y0b.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/0ht4nbg6r5n0",
+          "embedUrl": "https://www.mp4upload.com/embed-0ht4nbg6r5n0.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwyUlIweZJsq4qi6Y0dfMN7yICe9NWJhstzgYrGrm1EuC9STAiQau8H50o56fJLhJwEGa3zgYj3eR1LB-3LvRutJpTcmhFo1UfAV9eQpjACW0KcBlrwLHAGwFbDns4JoLx742U&origin=desudesudesuongosdesu.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwyUlIweZJsq4qi6Y0dfMN7yICe9NWJhstzgYrGrm1EuC9STAiQau8H50o56fJLhJwEGa3zgYj3eR1LB-3LvRutJpTcmhFo1UfAV9eQpjACW0KcBlrwLHAGwFbDns4JoLx742U&origin=desudesudesuongosdesu.blogspot.com"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwyUlIweZJsq4qi6Y0dfMN7yICe9NWJhstzgYrGrm1EuC9STAiQau8H50o56fJLhJwEGa3zgYj3eR1LB-3LvRutJpTcmhFo1UfAV9eQpjACW0KcBlrwLHAGwFbDns4JoLx742U&origin=desudesudesuongosdesu.blogspot.com",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 2.0,
-      "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 2 Subtitle Indonesia",
+      "title": "Akankah Saya Tinggal Di Sini?",
       "duration": "24m",
-      "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158341-1.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzMAgjZLKBRwjYYxy-pwyB0q434ggyB9B3gDVLqX_LQeaGQ-dnskspAjUE80618WoMXxSwdGjlOueBpAYbCbNUAlPPZv7-i4BoLm7drr3C1_wuWgfFwkZgaP6TMyqdKrl-4Sis&origin=desudesudesuongosdesu.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzMAgjZLKBRwjYYxy-pwyB0q434ggyB9B3gDVLqX_LQeaGQ-dnskspAjUE80618WoMXxSwdGjlOueBpAYbCbNUAlPPZv7-i4BoLm7drr3C1_wuWgfFwkZgaP6TMyqdKrl-4Sis&origin=desudesudesuongosdesu.blogspot.com",
+      "synopsis": "Akibat keributan di pelataran dalam, Reirin diperintahkan oleh Permaisuri Mulia Shu untuk memindahkan kamarnya, meskipun ini hanyalah pengusiran terselubung. Karena tempat tinggal barunya pada dasarnya adalah sebuah gudang yang ditinggalkan, Leelee, wanita istana pribadi Keigetsu, melepaskan rasa frustrasi yang menumpuk di dalam hatinya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/dn5Is4fn0PgAYBM0MPIeyAITqRe.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F492031b1-f3e5-424d-ae14-781d43475d70%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F492031b1-f3e5-424d-ae14-781d43475d70%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/492031b1-f3e5-424d-ae14-781d43475d70/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F492031b1-f3e5-424d-ae14-781d43475d70%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/xh7ycg5i6l9h",
+          "embedUrl": "https://www.mp4upload.com/embed-xh7ycg5i6l9h.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/r0f9lewuh80i",
+          "embedUrl": "https://www.mp4upload.com/embed-r0f9lewuh80i.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/x5frx9pcgqwl",
+          "embedUrl": "https://www.mp4upload.com/embed-x5frx9pcgqwl.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzMAgjZLKBRwjYYxy-pwyB0q434ggyB9B3gDVLqX_LQeaGQ-dnskspAjUE80618WoMXxSwdGjlOueBpAYbCbNUAlPPZv7-i4BoLm7drr3C1_wuWgfFwkZgaP6TMyqdKrl-4Sis&origin=desudesudesuongosdesu.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzMAgjZLKBRwjYYxy-pwyB0q434ggyB9B3gDVLqX_LQeaGQ-dnskspAjUE80618WoMXxSwdGjlOueBpAYbCbNUAlPPZv7-i4BoLm7drr3C1_wuWgfFwkZgaP6TMyqdKrl-4Sis&origin=desudesudesuongosdesu.blogspot.com"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzMAgjZLKBRwjYYxy-pwyB0q434ggyB9B3gDVLqX_LQeaGQ-dnskspAjUE80618WoMXxSwdGjlOueBpAYbCbNUAlPPZv7-i4BoLm7drr3C1_wuWgfFwkZgaP6TMyqdKrl-4Sis&origin=desudesudesuongosdesu.blogspot.com",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 3.0,
-      "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 3 Subtitle Indonesia",
+      "title": "Bahu ke Belakang, Lihat ke Depan",
       "duration": "24m",
-      "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158341-1.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dw68EWNfBJ1ynMH1UxPTrDWLZsPjk2Fuen4UAWMJvzTa4PigDhgSiUjcgQr48XhcJZWnTypHzxRpOyLdrUVzGFnykwc7hMVI8RzyH_jbKM1j7XOTfmwpT0EYGst5xgq_Ep5bE0&origin=odgoingthree.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw68EWNfBJ1ynMH1UxPTrDWLZsPjk2Fuen4UAWMJvzTa4PigDhgSiUjcgQr48XhcJZWnTypHzxRpOyLdrUVzGFnykwc7hMVI8RzyH_jbKM1j7XOTfmwpT0EYGst5xgq_Ep5bE0&origin=odgoingthree.blogspot.com",
+      "synopsis": "Sudah empat hari sejak pertukaran. Reirin, yang diasingkan ke sebuah gubuk di Istana Shu, mengabdikan dirinya untuk bertani memanfaatkan tubuh sehat Keigetsu. Menikmati kebebasan di mana dia tidak menyusahkan siapa pun, Reirin menghabiskan hari-harinya dengan perasaan puas. Sementara itu, Leelee diprovokasi oleh Gayou, seorang dayang pengadilan tinggi dari keluarga Kin yang tiba-tiba muncul di hadapannya, untuk melecehkan Reirin...",
+      "thumbnail": "https://image.tmdb.org/t/p/original/bRRruDi2yI6nc8SPeLlYiKeBZhj.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2116d4d6-418c-4399-bf4d-afec72aad608%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2116d4d6-418c-4399-bf4d-afec72aad608%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/2116d4d6-418c-4399-bf4d-afec72aad608/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2116d4d6-418c-4399-bf4d-afec72aad608%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/pvoyzjoadyak",
+          "embedUrl": "https://www.mp4upload.com/embed-pvoyzjoadyak.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/jftjdme7547v",
+          "embedUrl": "https://www.mp4upload.com/embed-jftjdme7547v.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/5mfari16bqdu",
+          "embedUrl": "https://www.mp4upload.com/embed-5mfari16bqdu.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dw68EWNfBJ1ynMH1UxPTrDWLZsPjk2Fuen4UAWMJvzTa4PigDhgSiUjcgQr48XhcJZWnTypHzxRpOyLdrUVzGFnykwc7hMVI8RzyH_jbKM1j7XOTfmwpT0EYGst5xgq_Ep5bE0&origin=odgoingthree.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw68EWNfBJ1ynMH1UxPTrDWLZsPjk2Fuen4UAWMJvzTa4PigDhgSiUjcgQr48XhcJZWnTypHzxRpOyLdrUVzGFnykwc7hMVI8RzyH_jbKM1j7XOTfmwpT0EYGst5xgq_Ep5bE0&origin=odgoingthree.blogspot.com"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw68EWNfBJ1ynMH1UxPTrDWLZsPjk2Fuen4UAWMJvzTa4PigDhgSiUjcgQr48XhcJZWnTypHzxRpOyLdrUVzGFnykwc7hMVI8RzyH_jbKM1j7XOTfmwpT0EYGst5xgq_Ep5bE0&origin=odgoingthree.blogspot.com",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 4.0,
-      "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 4 Subtitle Indonesia",
+      "title": "Komet Ajaibku",
       "duration": "24m",
-      "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158341-1.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxEskFXuJZcpchZT-Q3v8Qrs-Nz8nfxFNRA1oZJ3J3hk6_D3W9HhYvdics_lX1EKfLNExy2q2ZEIPRuzofqgu8JdnVyj3-RFErkdWvUKwbXqEUvhQj4Ua4yD4PZaRasA9g7JwA&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxEskFXuJZcpchZT-Q3v8Qrs-Nz8nfxFNRA1oZJ3J3hk6_D3W9HhYvdics_lX1EKfLNExy2q2ZEIPRuzofqgu8JdnVyj3-RFErkdWvUKwbXqEUvhQj4Ua4yD4PZaRasA9g7JwA&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
+      "synopsis": "Keigetsu, yang menderita demam parah, mengendalikan api untuk mencari bantuan dari Reirin. Reirin merasa patah hati melihat Keigetsu berhasil menenangkan dirinya. Reirin menyarankan pembatalan pertukaran, namun permintaan tersebut ditolak. Untuk ritual Festival Hantu mendatang, Reirin menghadiahkan Leelee pakaian yang dia jahit khusus untuk Leelee. Sementara itu, Leelee merasa ada yang janggal dari kalimat tertentu yang tidak sengaja diucapkan Reirin.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/t0RjE9WgMGvn82JlvDUzVtekO1n.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F04e6f09e-274a-41e7-afbf-fe083b08fcbe%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F04e6f09e-274a-41e7-afbf-fe083b08fcbe%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/04e6f09e-274a-41e7-afbf-fe083b08fcbe/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F04e6f09e-274a-41e7-afbf-fe083b08fcbe%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/lxae766kknl6",
+          "embedUrl": "https://www.mp4upload.com/embed-lxae766kknl6.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/dwhs387s1nsn",
+          "embedUrl": "https://www.mp4upload.com/embed-dwhs387s1nsn.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/sy8aser6tlne",
+          "embedUrl": "https://www.mp4upload.com/embed-sy8aser6tlne.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxEskFXuJZcpchZT-Q3v8Qrs-Nz8nfxFNRA1oZJ3J3hk6_D3W9HhYvdics_lX1EKfLNExy2q2ZEIPRuzofqgu8JdnVyj3-RFErkdWvUKwbXqEUvhQj4Ua4yD4PZaRasA9g7JwA&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxEskFXuJZcpchZT-Q3v8Qrs-Nz8nfxFNRA1oZJ3J3hk6_D3W9HhYvdics_lX1EKfLNExy2q2ZEIPRuzofqgu8JdnVyj3-RFErkdWvUKwbXqEUvhQj4Ua4yD4PZaRasA9g7JwA&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxEskFXuJZcpchZT-Q3v8Qrs-Nz8nfxFNRA1oZJ3J3hk6_D3W9HhYvdics_lX1EKfLNExy2q2ZEIPRuzofqgu8JdnVyj3-RFErkdWvUKwbXqEUvhQj4Ua4yD4PZaRasA9g7JwA&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 5.0,
-      "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 5 Subtitle Indonesia",
+      "title": "Siapa Gadis Itu?",
       "duration": "24m",
-      "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158341-1.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzunKHBqtOYJ8m05moKn_l5lgBCfTLPcLBaj9_kOFBfVLhMyMCtFU6bR0GZj-aSdPy2O8IaOKXUsoEnyKysn1BV3QRH6Z8dU_a-k9yt0pH6MLr1Ai04cBWI-FVFx5Sx-sfB6Ztt",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzunKHBqtOYJ8m05moKn_l5lgBCfTLPcLBaj9_kOFBfVLhMyMCtFU6bR0GZj-aSdPy2O8IaOKXUsoEnyKysn1BV3QRH6Z8dU_a-k9yt0pH6MLr1Ai04cBWI-FVFx5Sx-sfB6Ztt",
+      "synopsis": "Untuk menyelesaikan masalah dengan Gayou yang membujuk Leelee untuk melakukan pelecehan, Reirin mengajak Leelee dan menuju ke ritual Festival Hantu. Tidak bergeming karena tempat duduk tidak disiapkan untuknya, Reirin mengenakan pakaian buatan tangan dengan sulaman indah berdiri dengan bermartabat di aula. Pada waktunya, persembahan tarian oleh para Gadis dimulai. Seika dari klan Kin yang menjadi pembawa acara tarian ritual dengan gemilang...",
+      "thumbnail": "https://image.tmdb.org/t/p/original/3TEdlRQDo6HJRw1yKDA8TIziOGr.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F81783956-f816-4d3e-8300-f123044f4c70%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F81783956-f816-4d3e-8300-f123044f4c70%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/81783956-f816-4d3e-8300-f123044f4c70/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F81783956-f816-4d3e-8300-f123044f4c70%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/hz489nxb9q7z",
+          "embedUrl": "https://www.mp4upload.com/embed-hz489nxb9q7z.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/dmshk0rvycbd",
+          "embedUrl": "https://www.mp4upload.com/embed-dmshk0rvycbd.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/t3si06vedlt5",
+          "embedUrl": "https://www.mp4upload.com/embed-t3si06vedlt5.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzunKHBqtOYJ8m05moKn_l5lgBCfTLPcLBaj9_kOFBfVLhMyMCtFU6bR0GZj-aSdPy2O8IaOKXUsoEnyKysn1BV3QRH6Z8dU_a-k9yt0pH6MLr1Ai04cBWI-FVFx5Sx-sfB6Ztt",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzunKHBqtOYJ8m05moKn_l5lgBCfTLPcLBaj9_kOFBfVLhMyMCtFU6bR0GZj-aSdPy2O8IaOKXUsoEnyKysn1BV3QRH6Z8dU_a-k9yt0pH6MLr1Ai04cBWI-FVFx5Sx-sfB6Ztt"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzunKHBqtOYJ8m05moKn_l5lgBCfTLPcLBaj9_kOFBfVLhMyMCtFU6bR0GZj-aSdPy2O8IaOKXUsoEnyKysn1BV3QRH6Z8dU_a-k9yt0pH6MLr1Ai04cBWI-FVFx5Sx-sfB6Ztt",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 6.0,
-      "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 6 Subtitle Indonesia",
+      "title": "Aku Tidak Akan Membiarkanmu Mati",
       "duration": "24m",
-      "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158341-1.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxToHr-EcBCUJMB48GoVLoC4tJPInp1YG1knn_DZvLzdC7PhgPP8gYfXQdVAoG3DU5pZgjY04aHxwQElYX8TWRP9ICtgnwxhEhEJwJK8neP5_OTucmvpq46QlA4vv8AiV6rO4I",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxToHr-EcBCUJMB48GoVLoC4tJPInp1YG1knn_DZvLzdC7PhgPP8gYfXQdVAoG3DU5pZgjY04aHxwQElYX8TWRP9ICtgnwxhEhEJwJK8neP5_OTucmvpq46QlA4vv8AiV6rO4I",
+      "synopsis": "Reirin merasa curiga karena Seika mengatakan tidak ada seorang pun bernama Gayou di klan Kin. Tepat ketika dia hendak menanyakan detailnya, wanita istana klan Kou, Tousetsu, datang dengan pemberitahuan bahwa nyawa \"Reirin\" dalam bahaya! Reirin ingin menyelamatkan nyawa \"Reirin\", tapi Gyoumei menolak tawaran itu, mengatakan dia tidak mempercayainya. Namun, permaisuri Kou Kenshuu memberi tahu Reirin bahwa menyusui akan diperbolehkan jika dia bisa menunjukkan ketulusannya dengan menggambar Busur Penangkal sepanjang malam.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/wu7LLb2weATQtKbcCMdWhnpUqiS.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8d5bf82a-396c-4328-81d8-9129d6cd1c02%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8d5bf82a-396c-4328-81d8-9129d6cd1c02%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/8d5bf82a-396c-4328-81d8-9129d6cd1c02/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8d5bf82a-396c-4328-81d8-9129d6cd1c02%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/1kizjx4w35ww",
+          "embedUrl": "https://www.mp4upload.com/embed-1kizjx4w35ww.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/ty2j504lcjvf",
+          "embedUrl": "https://www.mp4upload.com/embed-ty2j504lcjvf.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/4btcw45n86ci",
+          "embedUrl": "https://www.mp4upload.com/embed-4btcw45n86ci.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxToHr-EcBCUJMB48GoVLoC4tJPInp1YG1knn_DZvLzdC7PhgPP8gYfXQdVAoG3DU5pZgjY04aHxwQElYX8TWRP9ICtgnwxhEhEJwJK8neP5_OTucmvpq46QlA4vv8AiV6rO4I",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxToHr-EcBCUJMB48GoVLoC4tJPInp1YG1knn_DZvLzdC7PhgPP8gYfXQdVAoG3DU5pZgjY04aHxwQElYX8TWRP9ICtgnwxhEhEJwJK8neP5_OTucmvpq46QlA4vv8AiV6rO4I"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxToHr-EcBCUJMB48GoVLoC4tJPInp1YG1knn_DZvLzdC7PhgPP8gYfXQdVAoG3DU5pZgjY04aHxwQElYX8TWRP9ICtgnwxhEhEJwJK8neP5_OTucmvpq46QlA4vv8AiV6rO4I",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 7.0,
-      "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 7 Subtitle Indonesia",
+      "title": "Arti Menitipkan Senjata",
       "duration": "24m",
-      "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158341-1.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxtVkuu750CM4hFfXuvlgCwqum58Tda_YSc_vZKusQp1HGSRe4bmZxYugWJt-RDIqnZgBNTwMSiEF13kJDdy0qlmk4R2YM5x90vAVwVp--GNRkzD3o8g7aVUnS8lRZLtETxvRs4",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxtVkuu750CM4hFfXuvlgCwqum58Tda_YSc_vZKusQp1HGSRe4bmZxYugWJt-RDIqnZgBNTwMSiEF13kJDdy0qlmk4R2YM5x90vAVwVp--GNRkzD3o8g7aVUnS8lRZLtETxvRs4",
+      "synopsis": "Setelah menarik Bow of Warding terus menerus, Reirin jatuh pingsan. Reirin terbangun dan melihat Tousetsu, yang telah mengetahui pertukaran para Gadis. Sekitar waktu yang sama, Keigetsu menyadari bahwa kutukan diberikan pada hadiah yang diberikan kepadanya. Sementara itu, di Maiden Court, diadakan pesta teh untuk merayakan kesembuhan \"Reirin\". Di sana, Kenshuu mengenang hari-harinya sebagai seorang Gadis yang dia habiskan bersama Shu Gabi, Permaisuri Mulia.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/amy2hGD2e7oRZSnW4LoUvTq88i3.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6827823e-d791-40f4-8a95-fe7cf508401a%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6827823e-d791-40f4-8a95-fe7cf508401a%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/6827823e-d791-40f4-8a95-fe7cf508401a/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6827823e-d791-40f4-8a95-fe7cf508401a%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/v5ei39sgwrs0",
+          "embedUrl": "https://www.mp4upload.com/embed-v5ei39sgwrs0.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/i9p5av8isop7",
+          "embedUrl": "https://www.mp4upload.com/embed-i9p5av8isop7.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/83jyzmfk1qal",
+          "embedUrl": "https://www.mp4upload.com/embed-83jyzmfk1qal.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxtVkuu750CM4hFfXuvlgCwqum58Tda_YSc_vZKusQp1HGSRe4bmZxYugWJt-RDIqnZgBNTwMSiEF13kJDdy0qlmk4R2YM5x90vAVwVp--GNRkzD3o8g7aVUnS8lRZLtETxvRs4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxtVkuu750CM4hFfXuvlgCwqum58Tda_YSc_vZKusQp1HGSRe4bmZxYugWJt-RDIqnZgBNTwMSiEF13kJDdy0qlmk4R2YM5x90vAVwVp--GNRkzD3o8g7aVUnS8lRZLtETxvRs4"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxtVkuu750CM4hFfXuvlgCwqum58Tda_YSc_vZKusQp1HGSRe4bmZxYugWJt-RDIqnZgBNTwMSiEF13kJDdy0qlmk4R2YM5x90vAVwVp--GNRkzD3o8g7aVUnS8lRZLtETxvRs4",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 8.0,
-      "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 8 Subtitle Indonesia",
+      "title": "Seperti Penjahat, Seperti Penjahat",
       "duration": "24m",
-      "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158341-1.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dySmPjYZsYWY0AL7izZk-gOdt_m7wurWA_4Mkn5xo41zDAUJuvXxYDZrmpu94gzSEK724S_BeKKQmVIgj5OGLyM-nQ8TsZzdIDokOHU7Mi96zEoAYlGTVQ56AAg7I7saoDBk3o",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dySmPjYZsYWY0AL7izZk-gOdt_m7wurWA_4Mkn5xo41zDAUJuvXxYDZrmpu94gzSEK724S_BeKKQmVIgj5OGLyM-nQ8TsZzdIDokOHU7Mi96zEoAYlGTVQ56AAg7I7saoDBk3o",
+      "synopsis": "Keigetsu menyadari bahwa penyebab penyakitnya adalah kutukan yang diciptakan oleh racun, dan mempunyai ide siapa yang memberikan kutukan tersebut... Hadiah kunjungan dari Seika membuat Reirin berhipotesis bahwa seseorang sedang merencanakan untuk membuat seolah-olah pelecehan itu dilakukan oleh klan Kin. Khawatir tentang Keigetsu, Reirin berbicara kepada nyala api. Keigetsu muncul dalam nyala api seolah menjawab panggilan itu. Tapi kemudian, Keigetsu meminta bantuan Reirin...",
+      "thumbnail": "https://image.tmdb.org/t/p/original/tcTnCHnPkseV7VJSOHrtzH5myFc.jpg",
+      "url": "https://www.mp4upload.com/embed-1ktgwl9k73b0.html",
+      "embedUrl": "https://www.mp4upload.com/embed-1ktgwl9k73b0.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/1vtlnm8k0fa0",
+          "embedUrl": "https://www.mp4upload.com/embed-1vtlnm8k0fa0.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/r99gdfdgzv9g",
+          "embedUrl": "https://www.mp4upload.com/embed-r99gdfdgzv9g.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/1ktgwl9k73b0",
+          "embedUrl": "https://www.mp4upload.com/embed-1ktgwl9k73b0.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dySmPjYZsYWY0AL7izZk-gOdt_m7wurWA_4Mkn5xo41zDAUJuvXxYDZrmpu94gzSEK724S_BeKKQmVIgj5OGLyM-nQ8TsZzdIDokOHU7Mi96zEoAYlGTVQ56AAg7I7saoDBk3o",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dySmPjYZsYWY0AL7izZk-gOdt_m7wurWA_4Mkn5xo41zDAUJuvXxYDZrmpu94gzSEK724S_BeKKQmVIgj5OGLyM-nQ8TsZzdIDokOHU7Mi96zEoAYlGTVQ56AAg7I7saoDBk3o"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dySmPjYZsYWY0AL7izZk-gOdt_m7wurWA_4Mkn5xo41zDAUJuvXxYDZrmpu94gzSEK724S_BeKKQmVIgj5OGLyM-nQ8TsZzdIDokOHU7Mi96zEoAYlGTVQ56AAg7I7saoDBk3o",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 9.0,
-      "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 9 Subtitle Indonesia",
+      "title": "I Will Make Sure to Save You",
       "duration": "24m",
-      "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158341-1.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzlx57CkLVPt7WJpX1GUQX6CqiV6DxHr1Nu8T1Pef08obXsRLQc5zQkIXrQyy18zDfBwME5uqLLrSCPSUISM17pP8yiwDMWL7FyhF_3gol1xo7r1Qa61rjbYeU5W6VJHKvp-PI",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzlx57CkLVPt7WJpX1GUQX6CqiV6DxHr1Nu8T1Pef08obXsRLQc5zQkIXrQyy18zDfBwME5uqLLrSCPSUISM17pP8yiwDMWL7FyhF_3gol1xo7r1Qa61rjbYeU5W6VJHKvp-PI",
+      "synopsis": "Reirin realizes that Kenshuu's agony is that of a curse, which gives her an understanding of Gabi's true objective. Reirin asks Gyoumei if she can borrow the Bow of Warding once more, but he will not heed her request. Unable to give up, Reirin heads over alone to see Keigetsu and have the swap cancelled. Right as she passes by Gyoumei, a certain image catches his eye...",
+      "thumbnail": "https://image.tmdb.org/t/p/original/hVDWV3ZHwR8GVRSP4Kwr4oie7Wv.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F244ee888-90cd-4993-b5ff-5aa41c590866%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F244ee888-90cd-4993-b5ff-5aa41c590866%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/244ee888-90cd-4993-b5ff-5aa41c590866/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F244ee888-90cd-4993-b5ff-5aa41c590866%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/anizc3swvlk9",
+          "embedUrl": "https://www.mp4upload.com/embed-anizc3swvlk9.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/kjddcbvlxsgd",
+          "embedUrl": "https://www.mp4upload.com/embed-kjddcbvlxsgd.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/lc2r5vgkl5oi",
+          "embedUrl": "https://www.mp4upload.com/embed-lc2r5vgkl5oi.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzlx57CkLVPt7WJpX1GUQX6CqiV6DxHr1Nu8T1Pef08obXsRLQc5zQkIXrQyy18zDfBwME5uqLLrSCPSUISM17pP8yiwDMWL7FyhF_3gol1xo7r1Qa61rjbYeU5W6VJHKvp-PI",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzlx57CkLVPt7WJpX1GUQX6CqiV6DxHr1Nu8T1Pef08obXsRLQc5zQkIXrQyy18zDfBwME5uqLLrSCPSUISM17pP8yiwDMWL7FyhF_3gol1xo7r1Qa61rjbYeU5W6VJHKvp-PI"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzlx57CkLVPt7WJpX1GUQX6CqiV6DxHr1Nu8T1Pef08obXsRLQc5zQkIXrQyy18zDfBwME5uqLLrSCPSUISM17pP8yiwDMWL7FyhF_3gol1xo7r1Qa61rjbYeU5W6VJHKvp-PI",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 10.0,
-      "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 10 Subtitle Indonesia",
+      "title": "Pisahkan Kutukan Juga",
       "duration": "24m",
-      "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158341-1.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzY8rBcTjr1Zj9fRYWyYAA0puwsY_z1VtajyYK7usWTo5BlD243kM-fYRLlot9e0pPZ2AqxtLaOP0jFL51o7BLU5EnRz9MrFcYzNHgGn2FiDwt0GdKZPpdlR3xRuZWXaG7WQA1b",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzY8rBcTjr1Zj9fRYWyYAA0puwsY_z1VtajyYK7usWTo5BlD243kM-fYRLlot9e0pPZ2AqxtLaOP0jFL51o7BLU5EnRz9MrFcYzNHgGn2FiDwt0GdKZPpdlR3xRuZWXaG7WQA1b",
+      "synopsis": "Gyoumei menyadari pertukaran antara Reirin dan Keigetsu dan pergi ke Istana Kou untuk mengejar Reirin. Tousetsu ditanyai tentang keadaannya oleh Gyoumei tetapi tidak bisa mengungkapkan kebenarannya karena janjinya dengan Reirin. Gyoumei mendapat petunjuk dari perilaku Tousetsu dan menunjukkan tekadnya dengan secara sukarela melepas mahkotanya. Sementara itu, Reirin kembali ke Istana Shu dengan Keigetsu di belakangnya untuk menghadapi kutukan...",
+      "thumbnail": "https://image.tmdb.org/t/p/original/rbLxx4bizOF57HWGEAFizZHITWm.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbe0bb796-a864-4134-82aa-6842ec0b40de%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbe0bb796-a864-4134-82aa-6842ec0b40de%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/be0bb796-a864-4134-82aa-6842ec0b40de/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbe0bb796-a864-4134-82aa-6842ec0b40de%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/frts1phtmm2n",
+          "embedUrl": "https://www.mp4upload.com/embed-frts1phtmm2n.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/hf7mvfbu406x",
+          "embedUrl": "https://www.mp4upload.com/embed-hf7mvfbu406x.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/kbwuwmd1zqnr",
+          "embedUrl": "https://www.mp4upload.com/embed-kbwuwmd1zqnr.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzY8rBcTjr1Zj9fRYWyYAA0puwsY_z1VtajyYK7usWTo5BlD243kM-fYRLlot9e0pPZ2AqxtLaOP0jFL51o7BLU5EnRz9MrFcYzNHgGn2FiDwt0GdKZPpdlR3xRuZWXaG7WQA1b",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzY8rBcTjr1Zj9fRYWyYAA0puwsY_z1VtajyYK7usWTo5BlD243kM-fYRLlot9e0pPZ2AqxtLaOP0jFL51o7BLU5EnRz9MrFcYzNHgGn2FiDwt0GdKZPpdlR3xRuZWXaG7WQA1b"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzY8rBcTjr1Zj9fRYWyYAA0puwsY_z1VtajyYK7usWTo5BlD243kM-fYRLlot9e0pPZ2AqxtLaOP0jFL51o7BLU5EnRz9MrFcYzNHgGn2FiDwt0GdKZPpdlR3xRuZWXaG7WQA1b",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 11.0,
-      "title": "Futsutsuka na Akujo dewa Gozaimasu ga Episode 11 (End) Subtitle Indonesia",
+      "title": "Benar-benar Penjahat",
       "duration": "24m",
-      "synopsis": "Futsutsuka na Akujo dewa Gozaimasu ga — Futsutsuka na Akujo dewa Gozaimasu ga Episode 11 (End) Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158341-1.jpg",
-      "url": "https://draft.blogger.com/video.g?token=AD6v5dzaVf_m1mwwt4DDMebvDfAyJGOJ6WbpSGCoO5y35emwdjAPljR0rTgm6FAbwC-AbB8yrbmLyP5eH91sz47rODnCKMlo-EXM2TzhklHaAabgcQfNctGJmjoGmu5jQNkHZwH-vkKh&origin=klapataru.blogspot.com",
-      "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dzaVf_m1mwwt4DDMebvDfAyJGOJ6WbpSGCoO5y35emwdjAPljR0rTgm6FAbwC-AbB8yrbmLyP5eH91sz47rODnCKMlo-EXM2TzhklHaAabgcQfNctGJmjoGmu5jQNkHZwH-vkKh&origin=klapataru.blogspot.com",
+      "synopsis": "Dengan rencana untuk membunuh Kenshuu menggunakan kutukan secara terbuka, Gabi terpojok. Dia mencoba menebas Reirin, tapi tertembak di tempat. Setelah semuanya beres, Reirin dan Keigetsu memutuskan untuk membatalkan pertukaran. Saat mereka diselimuti api, kedua Gadis itu saling bercerita bagaimana perasaan mereka...",
+      "thumbnail": "https://image.tmdb.org/t/p/original/6bLSYTdPbTS79f9AKwshS0Osby1.jpg",
+      "url": "https://www.mp4upload.com/embed-1d34d238zz4d.html",
+      "embedUrl": "https://www.mp4upload.com/embed-1d34d238zz4d.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
+          "quality": "720p HD",
+          "url": "https://playernontonku.my.id/e/qmh99337idkz",
+          "embedUrl": "https://playernontonku.my.id/e/qmh99337idkz",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
+          "quality": "720p HD",
+          "url": "https://playernontonku.my.id/e/1z4hs6uph2qn",
+          "embedUrl": "https://playernontonku.my.id/e/1z4hs6uph2qn",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
+          "quality": "720p HD",
+          "url": "https://playernontonku.my.id/e/8pkpleiflk2z",
+          "embedUrl": "https://playernontonku.my.id/e/8pkpleiflk2z",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/1d34d238zz4d",
+          "embedUrl": "https://www.mp4upload.com/embed-1d34d238zz4d.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/ig6np335enn4",
+          "embedUrl": "https://www.mp4upload.com/embed-ig6np335enn4.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/mlerqw0gh64y",
+          "embedUrl": "https://www.mp4upload.com/embed-mlerqw0gh64y.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://draft.blogger.com/video.g?token=AD6v5dzaVf_m1mwwt4DDMebvDfAyJGOJ6WbpSGCoO5y35emwdjAPljR0rTgm6FAbwC-AbB8yrbmLyP5eH91sz47rODnCKMlo-EXM2TzhklHaAabgcQfNctGJmjoGmu5jQNkHZwH-vkKh&origin=klapataru.blogspot.com",
-          "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dzaVf_m1mwwt4DDMebvDfAyJGOJ6WbpSGCoO5y35emwdjAPljR0rTgm6FAbwC-AbB8yrbmLyP5eH91sz47rODnCKMlo-EXM2TzhklHaAabgcQfNctGJmjoGmu5jQNkHZwH-vkKh&origin=klapataru.blogspot.com"
+          "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dzaVf_m1mwwt4DDMebvDfAyJGOJ6WbpSGCoO5y35emwdjAPljR0rTgm6FAbwC-AbB8yrbmLyP5eH91sz47rODnCKMlo-EXM2TzhklHaAabgcQfNctGJmjoGmu5jQNkHZwH-vkKh&origin=klapataru.blogspot.com",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     }

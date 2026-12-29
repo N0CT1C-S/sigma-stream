@@ -1,6 +1,558 @@
 {
   "id": "bang-dream-yume-mita",
   "title": "BanG Dream! Yume∞Mita",
-  "total": 0,
-  "episodes": []
+  "total": 13,
+  "episodes": [
+    {
+      "number": 1.0,
+      "title": "Tipe Mew",
+      "duration": "24m",
+      "synopsis": "BanG Dream! Yume∞Mita — Episode 1.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/kRVPkEqAmqC4W15B57CDGffjHI8.jpg",
+      "url": "https://www.mp4upload.com/embed-pbi34h68c29u.html",
+      "embedUrl": "https://www.mp4upload.com/embed-pbi34h68c29u.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/droaw9dmzvv6",
+          "embedUrl": "https://www.mp4upload.com/embed-droaw9dmzvv6.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/dwmpcu6gbr8x",
+          "embedUrl": "https://www.mp4upload.com/embed-dwmpcu6gbr8x.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/pbi34h68c29u",
+          "embedUrl": "https://www.mp4upload.com/embed-pbi34h68c29u.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 2.0,
+      "title": "Berciuman!",
+      "duration": "24m",
+      "synopsis": "Era di mana satu kata saja bisa memicu badai media sosial. Kata-kata yang dimaksudkan untuk melindungi akhirnya menyakiti seseorang. Meski begitu, dia berkata sambil tersenyum—",
+      "thumbnail": "https://image.tmdb.org/t/p/original/6tuYYKDHSMld7yRZOb5xPTAZnfp.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fae48bfc8-62d9-4fd1-baa1-c1416724403c%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fae48bfc8-62d9-4fd1-baa1-c1416724403c%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/ae48bfc8-62d9-4fd1-baa1-c1416724403c/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fae48bfc8-62d9-4fd1-baa1-c1416724403c%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/yzz3f54enbuy",
+          "embedUrl": "https://www.mp4upload.com/embed-yzz3f54enbuy.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/l69pr3uaolqm",
+          "embedUrl": "https://www.mp4upload.com/embed-l69pr3uaolqm.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/qzzjub511551",
+          "embedUrl": "https://www.mp4upload.com/embed-qzzjub511551.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 3.0,
+      "title": "Sesuaikan Dirimu!",
+      "duration": "24m",
+      "synopsis": "Hubungannya bergerak maju, tapi itu saja. Sebagai sebuah band, belum ada yang dimulai. Dan kemudian, pertemuan lain tiba—",
+      "thumbnail": "https://image.tmdb.org/t/p/original/u5e7q44AqULGnOyVqiwQML9Ocsz.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb0be8461-29cc-4347-95e3-83697379f556%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb0be8461-29cc-4347-95e3-83697379f556%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/b0be8461-29cc-4347-95e3-83697379f556/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb0be8461-29cc-4347-95e3-83697379f556%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/c812tedumcef",
+          "embedUrl": "https://www.mp4upload.com/embed-c812tedumcef.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/ayapy9ur4o20",
+          "embedUrl": "https://www.mp4upload.com/embed-ayapy9ur4o20.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/dqxdjarxwf45",
+          "embedUrl": "https://www.mp4upload.com/embed-dqxdjarxwf45.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 4.0,
+      "title": "Mungkin Menyenangkan",
+      "duration": "24m",
+      "synopsis": "Aktivitas keempat anggotanya tampak berjalan lancar. Namun, hubungan yang seharusnya berjauhan mulai bergerak. Perasaan yang diabaikan mulai merembes keluar—",
+      "thumbnail": "https://image.tmdb.org/t/p/original/3Jo78339rHb3i5JnXzrkReQ56AR.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa032616a-0bee-43b9-a4a6-b87e26e3e6cb%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa032616a-0bee-43b9-a4a6-b87e26e3e6cb%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/a032616a-0bee-43b9-a4a6-b87e26e3e6cb/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa032616a-0bee-43b9-a4a6-b87e26e3e6cb%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/rdo77gg3w7go",
+          "embedUrl": "https://www.mp4upload.com/embed-rdo77gg3w7go.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/i7tta237r7rw",
+          "embedUrl": "https://www.mp4upload.com/embed-i7tta237r7rw.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/85qc4u68xioa",
+          "embedUrl": "https://www.mp4upload.com/embed-85qc4u68xioa.html",
+          "bitrate": "",
+          "label": "480p SD"
+        }
+      ]
+    },
+    {
+      "number": 5.0,
+      "title": "Membantu",
+      "duration": "24m",
+      "synopsis": "Berpura-pura baik-baik saja, berpura-pura energik. Rasa tidak nyaman itu sudah tidak bisa disembunyikan lagi. Jauh dari sana, satu gigi mulai bergeser tidak pada tempatnya--",
+      "thumbnail": "https://image.tmdb.org/t/p/original/avHxwBRfhMJ4B6kEnm3IneKNWWH.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F884aeb8e-bc08-407a-8f22-c60f999fe44f%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F884aeb8e-bc08-407a-8f22-c60f999fe44f%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/884aeb8e-bc08-407a-8f22-c60f999fe44f/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F884aeb8e-bc08-407a-8f22-c60f999fe44f%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/vi8pd9p61xa4",
+          "embedUrl": "https://www.mp4upload.com/embed-vi8pd9p61xa4.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/lrhm0rls4z36",
+          "embedUrl": "https://www.mp4upload.com/embed-lrhm0rls4z36.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/qyuxj3k6lzqv",
+          "embedUrl": "https://www.mp4upload.com/embed-qyuxj3k6lzqv.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 6.0,
+      "title": "Takdir",
+      "duration": "24m",
+      "synopsis": "Meminta maaf, merasa tertekan, berpikir semuanya hancur. Itu masih berlanjut. Ini belum berakhir. Bisakah mereka benar-benar saling berhadapan sekali lagi?",
+      "thumbnail": "https://image.tmdb.org/t/p/original/nIRHxw5jcRj8XvgHbK9qQwiNqgQ.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F82c31bc6-959b-438d-b8ea-6e2ab90a8a32%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F82c31bc6-959b-438d-b8ea-6e2ab90a8a32%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/82c31bc6-959b-438d-b8ea-6e2ab90a8a32/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F82c31bc6-959b-438d-b8ea-6e2ab90a8a32%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/gg4yd1atifq6",
+          "embedUrl": "https://www.mp4upload.com/embed-gg4yd1atifq6.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/ka6nfdsh5r8x",
+          "embedUrl": "https://www.mp4upload.com/embed-ka6nfdsh5r8x.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/mlrsdce3l7fs",
+          "embedUrl": "https://www.mp4upload.com/embed-mlrsdce3l7fs.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 7.0,
+      "title": "Membalikkan Lembaran Baru",
+      "duration": "24m",
+      "synopsis": "Saat itu, ada satu yang terpilih. Selain itu, pemandangannya sedikit berubah. Tapi, bukan berarti semuanya akan berjalan baik.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/19QN54739zGhTrxu1vVpXM0K5BK.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fef75429f-0d9e-466a-b554-df13536908d4%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fef75429f-0d9e-466a-b554-df13536908d4%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/ef75429f-0d9e-466a-b554-df13536908d4/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fef75429f-0d9e-466a-b554-df13536908d4%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/5imfnq9rxkga",
+          "embedUrl": "https://www.mp4upload.com/embed-5imfnq9rxkga.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/j7qiid551mcs",
+          "embedUrl": "https://www.mp4upload.com/embed-j7qiid551mcs.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/b2c7g3keympy",
+          "embedUrl": "https://www.mp4upload.com/embed-b2c7g3keympy.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 8.0,
+      "title": "Bintang Emas",
+      "duration": "24m",
+      "synopsis": "Ada keinginan untuk membantu. Tapi itu saja tidak cukup. Pada saat kamu menyadarinya, mungkin sudah terlambat—",
+      "thumbnail": "https://image.tmdb.org/t/p/original/9kHU7onwJ0hyXG4Cpw2KqBdcgD6.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faae74be9-0b44-4263-99ff-a4a85b865345%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faae74be9-0b44-4263-99ff-a4a85b865345%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/aae74be9-0b44-4263-99ff-a4a85b865345/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faae74be9-0b44-4263-99ff-a4a85b865345%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/8th270dvqyr0",
+          "embedUrl": "https://www.mp4upload.com/embed-8th270dvqyr0.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/5j3y8w8edvyq",
+          "embedUrl": "https://www.mp4upload.com/embed-5j3y8w8edvyq.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/7abg4xtw2xnx",
+          "embedUrl": "https://www.mp4upload.com/embed-7abg4xtw2xnx.html",
+          "bitrate": "",
+          "label": "480p SD"
+        }
+      ]
+    },
+    {
+      "number": 9.0,
+      "title": "Pembubaran",
+      "duration": "24m",
+      "synopsis": "Yang satu pergi, yang satu bertahan, yang satu melangkah maju, dan yang satu lagi diam. Yang lainnya-- belum bisa memilih apa pun. Mereka mungkin tidak dapat kembali lagi--",
+      "thumbnail": "https://image.tmdb.org/t/p/original/uFZjI958xWmUj3lxDUvRvv4azTQ.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d3c99d2-3367-4dd7-8376-7f15da75fd6c%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d3c99d2-3367-4dd7-8376-7f15da75fd6c%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/9d3c99d2-3367-4dd7-8376-7f15da75fd6c/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d3c99d2-3367-4dd7-8376-7f15da75fd6c%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/ey6lc42flylj",
+          "embedUrl": "https://www.mp4upload.com/embed-ey6lc42flylj.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/j75pwy7468v6",
+          "embedUrl": "https://www.mp4upload.com/embed-j75pwy7468v6.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/ae2to01z2c4q",
+          "embedUrl": "https://www.mp4upload.com/embed-ae2to01z2c4q.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 10.0,
+      "title": "Laut",
+      "duration": "24m",
+      "synopsis": "Bergoyang, bertabrakan, dan bentuknya mulai hancur. Saya tidak ingin ini berakhir di sini. Bahkan jika aku terhanyut, aku akan menemukannya dengan benar.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/26Jna3nYePM18Ummume2YMHxW8l.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7cca887a-50b8-44f0-a229-db1536dce34d%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7cca887a-50b8-44f0-a229-db1536dce34d%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/7cca887a-50b8-44f0-a229-db1536dce34d/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7cca887a-50b8-44f0-a229-db1536dce34d%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/x9isrufm0r5n",
+          "embedUrl": "https://www.mp4upload.com/embed-x9isrufm0r5n.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/497q3hqchlzh",
+          "embedUrl": "https://www.mp4upload.com/embed-497q3hqchlzh.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/irx0wgkda1lw",
+          "embedUrl": "https://www.mp4upload.com/embed-irx0wgkda1lw.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 11.0,
+      "title": "Itu Menyenangkan",
+      "duration": "24m",
+      "synopsis": "Jika kita tetap dekat, itu benar-benar hangat. Jika kita tidak berpisah, seharusnya baik-baik saja. Tapi—api itu tidak akan berhenti lagi.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/tbsfaXVeUivunDw6cmWI1pwPBjp.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F10630567-e1c8-4f9a-80b5-cb8297a4e5b3%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F10630567-e1c8-4f9a-80b5-cb8297a4e5b3%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/10630567-e1c8-4f9a-80b5-cb8297a4e5b3/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F10630567-e1c8-4f9a-80b5-cb8297a4e5b3%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/9n7xuln60pr4",
+          "embedUrl": "https://www.mp4upload.com/embed-9n7xuln60pr4.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/1pqwy5i4ant2",
+          "embedUrl": "https://www.mp4upload.com/embed-1pqwy5i4ant2.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/kg8bje1nh3a3",
+          "embedUrl": "https://www.mp4upload.com/embed-kg8bje1nh3a3.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 12.0,
+      "title": "Goodbye",
+      "duration": "24m",
+      "synopsis": "Warmth alone is not enough to convey. If you stay silent, nothing will change. So—I won't run away.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/udkJdKqiQhx7Mx6nrYeCzARonUN.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc214000c-eb3f-4500-a1a6-062cdfd1c559%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc214000c-eb3f-4500-a1a6-062cdfd1c559%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/c214000c-eb3f-4500-a1a6-062cdfd1c559/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc214000c-eb3f-4500-a1a6-062cdfd1c559%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/z2rqwu3vqiww",
+          "embedUrl": "https://www.mp4upload.com/embed-z2rqwu3vqiww.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/j7ucn0g8nbyt",
+          "embedUrl": "https://www.mp4upload.com/embed-j7ucn0g8nbyt.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/zwfclxyt8vi1",
+          "embedUrl": "https://www.mp4upload.com/embed-zwfclxyt8vi1.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 13.0,
+      "title": "Mugendai MewType",
+      "duration": "24m",
+      "synopsis": "Bahkan perasaan yang terpendam pun diubah menjadi lagu apa adanya. Tetap berbeda, namun berdiri di tempat yang sama. Mulai tahap ini, semuanya akan menjadi lebih menyenangkan. Suara itu akan menyebar kemana-mana.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/eidZ3djAC4J11beobpX4dRSxIhx.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F23ca2480-c336-4f05-8a7a-040f21f0df73%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F23ca2480-c336-4f05-8a7a-040f21f0df73%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/23ca2480-c336-4f05-8a7a-040f21f0df73/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F23ca2480-c336-4f05-8a7a-040f21f0df73%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/10re9nsx4cot",
+          "embedUrl": "https://www.mp4upload.com/embed-10re9nsx4cot.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/ncfqgt0k9z1d",
+          "embedUrl": "https://www.mp4upload.com/embed-ncfqgt0k9z1d.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/b03onzymhkph",
+          "embedUrl": "https://www.mp4upload.com/embed-b03onzymhkph.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
+    }
+  ]
 }

@@ -4,153 +4,387 @@
   "total": 9,
   "episodes": [
     {
-      "number": 1.0,
+      "number": 1,
       "title": "Medalist Season 2 Episode 1 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Medalist Season 2 — Medalist Season 2 Episode 1 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/medalist-2nd-season-ce42515a919d92779c8ab76111b8085d.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxxVeDBXa6U1gGG_5V9jNgg5sBZ3KQeUfIvjoDutqMv08Gyr1mIcFD9T_sHbhiZqvdOUq1ISPJPWCU0ND36n9eXrEbtlIKlJGxRtALpuhlguBy1-hDtZmZVyJBB-ugHV94k7BY",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxxVeDBXa6U1gGG_5V9jNgg5sBZ3KQeUfIvjoDutqMv08Gyr1mIcFD9T_sHbhiZqvdOUq1ISPJPWCU0ND36n9eXrEbtlIKlJGxRtALpuhlguBy1-hDtZmZVyJBB-ugHV94k7BY",
+      "url": "https://www.mp4upload.com/embed-kjkzb7zhn26l.html",
+      "embedUrl": "https://www.mp4upload.com/embed-kjkzb7zhn26l.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/kjkzb7zhn26l",
+          "embedUrl": "https://www.mp4upload.com/embed-kjkzb7zhn26l.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/msoiocpzvlnf",
+          "embedUrl": "https://www.mp4upload.com/embed-msoiocpzvlnf.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2vhgz2ls5rs5",
+          "embedUrl": "https://www.mp4upload.com/embed-2vhgz2ls5rs5.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxxVeDBXa6U1gGG_5V9jNgg5sBZ3KQeUfIvjoDutqMv08Gyr1mIcFD9T_sHbhiZqvdOUq1ISPJPWCU0ND36n9eXrEbtlIKlJGxRtALpuhlguBy1-hDtZmZVyJBB-ugHV94k7BY",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxxVeDBXa6U1gGG_5V9jNgg5sBZ3KQeUfIvjoDutqMv08Gyr1mIcFD9T_sHbhiZqvdOUq1ISPJPWCU0ND36n9eXrEbtlIKlJGxRtALpuhlguBy1-hDtZmZVyJBB-ugHV94k7BY"
         }
       ]
     },
     {
-      "number": 2.0,
+      "number": 2,
       "title": "Medalist Season 2 Episode 2 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Medalist Season 2 — Medalist Season 2 Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/medalist-2nd-season-ce42515a919d92779c8ab76111b8085d.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxlMVXGA6-KrN31J3-9VMLWnrtHWRW2ydE6aKNPS-5MCybFyZ4vXvVwLVjmygIllXjblaJUtvIYEA0AwDMc54GcUG4yXM8SiB7j2kONS8urYyfxX_qYMDN759acg6Bf7o9Wr7zm",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxlMVXGA6-KrN31J3-9VMLWnrtHWRW2ydE6aKNPS-5MCybFyZ4vXvVwLVjmygIllXjblaJUtvIYEA0AwDMc54GcUG4yXM8SiB7j2kONS8urYyfxX_qYMDN759acg6Bf7o9Wr7zm",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/611/1529279.jpg",
+      "url": "https://www.mp4upload.com/embed-p8gwpgnkmhaz.html",
+      "embedUrl": "https://www.mp4upload.com/embed-p8gwpgnkmhaz.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/p8gwpgnkmhaz",
+          "embedUrl": "https://www.mp4upload.com/embed-p8gwpgnkmhaz.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/79s51z1hfr6p",
+          "embedUrl": "https://www.mp4upload.com/embed-79s51z1hfr6p.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/unf3n8crxcbr",
+          "embedUrl": "https://www.mp4upload.com/embed-unf3n8crxcbr.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxlMVXGA6-KrN31J3-9VMLWnrtHWRW2ydE6aKNPS-5MCybFyZ4vXvVwLVjmygIllXjblaJUtvIYEA0AwDMc54GcUG4yXM8SiB7j2kONS8urYyfxX_qYMDN759acg6Bf7o9Wr7zm",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxlMVXGA6-KrN31J3-9VMLWnrtHWRW2ydE6aKNPS-5MCybFyZ4vXvVwLVjmygIllXjblaJUtvIYEA0AwDMc54GcUG4yXM8SiB7j2kONS8urYyfxX_qYMDN759acg6Bf7o9Wr7zm"
         }
       ]
     },
     {
-      "number": 3.0,
+      "number": 3,
       "title": "Medalist Season 2 Episode 3 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Medalist Season 2 — Medalist Season 2 Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/medalist-2nd-season-ce42515a919d92779c8ab76111b8085d.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxJAyIT5RXuwq68KMH6ARTEfksUSnmbuYvevVlWufnUMn4BeqF9KRRYEPsWtNjZBcCXEssBGARBoeWs9EG1WUa3tLO-OFO6ux530JYFRrANzIflC13h6vRg9UlSnFScYsD4O5cy",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxJAyIT5RXuwq68KMH6ARTEfksUSnmbuYvevVlWufnUMn4BeqF9KRRYEPsWtNjZBcCXEssBGARBoeWs9EG1WUa3tLO-OFO6ux530JYFRrANzIflC13h6vRg9UlSnFScYsD4O5cy",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/612/1532003.jpg",
+      "url": "https://www.mp4upload.com/embed-x94qme1da052.html",
+      "embedUrl": "https://www.mp4upload.com/embed-x94qme1da052.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/x94qme1da052",
+          "embedUrl": "https://www.mp4upload.com/embed-x94qme1da052.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/m5pjlxsdy982",
+          "embedUrl": "https://www.mp4upload.com/embed-m5pjlxsdy982.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2c1y5aor95vx",
+          "embedUrl": "https://www.mp4upload.com/embed-2c1y5aor95vx.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxJAyIT5RXuwq68KMH6ARTEfksUSnmbuYvevVlWufnUMn4BeqF9KRRYEPsWtNjZBcCXEssBGARBoeWs9EG1WUa3tLO-OFO6ux530JYFRrANzIflC13h6vRg9UlSnFScYsD4O5cy",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxJAyIT5RXuwq68KMH6ARTEfksUSnmbuYvevVlWufnUMn4BeqF9KRRYEPsWtNjZBcCXEssBGARBoeWs9EG1WUa3tLO-OFO6ux530JYFRrANzIflC13h6vRg9UlSnFScYsD4O5cy"
         }
       ]
     },
     {
-      "number": 4.0,
+      "number": 4,
       "title": "Medalist Season 2 Episode 4 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Medalist Season 2 — Medalist Season 2 Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/medalist-2nd-season-ce42515a919d92779c8ab76111b8085d.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxP1MYnR_ZM_xdJEoycaW8zLX8A7ah-a0rLaIbL__W003_1V_z_D9M7lGSUVopbjK7NRVPhqK5aAnPBiW4-RJiRlRq3cxV2qvsYUTjmpTBbLW16U9pykmbsQs5MbGtzgGcwloo",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxP1MYnR_ZM_xdJEoycaW8zLX8A7ah-a0rLaIbL__W003_1V_z_D9M7lGSUVopbjK7NRVPhqK5aAnPBiW4-RJiRlRq3cxV2qvsYUTjmpTBbLW16U9pykmbsQs5MbGtzgGcwloo",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/613/1534744.jpg",
+      "url": "https://www.mp4upload.com/embed-i5vkuozh5kcv.html",
+      "embedUrl": "https://www.mp4upload.com/embed-i5vkuozh5kcv.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/i5vkuozh5kcv",
+          "embedUrl": "https://www.mp4upload.com/embed-i5vkuozh5kcv.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/t6gk90qf3xiy",
+          "embedUrl": "https://www.mp4upload.com/embed-t6gk90qf3xiy.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mugne1mtpcf1",
+          "embedUrl": "https://www.mp4upload.com/embed-mugne1mtpcf1.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxP1MYnR_ZM_xdJEoycaW8zLX8A7ah-a0rLaIbL__W003_1V_z_D9M7lGSUVopbjK7NRVPhqK5aAnPBiW4-RJiRlRq3cxV2qvsYUTjmpTBbLW16U9pykmbsQs5MbGtzgGcwloo",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxP1MYnR_ZM_xdJEoycaW8zLX8A7ah-a0rLaIbL__W003_1V_z_D9M7lGSUVopbjK7NRVPhqK5aAnPBiW4-RJiRlRq3cxV2qvsYUTjmpTBbLW16U9pykmbsQs5MbGtzgGcwloo"
         }
       ]
     },
     {
-      "number": 5.0,
+      "number": 5,
       "title": "Medalist Season 2 Episode 5 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Medalist Season 2 — Medalist Season 2 Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/medalist-2nd-season-ce42515a919d92779c8ab76111b8085d.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzUl6BmrtixkAgqOeclKxlJOFFQiF4Fzp-UQLxpg2E-bQtHYtzVRayQ3l_wYpjKkEOuqrbGShfSfcY6HZyfn7KddBpXxiQwZNMccPJ_4Jk147h5u4E2O7SG7MWHDZ61ihEikCx6",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzUl6BmrtixkAgqOeclKxlJOFFQiF4Fzp-UQLxpg2E-bQtHYtzVRayQ3l_wYpjKkEOuqrbGShfSfcY6HZyfn7KddBpXxiQwZNMccPJ_4Jk147h5u4E2O7SG7MWHDZ61ihEikCx6",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/615/1537674.jpg",
+      "url": "https://www.mp4upload.com/embed-3icybgqxexbq.html",
+      "embedUrl": "https://www.mp4upload.com/embed-3icybgqxexbq.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/3icybgqxexbq",
+          "embedUrl": "https://www.mp4upload.com/embed-3icybgqxexbq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/su8mh76n9mph",
+          "embedUrl": "https://www.mp4upload.com/embed-su8mh76n9mph.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/j4uu28du7dyl",
+          "embedUrl": "https://www.mp4upload.com/embed-j4uu28du7dyl.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzUl6BmrtixkAgqOeclKxlJOFFQiF4Fzp-UQLxpg2E-bQtHYtzVRayQ3l_wYpjKkEOuqrbGShfSfcY6HZyfn7KddBpXxiQwZNMccPJ_4Jk147h5u4E2O7SG7MWHDZ61ihEikCx6",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzUl6BmrtixkAgqOeclKxlJOFFQiF4Fzp-UQLxpg2E-bQtHYtzVRayQ3l_wYpjKkEOuqrbGShfSfcY6HZyfn7KddBpXxiQwZNMccPJ_4Jk147h5u4E2O7SG7MWHDZ61ihEikCx6"
         }
       ]
     },
     {
-      "number": 6.0,
+      "number": 6,
       "title": "Medalist Season 2 Episode 6 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Medalist Season 2 — Medalist Season 2 Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/medalist-2nd-season-ce42515a919d92779c8ab76111b8085d.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyjN634aNPdWTZ2W2tn40PIS2kk7FdI1hg9lIiJMXJQjBZ3ozZ18LjqBadfBf_uqsUhcsyzmKlCvX8kkAL8eSmaKr4cQXwYKwWSUKKKbge-US2IyY3uGUC8lL1x7pldIULpCSE",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyjN634aNPdWTZ2W2tn40PIS2kk7FdI1hg9lIiJMXJQjBZ3ozZ18LjqBadfBf_uqsUhcsyzmKlCvX8kkAL8eSmaKr4cQXwYKwWSUKKKbge-US2IyY3uGUC8lL1x7pldIULpCSE",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/616/1540165.jpg",
+      "url": "https://www.mp4upload.com/embed-bc8qpt3xh61o.html",
+      "embedUrl": "https://www.mp4upload.com/embed-bc8qpt3xh61o.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/bc8qpt3xh61o",
+          "embedUrl": "https://www.mp4upload.com/embed-bc8qpt3xh61o.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/s69aig90dc52",
+          "embedUrl": "https://www.mp4upload.com/embed-s69aig90dc52.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/11oqa2oq4p8i",
+          "embedUrl": "https://www.mp4upload.com/embed-11oqa2oq4p8i.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyjN634aNPdWTZ2W2tn40PIS2kk7FdI1hg9lIiJMXJQjBZ3ozZ18LjqBadfBf_uqsUhcsyzmKlCvX8kkAL8eSmaKr4cQXwYKwWSUKKKbge-US2IyY3uGUC8lL1x7pldIULpCSE",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyjN634aNPdWTZ2W2tn40PIS2kk7FdI1hg9lIiJMXJQjBZ3ozZ18LjqBadfBf_uqsUhcsyzmKlCvX8kkAL8eSmaKr4cQXwYKwWSUKKKbge-US2IyY3uGUC8lL1x7pldIULpCSE"
         }
       ]
     },
     {
-      "number": 7.0,
+      "number": 7,
       "title": "Medalist Season 2 Episode 7 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Medalist Season 2 — Medalist Season 2 Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/medalist-2nd-season-ce42515a919d92779c8ab76111b8085d.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dx0VbRkC2eVA_eP5PgGoRCL93-sBmBuwIhFaJtqRUVfmQrO1uNk1fgugCfHF1p9M-bLwyhzIgCSLWDX8ljmZLgkcBU1bkdIm8eaO85A0-bmOse1EEQnQVl9EsxnNBEkSii6R_k",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx0VbRkC2eVA_eP5PgGoRCL93-sBmBuwIhFaJtqRUVfmQrO1uNk1fgugCfHF1p9M-bLwyhzIgCSLWDX8ljmZLgkcBU1bkdIm8eaO85A0-bmOse1EEQnQVl9EsxnNBEkSii6R_k",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/617/1543482.jpg",
+      "url": "https://www.mp4upload.com/embed-0pl7ner4ic2g.html",
+      "embedUrl": "https://www.mp4upload.com/embed-0pl7ner4ic2g.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0pl7ner4ic2g",
+          "embedUrl": "https://www.mp4upload.com/embed-0pl7ner4ic2g.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/oo5x348rr9j1",
+          "embedUrl": "https://www.mp4upload.com/embed-oo5x348rr9j1.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zttcuy1ep13y",
+          "embedUrl": "https://www.mp4upload.com/embed-zttcuy1ep13y.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dx0VbRkC2eVA_eP5PgGoRCL93-sBmBuwIhFaJtqRUVfmQrO1uNk1fgugCfHF1p9M-bLwyhzIgCSLWDX8ljmZLgkcBU1bkdIm8eaO85A0-bmOse1EEQnQVl9EsxnNBEkSii6R_k",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx0VbRkC2eVA_eP5PgGoRCL93-sBmBuwIhFaJtqRUVfmQrO1uNk1fgugCfHF1p9M-bLwyhzIgCSLWDX8ljmZLgkcBU1bkdIm8eaO85A0-bmOse1EEQnQVl9EsxnNBEkSii6R_k"
         }
       ]
     },
     {
-      "number": 8.0,
+      "number": 8,
       "title": "Medalist Season 2 Episode 8 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Medalist Season 2 — Medalist Season 2 Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/medalist-2nd-season-ce42515a919d92779c8ab76111b8085d.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwqJOt3r-EAG1uRG8TL0CSVW1z9cKVUvZOGlSqgcO_Bhm38HQw_fJv_2Nq-3ItjZ-DBRwOMJTPZ98mHgbo6REK_gR2jXKk7ScTXKrXQRrrM7GuxiJ2NDlFL8dCBkP3A3NhjLeM",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwqJOt3r-EAG1uRG8TL0CSVW1z9cKVUvZOGlSqgcO_Bhm38HQw_fJv_2Nq-3ItjZ-DBRwOMJTPZ98mHgbo6REK_gR2jXKk7ScTXKrXQRrrM7GuxiJ2NDlFL8dCBkP3A3NhjLeM",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/618/1545620.jpg",
+      "url": "https://www.mp4upload.com/embed-4ka023nmg0ns.html",
+      "embedUrl": "https://www.mp4upload.com/embed-4ka023nmg0ns.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4ka023nmg0ns",
+          "embedUrl": "https://www.mp4upload.com/embed-4ka023nmg0ns.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/m8oennrjaokj",
+          "embedUrl": "https://www.mp4upload.com/embed-m8oennrjaokj.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/17mlgsiy9nls",
+          "embedUrl": "https://www.mp4upload.com/embed-17mlgsiy9nls.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwqJOt3r-EAG1uRG8TL0CSVW1z9cKVUvZOGlSqgcO_Bhm38HQw_fJv_2Nq-3ItjZ-DBRwOMJTPZ98mHgbo6REK_gR2jXKk7ScTXKrXQRrrM7GuxiJ2NDlFL8dCBkP3A3NhjLeM",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwqJOt3r-EAG1uRG8TL0CSVW1z9cKVUvZOGlSqgcO_Bhm38HQw_fJv_2Nq-3ItjZ-DBRwOMJTPZ98mHgbo6REK_gR2jXKk7ScTXKrXQRrrM7GuxiJ2NDlFL8dCBkP3A3NhjLeM"
         }
       ]
     },
     {
-      "number": 9.0,
+      "number": 9,
       "title": "Medalist Season 2 Episode 9 (End) Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Medalist Season 2 — Medalist Season 2 Episode 9 (End) Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/medalist-2nd-season-ce42515a919d92779c8ab76111b8085d.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxEXA9Thv2zQXGiOV121sfVjWJkOm6FtTZdJe1Nki9s-5Ms6dhWi-3rnHtpDflZkTfVIRwfjiG8ayZqJ61KQhwqTxqYMJWTdS7hN9oP1JOBqPw_A2Hx-1Y-N_QJJCrU0x4-oH2c&origin=",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxEXA9Thv2zQXGiOV121sfVjWJkOm6FtTZdJe1Nki9s-5Ms6dhWi-3rnHtpDflZkTfVIRwfjiG8ayZqJ61KQhwqTxqYMJWTdS7hN9oP1JOBqPw_A2Hx-1Y-N_QJJCrU0x4-oH2c&origin=",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/618/1547276.jpg",
+      "url": "https://www.mp4upload.com/embed-wsrj2dc2fuev.html",
+      "embedUrl": "https://www.mp4upload.com/embed-wsrj2dc2fuev.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/wsrj2dc2fuev",
+          "embedUrl": "https://www.mp4upload.com/embed-wsrj2dc2fuev.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/51hxr0neidqi",
+          "embedUrl": "https://www.mp4upload.com/embed-51hxr0neidqi.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/rgyeyi6pczd3",
+          "embedUrl": "https://www.mp4upload.com/embed-rgyeyi6pczd3.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxEXA9Thv2zQXGiOV121sfVjWJkOm6FtTZdJe1Nki9s-5Ms6dhWi-3rnHtpDflZkTfVIRwfjiG8ayZqJ61KQhwqTxqYMJWTdS7hN9oP1JOBqPw_A2Hx-1Y-N_QJJCrU0x4-oH2c&origin=",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxEXA9Thv2zQXGiOV121sfVjWJkOm6FtTZdJe1Nki9s-5Ms6dhWi-3rnHtpDflZkTfVIRwfjiG8ayZqJ61KQhwqTxqYMJWTdS7hN9oP1JOBqPw_A2Hx-1Y-N_QJJCrU0x4-oH2c&origin="
         }

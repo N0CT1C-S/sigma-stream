@@ -4,204 +4,572 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "1 Sasaki to Pii-chan Season 2 Episode 1 Subtitle Indonesia Sub October 31, 2026",
-      "duration": "24m",
-      "synopsis": "Sasaki to Pii-chan Season 2 — 1 Sasaki to Pii-chan Season 2 Episode 1 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375813-5880-159979.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwL6dGjk78cOvU9yfvVEC5wKzcelS23Yc6WdbS0Ckt1x-cyRRcyFAgQ_0um7N9MvCrMlrb7Ea7QdjlfHBdevW7eDSGazn_63EDDBiQuf7IK62HPsF8iJZHhcRmacm0gCUzFB3HF",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwL6dGjk78cOvU9yfvVEC5wKzcelS23Yc6WdbS0Ckt1x-cyRRcyFAgQ_0um7N9MvCrMlrb7Ea7QdjlfHBdevW7eDSGazn_63EDDBiQuf7IK62HPsF8iJZHhcRmacm0gCUzFB3HF",
+      "number": 1,
+      "title": "Ibu dan Anak",
+      "duration": "48m",
+      "synopsis": "Bos Sasaki mengundangnya untuk ngobrol sementara tetangganya tertarik ke dunia barunya yang aneh.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/g98fE1I7bgwCVb966PkeqQxKkpk.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb3e147cc-ccf3-46ac-b0da-56555ae4c597%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb3e147cc-ccf3-46ac-b0da-56555ae4c597%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/b3e147cc-ccf3-46ac-b0da-56555ae4c597/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb3e147cc-ccf3-46ac-b0da-56555ae4c597%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9vb9d0j45mnr",
+          "embedUrl": "https://www.mp4upload.com/embed-9vb9d0j45mnr.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/i92bh6yy8lwj",
+          "embedUrl": "https://www.mp4upload.com/embed-i92bh6yy8lwj.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xo7dhd7c86me",
+          "embedUrl": "https://www.mp4upload.com/embed-xo7dhd7c86me.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwL6dGjk78cOvU9yfvVEC5wKzcelS23Yc6WdbS0Ckt1x-cyRRcyFAgQ_0um7N9MvCrMlrb7Ea7QdjlfHBdevW7eDSGazn_63EDDBiQuf7IK62HPsF8iJZHhcRmacm0gCUzFB3HF",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwL6dGjk78cOvU9yfvVEC5wKzcelS23Yc6WdbS0Ckt1x-cyRRcyFAgQ_0um7N9MvCrMlrb7Ea7QdjlfHBdevW7eDSGazn_63EDDBiQuf7IK62HPsF8iJZHhcRmacm0gCUzFB3HF"
         }
       ]
     },
     {
-      "number": 2.0,
-      "title": "2 Sasaki to Pii-chan Season 2 Episode 2 Subtitle Indonesia Sub October 31, 2026",
+      "number": 2,
+      "title": "Game Kematian dan Setan",
       "duration": "24m",
-      "synopsis": "Sasaki to Pii-chan Season 2 — 2 Sasaki to Pii-chan Season 2 Episode 2 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375813-5880-159979.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxbTwcBhazTxM1LZN-FL-_REZWwag0CBpYHXenicgnV22JwgcbP22FrQXFP8Kevq7gjG4KYXylLW70UbXrNgJ-bspUc23KFwteKfm27d5z1cmF3XoCEeFFExdNbE55QRPyVa4s3",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxbTwcBhazTxM1LZN-FL-_REZWwag0CBpYHXenicgnV22JwgcbP22FrQXFP8Kevq7gjG4KYXylLW70UbXrNgJ-bspUc23KFwteKfm27d5z1cmF3XoCEeFFExdNbE55QRPyVa4s3",
+      "synopsis": "Sasaki dan Futari Shizuka mencoba menghentikan Magical Pink saat mereka terlibat dalam sesuatu yang baru.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/umHA5DIbrPPDPTxggNRV0JhS4oD.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F32877f03-3c99-45a5-b98c-458941d04b59%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F32877f03-3c99-45a5-b98c-458941d04b59%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/32877f03-3c99-45a5-b98c-458941d04b59/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F32877f03-3c99-45a5-b98c-458941d04b59%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/d3jc1jauo7uq",
+          "embedUrl": "https://www.mp4upload.com/embed-d3jc1jauo7uq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/sl735e8su7rl",
+          "embedUrl": "https://www.mp4upload.com/embed-sl735e8su7rl.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/deg2enltxy61",
+          "embedUrl": "https://www.mp4upload.com/embed-deg2enltxy61.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxbTwcBhazTxM1LZN-FL-_REZWwag0CBpYHXenicgnV22JwgcbP22FrQXFP8Kevq7gjG4KYXylLW70UbXrNgJ-bspUc23KFwteKfm27d5z1cmF3XoCEeFFExdNbE55QRPyVa4s3",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxbTwcBhazTxM1LZN-FL-_REZWwag0CBpYHXenicgnV22JwgcbP22FrQXFP8Kevq7gjG4KYXylLW70UbXrNgJ-bspUc23KFwteKfm27d5z1cmF3XoCEeFFExdNbE55QRPyVa4s3"
         }
       ]
     },
     {
-      "number": 3.0,
-      "title": "3 Sasaki to Pii-chan Season 2 Episode 3 Subtitle Indonesia Sub October 31, 2026",
+      "number": 3,
+      "title": "Penyembunyian dan Infiltrasi",
       "duration": "24m",
-      "synopsis": "Sasaki to Pii-chan Season 2 — 3 Sasaki to Pii-chan Season 2 Episode 3 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375813-5880-159979.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dw8vLThhJRb_TOU1WIFaDdrOOp1DeymNeDIDTMo-cIhemeNAUJbQFHfDu-cWEGAFOr5fSEb8LzdMKyyILDyb7su6hp89M96U_EOOvlMO2_CKjlavLmXE1p7_mJWmELzv0dRp8o",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw8vLThhJRb_TOU1WIFaDdrOOp1DeymNeDIDTMo-cIhemeNAUJbQFHfDu-cWEGAFOr5fSEb8LzdMKyyILDyb7su6hp89M96U_EOOvlMO2_CKjlavLmXE1p7_mJWmELzv0dRp8o",
+      "synopsis": "Saat Elsa tenggelam dalam dunia Sasaki, tugas baru membawanya dan Shizuka ke sekolah.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/k5ziwXk4EyQaXjgOTaJYG3Qu2Qc.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbcf79e0f-d7cb-4fee-8732-3320fbb4592c%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbcf79e0f-d7cb-4fee-8732-3320fbb4592c%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/bcf79e0f-d7cb-4fee-8732-3320fbb4592c/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbcf79e0f-d7cb-4fee-8732-3320fbb4592c%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xskhts4eoe7e",
+          "embedUrl": "https://www.mp4upload.com/embed-xskhts4eoe7e.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/r8mfhk76zmpe",
+          "embedUrl": "https://www.mp4upload.com/embed-r8mfhk76zmpe.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/gjnrj4qzorqk",
+          "embedUrl": "https://www.mp4upload.com/embed-gjnrj4qzorqk.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dw8vLThhJRb_TOU1WIFaDdrOOp1DeymNeDIDTMo-cIhemeNAUJbQFHfDu-cWEGAFOr5fSEb8LzdMKyyILDyb7su6hp89M96U_EOOvlMO2_CKjlavLmXE1p7_mJWmELzv0dRp8o",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw8vLThhJRb_TOU1WIFaDdrOOp1DeymNeDIDTMo-cIhemeNAUJbQFHfDu-cWEGAFOr5fSEb8LzdMKyyILDyb7su6hp89M96U_EOOvlMO2_CKjlavLmXE1p7_mJWmELzv0dRp8o"
         }
       ]
     },
     {
-      "number": 4.0,
-      "title": "4 Sasaki to Pii-chan Season 2 Episode 4 Subtitle Indonesia Sub October 31, 2026",
+      "number": 4,
+      "title": "Malaikat dan Anak Laki-Laki",
       "duration": "24m",
-      "synopsis": "Sasaki to Pii-chan Season 2 — 4 Sasaki to Pii-chan Season 2 Episode 4 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375813-5880-159979.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyGQtWZrelxjg8YdqS_pODTBhenmMiUQIg0KE8mN9qqw8iJlypkfXdEx6im0X5klSpEEnh4RrQKHnJJBj7lU3CHUhvof2t-hzfr07t8AbOKnJdmAEYXHP6YT97f2E4jLSwuaPFO",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyGQtWZrelxjg8YdqS_pODTBhenmMiUQIg0KE8mN9qqw8iJlypkfXdEx6im0X5klSpEEnh4RrQKHnJJBj7lU3CHUhvof2t-hzfr07t8AbOKnJdmAEYXHP6YT97f2E4jLSwuaPFO",
+      "synopsis": "Sasaki mencoba mempelajari lebih lanjut tentang \"kekuatan batin\" aneh yang dialaminya untuk kedua kalinya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/7TJ8e4XzyI8BjDBmZn7VhiaaBvB.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd83e9ed6-f049-49a2-a9d2-854ca1a8cc95%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd83e9ed6-f049-49a2-a9d2-854ca1a8cc95%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/d83e9ed6-f049-49a2-a9d2-854ca1a8cc95/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd83e9ed6-f049-49a2-a9d2-854ca1a8cc95%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/onqccfjtvg4a",
+          "embedUrl": "https://www.mp4upload.com/embed-onqccfjtvg4a.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/733ho6b4oxio",
+          "embedUrl": "https://www.mp4upload.com/embed-733ho6b4oxio.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/7q1m6vlt6xys",
+          "embedUrl": "https://www.mp4upload.com/embed-7q1m6vlt6xys.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyGQtWZrelxjg8YdqS_pODTBhenmMiUQIg0KE8mN9qqw8iJlypkfXdEx6im0X5klSpEEnh4RrQKHnJJBj7lU3CHUhvof2t-hzfr07t8AbOKnJdmAEYXHP6YT97f2E4jLSwuaPFO",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyGQtWZrelxjg8YdqS_pODTBhenmMiUQIg0KE8mN9qqw8iJlypkfXdEx6im0X5klSpEEnh4RrQKHnJJBj7lU3CHUhvof2t-hzfr07t8AbOKnJdmAEYXHP6YT97f2E4jLSwuaPFO"
         }
       ]
     },
     {
-      "number": 5.0,
-      "title": "5 Sasaki to Pii-chan Season 2 Episode 5 Subtitle Indonesia Sub November 4, 2026",
+      "number": 5,
+      "title": "Pahlawan dan Perasaan",
       "duration": "24m",
-      "synopsis": "Sasaki to Pii-chan Season 2 — 5 Sasaki to Pii-chan Season 2 Episode 5 Subtitle Indonesia Sub November 4, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375813-5880-159979.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwgrtiqq1WRbZGnz7YeUyOeJvrM8es0eHeYIa_Tu8nETPHuDQxuufzVCmCEiYCsAibkWWijMG_FVxPIpnKt0d0Y2fCZy2Ak4iqxPn_JMTaho2bNKURXOA1mW3t5IaEg7Z2G4G6h",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwgrtiqq1WRbZGnz7YeUyOeJvrM8es0eHeYIa_Tu8nETPHuDQxuufzVCmCEiYCsAibkWWijMG_FVxPIpnKt0d0Y2fCZy2Ak4iqxPn_JMTaho2bNKURXOA1mW3t5IaEg7Z2G4G6h",
+      "synopsis": "Pertarungan antara Sasaki dan para malaikat mencapai akhirnya, dengan akibat yang akan datang.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/kP5gSnFOzy7mRDgshchD22WGUlg.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff4b20a16-ec2a-4ed3-9ba3-784a438196c2%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff4b20a16-ec2a-4ed3-9ba3-784a438196c2%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/f4b20a16-ec2a-4ed3-9ba3-784a438196c2/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff4b20a16-ec2a-4ed3-9ba3-784a438196c2%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/m6f3053qtk92",
+          "embedUrl": "https://www.mp4upload.com/embed-m6f3053qtk92.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2s4sqqlyxy91",
+          "embedUrl": "https://www.mp4upload.com/embed-2s4sqqlyxy91.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/hqgkh3fmnkck",
+          "embedUrl": "https://www.mp4upload.com/embed-hqgkh3fmnkck.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwgrtiqq1WRbZGnz7YeUyOeJvrM8es0eHeYIa_Tu8nETPHuDQxuufzVCmCEiYCsAibkWWijMG_FVxPIpnKt0d0Y2fCZy2Ak4iqxPn_JMTaho2bNKURXOA1mW3t5IaEg7Z2G4G6h",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwgrtiqq1WRbZGnz7YeUyOeJvrM8es0eHeYIa_Tu8nETPHuDQxuufzVCmCEiYCsAibkWWijMG_FVxPIpnKt0d0Y2fCZy2Ak4iqxPn_JMTaho2bNKURXOA1mW3t5IaEg7Z2G4G6h"
         }
       ]
     },
     {
-      "number": 6.0,
-      "title": "6 Sasaki to Pii-chan Season 2 Episode 6 Subtitle Indonesia Sub November 11, 2026",
+      "number": 6,
+      "title": "Pesta dan Obligasi",
       "duration": "24m",
-      "synopsis": "Sasaki to Pii-chan Season 2 — 6 Sasaki to Pii-chan Season 2 Episode 6 Subtitle Indonesia Sub November 11, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375813-5880-159979.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyn8zwTu8jKoCaA0hL7El49dnW6y6DGdThRBCq45JVGBBofCiCkvuOSkSsjzDeV4loVEis4NF1OGdczBH67YTrSrVIq_i-n0orHWE1h5lXpxKbd56n_NXDdpx6cvOcwStyGns-Y",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyn8zwTu8jKoCaA0hL7El49dnW6y6DGdThRBCq45JVGBBofCiCkvuOSkSsjzDeV4loVEis4NF1OGdczBH67YTrSrVIq_i-n0orHWE1h5lXpxKbd56n_NXDdpx6cvOcwStyGns-Y",
+      "synopsis": "Sasaki dan Peeps menikmati jamuan makan bersama Futari Shizuka dan Elsa yang dengan cepat lepas kendali.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/w1tvOuF7oYvKmB4bRYoaXeE0Kfp.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F293431d3-27b5-4bec-98b2-e8915e11a31b%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F293431d3-27b5-4bec-98b2-e8915e11a31b%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/293431d3-27b5-4bec-98b2-e8915e11a31b/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F293431d3-27b5-4bec-98b2-e8915e11a31b%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/wL4Wv-EpCl",
+          "embedUrl": "https://player.abyssplayer.com/wL4Wv-EpCl"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mo9y6rjs00bx",
+          "embedUrl": "https://www.mp4upload.com/embed-mo9y6rjs00bx.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/v1jvrv5cxcbn",
+          "embedUrl": "https://www.mp4upload.com/embed-v1jvrv5cxcbn.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mw2x7l80zrri",
+          "embedUrl": "https://www.mp4upload.com/embed-mw2x7l80zrri.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyn8zwTu8jKoCaA0hL7El49dnW6y6DGdThRBCq45JVGBBofCiCkvuOSkSsjzDeV4loVEis4NF1OGdczBH67YTrSrVIq_i-n0orHWE1h5lXpxKbd56n_NXDdpx6cvOcwStyGns-Y",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyn8zwTu8jKoCaA0hL7El49dnW6y6DGdThRBCq45JVGBBofCiCkvuOSkSsjzDeV4loVEis4NF1OGdczBH67YTrSrVIq_i-n0orHWE1h5lXpxKbd56n_NXDdpx6cvOcwStyGns-Y"
         }
       ]
     },
     {
-      "number": 7.0,
-      "title": "7 Sasaki to Pii-chan Season 2 Episode 7 Subtitle Indonesia Sub November 18, 2026",
+      "number": 7,
+      "title": "Pertukaran Budaya dan Pemeran Utama Wanita",
       "duration": "24m",
-      "synopsis": "Sasaki to Pii-chan Season 2 — 7 Sasaki to Pii-chan Season 2 Episode 7 Subtitle Indonesia Sub November 18, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375813-5880-159979.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwErlww9yieARB0--F1IkSi8hYbFI5nQidrh8daypLor20yDMTwrCHrjAnXNqWmQLfdBTj_Kcf7-aT4W0r1s9tQaX94hhN3smPiKd4GWFfPlbq4Sbh1V3bsEHp_epho3q8FgtE",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwErlww9yieARB0--F1IkSi8hYbFI5nQidrh8daypLor20yDMTwrCHrjAnXNqWmQLfdBTj_Kcf7-aT4W0r1s9tQaX94hhN3smPiKd4GWFfPlbq4Sbh1V3bsEHp_epho3q8FgtE",
+      "synopsis": "Saat Sasaki menghadapi dampak buruk, sejumlah kekuatan berkumpul di kamar hotel Futari Shizuka.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/N1TfRxJw6LXyUxH1VeiLwLgj4C.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F150c443d-5389-45f9-a672-261703ef95c4%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F150c443d-5389-45f9-a672-261703ef95c4%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/150c443d-5389-45f9-a672-261703ef95c4/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F150c443d-5389-45f9-a672-261703ef95c4%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/QW-T7mHNN",
+          "embedUrl": "https://player.abyssplayer.com/QW-T7mHNN"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/qycg09uofxkn",
+          "embedUrl": "https://www.mp4upload.com/embed-qycg09uofxkn.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/qo7zd0kaipu4",
+          "embedUrl": "https://www.mp4upload.com/embed-qo7zd0kaipu4.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/8msst7fg89u5",
+          "embedUrl": "https://www.mp4upload.com/embed-8msst7fg89u5.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwErlww9yieARB0--F1IkSi8hYbFI5nQidrh8daypLor20yDMTwrCHrjAnXNqWmQLfdBTj_Kcf7-aT4W0r1s9tQaX94hhN3smPiKd4GWFfPlbq4Sbh1V3bsEHp_epho3q8FgtE",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwErlww9yieARB0--F1IkSi8hYbFI5nQidrh8daypLor20yDMTwrCHrjAnXNqWmQLfdBTj_Kcf7-aT4W0r1s9tQaX94hhN3smPiKd4GWFfPlbq4Sbh1V3bsEHp_epho3q8FgtE"
         }
       ]
     },
     {
-      "number": 8.0,
-      "title": "8 Sasaki to Pii-chan Season 2 Episode 8 Subtitle Indonesia Sub November 25, 2026",
+      "number": 8,
+      "title": "SDF Maritim dan Kaiju",
       "duration": "24m",
-      "synopsis": "Sasaki to Pii-chan Season 2 — 8 Sasaki to Pii-chan Season 2 Episode 8 Subtitle Indonesia Sub November 25, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375813-5880-159979.jpg?resize=247,350",
-      "url": "https://upbolt.to/e/tt4pxq013arb",
-      "embedUrl": "https://upbolt.to/e/tt4pxq013arb",
+      "synopsis": "Sasaki mendapati dirinya berada dalam kekacauan baru ketika seekor kraken muncul di Pasifik Selatan!",
+      "thumbnail": "https://image.tmdb.org/t/p/original/mU6daezaLM0ZHPwdIAK4kpaArSQ.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc70d2428-5137-4c81-b011-549905bdf055%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc70d2428-5137-4c81-b011-549905bdf055%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/c70d2428-5137-4c81-b011-549905bdf055/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc70d2428-5137-4c81-b011-549905bdf055%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://upbolt.to/e/tt4pxq013arb",
-          "embedUrl": "https://upbolt.to/e/tt4pxq013arb"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/0ZBtKkR97",
+          "embedUrl": "https://player.abyssplayer.com/0ZBtKkR97"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4q7g8wtnjzon",
+          "embedUrl": "https://www.mp4upload.com/embed-4q7g8wtnjzon.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/3a0k25osfybc",
+          "embedUrl": "https://www.mp4upload.com/embed-3a0k25osfybc.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pm4j1p6lre92",
+          "embedUrl": "https://www.mp4upload.com/embed-pm4j1p6lre92.html"
         }
       ]
     },
     {
-      "number": 9.0,
+      "number": 9,
       "title": "9 Sasaki to Pii-chan Season 2 Episode 9 Subtitle Indonesia Sub December 2, 2026",
       "duration": "24m",
       "synopsis": "Sasaki to Pii-chan Season 2 — 9 Sasaki to Pii-chan Season 2 Episode 9 Subtitle Indonesia Sub December 2, 2026",
       "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375813-5880-159979.jpg?resize=247,350",
-      "url": "https://fembed.co/embed/gi_L-IExeofiG",
-      "embedUrl": "https://fembed.co/embed/gi_L-IExeofiG",
+      "url": "https://www.mp4upload.com/embed-4qa1b9evpg9k.html",
+      "embedUrl": "https://www.mp4upload.com/embed-4qa1b9evpg9k.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4qa1b9evpg9k",
+          "embedUrl": "https://www.mp4upload.com/embed-4qa1b9evpg9k.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://fembed.co/embed/gi_L-IExeofiG",
-          "embedUrl": "https://fembed.co/embed/gi_L-IExeofiG"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/i3cm2l97m9zr",
+          "embedUrl": "https://www.mp4upload.com/embed-i3cm2l97m9zr.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/q85xlmfnew07",
+          "embedUrl": "https://www.mp4upload.com/embed-q85xlmfnew07.html"
         }
       ]
     },
     {
-      "number": 10.0,
+      "number": 10,
       "title": "10 Sasaki to Pii-chan Season 2 Episode 10 Subtitle Indonesia Sub December 9, 2026",
       "duration": "24m",
       "synopsis": "Sasaki to Pii-chan Season 2 — 10 Sasaki to Pii-chan Season 2 Episode 10 Subtitle Indonesia Sub December 9, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375813-5880-159979.jpg?resize=247,350",
-      "url": "https://upbolt.to/e/1qx503tii48i",
-      "embedUrl": "https://upbolt.to/e/1qx503tii48i",
+      "thumbnail": "https://a3.mp4upload.com/i/03184/109gdvbyaaj4.jpg",
+      "url": "https://www.mp4upload.com/embed-gn9hn30rzohm.html",
+      "embedUrl": "https://www.mp4upload.com/embed-gn9hn30rzohm.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/gn9hn30rzohm",
+          "embedUrl": "https://www.mp4upload.com/embed-gn9hn30rzohm.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://upbolt.to/e/1qx503tii48i",
-          "embedUrl": "https://upbolt.to/e/1qx503tii48i"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/yq3y7yc0ihuh",
+          "embedUrl": "https://www.mp4upload.com/embed-yq3y7yc0ihuh.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/cgg8zcrv91gb",
+          "embedUrl": "https://www.mp4upload.com/embed-cgg8zcrv91gb.html"
         }
       ]
     },
     {
-      "number": 11.0,
+      "number": 11,
       "title": "New Episode Episode 11",
       "duration": "24m",
       "synopsis": "Sasaki to Pii-chan Season 2 — New Episode Episode 11",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375813-5880-159979.jpg?resize=247,350",
-      "url": "https://upbolt.to/e/1qx503tii48i",
-      "embedUrl": "https://upbolt.to/e/1qx503tii48i",
+      "thumbnail": "https://a4.mp4upload.com/i/03195/j4lwrqi081p0.jpg",
+      "url": "https://www.mp4upload.com/embed-sqmq1t9gycam.html",
+      "embedUrl": "https://www.mp4upload.com/embed-sqmq1t9gycam.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/sqmq1t9gycam",
+          "embedUrl": "https://www.mp4upload.com/embed-sqmq1t9gycam.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://upbolt.to/e/1qx503tii48i",
-          "embedUrl": "https://upbolt.to/e/1qx503tii48i"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/dmxp1sf3uyhn",
+          "embedUrl": "https://www.mp4upload.com/embed-dmxp1sf3uyhn.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/rlirxe3lwvo3",
+          "embedUrl": "https://www.mp4upload.com/embed-rlirxe3lwvo3.html"
         }
       ]
     },
     {
-      "number": 12.0,
+      "number": 12,
       "title": "12 Sasaki to Pii-chan Season 2 Episode 12 Subtitle Indonesia Sub December 23, 2026",
       "duration": "24m",
       "synopsis": "Sasaki to Pii-chan Season 2 — 12 Sasaki to Pii-chan Season 2 Episode 12 Subtitle Indonesia Sub December 23, 2026",
       "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176314-lpvca6vjmkeO.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxHw6qQYdgeOsnUxKw-diEUd_kn9ZiOQMY3txnfsrjeTtJLQvwNaXNOvcNFAVpC1JGCvKtf6eC6KHLDtV63lA8h-gXQuotBFJn7DKQOE1CMtYq-LyEWV-xiFriZIAcG4xk",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxHw6qQYdgeOsnUxKw-diEUd_kn9ZiOQMY3txnfsrjeTtJLQvwNaXNOvcNFAVpC1JGCvKtf6eC6KHLDtV63lA8h-gXQuotBFJn7DKQOE1CMtYq-LyEWV-xiFriZIAcG4xk",
+      "url": "https://www.mp4upload.com/embed-cf543p1yvdta.html",
+      "embedUrl": "https://www.mp4upload.com/embed-cf543p1yvdta.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/cf543p1yvdta",
+          "embedUrl": "https://www.mp4upload.com/embed-cf543p1yvdta.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/5iez12rb428r",
+          "embedUrl": "https://www.mp4upload.com/embed-5iez12rb428r.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/l9k0zwiuvh4t",
+          "embedUrl": "https://www.mp4upload.com/embed-l9k0zwiuvh4t.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxHw6qQYdgeOsnUxKw-diEUd_kn9ZiOQMY3txnfsrjeTtJLQvwNaXNOvcNFAVpC1JGCvKtf6eC6KHLDtV63lA8h-gXQuotBFJn7DKQOE1CMtYq-LyEWV-xiFriZIAcG4xk",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxHw6qQYdgeOsnUxKw-diEUd_kn9ZiOQMY3txnfsrjeTtJLQvwNaXNOvcNFAVpC1JGCvKtf6eC6KHLDtV63lA8h-gXQuotBFJn7DKQOE1CMtYq-LyEWV-xiFriZIAcG4xk"
         }

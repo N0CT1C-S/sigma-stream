@@ -22,6 +22,8 @@ const DEAD_HOSTS: &[&str] = &[
     "ouo.io",
     "bit.ly",
     "tinyurl",
+    "pixeldrain.com",
+    "nontonku21.b-cdn.net",
 ];
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -32,6 +34,8 @@ struct Server {
     url: String,
     #[serde(rename = "embedUrl")]
     embed_url: String,
+    #[serde(flatten)]
+    extra: HashMap<String, Value>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -45,6 +49,8 @@ struct Episode {
     #[serde(rename = "embedUrl")]
     embed_url: String,
     servers: Vec<Server>,
+    #[serde(flatten)]
+    extra: HashMap<String, Value>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -53,11 +59,56 @@ struct EpisodeFile {
     title: String,
     total: usize,
     episodes: Vec<Episode>,
+    #[serde(flatten)]
+    extra: HashMap<String, Value>,
+}
+
+fn is_expired_token(url: &str) -> bool {
+    let parsed = match url::Url::parse(url) {
+        Ok(u) => u,
+        Err(_) => return false,
+    };
+    let now = std::time::SystemTime::now()
+        .duration_since(std::time::UNIX_EPOCH)
+        .map(|d| d.as_secs() as i64)
+        .unwrap_or(0);
+    for (k, v) in parsed.query_pairs() {
+        if k.eq_ignore_ascii_case("expires") {
+            if let Ok(exp) = v.parse::<i64>() {
+                if exp > 0 && exp < now {
+                    return true;
+                }
+            }
+        }
+    }
+    false
 }
 
 fn is_dead(url: &str) -> bool {
     let lower = url.to_lowercase();
-    DEAD_HOSTS.iter().any(|h| lower.contains(h))
+    if DEAD_HOSTS.iter().any(|h| lower.contains(h)) {
+        return true;
+    }
+    let check = if let Some(rest) = url.strip_prefix("/api/proxy?url=") {
+        let raw = rest.split('&').next().unwrap_or(rest);
+        urlencoding::decode(raw).map(|s| s.into_owned()).unwrap_or_else(|_| url.to_string())
+    } else {
+        url.to_string()
+    };
+    is_expired_token(&check)
+}
+
+fn normalize_mp4upload_embed(u: &str) -> Option<String> {
+    if !u.to_lowercase().contains("mp4upload.com") {
+        return None;
+    }
+    let re = Regex::new(r"(?i)mp4upload\.com/(?:embed-)?([a-zA-Z0-9]+)(?:\.html?)?(?:[?#].*)?$").ok()?;
+    let cap = re.captures(u)?;
+    let id = cap.get(1)?.as_str();
+    if matches!(id.to_lowercase().as_str(), "embed" | "player" | "app" | "js") {
+        return None;
+    }
+    Some(format!("https://www.mp4upload.com/embed-{}.html", id))
 }
 
 fn build_client() -> Client {
@@ -148,6 +199,9 @@ fn to_embed_url(raw: &str) -> String {
     if u.is_empty() || !u.starts_with("http") || is_dead(u) {
         return String::new();
     }
+    if let Some(m) = normalize_mp4upload_embed(u) {
+        return m;
+    }
     let re_gd = Regex::new(r"drive\.google\.com/(?:file/d/|open\?id=)([a-zA-Z0-9_-]+)").unwrap();
     if let Some(cap) = re_gd.captures(u) {
         return format!("https://drive.google.com/file/d/{}/preview", &cap[1]);
@@ -159,7 +213,92 @@ fn to_embed_url(raw: &str) -> String {
     u.to_string()
 }
 
-async fn scrape_nontonanime(client: &Client, title: &str) -> HashMap<i64, Vec<Server>> {
+fn server_priority(url: &str) -> i32 {
+    let lower = url.to_lowercase();
+    if lower.contains("vz-cdaa3112-e48.b-cdn.net") {
+        return 100;
+    }
+    if lower.contains("mp4upload.com/embed-") {
+        return 90;
+    }
+    if lower.contains("storage.animekita.org") || lower.contains("assets.animekita.org") {
+        return 85;
+    }
+    if lower.contains("blogger.com/video.g") {
+        return 80;
+    }
+    if lower.contains("mystorageindo.com") {
+        return 75;
+    }
+    if lower.contains("drive.google.com") || lower.contains("mega.nz") {
+        return 60;
+    }
+    50
+}
+
+async fn scrape_anoboy(client: &Client, title: &str, needed: &HashSet<i64>) -> HashMap<i64, Vec<Server>> {
+    let mut out = HashMap::new();
+    let q = encode_query(&clean_query(title));
+    let Some(s_html) = fetch_html(client, &format!("https://anoboy.gg/?s={}", q), "https://anoboy.gg/").await else {
+        return out;
+    };
+    let ep_urls = {
+        let doc = Html::parse_document(&s_html);
+        let sel = Selector::parse("a[href]").unwrap();
+        let re_ep = Regex::new(r"(?i)episode-(\d+)").unwrap();
+        let mut list = Vec::new();
+        let mut seen = HashSet::new();
+        for el in doc.select(&sel) {
+            let href = el.value().attr("href").unwrap_or("").to_string();
+            let cand = el.value().attr("title").map(|s| s.to_string()).unwrap_or_else(|| el.text().collect::<String>().trim().to_string());
+            if !href.contains("anoboy") || cand.is_empty() {
+                continue;
+            }
+            if let Some(cap) = re_ep.captures(&href) {
+                if title_similarity(title, &cand) >= 0.45 && seen.insert(href.clone()) {
+                    if let Ok(n) = cap[1].parse::<i64>() {
+                        list.push((n, href));
+                    }
+                }
+            }
+        }
+        list
+    };
+    for (num, url) in ep_urls {
+        if !needed.contains(&num) {
+            continue;
+        }
+        if let Some(e_html) = fetch_html(client, &url, "https://anoboy.gg/").await {
+            let doc = Html::parse_document(&e_html);
+            let sel = Selector::parse("iframe[src], a[href*=\"mp4upload.com\"]").unwrap();
+            let mut srvs: Vec<Server> = Vec::new();
+            for el in doc.select(&sel) {
+                let raw = el.value().attr("src").or_else(|| el.value().attr("href")).unwrap_or("");
+                let src = to_embed_url(raw);
+                if !src.is_empty() && !srvs.iter().any(|s| s.embed_url == src) {
+                    let is_mp4 = src.contains("mp4upload.com");
+                    srvs.push(Server {
+                        server_name: if is_mp4 {
+                            "[Anoboy] MP4Upload 720p HD".to_string()
+                        } else {
+                            "[Anoboy] Server 720p HD".to_string()
+                        },
+                        quality: "720p HD".to_string(),
+                        url: src.clone(),
+                        embed_url: src,
+                        extra: HashMap::new(),
+                    });
+                }
+            }
+            if !srvs.is_empty() {
+                out.insert(num, srvs);
+            }
+        }
+    }
+    out
+}
+
+async fn scrape_nontonanime(client: &Client, title: &str, needed: &HashSet<i64>) -> HashMap<i64, Vec<Server>> {
     let mut out = HashMap::new();
     let q = encode_query(&clean_query(title));
     let Some(s_html) = fetch_html(client, &format!("https://nontonanime.id/?s={}", q), "https://nontonanime.id/").await else {
@@ -212,6 +351,9 @@ async fn scrape_nontonanime(client: &Client, title: &str) -> HashMap<i64, Vec<Se
         list
     };
     for (num, url) in ep_urls {
+        if !needed.contains(&num) {
+            continue;
+        }
         if let Some(e_html) = fetch_html(client, &url, &best_url).await {
             let doc = Html::parse_document(&e_html);
             let sel = Selector::parse("iframe[src], [data-src]").unwrap();
@@ -225,6 +367,7 @@ async fn scrape_nontonanime(client: &Client, title: &str) -> HashMap<i64, Vec<Se
                         quality: "720p HD".to_string(),
                         url: src.clone(),
                         embed_url: src,
+                        extra: HashMap::new(),
                     });
                 }
             }
@@ -236,7 +379,7 @@ async fn scrape_nontonanime(client: &Client, title: &str) -> HashMap<i64, Vec<Se
     out
 }
 
-async fn scrape_kuronime(client: &Client, title: &str) -> HashMap<i64, Vec<Server>> {
+async fn scrape_kuronime(client: &Client, title: &str, needed: &HashSet<i64>) -> HashMap<i64, Vec<Server>> {
     let mut out = HashMap::new();
     let q = encode_query(&clean_query(title));
     let Some(s_html) = fetch_html(client, &format!("https://kuronime.sbs/?s={}", q), "https://kuronime.sbs/").await else {
@@ -286,6 +429,9 @@ async fn scrape_kuronime(client: &Client, title: &str) -> HashMap<i64, Vec<Serve
         list
     };
     for (num, url) in ep_urls {
+        if !needed.contains(&num) {
+            continue;
+        }
         if let Some(e_html) = fetch_html(client, &url, &best_url).await {
             let doc = Html::parse_document(&e_html);
             let sel = Selector::parse("#embed_holder iframe[src], .player-embed iframe[src], select.mirror option[value]").unwrap();
@@ -310,6 +456,7 @@ async fn scrape_kuronime(client: &Client, title: &str) -> HashMap<i64, Vec<Serve
                         quality: "720p HD".to_string(),
                         url: src.clone(),
                         embed_url: src,
+                        extra: HashMap::new(),
                     });
                 }
             }
@@ -321,7 +468,7 @@ async fn scrape_kuronime(client: &Client, title: &str) -> HashMap<i64, Vec<Serve
     out
 }
 
-async fn scrape_sameha(client: &Client, title: &str) -> HashMap<i64, Vec<Server>> {
+async fn scrape_sameha(client: &Client, title: &str, needed: &HashSet<i64>) -> HashMap<i64, Vec<Server>> {
     let mut out = HashMap::new();
     let q = encode_query(&clean_query(title));
     let Some(s_html) = fetch_html(client, &format!("https://samehadaku.li/?s={}", q), "https://samehadaku.li/").await else {
@@ -373,6 +520,9 @@ async fn scrape_sameha(client: &Client, title: &str) -> HashMap<i64, Vec<Server>
     };
     let re_host = Regex::new(r"(?i)drive\.google|mega\.nz|pixeldrain|acefile|mp4upload").unwrap();
     for (num, url) in ep_urls {
+        if !needed.contains(&num) {
+            continue;
+        }
         if let Some(e_html) = fetch_html(client, &url, &best_url).await {
             let doc = Html::parse_document(&e_html);
             let mut srvs: Vec<Server> = Vec::new();
@@ -385,6 +535,7 @@ async fn scrape_sameha(client: &Client, title: &str) -> HashMap<i64, Vec<Server>
                         quality: "720p HD".to_string(),
                         url: src.clone(),
                         embed_url: src,
+                        extra: HashMap::new(),
                     });
                 }
             }
@@ -401,6 +552,7 @@ async fn scrape_sameha(client: &Client, title: &str) -> HashMap<i64, Vec<Server>
                             quality: "720p HD".to_string(),
                             url: href.clone(),
                             embed_url: href,
+                            extra: HashMap::new(),
                         },
                     );
                 }
@@ -451,15 +603,35 @@ async fn main() {
             let mut cleaned_any = false;
             for ep in &mut ep_data.episodes {
                 let before = ep.servers.len();
+                let prev_default = ep.embed_url.clone();
+                for s in &mut ep.servers {
+                    if let Some(m) = normalize_mp4upload_embed(&s.embed_url) {
+                        if s.embed_url != m {
+                            s.embed_url = m;
+                            cleaned_any = true;
+                        }
+                    } else if let Some(m) = normalize_mp4upload_embed(&s.url) {
+                        if s.embed_url != m {
+                            s.embed_url = m;
+                            cleaned_any = true;
+                        }
+                    }
+                }
                 ep.servers.retain(|s| !s.embed_url.is_empty() && !is_dead(&s.embed_url));
-                if ep.servers.len() != before {
-                    cleaned_any = true;
-                    if let Some(first) = ep.servers.first() {
-                        ep.url = first.embed_url.clone();
-                        ep.embed_url = first.embed_url.clone();
-                    } else {
+                if ep.servers.len() != before || is_dead(&ep.embed_url) || is_dead(&ep.url) || ep.embed_url.is_empty() {
+                    if let Some(best) = ep.servers.iter().max_by_key(|s| server_priority(&s.embed_url)) {
+                        if ep.embed_url != best.embed_url || ep.url != best.embed_url {
+                            ep.url = best.embed_url.clone();
+                            ep.embed_url = best.embed_url.clone();
+                            cleaned_any = true;
+                        }
+                    } else if !ep.url.is_empty() || !ep.embed_url.is_empty() {
                         ep.url.clear();
                         ep.embed_url.clear();
+                        cleaned_any = true;
+                    }
+                    if ep.embed_url != prev_default {
+                        cleaned_any = true;
                     }
                 }
             }
@@ -484,14 +656,15 @@ async fn main() {
             println!("[REPAIR] {} ({}/{} ep kosong/mati)...", title, needed.len(), ep_data.episodes.len());
 
             let mut found: HashMap<i64, Vec<Server>> = HashMap::new();
-            for name in ["NontonAnimeID", "Kuronime", "Samehadaku"] {
+            for name in ["Anoboy", "NontonAnimeID", "Kuronime", "Samehadaku"] {
                 if found.len() >= needed.len() {
                     break;
                 }
                 let res = match name {
-                    "NontonAnimeID" => scrape_nontonanime(&client, &title).await,
-                    "Kuronime" => scrape_kuronime(&client, &title).await,
-                    _ => scrape_sameha(&client, &title).await,
+                    "Anoboy" => scrape_anoboy(&client, &title, &needed).await,
+                    "NontonAnimeID" => scrape_nontonanime(&client, &title, &needed).await,
+                    "Kuronime" => scrape_kuronime(&client, &title, &needed).await,
+                    _ => scrape_sameha(&client, &title, &needed).await,
                 };
                 if !res.is_empty() {
                     println!("  -> {}: ditemukan {} episode", name, res.len());

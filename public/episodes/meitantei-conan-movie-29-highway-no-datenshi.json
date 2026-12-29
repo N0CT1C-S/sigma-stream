@@ -1,0 +1,34 @@
+{
+  "id": "meitantei-conan-movie-29-highway-no-datenshi",
+  "title": "Meitantei Conan Movie 29: Highway no Datenshi",
+  "total": 1,
+  "episodes": [
+    {
+      "number": 1,
+      "title": "Movie",
+      "duration": "24m",
+      "synopsis": "Meitantei Conan Movie 29: Highway no Datenshi — Episode 1.",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/4b0d4357-77ab-42b9-95a7-657de1432528/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4b0d4357-77ab-42b9-95a7-657de1432528%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4b0d4357-77ab-42b9-95a7-657de1432528%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/4b0d4357-77ab-42b9-95a7-657de1432528/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4b0d4357-77ab-42b9-95a7-657de1432528%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/m-9M84cQP",
+          "embedUrl": "https://player.abyssplayer.com/m-9M84cQP"
+        }
+      ]
+    }
+  ]
+}

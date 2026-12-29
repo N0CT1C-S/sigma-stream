@@ -4,204 +4,572 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "1 Vertex Force Episode 1 Subtitle Indonesia Sub October 30, 2026",
+      "number": 1,
+      "title": "Mesin, Pengapian",
       "duration": "24m",
-      "synopsis": "Vertex Force — 1 Vertex Force Episode 1 Subtitle Indonesia Sub October 30, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793367888-9259-160012.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxsPMkiO-6Ek-7R9cL8CLqbN2aLOHJ2hZi7-sO53klngX0erFmE1Qls3E_bB3RdvcWfUWyN-Gd4nzNPiGNw-W1N4ap8Ulm0thKI8U6QeBFi0gy2h9pxXNPwaqOe3ITZTfMJTrdS",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxsPMkiO-6Ek-7R9cL8CLqbN2aLOHJ2hZi7-sO53klngX0erFmE1Qls3E_bB3RdvcWfUWyN-Gd4nzNPiGNw-W1N4ap8Ulm0thKI8U6QeBFi0gy2h9pxXNPwaqOe3ITZTfMJTrdS",
+      "synopsis": "Ketika jaringan global terganggu, Haruka harus menggunakan kekuatan warisan ayahnya untuk melindungi keluarganya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/wkmBgLCbPWxQwgLNcxZFzaiJjmb.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabccc5cb-8ecb-44ca-aa92-c4a9c910f3d6%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabccc5cb-8ecb-44ca-aa92-c4a9c910f3d6%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/abccc5cb-8ecb-44ca-aa92-c4a9c910f3d6/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabccc5cb-8ecb-44ca-aa92-c4a9c910f3d6%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/e7xge5pozv89",
+          "embedUrl": "https://www.mp4upload.com/embed-e7xge5pozv89.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/a57v0mbog0ri",
+          "embedUrl": "https://www.mp4upload.com/embed-a57v0mbog0ri.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0zau53qjl8fm",
+          "embedUrl": "https://www.mp4upload.com/embed-0zau53qjl8fm.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxsPMkiO-6Ek-7R9cL8CLqbN2aLOHJ2hZi7-sO53klngX0erFmE1Qls3E_bB3RdvcWfUWyN-Gd4nzNPiGNw-W1N4ap8Ulm0thKI8U6QeBFi0gy2h9pxXNPwaqOe3ITZTfMJTrdS",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxsPMkiO-6Ek-7R9cL8CLqbN2aLOHJ2hZi7-sO53klngX0erFmE1Qls3E_bB3RdvcWfUWyN-Gd4nzNPiGNw-W1N4ap8Ulm0thKI8U6QeBFi0gy2h9pxXNPwaqOe3ITZTfMJTrdS"
         }
       ]
     },
     {
-      "number": 2.0,
-      "title": "2 Vertex Force Episode 2 Subtitle Indonesia Sub October 30, 2026",
+      "number": 2,
+      "title": "Puncak",
       "duration": "24m",
-      "synopsis": "Vertex Force — 2 Vertex Force Episode 2 Subtitle Indonesia Sub October 30, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793367888-9259-160012.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyD_0jJzdvSpA0FttKpawDDtX1jL-Hooj377GO7s1ucCEXgcjIl20VppNArt6iWVzLW5pDTtKA_uO2CUVPJ5aNUeNwXaSiN1k-dZ9E_3PuAUpToqZkw-AtrwuHHfkMu84AnyHO7",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyD_0jJzdvSpA0FttKpawDDtX1jL-Hooj377GO7s1ucCEXgcjIl20VppNArt6iWVzLW5pDTtKA_uO2CUVPJ5aNUeNwXaSiN1k-dZ9E_3PuAUpToqZkw-AtrwuHHfkMu84AnyHO7",
+      "synopsis": "Tepat setelah kekuatan tersembunyi Akira terungkap, dua wanita asing muncul di hadapannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/9imyMMMLZmxq5MyHrW3MoxYJygS.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f6e0f8d-6cb3-40c9-80c6-e68db71c06a8%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f6e0f8d-6cb3-40c9-80c6-e68db71c06a8%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/3f6e0f8d-6cb3-40c9-80c6-e68db71c06a8/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f6e0f8d-6cb3-40c9-80c6-e68db71c06a8%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0ojscdhptf2p",
+          "embedUrl": "https://www.mp4upload.com/embed-0ojscdhptf2p.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/vfjki29ds248",
+          "embedUrl": "https://www.mp4upload.com/embed-vfjki29ds248.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/uot0uxdr6tog",
+          "embedUrl": "https://www.mp4upload.com/embed-uot0uxdr6tog.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyD_0jJzdvSpA0FttKpawDDtX1jL-Hooj377GO7s1ucCEXgcjIl20VppNArt6iWVzLW5pDTtKA_uO2CUVPJ5aNUeNwXaSiN1k-dZ9E_3PuAUpToqZkw-AtrwuHHfkMu84AnyHO7",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyD_0jJzdvSpA0FttKpawDDtX1jL-Hooj377GO7s1ucCEXgcjIl20VppNArt6iWVzLW5pDTtKA_uO2CUVPJ5aNUeNwXaSiN1k-dZ9E_3PuAUpToqZkw-AtrwuHHfkMu84AnyHO7"
         }
       ]
     },
     {
-      "number": 3.0,
-      "title": "3 Vertex Force Episode 3 Subtitle Indonesia Sub October 30, 2026",
+      "number": 3,
+      "title": "Perasaan Bersemangat",
       "duration": "24m",
-      "synopsis": "Vertex Force — 3 Vertex Force Episode 3 Subtitle Indonesia Sub October 30, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793367888-9259-160012.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwWBlZ2MbrLtiSOsO5j49VJwkSz5sfRXH_sAWLGiir7OgP_fsb-KwDwKhvBH0y4rrG2H8j_fdSIjbdDHJ_GvHWO_DkWHT3lrbE3FaNkXFAEm0vh2aGP58jz1LR1zFNUYkw-R8Dc",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwWBlZ2MbrLtiSOsO5j49VJwkSz5sfRXH_sAWLGiir7OgP_fsb-KwDwKhvBH0y4rrG2H8j_fdSIjbdDHJ_GvHWO_DkWHT3lrbE3FaNkXFAEm0vh2aGP58jz1LR1zFNUYkw-R8Dc",
+      "synopsis": "Haruka dan Akira berangkat ke Hokkaido bersama Eleanor dan Lala untuk menemukan Vertex kelima.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/w8D7EJQJSd5ly7gGVMg3vGzRIG4.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F13eb6c36-39d8-40e8-be68-8b8303fd7a53%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F13eb6c36-39d8-40e8-be68-8b8303fd7a53%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/13eb6c36-39d8-40e8-be68-8b8303fd7a53/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F13eb6c36-39d8-40e8-be68-8b8303fd7a53%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pc5haytela36",
+          "embedUrl": "https://www.mp4upload.com/embed-pc5haytela36.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/sy99sjdkmen6",
+          "embedUrl": "https://www.mp4upload.com/embed-sy99sjdkmen6.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/lyhsf4sz6jbd",
+          "embedUrl": "https://www.mp4upload.com/embed-lyhsf4sz6jbd.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwWBlZ2MbrLtiSOsO5j49VJwkSz5sfRXH_sAWLGiir7OgP_fsb-KwDwKhvBH0y4rrG2H8j_fdSIjbdDHJ_GvHWO_DkWHT3lrbE3FaNkXFAEm0vh2aGP58jz1LR1zFNUYkw-R8Dc",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwWBlZ2MbrLtiSOsO5j49VJwkSz5sfRXH_sAWLGiir7OgP_fsb-KwDwKhvBH0y4rrG2H8j_fdSIjbdDHJ_GvHWO_DkWHT3lrbE3FaNkXFAEm0vh2aGP58jz1LR1zFNUYkw-R8Dc"
         }
       ]
     },
     {
-      "number": 4.0,
-      "title": "4 Vertex Force Episode 4 Subtitle Indonesia Sub October 30, 2026",
+      "number": 4,
+      "title": "Kakak dan adik",
       "duration": "24m",
-      "synopsis": "Vertex Force — 4 Vertex Force Episode 4 Subtitle Indonesia Sub October 30, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793367888-9259-160012.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dylzwd5J0WSJUGxwsmm1Tg1NGVmX2cLMC9TPdqurET2SjOq2x-O7xiqBzU8NrSALIW_MtFM4jVpBxKF9jpGEacDQViOrZ-6euGKcijn_U9lQHAq2yPyn1BqlHkMGqpBzGE6og",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dylzwd5J0WSJUGxwsmm1Tg1NGVmX2cLMC9TPdqurET2SjOq2x-O7xiqBzU8NrSALIW_MtFM4jVpBxKF9jpGEacDQViOrZ-6euGKcijn_U9lQHAq2yPyn1BqlHkMGqpBzGE6og",
+      "synopsis": "Di pulau terpencil, Lala menyusun rencana untuk menggunakan Akira sebagai umpan untuk memikat EDVA kepada mereka.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/ywrvwTF1lQXbZmg2OddKNVHzrFd.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd8be886a-8c6a-4abb-887b-35f2826ded9a%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd8be886a-8c6a-4abb-887b-35f2826ded9a%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/d8be886a-8c6a-4abb-887b-35f2826ded9a/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd8be886a-8c6a-4abb-887b-35f2826ded9a%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/P-y7yRABX",
+          "embedUrl": "https://player.abyssplayer.com/P-y7yRABX"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pd0pdz1al8ta",
+          "embedUrl": "https://www.mp4upload.com/embed-pd0pdz1al8ta.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/jgwedlnpslzw",
+          "embedUrl": "https://www.mp4upload.com/embed-jgwedlnpslzw.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/iw61yu75kh1v",
+          "embedUrl": "https://www.mp4upload.com/embed-iw61yu75kh1v.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dylzwd5J0WSJUGxwsmm1Tg1NGVmX2cLMC9TPdqurET2SjOq2x-O7xiqBzU8NrSALIW_MtFM4jVpBxKF9jpGEacDQViOrZ-6euGKcijn_U9lQHAq2yPyn1BqlHkMGqpBzGE6og",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dylzwd5J0WSJUGxwsmm1Tg1NGVmX2cLMC9TPdqurET2SjOq2x-O7xiqBzU8NrSALIW_MtFM4jVpBxKF9jpGEacDQViOrZ-6euGKcijn_U9lQHAq2yPyn1BqlHkMGqpBzGE6og"
         }
       ]
     },
     {
-      "number": 5.0,
-      "title": "5 Vertex Force Episode 5 Subtitle Indonesia Sub October 31, 2026",
+      "number": 5,
+      "title": "Itulah Jawabannya",
       "duration": "24m",
-      "synopsis": "Vertex Force — 5 Vertex Force Episode 5 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793367888-9259-160012.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwhuTtSTmUIO89ckwqI0FyUSWzWjY_snWpDJHzPiwmsKWFLNoHEhEXT_dAgbsFsWvb_1JBggLZSpFamNWDCyBC7UypJJgUjJT3y06RqEw16x4xjL2DhoZZBljZxMqnAS8UA8mk",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwhuTtSTmUIO89ckwqI0FyUSWzWjY_snWpDJHzPiwmsKWFLNoHEhEXT_dAgbsFsWvb_1JBggLZSpFamNWDCyBC7UypJJgUjJT3y06RqEw16x4xjL2DhoZZBljZxMqnAS8UA8mk",
+      "synopsis": "Saat Lala bekerja sepanjang malam sendirian untuk menganalisis Battlenoid, empat orang lainnya memutuskan untuk membuatkan kopi untuknya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/x5elk9D9mjORgklaes2vS538c6X.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7214547b-db5a-4bcc-9160-7da875fdf753%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7214547b-db5a-4bcc-9160-7da875fdf753%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/7214547b-db5a-4bcc-9160-7da875fdf753/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7214547b-db5a-4bcc-9160-7da875fdf753%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/uDjbLRA2A",
+          "embedUrl": "https://player.abyssplayer.com/uDjbLRA2A"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/etwsobia5zcu",
+          "embedUrl": "https://www.mp4upload.com/embed-etwsobia5zcu.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/cqb088oqx7pb",
+          "embedUrl": "https://www.mp4upload.com/embed-cqb088oqx7pb.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1dyke7efff9k",
+          "embedUrl": "https://www.mp4upload.com/embed-1dyke7efff9k.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwhuTtSTmUIO89ckwqI0FyUSWzWjY_snWpDJHzPiwmsKWFLNoHEhEXT_dAgbsFsWvb_1JBggLZSpFamNWDCyBC7UypJJgUjJT3y06RqEw16x4xjL2DhoZZBljZxMqnAS8UA8mk",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwhuTtSTmUIO89ckwqI0FyUSWzWjY_snWpDJHzPiwmsKWFLNoHEhEXT_dAgbsFsWvb_1JBggLZSpFamNWDCyBC7UypJJgUjJT3y06RqEw16x4xjL2DhoZZBljZxMqnAS8UA8mk"
         }
       ]
     },
     {
-      "number": 6.0,
-      "title": "6 Vertex Force Episode 6 Subtitle Indonesia Sub November 7, 2026",
+      "number": 6,
+      "title": "Tidak Salah",
       "duration": "24m",
-      "synopsis": "Vertex Force — 6 Vertex Force Episode 6 Subtitle Indonesia Sub November 7, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793367888-9259-160012.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzsXbdSi1EfEyPFWeeer8vE5QcZswpP6b0bqW77BJ9TM6QF0Ivcv3bGYRnJ-RSBHb5hf5AINQ__APDlsgQwgEcx38pkAUd7NDZ5_OXwP4rnuqrh6N3NRmgDpA4RakEvUBlsXQo",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzsXbdSi1EfEyPFWeeer8vE5QcZswpP6b0bqW77BJ9TM6QF0Ivcv3bGYRnJ-RSBHb5hf5AINQ__APDlsgQwgEcx38pkAUd7NDZ5_OXwP4rnuqrh6N3NRmgDpA4RakEvUBlsXQo",
+      "synopsis": "Kelima Vertex mengunjungi pulau berpenduduk untuk membeli makanan, namun penduduknya telah mengungsi karena topan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/l6TJsqUOTvU5Rll45EazSgHhYCa.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb2635513-8234-4753-ac75-33b3861b6005%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb2635513-8234-4753-ac75-33b3861b6005%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/b2635513-8234-4753-ac75-33b3861b6005/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb2635513-8234-4753-ac75-33b3861b6005%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/pgJrljCYF",
+          "embedUrl": "https://player.abyssplayer.com/pgJrljCYF"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/3dfefor2f409",
+          "embedUrl": "https://www.mp4upload.com/embed-3dfefor2f409.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/c8mznnd8ira8",
+          "embedUrl": "https://www.mp4upload.com/embed-c8mznnd8ira8.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/gj4qn67c3ay1",
+          "embedUrl": "https://www.mp4upload.com/embed-gj4qn67c3ay1.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzsXbdSi1EfEyPFWeeer8vE5QcZswpP6b0bqW77BJ9TM6QF0Ivcv3bGYRnJ-RSBHb5hf5AINQ__APDlsgQwgEcx38pkAUd7NDZ5_OXwP4rnuqrh6N3NRmgDpA4RakEvUBlsXQo",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzsXbdSi1EfEyPFWeeer8vE5QcZswpP6b0bqW77BJ9TM6QF0Ivcv3bGYRnJ-RSBHb5hf5AINQ__APDlsgQwgEcx38pkAUd7NDZ5_OXwP4rnuqrh6N3NRmgDpA4RakEvUBlsXQo"
         }
       ]
     },
     {
-      "number": 7.0,
-      "title": "7 Vertex Force Episode 7 Subtitle Indonesia Sub November 14, 2026",
+      "number": 7,
+      "title": "Hari Ini Adalah Harinya",
       "duration": "24m",
-      "synopsis": "Vertex Force — 7 Vertex Force Episode 7 Subtitle Indonesia Sub November 14, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793367888-9259-160012.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxpJVh9yA-AA2WQMIx-14F4hWy69M_5MRgbjRXgCajJhDcR5yk22CAUYPYuJVQ7Dp2saU_imSGfVw-6D5w-mW4H5mESQHKCJ0Upb_VRUYIku1NRdWubJK3n1StOVqzM3Uo6M64",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxpJVh9yA-AA2WQMIx-14F4hWy69M_5MRgbjRXgCajJhDcR5yk22CAUYPYuJVQ7Dp2saU_imSGfVw-6D5w-mW4H5mESQHKCJ0Upb_VRUYIku1NRdWubJK3n1StOVqzM3Uo6M64",
+      "synopsis": "Lala punya cara untuk mengalahkan EDVA, tapi mewujudkan rencana itu tidaklah mudah.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/3rAQyO1fHeVC70WPDY13hAuK2fB.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F22ce038c-e394-4ad0-ac49-34a6569e2eb9%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F22ce038c-e394-4ad0-ac49-34a6569e2eb9%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/22ce038c-e394-4ad0-ac49-34a6569e2eb9/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F22ce038c-e394-4ad0-ac49-34a6569e2eb9%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/QIMXgttdp",
+          "embedUrl": "https://player.abyssplayer.com/QIMXgttdp"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/qkbo9dr2yx9t",
+          "embedUrl": "https://www.mp4upload.com/embed-qkbo9dr2yx9t.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xlkb1mmbttvd",
+          "embedUrl": "https://www.mp4upload.com/embed-xlkb1mmbttvd.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/sajixdgnqcjz",
+          "embedUrl": "https://www.mp4upload.com/embed-sajixdgnqcjz.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxpJVh9yA-AA2WQMIx-14F4hWy69M_5MRgbjRXgCajJhDcR5yk22CAUYPYuJVQ7Dp2saU_imSGfVw-6D5w-mW4H5mESQHKCJ0Upb_VRUYIku1NRdWubJK3n1StOVqzM3Uo6M64",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxpJVh9yA-AA2WQMIx-14F4hWy69M_5MRgbjRXgCajJhDcR5yk22CAUYPYuJVQ7Dp2saU_imSGfVw-6D5w-mW4H5mESQHKCJ0Upb_VRUYIku1NRdWubJK3n1StOVqzM3Uo6M64"
         }
       ]
     },
     {
-      "number": 8.0,
+      "number": 8,
       "title": "8 Vertex Force Episode 8 Subtitle Indonesia Sub November 21, 2026",
       "duration": "24m",
       "synopsis": "Vertex Force — 8 Vertex Force Episode 8 Subtitle Indonesia Sub November 21, 2026",
       "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793367888-9259-160012.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzjsegk-N23uP0WI9OL0BKjN46tQ4IkEy8HwNXxv5cC66vN8JFilMWB9q7WJYsAMXCxxE49Abm-ByO7S2tNtvauav6-tQ1bl_Lu89v0w6LMYgtV7j7HjG2dEaJL--6xL8UYPZ0",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzjsegk-N23uP0WI9OL0BKjN46tQ4IkEy8HwNXxv5cC66vN8JFilMWB9q7WJYsAMXCxxE49Abm-ByO7S2tNtvauav6-tQ1bl_Lu89v0w6LMYgtV7j7HjG2dEaJL--6xL8UYPZ0",
+      "url": "https://www.mp4upload.com/embed-qfomwwdqia0a.html",
+      "embedUrl": "https://www.mp4upload.com/embed-qfomwwdqia0a.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/qfomwwdqia0a",
+          "embedUrl": "https://www.mp4upload.com/embed-qfomwwdqia0a.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9r9yjt7un2oy",
+          "embedUrl": "https://www.mp4upload.com/embed-9r9yjt7un2oy.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/jkg96792nv3c",
+          "embedUrl": "https://www.mp4upload.com/embed-jkg96792nv3c.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzjsegk-N23uP0WI9OL0BKjN46tQ4IkEy8HwNXxv5cC66vN8JFilMWB9q7WJYsAMXCxxE49Abm-ByO7S2tNtvauav6-tQ1bl_Lu89v0w6LMYgtV7j7HjG2dEaJL--6xL8UYPZ0",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzjsegk-N23uP0WI9OL0BKjN46tQ4IkEy8HwNXxv5cC66vN8JFilMWB9q7WJYsAMXCxxE49Abm-ByO7S2tNtvauav6-tQ1bl_Lu89v0w6LMYgtV7j7HjG2dEaJL--6xL8UYPZ0"
         }
       ]
     },
     {
-      "number": 9.0,
+      "number": 9,
       "title": "9 Vertex Force Episode 9 Subtitle Indonesia Sub November 28, 2026",
       "duration": "24m",
       "synopsis": "Vertex Force — 9 Vertex Force Episode 9 Subtitle Indonesia Sub November 28, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793367888-9259-160012.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzVOxaSrppI5_vFE2yr_Zpzr2uPRpLwz4GA2lwUygnE5q260HBEzwI5zTab8URjtP2FmICaZP81b20BPc1BRv4UonyaljSiWsm4noy-CfZK78xgJAp8Mp8xwm5IKgDXqVz2dGg",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzVOxaSrppI5_vFE2yr_Zpzr2uPRpLwz4GA2lwUygnE5q260HBEzwI5zTab8URjtP2FmICaZP81b20BPc1BRv4UonyaljSiWsm4noy-CfZK78xgJAp8Mp8xwm5IKgDXqVz2dGg",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/653/1634751.jpg",
+      "url": "https://www.mp4upload.com/embed-ptynr5tlssq0.html",
+      "embedUrl": "https://www.mp4upload.com/embed-ptynr5tlssq0.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ptynr5tlssq0",
+          "embedUrl": "https://www.mp4upload.com/embed-ptynr5tlssq0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzVOxaSrppI5_vFE2yr_Zpzr2uPRpLwz4GA2lwUygnE5q260HBEzwI5zTab8URjtP2FmICaZP81b20BPc1BRv4UonyaljSiWsm4noy-CfZK78xgJAp8Mp8xwm5IKgDXqVz2dGg",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzVOxaSrppI5_vFE2yr_Zpzr2uPRpLwz4GA2lwUygnE5q260HBEzwI5zTab8URjtP2FmICaZP81b20BPc1BRv4UonyaljSiWsm4noy-CfZK78xgJAp8Mp8xwm5IKgDXqVz2dGg"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1l9u9kz3jwf4",
+          "embedUrl": "https://www.mp4upload.com/embed-1l9u9kz3jwf4.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/w5ajvidoyp2b",
+          "embedUrl": "https://www.mp4upload.com/embed-w5ajvidoyp2b.html"
         }
       ]
     },
     {
-      "number": 10.0,
+      "number": 10,
       "title": "10 Vertex Force Episode 10 Subtitle Indonesia Sub December 5, 2026",
       "duration": "24m",
       "synopsis": "Vertex Force — 10 Vertex Force Episode 10 Subtitle Indonesia Sub December 5, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793367888-9259-160012.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzW0uK58BFP1H1Xi2QAQKyfdILdirGWe5MQm5N7nDPuRMKDX-w1jHhZmxe-pPED_vT4MVLY9Rdb0UZyG7yfy3zOaxL_QVoym6KK8NtSiJokDWsMH1g6otxKU8mJ68DnNMfkwXw",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzW0uK58BFP1H1Xi2QAQKyfdILdirGWe5MQm5N7nDPuRMKDX-w1jHhZmxe-pPED_vT4MVLY9Rdb0UZyG7yfy3zOaxL_QVoym6KK8NtSiJokDWsMH1g6otxKU8mJ68DnNMfkwXw",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/655/1639632.jpg",
+      "url": "https://www.mp4upload.com/embed-m0dsqm2aodzd.html",
+      "embedUrl": "https://www.mp4upload.com/embed-m0dsqm2aodzd.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/m0dsqm2aodzd",
+          "embedUrl": "https://www.mp4upload.com/embed-m0dsqm2aodzd.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzW0uK58BFP1H1Xi2QAQKyfdILdirGWe5MQm5N7nDPuRMKDX-w1jHhZmxe-pPED_vT4MVLY9Rdb0UZyG7yfy3zOaxL_QVoym6KK8NtSiJokDWsMH1g6otxKU8mJ68DnNMfkwXw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzW0uK58BFP1H1Xi2QAQKyfdILdirGWe5MQm5N7nDPuRMKDX-w1jHhZmxe-pPED_vT4MVLY9Rdb0UZyG7yfy3zOaxL_QVoym6KK8NtSiJokDWsMH1g6otxKU8mJ68DnNMfkwXw"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xnnvpjxct90p",
+          "embedUrl": "https://www.mp4upload.com/embed-xnnvpjxct90p.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2eunbflba3ty",
+          "embedUrl": "https://www.mp4upload.com/embed-2eunbflba3ty.html"
         }
       ]
     },
     {
-      "number": 11.0,
+      "number": 11,
       "title": "New Episode Episode 11",
       "duration": "24m",
       "synopsis": "Vertex Force — New Episode Episode 11",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793367888-9259-160012.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzW0uK58BFP1H1Xi2QAQKyfdILdirGWe5MQm5N7nDPuRMKDX-w1jHhZmxe-pPED_vT4MVLY9Rdb0UZyG7yfy3zOaxL_QVoym6KK8NtSiJokDWsMH1g6otxKU8mJ68DnNMfkwXw",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzW0uK58BFP1H1Xi2QAQKyfdILdirGWe5MQm5N7nDPuRMKDX-w1jHhZmxe-pPED_vT4MVLY9Rdb0UZyG7yfy3zOaxL_QVoym6KK8NtSiJokDWsMH1g6otxKU8mJ68DnNMfkwXw",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/657/1644001.jpg",
+      "url": "https://www.mp4upload.com/embed-x4gkg2r8rmcp.html",
+      "embedUrl": "https://www.mp4upload.com/embed-x4gkg2r8rmcp.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/x4gkg2r8rmcp",
+          "embedUrl": "https://www.mp4upload.com/embed-x4gkg2r8rmcp.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzW0uK58BFP1H1Xi2QAQKyfdILdirGWe5MQm5N7nDPuRMKDX-w1jHhZmxe-pPED_vT4MVLY9Rdb0UZyG7yfy3zOaxL_QVoym6KK8NtSiJokDWsMH1g6otxKU8mJ68DnNMfkwXw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzW0uK58BFP1H1Xi2QAQKyfdILdirGWe5MQm5N7nDPuRMKDX-w1jHhZmxe-pPED_vT4MVLY9Rdb0UZyG7yfy3zOaxL_QVoym6KK8NtSiJokDWsMH1g6otxKU8mJ68DnNMfkwXw"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/baba1kyiyfjr",
+          "embedUrl": "https://www.mp4upload.com/embed-baba1kyiyfjr.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0qjnwrjgvws1",
+          "embedUrl": "https://www.mp4upload.com/embed-0qjnwrjgvws1.html"
         }
       ]
     },
     {
-      "number": 12.0,
+      "number": 12,
       "title": "12 Vertex Force Episode 12 Subtitle Indonesia Sub December 19, 2026",
       "duration": "24m",
       "synopsis": "Vertex Force — 12 Vertex Force Episode 12 Subtitle Indonesia Sub December 19, 2026",
       "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209562-kQQbTKDuql9p.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dx3D3A1ZOvl_GOlCSBhDBNqjhpz46tloCgmWEtuJygg1hJMpbITBvSyAoUP2HUidsiqVL6_4tBKkGCPRZ45PFkx6LQfLIiyPih6ZoyBLegVn0bGcjbeWlmFQ0PxO7W51UFDGo8",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx3D3A1ZOvl_GOlCSBhDBNqjhpz46tloCgmWEtuJygg1hJMpbITBvSyAoUP2HUidsiqVL6_4tBKkGCPRZ45PFkx6LQfLIiyPih6ZoyBLegVn0bGcjbeWlmFQ0PxO7W51UFDGo8",
+      "url": "https://www.mp4upload.com/embed-j99cq351kib3.html",
+      "embedUrl": "https://www.mp4upload.com/embed-j99cq351kib3.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/j99cq351kib3",
+          "embedUrl": "https://www.mp4upload.com/embed-j99cq351kib3.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/k3fb99pivpll",
+          "embedUrl": "https://www.mp4upload.com/embed-k3fb99pivpll.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dx3D3A1ZOvl_GOlCSBhDBNqjhpz46tloCgmWEtuJygg1hJMpbITBvSyAoUP2HUidsiqVL6_4tBKkGCPRZ45PFkx6LQfLIiyPih6ZoyBLegVn0bGcjbeWlmFQ0PxO7W51UFDGo8",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx3D3A1ZOvl_GOlCSBhDBNqjhpz46tloCgmWEtuJygg1hJMpbITBvSyAoUP2HUidsiqVL6_4tBKkGCPRZ45PFkx6LQfLIiyPih6ZoyBLegVn0bGcjbeWlmFQ0PxO7W51UFDGo8"
         }

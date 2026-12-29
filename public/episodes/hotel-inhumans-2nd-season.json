@@ -1,209 +1,668 @@
 {
   "id": "hotel-inhumans-2nd-season",
   "title": "Hotel Inhumans 2nd Season",
-  "total": 12,
+  "total": 13,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "1 Hotel Inhumans 2nd Season Episode 1 Subtitle Indonesia Sub October 31, 2026",
+      "number": 1,
+      "title": "Episode 1",
       "duration": "24m",
       "synopsis": "Hotel Inhumans 2nd Season — 1 Hotel Inhumans 2nd Season Episode 1 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376642-7268-159928.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzMpeijz47b77-2-lkInmB46IJW7kem_KU1FCsRcyOmo9UKM3DAkebhfGp3-6CErc1QGPRrN35vie3smcidc5vG0Ca5R0Vf6ui7yWH6W-1vwu1qaVvMBawkRrZlb1cC7Mzd_9I",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzMpeijz47b77-2-lkInmB46IJW7kem_KU1FCsRcyOmo9UKM3DAkebhfGp3-6CErc1QGPRrN35vie3smcidc5vG0Ca5R0Vf6ui7yWH6W-1vwu1qaVvMBawkRrZlb1cC7Mzd_9I",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/600bf1b4-0266-49a6-84d0-72992e7ddbdc/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F600bf1b4-0266-49a6-84d0-72992e7ddbdc%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F600bf1b4-0266-49a6-84d0-72992e7ddbdc%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/600bf1b4-0266-49a6-84d0-72992e7ddbdc/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F600bf1b4-0266-49a6-84d0-72992e7ddbdc%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/tevh85ch5xq0",
+          "embedUrl": "https://www.mp4upload.com/embed-tevh85ch5xq0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/8bn5lbejyotz",
+          "embedUrl": "https://www.mp4upload.com/embed-8bn5lbejyotz.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/umn0cy4jlgt5",
+          "embedUrl": "https://www.mp4upload.com/embed-umn0cy4jlgt5.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzMpeijz47b77-2-lkInmB46IJW7kem_KU1FCsRcyOmo9UKM3DAkebhfGp3-6CErc1QGPRrN35vie3smcidc5vG0Ca5R0Vf6ui7yWH6W-1vwu1qaVvMBawkRrZlb1cC7Mzd_9I",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzMpeijz47b77-2-lkInmB46IJW7kem_KU1FCsRcyOmo9UKM3DAkebhfGp3-6CErc1QGPRrN35vie3smcidc5vG0Ca5R0Vf6ui7yWH6W-1vwu1qaVvMBawkRrZlb1cC7Mzd_9I"
         }
       ]
     },
     {
-      "number": 2.0,
-      "title": "2 Hotel Inhumans 2nd Season Episode 2 Subtitle Indonesia Sub October 31, 2026",
+      "number": 2,
+      "title": "Episode 2",
       "duration": "24m",
       "synopsis": "Hotel Inhumans 2nd Season — 2 Hotel Inhumans 2nd Season Episode 2 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376642-7268-159928.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwIBqjnizgqHi5c9DyaQ7G19gfF9SqSWc3ZJ5hIBPxgvauDoh7MMxlz6nWVC7SOcE8aekv593D2SRwhGsXh1eLKwpzNNG6ql3NPAjHKYZhrkHXC9ZX_Ka-gbg2-gypugFZo1Nc",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwIBqjnizgqHi5c9DyaQ7G19gfF9SqSWc3ZJ5hIBPxgvauDoh7MMxlz6nWVC7SOcE8aekv593D2SRwhGsXh1eLKwpzNNG6ql3NPAjHKYZhrkHXC9ZX_Ka-gbg2-gypugFZo1Nc",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/32a91a4d-67f6-4006-8914-9f345a1413ac/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F32a91a4d-67f6-4006-8914-9f345a1413ac%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F32a91a4d-67f6-4006-8914-9f345a1413ac%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/32a91a4d-67f6-4006-8914-9f345a1413ac/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F32a91a4d-67f6-4006-8914-9f345a1413ac%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pbuqxc71ai2c",
+          "embedUrl": "https://www.mp4upload.com/embed-pbuqxc71ai2c.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1k7zvkkhsvmv",
+          "embedUrl": "https://www.mp4upload.com/embed-1k7zvkkhsvmv.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/c62sggwu3bxm",
+          "embedUrl": "https://www.mp4upload.com/embed-c62sggwu3bxm.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwIBqjnizgqHi5c9DyaQ7G19gfF9SqSWc3ZJ5hIBPxgvauDoh7MMxlz6nWVC7SOcE8aekv593D2SRwhGsXh1eLKwpzNNG6ql3NPAjHKYZhrkHXC9ZX_Ka-gbg2-gypugFZo1Nc",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwIBqjnizgqHi5c9DyaQ7G19gfF9SqSWc3ZJ5hIBPxgvauDoh7MMxlz6nWVC7SOcE8aekv593D2SRwhGsXh1eLKwpzNNG6ql3NPAjHKYZhrkHXC9ZX_Ka-gbg2-gypugFZo1Nc"
         }
       ]
     },
     {
-      "number": 3.0,
-      "title": "3 Hotel Inhumans 2nd Season Episode 3 Subtitle Indonesia Sub October 31, 2026",
+      "number": 3,
+      "title": "Episode 3",
       "duration": "24m",
       "synopsis": "Hotel Inhumans 2nd Season — 3 Hotel Inhumans 2nd Season Episode 3 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376642-7268-159928.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwIciELIyFTtszBk9N9gNRaHlmdY-Jmj-_Qnz2bV8d4HZdQJpvdGD73U4AmM_rJ3guHPnBaNciiDidxXUVhyUjdWk86hKt_duCO1nhzteL9I11IGrg82V6vRvRNvh3fzKZr741-",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwIciELIyFTtszBk9N9gNRaHlmdY-Jmj-_Qnz2bV8d4HZdQJpvdGD73U4AmM_rJ3guHPnBaNciiDidxXUVhyUjdWk86hKt_duCO1nhzteL9I11IGrg82V6vRvRNvh3fzKZr741-",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/4cac4e00-1f0e-416e-92f0-06da133b7176/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4cac4e00-1f0e-416e-92f0-06da133b7176%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4cac4e00-1f0e-416e-92f0-06da133b7176%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/4cac4e00-1f0e-416e-92f0-06da133b7176/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4cac4e00-1f0e-416e-92f0-06da133b7176%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/kd4xla5miu1m",
+          "embedUrl": "https://www.mp4upload.com/embed-kd4xla5miu1m.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2fx7dhs6slay",
+          "embedUrl": "https://www.mp4upload.com/embed-2fx7dhs6slay.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mregiy1zquqx",
+          "embedUrl": "https://www.mp4upload.com/embed-mregiy1zquqx.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwIciELIyFTtszBk9N9gNRaHlmdY-Jmj-_Qnz2bV8d4HZdQJpvdGD73U4AmM_rJ3guHPnBaNciiDidxXUVhyUjdWk86hKt_duCO1nhzteL9I11IGrg82V6vRvRNvh3fzKZr741-",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwIciELIyFTtszBk9N9gNRaHlmdY-Jmj-_Qnz2bV8d4HZdQJpvdGD73U4AmM_rJ3guHPnBaNciiDidxXUVhyUjdWk86hKt_duCO1nhzteL9I11IGrg82V6vRvRNvh3fzKZr741-"
         }
       ]
     },
     {
-      "number": 4.0,
-      "title": "4 Hotel Inhumans 2nd Season Episode 4 Subtitle Indonesia Sub October 31, 2026",
+      "number": 4,
+      "title": "Episode 4",
       "duration": "24m",
       "synopsis": "Hotel Inhumans 2nd Season — 4 Hotel Inhumans 2nd Season Episode 4 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376642-7268-159928.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwSFTaH2I13Cge8HD7Gx24zHGhwg7M_V4TX-899KyOlVAuDSgcLRxTeIr0sPUmiJYJopNTjkwieGCg-FFvqqbjws12FSfC1hjfyZGYi204I6JTdPjlabktCM8x8w3xXqtptBK0",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwSFTaH2I13Cge8HD7Gx24zHGhwg7M_V4TX-899KyOlVAuDSgcLRxTeIr0sPUmiJYJopNTjkwieGCg-FFvqqbjws12FSfC1hjfyZGYi204I6JTdPjlabktCM8x8w3xXqtptBK0",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/7bcbf644-044a-464e-bb2d-36cfdba7918a/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7bcbf644-044a-464e-bb2d-36cfdba7918a%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7bcbf644-044a-464e-bb2d-36cfdba7918a%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/7bcbf644-044a-464e-bb2d-36cfdba7918a/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7bcbf644-044a-464e-bb2d-36cfdba7918a%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/wcs6o5aq530z",
+          "embedUrl": "https://www.mp4upload.com/embed-wcs6o5aq530z.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/7vui7byvx4g4",
+          "embedUrl": "https://www.mp4upload.com/embed-7vui7byvx4g4.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/hoqzp6kgmz8y",
+          "embedUrl": "https://www.mp4upload.com/embed-hoqzp6kgmz8y.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwSFTaH2I13Cge8HD7Gx24zHGhwg7M_V4TX-899KyOlVAuDSgcLRxTeIr0sPUmiJYJopNTjkwieGCg-FFvqqbjws12FSfC1hjfyZGYi204I6JTdPjlabktCM8x8w3xXqtptBK0",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwSFTaH2I13Cge8HD7Gx24zHGhwg7M_V4TX-899KyOlVAuDSgcLRxTeIr0sPUmiJYJopNTjkwieGCg-FFvqqbjws12FSfC1hjfyZGYi204I6JTdPjlabktCM8x8w3xXqtptBK0"
         }
       ]
     },
     {
-      "number": 5.0,
-      "title": "5 Hotel Inhumans 2nd Season Episode 5 Subtitle Indonesia Sub November 1, 2026",
+      "number": 5,
+      "title": "Episode 5",
       "duration": "24m",
       "synopsis": "Hotel Inhumans 2nd Season — 5 Hotel Inhumans 2nd Season Episode 5 Subtitle Indonesia Sub November 1, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376642-7268-159928.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dz7CDlc9Dk4ExEVayQ4-UcAv6tOdBtAt2eQNvg95U8X5G6lEyzlQrQEth8XRenCXn-aMoVCdaoDxs2sh4u8ziVVLVp8RyejtXuXo4jwHutezisWuMMQE4wydqY-Trn81-wIj9Y",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz7CDlc9Dk4ExEVayQ4-UcAv6tOdBtAt2eQNvg95U8X5G6lEyzlQrQEth8XRenCXn-aMoVCdaoDxs2sh4u8ziVVLVp8RyejtXuXo4jwHutezisWuMMQE4wydqY-Trn81-wIj9Y",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/c9f27490-e404-48c9-b010-5dae350cd85a/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc9f27490-e404-48c9-b010-5dae350cd85a%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc9f27490-e404-48c9-b010-5dae350cd85a%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/c9f27490-e404-48c9-b010-5dae350cd85a/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc9f27490-e404-48c9-b010-5dae350cd85a%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/bnrwr3famdfn",
+          "embedUrl": "https://www.mp4upload.com/embed-bnrwr3famdfn.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/q5wm9353yrjy",
+          "embedUrl": "https://www.mp4upload.com/embed-q5wm9353yrjy.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/cgceguuvhscu",
+          "embedUrl": "https://www.mp4upload.com/embed-cgceguuvhscu.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dz7CDlc9Dk4ExEVayQ4-UcAv6tOdBtAt2eQNvg95U8X5G6lEyzlQrQEth8XRenCXn-aMoVCdaoDxs2sh4u8ziVVLVp8RyejtXuXo4jwHutezisWuMMQE4wydqY-Trn81-wIj9Y",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz7CDlc9Dk4ExEVayQ4-UcAv6tOdBtAt2eQNvg95U8X5G6lEyzlQrQEth8XRenCXn-aMoVCdaoDxs2sh4u8ziVVLVp8RyejtXuXo4jwHutezisWuMMQE4wydqY-Trn81-wIj9Y"
         }
       ]
     },
     {
-      "number": 6.0,
-      "title": "6 Hotel Inhumans 2nd Season Episode 6 Subtitle Indonesia Sub November 8, 2026",
+      "number": 6,
+      "title": "Episode 6",
       "duration": "24m",
       "synopsis": "Hotel Inhumans 2nd Season — 6 Hotel Inhumans 2nd Season Episode 6 Subtitle Indonesia Sub November 8, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376642-7268-159928.jpg?resize=247,350",
-      "url": "https://vkspeed.com/embed-yispf85uqt8p.html",
-      "embedUrl": "https://vkspeed.com/embed-yispf85uqt8p.html",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/603d74a5-3746-481c-b058-5948a621e399/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F603d74a5-3746-481c-b058-5948a621e399%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F603d74a5-3746-481c-b058-5948a621e399%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/603d74a5-3746-481c-b058-5948a621e399/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F603d74a5-3746-481c-b058-5948a621e399%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://vkspeed.com/embed-yispf85uqt8p.html",
-          "embedUrl": "https://vkspeed.com/embed-yispf85uqt8p.html"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/18AFkUZ2O",
+          "embedUrl": "https://player.abyssplayer.com/18AFkUZ2O"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/v12r1x8pla9q",
+          "embedUrl": "https://www.mp4upload.com/embed-v12r1x8pla9q.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1bmvsfgbk2x0",
+          "embedUrl": "https://www.mp4upload.com/embed-1bmvsfgbk2x0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/c3k8swzbi0fd",
+          "embedUrl": "https://www.mp4upload.com/embed-c3k8swzbi0fd.html"
         }
       ]
     },
     {
-      "number": 7.0,
-      "title": "7 Hotel Inhumans 2nd Season Episode 7 Subtitle Indonesia Sub November 15, 2026",
+      "number": 7,
+      "title": "Episode 7",
       "duration": "24m",
       "synopsis": "Hotel Inhumans 2nd Season — 7 Hotel Inhumans 2nd Season Episode 7 Subtitle Indonesia Sub November 15, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376642-7268-159928.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyVMv-4-jDHB5z_1KXKcYC4133whqUh96tg1euERNIsYLTFM-I6V-Ua-FMtcdrHoE2ewKatKfWejNU8NwzjZUWBIc0CFlYhpkxQHQHM7C114bd-NwHS9JbnVx0Q0cUHX5NG12w",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyVMv-4-jDHB5z_1KXKcYC4133whqUh96tg1euERNIsYLTFM-I6V-Ua-FMtcdrHoE2ewKatKfWejNU8NwzjZUWBIc0CFlYhpkxQHQHM7C114bd-NwHS9JbnVx0Q0cUHX5NG12w",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/f9827f9a-74ad-4ec6-a030-52c97fd67750/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff9827f9a-74ad-4ec6-a030-52c97fd67750%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff9827f9a-74ad-4ec6-a030-52c97fd67750%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/f9827f9a-74ad-4ec6-a030-52c97fd67750/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff9827f9a-74ad-4ec6-a030-52c97fd67750%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/W3QWg0Mhx",
+          "embedUrl": "https://player.abyssplayer.com/W3QWg0Mhx"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4ag5wqay2fgd",
+          "embedUrl": "https://www.mp4upload.com/embed-4ag5wqay2fgd.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xuzr6lb2b8dn",
+          "embedUrl": "https://www.mp4upload.com/embed-xuzr6lb2b8dn.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/08k2myx7ugnw",
+          "embedUrl": "https://www.mp4upload.com/embed-08k2myx7ugnw.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyVMv-4-jDHB5z_1KXKcYC4133whqUh96tg1euERNIsYLTFM-I6V-Ua-FMtcdrHoE2ewKatKfWejNU8NwzjZUWBIc0CFlYhpkxQHQHM7C114bd-NwHS9JbnVx0Q0cUHX5NG12w",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyVMv-4-jDHB5z_1KXKcYC4133whqUh96tg1euERNIsYLTFM-I6V-Ua-FMtcdrHoE2ewKatKfWejNU8NwzjZUWBIc0CFlYhpkxQHQHM7C114bd-NwHS9JbnVx0Q0cUHX5NG12w"
         }
       ]
     },
     {
-      "number": 8.0,
-      "title": "8 Hotel Inhumans 2nd Season Episode 8 Subtitle Indonesia Sub November 22, 2026",
+      "number": 8,
+      "title": "Episode 8",
       "duration": "24m",
       "synopsis": "Hotel Inhumans 2nd Season — 8 Hotel Inhumans 2nd Season Episode 8 Subtitle Indonesia Sub November 22, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376642-7268-159928.jpg?resize=247,350",
-      "url": "https://vkspeed.com/embed-bjyjswn2cqe7.html",
-      "embedUrl": "https://vkspeed.com/embed-bjyjswn2cqe7.html",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/e37e4daf-89d6-42b9-be27-ea9022c653f0/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe37e4daf-89d6-42b9-be27-ea9022c653f0%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe37e4daf-89d6-42b9-be27-ea9022c653f0%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/e37e4daf-89d6-42b9-be27-ea9022c653f0/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe37e4daf-89d6-42b9-be27-ea9022c653f0%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://vkspeed.com/embed-bjyjswn2cqe7.html",
-          "embedUrl": "https://vkspeed.com/embed-bjyjswn2cqe7.html"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/dteHmsfVP",
+          "embedUrl": "https://player.abyssplayer.com/dteHmsfVP"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4x9u7j6mv98p",
+          "embedUrl": "https://www.mp4upload.com/embed-4x9u7j6mv98p.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zwoytjq6yh1f",
+          "embedUrl": "https://www.mp4upload.com/embed-zwoytjq6yh1f.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2qntwxkr6hkf",
+          "embedUrl": "https://www.mp4upload.com/embed-2qntwxkr6hkf.html"
         }
       ]
     },
     {
-      "number": 9.0,
-      "title": "9 Hotel Inhumans 2nd Season Episode 9 Subtitle Indonesia Sub November 29, 2026",
+      "number": 9,
+      "title": "Episode 9",
       "duration": "24m",
       "synopsis": "Hotel Inhumans 2nd Season — 9 Hotel Inhumans 2nd Season Episode 9 Subtitle Indonesia Sub November 29, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376642-7268-159928.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzkufejvK26vJU7xLYb2e_IvAgsJ7lGMeOaZnw6MHkmhanmS6KDq4nMxolw6h8UKas24GWb_de8ByMxHgLNpMMNWxglQ7Q9e7ESJodo__5W_oIdITgWWt9Kab1_xdGaYCVgd5hg",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzkufejvK26vJU7xLYb2e_IvAgsJ7lGMeOaZnw6MHkmhanmS6KDq4nMxolw6h8UKas24GWb_de8ByMxHgLNpMMNWxglQ7Q9e7ESJodo__5W_oIdITgWWt9Kab1_xdGaYCVgd5hg",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/2927d093-ea87-4b3c-be36-5700aa9e09df/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2927d093-ea87-4b3c-be36-5700aa9e09df%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2927d093-ea87-4b3c-be36-5700aa9e09df%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/2927d093-ea87-4b3c-be36-5700aa9e09df/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2927d093-ea87-4b3c-be36-5700aa9e09df%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ne32rhd246gx",
+          "embedUrl": "https://www.mp4upload.com/embed-ne32rhd246gx.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/6s8x45tgaem1",
+          "embedUrl": "https://www.mp4upload.com/embed-6s8x45tgaem1.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/28j68xqaipcm",
+          "embedUrl": "https://www.mp4upload.com/embed-28j68xqaipcm.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzkufejvK26vJU7xLYb2e_IvAgsJ7lGMeOaZnw6MHkmhanmS6KDq4nMxolw6h8UKas24GWb_de8ByMxHgLNpMMNWxglQ7Q9e7ESJodo__5W_oIdITgWWt9Kab1_xdGaYCVgd5hg",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzkufejvK26vJU7xLYb2e_IvAgsJ7lGMeOaZnw6MHkmhanmS6KDq4nMxolw6h8UKas24GWb_de8ByMxHgLNpMMNWxglQ7Q9e7ESJodo__5W_oIdITgWWt9Kab1_xdGaYCVgd5hg"
         }
       ]
     },
     {
-      "number": 10.0,
-      "title": "10 Hotel Inhumans 2nd Season Episode 10 Subtitle Indonesia Sub December 7, 2026",
+      "number": 10,
+      "title": "Episode 10",
       "duration": "24m",
       "synopsis": "Hotel Inhumans 2nd Season — 10 Hotel Inhumans 2nd Season Episode 10 Subtitle Indonesia Sub December 7, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376642-7268-159928.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxmqdaVAOEF5DQ04I-nc9XB_OVVd7E_tcwWbmnONa5cn9Io-lHQJUXAO7doFk6dT8ft7kuI5Zk5Azp0B82vGwS20RjOd0s_Gje0pkT39B1eLdV7yknLFX0-0pbm6HOeESbnI5Cd",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxmqdaVAOEF5DQ04I-nc9XB_OVVd7E_tcwWbmnONa5cn9Io-lHQJUXAO7doFk6dT8ft7kuI5Zk5Azp0B82vGwS20RjOd0s_Gje0pkT39B1eLdV7yknLFX0-0pbm6HOeESbnI5Cd",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/764cc154-52d7-4a84-b6c4-c14e549af745/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F764cc154-52d7-4a84-b6c4-c14e549af745%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F764cc154-52d7-4a84-b6c4-c14e549af745%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/764cc154-52d7-4a84-b6c4-c14e549af745/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F764cc154-52d7-4a84-b6c4-c14e549af745%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxmqdaVAOEF5DQ04I-nc9XB_OVVd7E_tcwWbmnONa5cn9Io-lHQJUXAO7doFk6dT8ft7kuI5Zk5Azp0B82vGwS20RjOd0s_Gje0pkT39B1eLdV7yknLFX0-0pbm6HOeESbnI5Cd",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxmqdaVAOEF5DQ04I-nc9XB_OVVd7E_tcwWbmnONa5cn9Io-lHQJUXAO7doFk6dT8ft7kuI5Zk5Azp0B82vGwS20RjOd0s_Gje0pkT39B1eLdV7yknLFX0-0pbm6HOeESbnI5Cd"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/1NevTjGlJ",
+          "embedUrl": "https://player.abyssplayer.com/1NevTjGlJ"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zo8ikzysyt0l",
+          "embedUrl": "https://www.mp4upload.com/embed-zo8ikzysyt0l.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/nwe3khoprmp9",
+          "embedUrl": "https://www.mp4upload.com/embed-nwe3khoprmp9.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4pyeti65pw06",
+          "embedUrl": "https://www.mp4upload.com/embed-4pyeti65pw06.html"
         }
       ]
     },
     {
-      "number": 11.0,
-      "title": "New Episode Episode 11",
+      "number": 11,
+      "title": "Episode 11",
       "duration": "24m",
       "synopsis": "Hotel Inhumans 2nd Season — New Episode Episode 11",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376642-7268-159928.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxmqdaVAOEF5DQ04I-nc9XB_OVVd7E_tcwWbmnONa5cn9Io-lHQJUXAO7doFk6dT8ft7kuI5Zk5Azp0B82vGwS20RjOd0s_Gje0pkT39B1eLdV7yknLFX0-0pbm6HOeESbnI5Cd",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxmqdaVAOEF5DQ04I-nc9XB_OVVd7E_tcwWbmnONa5cn9Io-lHQJUXAO7doFk6dT8ft7kuI5Zk5Azp0B82vGwS20RjOd0s_Gje0pkT39B1eLdV7yknLFX0-0pbm6HOeESbnI5Cd",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/b7125934-c5a6-4fe4-9228-bd4738f442fa/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb7125934-c5a6-4fe4-9228-bd4738f442fa%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb7125934-c5a6-4fe4-9228-bd4738f442fa%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/b7125934-c5a6-4fe4-9228-bd4738f442fa/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb7125934-c5a6-4fe4-9228-bd4738f442fa%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxmqdaVAOEF5DQ04I-nc9XB_OVVd7E_tcwWbmnONa5cn9Io-lHQJUXAO7doFk6dT8ft7kuI5Zk5Azp0B82vGwS20RjOd0s_Gje0pkT39B1eLdV7yknLFX0-0pbm6HOeESbnI5Cd",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxmqdaVAOEF5DQ04I-nc9XB_OVVd7E_tcwWbmnONa5cn9Io-lHQJUXAO7doFk6dT8ft7kuI5Zk5Azp0B82vGwS20RjOd0s_Gje0pkT39B1eLdV7yknLFX0-0pbm6HOeESbnI5Cd"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/nvBN3HqGS",
+          "embedUrl": "https://player.abyssplayer.com/nvBN3HqGS"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/jpmqb1o040eb",
+          "embedUrl": "https://www.mp4upload.com/embed-jpmqb1o040eb.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/hz75zo8lis40",
+          "embedUrl": "https://www.mp4upload.com/embed-hz75zo8lis40.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ua69nvs8tkys",
+          "embedUrl": "https://www.mp4upload.com/embed-ua69nvs8tkys.html"
         }
       ]
     },
     {
-      "number": 12.0,
-      "title": "12 Hotel Inhumans 2nd Season Episode 12 Subtitle Indonesia Sub December 20, 2026",
+      "number": 12,
+      "title": "Episode 12",
       "duration": "24m",
       "synopsis": "Hotel Inhumans 2nd Season — 12 Hotel Inhumans 2nd Season Episode 12 Subtitle Indonesia Sub December 20, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzOurnT17FHiZsppJn64lSoz_s8DsuBGAEDtmmm9GxpjjEf0DNj_oY5HAXAX061vS6whpWrqzWrfnvksJWzZXcOgxU_2tkbrDag7UHTrQkF6IlJmRtPozDy3jJXoZNrPezvwrnp",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzOurnT17FHiZsppJn64lSoz_s8DsuBGAEDtmmm9GxpjjEf0DNj_oY5HAXAX061vS6whpWrqzWrfnvksJWzZXcOgxU_2tkbrDag7UHTrQkF6IlJmRtPozDy3jJXoZNrPezvwrnp",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/96340b25-ef9d-4a9a-8254-9320010f77d3/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F96340b25-ef9d-4a9a-8254-9320010f77d3%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F96340b25-ef9d-4a9a-8254-9320010f77d3%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/96340b25-ef9d-4a9a-8254-9320010f77d3/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F96340b25-ef9d-4a9a-8254-9320010f77d3%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/46n9xf68behv",
+          "embedUrl": "https://www.mp4upload.com/embed-46n9xf68behv.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/dj98269w1wx9",
+          "embedUrl": "https://www.mp4upload.com/embed-dj98269w1wx9.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4i94rs29v4ew",
+          "embedUrl": "https://www.mp4upload.com/embed-4i94rs29v4ew.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzOurnT17FHiZsppJn64lSoz_s8DsuBGAEDtmmm9GxpjjEf0DNj_oY5HAXAX061vS6whpWrqzWrfnvksJWzZXcOgxU_2tkbrDag7UHTrQkF6IlJmRtPozDy3jJXoZNrPezvwrnp",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzOurnT17FHiZsppJn64lSoz_s8DsuBGAEDtmmm9GxpjjEf0DNj_oY5HAXAX061vS6whpWrqzWrfnvksJWzZXcOgxU_2tkbrDag7UHTrQkF6IlJmRtPozDy3jJXoZNrPezvwrnp"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "13 Hotel Inhumans 2nd Season Episode 13 Subtitle Indonesia Sub December 27, 2026",
+      "duration": "24m",
+      "synopsis": "Hotel Inhumans 2nd Season — 13 Hotel Inhumans 2nd Season Episode 13 Subtitle Indonesia Sub December 27, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg",
+      "url": "https://www.mp4upload.com/embed-lzqqmrdq4cb4.html",
+      "embedUrl": "https://www.mp4upload.com/embed-lzqqmrdq4cb4.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/lzqqmrdq4cb4",
+          "embedUrl": "https://www.mp4upload.com/embed-lzqqmrdq4cb4.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ngvdfs95z1r3",
+          "embedUrl": "https://www.mp4upload.com/embed-ngvdfs95z1r3.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/5xuy4s2n3omk",
+          "embedUrl": "https://www.mp4upload.com/embed-5xuy4s2n3omk.html"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwSLR1MNT_Qd3N_809v_eRu-aEs_7mKMWtoSXxaKCUR3tJVfAPA2n5iz0uaunXninAi7SaCK1LM9Peup5p4Tn4uwZHE2KbcYgmKgVUyYjrHyZRdn-KSRfhmYhnhWCUj9kbx4C4",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwSLR1MNT_Qd3N_809v_eRu-aEs_7mKMWtoSXxaKCUR3tJVfAPA2n5iz0uaunXninAi7SaCK1LM9Peup5p4Tn4uwZHE2KbcYgmKgVUyYjrHyZRdn-KSRfhmYhnhWCUj9kbx4C4"
         }
       ]
     }

@@ -4,204 +4,572 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "1 Ojisan wa Kawaii Mono ga Osuki. Episode 1 Subtitle Indonesia Sub October 31, 2026",
+      "number": 1,
+      "title": "Ketua Oji dan Hal-Hal Lucu",
       "duration": "24m",
-      "synopsis": "Ojisan wa Kawaii Mono ga Osuki. — 1 Ojisan wa Kawaii Mono ga Osuki. Episode 1 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376040-7103-159256.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyId9Qy09n-VfgPOhB0227zmBqn40R4VKyWwbW3ps0x8kxVz2kM_Zub7-fS3G3gfazEL-friHjikO-BduAEntGl_esqRxpBx2NJGGM0CWCxNYLVCx2gn2QPuSFxu6GUtzQ-wxI3",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyId9Qy09n-VfgPOhB0227zmBqn40R4VKyWwbW3ps0x8kxVz2kM_Zub7-fS3G3gfazEL-friHjikO-BduAEntGl_esqRxpBx2NJGGM0CWCxNYLVCx2gn2QPuSFxu6GUtzQ-wxI3",
+      "synopsis": "Seorang rekan kerja menemukan gantungan kunci lucu milik Mitsutaka. Mitsutaka mengunjungi kafe kucing tetapi bertemu dengan wajah yang familiar.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/cIlaKTIocjTYi9P8TAj61dZCNM5.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F20aa023d-b6d0-43f2-8c0b-57411a89d7ba%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F20aa023d-b6d0-43f2-8c0b-57411a89d7ba%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/20aa023d-b6d0-43f2-8c0b-57411a89d7ba/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F20aa023d-b6d0-43f2-8c0b-57411a89d7ba%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4j6vcklt7qyo",
+          "embedUrl": "https://www.mp4upload.com/embed-4j6vcklt7qyo.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zzc14ib9r0p6",
+          "embedUrl": "https://www.mp4upload.com/embed-zzc14ib9r0p6.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/yv4i7dyxv4b6",
+          "embedUrl": "https://www.mp4upload.com/embed-yv4i7dyxv4b6.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyId9Qy09n-VfgPOhB0227zmBqn40R4VKyWwbW3ps0x8kxVz2kM_Zub7-fS3G3gfazEL-friHjikO-BduAEntGl_esqRxpBx2NJGGM0CWCxNYLVCx2gn2QPuSFxu6GUtzQ-wxI3",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyId9Qy09n-VfgPOhB0227zmBqn40R4VKyWwbW3ps0x8kxVz2kM_Zub7-fS3G3gfazEL-friHjikO-BduAEntGl_esqRxpBx2NJGGM0CWCxNYLVCx2gn2QPuSFxu6GUtzQ-wxI3"
         }
       ]
     },
     {
-      "number": 2.0,
-      "title": "2 Ojisan wa Kawaii Mono ga Osuki. Episode 2 Subtitle Indonesia Sub October 31, 2026",
+      "number": 2,
+      "title": "Ketua Oji dan Orang Gacha",
       "duration": "24m",
-      "synopsis": "Ojisan wa Kawaii Mono ga Osuki. — 2 Ojisan wa Kawaii Mono ga Osuki. Episode 2 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376040-7103-159256.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxpYGvpI15D4bEqtC5ODwb-NWsPkyEq4v3Z8oWQB9FaDt2KFcg60LLDMq3fHWjenqtcJ6zp-hiVH4DC7VrmcoHPtDaX84jPKImRDR6YBBebYOWP9N2xQSTFeSJrqRjhL88hWFqK",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxpYGvpI15D4bEqtC5ODwb-NWsPkyEq4v3Z8oWQB9FaDt2KFcg60LLDMq3fHWjenqtcJ6zp-hiVH4DC7VrmcoHPtDaX84jPKImRDR6YBBebYOWP9N2xQSTFeSJrqRjhL88hWFqK",
+      "synopsis": "Mitsutaka mencoba mesin gacha untuk merchandise Pugtaro, namun dia akhirnya ditemukan oleh seorang pria muda.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/1AFEh1VeRMYevDaYrmk5zMXXXHh.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbff1114e-7684-47d6-8b5d-eda615be3819%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbff1114e-7684-47d6-8b5d-eda615be3819%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/bff1114e-7684-47d6-8b5d-eda615be3819/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbff1114e-7684-47d6-8b5d-eda615be3819%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/hoa78k9zh1wd",
+          "embedUrl": "https://www.mp4upload.com/embed-hoa78k9zh1wd.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/vumt9zf2y0lp",
+          "embedUrl": "https://www.mp4upload.com/embed-vumt9zf2y0lp.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/eu8lntfedlzc",
+          "embedUrl": "https://www.mp4upload.com/embed-eu8lntfedlzc.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxpYGvpI15D4bEqtC5ODwb-NWsPkyEq4v3Z8oWQB9FaDt2KFcg60LLDMq3fHWjenqtcJ6zp-hiVH4DC7VrmcoHPtDaX84jPKImRDR6YBBebYOWP9N2xQSTFeSJrqRjhL88hWFqK",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxpYGvpI15D4bEqtC5ODwb-NWsPkyEq4v3Z8oWQB9FaDt2KFcg60LLDMq3fHWjenqtcJ6zp-hiVH4DC7VrmcoHPtDaX84jPKImRDR6YBBebYOWP9N2xQSTFeSJrqRjhL88hWFqK"
         }
       ]
     },
     {
-      "number": 3.0,
-      "title": "3 Ojisan wa Kawaii Mono ga Osuki. Episode 3 Subtitle Indonesia Sub October 31, 2026",
+      "number": 3,
+      "title": "Ketua Oji dan Kawan Pertamanya",
       "duration": "24m",
-      "synopsis": "Ojisan wa Kawaii Mono ga Osuki. — 3 Ojisan wa Kawaii Mono ga Osuki. Episode 3 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376040-7103-159256.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwSKAPLhRa7Xl6dHKcPs7MJMU2MjmVTHvdeOgr9HnIZwv6gq2N7tAvvX7_xYhXXCLpTcR4wbxvFaQJ_5EEmMOUzsTxUKCL0CxCLOX1H3wYGvgZ7ou5zoLJw2IYmijY1LyCvumE",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwSKAPLhRa7Xl6dHKcPs7MJMU2MjmVTHvdeOgr9HnIZwv6gq2N7tAvvX7_xYhXXCLpTcR4wbxvFaQJ_5EEmMOUzsTxUKCL0CxCLOX1H3wYGvgZ7ou5zoLJw2IYmijY1LyCvumE",
+      "synopsis": "Mitsutaka pergi berbelanja merchandise bersama Kenta untuk pertama kalinya. Mitsutaka melakukan perjalanan bisnis dengan Wataru.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/6WMfyl6RbeyBov8FBFFe8CvOMCz.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fac66670c-feba-4d26-bd5a-eed371aeb89e%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fac66670c-feba-4d26-bd5a-eed371aeb89e%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/ac66670c-feba-4d26-bd5a-eed371aeb89e/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fac66670c-feba-4d26-bd5a-eed371aeb89e%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/rm1nxc8x3dw7",
+          "embedUrl": "https://www.mp4upload.com/embed-rm1nxc8x3dw7.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/tq7h1csyf644",
+          "embedUrl": "https://www.mp4upload.com/embed-tq7h1csyf644.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/c2vr4pegmpnn",
+          "embedUrl": "https://www.mp4upload.com/embed-c2vr4pegmpnn.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwSKAPLhRa7Xl6dHKcPs7MJMU2MjmVTHvdeOgr9HnIZwv6gq2N7tAvvX7_xYhXXCLpTcR4wbxvFaQJ_5EEmMOUzsTxUKCL0CxCLOX1H3wYGvgZ7ou5zoLJw2IYmijY1LyCvumE",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwSKAPLhRa7Xl6dHKcPs7MJMU2MjmVTHvdeOgr9HnIZwv6gq2N7tAvvX7_xYhXXCLpTcR4wbxvFaQJ_5EEmMOUzsTxUKCL0CxCLOX1H3wYGvgZ7ou5zoLJw2IYmijY1LyCvumE"
         }
       ]
     },
     {
-      "number": 4.0,
-      "title": "4 Ojisan wa Kawaii Mono ga Osuki. Episode 4 Subtitle Indonesia Sub October 31, 2026",
+      "number": 4,
+      "title": "Ketua Oji dan Hal-Hal Manis",
       "duration": "24m",
-      "synopsis": "Ojisan wa Kawaii Mono ga Osuki. — 4 Ojisan wa Kawaii Mono ga Osuki. Episode 4 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376040-7103-159256.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxTZt-oDQ1uYqDorHewNwU1D-JmG2M3hI5e4jOj__7pypnQ7b69CuUd9VbuL3P3TcJnDduSk7uh5x_ILz3mPHfCtgx6iAQu8AkEzCCP3gKX0RxtGqWpHtW6HB7M9-6UKjUEqzs",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxTZt-oDQ1uYqDorHewNwU1D-JmG2M3hI5e4jOj__7pypnQ7b69CuUd9VbuL3P3TcJnDduSk7uh5x_ILz3mPHfCtgx6iAQu8AkEzCCP3gKX0RxtGqWpHtW6HB7M9-6UKjUEqzs",
+      "synopsis": "Mitsutaka mengunjungi prasmanan hidangan penutup bersama rekan kerjanya untuk makan kue lucu. Mitsutaka merawat anak yang hilang.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/wGqPeJI1fBF8VdYXfLOuDRwQSZ5.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F51918625-7cb6-4828-a7fd-e4b128fe1646%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F51918625-7cb6-4828-a7fd-e4b128fe1646%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/51918625-7cb6-4828-a7fd-e4b128fe1646/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F51918625-7cb6-4828-a7fd-e4b128fe1646%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/8ncschj00qmj",
+          "embedUrl": "https://www.mp4upload.com/embed-8ncschj00qmj.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mdd14du9f748",
+          "embedUrl": "https://www.mp4upload.com/embed-mdd14du9f748.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1ojim08sht3g",
+          "embedUrl": "https://www.mp4upload.com/embed-1ojim08sht3g.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxTZt-oDQ1uYqDorHewNwU1D-JmG2M3hI5e4jOj__7pypnQ7b69CuUd9VbuL3P3TcJnDduSk7uh5x_ILz3mPHfCtgx6iAQu8AkEzCCP3gKX0RxtGqWpHtW6HB7M9-6UKjUEqzs",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxTZt-oDQ1uYqDorHewNwU1D-JmG2M3hI5e4jOj__7pypnQ7b69CuUd9VbuL3P3TcJnDduSk7uh5x_ILz3mPHfCtgx6iAQu8AkEzCCP3gKX0RxtGqWpHtW6HB7M9-6UKjUEqzs"
         }
       ]
     },
     {
-      "number": 5.0,
-      "title": "5 Ojisan wa Kawaii Mono ga Osuki. Episode 5 Subtitle Indonesia Sub November 1, 2026",
+      "number": 5,
+      "title": "Ketua Oji dan Pesta Minum di Rumah",
       "duration": "24m",
-      "synopsis": "Ojisan wa Kawaii Mono ga Osuki. — 5 Ojisan wa Kawaii Mono ga Osuki. Episode 5 Subtitle Indonesia Sub November 1, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376040-7103-159256.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxMzKq8PR0yqKAWhcfssxyT6yxTnr7vjO0qKPAYmjlBwrAbamuCSb-ves_KyadrzpJhCXp1IoVSUfBqOUsRUeoIQz95-NSimUqsiV6-gvCeyWzrYW8qBoAVFhjS3z9-zLEQ9NyQ",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxMzKq8PR0yqKAWhcfssxyT6yxTnr7vjO0qKPAYmjlBwrAbamuCSb-ves_KyadrzpJhCXp1IoVSUfBqOUsRUeoIQz95-NSimUqsiV6-gvCeyWzrYW8qBoAVFhjS3z9-zLEQ9NyQ",
+      "synopsis": "Mitsutaka sengaja mendengar percakapan di bar. Kenta mengundang Mitsutaka ke tempatnya untuk minum.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/9Bd10diWPoO61FxKHCzV2HXKuaT.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F22dca005-0964-485b-b3af-109506829273%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F22dca005-0964-485b-b3af-109506829273%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/22dca005-0964-485b-b3af-109506829273/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F22dca005-0964-485b-b3af-109506829273%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/8i56qn0597b9",
+          "embedUrl": "https://www.mp4upload.com/embed-8i56qn0597b9.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/seape4lhy3i5",
+          "embedUrl": "https://www.mp4upload.com/embed-seape4lhy3i5.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/dwil4d8uxk4v",
+          "embedUrl": "https://www.mp4upload.com/embed-dwil4d8uxk4v.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxMzKq8PR0yqKAWhcfssxyT6yxTnr7vjO0qKPAYmjlBwrAbamuCSb-ves_KyadrzpJhCXp1IoVSUfBqOUsRUeoIQz95-NSimUqsiV6-gvCeyWzrYW8qBoAVFhjS3z9-zLEQ9NyQ",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxMzKq8PR0yqKAWhcfssxyT6yxTnr7vjO0qKPAYmjlBwrAbamuCSb-ves_KyadrzpJhCXp1IoVSUfBqOUsRUeoIQz95-NSimUqsiV6-gvCeyWzrYW8qBoAVFhjS3z9-zLEQ9NyQ"
         }
       ]
     },
     {
-      "number": 6.0,
-      "title": "6 Ojisan wa Kawaii Mono ga Osuki. Episode 6 Subtitle Indonesia Sub November 8, 2026",
+      "number": 6,
+      "title": "Ulang Tahun Ketua Oji dan Keponakannya",
       "duration": "24m",
-      "synopsis": "Ojisan wa Kawaii Mono ga Osuki. — 6 Ojisan wa Kawaii Mono ga Osuki. Episode 6 Subtitle Indonesia Sub November 8, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376040-7103-159256.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyL9lf26O60bEWUl_sC9okgfglP0U5FLe9sXh6F3gDJJ4GPW8O1oKeBm9cXtp2y7z1B5HO59qulw_Y5-45TYxHNWP2dyLyvJW3qRjKwy2UyBKq51ayamhIUq2P1IXOpPNiTYXXM",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyL9lf26O60bEWUl_sC9okgfglP0U5FLe9sXh6F3gDJJ4GPW8O1oKeBm9cXtp2y7z1B5HO59qulw_Y5-45TYxHNWP2dyLyvJW3qRjKwy2UyBKq51ayamhIUq2P1IXOpPNiTYXXM",
+      "synopsis": "Mitsutaka mengikuti kelas memasak pada hari ulang tahun Masumi. Wataru pergi berbelanja pakaian pada hari liburnya bersama Masumi.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/rcrMcCiaCfIXjDDqwuoMZ4w82fD.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5c536626-8e90-43d3-aa11-3f172ae4c122%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5c536626-8e90-43d3-aa11-3f172ae4c122%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/5c536626-8e90-43d3-aa11-3f172ae4c122/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5c536626-8e90-43d3-aa11-3f172ae4c122%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/7Lu6w1zdE",
+          "embedUrl": "https://player.abyssplayer.com/7Lu6w1zdE"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9cq9bmp25a15",
+          "embedUrl": "https://www.mp4upload.com/embed-9cq9bmp25a15.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0dppivafny3s",
+          "embedUrl": "https://www.mp4upload.com/embed-0dppivafny3s.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zusopv8cvflj",
+          "embedUrl": "https://www.mp4upload.com/embed-zusopv8cvflj.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyL9lf26O60bEWUl_sC9okgfglP0U5FLe9sXh6F3gDJJ4GPW8O1oKeBm9cXtp2y7z1B5HO59qulw_Y5-45TYxHNWP2dyLyvJW3qRjKwy2UyBKq51ayamhIUq2P1IXOpPNiTYXXM",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyL9lf26O60bEWUl_sC9okgfglP0U5FLe9sXh6F3gDJJ4GPW8O1oKeBm9cXtp2y7z1B5HO59qulw_Y5-45TYxHNWP2dyLyvJW3qRjKwy2UyBKq51ayamhIUq2P1IXOpPNiTYXXM"
         }
       ]
     },
     {
-      "number": 7.0,
-      "title": "7 Ojisan wa Kawaii Mono ga Osuki. Episode 7 Subtitle Indonesia Sub November 15, 2026",
+      "number": 7,
+      "title": "Kepala Oji dan Dunia Impian",
       "duration": "24m",
-      "synopsis": "Ojisan wa Kawaii Mono ga Osuki. — 7 Ojisan wa Kawaii Mono ga Osuki. Episode 7 Subtitle Indonesia Sub November 15, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376040-7103-159256.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzFZTcsOT66bpHh8ZyTPU6Lelfajt22B8BBNU6xscdmjzhwj8vLwd-ly7czGXJSH12zqvye6GzFmT2LWU8h4KtwcXa7Sd10PxFVumb4AfONU_9PzJa8nZjGawA5d5oDwUyKCY8",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzFZTcsOT66bpHh8ZyTPU6Lelfajt22B8BBNU6xscdmjzhwj8vLwd-ly7czGXJSH12zqvye6GzFmT2LWU8h4KtwcXa7Sd10PxFVumb4AfONU_9PzJa8nZjGawA5d5oDwUyKCY8",
+      "synopsis": "Wataru membeli hadiah dalam perjalanan bisnisnya. Mitsutaka pergi ke Kit D Land untuk pertunjukan panggung yang tiketnya dimenangkannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/nFr4sKeMtpS0u39HROY3Lo5Qi6Y.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c6ce8e6-d96e-48fa-be18-7865b1907a19%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c6ce8e6-d96e-48fa-be18-7865b1907a19%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/8c6ce8e6-d96e-48fa-be18-7865b1907a19/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c6ce8e6-d96e-48fa-be18-7865b1907a19%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/4b72s75Jx",
+          "embedUrl": "https://player.abyssplayer.com/4b72s75Jx"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0tkh53q2gyt8",
+          "embedUrl": "https://www.mp4upload.com/embed-0tkh53q2gyt8.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/m0xotthsw9n4",
+          "embedUrl": "https://www.mp4upload.com/embed-m0xotthsw9n4.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ae9badorq1jg",
+          "embedUrl": "https://www.mp4upload.com/embed-ae9badorq1jg.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzFZTcsOT66bpHh8ZyTPU6Lelfajt22B8BBNU6xscdmjzhwj8vLwd-ly7czGXJSH12zqvye6GzFmT2LWU8h4KtwcXa7Sd10PxFVumb4AfONU_9PzJa8nZjGawA5d5oDwUyKCY8",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzFZTcsOT66bpHh8ZyTPU6Lelfajt22B8BBNU6xscdmjzhwj8vLwd-ly7czGXJSH12zqvye6GzFmT2LWU8h4KtwcXa7Sd10PxFVumb4AfONU_9PzJa8nZjGawA5d5oDwUyKCY8"
         }
       ]
     },
     {
-      "number": 8.0,
-      "title": "8 Ojisan wa Kawaii Mono ga Osuki. Episode 8 Subtitle Indonesia Sub November 22, 2026",
+      "number": 8,
+      "title": "Ketua Oji dan Reuni Kelas",
       "duration": "24m",
-      "synopsis": "Ojisan wa Kawaii Mono ga Osuki. — 8 Ojisan wa Kawaii Mono ga Osuki. Episode 8 Subtitle Indonesia Sub November 22, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376040-7103-159256.jpg?resize=247,350",
-      "url": "https://vkspeed.com/embed-crn70bozsi3s.html",
-      "embedUrl": "https://vkspeed.com/embed-crn70bozsi3s.html",
+      "synopsis": "Mitsutaka menghadiri reuni sekolah menengahnya dan menghadapi trauma masa lalunya. Mitsutaka mengenakan setelan maskot.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/kftquYkSgcI6v2AEudLgq1nIN6D.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fea8b3cfb-5833-4ce7-b0b1-c830d08286b3%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fea8b3cfb-5833-4ce7-b0b1-c830d08286b3%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/ea8b3cfb-5833-4ce7-b0b1-c830d08286b3/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fea8b3cfb-5833-4ce7-b0b1-c830d08286b3%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://vkspeed.com/embed-crn70bozsi3s.html",
-          "embedUrl": "https://vkspeed.com/embed-crn70bozsi3s.html"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/bACoyNwB3",
+          "embedUrl": "https://player.abyssplayer.com/bACoyNwB3"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/o4xh9evsphjw",
+          "embedUrl": "https://www.mp4upload.com/embed-o4xh9evsphjw.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/u68j2sb1oy9s",
+          "embedUrl": "https://www.mp4upload.com/embed-u68j2sb1oy9s.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/w1wqr0z6kga3",
+          "embedUrl": "https://www.mp4upload.com/embed-w1wqr0z6kga3.html"
         }
       ]
     },
     {
-      "number": 9.0,
+      "number": 9,
       "title": "9 Ojisan wa Kawaii Mono ga Osuki. Episode 9 Subtitle Indonesia Sub November 29, 2026",
       "duration": "24m",
       "synopsis": "Ojisan wa Kawaii Mono ga Osuki. — 9 Ojisan wa Kawaii Mono ga Osuki. Episode 9 Subtitle Indonesia Sub November 29, 2026",
       "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376040-7103-159256.jpg?resize=247,350",
-      "url": "https://upbolt.to/e/u7cf5ixq058w",
-      "embedUrl": "https://upbolt.to/e/u7cf5ixq058w",
+      "url": "https://www.mp4upload.com/embed-1j9kos6ipsir.html",
+      "embedUrl": "https://www.mp4upload.com/embed-1j9kos6ipsir.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1j9kos6ipsir",
+          "embedUrl": "https://www.mp4upload.com/embed-1j9kos6ipsir.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://upbolt.to/e/u7cf5ixq058w",
-          "embedUrl": "https://upbolt.to/e/u7cf5ixq058w"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/va6lnij85pzv",
+          "embedUrl": "https://www.mp4upload.com/embed-va6lnij85pzv.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pvamew5vqcmk",
+          "embedUrl": "https://www.mp4upload.com/embed-pvamew5vqcmk.html"
         }
       ]
     },
     {
-      "number": 10.0,
+      "number": 10,
       "title": "10 Ojisan wa Kawaii Mono ga Osuki. Episode 10 Subtitle Indonesia Sub December 6, 2026",
       "duration": "24m",
       "synopsis": "Ojisan wa Kawaii Mono ga Osuki. — 10 Ojisan wa Kawaii Mono ga Osuki. Episode 10 Subtitle Indonesia Sub December 6, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376040-7103-159256.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dw-Yt-sSuKTzhHZOlPm6Tw7zIspFMCpbYsHYcwh8uqEP1Yln4A-IQpV1QjvIe5pktx4Sj0uX-ix8u17qGg6XZotzF9FQRR0w0XLNEOgPF8Aktzb0pkDUD7kS2_sVfu9ZwbTiPk",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw-Yt-sSuKTzhHZOlPm6Tw7zIspFMCpbYsHYcwh8uqEP1Yln4A-IQpV1QjvIe5pktx4Sj0uX-ix8u17qGg6XZotzF9FQRR0w0XLNEOgPF8Aktzb0pkDUD7kS2_sVfu9ZwbTiPk",
+      "thumbnail": "https://a2.mp4upload.com/i/03177/wq5v0ioi1bih.jpg",
+      "url": "https://www.mp4upload.com/embed-4boez1agjdff.html",
+      "embedUrl": "https://www.mp4upload.com/embed-4boez1agjdff.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4boez1agjdff",
+          "embedUrl": "https://www.mp4upload.com/embed-4boez1agjdff.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw-Yt-sSuKTzhHZOlPm6Tw7zIspFMCpbYsHYcwh8uqEP1Yln4A-IQpV1QjvIe5pktx4Sj0uX-ix8u17qGg6XZotzF9FQRR0w0XLNEOgPF8Aktzb0pkDUD7kS2_sVfu9ZwbTiPk",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw-Yt-sSuKTzhHZOlPm6Tw7zIspFMCpbYsHYcwh8uqEP1Yln4A-IQpV1QjvIe5pktx4Sj0uX-ix8u17qGg6XZotzF9FQRR0w0XLNEOgPF8Aktzb0pkDUD7kS2_sVfu9ZwbTiPk"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9arksjv15j48",
+          "embedUrl": "https://www.mp4upload.com/embed-9arksjv15j48.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/iqvla7u6rbf7",
+          "embedUrl": "https://www.mp4upload.com/embed-iqvla7u6rbf7.html"
         }
       ]
     },
     {
-      "number": 11.0,
+      "number": 11,
       "title": "New Episode Episode 11",
       "duration": "24m",
       "synopsis": "Ojisan wa Kawaii Mono ga Osuki. — New Episode Episode 11",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376040-7103-159256.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dw-Yt-sSuKTzhHZOlPm6Tw7zIspFMCpbYsHYcwh8uqEP1Yln4A-IQpV1QjvIe5pktx4Sj0uX-ix8u17qGg6XZotzF9FQRR0w0XLNEOgPF8Aktzb0pkDUD7kS2_sVfu9ZwbTiPk",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw-Yt-sSuKTzhHZOlPm6Tw7zIspFMCpbYsHYcwh8uqEP1Yln4A-IQpV1QjvIe5pktx4Sj0uX-ix8u17qGg6XZotzF9FQRR0w0XLNEOgPF8Aktzb0pkDUD7kS2_sVfu9ZwbTiPk",
+      "thumbnail": "https://a2.mp4upload.com/i/03190/rvbx85uocc56.jpg",
+      "url": "https://www.mp4upload.com/embed-pqt1hcfag5hg.html",
+      "embedUrl": "https://www.mp4upload.com/embed-pqt1hcfag5hg.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pqt1hcfag5hg",
+          "embedUrl": "https://www.mp4upload.com/embed-pqt1hcfag5hg.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw-Yt-sSuKTzhHZOlPm6Tw7zIspFMCpbYsHYcwh8uqEP1Yln4A-IQpV1QjvIe5pktx4Sj0uX-ix8u17qGg6XZotzF9FQRR0w0XLNEOgPF8Aktzb0pkDUD7kS2_sVfu9ZwbTiPk",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw-Yt-sSuKTzhHZOlPm6Tw7zIspFMCpbYsHYcwh8uqEP1Yln4A-IQpV1QjvIe5pktx4Sj0uX-ix8u17qGg6XZotzF9FQRR0w0XLNEOgPF8Aktzb0pkDUD7kS2_sVfu9ZwbTiPk"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/hntvsqlzbfyz",
+          "embedUrl": "https://www.mp4upload.com/embed-hntvsqlzbfyz.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ymcf9tf5cr0a",
+          "embedUrl": "https://www.mp4upload.com/embed-ymcf9tf5cr0a.html"
         }
       ]
     },
     {
-      "number": 12.0,
+      "number": 12,
       "title": "12 Ojisan wa Kawaii Mono ga Osuki. Episode 12 Subtitle Indonesia Sub December 20, 2026",
       "duration": "24m",
       "synopsis": "Ojisan wa Kawaii Mono ga Osuki. — 12 Ojisan wa Kawaii Mono ga Osuki. Episode 12 Subtitle Indonesia Sub December 20, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376040-7103-159256.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyYVWAm9_FR1nVKS5pLnvyA8uU1SSSQPwXSCmwfIhDx8AOSnQrrhR56tNQ-hzKgnZjXBkCBZ32is7p3hWq25R85dlkjBTC8y4NAeCKL1yv37olUkMNZqArPcZxFmFQ56CDZIgY",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyYVWAm9_FR1nVKS5pLnvyA8uU1SSSQPwXSCmwfIhDx8AOSnQrrhR56tNQ-hzKgnZjXBkCBZ32is7p3hWq25R85dlkjBTC8y4NAeCKL1yv37olUkMNZqArPcZxFmFQ56CDZIgY",
+      "thumbnail": "https://a2.mp4upload.com/i/03202/qwc4c39p0b5y.jpg",
+      "url": "https://www.mp4upload.com/embed-tgcfz85uf1ag.html",
+      "embedUrl": "https://www.mp4upload.com/embed-tgcfz85uf1ag.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/tgcfz85uf1ag",
+          "embedUrl": "https://www.mp4upload.com/embed-tgcfz85uf1ag.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xhryg26bi1be",
+          "embedUrl": "https://www.mp4upload.com/embed-xhryg26bi1be.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/r59a9ij8upt0",
+          "embedUrl": "https://www.mp4upload.com/embed-r59a9ij8upt0.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyYVWAm9_FR1nVKS5pLnvyA8uU1SSSQPwXSCmwfIhDx8AOSnQrrhR56tNQ-hzKgnZjXBkCBZ32is7p3hWq25R85dlkjBTC8y4NAeCKL1yv37olUkMNZqArPcZxFmFQ56CDZIgY",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyYVWAm9_FR1nVKS5pLnvyA8uU1SSSQPwXSCmwfIhDx8AOSnQrrhR56tNQ-hzKgnZjXBkCBZ32is7p3hWq25R85dlkjBTC8y4NAeCKL1yv37olUkMNZqArPcZxFmFQ56CDZIgY"
         }

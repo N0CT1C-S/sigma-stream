@@ -5,222 +5,640 @@
   "episodes": [
     {
       "number": 1.0,
-      "title": "Replica datte, Koi wo Suru. Episode 1 Subtitle Indonesia",
+      "title": "Replika yang Tidak Pernah Bermimpi",
       "duration": "24m",
-      "synopsis": "Replica datte, Koi wo Suru. — Replica datte, Koi wo Suru. Episode 1 Subtitle Indonesia",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzk2m4Gy_-AkAGrbF_Nub5p6hjwaUMHxvwNmheDmJTAsPnrChFk92filTD4nyaMJubdGSaF4x1L2koU9X_j_TMzQRbF_RS1CSbgWl88iTd-q8F_RXtMs9C_xzhKpNbMnIafeMiK&origin=",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzk2m4Gy_-AkAGrbF_Nub5p6hjwaUMHxvwNmheDmJTAsPnrChFk92filTD4nyaMJubdGSaF4x1L2koU9X_j_TMzQRbF_RS1CSbgWl88iTd-q8F_RXtMs9C_xzhKpNbMnIafeMiK&origin=",
+      "synopsis": "Replika Nao bersekolah di tempat Sunao ketika bintang bola basket Shuya bergabung dengan klub sastra.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/xAa1BkONYfbXkw5HyL9zEB2AEyt.jpg",
+      "url": "https://www.mp4upload.com/embed-2lgobh2lw4nt.html",
+      "embedUrl": "https://www.mp4upload.com/embed-2lgobh2lw4nt.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/4a7e-1775578036032.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/4a7e-1775578036032.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/2lgobh2lw4nt",
+          "embedUrl": "https://www.mp4upload.com/embed-2lgobh2lw4nt.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/f5c0xk82wjib",
+          "embedUrl": "https://www.mp4upload.com/embed-f5c0xk82wjib.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/bzhfhkfkq4lm",
+          "embedUrl": "https://www.mp4upload.com/embed-bzhfhkfkq4lm.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzk2m4Gy_-AkAGrbF_Nub5p6hjwaUMHxvwNmheDmJTAsPnrChFk92filTD4nyaMJubdGSaF4x1L2koU9X_j_TMzQRbF_RS1CSbgWl88iTd-q8F_RXtMs9C_xzhKpNbMnIafeMiK&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzk2m4Gy_-AkAGrbF_Nub5p6hjwaUMHxvwNmheDmJTAsPnrChFk92filTD4nyaMJubdGSaF4x1L2koU9X_j_TMzQRbF_RS1CSbgWl88iTd-q8F_RXtMs9C_xzhKpNbMnIafeMiK&origin="
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzk2m4Gy_-AkAGrbF_Nub5p6hjwaUMHxvwNmheDmJTAsPnrChFk92filTD4nyaMJubdGSaF4x1L2koU9X_j_TMzQRbF_RS1CSbgWl88iTd-q8F_RXtMs9C_xzhKpNbMnIafeMiK&origin=",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 2.0,
-      "title": "Replica datte, Koi wo Suru. Episode 2 Subtitle Indonesia",
+      "title": "Replika Melewatkan Sekolah",
       "duration": "24m",
-      "synopsis": "Replica datte, Koi wo Suru. — Replica datte, Koi wo Suru. Episode 2 Subtitle Indonesia",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzip2KzAV5wH74zIgfQErCfGd7LlsdvH7pQLa51rU1A4K3d548i4WYg2v27_QbjAXIuuQGnCIyomRFiNpo094c8e1km7lH1My5dh9MM0ZdrkIW120P0pq-XXHGEd_EHVsvkibc",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzip2KzAV5wH74zIgfQErCfGd7LlsdvH7pQLa51rU1A4K3d548i4WYg2v27_QbjAXIuuQGnCIyomRFiNpo094c8e1km7lH1My5dh9MM0ZdrkIW120P0pq-XXHGEd_EHVsvkibc",
+      "synopsis": "Sehari setelah karyawisata, Shuya mengajak Nao membolos dari sekolah untuk pertama kalinya dalam hidupnya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/to7deC08uXm24H7w4OQLUPnxe5.jpg",
+      "url": "https://www.mp4upload.com/embed-g8cwjoohwurt.html",
+      "embedUrl": "https://www.mp4upload.com/embed-g8cwjoohwurt.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/45be-1776184719200.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/45be-1776184719200.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/g8cwjoohwurt",
+          "embedUrl": "https://www.mp4upload.com/embed-g8cwjoohwurt.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/v2vtrjyxlozh",
+          "embedUrl": "https://www.mp4upload.com/embed-v2vtrjyxlozh.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/ds4u31vpanuj",
+          "embedUrl": "https://www.mp4upload.com/embed-ds4u31vpanuj.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzip2KzAV5wH74zIgfQErCfGd7LlsdvH7pQLa51rU1A4K3d548i4WYg2v27_QbjAXIuuQGnCIyomRFiNpo094c8e1km7lH1My5dh9MM0ZdrkIW120P0pq-XXHGEd_EHVsvkibc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzip2KzAV5wH74zIgfQErCfGd7LlsdvH7pQLa51rU1A4K3d548i4WYg2v27_QbjAXIuuQGnCIyomRFiNpo094c8e1km7lH1My5dh9MM0ZdrkIW120P0pq-XXHGEd_EHVsvkibc"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzip2KzAV5wH74zIgfQErCfGd7LlsdvH7pQLa51rU1A4K3d548i4WYg2v27_QbjAXIuuQGnCIyomRFiNpo094c8e1km7lH1My5dh9MM0ZdrkIW120P0pq-XXHGEd_EHVsvkibc",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 3.0,
-      "title": "Replica datte, Koi wo Suru. Episode 3 Subtitle Indonesia",
+      "title": "Replika Bingung",
       "duration": "24m",
-      "synopsis": "Replica datte, Koi wo Suru. — Replica datte, Koi wo Suru. Episode 3 Subtitle Indonesia",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzrvXAMlA_MHb1JM05VVRhkN9qcgkN_EzPyAg3YBq6m_pIW0v1b5ALM7tLuYgQBvLEh9HMYEOYjDRDa1MJoTMT3D3fJvApKzQ37WHqM_YjYrrMqzbIcXStOEenm3fmuCpb-Foo&origin=",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzrvXAMlA_MHb1JM05VVRhkN9qcgkN_EzPyAg3YBq6m_pIW0v1b5ALM7tLuYgQBvLEh9HMYEOYjDRDa1MJoTMT3D3fJvApKzQ37WHqM_YjYrrMqzbIcXStOEenm3fmuCpb-Foo&origin=",
+      "synopsis": "Saat Nao akhirnya kembali ke sekolah, Shuya mengetahui rahasianya. Lalu dia menjatuhkan bom lagi padanya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/3HXoqqQaksGMHBCbxuRM3olXgdv.jpg",
+      "url": "https://www.mp4upload.com/embed-6rkepbw27ba8.html",
+      "embedUrl": "https://www.mp4upload.com/embed-6rkepbw27ba8.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/0c8a-1776785625391.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/0c8a-1776785625391.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/6rkepbw27ba8",
+          "embedUrl": "https://www.mp4upload.com/embed-6rkepbw27ba8.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/qmc74a5330dj",
+          "embedUrl": "https://www.mp4upload.com/embed-qmc74a5330dj.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/xzibzkj58e12",
+          "embedUrl": "https://www.mp4upload.com/embed-xzibzkj58e12.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzrvXAMlA_MHb1JM05VVRhkN9qcgkN_EzPyAg3YBq6m_pIW0v1b5ALM7tLuYgQBvLEh9HMYEOYjDRDa1MJoTMT3D3fJvApKzQ37WHqM_YjYrrMqzbIcXStOEenm3fmuCpb-Foo&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzrvXAMlA_MHb1JM05VVRhkN9qcgkN_EzPyAg3YBq6m_pIW0v1b5ALM7tLuYgQBvLEh9HMYEOYjDRDa1MJoTMT3D3fJvApKzQ37WHqM_YjYrrMqzbIcXStOEenm3fmuCpb-Foo&origin="
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzrvXAMlA_MHb1JM05VVRhkN9qcgkN_EzPyAg3YBq6m_pIW0v1b5ALM7tLuYgQBvLEh9HMYEOYjDRDa1MJoTMT3D3fJvApKzQ37WHqM_YjYrrMqzbIcXStOEenm3fmuCpb-Foo&origin=",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 4.0,
-      "title": "Replica datte, Koi wo Suru. Episode 4 Subtitle Indonesia",
+      "title": "Replika Menangis",
       "duration": "24m",
-      "synopsis": "Replica datte, Koi wo Suru. — Replica datte, Koi wo Suru. Episode 4 Subtitle Indonesia",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzu1-kAhTvMBCqrn_FyTrh7pQL3mH2w6rt0-FCWzY5btcR02eRbrSly_yi_TIZ1R321MfsoYbx9q0pB1DhEbGHWKO3wXpuMlTi-NSuAxDIspkoEmtJ3xg2hdZcYIlHM_VPJLFi7",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzu1-kAhTvMBCqrn_FyTrh7pQL3mH2w6rt0-FCWzY5btcR02eRbrSly_yi_TIZ1R321MfsoYbx9q0pB1DhEbGHWKO3wXpuMlTi-NSuAxDIspkoEmtJ3xg2hdZcYIlHM_VPJLFi7",
+      "synopsis": "Aki, replika Shuya, diperintahkan untuk melakukan pembalasan dengan kekerasan. Will Nao be able to convince him otherwise?",
+      "thumbnail": "https://image.tmdb.org/t/p/original/7af7bXZ5TK23XtsdRUscJl1PvTJ.jpg",
+      "url": "https://www.mp4upload.com/embed-3epu7ym6kxlo.html",
+      "embedUrl": "https://www.mp4upload.com/embed-3epu7ym6kxlo.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/2b67-1777391754133.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/2b67-1777391754133.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/3epu7ym6kxlo",
+          "embedUrl": "https://www.mp4upload.com/embed-3epu7ym6kxlo.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/wwhit3j2b56w",
+          "embedUrl": "https://www.mp4upload.com/embed-wwhit3j2b56w.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/tfx66xmleca4",
+          "embedUrl": "https://www.mp4upload.com/embed-tfx66xmleca4.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzu1-kAhTvMBCqrn_FyTrh7pQL3mH2w6rt0-FCWzY5btcR02eRbrSly_yi_TIZ1R321MfsoYbx9q0pB1DhEbGHWKO3wXpuMlTi-NSuAxDIspkoEmtJ3xg2hdZcYIlHM_VPJLFi7",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzu1-kAhTvMBCqrn_FyTrh7pQL3mH2w6rt0-FCWzY5btcR02eRbrSly_yi_TIZ1R321MfsoYbx9q0pB1DhEbGHWKO3wXpuMlTi-NSuAxDIspkoEmtJ3xg2hdZcYIlHM_VPJLFi7"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzu1-kAhTvMBCqrn_FyTrh7pQL3mH2w6rt0-FCWzY5btcR02eRbrSly_yi_TIZ1R321MfsoYbx9q0pB1DhEbGHWKO3wXpuMlTi-NSuAxDIspkoEmtJ3xg2hdZcYIlHM_VPJLFi7",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 5.0,
-      "title": "Replica datte, Koi wo Suru. Episode 5 Subtitle Indonesia",
+      "title": "Replika Mimpi",
       "duration": "24m",
-      "synopsis": "Replica datte, Koi wo Suru. — Replica datte, Koi wo Suru. Episode 5 Subtitle Indonesia",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dztrsGRq30G0OIQgTWCP1i5fxmtIXv_JKyJ_ImFJzbq6i2VKX8uozkAoCX80v5Q4sgPDA0MlMYdnH1VBdrtoTHR4ZspMdp9_iO_3H7jkcijU0cSxlU9Xa28iME29XoYKjuqXqRS",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dztrsGRq30G0OIQgTWCP1i5fxmtIXv_JKyJ_ImFJzbq6i2VKX8uozkAoCX80v5Q4sgPDA0MlMYdnH1VBdrtoTHR4ZspMdp9_iO_3H7jkcijU0cSxlU9Xa28iME29XoYKjuqXqRS",
+      "synopsis": "Nao hidup kembali setelah kereta yang melaju membunuhnya. Namun peristiwa tersebut memicu krisis eksistensial.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/olp1rkt7xqZrWirBHcQhUTy8tyk.jpg",
+      "url": "https://www.mp4upload.com/embed-3yllb2a34xxv.html",
+      "embedUrl": "https://www.mp4upload.com/embed-3yllb2a34xxv.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/3229-1777998121550.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/3229-1777998121550.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/3yllb2a34xxv",
+          "embedUrl": "https://www.mp4upload.com/embed-3yllb2a34xxv.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/08l5v0jl3kts",
+          "embedUrl": "https://www.mp4upload.com/embed-08l5v0jl3kts.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/thbt73hhwf4g",
+          "embedUrl": "https://www.mp4upload.com/embed-thbt73hhwf4g.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dztrsGRq30G0OIQgTWCP1i5fxmtIXv_JKyJ_ImFJzbq6i2VKX8uozkAoCX80v5Q4sgPDA0MlMYdnH1VBdrtoTHR4ZspMdp9_iO_3H7jkcijU0cSxlU9Xa28iME29XoYKjuqXqRS",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dztrsGRq30G0OIQgTWCP1i5fxmtIXv_JKyJ_ImFJzbq6i2VKX8uozkAoCX80v5Q4sgPDA0MlMYdnH1VBdrtoTHR4ZspMdp9_iO_3H7jkcijU0cSxlU9Xa28iME29XoYKjuqXqRS"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dztrsGRq30G0OIQgTWCP1i5fxmtIXv_JKyJ_ImFJzbq6i2VKX8uozkAoCX80v5Q4sgPDA0MlMYdnH1VBdrtoTHR4ZspMdp9_iO_3H7jkcijU0cSxlU9Xa28iME29XoYKjuqXqRS",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 6.0,
-      "title": "Replica datte, Koi wo Suru. Episode 6 Subtitle Indonesia",
+      "title": "Replika Terguncang",
       "duration": "24m",
-      "synopsis": "Replica datte, Koi wo Suru. — Replica datte, Koi wo Suru. Episode 6 Subtitle Indonesia",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwPREvC7pLVy-9NCDffxNvkVmDtJ_I0moImQEdF7Kth0cuBWj11fkIFeqwxuHFH1T5y3hsdeLmbiATebw5uRqfMr7Y8KRDF7QiSZG96a7vrieIlZDM8RO6jFvZn6no4AggnsPHb",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwPREvC7pLVy-9NCDffxNvkVmDtJ_I0moImQEdF7Kth0cuBWj11fkIFeqwxuHFH1T5y3hsdeLmbiATebw5uRqfMr7Y8KRDF7QiSZG96a7vrieIlZDM8RO6jFvZn6no4AggnsPHb",
+      "synopsis": "Nao mengetahui klub sastra mungkin dibubarkan. Kemudian sosok misterius mengancam akan membeberkan rahasianya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/hHlkzYpuVMa2kNCz2Zn76hLzyDE.jpg",
+      "url": "https://www.mp4upload.com/embed-do2rwr26qnm3.html",
+      "embedUrl": "https://www.mp4upload.com/embed-do2rwr26qnm3.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/8652-1778601965095.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/8652-1778601965095.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/do2rwr26qnm3",
+          "embedUrl": "https://www.mp4upload.com/embed-do2rwr26qnm3.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/mf9pp9vw7ucj",
+          "embedUrl": "https://www.mp4upload.com/embed-mf9pp9vw7ucj.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/uuie100t5t1c",
+          "embedUrl": "https://www.mp4upload.com/embed-uuie100t5t1c.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwPREvC7pLVy-9NCDffxNvkVmDtJ_I0moImQEdF7Kth0cuBWj11fkIFeqwxuHFH1T5y3hsdeLmbiATebw5uRqfMr7Y8KRDF7QiSZG96a7vrieIlZDM8RO6jFvZn6no4AggnsPHb",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwPREvC7pLVy-9NCDffxNvkVmDtJ_I0moImQEdF7Kth0cuBWj11fkIFeqwxuHFH1T5y3hsdeLmbiATebw5uRqfMr7Y8KRDF7QiSZG96a7vrieIlZDM8RO6jFvZn6no4AggnsPHb"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwPREvC7pLVy-9NCDffxNvkVmDtJ_I0moImQEdF7Kth0cuBWj11fkIFeqwxuHFH1T5y3hsdeLmbiATebw5uRqfMr7Y8KRDF7QiSZG96a7vrieIlZDM8RO6jFvZn6no4AggnsPHb",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 7.0,
-      "title": "Replica datte, Koi wo Suru. Episode 7 Subtitle Indonesia",
+      "title": "Pencarian Replika",
       "duration": "24m",
       "synopsis": "Replica datte, Koi wo Suru. — Replica datte, Koi wo Suru. Episode 7 Subtitle Indonesia",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyBFA7cn7m8dl6NshrmouO1hAVr_qjY_Sf5RkAnbMkCWtnGKE5AX5ZkHhdsi9du-P1kROR4YE1cY4jC3rBz6S1bidHTG_IfxD2btnuSXmMCOORbITLfenS35uOJ3sPOqh39Uj4",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyBFA7cn7m8dl6NshrmouO1hAVr_qjY_Sf5RkAnbMkCWtnGKE5AX5ZkHhdsi9du-P1kROR4YE1cY4jC3rBz6S1bidHTG_IfxD2btnuSXmMCOORbITLfenS35uOJ3sPOqh39Uj4",
+      "thumbnail": "https://image.tmdb.org/t/p/original/sHibP5NLFQkRFcB5ovsx4TSDBCB.jpg",
+      "url": "https://www.mp4upload.com/embed-iv036jfjnsdm.html",
+      "embedUrl": "https://www.mp4upload.com/embed-iv036jfjnsdm.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/5t4wljgb4u83",
+          "embedUrl": "https://www.mp4upload.com/embed-5t4wljgb4u83.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/m2ustvahbctv",
+          "embedUrl": "https://www.mp4upload.com/embed-m2ustvahbctv.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/iv036jfjnsdm",
+          "embedUrl": "https://www.mp4upload.com/embed-iv036jfjnsdm.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyBFA7cn7m8dl6NshrmouO1hAVr_qjY_Sf5RkAnbMkCWtnGKE5AX5ZkHhdsi9du-P1kROR4YE1cY4jC3rBz6S1bidHTG_IfxD2btnuSXmMCOORbITLfenS35uOJ3sPOqh39Uj4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyBFA7cn7m8dl6NshrmouO1hAVr_qjY_Sf5RkAnbMkCWtnGKE5AX5ZkHhdsi9du-P1kROR4YE1cY4jC3rBz6S1bidHTG_IfxD2btnuSXmMCOORbITLfenS35uOJ3sPOqh39Uj4"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyBFA7cn7m8dl6NshrmouO1hAVr_qjY_Sf5RkAnbMkCWtnGKE5AX5ZkHhdsi9du-P1kROR4YE1cY4jC3rBz6S1bidHTG_IfxD2btnuSXmMCOORbITLfenS35uOJ3sPOqh39Uj4",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 8.0,
-      "title": "Replica datte, Koi wo Suru. Episode 8 Subtitle Indonesia",
+      "title": "Sebuah Replika Berantakan",
       "duration": "24m",
       "synopsis": "Replica datte, Koi wo Suru. — Replica datte, Koi wo Suru. Episode 8 Subtitle Indonesia",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyZmwvaB_V4Jfw0E4kNizj6AV6Kiy_CkI8FYFaofo6vHF-Jj9RxZqiS7Yx_BRU22NFPEfVVoGgo51MXBWmEC5rGQkYZjNnLsxFof9L8U6rdN_0shbEufqSmRyhyMKis6ukVdWud",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyZmwvaB_V4Jfw0E4kNizj6AV6Kiy_CkI8FYFaofo6vHF-Jj9RxZqiS7Yx_BRU22NFPEfVVoGgo51MXBWmEC5rGQkYZjNnLsxFof9L8U6rdN_0shbEufqSmRyhyMKis6ukVdWud",
+      "thumbnail": "https://image.tmdb.org/t/p/original/saEQmFSIghLx8GgQsGW8VQlOuZL.jpg",
+      "url": "https://www.mp4upload.com/embed-59dhbkwf4b02.html",
+      "embedUrl": "https://www.mp4upload.com/embed-59dhbkwf4b02.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/16b5-1779812178304.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/16b5-1779812178304.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/59dhbkwf4b02",
+          "embedUrl": "https://www.mp4upload.com/embed-59dhbkwf4b02.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/oj9rocicqe07",
+          "embedUrl": "https://www.mp4upload.com/embed-oj9rocicqe07.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/1298iktdl0x8",
+          "embedUrl": "https://www.mp4upload.com/embed-1298iktdl0x8.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyZmwvaB_V4Jfw0E4kNizj6AV6Kiy_CkI8FYFaofo6vHF-Jj9RxZqiS7Yx_BRU22NFPEfVVoGgo51MXBWmEC5rGQkYZjNnLsxFof9L8U6rdN_0shbEufqSmRyhyMKis6ukVdWud",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyZmwvaB_V4Jfw0E4kNizj6AV6Kiy_CkI8FYFaofo6vHF-Jj9RxZqiS7Yx_BRU22NFPEfVVoGgo51MXBWmEC5rGQkYZjNnLsxFof9L8U6rdN_0shbEufqSmRyhyMKis6ukVdWud"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyZmwvaB_V4Jfw0E4kNizj6AV6Kiy_CkI8FYFaofo6vHF-Jj9RxZqiS7Yx_BRU22NFPEfVVoGgo51MXBWmEC5rGQkYZjNnLsxFof9L8U6rdN_0shbEufqSmRyhyMKis6ukVdWud",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 9.0,
-      "title": "Replica datte, Koi wo Suru. Episode 9 Subtitle Indonesia",
+      "title": "Replika Hilang",
       "duration": "24m",
       "synopsis": "Replica datte, Koi wo Suru. — Replica datte, Koi wo Suru. Episode 9 Subtitle Indonesia",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyobrzw378LQOAUjns10Y1QxDhvjgs9LPJUzvihAqLAvnPlD9kAOily_-CFcupPQz1oW1bSn_Vh6YUdvIZiu8ugdIM-_5DtEzrlu0euQ3WCAKUu6LMumCMYHkL1B9Foy6u3Zkf2",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyobrzw378LQOAUjns10Y1QxDhvjgs9LPJUzvihAqLAvnPlD9kAOily_-CFcupPQz1oW1bSn_Vh6YUdvIZiu8ugdIM-_5DtEzrlu0euQ3WCAKUu6LMumCMYHkL1B9Foy6u3Zkf2",
+      "thumbnail": "https://image.tmdb.org/t/p/original/gdggDcvd0rmWsxLHLkGVAAeBmdC.jpg",
+      "url": "https://www.mp4upload.com/embed-5c92pcb4kanj.html",
+      "embedUrl": "https://www.mp4upload.com/embed-5c92pcb4kanj.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/19e8-1780416205219.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/19e8-1780416205219.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/5c92pcb4kanj",
+          "embedUrl": "https://www.mp4upload.com/embed-5c92pcb4kanj.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/gg59alr2p1v9",
+          "embedUrl": "https://www.mp4upload.com/embed-gg59alr2p1v9.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/2xoyw4n7st2r",
+          "embedUrl": "https://www.mp4upload.com/embed-2xoyw4n7st2r.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyobrzw378LQOAUjns10Y1QxDhvjgs9LPJUzvihAqLAvnPlD9kAOily_-CFcupPQz1oW1bSn_Vh6YUdvIZiu8ugdIM-_5DtEzrlu0euQ3WCAKUu6LMumCMYHkL1B9Foy6u3Zkf2",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyobrzw378LQOAUjns10Y1QxDhvjgs9LPJUzvihAqLAvnPlD9kAOily_-CFcupPQz1oW1bSn_Vh6YUdvIZiu8ugdIM-_5DtEzrlu0euQ3WCAKUu6LMumCMYHkL1B9Foy6u3Zkf2"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyobrzw378LQOAUjns10Y1QxDhvjgs9LPJUzvihAqLAvnPlD9kAOily_-CFcupPQz1oW1bSn_Vh6YUdvIZiu8ugdIM-_5DtEzrlu0euQ3WCAKUu6LMumCMYHkL1B9Foy6u3Zkf2",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 10.0,
-      "title": "Replica datte, Koi wo Suru. Episode 10 Subtitle Indonesia",
+      "title": "Replika Tersandung",
       "duration": "24m",
-      "synopsis": "Replica datte, Koi wo Suru. — Replica datte, Koi wo Suru. Episode 10 Subtitle Indonesia",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxrXKQ7e6Z1xUxyWZ6z3FbL6wbamoS3RaFSs36mj5S2v9Dbg5Iv4YKMTrYpj2Wrg_NKJXUH4nDsyny8rdsfgKv7EkqbD-5wt7ayzZWEfEe1yk8vPpsu1UHw3SJNO75K_jivZBVu",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxrXKQ7e6Z1xUxyWZ6z3FbL6wbamoS3RaFSs36mj5S2v9Dbg5Iv4YKMTrYpj2Wrg_NKJXUH4nDsyny8rdsfgKv7EkqbD-5wt7ayzZWEfEe1yk8vPpsu1UHw3SJNO75K_jivZBVu",
+      "synopsis": "Nao terjebak di rumah saat Sunao di sekolah, sampai Aki mentraktir Nao jalan-jalan ke sumber air panas.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/l5kdnqsRqpEySDwSQR2L213eqTa.jpg",
+      "url": "https://www.mp4upload.com/embed-h08mym477dzs.html",
+      "embedUrl": "https://www.mp4upload.com/embed-h08mym477dzs.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/7b62-1781042673133.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/7b62-1781042673133.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/h08mym477dzs",
+          "embedUrl": "https://www.mp4upload.com/embed-h08mym477dzs.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/gh62xj00wl7u",
+          "embedUrl": "https://www.mp4upload.com/embed-gh62xj00wl7u.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/ojuxbfy9arhn",
+          "embedUrl": "https://www.mp4upload.com/embed-ojuxbfy9arhn.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxrXKQ7e6Z1xUxyWZ6z3FbL6wbamoS3RaFSs36mj5S2v9Dbg5Iv4YKMTrYpj2Wrg_NKJXUH4nDsyny8rdsfgKv7EkqbD-5wt7ayzZWEfEe1yk8vPpsu1UHw3SJNO75K_jivZBVu",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxrXKQ7e6Z1xUxyWZ6z3FbL6wbamoS3RaFSs36mj5S2v9Dbg5Iv4YKMTrYpj2Wrg_NKJXUH4nDsyny8rdsfgKv7EkqbD-5wt7ayzZWEfEe1yk8vPpsu1UHw3SJNO75K_jivZBVu"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxrXKQ7e6Z1xUxyWZ6z3FbL6wbamoS3RaFSs36mj5S2v9Dbg5Iv4YKMTrYpj2Wrg_NKJXUH4nDsyny8rdsfgKv7EkqbD-5wt7ayzZWEfEe1yk8vPpsu1UHw3SJNO75K_jivZBVu",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 11.0,
-      "title": "Replica datte, Koi wo Suru. Episode 11 Subtitle Indonesia",
+      "title": "Sebuah Replika Perjalanan",
       "duration": "24m",
-      "synopsis": "Replica datte, Koi wo Suru. — Replica datte, Koi wo Suru. Episode 11 Subtitle Indonesia",
-      "thumbnail": "",
-      "url": "https://s3.kotakanimeid.link/video-embed/?vid=TndsUytJanpnRnYrQk0xRnEwR1VzSnI1bHpwMW5GQ1lQcFBMQk5HM3lDTzZOQmxMR3FPeU9WL3NmVFdTS0RMNGFCZWxvMmtzL0VGMHZsekxQZUJwd202eUswMGQrUTY1ZU9OTVJDWWVQZU1oa3RMTU1rWWRnQmp4U1JTTmJUV3JJYlVFOWhQNlVoK3M5dnY5WVRFelNBTTlaRlBCMHFhbUtIYXg3U2g2TXk2V0JwSE5xYWlhcFFHeVZCVHVSV25sNXRTWE04VmM0K0JHOVZiMjdOeFV5amtpenhOaklqdzhMaDRQclpQSk5vOUIyMGJ0TCtSZ3ZiMy9lRXhiOHdjbmpRYUpBQ3oxczh1K2Y3bWprMXBMdlV1T1YzcmFDOTI2bEkxMmpIc1JUKzNmWC91eUF5V0FKa3J2d2tnUHJjcHovSUtSNHNGZFlFMmNiMEJwa0I3YlplZEx2Q1lhQ2thNll4enJQandHUS9CVFpKNEpBMk14ckhneDZUeW1DejVoaEhVbUJOckpvd1Y1cXJvNGpyTHpwUW81VS9tamxjaHNzbVFqb2RTY3ZBNVhCM1QxOENpTU5ER3RGYWdRQ0wyMDYwU1E0TVJTTng2TWJnPT0",
-      "embedUrl": "https://s3.kotakanimeid.link/video-embed/?vid=TndsUytJanpnRnYrQk0xRnEwR1VzSnI1bHpwMW5GQ1lQcFBMQk5HM3lDTzZOQmxMR3FPeU9WL3NmVFdTS0RMNGFCZWxvMmtzL0VGMHZsekxQZUJwd202eUswMGQrUTY1ZU9OTVJDWWVQZU1oa3RMTU1rWWRnQmp4U1JTTmJUV3JJYlVFOWhQNlVoK3M5dnY5WVRFelNBTTlaRlBCMHFhbUtIYXg3U2g2TXk2V0JwSE5xYWlhcFFHeVZCVHVSV25sNXRTWE04VmM0K0JHOVZiMjdOeFV5amtpenhOaklqdzhMaDRQclpQSk5vOUIyMGJ0TCtSZ3ZiMy9lRXhiOHdjbmpRYUpBQ3oxczh1K2Y3bWprMXBMdlV1T1YzcmFDOTI2bEkxMmpIc1JUKzNmWC91eUF5V0FKa3J2d2tnUHJjcHovSUtSNHNGZFlFMmNiMEJwa0I3YlplZEx2Q1lhQ2thNll4enJQandHUS9CVFpKNEpBMk14ckhneDZUeW1DejVoaEhVbUJOckpvd1Y1cXJvNGpyTHpwUW81VS9tamxjaHNzbVFqb2RTY3ZBNVhCM1QxOENpTU5ER3RGYWdRQ0wyMDYwU1E0TVJTTng2TWJnPT0",
+      "synopsis": "Saat Sunao dan Shuya berkeliling Kyoto dalam perjalanan sekolah mereka, Nao dan Aki memulai perjalanan ke kampung halaman Ryo.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/mMu0dHMRuAF9XNRRHmlyrcMRj6F.jpg",
+      "url": "https://www.mp4upload.com/embed-f9gfbbi335f9.html",
+      "embedUrl": "https://www.mp4upload.com/embed-f9gfbbi335f9.html",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/7kr5o1hrqzz7",
+          "embedUrl": "https://www.mp4upload.com/embed-7kr5o1hrqzz7.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://s3.kotakanimeid.link/video-embed/?vid=TndsUytJanpnRnYrQk0xRnEwR1VzSnI1bHpwMW5GQ1lQcFBMQk5HM3lDTzZOQmxMR3FPeU9WL3NmVFdTS0RMNGFCZWxvMmtzL0VGMHZsekxQZUJwd202eUswMGQrUTY1ZU9OTVJDWWVQZU1oa3RMTU1rWWRnQmp4U1JTTmJUV3JJYlVFOWhQNlVoK3M5dnY5WVRFelNBTTlaRlBCMHFhbUtIYXg3U2g2TXk2V0JwSE5xYWlhcFFHeVZCVHVSV25sNXRTWE04VmM0K0JHOVZiMjdOeFV5amtpenhOaklqdzhMaDRQclpQSk5vOUIyMGJ0TCtSZ3ZiMy9lRXhiOHdjbmpRYUpBQ3oxczh1K2Y3bWprMXBMdlV1T1YzcmFDOTI2bEkxMmpIc1JUKzNmWC91eUF5V0FKa3J2d2tnUHJjcHovSUtSNHNGZFlFMmNiMEJwa0I3YlplZEx2Q1lhQ2thNll4enJQandHUS9CVFpKNEpBMk14ckhneDZUeW1DejVoaEhVbUJOckpvd1Y1cXJvNGpyTHpwUW81VS9tamxjaHNzbVFqb2RTY3ZBNVhCM1QxOENpTU5ER3RGYWdRQ0wyMDYwU1E0TVJTTng2TWJnPT0",
-          "embedUrl": "https://s3.kotakanimeid.link/video-embed/?vid=TndsUytJanpnRnYrQk0xRnEwR1VzSnI1bHpwMW5GQ1lQcFBMQk5HM3lDTzZOQmxMR3FPeU9WL3NmVFdTS0RMNGFCZWxvMmtzL0VGMHZsekxQZUJwd202eUswMGQrUTY1ZU9OTVJDWWVQZU1oa3RMTU1rWWRnQmp4U1JTTmJUV3JJYlVFOWhQNlVoK3M5dnY5WVRFelNBTTlaRlBCMHFhbUtIYXg3U2g2TXk2V0JwSE5xYWlhcFFHeVZCVHVSV25sNXRTWE04VmM0K0JHOVZiMjdOeFV5amtpenhOaklqdzhMaDRQclpQSk5vOUIyMGJ0TCtSZ3ZiMy9lRXhiOHdjbmpRYUpBQ3oxczh1K2Y3bWprMXBMdlV1T1YzcmFDOTI2bEkxMmpIc1JUKzNmWC91eUF5V0FKa3J2d2tnUHJjcHovSUtSNHNGZFlFMmNiMEJwa0I3YlplZEx2Q1lhQ2thNll4enJQandHUS9CVFpKNEpBMk14ckhneDZUeW1DejVoaEhVbUJOckpvd1Y1cXJvNGpyTHpwUW81VS9tamxjaHNzbVFqb2RTY3ZBNVhCM1QxOENpTU5ER3RGYWdRQ0wyMDYwU1E0TVJTTng2TWJnPT0"
+          "url": "https://www.mp4upload.com/8uqhc9qy4x0i",
+          "embedUrl": "https://www.mp4upload.com/embed-8uqhc9qy4x0i.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/f9gfbbi335f9",
+          "embedUrl": "https://www.mp4upload.com/embed-f9gfbbi335f9.html",
+          "bitrate": "",
+          "label": "480p SD"
         }
       ]
     },
     {
       "number": 12.0,
-      "title": "Replica datte, Koi wo Suru. Episode 12 Subtitle Indonesia",
+      "title": "Sebuah Replika Dilempar",
       "duration": "24m",
-      "synopsis": "Replica datte, Koi wo Suru. — Replica datte, Koi wo Suru. Episode 12 Subtitle Indonesia",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dy6LVISs_QrALvnLeCYLe4F5sozeYaSAvIoXiByloEKM6h0n-w7xHqxhxKRJqkqn-XVlS3ThUw3bvj8mE9FfKP49M9QflDzaGP5wug8fVViEiZU1KDX_UC69RvW8APu4LgUGw",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy6LVISs_QrALvnLeCYLe4F5sozeYaSAvIoXiByloEKM6h0n-w7xHqxhxKRJqkqn-XVlS3ThUw3bvj8mE9FfKP49M9QflDzaGP5wug8fVViEiZU1KDX_UC69RvW8APu4LgUGw",
+      "synopsis": "Sunao dan Nao menghadapi wahyu tak terduga yang membawa mereka lebih dekat pada kebenaran di balik replika.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/mmZuBAwyPKzBeKYCeaOqWSdQ8uD.jpg",
+      "url": "https://www.mp4upload.com/embed-wah87e1j3uz0.html",
+      "embedUrl": "https://www.mp4upload.com/embed-wah87e1j3uz0.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/6854-1782232738302.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/6854-1782232738302.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/wah87e1j3uz0",
+          "embedUrl": "https://www.mp4upload.com/embed-wah87e1j3uz0.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/agz4y5rv5jki",
+          "embedUrl": "https://www.mp4upload.com/embed-agz4y5rv5jki.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/iuqtrqa2ei4p",
+          "embedUrl": "https://www.mp4upload.com/embed-iuqtrqa2ei4p.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dy6LVISs_QrALvnLeCYLe4F5sozeYaSAvIoXiByloEKM6h0n-w7xHqxhxKRJqkqn-XVlS3ThUw3bvj8mE9FfKP49M9QflDzaGP5wug8fVViEiZU1KDX_UC69RvW8APu4LgUGw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy6LVISs_QrALvnLeCYLe4F5sozeYaSAvIoXiByloEKM6h0n-w7xHqxhxKRJqkqn-XVlS3ThUw3bvj8mE9FfKP49M9QflDzaGP5wug8fVViEiZU1KDX_UC69RvW8APu4LgUGw"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy6LVISs_QrALvnLeCYLe4F5sozeYaSAvIoXiByloEKM6h0n-w7xHqxhxKRJqkqn-XVlS3ThUw3bvj8mE9FfKP49M9QflDzaGP5wug8fVViEiZU1KDX_UC69RvW8APu4LgUGw",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 13.0,
-      "title": "Replica datte, Koi wo Suru. Episode 13 (End) Subtitle Indonesia",
+      "title": "Dan Kemudian, Replikanya",
       "duration": "24m",
-      "synopsis": "Replica datte, Koi wo Suru. — Replica datte, Koi wo Suru. Episode 13 (End) Subtitle Indonesia",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxqhV-NsWK-9syHNT2EseVpFStjJSM8k6ysArKjZpL0D4paTjF9Eh7T6dYs_rCtJiTRgYR7eJ7VD0DpnkZSUX7Au04y6aGNdMXCDfTaSNbuhlPamGWHEkoNgF_QYvoNqxGztior",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqhV-NsWK-9syHNT2EseVpFStjJSM8k6ysArKjZpL0D4paTjF9Eh7T6dYs_rCtJiTRgYR7eJ7VD0DpnkZSUX7Au04y6aGNdMXCDfTaSNbuhlPamGWHEkoNgF_QYvoNqxGztior",
+      "synopsis": "Nao dan Aki bertemu kembali dengan Sunao dan Shuya di Kyoto, hanya untuk mengungkap kebenaran baru yang mengerikan tentang realitas mereka.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/bbB6fvP5kjc6jnp2jGMAZEwlYsn.jpg",
+      "url": "https://www.mp4upload.com/embed-tl8porm717zn.html",
+      "embedUrl": "https://www.mp4upload.com/embed-tl8porm717zn.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/c57c-1782837031703.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/c57c-1782837031703.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/tl8porm717zn",
+          "embedUrl": "https://www.mp4upload.com/embed-tl8porm717zn.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/k4gz8orezma5",
+          "embedUrl": "https://www.mp4upload.com/embed-k4gz8orezma5.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/p69j77j19gg9",
+          "embedUrl": "https://www.mp4upload.com/embed-p69j77j19gg9.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxqhV-NsWK-9syHNT2EseVpFStjJSM8k6ysArKjZpL0D4paTjF9Eh7T6dYs_rCtJiTRgYR7eJ7VD0DpnkZSUX7Au04y6aGNdMXCDfTaSNbuhlPamGWHEkoNgF_QYvoNqxGztior",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqhV-NsWK-9syHNT2EseVpFStjJSM8k6ysArKjZpL0D4paTjF9Eh7T6dYs_rCtJiTRgYR7eJ7VD0DpnkZSUX7Au04y6aGNdMXCDfTaSNbuhlPamGWHEkoNgF_QYvoNqxGztior"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqhV-NsWK-9syHNT2EseVpFStjJSM8k6ysArKjZpL0D4paTjF9Eh7T6dYs_rCtJiTRgYR7eJ7VD0DpnkZSUX7Au04y6aGNdMXCDfTaSNbuhlPamGWHEkoNgF_QYvoNqxGztior",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     }

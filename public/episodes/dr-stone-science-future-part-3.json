@@ -5,222 +5,640 @@
   "episodes": [
     {
       "number": 1.0,
-      "title": "Dr. Stone: Science Future Part 3 Episode 1 Subtitle Indonesia",
+      "title": "Mesin Masa Depan",
       "duration": "24m",
-      "synopsis": "Dr. Stone: Science Future Part 3 — Dr. Stone: Science Future Part 3 Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/155779.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dynYt0_cM_b2Rv9vBr72Q6VcKaWNXA7_CuVgNycSDQjCONbnbEagqa3N_vWxK0vuDP-oU9y2fox4pSR3qvSshLbkv_Aa6ugH1dsQB1JwlUwmxnn_-b7Gxb9qAKyPE9xno_3nguj&origin=",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dynYt0_cM_b2Rv9vBr72Q6VcKaWNXA7_CuVgNycSDQjCONbnbEagqa3N_vWxK0vuDP-oU9y2fox4pSR3qvSshLbkv_Aa6ugH1dsQB1JwlUwmxnn_-b7Gxb9qAKyPE9xno_3nguj&origin=",
+      "synopsis": "Senku dan Dr. Xeno bekerja sama untuk mengumpulkan bahan yang dibutuhkan untuk membuat mesin roket.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/9SQwAuFoBSWvr9LauVe4zLbyRPb.jpg",
+      "url": "https://www.mp4upload.com/embed-3mnba8fuoxo3.html",
+      "embedUrl": "https://www.mp4upload.com/embed-3mnba8fuoxo3.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/f69e-1775147736551.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/f69e-1775147736551.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/3mnba8fuoxo3",
+          "embedUrl": "https://www.mp4upload.com/embed-3mnba8fuoxo3.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/rap7i24u9ccb",
+          "embedUrl": "https://www.mp4upload.com/embed-rap7i24u9ccb.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/foxin3ih1bx9",
+          "embedUrl": "https://www.mp4upload.com/embed-foxin3ih1bx9.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dynYt0_cM_b2Rv9vBr72Q6VcKaWNXA7_CuVgNycSDQjCONbnbEagqa3N_vWxK0vuDP-oU9y2fox4pSR3qvSshLbkv_Aa6ugH1dsQB1JwlUwmxnn_-b7Gxb9qAKyPE9xno_3nguj&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dynYt0_cM_b2Rv9vBr72Q6VcKaWNXA7_CuVgNycSDQjCONbnbEagqa3N_vWxK0vuDP-oU9y2fox4pSR3qvSshLbkv_Aa6ugH1dsQB1JwlUwmxnn_-b7Gxb9qAKyPE9xno_3nguj&origin="
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dynYt0_cM_b2Rv9vBr72Q6VcKaWNXA7_CuVgNycSDQjCONbnbEagqa3N_vWxK0vuDP-oU9y2fox4pSR3qvSshLbkv_Aa6ugH1dsQB1JwlUwmxnn_-b7Gxb9qAKyPE9xno_3nguj&origin=",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 2.0,
-      "title": "Dr. Stone: Science Future Part 3 Episode 2 Subtitle Indonesia",
+      "title": "Api",
       "duration": "24m",
-      "synopsis": "Dr. Stone: Science Future Part 3 — Dr. Stone: Science Future Part 3 Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/155779.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwGfftsNB4gPnfP5NaZv8C0BdbfcYb4mAGGMglQqu-y54yIg-bedyksxEbWZjEzLRv7xSp3Q1AyRejR282UfLryy0NSs-p7IZkOfHSkRSWZb6NrC3uJxyPa42FCCJTTL0C2hJaT&origin=",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwGfftsNB4gPnfP5NaZv8C0BdbfcYb4mAGGMglQqu-y54yIg-bedyksxEbWZjEzLRv7xSp3Q1AyRejR282UfLryy0NSs-p7IZkOfHSkRSWZb6NrC3uJxyPa42FCCJTTL0C2hJaT&origin=",
+      "synopsis": "Para kru tiba di Spanyol, di mana mereka mengumpulkan fluorit, minyak zaitun, dan beberapa makanan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/8hLkiFYfTh2p3oWPB8U25A4LdVP.jpg",
+      "url": "https://www.mp4upload.com/embed-0ny9xoj16cub.html",
+      "embedUrl": "https://www.mp4upload.com/embed-0ny9xoj16cub.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/688d-1775748137996.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/688d-1775748137996.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/0ny9xoj16cub",
+          "embedUrl": "https://www.mp4upload.com/embed-0ny9xoj16cub.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/cibg7u4t24rx",
+          "embedUrl": "https://www.mp4upload.com/embed-cibg7u4t24rx.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/xrno9s1nq1bp",
+          "embedUrl": "https://www.mp4upload.com/embed-xrno9s1nq1bp.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwGfftsNB4gPnfP5NaZv8C0BdbfcYb4mAGGMglQqu-y54yIg-bedyksxEbWZjEzLRv7xSp3Q1AyRejR282UfLryy0NSs-p7IZkOfHSkRSWZb6NrC3uJxyPa42FCCJTTL0C2hJaT&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwGfftsNB4gPnfP5NaZv8C0BdbfcYb4mAGGMglQqu-y54yIg-bedyksxEbWZjEzLRv7xSp3Q1AyRejR282UfLryy0NSs-p7IZkOfHSkRSWZb6NrC3uJxyPa42FCCJTTL0C2hJaT&origin="
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwGfftsNB4gPnfP5NaZv8C0BdbfcYb4mAGGMglQqu-y54yIg-bedyksxEbWZjEzLRv7xSp3Q1AyRejR282UfLryy0NSs-p7IZkOfHSkRSWZb6NrC3uJxyPa42FCCJTTL0C2hJaT&origin=",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 3.0,
-      "title": "Dr. Stone: Science Future Part 3 Episode 3 Subtitle Indonesia",
+      "title": "Alam Semesta Ditulis dalam Bahasa Matematika",
       "duration": "24m",
-      "synopsis": "Dr. Stone: Science Future Part 3 — Dr. Stone: Science Future Part 3 Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/155779.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dybLszIVKWEWTyFhdxGctPUIuCTdnezs3e_AbGjiEBJ-1MKYE-GGqnHYN2zkFw_FSof1JmTpp-nDyNmeWow0l44rt21f6D-v24NQjzQiFfu7SuzzjYHeKkakgj2P56l_dPw5Qir",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dybLszIVKWEWTyFhdxGctPUIuCTdnezs3e_AbGjiEBJ-1MKYE-GGqnHYN2zkFw_FSof1JmTpp-nDyNmeWow0l44rt21f6D-v24NQjzQiFfu7SuzzjYHeKkakgj2P56l_dPw5Qir",
+      "synopsis": "Perseus Baru berangkat ke India untuk merekrut ahli matematika untuk program luar angkasa.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/gjuKWor2G4xZ1wivKtIereGD7Q9.jpg",
+      "url": "https://www.mp4upload.com/embed-c4twxavmp1g4.html",
+      "embedUrl": "https://www.mp4upload.com/embed-c4twxavmp1g4.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/ea5f-1776352656876.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/ea5f-1776352656876.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/c4twxavmp1g4",
+          "embedUrl": "https://www.mp4upload.com/embed-c4twxavmp1g4.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/vytvdwzlnhcq",
+          "embedUrl": "https://www.mp4upload.com/embed-vytvdwzlnhcq.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/lcp442joi9ps",
+          "embedUrl": "https://www.mp4upload.com/embed-lcp442joi9ps.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dybLszIVKWEWTyFhdxGctPUIuCTdnezs3e_AbGjiEBJ-1MKYE-GGqnHYN2zkFw_FSof1JmTpp-nDyNmeWow0l44rt21f6D-v24NQjzQiFfu7SuzzjYHeKkakgj2P56l_dPw5Qir",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dybLszIVKWEWTyFhdxGctPUIuCTdnezs3e_AbGjiEBJ-1MKYE-GGqnHYN2zkFw_FSof1JmTpp-nDyNmeWow0l44rt21f6D-v24NQjzQiFfu7SuzzjYHeKkakgj2P56l_dPw5Qir"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dybLszIVKWEWTyFhdxGctPUIuCTdnezs3e_AbGjiEBJ-1MKYE-GGqnHYN2zkFw_FSof1JmTpp-nDyNmeWow0l44rt21f6D-v24NQjzQiFfu7SuzzjYHeKkakgj2P56l_dPw5Qir",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 4.0,
-      "title": "Dr. Stone: Science Future Part 3 Episode 4 Subtitle Indonesia",
+      "title": "Fajar Komputer",
       "duration": "24m",
-      "synopsis": "Dr. Stone: Science Future Part 3 — Dr. Stone: Science Future Part 3 Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/155779.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxUhgLhTWhzzIsL2jBFy1-spGpd_4W1V0QebpJkqxsPhunKY8O1ScMAR56GpPOHNX96HSrzn4r5h57Y7zyxvE3em4nbPOxgOAWv0W5FtMLfnSyd4WRqfVkrvDF8EZTL6SzgeGQ",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxUhgLhTWhzzIsL2jBFy1-spGpd_4W1V0QebpJkqxsPhunKY8O1ScMAR56GpPOHNX96HSrzn4r5h57Y7zyxvE3em4nbPOxgOAWv0W5FtMLfnSyd4WRqfVkrvDF8EZTL6SzgeGQ",
+      "synopsis": "Komputer yang sedang dibangun tim adalah serangkaian tabung toroidal. Senku menjelaskan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/fEIJ898viPqr0j7CnoBovvwWEyf.jpg",
+      "url": "https://www.mp4upload.com/embed-kqzzqkd8h3z5.html",
+      "embedUrl": "https://www.mp4upload.com/embed-kqzzqkd8h3z5.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/41dc-1777098514524.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/41dc-1777098514524.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/kqzzqkd8h3z5",
+          "embedUrl": "https://www.mp4upload.com/embed-kqzzqkd8h3z5.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/nlavdrggq60j",
+          "embedUrl": "https://www.mp4upload.com/embed-nlavdrggq60j.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/ki1p6w4afft0",
+          "embedUrl": "https://www.mp4upload.com/embed-ki1p6w4afft0.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxUhgLhTWhzzIsL2jBFy1-spGpd_4W1V0QebpJkqxsPhunKY8O1ScMAR56GpPOHNX96HSrzn4r5h57Y7zyxvE3em4nbPOxgOAWv0W5FtMLfnSyd4WRqfVkrvDF8EZTL6SzgeGQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxUhgLhTWhzzIsL2jBFy1-spGpd_4W1V0QebpJkqxsPhunKY8O1ScMAR56GpPOHNX96HSrzn4r5h57Y7zyxvE3em4nbPOxgOAWv0W5FtMLfnSyd4WRqfVkrvDF8EZTL6SzgeGQ"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxUhgLhTWhzzIsL2jBFy1-spGpd_4W1V0QebpJkqxsPhunKY8O1ScMAR56GpPOHNX96HSrzn4r5h57Y7zyxvE3em4nbPOxgOAWv0W5FtMLfnSyd4WRqfVkrvDF8EZTL6SzgeGQ",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 5.0,
-      "title": "Dr. Stone: Science Future Part 3 Episode 5 Subtitle Indonesia",
+      "title": "Kebenaran Tentang Roket",
       "duration": "24m",
-      "synopsis": "Dr. Stone: Science Future Part 3 — Dr. Stone: Science Future Part 3 Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/155779.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dz3icuXIn5UJRFZl5nbKxhTohk852I9VLJfoirQNuc02zX1zOXtTFgpHtGuhaVwLV21muAe18RVpVNNpnK5ZKT8_lGdonNqtE4EufBmklz8hNVbhwjSJbMm7jsSwU8vVaIkYw",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz3icuXIn5UJRFZl5nbKxhTohk852I9VLJfoirQNuc02zX1zOXtTFgpHtGuhaVwLV21muAe18RVpVNNpnK5ZKT8_lGdonNqtE4EufBmklz8hNVbhwjSJbMm7jsSwU8vVaIkYw",
+      "synopsis": "Tim mulai bekerja memasang donat memori senilai beberapa megabit untuk komputer mereka.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/2JaWJ9SygDxdmbpTJ8UMwTWA3TW.jpg",
+      "url": "https://www.mp4upload.com/embed-1rv3t6lzmdp9.html",
+      "embedUrl": "https://www.mp4upload.com/embed-1rv3t6lzmdp9.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/fb33-1777565142023.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/fb33-1777565142023.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/1rv3t6lzmdp9",
+          "embedUrl": "https://www.mp4upload.com/embed-1rv3t6lzmdp9.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/t2060jtnr1by",
+          "embedUrl": "https://www.mp4upload.com/embed-t2060jtnr1by.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/r6sz2euoackn",
+          "embedUrl": "https://www.mp4upload.com/embed-r6sz2euoackn.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dz3icuXIn5UJRFZl5nbKxhTohk852I9VLJfoirQNuc02zX1zOXtTFgpHtGuhaVwLV21muAe18RVpVNNpnK5ZKT8_lGdonNqtE4EufBmklz8hNVbhwjSJbMm7jsSwU8vVaIkYw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz3icuXIn5UJRFZl5nbKxhTohk852I9VLJfoirQNuc02zX1zOXtTFgpHtGuhaVwLV21muAe18RVpVNNpnK5ZKT8_lGdonNqtE4EufBmklz8hNVbhwjSJbMm7jsSwU8vVaIkYw"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz3icuXIn5UJRFZl5nbKxhTohk852I9VLJfoirQNuc02zX1zOXtTFgpHtGuhaVwLV21muAe18RVpVNNpnK5ZKT8_lGdonNqtE4EufBmklz8hNVbhwjSJbMm7jsSwU8vVaIkYw",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 6.0,
-      "title": "Dr. Stone: Science Future Part 3 Episode 6 Subtitle Indonesia",
+      "title": "Batu ke Luar Angkasa",
       "duration": "24m",
-      "synopsis": "Dr. Stone: Science Future Part 3 — Dr. Stone: Science Future Part 3 Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/155779.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzDkBHINavAoiCmK1X2hABnVgqxxRVDJffHKkz9HmiYsD-DW0HVt4AODhS1QpcAsIcqyVtr-j4hdbIv9Ub3N1vpLeEoUBlyu8P4ay9MmWYX31_xXwDSFzprsAJsaKPyWsGCPzoT",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzDkBHINavAoiCmK1X2hABnVgqxxRVDJffHKkz9HmiYsD-DW0HVt4AODhS1QpcAsIcqyVtr-j4hdbIv9Ub3N1vpLeEoUBlyu8P4ay9MmWYX31_xXwDSFzprsAJsaKPyWsGCPzoT",
+      "synopsis": "Tim tersebut akan membutuhkan listrik dalam jumlah yang sangat besar untuk mengubah bauksit mereka menjadi badan roket aluminium.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/t4TIQWHDCy43rdpi5atiVsl7Ypa.jpg",
+      "url": "https://www.mp4upload.com/embed-84p79ojhg339.html",
+      "embedUrl": "https://www.mp4upload.com/embed-84p79ojhg339.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/3983-1778169569659.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/3983-1778169569659.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/84p79ojhg339",
+          "embedUrl": "https://www.mp4upload.com/embed-84p79ojhg339.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/idxdlcq9gnyx",
+          "embedUrl": "https://www.mp4upload.com/embed-idxdlcq9gnyx.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/d8g6nvn5zwhn",
+          "embedUrl": "https://www.mp4upload.com/embed-d8g6nvn5zwhn.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzDkBHINavAoiCmK1X2hABnVgqxxRVDJffHKkz9HmiYsD-DW0HVt4AODhS1QpcAsIcqyVtr-j4hdbIv9Ub3N1vpLeEoUBlyu8P4ay9MmWYX31_xXwDSFzprsAJsaKPyWsGCPzoT",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzDkBHINavAoiCmK1X2hABnVgqxxRVDJffHKkz9HmiYsD-DW0HVt4AODhS1QpcAsIcqyVtr-j4hdbIv9Ub3N1vpLeEoUBlyu8P4ay9MmWYX31_xXwDSFzprsAJsaKPyWsGCPzoT"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzDkBHINavAoiCmK1X2hABnVgqxxRVDJffHKkz9HmiYsD-DW0HVt4AODhS1QpcAsIcqyVtr-j4hdbIv9Ub3N1vpLeEoUBlyu8P4ay9MmWYX31_xXwDSFzprsAJsaKPyWsGCPzoT",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 7.0,
-      "title": "Dr. Stone: Science Future Part 3 Episode 7 Subtitle Indonesia",
+      "title": "Tidak Diketahui Diketahui",
       "duration": "24m",
-      "synopsis": "Dr. Stone: Science Future Part 3 — Dr. Stone: Science Future Part 3 Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/155779.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyQFe4FKpAIcpzfWDvtfhLL390zUlicESV3mBxYXGh2PRRNlf5w_W9zcILTtJQp_EbqAqKNDgSxj5cHp9ok5X63idHN6JqcdHsyDqu55pLDsN8M63gW38fvCjX4uKNzMwCpVPxC",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyQFe4FKpAIcpzfWDvtfhLL390zUlicESV3mBxYXGh2PRRNlf5w_W9zcILTtJQp_EbqAqKNDgSxj5cHp9ok5X63idHN6JqcdHsyDqu55pLDsN8M63gW38fvCjX4uKNzMwCpVPxC",
+      "synopsis": "Setelah komputer selesai, tim memerlukan antarmuka pengguna: TV.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/kLhKTqF1ag0cc5nRBKwi6kchka1.jpg",
+      "url": "https://www.mp4upload.com/embed-4kfchwgroly2.html",
+      "embedUrl": "https://www.mp4upload.com/embed-4kfchwgroly2.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/0044-1778773173195.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/0044-1778773173195.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/4kfchwgroly2",
+          "embedUrl": "https://www.mp4upload.com/embed-4kfchwgroly2.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/36p5jbvbfm7i",
+          "embedUrl": "https://www.mp4upload.com/embed-36p5jbvbfm7i.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/slgp9fi4ypxg",
+          "embedUrl": "https://www.mp4upload.com/embed-slgp9fi4ypxg.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyQFe4FKpAIcpzfWDvtfhLL390zUlicESV3mBxYXGh2PRRNlf5w_W9zcILTtJQp_EbqAqKNDgSxj5cHp9ok5X63idHN6JqcdHsyDqu55pLDsN8M63gW38fvCjX4uKNzMwCpVPxC",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyQFe4FKpAIcpzfWDvtfhLL390zUlicESV3mBxYXGh2PRRNlf5w_W9zcILTtJQp_EbqAqKNDgSxj5cHp9ok5X63idHN6JqcdHsyDqu55pLDsN8M63gW38fvCjX4uKNzMwCpVPxC"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyQFe4FKpAIcpzfWDvtfhLL390zUlicESV3mBxYXGh2PRRNlf5w_W9zcILTtJQp_EbqAqKNDgSxj5cHp9ok5X63idHN6JqcdHsyDqu55pLDsN8M63gW38fvCjX4uKNzMwCpVPxC",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 8.0,
-      "title": "Dr. Stone: Science Future Part 3 Episode 8 Subtitle Indonesia",
+      "title": "Penantang Sains",
       "duration": "24m",
-      "synopsis": "Dr. Stone: Science Future Part 3 — Dr. Stone: Science Future Part 3 Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/155779.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzGZg3AfGNDnzpopPGQ5x2JS90z_e9RUFdDJislsE8D18I7046tL4c4xBTCX7a8WR4mfRCtfZVHk_cmQeucQh-xezth4Aq7kc-RTbRGcHTC1zEMqxBEQQxNOP1dxjywQGOErb64",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzGZg3AfGNDnzpopPGQ5x2JS90z_e9RUFdDJislsE8D18I7046tL4c4xBTCX7a8WR4mfRCtfZVHk_cmQeucQh-xezth4Aq7kc-RTbRGcHTC1zEMqxBEQQxNOP1dxjywQGOErb64",
+      "synopsis": "Peluncuran roket Kerajaan Sains terperosok oleh serangkaian pembongkaran cepat yang tidak terjadwal.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/5Tdm4g6yJoP1OpO6HZhG9ZnbRhj.jpg",
+      "url": "https://www.mp4upload.com/embed-5cd0zi82no2q.html",
+      "embedUrl": "https://www.mp4upload.com/embed-5cd0zi82no2q.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/jcznobsrxvmu",
+          "embedUrl": "https://www.mp4upload.com/embed-jcznobsrxvmu.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/xjcs2n0r2qbt",
+          "embedUrl": "https://www.mp4upload.com/embed-xjcs2n0r2qbt.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/5cd0zi82no2q",
+          "embedUrl": "https://www.mp4upload.com/embed-5cd0zi82no2q.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzGZg3AfGNDnzpopPGQ5x2JS90z_e9RUFdDJislsE8D18I7046tL4c4xBTCX7a8WR4mfRCtfZVHk_cmQeucQh-xezth4Aq7kc-RTbRGcHTC1zEMqxBEQQxNOP1dxjywQGOErb64",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzGZg3AfGNDnzpopPGQ5x2JS90z_e9RUFdDJislsE8D18I7046tL4c4xBTCX7a8WR4mfRCtfZVHk_cmQeucQh-xezth4Aq7kc-RTbRGcHTC1zEMqxBEQQxNOP1dxjywQGOErb64"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzGZg3AfGNDnzpopPGQ5x2JS90z_e9RUFdDJislsE8D18I7046tL4c4xBTCX7a8WR4mfRCtfZVHk_cmQeucQh-xezth4Aq7kc-RTbRGcHTC1zEMqxBEQQxNOP1dxjywQGOErb64",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 9.0,
-      "title": "Dr. Stone: Science Future Part 3 Episode 9 Subtitle Indonesia",
+      "title": "Menginginkan Segalanya",
       "duration": "24m",
-      "synopsis": "Dr. Stone: Science Future Part 3 — Dr. Stone: Science Future Part 3 Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/155779.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dz5RbHcSZ1bz6F3ex0LjJVgnI4awlBCJWbHgx10sOxgoAK_Y2VGb5eRk_ykMfMcQMknAxwCe2AEzqDCjft9kId62i5OvmqVc5sJEh6sa5v0cGCx_xocq1ixXv58LEhTPSbPUd4",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz5RbHcSZ1bz6F3ex0LjJVgnI4awlBCJWbHgx10sOxgoAK_Y2VGb5eRk_ykMfMcQMknAxwCe2AEzqDCjft9kId62i5OvmqVc5sJEh6sa5v0cGCx_xocq1ixXv58LEhTPSbPUd4",
+      "synopsis": "Tim ini terlalu kecil untuk membuat roket bolak-balik. Mereka perlu meminta bantuan dari seluruh dunia.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/6qKflZD73Xq2gBDP8ixqaWweujr.jpg",
+      "url": "https://www.mp4upload.com/embed-85hnl4yxkg1h.html",
+      "embedUrl": "https://www.mp4upload.com/embed-85hnl4yxkg1h.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/ed01-1779982499151.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/ed01-1779982499151.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/85hnl4yxkg1h",
+          "embedUrl": "https://www.mp4upload.com/embed-85hnl4yxkg1h.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/ymvj2rf2yxkh",
+          "embedUrl": "https://www.mp4upload.com/embed-ymvj2rf2yxkh.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/5n0ja2gblaaj",
+          "embedUrl": "https://www.mp4upload.com/embed-5n0ja2gblaaj.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dz5RbHcSZ1bz6F3ex0LjJVgnI4awlBCJWbHgx10sOxgoAK_Y2VGb5eRk_ykMfMcQMknAxwCe2AEzqDCjft9kId62i5OvmqVc5sJEh6sa5v0cGCx_xocq1ixXv58LEhTPSbPUd4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz5RbHcSZ1bz6F3ex0LjJVgnI4awlBCJWbHgx10sOxgoAK_Y2VGb5eRk_ykMfMcQMknAxwCe2AEzqDCjft9kId62i5OvmqVc5sJEh6sa5v0cGCx_xocq1ixXv58LEhTPSbPUd4"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz5RbHcSZ1bz6F3ex0LjJVgnI4awlBCJWbHgx10sOxgoAK_Y2VGb5eRk_ykMfMcQMknAxwCe2AEzqDCjft9kId62i5OvmqVc5sJEh6sa5v0cGCx_xocq1ixXv58LEhTPSbPUd4",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 10.0,
-      "title": "Dr. Stone: Science Future Part 3 Episode 10 Subtitle Indonesia",
+      "title": "Hitung mundur",
       "duration": "24m",
-      "synopsis": "Dr. Stone: Science Future Part 3 — Dr. Stone: Science Future Part 3 Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/155779.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzyg706HycQIHyR4AdBtS0-QVWp27WWel-904ftWZmtxeBYeATUrlnBMCi2rpFFYIVXZLlL6J0cSMRaz8tJ0-2ggVEuFOFo6miHB9bt1CnMnkpZyip2N2DoO8q54jyeV8YdRx1-",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzyg706HycQIHyR4AdBtS0-QVWp27WWel-904ftWZmtxeBYeATUrlnBMCi2rpFFYIVXZLlL6J0cSMRaz8tJ0-2ggVEuFOFo6miHB9bt1CnMnkpZyip2N2DoO8q54jyeV8YdRx1-",
+      "synopsis": "Ryusui mungkin perlu memilih pilot yang lebih baik untuk misi bulan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/wxgjVkF8UQYB1cNGosYofOQL7Vj.jpg",
+      "url": "https://www.mp4upload.com/embed-cdezz495fdc8.html",
+      "embedUrl": "https://www.mp4upload.com/embed-cdezz495fdc8.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/3780-1780586946449.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/3780-1780586946449.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/cdezz495fdc8",
+          "embedUrl": "https://www.mp4upload.com/embed-cdezz495fdc8.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/206rvuket9qi",
+          "embedUrl": "https://www.mp4upload.com/embed-206rvuket9qi.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/uvurx9we7l07",
+          "embedUrl": "https://www.mp4upload.com/embed-uvurx9we7l07.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzyg706HycQIHyR4AdBtS0-QVWp27WWel-904ftWZmtxeBYeATUrlnBMCi2rpFFYIVXZLlL6J0cSMRaz8tJ0-2ggVEuFOFo6miHB9bt1CnMnkpZyip2N2DoO8q54jyeV8YdRx1-",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzyg706HycQIHyR4AdBtS0-QVWp27WWel-904ftWZmtxeBYeATUrlnBMCi2rpFFYIVXZLlL6J0cSMRaz8tJ0-2ggVEuFOFo6miHB9bt1CnMnkpZyip2N2DoO8q54jyeV8YdRx1-"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzyg706HycQIHyR4AdBtS0-QVWp27WWel-904ftWZmtxeBYeATUrlnBMCi2rpFFYIVXZLlL6J0cSMRaz8tJ0-2ggVEuFOFo6miHB9bt1CnMnkpZyip2N2DoO8q54jyeV8YdRx1-",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 11.0,
-      "title": "Dr. Stone: Science Future Part 3 Episode 11 Subtitle Indonesia",
+      "title": "Langkah Raksasa",
       "duration": "24m",
       "synopsis": "Dr. Stone: Science Future Part 3 — Dr. Stone: Science Future Part 3 Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/155779.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxTXubNAkKITROoXn1qc6bHle_ZfY8Dk0M6PL2jIAQioFPC2TcV7XxK2GJNreuF8v3z9MdYenJf-3X3LE74Z3gVwdIeagsrx3mINNtH_oqnT_t-cOWNmW1bd4Dk5TfPYmIfIhMe",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxTXubNAkKITROoXn1qc6bHle_ZfY8Dk0M6PL2jIAQioFPC2TcV7XxK2GJNreuF8v3z9MdYenJf-3X3LE74Z3gVwdIeagsrx3mINNtH_oqnT_t-cOWNmW1bd4Dk5TfPYmIfIhMe",
+      "thumbnail": "https://image.tmdb.org/t/p/original/sTI46V4If7ZALmCG58HvJk2iyxY.jpg",
+      "url": "https://www.mp4upload.com/embed-putc8wqek2cd.html",
+      "embedUrl": "https://www.mp4upload.com/embed-putc8wqek2cd.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/a52c-1781195093065.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/a52c-1781195093065.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/0uetkzfuimsm",
+          "embedUrl": "https://www.mp4upload.com/embed-0uetkzfuimsm.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/khxxyh5m66tg",
+          "embedUrl": "https://www.mp4upload.com/embed-khxxyh5m66tg.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/putc8wqek2cd",
+          "embedUrl": "https://www.mp4upload.com/embed-putc8wqek2cd.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxTXubNAkKITROoXn1qc6bHle_ZfY8Dk0M6PL2jIAQioFPC2TcV7XxK2GJNreuF8v3z9MdYenJf-3X3LE74Z3gVwdIeagsrx3mINNtH_oqnT_t-cOWNmW1bd4Dk5TfPYmIfIhMe",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxTXubNAkKITROoXn1qc6bHle_ZfY8Dk0M6PL2jIAQioFPC2TcV7XxK2GJNreuF8v3z9MdYenJf-3X3LE74Z3gVwdIeagsrx3mINNtH_oqnT_t-cOWNmW1bd4Dk5TfPYmIfIhMe"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxTXubNAkKITROoXn1qc6bHle_ZfY8Dk0M6PL2jIAQioFPC2TcV7XxK2GJNreuF8v3z9MdYenJf-3X3LE74Z3gVwdIeagsrx3mINNtH_oqnT_t-cOWNmW1bd4Dk5TfPYmIfIhMe",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 12.0,
-      "title": "Dr. Stone: Science Future Part 3 Episode 12 Subtitle Indonesia",
+      "title": "Mengapa-Man",
       "duration": "24m",
       "synopsis": "Dr. Stone: Science Future Part 3 — Dr. Stone: Science Future Part 3 Episode 12 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/155779.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyHtEPUDmwkbEG7200XvOsYOQwKu8uT4ihb6DAIa7uoqXu_YhnREcU_40F2gcKdTCcnN5YSmoKOnsI5qbQVuTlrBWr6glqp6_yICUgcL-MpJy2kOL3-EdeC30uXqpYxiGDMrg7C",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyHtEPUDmwkbEG7200XvOsYOQwKu8uT4ihb6DAIa7uoqXu_YhnREcU_40F2gcKdTCcnN5YSmoKOnsI5qbQVuTlrBWr6glqp6_yICUgcL-MpJy2kOL3-EdeC30uXqpYxiGDMrg7C",
+      "url": "https://www.mp4upload.com/embed-slr0ii7umxcr.html",
+      "embedUrl": "https://www.mp4upload.com/embed-slr0ii7umxcr.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/xpm0ekmiamdf",
+          "embedUrl": "https://www.mp4upload.com/embed-xpm0ekmiamdf.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/vf28jupweimt",
+          "embedUrl": "https://www.mp4upload.com/embed-vf28jupweimt.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/slr0ii7umxcr",
+          "embedUrl": "https://www.mp4upload.com/embed-slr0ii7umxcr.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyHtEPUDmwkbEG7200XvOsYOQwKu8uT4ihb6DAIa7uoqXu_YhnREcU_40F2gcKdTCcnN5YSmoKOnsI5qbQVuTlrBWr6glqp6_yICUgcL-MpJy2kOL3-EdeC30uXqpYxiGDMrg7C",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyHtEPUDmwkbEG7200XvOsYOQwKu8uT4ihb6DAIa7uoqXu_YhnREcU_40F2gcKdTCcnN5YSmoKOnsI5qbQVuTlrBWr6glqp6_yICUgcL-MpJy2kOL3-EdeC30uXqpYxiGDMrg7C"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyHtEPUDmwkbEG7200XvOsYOQwKu8uT4ihb6DAIa7uoqXu_YhnREcU_40F2gcKdTCcnN5YSmoKOnsI5qbQVuTlrBWr6glqp6_yICUgcL-MpJy2kOL3-EdeC30uXqpYxiGDMrg7C",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 13.0,
-      "title": "Dr. Stone: Science Future Part 3 Episode 13 (End) Subtitle Indonesia",
+      "title": "Pembawa Masa Depan yang Menggembirakan",
       "duration": "24m",
-      "synopsis": "Dr. Stone: Science Future Part 3 — Dr. Stone: Science Future Part 3 Episode 13 (End) Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/04/155779.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwx2U0_IJBJ2_pP-OPsKAJz6QaCSnOKfypYf8AQzX6m_uX00R3RXLv3ueTR6lFuwmmgmkKOrbnwTtyiUgcAaC0DDEI1XiwYSZOyIQKxNjdO9JYA0oX93xUuMBpRJToXs_4R80ll",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwx2U0_IJBJ2_pP-OPsKAJz6QaCSnOKfypYf8AQzX6m_uX00R3RXLv3ueTR6lFuwmmgmkKOrbnwTtyiUgcAaC0DDEI1XiwYSZOyIQKxNjdO9JYA0oX93xUuMBpRJToXs_4R80ll",
+      "synopsis": "Senku memberikan Why-Man kegembiraan yang lebih dari yang bisa mereka tangani.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/fczNt8dQSThm9yCalMDV7Nwc3mG.jpg",
+      "url": "https://www.mp4upload.com/embed-8b85w7k7n5s8.html",
+      "embedUrl": "https://www.mp4upload.com/embed-8b85w7k7n5s8.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/kytk879vzaop",
+          "embedUrl": "https://www.mp4upload.com/embed-kytk879vzaop.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/fmy2numa1wrg",
+          "embedUrl": "https://www.mp4upload.com/embed-fmy2numa1wrg.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/8b85w7k7n5s8",
+          "embedUrl": "https://www.mp4upload.com/embed-8b85w7k7n5s8.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwx2U0_IJBJ2_pP-OPsKAJz6QaCSnOKfypYf8AQzX6m_uX00R3RXLv3ueTR6lFuwmmgmkKOrbnwTtyiUgcAaC0DDEI1XiwYSZOyIQKxNjdO9JYA0oX93xUuMBpRJToXs_4R80ll",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwx2U0_IJBJ2_pP-OPsKAJz6QaCSnOKfypYf8AQzX6m_uX00R3RXLv3ueTR6lFuwmmgmkKOrbnwTtyiUgcAaC0DDEI1XiwYSZOyIQKxNjdO9JYA0oX93xUuMBpRJToXs_4R80ll"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwx2U0_IJBJ2_pP-OPsKAJz6QaCSnOKfypYf8AQzX6m_uX00R3RXLv3ueTR6lFuwmmgmkKOrbnwTtyiUgcAaC0DDEI1XiwYSZOyIQKxNjdO9JYA0oX93xUuMBpRJToXs_4R80ll",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     }

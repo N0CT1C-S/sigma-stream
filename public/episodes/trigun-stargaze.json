@@ -4,204 +4,620 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "Trigun Stargaze Episode 1 Subtitle Indonesia",
+      "number": 1,
+      "title": "TANAH NOMAN",
       "duration": "24m",
-      "synopsis": "Trigun Stargaze — Trigun Stargaze Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154541.jpg",
-      "url": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCrz35EkM4Bm6QiBqfJCib5EveyoyJcdem/7YgObetSxn58dym8JzcXqcZwIRThzlubdySWCepMxsz5q4Hd2gNYiDzh6xq2IUY7j5RoZOb1tM2nAZLkqT+XKnf5MfiwZrlQ31dSuOgJ1raBwkqfKftRTcGzUSt3LRRDx5+wXA3sT5FPFcZ/DqYjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq",
-      "embedUrl": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCrz35EkM4Bm6QiBqfJCib5EveyoyJcdem/7YgObetSxn58dym8JzcXqcZwIRThzlubdySWCepMxsz5q4Hd2gNYiDzh6xq2IUY7j5RoZOb1tM2nAZLkqT+XKnf5MfiwZrlQ31dSuOgJ1raBwkqfKftRTcGzUSt3LRRDx5+wXA3sT5FPFcZ/DqYjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq",
+      "synopsis": "Reporter veteran Roberto dan pendatang baru Meryl mendapati diri mereka membantu Vash the Stampede, seorang pencuri terkenal dengan hadiah enam juta dua dolar untuk kepalanya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/RFRXNyZISSAPnMw2jNaYrShk4a.jpg",
+      "url": "https://www.mp4upload.com/embed-islu8h1i98oe.html",
+      "embedUrl": "https://www.mp4upload.com/embed-islu8h1i98oe.html",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
-          "url": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCrz35EkM4Bm6QiBqfJCib5EveyoyJcdem/7YgObetSxn58dym8JzcXqcZwIRThzlubdySWCepMxsz5q4Hd2gNYiDzh6xq2IUY7j5RoZOb1tM2nAZLkqT+XKnf5MfiwZrlQ31dSuOgJ1raBwkqfKftRTcGzUSt3LRRDx5+wXA3sT5FPFcZ/DqYjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq",
-          "embedUrl": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCrz35EkM4Bm6QiBqfJCib5EveyoyJcdem/7YgObetSxn58dym8JzcXqcZwIRThzlubdySWCepMxsz5q4Hd2gNYiDzh6xq2IUY7j5RoZOb1tM2nAZLkqT+XKnf5MfiwZrlQ31dSuOgJ1raBwkqfKftRTcGzUSt3LRRDx5+wXA3sT5FPFcZ/DqYjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/69b4-1768066068470.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/69b4-1768066068470.mp4"
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/1ad7-1768066106871.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/1ad7-1768066106871.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/islu8h1i98oe",
+          "embedUrl": "https://www.mp4upload.com/embed-islu8h1i98oe.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/n5xixce5kzf0",
+          "embedUrl": "https://www.mp4upload.com/embed-n5xixce5kzf0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/md2926qp7lv9",
+          "embedUrl": "https://www.mp4upload.com/embed-md2926qp7lv9.html"
         }
       ]
     },
     {
-      "number": 2.0,
-      "title": "Trigun Stargaze Episode 2 Subtitle Indonesia",
+      "number": 2,
+      "title": "Manusia Lari",
       "duration": "24m",
-      "synopsis": "Trigun Stargaze — Trigun Stargaze Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154541.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dx_S2Ynmg3ekhF6j0XK_PAn-I0UlbpQy5A1TYJlkEG6LPX99ijccqI77b2AdRRn3X6Hoeg5tjWvhQ-DYzbmV3iQ_yxQ55jp10xHtXOAI8VZvo9EPbyEGuXRhJWjPLtTeZ5RpUc",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx_S2Ynmg3ekhF6j0XK_PAn-I0UlbpQy5A1TYJlkEG6LPX99ijccqI77b2AdRRn3X6Hoeg5tjWvhQ-DYzbmV3iQ_yxQ55jp10xHtXOAI8VZvo9EPbyEGuXRhJWjPLtTeZ5RpUc",
+      "synopsis": "Vash berada dalam bahaya lagi sekarang karena penduduk kota biasa yang telah mendengar tentang hadiah tersebut mengejarnya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/q2T2pdmYtfhdkZFvLkq1nZHeQtv.jpg",
+      "url": "https://www.mp4upload.com/embed-0k51e9hvyawz.html",
+      "embedUrl": "https://www.mp4upload.com/embed-0k51e9hvyawz.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/a2ef-1768667157536.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/a2ef-1768667157536.mp4"
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/8fba-1768667395232.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/8fba-1768667395232.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0k51e9hvyawz",
+          "embedUrl": "https://www.mp4upload.com/embed-0k51e9hvyawz.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/akl0etzps694",
+          "embedUrl": "https://www.mp4upload.com/embed-akl0etzps694.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0gc61tfcmoiq",
+          "embedUrl": "https://www.mp4upload.com/embed-0gc61tfcmoiq.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dx_S2Ynmg3ekhF6j0XK_PAn-I0UlbpQy5A1TYJlkEG6LPX99ijccqI77b2AdRRn3X6Hoeg5tjWvhQ-DYzbmV3iQ_yxQ55jp10xHtXOAI8VZvo9EPbyEGuXRhJWjPLtTeZ5RpUc",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx_S2Ynmg3ekhF6j0XK_PAn-I0UlbpQy5A1TYJlkEG6LPX99ijccqI77b2AdRRn3X6Hoeg5tjWvhQ-DYzbmV3iQ_yxQ55jp10xHtXOAI8VZvo9EPbyEGuXRhJWjPLtTeZ5RpUc"
         }
       ]
     },
     {
-      "number": 3.0,
-      "title": "Trigun Stargaze Episode 3 Subtitle Indonesia",
+      "number": 3,
+      "title": "Cahaya Terang, Bersinar Melalui Kegelapan",
       "duration": "24m",
-      "synopsis": "Trigun Stargaze — Trigun Stargaze Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154541.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxz-M72H6sdKq1i_DhdLscU5QnidNDJInCTeQbZoBm54kyvADxbTMogJ6KuN8paH5-OkB25ot_bvENCsMZ1woyu2Ve-ZQY0vUjP6fj8PaY2Fw7D70tavsI4t3dIwmSZ81Px0p0I",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxz-M72H6sdKq1i_DhdLscU5QnidNDJInCTeQbZoBm54kyvADxbTMogJ6KuN8paH5-OkB25ot_bvENCsMZ1woyu2Ve-ZQY0vUjP6fj8PaY2Fw7D70tavsI4t3dIwmSZ81Px0p0I",
+      "synopsis": "Vash, kota Jeneora Rock, dan Nebraska mencapai gencatan senjata tiga pihak, namun kedamaian singkat mereka dirusak oleh penyerang lain. Tampaknya dia juga mengincar tanaman itu, tapi sepertinya ada sesuatu yang lebih jahat yang sedang terjadi.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/tLw38Xk9YZBEAYJQXAq1aca4vwP.jpg",
+      "url": "https://www.mp4upload.com/embed-5lpxhl7zs1vk.html",
+      "embedUrl": "https://www.mp4upload.com/embed-5lpxhl7zs1vk.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/29ea-1769272805564.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/29ea-1769272805564.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/5lpxhl7zs1vk",
+          "embedUrl": "https://www.mp4upload.com/embed-5lpxhl7zs1vk.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/m2ufmw5c1p5z",
+          "embedUrl": "https://www.mp4upload.com/embed-m2ufmw5c1p5z.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4j1l55yvafcn",
+          "embedUrl": "https://www.mp4upload.com/embed-4j1l55yvafcn.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxz-M72H6sdKq1i_DhdLscU5QnidNDJInCTeQbZoBm54kyvADxbTMogJ6KuN8paH5-OkB25ot_bvENCsMZ1woyu2Ve-ZQY0vUjP6fj8PaY2Fw7D70tavsI4t3dIwmSZ81Px0p0I",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxz-M72H6sdKq1i_DhdLscU5QnidNDJInCTeQbZoBm54kyvADxbTMogJ6KuN8paH5-OkB25ot_bvENCsMZ1woyu2Ve-ZQY0vUjP6fj8PaY2Fw7D70tavsI4t3dIwmSZ81Px0p0I"
         }
       ]
     },
     {
-      "number": 4.0,
-      "title": "Trigun Stargaze Episode 4 Subtitle Indonesia",
+      "number": 4,
+      "title": "LAPAR!",
       "duration": "24m",
-      "synopsis": "Trigun Stargaze — Trigun Stargaze Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154541.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxmYRO9V6rXVYPiL8hqZCHGJAOtruFlfsagIHgA7TGCSRWSmciZ0YhOIiKnvfelKVo6nIX4K7g77l1cOMyIijttcpYkFbn6oPz5Ht5UBin69iu_XIHHgiRLsXno4eG3QPRCjHIo",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxmYRO9V6rXVYPiL8hqZCHGJAOtruFlfsagIHgA7TGCSRWSmciZ0YhOIiKnvfelKVo6nIX4K7g77l1cOMyIijttcpYkFbn6oPz5Ht5UBin69iu_XIHHgiRLsXno4eG3QPRCjHIo",
+      "synopsis": "Vash bertemu Nicholas, seorang pengurus rumah tangga mencurigakan yang memikul salib besar. Namun, sebelum mereka bisa mengenal satu sama lain, mereka diserang oleh cacing besar yang menelan mereka dan bangunan tempat mereka berada.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/8UI6gDi6QDzwXtQNzwUdg9TfAyw.jpg",
+      "url": "https://www.mp4upload.com/embed-ahy837fyqnzp.html",
+      "embedUrl": "https://www.mp4upload.com/embed-ahy837fyqnzp.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/079d-1769882854753.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/079d-1769882854753.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ahy837fyqnzp",
+          "embedUrl": "https://www.mp4upload.com/embed-ahy837fyqnzp.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/fm108ilemh3s",
+          "embedUrl": "https://www.mp4upload.com/embed-fm108ilemh3s.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/khlovzt3m4d8",
+          "embedUrl": "https://www.mp4upload.com/embed-khlovzt3m4d8.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxmYRO9V6rXVYPiL8hqZCHGJAOtruFlfsagIHgA7TGCSRWSmciZ0YhOIiKnvfelKVo6nIX4K7g77l1cOMyIijttcpYkFbn6oPz5Ht5UBin69iu_XIHHgiRLsXno4eG3QPRCjHIo",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxmYRO9V6rXVYPiL8hqZCHGJAOtruFlfsagIHgA7TGCSRWSmciZ0YhOIiKnvfelKVo6nIX4K7g77l1cOMyIijttcpYkFbn6oPz5Ht5UBin69iu_XIHHgiRLsXno4eG3QPRCjHIo"
         }
       ]
     },
     {
-      "number": 5.0,
-      "title": "Trigun Stargaze Episode 5 Subtitle Indonesia",
+      "number": 5,
+      "title": "Anak Berkah",
       "duration": "24m",
-      "synopsis": "Trigun Stargaze — Trigun Stargaze Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154541.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwJLUn1h2yumWtULHNmaS88clNbOWYd9qthFfWKqM1KCbYVpj3VV8anqx0huM80L_4eZBzPYOHK62wye7PZTTiOBlcJg7Sp-FH2EUkHM3-CBHxrJQalwDMlSOeGdzRzTbqka2Y",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwJLUn1h2yumWtULHNmaS88clNbOWYd9qthFfWKqM1KCbYVpj3VV8anqx0huM80L_4eZBzPYOHK62wye7PZTTiOBlcJg7Sp-FH2EUkHM3-CBHxrJQalwDMlSOeGdzRzTbqka2Y",
+      "synopsis": "Vash tertarik pada desa yang tampaknya ditinggalkan dengan kincir angin raksasa, karena alasan yang hanya dia yang tahu. Di sana, kelompok tersebut diserang oleh badai tembakan yang dahsyat.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/gn2x4ozxa5sZRVigKGq2s1VH9Rb.jpg",
+      "url": "https://www.mp4upload.com/embed-xqz56qxv7bp3.html",
+      "embedUrl": "https://www.mp4upload.com/embed-xqz56qxv7bp3.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/8273-1770488307257.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/8273-1770488307257.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xqz56qxv7bp3",
+          "embedUrl": "https://www.mp4upload.com/embed-xqz56qxv7bp3.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/lbqq56poedkn",
+          "embedUrl": "https://www.mp4upload.com/embed-lbqq56poedkn.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/jivyv170psi6",
+          "embedUrl": "https://www.mp4upload.com/embed-jivyv170psi6.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwJLUn1h2yumWtULHNmaS88clNbOWYd9qthFfWKqM1KCbYVpj3VV8anqx0huM80L_4eZBzPYOHK62wye7PZTTiOBlcJg7Sp-FH2EUkHM3-CBHxrJQalwDMlSOeGdzRzTbqka2Y",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwJLUn1h2yumWtULHNmaS88clNbOWYd9qthFfWKqM1KCbYVpj3VV8anqx0huM80L_4eZBzPYOHK62wye7PZTTiOBlcJg7Sp-FH2EUkHM3-CBHxrJQalwDMlSOeGdzRzTbqka2Y"
         }
       ]
     },
     {
-      "number": 6.0,
-      "title": "Trigun Stargaze Episode 6 Subtitle Indonesia",
+      "number": 6,
+      "title": "Suatu ketika di Hopeland",
       "duration": "24m",
-      "synopsis": "Trigun Stargaze — Trigun Stargaze Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154541.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxXJXIjkhhhjNwkZ9HVrErwxla0yP7mvQACxqIgrb-IoG18Fn8q537vef2iUnuPwK2hByEjlIkinXz3JeTugmTgKvFW-ZLBJL-i2brgxUIeCtNYM5kJYJfktMOgIhJvfKIS0Xoh",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxXJXIjkhhhjNwkZ9HVrErwxla0yP7mvQACxqIgrb-IoG18Fn8q537vef2iUnuPwK2hByEjlIkinXz3JeTugmTgKvFW-ZLBJL-i2brgxUIeCtNYM5kJYJfktMOgIhJvfKIS0Xoh",
+      "synopsis": "Vash dan Wolfwood menaiki kapal besar Sandsteamer untuk melakukan perjalanan ke tujuan akhir mereka, JuLai. Sekali lagi, mereka disergap oleh hujan tembakan, tapi kali ini, seseorang yang Wolfwood kenal.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/9JRdLSjcGrC0hl33lxRNpcSjbxN.jpg",
+      "url": "https://www.mp4upload.com/embed-x7s93vs75xy8.html",
+      "embedUrl": "https://www.mp4upload.com/embed-x7s93vs75xy8.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/e17c-1771098336634.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/e17c-1771098336634.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/x7s93vs75xy8",
+          "embedUrl": "https://www.mp4upload.com/embed-x7s93vs75xy8.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/m63cxtefgguq",
+          "embedUrl": "https://www.mp4upload.com/embed-m63cxtefgguq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mg1wnw0ef9f1",
+          "embedUrl": "https://www.mp4upload.com/embed-mg1wnw0ef9f1.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxXJXIjkhhhjNwkZ9HVrErwxla0yP7mvQACxqIgrb-IoG18Fn8q537vef2iUnuPwK2hByEjlIkinXz3JeTugmTgKvFW-ZLBJL-i2brgxUIeCtNYM5kJYJfktMOgIhJvfKIS0Xoh",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxXJXIjkhhhjNwkZ9HVrErwxla0yP7mvQACxqIgrb-IoG18Fn8q537vef2iUnuPwK2hByEjlIkinXz3JeTugmTgKvFW-ZLBJL-i2brgxUIeCtNYM5kJYJfktMOgIhJvfKIS0Xoh"
         }
       ]
     },
     {
-      "number": 7.0,
-      "title": "Trigun Stargaze Episode 7 Subtitle Indonesia",
+      "number": 7,
+      "title": "KAYU SERIGALA",
       "duration": "24m",
-      "synopsis": "Trigun Stargaze — Trigun Stargaze Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154541.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dw24EzWTuo_TfsDwba9TeT9ROQlm5KRFAnqTC8DH7k9jo0kay99gt7QSFCPugXPPgIUU5yWXdq2GetvqWIY8ZKXWrrVKVwwV34-Q7ZUVVfpjI6s3YJzmNbNQM-Jwy80Ekoh2o8",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw24EzWTuo_TfsDwba9TeT9ROQlm5KRFAnqTC8DH7k9jo0kay99gt7QSFCPugXPPgIUU5yWXdq2GetvqWIY8ZKXWrrVKVwwV34-Q7ZUVVfpjI6s3YJzmNbNQM-Jwy80Ekoh2o8",
+      "synopsis": "Vash dan Wolfwood bekerja sama untuk menghentikan Livio, seorang pembunuh yang kehilangan kesadaran dirinya. Kekacauan semakin dipercepat dengan serangan yang dilakukan oleh Geng Pemuda Jahat. Saat hal ini terjadi, seseorang menyabotase Sandsteamer, mengirimkannya ke kursus kilat di Hopeland, kota asal Wolfwood.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/i7VRMw4i0zI1kVPhgcvCBxPxLnd.jpg",
+      "url": "https://www.mp4upload.com/embed-e4gs7lbqsqq1.html",
+      "embedUrl": "https://www.mp4upload.com/embed-e4gs7lbqsqq1.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/02f1-1771694107326.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/02f1-1771694107326.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/e4gs7lbqsqq1",
+          "embedUrl": "https://www.mp4upload.com/embed-e4gs7lbqsqq1.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/r5jdfhmuizun",
+          "embedUrl": "https://www.mp4upload.com/embed-r5jdfhmuizun.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ok1efldsujt0",
+          "embedUrl": "https://www.mp4upload.com/embed-ok1efldsujt0.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dw24EzWTuo_TfsDwba9TeT9ROQlm5KRFAnqTC8DH7k9jo0kay99gt7QSFCPugXPPgIUU5yWXdq2GetvqWIY8ZKXWrrVKVwwV34-Q7ZUVVfpjI6s3YJzmNbNQM-Jwy80Ekoh2o8",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw24EzWTuo_TfsDwba9TeT9ROQlm5KRFAnqTC8DH7k9jo0kay99gt7QSFCPugXPPgIUU5yWXdq2GetvqWIY8ZKXWrrVKVwwV34-Q7ZUVVfpjI6s3YJzmNbNQM-Jwy80Ekoh2o8"
         }
       ]
     },
     {
-      "number": 8.0,
-      "title": "Trigun Stargaze Episode 8 Subtitle Indonesia",
+      "number": 8,
+      "title": "Rumah kami",
       "duration": "24m",
-      "synopsis": "Trigun Stargaze — Trigun Stargaze Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154541.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dw32f_GAAA2fHtD2CR-YVFmlW2NU-w23f1Ql8iCq7G95TfGi5cG22wd_rMpqbhlE9b1aq0hHXyaeyY65ugLT3FN2Wn0ddDFSEwFjQ7B9kgDuOpRO9ooVwMUpx0ue5jaRkZ8dfI",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw32f_GAAA2fHtD2CR-YVFmlW2NU-w23f1Ql8iCq7G95TfGi5cG22wd_rMpqbhlE9b1aq0hHXyaeyY65ugLT3FN2Wn0ddDFSEwFjQ7B9kgDuOpRO9ooVwMUpx0ue5jaRkZ8dfI",
+      "synopsis": "Bertahun-tahun yang lalu, sebuah kapal koloni yang melakukan perjalanan melintasi luar angkasa untuk mencari rumah baru bagi umat manusia tiba-tiba mengalami keadaan darurat. Vash dan Knives muda diselamatkan oleh Rem dan mendarat darurat di planet Tak Bertuan dengan pesawat pelarian.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/dPTMT3RuQqx8G8G80JeqRbBwdrW.jpg",
+      "url": "https://www.mp4upload.com/embed-np9oncuoideu.html",
+      "embedUrl": "https://www.mp4upload.com/embed-np9oncuoideu.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/c90c-1772298061708.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/c90c-1772298061708.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/np9oncuoideu",
+          "embedUrl": "https://www.mp4upload.com/embed-np9oncuoideu.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xdlvhg3d8mzm",
+          "embedUrl": "https://www.mp4upload.com/embed-xdlvhg3d8mzm.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/265ddl5wp33x",
+          "embedUrl": "https://www.mp4upload.com/embed-265ddl5wp33x.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dw32f_GAAA2fHtD2CR-YVFmlW2NU-w23f1Ql8iCq7G95TfGi5cG22wd_rMpqbhlE9b1aq0hHXyaeyY65ugLT3FN2Wn0ddDFSEwFjQ7B9kgDuOpRO9ooVwMUpx0ue5jaRkZ8dfI",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw32f_GAAA2fHtD2CR-YVFmlW2NU-w23f1Ql8iCq7G95TfGi5cG22wd_rMpqbhlE9b1aq0hHXyaeyY65ugLT3FN2Wn0ddDFSEwFjQ7B9kgDuOpRO9ooVwMUpx0ue5jaRkZ8dfI"
         }
       ]
     },
     {
-      "number": 9.0,
-      "title": "Trigun Stargaze Episode 9 Subtitle Indonesia",
+      "number": 9,
+      "title": "Jutaan Pisau",
       "duration": "24m",
-      "synopsis": "Trigun Stargaze — Trigun Stargaze Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154541.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dw76_8vHyBtRdntOdBVAdeRciAPBzes9lVPR_IGsXQ4BlX7ADGL5srJOHjNN44IttvOnIS0S1EoQlHWXRJmDe52Kg-A2VsIl5To3GiK0XgqJbYexu-D-45Z6qupiSl6KQ1tfqo_",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw76_8vHyBtRdntOdBVAdeRciAPBzes9lVPR_IGsXQ4BlX7ADGL5srJOHjNN44IttvOnIS0S1EoQlHWXRJmDe52Kg-A2VsIl5To3GiK0XgqJbYexu-D-45Z6qupiSl6KQ1tfqo_",
+      "synopsis": "Setelah selamat dari kecelakaan itu, Vash memulai hidup dengan Luida dan Brad, sementara Knives membentuk aliansi dengan Conrad, pemimpin kelompok penelitian bernama Sinners. Si kembar akhirnya bertemu lagi di depan sederetan tanaman yang memerah karena terlalu banyak bekerja.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/ajNQHBkBWzSJtvPp5U0U37NXjzF.jpg",
+      "url": "https://www.mp4upload.com/embed-58xi1zvunssw.html",
+      "embedUrl": "https://www.mp4upload.com/embed-58xi1zvunssw.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/2418-1772906817789.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/2418-1772906817789.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/58xi1zvunssw",
+          "embedUrl": "https://www.mp4upload.com/embed-58xi1zvunssw.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/wplapter6mk0",
+          "embedUrl": "https://www.mp4upload.com/embed-wplapter6mk0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/3vryy1i8z00m",
+          "embedUrl": "https://www.mp4upload.com/embed-3vryy1i8z00m.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dw76_8vHyBtRdntOdBVAdeRciAPBzes9lVPR_IGsXQ4BlX7ADGL5srJOHjNN44IttvOnIS0S1EoQlHWXRJmDe52Kg-A2VsIl5To3GiK0XgqJbYexu-D-45Z6qupiSl6KQ1tfqo_",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw76_8vHyBtRdntOdBVAdeRciAPBzes9lVPR_IGsXQ4BlX7ADGL5srJOHjNN44IttvOnIS0S1EoQlHWXRJmDe52Kg-A2VsIl5To3GiK0XgqJbYexu-D-45Z6qupiSl6KQ1tfqo_"
         }
       ]
     },
     {
-      "number": 10.0,
-      "title": "Trigun Stargaze Episode 10 Subtitle Indonesia",
+      "number": 10,
+      "title": "Kemanusiaan",
       "duration": "24m",
-      "synopsis": "Trigun Stargaze — Trigun Stargaze Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154541.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dw5H3ecTYOiBxKey6eSSBvkxem2-JqLtFqzq5KcD9o-vYJeQWlMr4llI1zzcCrxbgnNb_npBO_nIdMqRcIMhraR8spXKMVRz1pcCLTo3u1Fw85Hx7-4Xk-tsXOnbI2PGEmG-rM2&origin=klapataru.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw5H3ecTYOiBxKey6eSSBvkxem2-JqLtFqzq5KcD9o-vYJeQWlMr4llI1zzcCrxbgnNb_npBO_nIdMqRcIMhraR8spXKMVRz1pcCLTo3u1Fw85Hx7-4Xk-tsXOnbI2PGEmG-rM2&origin=klapataru.blogspot.com",
+      "synopsis": "Meryl dan Roberto dibawa ke JuLai, Kota Ketiga, oleh Zazie. Di sana, mereka belajar mengapa dan bagaimana umat manusia berakhir di planet ini, Tanah Tak Bertuan. Mereka juga melihat Conrad, mantan pemimpin kelompok penelitian Sinners, yang menjelaskan tujuannya. Sementara itu, Vash dan Wolfwood mencapai lantai atas Menara JuLai, tempat Knives menunggu.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/ddO1NYKO6GkdG9SAov3E3JDoLXj.jpg",
+      "url": "https://www.mp4upload.com/embed-8abc9scpkdj1.html",
+      "embedUrl": "https://www.mp4upload.com/embed-8abc9scpkdj1.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/44e3-1773509093259.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/44e3-1773509093259.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/8abc9scpkdj1",
+          "embedUrl": "https://www.mp4upload.com/embed-8abc9scpkdj1.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/fxfvds2onyw5",
+          "embedUrl": "https://www.mp4upload.com/embed-fxfvds2onyw5.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9sufjnhvt1lu",
+          "embedUrl": "https://www.mp4upload.com/embed-9sufjnhvt1lu.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dw5H3ecTYOiBxKey6eSSBvkxem2-JqLtFqzq5KcD9o-vYJeQWlMr4llI1zzcCrxbgnNb_npBO_nIdMqRcIMhraR8spXKMVRz1pcCLTo3u1Fw85Hx7-4Xk-tsXOnbI2PGEmG-rM2&origin=klapataru.blogspot.com",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw5H3ecTYOiBxKey6eSSBvkxem2-JqLtFqzq5KcD9o-vYJeQWlMr4llI1zzcCrxbgnNb_npBO_nIdMqRcIMhraR8spXKMVRz1pcCLTo3u1Fw85Hx7-4Xk-tsXOnbI2PGEmG-rM2&origin=klapataru.blogspot.com"
         }
       ]
     },
     {
-      "number": 11.0,
-      "title": "Trigun Stargaze Episode 11 Subtitle Indonesia",
+      "number": 11,
+      "title": "Ke Dunia Baru",
       "duration": "24m",
-      "synopsis": "Trigun Stargaze — Trigun Stargaze Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154541.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzzQAQWRc49xCD8GBJWetcn_RqfOxMCSmOqtejPuCBr2NSNWuPL-b6yTJ3JYSpXPEKBRydmhR5oNh23G3YPyZ0uPF87NwFWvuDCDhqT22eHpb8ZwOjDNnTWmQ49HLHuUA255MxR&origin=",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzzQAQWRc49xCD8GBJWetcn_RqfOxMCSmOqtejPuCBr2NSNWuPL-b6yTJ3JYSpXPEKBRydmhR5oNh23G3YPyZ0uPF87NwFWvuDCDhqT22eHpb8ZwOjDNnTWmQ49HLHuUA255MxR&origin=",
+      "synopsis": "Terperangkap dalam perangkap Knives, Vash dijatuhkan ke dalam kolam raksasa. Di sana, Knives menyerang kenangan berharga yang membantu Vash mempertahankan cintanya terhadap kemanusiaan. Saat Vash dan Knives berbenturan di alam metafisik ini, Meryl menyaksikan manifestasi fisik yang menakjubkan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/kZ22uJgKh5hiWaY78j08m6iJUQJ.jpg",
+      "url": "https://www.mp4upload.com/embed-0aj8zi4sqliz.html",
+      "embedUrl": "https://www.mp4upload.com/embed-0aj8zi4sqliz.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/d1fe-1774130431294.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/d1fe-1774130431294.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0aj8zi4sqliz",
+          "embedUrl": "https://www.mp4upload.com/embed-0aj8zi4sqliz.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/15u1plkpf3na",
+          "embedUrl": "https://www.mp4upload.com/embed-15u1plkpf3na.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/5nijl8xufles",
+          "embedUrl": "https://www.mp4upload.com/embed-5nijl8xufles.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzzQAQWRc49xCD8GBJWetcn_RqfOxMCSmOqtejPuCBr2NSNWuPL-b6yTJ3JYSpXPEKBRydmhR5oNh23G3YPyZ0uPF87NwFWvuDCDhqT22eHpb8ZwOjDNnTWmQ49HLHuUA255MxR&origin=",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzzQAQWRc49xCD8GBJWetcn_RqfOxMCSmOqtejPuCBr2NSNWuPL-b6yTJ3JYSpXPEKBRydmhR5oNh23G3YPyZ0uPF87NwFWvuDCDhqT22eHpb8ZwOjDNnTWmQ49HLHuUA255MxR&origin="
         }
       ]
     },
     {
-      "number": 12.0,
-      "title": "Trigun Stargaze Episode 12 (End) Subtitle Indonesia",
+      "number": 12,
+      "title": "Kemana kamu pergi?",
       "duration": "24m",
       "synopsis": "Trigun Stargaze — Trigun Stargaze Episode 12 (End) Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154541.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dypZsh7cg5l7-deLvA3Iny1KD7l5JT5I7rWCHvscu-5xlbcWtgVJonDJQlFskNGudiTiZrjPSSj_hB10K9FK8brkmwgH7lhzcVXJrXyKvoHiYQbX3UGgzYfqynQRFhD7mQ4oVVT&origin=",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dypZsh7cg5l7-deLvA3Iny1KD7l5JT5I7rWCHvscu-5xlbcWtgVJonDJQlFskNGudiTiZrjPSSj_hB10K9FK8brkmwgH7lhzcVXJrXyKvoHiYQbX3UGgzYfqynQRFhD7mQ4oVVT&origin=",
+      "thumbnail": "https://image.tmdb.org/t/p/original/154541l.jpg",
+      "url": "https://www.mp4upload.com/embed-76dnngfidg15.html",
+      "embedUrl": "https://www.mp4upload.com/embed-76dnngfidg15.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/5df5-1774718456130.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/5df5-1774718456130.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/76dnngfidg15",
+          "embedUrl": "https://www.mp4upload.com/embed-76dnngfidg15.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2988gtg5wyk6",
+          "embedUrl": "https://www.mp4upload.com/embed-2988gtg5wyk6.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xnkplr8bsx0z",
+          "embedUrl": "https://www.mp4upload.com/embed-xnkplr8bsx0z.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dypZsh7cg5l7-deLvA3Iny1KD7l5JT5I7rWCHvscu-5xlbcWtgVJonDJQlFskNGudiTiZrjPSSj_hB10K9FK8brkmwgH7lhzcVXJrXyKvoHiYQbX3UGgzYfqynQRFhD7mQ4oVVT&origin=",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dypZsh7cg5l7-deLvA3Iny1KD7l5JT5I7rWCHvscu-5xlbcWtgVJonDJQlFskNGudiTiZrjPSSj_hB10K9FK8brkmwgH7lhzcVXJrXyKvoHiYQbX3UGgzYfqynQRFhD7mQ4oVVT&origin="
         }

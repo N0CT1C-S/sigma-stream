@@ -4,204 +4,396 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "Episode 1",
+      "number": 1,
+      "title": "Penyihir dan Ramuan Cinta Cinta Tak Berbalas",
       "duration": "24m",
-      "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 1.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxJDsYLAK172QoXs3r-ixsEGFKTFz7Vh_qI0E1wMoW9qJkIatByeI7Rtx0R_VMi99-3oYSTgtg9C6ZbOoq8yL1NzsUsOOvfNTmwxqsTfFnAKAGMRNhFORrbStltO2JzuH4biYU",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxJDsYLAK172QoXs3r-ixsEGFKTFz7Vh_qI0E1wMoW9qJkIatByeI7Rtx0R_VMi99-3oYSTgtg9C6ZbOoq8yL1NzsUsOOvfNTmwxqsTfFnAKAGMRNhFORrbStltO2JzuH4biYU",
+      "synopsis": "Penyihir Danau, Rose, jatuh cinta pada seorang ksatria, yang kemudian mengunjunginya untuk mencari ramuan cinta.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/iVMn0wKWjLWzCYz5mlt6Oxy54HW.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F44162ccd-c8ed-4624-936f-a1e7252244ae%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F44162ccd-c8ed-4624-936f-a1e7252244ae%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/44162ccd-c8ed-4624-936f-a1e7252244ae/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F44162ccd-c8ed-4624-936f-a1e7252244ae%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/m1ixbhy61v4q",
+          "embedUrl": "https://www.mp4upload.com/embed-m1ixbhy61v4q.html"
+        },
         {
           "serverName": "Video",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxJDsYLAK172QoXs3r-ixsEGFKTFz7Vh_qI0E1wMoW9qJkIatByeI7Rtx0R_VMi99-3oYSTgtg9C6ZbOoq8yL1NzsUsOOvfNTmwxqsTfFnAKAGMRNhFORrbStltO2JzuH4biYU",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxJDsYLAK172QoXs3r-ixsEGFKTFz7Vh_qI0E1wMoW9qJkIatByeI7Rtx0R_VMi99-3oYSTgtg9C6ZbOoq8yL1NzsUsOOvfNTmwxqsTfFnAKAGMRNhFORrbStltO2JzuH4biYU"
         }
       ]
     },
     {
-      "number": 2.0,
-      "title": "Episode 2",
+      "number": 2,
+      "title": "Penyihir Danau yang Baik",
       "duration": "24m",
-      "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 2.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzwH-QmHQiTE6TAlNBmHkIYCNvU1oel2zlr8kgO-IyOhlCfvR3P-JPBTERnOJ8T_iY5YFZgm3gWUtB7q_7wFBTGIRdJOHOzOoHyxJp2AjbckkDcl6mBUNCSAYZ17DL7cLacswAm",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzwH-QmHQiTE6TAlNBmHkIYCNvU1oel2zlr8kgO-IyOhlCfvR3P-JPBTERnOJ8T_iY5YFZgm3gWUtB7q_7wFBTGIRdJOHOzOoHyxJp2AjbckkDcl6mBUNCSAYZ17DL7cLacswAm",
+      "synopsis": "Rose menyadari dirinya sadar akan penampilannya sementara Harij mulai bertanya-tanya tentang gaya hidupnya yang acak-acakan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/6D8iNp8YpV6SFFlA7uKGAWovSGO.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc426403d-e7dc-4fb6-bf9d-2ef41fd211a7%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc426403d-e7dc-4fb6-bf9d-2ef41fd211a7%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/c426403d-e7dc-4fb6-bf9d-2ef41fd211a7/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc426403d-e7dc-4fb6-bf9d-2ef41fd211a7%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/7qm2wdelgz8o",
+          "embedUrl": "https://www.mp4upload.com/embed-7qm2wdelgz8o.html"
+        },
         {
           "serverName": "Video",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzwH-QmHQiTE6TAlNBmHkIYCNvU1oel2zlr8kgO-IyOhlCfvR3P-JPBTERnOJ8T_iY5YFZgm3gWUtB7q_7wFBTGIRdJOHOzOoHyxJp2AjbckkDcl6mBUNCSAYZ17DL7cLacswAm",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzwH-QmHQiTE6TAlNBmHkIYCNvU1oel2zlr8kgO-IyOhlCfvR3P-JPBTERnOJ8T_iY5YFZgm3gWUtB7q_7wFBTGIRdJOHOzOoHyxJp2AjbckkDcl6mBUNCSAYZ17DL7cLacswAm"
         }
       ]
     },
     {
-      "number": 3.0,
-      "title": "Episode 3",
+      "number": 3,
+      "title": "Lagu Penyihir Beraroma Teh Hitam",
       "duration": "24m",
-      "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 3.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzuBA36ehjLl7yz5nC4rGQJiT_YmNBLFQDqTiD9FREVOYane9pxqDH02VFh9ZeiNWHJ60IqU81nHSbhLxbfe_R4C9UeoESSDgB-4Z8XfBKZfIeekejGJkZFXJ79x63KHoXIfKM",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzuBA36ehjLl7yz5nC4rGQJiT_YmNBLFQDqTiD9FREVOYane9pxqDH02VFh9ZeiNWHJ60IqU81nHSbhLxbfe_R4C9UeoESSDgB-4Z8XfBKZfIeekejGJkZFXJ79x63KHoXIfKM",
+      "synopsis": "Di setiap kunjungan, Harij membantu Rose menyadari hal-hal yang dia abaikan sebelumnya. Bahkan lagu tertentu dia nyanyikan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/87FIm0cbVhirCzV3Uc77pDKNQEA.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F817cad66-a758-4484-a2b6-55f9fcc04a80%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F817cad66-a758-4484-a2b6-55f9fcc04a80%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/817cad66-a758-4484-a2b6-55f9fcc04a80/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F817cad66-a758-4484-a2b6-55f9fcc04a80%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ugbrxsrqr835",
+          "embedUrl": "https://www.mp4upload.com/embed-ugbrxsrqr835.html"
+        },
         {
           "serverName": "Video",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzuBA36ehjLl7yz5nC4rGQJiT_YmNBLFQDqTiD9FREVOYane9pxqDH02VFh9ZeiNWHJ60IqU81nHSbhLxbfe_R4C9UeoESSDgB-4Z8XfBKZfIeekejGJkZFXJ79x63KHoXIfKM",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzuBA36ehjLl7yz5nC4rGQJiT_YmNBLFQDqTiD9FREVOYane9pxqDH02VFh9ZeiNWHJ60IqU81nHSbhLxbfe_R4C9UeoESSDgB-4Z8XfBKZfIeekejGJkZFXJ79x63KHoXIfKM"
         }
       ]
     },
     {
-      "number": 4.0,
-      "title": "Episode 4",
+      "number": 4,
+      "title": "Tugas Seorang Ksatria yang Bahkan Tidak Diketahui Penyihir",
       "duration": "24m",
-      "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 4.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dy7tbl0oTkzotfssUySqUok2c5gQaLUAJO_AzPuFjfLb_rVCeys__cK_Gm_Q0SJJHvEJCk2rJQL0CJzXi3mUd7TB-9_BvF77HzqLiopHPBgK87W2sKuAU0aKe2fYjbUIMV9WvM",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy7tbl0oTkzotfssUySqUok2c5gQaLUAJO_AzPuFjfLb_rVCeys__cK_Gm_Q0SJJHvEJCk2rJQL0CJzXi3mUd7TB-9_BvF77HzqLiopHPBgK87W2sKuAU0aKe2fYjbUIMV9WvM",
+      "synopsis": "Harij terus merasa tertekan untuk menyelesaikan misinya, meski sesuatu dalam dirinya mulai berubah.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/zD3FlwGA2Tu916SFtDNJZo3iyPZ.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fde85f1c5-825d-479a-80fd-fc8340de1996%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fde85f1c5-825d-479a-80fd-fc8340de1996%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/de85f1c5-825d-479a-80fd-fc8340de1996/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fde85f1c5-825d-479a-80fd-fc8340de1996%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/63m7f07b5tor",
+          "embedUrl": "https://www.mp4upload.com/embed-63m7f07b5tor.html"
+        },
         {
           "serverName": "Video",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dy7tbl0oTkzotfssUySqUok2c5gQaLUAJO_AzPuFjfLb_rVCeys__cK_Gm_Q0SJJHvEJCk2rJQL0CJzXi3mUd7TB-9_BvF77HzqLiopHPBgK87W2sKuAU0aKe2fYjbUIMV9WvM",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy7tbl0oTkzotfssUySqUok2c5gQaLUAJO_AzPuFjfLb_rVCeys__cK_Gm_Q0SJJHvEJCk2rJQL0CJzXi3mUd7TB-9_BvF77HzqLiopHPBgK87W2sKuAU0aKe2fYjbUIMV9WvM"
         }
       ]
     },
     {
-      "number": 5.0,
-      "title": "Episode 5",
+      "number": 5,
+      "title": "Menjadi Penyihir",
       "duration": "24m",
-      "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 5.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxo3mW4kq3a-C8zFVsBn92YROemYtHZKg-Tq46v1HZCXDKxoIkbaHGIuYwOM6bCjgexb7eAwUeLDKyoGyq-kt_s_h-8Xi_MYszNtxT9mLbxUFJyWzUmKwE_hRI2xHVqNupPJyM",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxo3mW4kq3a-C8zFVsBn92YROemYtHZKg-Tq46v1HZCXDKxoIkbaHGIuYwOM6bCjgexb7eAwUeLDKyoGyq-kt_s_h-8Xi_MYszNtxT9mLbxUFJyWzUmKwE_hRI2xHVqNupPJyM",
+      "synopsis": "Seiring berjalannya waktu, Rose mulai menyadari dampak Harij terhadap hidupnya. Namun, untuk hidup sebagai penyihir...",
+      "thumbnail": "https://image.tmdb.org/t/p/original/dOhwiMk8Mb0xrN6UuswpwjRAsH0.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7631f33f-cc1a-483a-8116-646ec89e07c4%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7631f33f-cc1a-483a-8116-646ec89e07c4%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/7631f33f-cc1a-483a-8116-646ec89e07c4/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7631f33f-cc1a-483a-8116-646ec89e07c4%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1b93nrw6dd5l",
+          "embedUrl": "https://www.mp4upload.com/embed-1b93nrw6dd5l.html"
+        },
         {
           "serverName": "Video",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxo3mW4kq3a-C8zFVsBn92YROemYtHZKg-Tq46v1HZCXDKxoIkbaHGIuYwOM6bCjgexb7eAwUeLDKyoGyq-kt_s_h-8Xi_MYszNtxT9mLbxUFJyWzUmKwE_hRI2xHVqNupPJyM",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxo3mW4kq3a-C8zFVsBn92YROemYtHZKg-Tq46v1HZCXDKxoIkbaHGIuYwOM6bCjgexb7eAwUeLDKyoGyq-kt_s_h-8Xi_MYszNtxT9mLbxUFJyWzUmKwE_hRI2xHVqNupPJyM"
         }
       ]
     },
     {
-      "number": 6.0,
-      "title": "Episode 6",
+      "number": 6,
+      "title": "Penyihir dan Ramuan Cinta yang Dijanjikan",
       "duration": "24m",
-      "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 6.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dz_qgQVzMiWvPATcyR1VC95ezGx0HojXJtJ4b19jPi6evvnck1lUiA5HyTihVjVwAh33m3p6HDtJGM8Q3RtzzaxxkNRIDh9V0k8ZK6MmRLR2ZE_ZJO1Wbx6T_pObQgtwBuz",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz_qgQVzMiWvPATcyR1VC95ezGx0HojXJtJ4b19jPi6evvnck1lUiA5HyTihVjVwAh33m3p6HDtJGM8Q3RtzzaxxkNRIDh9V0k8ZK6MmRLR2ZE_ZJO1Wbx6T_pObQgtwBuz",
+      "synopsis": "Setelah ramuannya lengkap, Rose menjelaskan kepada Harij cara menggunakannya, saat dia mengajukan permintaan mengejutkan untuk mengujinya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/lK7cNFZyRHfa8VR0rXC7LJDSm5c.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2df00bcf-944d-4a56-9bd8-4bd1f5a1f57d%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2df00bcf-944d-4a56-9bd8-4bd1f5a1f57d%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/2df00bcf-944d-4a56-9bd8-4bd1f5a1f57d/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2df00bcf-944d-4a56-9bd8-4bd1f5a1f57d%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/TXCR5s1jUm",
+          "embedUrl": "https://player.abyssplayer.com/TXCR5s1jUm"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/3yd994iyzapo",
+          "embedUrl": "https://www.mp4upload.com/embed-3yd994iyzapo.html"
+        },
         {
           "serverName": "Video",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dz_qgQVzMiWvPATcyR1VC95ezGx0HojXJtJ4b19jPi6evvnck1lUiA5HyTihVjVwAh33m3p6HDtJGM8Q3RtzzaxxkNRIDh9V0k8ZK6MmRLR2ZE_ZJO1Wbx6T_pObQgtwBuz",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz_qgQVzMiWvPATcyR1VC95ezGx0HojXJtJ4b19jPi6evvnck1lUiA5HyTihVjVwAh33m3p6HDtJGM8Q3RtzzaxxkNRIDh9V0k8ZK6MmRLR2ZE_ZJO1Wbx6T_pObQgtwBuz"
         }
       ]
     },
     {
-      "number": 7.0,
-      "title": "Episode 7",
+      "number": 7,
+      "title": "Orang yang Mengucapkan Mantra pada Putri Adalah Penyihir",
       "duration": "24m",
-      "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 7.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwk1x_IuWe9jsAQ3Lk-1tFCEu3DQu8ldcLCe1bCQz1wWt-DY2sR8HdUl_MUh4P3iuzvkijkbk7g8LE4uCF-0uXxq2-wdy2gFiwREN0XOANR4Q0FCVqtFfH906_sY3mAY5sK3w",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwk1x_IuWe9jsAQ3Lk-1tFCEu3DQu8ldcLCe1bCQz1wWt-DY2sR8HdUl_MUh4P3iuzvkijkbk7g8LE4uCF-0uXxq2-wdy2gFiwREN0XOANR4Q0FCVqtFfH906_sY3mAY5sK3w",
+      "synopsis": "Dengan hanya satu bulan sebelum pernikahannya, Billaura mencamkan kata-kata Harij dan memutuskan untuk mengambil tindakan berani.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/cjY6HpgO66qsMurUEzIaagfRcbn.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F393b1fa9-2d5c-4714-a0bc-73d1e1aef1a9%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F393b1fa9-2d5c-4714-a0bc-73d1e1aef1a9%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/393b1fa9-2d5c-4714-a0bc-73d1e1aef1a9/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F393b1fa9-2d5c-4714-a0bc-73d1e1aef1a9%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/Ep0pz6W8U",
+          "embedUrl": "https://player.abyssplayer.com/Ep0pz6W8U"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/8c86fb5kxco4",
+          "embedUrl": "https://www.mp4upload.com/embed-8c86fb5kxco4.html"
+        },
         {
           "serverName": "Video",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwk1x_IuWe9jsAQ3Lk-1tFCEu3DQu8ldcLCe1bCQz1wWt-DY2sR8HdUl_MUh4P3iuzvkijkbk7g8LE4uCF-0uXxq2-wdy2gFiwREN0XOANR4Q0FCVqtFfH906_sY3mAY5sK3w",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwk1x_IuWe9jsAQ3Lk-1tFCEu3DQu8ldcLCe1bCQz1wWt-DY2sR8HdUl_MUh4P3iuzvkijkbk7g8LE4uCF-0uXxq2-wdy2gFiwREN0XOANR4Q0FCVqtFfH906_sY3mAY5sK3w"
         }
       ]
     },
     {
-      "number": 8.0,
-      "title": "Episode 8",
+      "number": 8,
+      "title": "Penyihir Hutan Tidur",
       "duration": "24m",
-      "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 8.",
-      "thumbnail": "",
-      "url": "https://upbolt.to/e/1dhyjkoliyeq",
-      "embedUrl": "https://upbolt.to/e/1dhyjkoliyeq",
+      "synopsis": "Sulit mempercayai bahwa Rose bisa beristirahat, Harij mengambil tindakan sendiri untuk memastikan dia tidur.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/j9AqzMhUQIaBP0sX46SvXs0xgZ6.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F32dd2a45-42ba-47b3-a168-ec3dd9ef1c00%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F32dd2a45-42ba-47b3-a168-ec3dd9ef1c00%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Video",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/32dd2a45-42ba-47b3-a168-ec3dd9ef1c00/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F32dd2a45-42ba-47b3-a168-ec3dd9ef1c00%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://upbolt.to/e/1dhyjkoliyeq",
-          "embedUrl": "https://upbolt.to/e/1dhyjkoliyeq"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/oM_gyaCuJ",
+          "embedUrl": "https://player.abyssplayer.com/oM_gyaCuJ"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9p9hjrep3fy5",
+          "embedUrl": "https://www.mp4upload.com/embed-9p9hjrep3fy5.html"
         }
       ]
     },
     {
-      "number": 9.0,
+      "number": 9,
       "title": "Episode 9",
       "duration": "24m",
       "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 9.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwUDt0zoPTz4vh0xwv1tU9hmUSVS_0s3WZ8CP3KaLTogIjh-SXTzKEIP3Nxiq0FbSe86iE5OaDOc8Ce0-acoX73PXtVoSd5fcswNo2kDqBWRF0CMqh3pst8pKpPl8m12CqKSA",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwUDt0zoPTz4vh0xwv1tU9hmUSVS_0s3WZ8CP3KaLTogIjh-SXTzKEIP3Nxiq0FbSe86iE5OaDOc8Ce0-acoX73PXtVoSd5fcswNo2kDqBWRF0CMqh3pst8pKpPl8m12CqKSA",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/654/1635291.jpg",
+      "url": "https://www.mp4upload.com/embed-sb16idl66gxe.html",
+      "embedUrl": "https://www.mp4upload.com/embed-sb16idl66gxe.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/sb16idl66gxe",
+          "embedUrl": "https://www.mp4upload.com/embed-sb16idl66gxe.html"
+        },
         {
           "serverName": "Video",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwUDt0zoPTz4vh0xwv1tU9hmUSVS_0s3WZ8CP3KaLTogIjh-SXTzKEIP3Nxiq0FbSe86iE5OaDOc8Ce0-acoX73PXtVoSd5fcswNo2kDqBWRF0CMqh3pst8pKpPl8m12CqKSA",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwUDt0zoPTz4vh0xwv1tU9hmUSVS_0s3WZ8CP3KaLTogIjh-SXTzKEIP3Nxiq0FbSe86iE5OaDOc8Ce0-acoX73PXtVoSd5fcswNo2kDqBWRF0CMqh3pst8pKpPl8m12CqKSA"
         }
       ]
     },
     {
-      "number": 10.0,
+      "number": 10,
       "title": "Episode 10",
       "duration": "24m",
       "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 10.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwe4t8Yoo8ltvkTsUIIs4i1XoVbyoZOpvPgS99VxJuoTdR3OB_m7qn-YmfbAMAB4HWl4Mlh4sRd0XkzPl6XKBy6usqJjMcCp_EWjlv72ejEt6LKho7F_-NBcjlodjf01I460PFh",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwe4t8Yoo8ltvkTsUIIs4i1XoVbyoZOpvPgS99VxJuoTdR3OB_m7qn-YmfbAMAB4HWl4Mlh4sRd0XkzPl6XKBy6usqJjMcCp_EWjlv72ejEt6LKho7F_-NBcjlodjf01I460PFh",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/656/1640316.jpg",
+      "url": "https://www.mp4upload.com/embed-ff6hl0at5tu9.html",
+      "embedUrl": "https://www.mp4upload.com/embed-ff6hl0at5tu9.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ff6hl0at5tu9",
+          "embedUrl": "https://www.mp4upload.com/embed-ff6hl0at5tu9.html"
+        },
         {
           "serverName": "Video",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwe4t8Yoo8ltvkTsUIIs4i1XoVbyoZOpvPgS99VxJuoTdR3OB_m7qn-YmfbAMAB4HWl4Mlh4sRd0XkzPl6XKBy6usqJjMcCp_EWjlv72ejEt6LKho7F_-NBcjlodjf01I460PFh",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwe4t8Yoo8ltvkTsUIIs4i1XoVbyoZOpvPgS99VxJuoTdR3OB_m7qn-YmfbAMAB4HWl4Mlh4sRd0XkzPl6XKBy6usqJjMcCp_EWjlv72ejEt6LKho7F_-NBcjlodjf01I460PFh"
         }
       ]
     },
     {
-      "number": 11.0,
+      "number": 11,
       "title": "Episode 11",
       "duration": "24m",
       "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — Episode 11.",
-      "thumbnail": "",
-      "url": "https://upbolt.to/e/xs8wqrh08919",
-      "embedUrl": "https://upbolt.to/e/xs8wqrh08919",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/657/1644759.jpg",
+      "url": "https://www.mp4upload.com/embed-voqvk2nn1s2r.html",
+      "embedUrl": "https://www.mp4upload.com/embed-voqvk2nn1s2r.html",
       "servers": [
         {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://upbolt.to/e/xs8wqrh08919",
-          "embedUrl": "https://upbolt.to/e/xs8wqrh08919"
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/voqvk2nn1s2r",
+          "embedUrl": "https://www.mp4upload.com/embed-voqvk2nn1s2r.html"
         }
       ]
     },
     {
-      "number": 12.0,
+      "number": 12,
       "title": "12 Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. Episode 12 Subtitle Indonesia Sub December 21, 2026",
       "duration": "24m",
       "synopsis": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. — 12 Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu. Episode 12 Subtitle Indonesia Sub December 21, 2026",
       "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207191-VgkIzfH92WoZ.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzGtCPv2tUEKYLGZck1TM9vkjeRMC_-lArDUx0HjdqrJTrlq8M_tN_H6qGRKxiWRbueuvo0HBQjWac1iYOmxaKOodnsTtYBrAut_F3YgBpzse8OL8Oa4Gczs0vYVGLzGqDj57Dk",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzGtCPv2tUEKYLGZck1TM9vkjeRMC_-lArDUx0HjdqrJTrlq8M_tN_H6qGRKxiWRbueuvo0HBQjWac1iYOmxaKOodnsTtYBrAut_F3YgBpzse8OL8Oa4Gczs0vYVGLzGqDj57Dk",
+      "url": "https://www.mp4upload.com/embed-z52c520igay6.html",
+      "embedUrl": "https://www.mp4upload.com/embed-z52c520igay6.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/z52c520igay6",
+          "embedUrl": "https://www.mp4upload.com/embed-z52c520igay6.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzGtCPv2tUEKYLGZck1TM9vkjeRMC_-lArDUx0HjdqrJTrlq8M_tN_H6qGRKxiWRbueuvo0HBQjWac1iYOmxaKOodnsTtYBrAut_F3YgBpzse8OL8Oa4Gczs0vYVGLzGqDj57Dk",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzGtCPv2tUEKYLGZck1TM9vkjeRMC_-lArDUx0HjdqrJTrlq8M_tN_H6qGRKxiWRbueuvo0HBQjWac1iYOmxaKOodnsTtYBrAut_F3YgBpzse8OL8Oa4Gczs0vYVGLzGqDj57Dk"
         }

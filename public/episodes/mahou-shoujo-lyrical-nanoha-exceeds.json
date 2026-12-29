@@ -5,205 +5,597 @@
   "episodes": [
     {
       "number": 1.0,
-      "title": "Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 1 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Mahou Shoujo Lyrical Nanoha EXCEEDS — Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Mahou-Shoujo-Lyrical-Nanoha-EXCEEDS.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyQI8TFb0UWw5h9SRjN8CXy48FnyvHBUAjHzgMN4KJNZHzWos5oyn2bILgUgJMzPm7ds_OccCIBwht4e2xmz_6k0d2NOemfI42JnNVeW7MTT_HNfcFJdnh7FWFDIGS122afPT0&origin=jkjlkjkjlkjkljl.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyQI8TFb0UWw5h9SRjN8CXy48FnyvHBUAjHzgMN4KJNZHzWos5oyn2bILgUgJMzPm7ds_OccCIBwht4e2xmz_6k0d2NOemfI42JnNVeW7MTT_HNfcFJdnh7FWFDIGS122afPT0&origin=jkjlkjkjlkjkljl.blogspot.com",
+      "title": "Kuze Asal Cina",
+      "duration": "48m",
+      "synopsis": "Seorang gadis muda yang hidup dalam damai sebagai seorang pemburu melihat hidupnya berubah selamanya ketika ancaman baru datang untuk saudara perempuannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/g9fLMbnBYLnvHYtIl3nvwR5D0eb.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffac5c946-c34c-4771-a27a-6cb9482455a7%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffac5c946-c34c-4771-a27a-6cb9482455a7%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/fac5c946-c34c-4771-a27a-6cb9482455a7/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffac5c946-c34c-4771-a27a-6cb9482455a7%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/7g0jpgyn6lpc",
+          "embedUrl": "https://www.mp4upload.com/embed-7g0jpgyn6lpc.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/siz0hmp55pyb",
+          "embedUrl": "https://www.mp4upload.com/embed-siz0hmp55pyb.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyQI8TFb0UWw5h9SRjN8CXy48FnyvHBUAjHzgMN4KJNZHzWos5oyn2bILgUgJMzPm7ds_OccCIBwht4e2xmz_6k0d2NOemfI42JnNVeW7MTT_HNfcFJdnh7FWFDIGS122afPT0&origin=jkjlkjkjlkjkljl.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyQI8TFb0UWw5h9SRjN8CXy48FnyvHBUAjHzgMN4KJNZHzWos5oyn2bILgUgJMzPm7ds_OccCIBwht4e2xmz_6k0d2NOemfI42JnNVeW7MTT_HNfcFJdnh7FWFDIGS122afPT0&origin=jkjlkjkjlkjkljl.blogspot.com"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyQI8TFb0UWw5h9SRjN8CXy48FnyvHBUAjHzgMN4KJNZHzWos5oyn2bILgUgJMzPm7ds_OccCIBwht4e2xmz_6k0d2NOemfI42JnNVeW7MTT_HNfcFJdnh7FWFDIGS122afPT0&origin=jkjlkjkjlkjkljl.blogspot.com",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 2.0,
-      "title": "Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 2 Subtitle Indonesia",
+      "title": "Badan Investigasi PBB MELEBIHI / Pembunuh Diaboli",
       "duration": "24m",
-      "synopsis": "Mahou Shoujo Lyrical Nanoha EXCEEDS — Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Mahou-Shoujo-Lyrical-Nanoha-EXCEEDS.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwdtXTmlHawPObq5ujG37zk2ahnTafoDV00OVG4-daPf8-Mh3jX_gaKNNlrZrAmQUbPGLhzXtfRHeO5CsTvOK4U9YRQgiBee2bqzy4_QOVfura2w6Pnad_Dtr0pty9ujF5-Vonz",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwdtXTmlHawPObq5ujG37zk2ahnTafoDV00OVG4-daPf8-Mh3jX_gaKNNlrZrAmQUbPGLhzXtfRHeO5CsTvOK4U9YRQgiBee2bqzy4_QOVfura2w6Pnad_Dtr0pty9ujF5-Vonz",
+      "synopsis": "Nanoha & Fate merekrut Shiina untuk EXCEEDS, dan menjelaskan Diaboli. / Sekelompok gadis misterius membunuh Diaboli.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/uyqMhUOdU6nfHNpgd5EgcK1MWSV.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F70db45ee-d220-4499-a020-87fbb07f50d7%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F70db45ee-d220-4499-a020-87fbb07f50d7%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/70db45ee-d220-4499-a020-87fbb07f50d7/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F70db45ee-d220-4499-a020-87fbb07f50d7%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/z0cy4qiorf1d",
+          "embedUrl": "https://www.mp4upload.com/embed-z0cy4qiorf1d.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/qsouwi5ixj00",
+          "embedUrl": "https://www.mp4upload.com/embed-qsouwi5ixj00.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/828neb00646z",
+          "embedUrl": "https://www.mp4upload.com/embed-828neb00646z.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwdtXTmlHawPObq5ujG37zk2ahnTafoDV00OVG4-daPf8-Mh3jX_gaKNNlrZrAmQUbPGLhzXtfRHeO5CsTvOK4U9YRQgiBee2bqzy4_QOVfura2w6Pnad_Dtr0pty9ujF5-Vonz",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwdtXTmlHawPObq5ujG37zk2ahnTafoDV00OVG4-daPf8-Mh3jX_gaKNNlrZrAmQUbPGLhzXtfRHeO5CsTvOK4U9YRQgiBee2bqzy4_QOVfura2w6Pnad_Dtr0pty9ujF5-Vonz"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwdtXTmlHawPObq5ujG37zk2ahnTafoDV00OVG4-daPf8-Mh3jX_gaKNNlrZrAmQUbPGLhzXtfRHeO5CsTvOK4U9YRQgiBee2bqzy4_QOVfura2w6Pnad_Dtr0pty9ujF5-Vonz",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 3.0,
-      "title": "Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 3 Subtitle Indonesia",
+      "title": "Untuk Cina & Yorumi Towa",
       "duration": "24m",
-      "synopsis": "Mahou Shoujo Lyrical Nanoha EXCEEDS — Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Mahou-Shoujo-Lyrical-Nanoha-EXCEEDS.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyB9ak656pbBAijWHgfKd6DwrhYNC_iRmGWwgpfR2jN--RU-6mBTbd4Dnq0cp31jy1sdurFX7j6D6H9-IajK-cEt91lVSqdTLJjKaG_X_iXoontinnhc_SJhcVdGDRlQ2FTGqMl",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyB9ak656pbBAijWHgfKd6DwrhYNC_iRmGWwgpfR2jN--RU-6mBTbd4Dnq0cp31jy1sdurFX7j6D6H9-IajK-cEt91lVSqdTLJjKaG_X_iXoontinnhc_SJhcVdGDRlQ2FTGqMl",
+      "synopsis": "Pada hari liburnya dari EXCEEDS, Shiina bertemu Towa yang mencoba menyelamatkan seekor kucing & keduanya segera menjadi teman.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/nE2OYbZ90fpH0tJ4i3IXVkOE4tm.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F977d084f-4416-471f-9b36-67d8219bb1ae%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F977d084f-4416-471f-9b36-67d8219bb1ae%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/977d084f-4416-471f-9b36-67d8219bb1ae/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F977d084f-4416-471f-9b36-67d8219bb1ae%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/t54tcy0a0qo4",
+          "embedUrl": "https://www.mp4upload.com/embed-t54tcy0a0qo4.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/1otq0adwv7o2",
+          "embedUrl": "https://www.mp4upload.com/embed-1otq0adwv7o2.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/qwy87bh999oa",
+          "embedUrl": "https://www.mp4upload.com/embed-qwy87bh999oa.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyB9ak656pbBAijWHgfKd6DwrhYNC_iRmGWwgpfR2jN--RU-6mBTbd4Dnq0cp31jy1sdurFX7j6D6H9-IajK-cEt91lVSqdTLJjKaG_X_iXoontinnhc_SJhcVdGDRlQ2FTGqMl",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyB9ak656pbBAijWHgfKd6DwrhYNC_iRmGWwgpfR2jN--RU-6mBTbd4Dnq0cp31jy1sdurFX7j6D6H9-IajK-cEt91lVSqdTLJjKaG_X_iXoontinnhc_SJhcVdGDRlQ2FTGqMl"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyB9ak656pbBAijWHgfKd6DwrhYNC_iRmGWwgpfR2jN--RU-6mBTbd4Dnq0cp31jy1sdurFX7j6D6H9-IajK-cEt91lVSqdTLJjKaG_X_iXoontinnhc_SJhcVdGDRlQ2FTGqMl",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 4.0,
-      "title": "Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 4 Subtitle Indonesia",
+      "title": "Asal Yorumi Towa",
       "duration": "24m",
-      "synopsis": "Mahou Shoujo Lyrical Nanoha EXCEEDS — Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Mahou-Shoujo-Lyrical-Nanoha-EXCEEDS.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxHoH0YMWko06USRmCBeIA6b7FUZcr5V_AWYTceWU_KtfGtVazr2O2KNestMmTuPn0DMh1pTiJ35ktLcBZPbVflIC0Flf26yVi9d2DkkLu6r1Qrv2rrIzOpRxNBZVqTQcJNwlyW",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxHoH0YMWko06USRmCBeIA6b7FUZcr5V_AWYTceWU_KtfGtVazr2O2KNestMmTuPn0DMh1pTiJ35ktLcBZPbVflIC0Flf26yVi9d2DkkLu6r1Qrv2rrIzOpRxNBZVqTQcJNwlyW",
+      "synopsis": "Shiina membunuh nenek moyang sementara Towa bersiap untuk bergerak, merenungkan alasan tindakannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/zG0ZNr0Z6GWdhIIGqnYrgJc1Rvc.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fef8e211d-ecd0-4312-aa37-254f5621a263%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fef8e211d-ecd0-4312-aa37-254f5621a263%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/ef8e211d-ecd0-4312-aa37-254f5621a263/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fef8e211d-ecd0-4312-aa37-254f5621a263%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/x2r6fve1zwsq",
+          "embedUrl": "https://www.mp4upload.com/embed-x2r6fve1zwsq.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/5y0d3vg7wilw",
+          "embedUrl": "https://www.mp4upload.com/embed-5y0d3vg7wilw.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/dug44jwl5hek",
+          "embedUrl": "https://www.mp4upload.com/embed-dug44jwl5hek.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxHoH0YMWko06USRmCBeIA6b7FUZcr5V_AWYTceWU_KtfGtVazr2O2KNestMmTuPn0DMh1pTiJ35ktLcBZPbVflIC0Flf26yVi9d2DkkLu6r1Qrv2rrIzOpRxNBZVqTQcJNwlyW",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxHoH0YMWko06USRmCBeIA6b7FUZcr5V_AWYTceWU_KtfGtVazr2O2KNestMmTuPn0DMh1pTiJ35ktLcBZPbVflIC0Flf26yVi9d2DkkLu6r1Qrv2rrIzOpRxNBZVqTQcJNwlyW"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxHoH0YMWko06USRmCBeIA6b7FUZcr5V_AWYTceWU_KtfGtVazr2O2KNestMmTuPn0DMh1pTiJ35ktLcBZPbVflIC0Flf26yVi9d2DkkLu6r1Qrv2rrIzOpRxNBZVqTQcJNwlyW",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 5.0,
-      "title": "Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 5 Subtitle Indonesia",
+      "title": "Pertemuan Kesempatan",
       "duration": "24m",
-      "synopsis": "Mahou Shoujo Lyrical Nanoha EXCEEDS — Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Mahou-Shoujo-Lyrical-Nanoha-EXCEEDS.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxjbyYPrOd-px58OvxedWasATSIuJr3dCh94GNXG5ofaEP-42CN_ukGz-dT7Ioba49F9Lp4Me7oju_z3lHpiAUqSYhqHhGoriDRXyt1jX-5gAkgILvlVt4-63R5u8ThtTGSdlMI",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxjbyYPrOd-px58OvxedWasATSIuJr3dCh94GNXG5ofaEP-42CN_ukGz-dT7Ioba49F9Lp4Me7oju_z3lHpiAUqSYhqHhGoriDRXyt1jX-5gAkgILvlVt4-63R5u8ThtTGSdlMI",
+      "synopsis": "EXCEEDS & Pembunuh Diaboli bertemu satu sama lain saat keduanya menargetkan fasilitas yang menyalahgunakan Progenitor Three & Four.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/bhPhX7kqhjcZNyGyOgQehHRSVQk.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6adfef65-5e5a-4644-9f0d-05dd1459fd69%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6adfef65-5e5a-4644-9f0d-05dd1459fd69%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/6adfef65-5e5a-4644-9f0d-05dd1459fd69/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6adfef65-5e5a-4644-9f0d-05dd1459fd69%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/gr047z80a0qu",
+          "embedUrl": "https://www.mp4upload.com/embed-gr047z80a0qu.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/0ve2wvfi46of",
+          "embedUrl": "https://www.mp4upload.com/embed-0ve2wvfi46of.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/kt0xghpupyth",
+          "embedUrl": "https://www.mp4upload.com/embed-kt0xghpupyth.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxjbyYPrOd-px58OvxedWasATSIuJr3dCh94GNXG5ofaEP-42CN_ukGz-dT7Ioba49F9Lp4Me7oju_z3lHpiAUqSYhqHhGoriDRXyt1jX-5gAkgILvlVt4-63R5u8ThtTGSdlMI",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxjbyYPrOd-px58OvxedWasATSIuJr3dCh94GNXG5ofaEP-42CN_ukGz-dT7Ioba49F9Lp4Me7oju_z3lHpiAUqSYhqHhGoriDRXyt1jX-5gAkgILvlVt4-63R5u8ThtTGSdlMI"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxjbyYPrOd-px58OvxedWasATSIuJr3dCh94GNXG5ofaEP-42CN_ukGz-dT7Ioba49F9Lp4Me7oju_z3lHpiAUqSYhqHhGoriDRXyt1jX-5gAkgILvlVt4-63R5u8ThtTGSdlMI",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 6.0,
-      "title": "Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 6 Subtitle Indonesia",
+      "title": "Kuragi Eiji dan Shinomiya Mana / Sinar Matahari",
       "duration": "24m",
-      "synopsis": "Mahou Shoujo Lyrical Nanoha EXCEEDS — Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Mahou-Shoujo-Lyrical-Nanoha-EXCEEDS.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyPye86KYk1P49GHOyP7Tb6WgNr6eRQ-8c34phIr7n_8eD8vM9yO8f1J8z5cP3GCqaohjBsb5oO3LDXF3u5n2QlnMvoxpPRGtGM_DVWo4Irmk7sWCyob9x_deCLxyIpDA3Pl2U&origin=odongoing2deredesu.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyPye86KYk1P49GHOyP7Tb6WgNr6eRQ-8c34phIr7n_8eD8vM9yO8f1J8z5cP3GCqaohjBsb5oO3LDXF3u5n2QlnMvoxpPRGtGM_DVWo4Irmk7sWCyob9x_deCLxyIpDA3Pl2U&origin=odongoing2deredesu.blogspot.com",
+      "synopsis": "Eiji dan Mana mendiskusikan Pembunuh Iblis dan mengambil tindakan balasan. Shiina dan Towa menikmati hari bersama.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/d7H70Wr9ooQvG9otrm5jdQTINgw.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd04160df-0a59-40bc-922e-2aa7f8fc1327%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd04160df-0a59-40bc-922e-2aa7f8fc1327%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/d04160df-0a59-40bc-922e-2aa7f8fc1327/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd04160df-0a59-40bc-922e-2aa7f8fc1327%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/n5mbitmuk5ho",
+          "embedUrl": "https://www.mp4upload.com/embed-n5mbitmuk5ho.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/39jq9mewzti0",
+          "embedUrl": "https://www.mp4upload.com/embed-39jq9mewzti0.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/gtrmiq30l824",
+          "embedUrl": "https://www.mp4upload.com/embed-gtrmiq30l824.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyPye86KYk1P49GHOyP7Tb6WgNr6eRQ-8c34phIr7n_8eD8vM9yO8f1J8z5cP3GCqaohjBsb5oO3LDXF3u5n2QlnMvoxpPRGtGM_DVWo4Irmk7sWCyob9x_deCLxyIpDA3Pl2U&origin=odongoing2deredesu.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyPye86KYk1P49GHOyP7Tb6WgNr6eRQ-8c34phIr7n_8eD8vM9yO8f1J8z5cP3GCqaohjBsb5oO3LDXF3u5n2QlnMvoxpPRGtGM_DVWo4Irmk7sWCyob9x_deCLxyIpDA3Pl2U&origin=odongoing2deredesu.blogspot.com"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyPye86KYk1P49GHOyP7Tb6WgNr6eRQ-8c34phIr7n_8eD8vM9yO8f1J8z5cP3GCqaohjBsb5oO3LDXF3u5n2QlnMvoxpPRGtGM_DVWo4Irmk7sWCyob9x_deCLxyIpDA3Pl2U&origin=odongoing2deredesu.blogspot.com",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 7.0,
-      "title": "Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 7 Subtitle Indonesia",
+      "title": "Pertempuran Pemusnahan Lari Kereta Bawah Tanah Yurisdiksi #4",
       "duration": "24m",
-      "synopsis": "Mahou Shoujo Lyrical Nanoha EXCEEDS — Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Mahou-Shoujo-Lyrical-Nanoha-EXCEEDS.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dz2FUn231VxPWqTgUwDavHm6g9suuCEVwdnU_rTX9fVsFKFTI57i60OG7fkXot6BNNCXn49o6m8U6AIO4zH7zR7k2Stayyqz0nKOZ79Hu_Y1FKSPWlf09dinFaf3ouY-19pdw&origin=odongoing2deredesu.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz2FUn231VxPWqTgUwDavHm6g9suuCEVwdnU_rTX9fVsFKFTI57i60OG7fkXot6BNNCXn49o6m8U6AIO4zH7zR7k2Stayyqz0nKOZ79Hu_Y1FKSPWlf09dinFaf3ouY-19pdw&origin=odongoing2deredesu.blogspot.com",
+      "synopsis": "Penyerbu parasit dilepaskan di taman umum. Saat kedua kelompok berupaya menghentikannya, Towa menjadi buronan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/8ldvubvY5ATj5BkOQwHQsJN2c9h.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F04731fd0-5fe2-4438-8bd7-3c4626a979cb%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F04731fd0-5fe2-4438-8bd7-3c4626a979cb%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/04731fd0-5fe2-4438-8bd7-3c4626a979cb/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F04731fd0-5fe2-4438-8bd7-3c4626a979cb%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/i36j894emtal",
+          "embedUrl": "https://www.mp4upload.com/embed-i36j894emtal.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/vrrktxverhlc",
+          "embedUrl": "https://www.mp4upload.com/embed-vrrktxverhlc.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/43o0yo8ima23",
+          "embedUrl": "https://www.mp4upload.com/embed-43o0yo8ima23.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dz2FUn231VxPWqTgUwDavHm6g9suuCEVwdnU_rTX9fVsFKFTI57i60OG7fkXot6BNNCXn49o6m8U6AIO4zH7zR7k2Stayyqz0nKOZ79Hu_Y1FKSPWlf09dinFaf3ouY-19pdw&origin=odongoing2deredesu.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz2FUn231VxPWqTgUwDavHm6g9suuCEVwdnU_rTX9fVsFKFTI57i60OG7fkXot6BNNCXn49o6m8U6AIO4zH7zR7k2Stayyqz0nKOZ79Hu_Y1FKSPWlf09dinFaf3ouY-19pdw&origin=odongoing2deredesu.blogspot.com"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz2FUn231VxPWqTgUwDavHm6g9suuCEVwdnU_rTX9fVsFKFTI57i60OG7fkXot6BNNCXn49o6m8U6AIO4zH7zR7k2Stayyqz0nKOZ79Hu_Y1FKSPWlf09dinFaf3ouY-19pdw&origin=odongoing2deredesu.blogspot.com",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 8.0,
-      "title": "Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 8 Subtitle Indonesia",
+      "title": "Keturunan Yorumi Towa",
       "duration": "24m",
-      "synopsis": "Mahou Shoujo Lyrical Nanoha EXCEEDS — Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Mahou-Shoujo-Lyrical-Nanoha-EXCEEDS.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzWw9HSx9hh-3-5bQIlpBx77h5rVC9w8-dTHwlM_z7o_9QdcmKCOHF1PIS2A9Hn_07BVGTiMRexKAX01MJaHeg081q0_-CcMHUfQhMs8uXpL3ayRWyK18F2WscZLfpiSQYtJ8k",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzWw9HSx9hh-3-5bQIlpBx77h5rVC9w8-dTHwlM_z7o_9QdcmKCOHF1PIS2A9Hn_07BVGTiMRexKAX01MJaHeg081q0_-CcMHUfQhMs8uXpL3ayRWyK18F2WscZLfpiSQYtJ8k",
+      "synopsis": "Shiina gagal membujuk Towa, dan Towa menyerahkan diri untuk lebih dekat dengan Shinomiya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/pB1hfcotNGk9BlXR7np9AaisAO1.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff1ee54b7-36a6-4d91-95fc-f814a4b9d762%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff1ee54b7-36a6-4d91-95fc-f814a4b9d762%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/f1ee54b7-36a6-4d91-95fc-f814a4b9d762/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff1ee54b7-36a6-4d91-95fc-f814a4b9d762%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/tiepmdwspglf",
+          "embedUrl": "https://www.mp4upload.com/embed-tiepmdwspglf.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/9r4otliao331",
+          "embedUrl": "https://www.mp4upload.com/embed-9r4otliao331.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/ou4odyvihl7z",
+          "embedUrl": "https://www.mp4upload.com/embed-ou4odyvihl7z.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzWw9HSx9hh-3-5bQIlpBx77h5rVC9w8-dTHwlM_z7o_9QdcmKCOHF1PIS2A9Hn_07BVGTiMRexKAX01MJaHeg081q0_-CcMHUfQhMs8uXpL3ayRWyK18F2WscZLfpiSQYtJ8k",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzWw9HSx9hh-3-5bQIlpBx77h5rVC9w8-dTHwlM_z7o_9QdcmKCOHF1PIS2A9Hn_07BVGTiMRexKAX01MJaHeg081q0_-CcMHUfQhMs8uXpL3ayRWyK18F2WscZLfpiSQYtJ8k"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzWw9HSx9hh-3-5bQIlpBx77h5rVC9w8-dTHwlM_z7o_9QdcmKCOHF1PIS2A9Hn_07BVGTiMRexKAX01MJaHeg081q0_-CcMHUfQhMs8uXpL3ayRWyK18F2WscZLfpiSQYtJ8k",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 9.0,
-      "title": "Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 9 Subtitle Indonesia",
+      "title": "MELEBIHI",
       "duration": "24m",
-      "synopsis": "Mahou Shoujo Lyrical Nanoha EXCEEDS — Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Mahou-Shoujo-Lyrical-Nanoha-EXCEEDS.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dy2W7p0Qk4tL0DZEqt2GRWMAIEHs_rJi8EPvw_GnQaEj-8N56oGHWk2JaWe7X4z8M4fSbHKuTwqgfelFrZrr2xBdWHm38aTwMmUNIZ9R1XBNIugZSQPnbFgQeo9MsX_0U8-q6K-",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy2W7p0Qk4tL0DZEqt2GRWMAIEHs_rJi8EPvw_GnQaEj-8N56oGHWk2JaWe7X4z8M4fSbHKuTwqgfelFrZrr2xBdWHm38aTwMmUNIZ9R1XBNIugZSQPnbFgQeo9MsX_0U8-q6K-",
+      "synopsis": "EXCEEDS mewawancarai Pembunuh Diaboli dan mengerahkan pasukannya sementara Towa melawan Shinomiya Mana.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/o6l2benamPK73pJQxUPwKkRmTkm.jpg",
+      "url": "https://www.mp4upload.com/embed-kttschqf89kd.html",
+      "embedUrl": "https://www.mp4upload.com/embed-kttschqf89kd.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/ctam2dmkewj3",
+          "embedUrl": "https://www.mp4upload.com/embed-ctam2dmkewj3.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/v9ncqe1r453z",
+          "embedUrl": "https://www.mp4upload.com/embed-v9ncqe1r453z.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/kttschqf89kd",
+          "embedUrl": "https://www.mp4upload.com/embed-kttschqf89kd.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dy2W7p0Qk4tL0DZEqt2GRWMAIEHs_rJi8EPvw_GnQaEj-8N56oGHWk2JaWe7X4z8M4fSbHKuTwqgfelFrZrr2xBdWHm38aTwMmUNIZ9R1XBNIugZSQPnbFgQeo9MsX_0U8-q6K-",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy2W7p0Qk4tL0DZEqt2GRWMAIEHs_rJi8EPvw_GnQaEj-8N56oGHWk2JaWe7X4z8M4fSbHKuTwqgfelFrZrr2xBdWHm38aTwMmUNIZ9R1XBNIugZSQPnbFgQeo9MsX_0U8-q6K-"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy2W7p0Qk4tL0DZEqt2GRWMAIEHs_rJi8EPvw_GnQaEj-8N56oGHWk2JaWe7X4z8M4fSbHKuTwqgfelFrZrr2xBdWHm38aTwMmUNIZ9R1XBNIugZSQPnbFgQeo9MsX_0U8-q6K-",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 10.0,
-      "title": "Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 10 Subtitle Indonesia",
+      "title": "South Pole Underground Research Lab: Search and Destroy Mission",
       "duration": "24m",
-      "synopsis": "Mahou Shoujo Lyrical Nanoha EXCEEDS — Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Mahou-Shoujo-Lyrical-Nanoha-EXCEEDS.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dy3e8NToPmQypkdEPARtbgdokqpYVKKlbms2nMN4y8thkohALmOpXWJFq8PDxkjiBCQtO8UhYHEba01X6RQFgeMQ9-H-a-l1LM43WOYbMUCM9ewdwYQrv8isP7fv1rw-a-RM0sK",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy3e8NToPmQypkdEPARtbgdokqpYVKKlbms2nMN4y8thkohALmOpXWJFq8PDxkjiBCQtO8UhYHEba01X6RQFgeMQ9-H-a-l1LM43WOYbMUCM9ewdwYQrv8isP7fv1rw-a-RM0sK",
+      "synopsis": "EXCEEDS raids Shinomiya's lab in the south pole to rescue Towa and exterminate Progenitor Zero.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/fhr51eunPRa2pjYh83DX26BLxrP.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F845cee5a-64c2-4f73-913c-5b8ae065699f%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F845cee5a-64c2-4f73-913c-5b8ae065699f%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/845cee5a-64c2-4f73-913c-5b8ae065699f/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F845cee5a-64c2-4f73-913c-5b8ae065699f%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/30rvxmb4c1jg",
+          "embedUrl": "https://www.mp4upload.com/embed-30rvxmb4c1jg.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/lw1y65narrzs",
+          "embedUrl": "https://www.mp4upload.com/embed-lw1y65narrzs.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/x4rhs49b9me0",
+          "embedUrl": "https://www.mp4upload.com/embed-x4rhs49b9me0.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dy3e8NToPmQypkdEPARtbgdokqpYVKKlbms2nMN4y8thkohALmOpXWJFq8PDxkjiBCQtO8UhYHEba01X6RQFgeMQ9-H-a-l1LM43WOYbMUCM9ewdwYQrv8isP7fv1rw-a-RM0sK",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy3e8NToPmQypkdEPARtbgdokqpYVKKlbms2nMN4y8thkohALmOpXWJFq8PDxkjiBCQtO8UhYHEba01X6RQFgeMQ9-H-a-l1LM43WOYbMUCM9ewdwYQrv8isP7fv1rw-a-RM0sK"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy3e8NToPmQypkdEPARtbgdokqpYVKKlbms2nMN4y8thkohALmOpXWJFq8PDxkjiBCQtO8UhYHEba01X6RQFgeMQ9-H-a-l1LM43WOYbMUCM9ewdwYQrv8isP7fv1rw-a-RM0sK",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 11.0,
-      "title": "Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 11 Subtitle Indonesia",
+      "title": "Diaboli, Shinomiya Mana",
       "duration": "24m",
-      "synopsis": "Mahou Shoujo Lyrical Nanoha EXCEEDS — Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Mahou-Shoujo-Lyrical-Nanoha-EXCEEDS.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dykir1MqtYf3TdCCo_SkM9vTfvK3lTsRAUxcpSOy9yqoFQ8FFvxppfVLmTRa-P9XjCR42yYeiqByk9esrCy9Wn_6DPrhNzBMSF0rY28FGaUrPZbKvt6XRSjvrdi5mFzV8OvJwuj",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dykir1MqtYf3TdCCo_SkM9vTfvK3lTsRAUxcpSOy9yqoFQ8FFvxppfVLmTRa-P9XjCR42yYeiqByk9esrCy9Wn_6DPrhNzBMSF0rY28FGaUrPZbKvt6XRSjvrdi5mFzV8OvJwuj",
+      "synopsis": "Shiina menyelamatkan Towa dan menghadapi Mana sementara Nanoha dan Fate menangani nenek moyang nol.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/scszaiaHZ9VW5VRxUGmgiKj8PHf.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9b515bde-ea46-4971-80ef-086a1c67fa60%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9b515bde-ea46-4971-80ef-086a1c67fa60%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/9b515bde-ea46-4971-80ef-086a1c67fa60/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9b515bde-ea46-4971-80ef-086a1c67fa60%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/lsefmvi4bwsy",
+          "embedUrl": "https://www.mp4upload.com/embed-lsefmvi4bwsy.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/6g3y0dudxvzn",
+          "embedUrl": "https://www.mp4upload.com/embed-6g3y0dudxvzn.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/7mu1eulcjvej",
+          "embedUrl": "https://www.mp4upload.com/embed-7mu1eulcjvej.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dykir1MqtYf3TdCCo_SkM9vTfvK3lTsRAUxcpSOy9yqoFQ8FFvxppfVLmTRa-P9XjCR42yYeiqByk9esrCy9Wn_6DPrhNzBMSF0rY28FGaUrPZbKvt6XRSjvrdi5mFzV8OvJwuj",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dykir1MqtYf3TdCCo_SkM9vTfvK3lTsRAUxcpSOy9yqoFQ8FFvxppfVLmTRa-P9XjCR42yYeiqByk9esrCy9Wn_6DPrhNzBMSF0rY28FGaUrPZbKvt6XRSjvrdi5mFzV8OvJwuj"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dykir1MqtYf3TdCCo_SkM9vTfvK3lTsRAUxcpSOy9yqoFQ8FFvxppfVLmTRa-P9XjCR42yYeiqByk9esrCy9Wn_6DPrhNzBMSF0rY28FGaUrPZbKvt6XRSjvrdi5mFzV8OvJwuj",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 12.0,
-      "title": "Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 12 (End) Subtitle Indonesia",
+      "title": "Api yang Menghubungkan Saya dengan Anda",
       "duration": "24m",
-      "synopsis": "Mahou Shoujo Lyrical Nanoha EXCEEDS — Mahou Shoujo Lyrical Nanoha EXCEEDS Episode 12 (End) Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Mahou-Shoujo-Lyrical-Nanoha-EXCEEDS.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzqmKDdpOv4m0kNuAYjrjZjW_0wPv_1UkEmipnceQN7HctrNeWoM7wSRY7AcLhdpKwDQz5JKbUMztWe0z7gY8RZsMapZfKU5965qvmZP99ztSQKfZ-GGtSJyjby2QnSI857cvo",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzqmKDdpOv4m0kNuAYjrjZjW_0wPv_1UkEmipnceQN7HctrNeWoM7wSRY7AcLhdpKwDQz5JKbUMztWe0z7gY8RZsMapZfKU5965qvmZP99ztSQKfZ-GGtSJyjby2QnSI857cvo",
+      "synopsis": "Towa dan Shiina bekerja sama untuk mengakhiri Progenitor Zero yang sebenarnya dan mengembalikan perdamaian ke dunia mereka.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/88b8negUGLGiggl1oyJp20FIqaQ.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F473c7d27-7562-4fda-bb59-c6bf98beb5a0%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F473c7d27-7562-4fda-bb59-c6bf98beb5a0%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/473c7d27-7562-4fda-bb59-c6bf98beb5a0/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F473c7d27-7562-4fda-bb59-c6bf98beb5a0%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/nx3fjx5to00v",
+          "embedUrl": "https://www.mp4upload.com/embed-nx3fjx5to00v.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/agqrw1l6q7rq",
+          "embedUrl": "https://www.mp4upload.com/embed-agqrw1l6q7rq.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/f1wfb5orxb6j",
+          "embedUrl": "https://www.mp4upload.com/embed-f1wfb5orxb6j.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzqmKDdpOv4m0kNuAYjrjZjW_0wPv_1UkEmipnceQN7HctrNeWoM7wSRY7AcLhdpKwDQz5JKbUMztWe0z7gY8RZsMapZfKU5965qvmZP99ztSQKfZ-GGtSJyjby2QnSI857cvo",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzqmKDdpOv4m0kNuAYjrjZjW_0wPv_1UkEmipnceQN7HctrNeWoM7wSRY7AcLhdpKwDQz5JKbUMztWe0z7gY8RZsMapZfKU5965qvmZP99ztSQKfZ-GGtSJyjby2QnSI857cvo"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzqmKDdpOv4m0kNuAYjrjZjW_0wPv_1UkEmipnceQN7HctrNeWoM7wSRY7AcLhdpKwDQz5JKbUMztWe0z7gY8RZsMapZfKU5965qvmZP99ztSQKfZ-GGtSJyjby2QnSI857cvo",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     }

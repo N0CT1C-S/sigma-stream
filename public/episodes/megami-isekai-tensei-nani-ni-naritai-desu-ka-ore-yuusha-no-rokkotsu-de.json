@@ -4,124 +4,480 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1,
-      "title": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 1 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” — Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Megami-Isekai-Tensei-Nani-ni-Naritai-desu-ka-Ore-Yuusha-no-Rokkotsu-de-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "number": 1.0,
+      "title": "Tulang Rusuk Pahlawan",
+      "duration": "23m",
+      "synopsis": "Seorang anak laki-laki terkena meteor dan bereinkarnasi sebagai tulang rusuk.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/5V2uANeaiRq3JTwXCCWv3TZUSvn.jpg",
+      "url": "https://www.mp4upload.com/embed-c92sc0ixvq2n.html",
+      "embedUrl": "https://www.mp4upload.com/embed-c92sc0ixvq2n.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/524f-1775600912682.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/524f-1775600912682.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/c92sc0ixvq2n",
+          "embedUrl": "https://www.mp4upload.com/embed-c92sc0ixvq2n.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/f27cvq5zvwlo",
+          "embedUrl": "https://www.mp4upload.com/embed-f27cvq5zvwlo.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/5kfj1ajl1whl",
+          "embedUrl": "https://www.mp4upload.com/embed-5kfj1ajl1whl.html",
+          "bitrate": "",
+          "label": "480p SD"
+        }
+      ]
     },
     {
-      "number": 2,
-      "title": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 2 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” — Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Megami-Isekai-Tensei-Nani-ni-Naritai-desu-ka-Ore-Yuusha-no-Rokkotsu-de-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "number": 2.0,
+      "title": "Kepiting Pertapa / Pintu Kanan Menuju Kastil Raja Iblis",
+      "duration": "23m",
+      "synopsis": "Setelah kembali dari masa lalu, sang protagonis beralih ke reinkarnasi yang lebih konyol.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/lBAGJPqNJy3ZuWABLrL6ppsk83X.jpg",
+      "url": "https://www.mp4upload.com/embed-dlf3g9iyjn0d.html",
+      "embedUrl": "https://www.mp4upload.com/embed-dlf3g9iyjn0d.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/6ca5-1776214078643.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/6ca5-1776214078643.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/dlf3g9iyjn0d",
+          "embedUrl": "https://www.mp4upload.com/embed-dlf3g9iyjn0d.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/tprudou1m5ne",
+          "embedUrl": "https://www.mp4upload.com/embed-tprudou1m5ne.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/wa6rylei1dte",
+          "embedUrl": "https://www.mp4upload.com/embed-wa6rylei1dte.html",
+          "bitrate": "",
+          "label": "480p SD"
+        }
+      ]
     },
     {
-      "number": 3,
-      "title": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 3 Subtitle Indonesia",
-      "duration": "24m",
+      "number": 3.0,
+      "title": "episode 3",
+      "duration": "23m",
       "synopsis": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” — Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Megami-Isekai-Tensei-Nani-ni-Naritai-desu-ka-Ore-Yuusha-no-Rokkotsu-de-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "thumbnail": "https://image.tmdb.org/t/p/original/xBZDhoWrzLYZ7KcucFR2bCHu1EQ.jpg",
+      "url": "https://www.mp4upload.com/embed-sbr0susyw7yi.html",
+      "embedUrl": "https://www.mp4upload.com/embed-sbr0susyw7yi.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/8371-1776806647156.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/8371-1776806647156.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/sbr0susyw7yi",
+          "embedUrl": "https://www.mp4upload.com/embed-sbr0susyw7yi.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/9yaxaa9dftyd",
+          "embedUrl": "https://www.mp4upload.com/embed-9yaxaa9dftyd.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/ef309dbb5hb7",
+          "embedUrl": "https://www.mp4upload.com/embed-ef309dbb5hb7.html",
+          "bitrate": "",
+          "label": "480p SD"
+        }
+      ]
     },
     {
-      "number": 4,
-      "title": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 4 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” — Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Megami-Isekai-Tensei-Nani-ni-Naritai-desu-ka-Ore-Yuusha-no-Rokkotsu-de-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "number": 4.0,
+      "title": "Sayuran / Kunci Peti Harta Karun",
+      "duration": "23m",
+      "synopsis": "Sang protagonis melanjutkan reinkarnasi konyolnya, kali ini sebagai sayuran dan kunci peti harta karun.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/gwGTIMEvNVrY84K6Mie8dOCJFRN.jpg",
+      "url": "https://storage.animekita.org/ro/e825-1777411246931.mp4",
+      "embedUrl": "https://storage.animekita.org/ro/e825-1777411246931.mp4",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/e825-1777411246931.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/e825-1777411246931.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/6yalzobcssiy",
+          "embedUrl": "https://www.mp4upload.com/embed-6yalzobcssiy.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/ufhu2wyvz8xn",
+          "embedUrl": "https://www.mp4upload.com/embed-ufhu2wyvz8xn.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
     },
     {
-      "number": 5,
-      "title": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 5 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” — Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Megami-Isekai-Tensei-Nani-ni-Naritai-desu-ka-Ore-Yuusha-no-Rokkotsu-de-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "number": 5.0,
+      "title": "Tali Pengikat Gulungan Rahasia Ninja / Perasaan Canggung yang Dirasakan Pria Lajang di Latar Belakang Saat Ada Pasangan Berciuman di Depannya",
+      "duration": "23m",
+      "synopsis": "Karakter utama bereinkarnasi sebagai gulungan yang lengket dan perasaan canggung.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/9GJXRhyH75GUKdn75W9CEE7YuvQ.jpg",
+      "url": "https://www.mp4upload.com/embed-b3697mog1313.html",
+      "embedUrl": "https://www.mp4upload.com/embed-b3697mog1313.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/3fbd-1778650781670.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/3fbd-1778650781670.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/b3697mog1313",
+          "embedUrl": "https://www.mp4upload.com/embed-b3697mog1313.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/vaom5zl9y1gm",
+          "embedUrl": "https://www.mp4upload.com/embed-vaom5zl9y1gm.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/qv51lwmfermp",
+          "embedUrl": "https://www.mp4upload.com/embed-qv51lwmfermp.html",
+          "bitrate": "",
+          "label": "480p SD"
+        }
+      ]
     },
     {
-      "number": 6,
-      "title": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 6 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” — Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Megami-Isekai-Tensei-Nani-ni-Naritai-desu-ka-Ore-Yuusha-no-Rokkotsu-de-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "number": 6.0,
+      "title": "Bom yang Anda Gunakan untuk Membuat Pasangan Bahagia Meledak / Keturunan Pohon Dunia, Yang Terlibat dalam Perjuangan Sengit Untuk Bertahan Hidup Bersama Berang-berang",
+      "duration": "23m",
+      "synopsis": "Sang protagonis bereinkarnasi sebagai kulit pisang yang meledak dan pohon berkaki.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/2wIbFe7d4ZPOUzEzSpcyGcVJOTW.jpg",
+      "url": "https://www.mp4upload.com/embed-gf7ry73h89ma.html",
+      "embedUrl": "https://www.mp4upload.com/embed-gf7ry73h89ma.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/7674-1778649736066.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/7674-1778649736066.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/gf7ry73h89ma",
+          "embedUrl": "https://www.mp4upload.com/embed-gf7ry73h89ma.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/qfx1wz5eqv5r",
+          "embedUrl": "https://www.mp4upload.com/embed-qfx1wz5eqv5r.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/93fcjfc28576",
+          "embedUrl": "https://www.mp4upload.com/embed-93fcjfc28576.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
     },
     {
-      "number": 7,
-      "title": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 7 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” — Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Megami-Isekai-Tensei-Nani-ni-Naritai-desu-ka-Ore-Yuusha-no-Rokkotsu-de-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "number": 7.0,
+      "title": "Obor di Dinding Bawah Tanah / Sarung Bantal di Penginapan Tempat Tinggal Pahlawan dalam Cerita Dungeon Isekai",
+      "duration": "23m",
+      "synopsis": "Multiverse lainnya membahas cara menghadapi kejenakaan protagonis.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/nLxPPUPaOso8cLexX1wyYAY0Jcu.jpg",
+      "url": "https://www.mp4upload.com/embed-u1xv92c9z1hj.html",
+      "embedUrl": "https://www.mp4upload.com/embed-u1xv92c9z1hj.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/dc7o6kiryzfi",
+          "embedUrl": "https://www.mp4upload.com/embed-dc7o6kiryzfi.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/o5ceyh0fn6y2",
+          "embedUrl": "https://www.mp4upload.com/embed-o5ceyh0fn6y2.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/u1xv92c9z1hj",
+          "embedUrl": "https://www.mp4upload.com/embed-u1xv92c9z1hj.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
     },
     {
-      "number": 8,
-      "title": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 8 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” — Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Megami-Isekai-Tensei-Nani-ni-Naritai-desu-ka-Ore-Yuusha-no-Rokkotsu-de-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "number": 8.0,
+      "title": "Piring Kari Pahlawan",
+      "duration": "23m",
+      "synopsis": "Sang protagonis bereinkarnasi sebagai piring kari seorang gadis.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/2Ap8J5goP8aFWr4QlAggEuM6nCy.jpg",
+      "url": "https://www.mp4upload.com/embed-hf65lu7uk1oi.html",
+      "embedUrl": "https://www.mp4upload.com/embed-hf65lu7uk1oi.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/o6tzrzrpyiqg",
+          "embedUrl": "https://www.mp4upload.com/embed-o6tzrzrpyiqg.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/sw1rjxaij9a0",
+          "embedUrl": "https://www.mp4upload.com/embed-sw1rjxaij9a0.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/hf65lu7uk1oi",
+          "embedUrl": "https://www.mp4upload.com/embed-hf65lu7uk1oi.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
     },
     {
-      "number": 9,
-      "title": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 9 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” — Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Megami-Isekai-Tensei-Nani-ni-Naritai-desu-ka-Ore-Yuusha-no-Rokkotsu-de-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "number": 9.0,
+      "title": "Loker Tempat Bersembunyinya Protagonis Selama Game / Pengemudi Truk yang Berdekatan dengan Horor dan Horor",
+      "duration": "23m",
+      "synopsis": "Sang protagonis ditangkap dalam roda reinkarnasi yang dipaksakan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/hVPka59SoSYFT7jv30Q7tYjb8w3.jpg",
+      "url": "https://www.mp4upload.com/embed-gdknj1tv20ng.html",
+      "embedUrl": "https://www.mp4upload.com/embed-gdknj1tv20ng.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/5tu1xbyqxnhf",
+          "embedUrl": "https://www.mp4upload.com/embed-5tu1xbyqxnhf.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/lydcx0ur1ikc",
+          "embedUrl": "https://www.mp4upload.com/embed-lydcx0ur1ikc.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/gdknj1tv20ng",
+          "embedUrl": "https://www.mp4upload.com/embed-gdknj1tv20ng.html",
+          "bitrate": "",
+          "label": "480p SD"
+        }
+      ]
     },
     {
-      "number": 10,
-      "title": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 10 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” — Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Megami-Isekai-Tensei-Nani-ni-Naritai-desu-ka-Ore-Yuusha-no-Rokkotsu-de-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "number": 10.0,
+      "title": "Boomerang yang Tak Kembali / Ledakan dan Asap yang Muncul Saat Hero Melakukan Pose Keren",
+      "duration": "23m",
+      "synopsis": "Pahlawan tersebut bereinkarnasi menjadi bumerang satu arah dan ledakan sentai.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/A95wTXXVJSGkaXrU8FWOljkb2sQ.jpg",
+      "url": "https://www.mp4upload.com/embed-2v3uhwohztfy.html",
+      "embedUrl": "https://www.mp4upload.com/embed-2v3uhwohztfy.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/lec01d11nju3",
+          "embedUrl": "https://www.mp4upload.com/embed-lec01d11nju3.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/fl2xi22he6sr",
+          "embedUrl": "https://www.mp4upload.com/embed-fl2xi22he6sr.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/2v3uhwohztfy",
+          "embedUrl": "https://www.mp4upload.com/embed-2v3uhwohztfy.html",
+          "bitrate": "",
+          "label": "480p SD"
+        }
+      ]
     },
     {
-      "number": 11,
-      "title": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 11 Subtitle Indonesia",
-      "duration": "24m",
+      "number": 11.0,
+      "title": "Episode 11",
+      "duration": "23m",
       "synopsis": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” — Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Megami-Isekai-Tensei-Nani-ni-Naritai-desu-ka-Ore-Yuusha-no-Rokkotsu-de-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "thumbnail": "https://image.tmdb.org/t/p/original/qb4NDZFOGtlwThAVRfmfNcEsnpY.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4a637165-b4eb-495f-999c-82afa8395160%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4a637165-b4eb-495f-999c-82afa8395160%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/4a637165-b4eb-495f-999c-82afa8395160/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4a637165-b4eb-495f-999c-82afa8395160%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/uoe1dm1lyb6o",
+          "embedUrl": "https://www.mp4upload.com/embed-uoe1dm1lyb6o.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/dnexu8wmwbkt",
+          "embedUrl": "https://www.mp4upload.com/embed-dnexu8wmwbkt.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/tf8v7woe6aza",
+          "embedUrl": "https://www.mp4upload.com/embed-tf8v7woe6aza.html",
+          "bitrate": "",
+          "label": "480p SD"
+        }
+      ]
     },
     {
-      "number": 12,
-      "title": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 12 (End) Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” — Megami “Isekai Tensei Nani ni Naritai desu ka” Ore “Yuusha no Rokkotsu de” Episode 12 (End) Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Megami-Isekai-Tensei-Nani-ni-Naritai-desu-ka-Ore-Yuusha-no-Rokkotsu-de-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "number": 12.0,
+      "title": "Pahlawan yang Menyelamatkan Dunia",
+      "duration": "23m",
+      "synopsis": "Sang protagonis melanjutkan reinkarnasi terakhirnya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/wo1loYdYwIINQaad1P1LE5ul9BL.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff38240e4-99c5-4faa-b39e-45138d80bd19%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff38240e4-99c5-4faa-b39e-45138d80bd19%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/f38240e4-99c5-4faa-b39e-45138d80bd19/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff38240e4-99c5-4faa-b39e-45138d80bd19%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/7agj4x6lzayn",
+          "embedUrl": "https://www.mp4upload.com/embed-7agj4x6lzayn.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/aie4uo3p71c5",
+          "embedUrl": "https://www.mp4upload.com/embed-aie4uo3p71c5.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/ewqyjy35eveg",
+          "embedUrl": "https://www.mp4upload.com/embed-ewqyjy35eveg.html",
+          "bitrate": "",
+          "label": "480p SD"
+        }
+      ]
     }
   ]
 }

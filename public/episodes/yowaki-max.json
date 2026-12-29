@@ -4,136 +4,518 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "Yowaki Max Episode 1 Subtitle Indonesia",
+      "number": 1,
+      "title": "Saya Adalah Pewaris NPC Jahat Tanpa Wajah",
       "duration": "24m",
-      "synopsis": "Yowaki Max — Yowaki Max Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/159886.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Seorang ahli paleobotani pemula yang baru saja dicampakkan menemukan dirinya bereinkarnasi sebagai karakter latar belakang dalam sebuah permainan otome.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/644/1610656.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe9500fa0-6c90-434d-8957-2bfdbf9bd590%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe9500fa0-6c90-434d-8957-2bfdbf9bd590%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/e9500fa0-6c90-434d-8957-2bfdbf9bd590/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe9500fa0-6c90-434d-8957-2bfdbf9bd590%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zovmms74torf",
+          "embedUrl": "https://www.mp4upload.com/embed-zovmms74torf.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/q36fiff43j7a",
+          "embedUrl": "https://www.mp4upload.com/embed-q36fiff43j7a.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zetvwiwoh3s4",
+          "embedUrl": "https://www.mp4upload.com/embed-zetvwiwoh3s4.html"
+        }
+      ]
     },
     {
-      "number": 2.0,
-      "title": "Yowaki Max Episode 2 Subtitle Indonesia",
+      "number": 2,
+      "title": "Pesta Teh dengan Minat Cinta",
       "duration": "24m",
-      "synopsis": "Yowaki Max — Yowaki Max Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/159886.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Pia yang berusia empat belas tahun mendapat kesempatan besar untuk mendapatkan teman baru meskipun tunangannya bersifat terlalu protektif.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/645/1614096.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa338b87b-4ab2-49dd-b97c-59933e78385f%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa338b87b-4ab2-49dd-b97c-59933e78385f%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/a338b87b-4ab2-49dd-b97c-59933e78385f/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa338b87b-4ab2-49dd-b97c-59933e78385f%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/p9wus9njtgbk",
+          "embedUrl": "https://www.mp4upload.com/embed-p9wus9njtgbk.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/35g1givvtwhf",
+          "embedUrl": "https://www.mp4upload.com/embed-35g1givvtwhf.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zi3smq98tkqn",
+          "embedUrl": "https://www.mp4upload.com/embed-zi3smq98tkqn.html"
+        }
+      ]
     },
     {
-      "number": 3.0,
-      "title": "Yowaki Max Episode 3 Subtitle Indonesia",
+      "number": 3,
+      "title": "Menghadiri Adegan dari Game Otome?!",
       "duration": "24m",
-      "synopsis": "Yowaki Max — Yowaki Max Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/159886.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Pia menghabiskan waktu untuk mengenal teman-temannya Erin dan Henry saat dia menyesuaikan diri dengan posisi barunya di akademi.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/646/1616479.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F71e841fa-c732-4a5d-8d11-77e99a228e9b%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F71e841fa-c732-4a5d-8d11-77e99a228e9b%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/71e841fa-c732-4a5d-8d11-77e99a228e9b/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F71e841fa-c732-4a5d-8d11-77e99a228e9b%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/cou032lt93cj",
+          "embedUrl": "https://www.mp4upload.com/embed-cou032lt93cj.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/aktlaayc4hs2",
+          "embedUrl": "https://www.mp4upload.com/embed-aktlaayc4hs2.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/04ujssxcjiwm",
+          "embedUrl": "https://www.mp4upload.com/embed-04ujssxcjiwm.html"
+        }
+      ]
     },
     {
-      "number": 4.0,
-      "title": "Yowaki Max Episode 4 Subtitle Indonesia",
+      "number": 4,
+      "title": "Tunangan yang Terlalu Protektif dan Licik",
       "duration": "24m",
-      "synopsis": "Yowaki Max — Yowaki Max Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/159886.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Pia menerima kunjungan tak terduga dari Paman Johnny, yang memberinya tawaran pekerjaan yang kedengarannya terlalu bagus untuk menjadi kenyataan.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/647/1619567.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feae339f6-8ae3-4ba6-be9c-833032eeae54%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feae339f6-8ae3-4ba6-be9c-833032eeae54%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/eae339f6-8ae3-4ba6-be9c-833032eeae54/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feae339f6-8ae3-4ba6-be9c-833032eeae54%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/gspgqgatgncn",
+          "embedUrl": "https://www.mp4upload.com/embed-gspgqgatgncn.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9vy56bg4l941",
+          "embedUrl": "https://www.mp4upload.com/embed-9vy56bg4l941.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/7voky7e0dwr2",
+          "embedUrl": "https://www.mp4upload.com/embed-7voky7e0dwr2.html"
+        }
+      ]
     },
     {
-      "number": 5.0,
-      "title": "Yowaki Max Episode 5 Subtitle Indonesia",
+      "number": 5,
+      "title": "Penjahat Penakut dan Pahlawan Wanita yang Ramah",
       "duration": "24m",
-      "synopsis": "Yowaki Max — Yowaki Max Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/159886.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Saat Pia stres karena penampilan Caroline, Rufus memutuskan untuk mengajaknya kencan pertama.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/649/1622959.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F40cbc7cf-4791-48b1-804a-5687017f1c16%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F40cbc7cf-4791-48b1-804a-5687017f1c16%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/40cbc7cf-4791-48b1-804a-5687017f1c16/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F40cbc7cf-4791-48b1-804a-5687017f1c16%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/jzxxt39xuymm",
+          "embedUrl": "https://www.mp4upload.com/embed-jzxxt39xuymm.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0s9o3olisnnw",
+          "embedUrl": "https://www.mp4upload.com/embed-0s9o3olisnnw.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/s6lrhm173jtb",
+          "embedUrl": "https://www.mp4upload.com/embed-s6lrhm173jtb.html"
+        }
+      ]
     },
     {
-      "number": 6.0,
-      "title": "Yowaki Max Episode 6 Subtitle Indonesia",
+      "number": 6,
+      "title": "Item Gameplay dan Rahasia Pahlawan Wanita",
       "duration": "24m",
-      "synopsis": "Yowaki Max — Yowaki Max Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/159886.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Saat bertemu secara kebetulan dengan Caroline, Pia menemukan bahwa permainan sang pahlawan tidak berkembang seperti yang diharapkan.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/650/1625874.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F301d5d5d-ba84-4319-a879-200f09cce636%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F301d5d5d-ba84-4319-a879-200f09cce636%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/301d5d5d-ba84-4319-a879-200f09cce636/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F301d5d5d-ba84-4319-a879-200f09cce636%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/5xr9ndYTJ",
+          "embedUrl": "https://player.abyssplayer.com/5xr9ndYTJ"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/cgmynj9hkds8",
+          "embedUrl": "https://www.mp4upload.com/embed-cgmynj9hkds8.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/hnpuvi02unlw",
+          "embedUrl": "https://www.mp4upload.com/embed-hnpuvi02unlw.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/vauriasawvu8",
+          "embedUrl": "https://www.mp4upload.com/embed-vauriasawvu8.html"
+        }
+      ]
     },
     {
-      "number": 7.0,
-      "title": "Yowaki Max Episode 7 Subtitle Indonesia",
+      "number": 7,
+      "title": "Adegan Penghukuman yang Nasib",
       "duration": "24m",
-      "synopsis": "Yowaki Max — Yowaki Max Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/159886.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Besarnya pengaruh Caroline terungkap ketika adegan penghukuman terjadi jauh lebih awal dari yang diperkirakan.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/651/1629138.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa819edda-c367-4c5d-98f1-1a53092db611%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa819edda-c367-4c5d-98f1-1a53092db611%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/a819edda-c367-4c5d-98f1-1a53092db611/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa819edda-c367-4c5d-98f1-1a53092db611%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/pQd_tF20E",
+          "embedUrl": "https://player.abyssplayer.com/pQd_tF20E"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9iek24ukjnx0",
+          "embedUrl": "https://www.mp4upload.com/embed-9iek24ukjnx0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/7blw1t5l1vdl",
+          "embedUrl": "https://www.mp4upload.com/embed-7blw1t5l1vdl.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/nfz1u229gzix",
+          "embedUrl": "https://www.mp4upload.com/embed-nfz1u229gzix.html"
+        }
+      ]
     },
     {
-      "number": 8.0,
-      "title": "Yowaki Max Episode 8 Subtitle Indonesia",
+      "number": 8,
+      "title": "Saya Bukan Lagi Pewaris Jahat",
       "duration": "24m",
-      "synopsis": "Yowaki Max — Yowaki Max Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/159886.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Pia dan Erin pergi berbelanja oleh-oleh dan Pia merencanakan reuni kejutan untuk kembalinya Henry ke ibu kota yang telah lama ditunggu-tunggu.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/652/1632101.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49c6c257-2bba-4707-b400-89a25365a775%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49c6c257-2bba-4707-b400-89a25365a775%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/49c6c257-2bba-4707-b400-89a25365a775/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49c6c257-2bba-4707-b400-89a25365a775%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/7hNkaHAJJ",
+          "embedUrl": "https://player.abyssplayer.com/7hNkaHAJJ"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4rycvcbym93t",
+          "embedUrl": "https://www.mp4upload.com/embed-4rycvcbym93t.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/kdpcie8p6b1e",
+          "embedUrl": "https://www.mp4upload.com/embed-kdpcie8p6b1e.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ri14v5gg51f9",
+          "embedUrl": "https://www.mp4upload.com/embed-ri14v5gg51f9.html"
+        }
+      ]
     },
     {
-      "number": 9.0,
+      "number": 9,
       "title": "Yowaki Max Episode 9 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yowaki Max — Yowaki Max Episode 9 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/159886.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://www.mp4upload.com/embed-bw8jf4fvq951.html",
+      "embedUrl": "https://www.mp4upload.com/embed-bw8jf4fvq951.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/bw8jf4fvq951",
+          "embedUrl": "https://www.mp4upload.com/embed-bw8jf4fvq951.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/dhhad5s8c7u9",
+          "embedUrl": "https://www.mp4upload.com/embed-dhhad5s8c7u9.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/raz1w3c8l5qg",
+          "embedUrl": "https://www.mp4upload.com/embed-raz1w3c8l5qg.html"
+        }
+      ]
     },
     {
-      "number": 10.0,
+      "number": 10,
       "title": "Yowaki Max Episode 10 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Yowaki Max — Yowaki Max Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/159886.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/655/1639869.jpg",
+      "url": "https://www.mp4upload.com/embed-vqs88fkyem5b.html",
+      "embedUrl": "https://www.mp4upload.com/embed-vqs88fkyem5b.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/vqs88fkyem5b",
+          "embedUrl": "https://www.mp4upload.com/embed-vqs88fkyem5b.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/8sioktivqeyz",
+          "embedUrl": "https://www.mp4upload.com/embed-8sioktivqeyz.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/sl8q6gcehx29",
+          "embedUrl": "https://www.mp4upload.com/embed-sl8q6gcehx29.html"
+        }
+      ]
     },
     {
-      "number": 11.0,
+      "number": 11,
       "title": "11 Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta Episode 11 Subtitle Indonesia Sub December 13, 2026",
       "duration": "24m",
       "synopsis": "Yowaki Max — 11 Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta Episode 11 Subtitle Indonesia Sub December 13, 2026",
       "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200455-P3XStRQMJ7Di.png",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dw9F8zN_uJY8Bxd5H3eDh75Aq1q5XWBa2Jn8I1cUY7mmpB_8Iu6M00T77WS1wBr3kRJ7gl94pj6-VnjJ1UHL4UqvPbA5Xh36cJ_LIa2H_ipP6lkasEsUxRf_kYn6bq0R_fQewA",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw9F8zN_uJY8Bxd5H3eDh75Aq1q5XWBa2Jn8I1cUY7mmpB_8Iu6M00T77WS1wBr3kRJ7gl94pj6-VnjJ1UHL4UqvPbA5Xh36cJ_LIa2H_ipP6lkasEsUxRf_kYn6bq0R_fQewA",
+      "url": "https://www.mp4upload.com/embed-b977z89hdod0.html",
+      "embedUrl": "https://www.mp4upload.com/embed-b977z89hdod0.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/b977z89hdod0",
+          "embedUrl": "https://www.mp4upload.com/embed-b977z89hdod0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/5l0vt8z9uldb",
+          "embedUrl": "https://www.mp4upload.com/embed-5l0vt8z9uldb.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/7hgijsp4fvkc",
+          "embedUrl": "https://www.mp4upload.com/embed-7hgijsp4fvkc.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dw9F8zN_uJY8Bxd5H3eDh75Aq1q5XWBa2Jn8I1cUY7mmpB_8Iu6M00T77WS1wBr3kRJ7gl94pj6-VnjJ1UHL4UqvPbA5Xh36cJ_LIa2H_ipP6lkasEsUxRf_kYn6bq0R_fQewA",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw9F8zN_uJY8Bxd5H3eDh75Aq1q5XWBa2Jn8I1cUY7mmpB_8Iu6M00T77WS1wBr3kRJ7gl94pj6-VnjJ1UHL4UqvPbA5Xh36cJ_LIa2H_ipP6lkasEsUxRf_kYn6bq0R_fQewA"
         }
       ]
     },
     {
-      "number": 12.0,
+      "number": 12,
       "title": "12 Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta Episode 12 Subtitle Indonesia Sub December 20, 2026",
       "duration": "24m",
       "synopsis": "Yowaki Max — 12 Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta Episode 12 Subtitle Indonesia Sub December 20, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200455-P3XStRQMJ7Di.png",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxyCqWFTZOQmwe4BrAj3dGz5yN2iEvnaozM7OKtGa68jN2MGlL_BNBQzpujUEDe3YgoQ65g698nrhQy1KBFaIqU35L_jZjTf2nt0TnoU0kJIe3e4wjzti1Sq05vqEqroQerxtM",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxyCqWFTZOQmwe4BrAj3dGz5yN2iEvnaozM7OKtGa68jN2MGlL_BNBQzpujUEDe3YgoQ65g698nrhQy1KBFaIqU35L_jZjTf2nt0TnoU0kJIe3e4wjzti1Sq05vqEqroQerxtM",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/658/1646998.jpg",
+      "url": "https://www.mp4upload.com/embed-9d2c1a456dq1.html",
+      "embedUrl": "https://www.mp4upload.com/embed-9d2c1a456dq1.html",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9d2c1a456dq1",
+          "embedUrl": "https://www.mp4upload.com/embed-9d2c1a456dq1.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxyCqWFTZOQmwe4BrAj3dGz5yN2iEvnaozM7OKtGa68jN2MGlL_BNBQzpujUEDe3YgoQ65g698nrhQy1KBFaIqU35L_jZjTf2nt0TnoU0kJIe3e4wjzti1Sq05vqEqroQerxtM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxyCqWFTZOQmwe4BrAj3dGz5yN2iEvnaozM7OKtGa68jN2MGlL_BNBQzpujUEDe3YgoQ65g698nrhQy1KBFaIqU35L_jZjTf2nt0TnoU0kJIe3e4wjzti1Sq05vqEqroQerxtM"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9zhz6kq9zwk9",
+          "embedUrl": "https://www.mp4upload.com/embed-9zhz6kq9zwk9.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/kn1z12sktyj2",
+          "embedUrl": "https://www.mp4upload.com/embed-kn1z12sktyj2.html"
         }
       ]
     }

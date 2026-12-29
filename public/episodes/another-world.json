@@ -1,34 +1,86 @@
 {
   "id": "another-world",
   "title": "Another World",
-  "total": 1,
+  "total": 3,
   "episodes": [
     {
       "number": 1,
-      "title": "Another World",
-      "duration": "110m",
-      "synopsis": "Spin-off dari anime movie Hello World, bercerita tentang pertemuan antara Naomi Katagaki dengan Ruri Ichigyou semasa SMA.",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx111733-0nvIm7cJ7BGq.jpg",
+      "title": "Akhir dari Awal dan Awal dari Akhir",
+      "duration": "49m",
+      "synopsis": "Natsuki Subaru dipanggil ke dunia paralel dalam perjalanan pulang dari toko serba ada. Awalnya dia terpesona oleh dunia fantasi yang tiba-tiba terbentang di depan matanya, tapi gadis cantik yang dia yakini telah memanggilnya tidak bisa ditemukan, dan tak lama kemudian dia benar-benar tersesat. Kemudian sekelompok punk mengelilinginya, tetapi dia segera mengetahui bahwa dia tidak memiliki kekuatan apa pun yang dia pikir seharusnya dimiliki oleh semua orang yang dipindahkan ke dunia paralel. Tepat ketika dia akan dipukuli tanpa alasan, seorang gadis muncul...",
+      "thumbnail": "https://image.tmdb.org/t/p/original/4t07rKWcAEjV08nHRUXFnkP7PER.jpg",
       "url": "https://videonode.de/iframe3/p2p/Yi9khj7v-9diul1i9E3JKQ",
       "embedUrl": "https://videonode.de/iframe3/p2p/Yi9khj7v-9diul1i9E3JKQ",
       "servers": [
         {
+          "serverName": "[NontonAnime] blogger.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyioUhYnAnDTprPVOCwrKavB7OYmGI8JGbIHHu3hu5U9KCnPk5ezVUmo8kepBiI-l6nhBG7inkhyp57XLqxHrCfz7zCJUBBgsY9AWiY-ObylXQHQhzj8HB_EfriaqgHlmnjPkU&origin=desudesumojdusmdesu.blogspot.com",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyioUhYnAnDTprPVOCwrKavB7OYmGI8JGbIHHu3hu5U9KCnPk5ezVUmo8kepBiI-l6nhBG7inkhyp57XLqxHrCfz7zCJUBBgsY9AWiY-ObylXQHQhzj8HB_EfriaqgHlmnjPkU&origin=desudesumojdusmdesu.blogspot.com"
+        },
+        {
           "serverName": "LK21 P2P",
           "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
           "url": "https://videonode.de/iframe3/p2p/Yi9khj7v-9diul1i9E3JKQ",
           "embedUrl": "https://videonode.de/iframe3/p2p/Yi9khj7v-9diul1i9E3JKQ"
         },
         {
           "serverName": "LK21 CAST",
           "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
           "url": "https://videonode.de/iframe3/cast/q9RR9Tlrh7tG3WFHyF3w-A",
           "embedUrl": "https://videonode.de/iframe3/cast/q9RR9Tlrh7tG3WFHyF3w-A"
         },
         {
           "serverName": "LK21 HYDRAX",
           "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
           "url": "https://videonode.de/iframe3/hydrax/zSrfWXlWGFxr9es61WYIMA",
           "embedUrl": "https://videonode.de/iframe3/hydrax/zSrfWXlWGFxr9es61WYIMA"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Reuni dengan sang Penyihir",
+      "duration": "24m",
+      "synopsis": "Setelah diserang oleh seseorang untuk pertama kalinya, dibelah oleh Elsa untuk kedua kalinya, dan ditusuk dari belakang oleh para bajingan untuk ketiga kalinya, Subaru seharusnya sudah mati, namun mendapati dirinya kembali ke tempat dia memulai di dunia paralel yang sama setiap saat. Dia akhirnya menyadari bahwa dia memperoleh kekuatan untuk kembali ke waktu dan tempat dimana dia memulai, yang dia sebut “Return by Death.” Dengan harapan mengubah nasib yang menunggu Felt, Satella, Pak Tua Rom, dan dirinya sendiri, Subaru berangkat untuk keempat kalinya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/cSQ167lIFljnsS1Ij9Vs8gpMPnK.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwuMzR9A4yaf0zsFOURLjIWkXcd3F6hKM0IGZ9l01nzQqqGwGmF61UCLf1mNB5I5o1laR653cWsVkEsTgGl0vOcrOOGKHos3t-CMYZodOrJDJvwxSzY6FVweNYVHF1S01QHxCTR&origin=desudesumojdusmdesu.blogspot.com",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwuMzR9A4yaf0zsFOURLjIWkXcd3F6hKM0IGZ9l01nzQqqGwGmF61UCLf1mNB5I5o1laR653cWsVkEsTgGl0vOcrOOGKHos3t-CMYZodOrJDJvwxSzY6FVweNYVHF1S01QHxCTR&origin=desudesumojdusmdesu.blogspot.com",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] blogger.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwuMzR9A4yaf0zsFOURLjIWkXcd3F6hKM0IGZ9l01nzQqqGwGmF61UCLf1mNB5I5o1laR653cWsVkEsTgGl0vOcrOOGKHos3t-CMYZodOrJDJvwxSzY6FVweNYVHF1S01QHxCTR&origin=desudesumojdusmdesu.blogspot.com",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwuMzR9A4yaf0zsFOURLjIWkXcd3F6hKM0IGZ9l01nzQqqGwGmF61UCLf1mNB5I5o1laR653cWsVkEsTgGl0vOcrOOGKHos3t-CMYZodOrJDJvwxSzY6FVweNYVHF1S01QHxCTR&origin=desudesumojdusmdesu.blogspot.com"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Memulai Hidup dari Nol di Dunia Lain",
+      "duration": "25m",
+      "synopsis": "Subaru mencoba membeli lambang dari Felt dan mengembalikannya ke Satella sebelum Elsa tiba di rumah jarahan…tapi Satella tiba sebelum negosiasi selesai, dan Elsa masih menyerang mereka.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/oAr45L2i4aG05DjGj4XFlR7YncY.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dx0Dtil_kmV65U3VVCYIBzcZz-tt00tm4zfROeLSHq3jPXKRga6ajrJr42XGVrmn1cnVyKd9yKlNVTw-SqjfzC6HfhtlT31AxdDM2Bqzrxtse3hkfI81Wpl-ATx1tVXeIB1xw&origin=desudesumojdusmdesu.blogspot.com",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx0Dtil_kmV65U3VVCYIBzcZz-tt00tm4zfROeLSHq3jPXKRga6ajrJr42XGVrmn1cnVyKd9yKlNVTw-SqjfzC6HfhtlT31AxdDM2Bqzrxtse3hkfI81Wpl-ATx1tVXeIB1xw&origin=desudesumojdusmdesu.blogspot.com",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] blogger.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dx0Dtil_kmV65U3VVCYIBzcZz-tt00tm4zfROeLSHq3jPXKRga6ajrJr42XGVrmn1cnVyKd9yKlNVTw-SqjfzC6HfhtlT31AxdDM2Bqzrxtse3hkfI81Wpl-ATx1tVXeIB1xw&origin=desudesumojdusmdesu.blogspot.com",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx0Dtil_kmV65U3VVCYIBzcZz-tt00tm4zfROeLSHq3jPXKRga6ajrJr42XGVrmn1cnVyKd9yKlNVTw-SqjfzC6HfhtlT31AxdDM2Bqzrxtse3hkfI81Wpl-ATx1tVXeIB1xw&origin=desudesumojdusmdesu.blogspot.com"
         }
       ]
     }

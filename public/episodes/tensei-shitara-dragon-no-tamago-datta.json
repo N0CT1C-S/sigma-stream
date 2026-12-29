@@ -4,204 +4,620 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "Tensei shitara Dragon no Tamago datta Episode 1 Subtitle Indonesia",
+      "number": 1,
+      "title": "Bereinkarnasi sebagai Telur",
       "duration": "24m",
-      "synopsis": "Tensei shitara Dragon no Tamago datta — Tensei shitara Dragon no Tamago datta Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Tensei-shitara-Dragon-no-Tamago-datta.jpg",
-      "url": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCl4VRKiL83pfk0OqP5PVf8IoeB/CIVctW9/J0cWP9Wn2Q/dx+ROiY1y6dDGRzRyDaZcXKQIe0u7Jjkq5rgykRwmjeA60XpP0lig+cBYN2h3OO2U53DhnyqeHbaH46Nc4tR035/pNIC/4PR8gDnVftzZ86Ubl9CFSJQ5+fkYWb/V8pqX/ZXN6YjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq",
-      "embedUrl": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCl4VRKiL83pfk0OqP5PVf8IoeB/CIVctW9/J0cWP9Wn2Q/dx+ROiY1y6dDGRzRyDaZcXKQIe0u7Jjkq5rgykRwmjeA60XpP0lig+cBYN2h3OO2U53DhnyqeHbaH46Nc4tR035/pNIC/4PR8gDnVftzZ86Ubl9CFSJQ5+fkYWb/V8pqX/ZXN6YjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq",
+      "synopsis": "Terlahir kembali sebagai naga terdengar seperti memenangkan lotre isekai, tapi ada satu hal yang menarik: pahlawan pemberani kita awalnya adalah telur yang tidak berdaya—belum lagi lezat.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/vIS0YM4d9hbx7mt4ckACax1Ummh.jpg",
+      "url": "https://www.mp4upload.com/embed-66qjdipbe6s0.html",
+      "embedUrl": "https://www.mp4upload.com/embed-66qjdipbe6s0.html",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
-          "url": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCl4VRKiL83pfk0OqP5PVf8IoeB/CIVctW9/J0cWP9Wn2Q/dx+ROiY1y6dDGRzRyDaZcXKQIe0u7Jjkq5rgykRwmjeA60XpP0lig+cBYN2h3OO2U53DhnyqeHbaH46Nc4tR035/pNIC/4PR8gDnVftzZ86Ubl9CFSJQ5+fkYWb/V8pqX/ZXN6YjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq",
-          "embedUrl": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCl4VRKiL83pfk0OqP5PVf8IoeB/CIVctW9/J0cWP9Wn2Q/dx+ROiY1y6dDGRzRyDaZcXKQIe0u7Jjkq5rgykRwmjeA60XpP0lig+cBYN2h3OO2U53DhnyqeHbaH46Nc4tR035/pNIC/4PR8gDnVftzZ86Ubl9CFSJQ5+fkYWb/V8pqX/ZXN6YjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/9ddd-1768059372968.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/9ddd-1768059372968.mp4"
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/99bb-1768059414119.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/99bb-1768059414119.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/66qjdipbe6s0",
+          "embedUrl": "https://www.mp4upload.com/embed-66qjdipbe6s0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/6rf81z9mchkl",
+          "embedUrl": "https://www.mp4upload.com/embed-6rf81z9mchkl.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1k0gyqwe2tti",
+          "embedUrl": "https://www.mp4upload.com/embed-1k0gyqwe2tti.html"
         }
       ]
     },
     {
-      "number": 2.0,
-      "title": "Tensei shitara Dragon no Tamago datta Episode 2 Subtitle Indonesia",
+      "number": 2,
+      "title": "Dibenci karena Berani",
       "duration": "24m",
       "synopsis": "Tensei shitara Dragon no Tamago datta — Tensei shitara Dragon no Tamago datta Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Tensei-shitara-Dragon-no-Tamago-datta.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzpCmpqypcUdJ2gs5KYHqvUt0raNbQGHqlrbIyBLirble5Ktnft40Gic_YeEeRoTsUOEWFthQHWHro2asGO-m80GQaiP26Lq9wHVv7nUutlhweO026FPJxFFj_VkselfRv4VoQu",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzpCmpqypcUdJ2gs5KYHqvUt0raNbQGHqlrbIyBLirble5Ktnft40Gic_YeEeRoTsUOEWFthQHWHro2asGO-m80GQaiP26Lq9wHVv7nUutlhweO026FPJxFFj_VkselfRv4VoQu",
+      "thumbnail": "https://image.tmdb.org/t/p/original/1514REi96yabCIikLy5K6nPbguT.jpg",
+      "url": "https://www.mp4upload.com/embed-ic2kqt04v8s4.html",
+      "embedUrl": "https://www.mp4upload.com/embed-ic2kqt04v8s4.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/5e10-1768661271902.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/5e10-1768661271902.mp4"
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/1210-1768661493657.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/1210-1768661493657.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ic2kqt04v8s4",
+          "embedUrl": "https://www.mp4upload.com/embed-ic2kqt04v8s4.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/fzex75oim8ja",
+          "embedUrl": "https://www.mp4upload.com/embed-fzex75oim8ja.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/59y6pnf4bwq4",
+          "embedUrl": "https://www.mp4upload.com/embed-59y6pnf4bwq4.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzpCmpqypcUdJ2gs5KYHqvUt0raNbQGHqlrbIyBLirble5Ktnft40Gic_YeEeRoTsUOEWFthQHWHro2asGO-m80GQaiP26Lq9wHVv7nUutlhweO026FPJxFFj_VkselfRv4VoQu",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzpCmpqypcUdJ2gs5KYHqvUt0raNbQGHqlrbIyBLirble5Ktnft40Gic_YeEeRoTsUOEWFthQHWHro2asGO-m80GQaiP26Lq9wHVv7nUutlhweO026FPJxFFj_VkselfRv4VoQu"
         }
       ]
     },
     {
-      "number": 3.0,
-      "title": "Tensei shitara Dragon no Tamago datta Episode 3 Subtitle Indonesia",
+      "number": 3,
+      "title": "Evolusi Menyenangkan yang Tak Terduga",
       "duration": "24m",
-      "synopsis": "Tensei shitara Dragon no Tamago datta — Tensei shitara Dragon no Tamago datta Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Tensei-shitara-Dragon-no-Tamago-datta.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwVp__lmbuBQ8jOFg01UMzYn5V_GmVReX2KFMoRj-d9nduScCoFyhADXseAHHwG7yreUK59ZGPrOTlZIx5N4ps2zEH7rtYHkVtyvRoSEbaSKdP7npxyLy8t0BgUo5KrSPIQ_76V",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwVp__lmbuBQ8jOFg01UMzYn5V_GmVReX2KFMoRj-d9nduScCoFyhADXseAHHwG7yreUK59ZGPrOTlZIx5N4ps2zEH7rtYHkVtyvRoSEbaSKdP7npxyLy8t0BgUo5KrSPIQ_76V",
+      "synopsis": "Mendapatkan skill Transformasi Manusia berarti bertemu Myria lagi. Namun berkomitmen pada jalur evolusi yang disyaratkan akan menghasilkan keterampilan gelap, bukan yang diharapkan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/ihLQHIvqXc8Y97xhNzEiBrohsVs.jpg",
+      "url": "https://www.mp4upload.com/embed-k7b4thw486ps.html",
+      "embedUrl": "https://www.mp4upload.com/embed-k7b4thw486ps.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/b1f6-1769266865326.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/b1f6-1769266865326.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/k7b4thw486ps",
+          "embedUrl": "https://www.mp4upload.com/embed-k7b4thw486ps.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/smtl4za66thi",
+          "embedUrl": "https://www.mp4upload.com/embed-smtl4za66thi.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/r7slu7h29f53",
+          "embedUrl": "https://www.mp4upload.com/embed-r7slu7h29f53.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwVp__lmbuBQ8jOFg01UMzYn5V_GmVReX2KFMoRj-d9nduScCoFyhADXseAHHwG7yreUK59ZGPrOTlZIx5N4ps2zEH7rtYHkVtyvRoSEbaSKdP7npxyLy8t0BgUo5KrSPIQ_76V",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwVp__lmbuBQ8jOFg01UMzYn5V_GmVReX2KFMoRj-d9nduScCoFyhADXseAHHwG7yreUK59ZGPrOTlZIx5N4ps2zEH7rtYHkVtyvRoSEbaSKdP7npxyLy8t0BgUo5KrSPIQ_76V"
         }
       ]
     },
     {
-      "number": 4.0,
-      "title": "Tensei shitara Dragon no Tamago datta Episode 4 Subtitle Indonesia",
+      "number": 4,
+      "title": "Pot Itu Ternyata Kura-kura",
       "duration": "24m",
-      "synopsis": "Tensei shitara Dragon no Tamago datta — Tensei shitara Dragon no Tamago datta Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Tensei-shitara-Dragon-no-Tamago-datta.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwsS6lMLv1LmYSX1fMVDS8C2SwDuHzkQQ2W_HD1bRlpNT9d1ZVJFoRA210TF9wvSnujxHicO9_4E4DckDThl4xdiaUutbvtms0YGFNpJrLKD6jH6ojy4Y3dqRC2HpLdHFSCUuk",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwsS6lMLv1LmYSX1fMVDS8C2SwDuHzkQQ2W_HD1bRlpNT9d1ZVJFoRA210TF9wvSnujxHicO9_4E4DckDThl4xdiaUutbvtms0YGFNpJrLKD6jH6ojy4Y3dqRC2HpLdHFSCUuk",
+      "synopsis": "Naga Wabah Muda mengumpulkan sayuran, bumbu, dan bahkan peralatan makan untuk menikmati hidangan lezat.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/XJ7fxjwl5jybfluJHyc7zDb6Zx.jpg",
+      "url": "https://www.mp4upload.com/embed-1zu938zlxep9.html",
+      "embedUrl": "https://www.mp4upload.com/embed-1zu938zlxep9.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/671d-1769870770340.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/671d-1769870770340.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1zu938zlxep9",
+          "embedUrl": "https://www.mp4upload.com/embed-1zu938zlxep9.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/yj4u05lobn6g",
+          "embedUrl": "https://www.mp4upload.com/embed-yj4u05lobn6g.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/hx7dqm7tceey",
+          "embedUrl": "https://www.mp4upload.com/embed-hx7dqm7tceey.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwsS6lMLv1LmYSX1fMVDS8C2SwDuHzkQQ2W_HD1bRlpNT9d1ZVJFoRA210TF9wvSnujxHicO9_4E4DckDThl4xdiaUutbvtms0YGFNpJrLKD6jH6ojy4Y3dqRC2HpLdHFSCUuk",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwsS6lMLv1LmYSX1fMVDS8C2SwDuHzkQQ2W_HD1bRlpNT9d1ZVJFoRA210TF9wvSnujxHicO9_4E4DckDThl4xdiaUutbvtms0YGFNpJrLKD6jH6ojy4Y3dqRC2HpLdHFSCUuk"
         }
       ]
     },
     {
-      "number": 5.0,
-      "title": "Tensei shitara Dragon no Tamago datta Episode 5 Subtitle Indonesia",
+      "number": 5,
+      "title": "Wanita Beracun Ternyata Menjadi Istri Material",
       "duration": "24m",
-      "synopsis": "Tensei shitara Dragon no Tamago datta — Tensei shitara Dragon no Tamago datta Episode 5 Subtitle Indonesia",
+      "synopsis": "Kadal hitam adalah lawan yang berbahaya, dan naga wabah harus menangkapnya sebelum terlambat.",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Tensei-shitara-Dragon-no-Tamago-datta.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwACSegBYV68Ts5YFAq6NgLoNMnPs5ovnChNmSvn0vssoozU6LQE-T5nvn_oK9h2vCEwv83cl-oiuQmcja9v2x3YraGKc21SOsPSxh5OMisT-XxVdKEVhK6MeaT1ubsaxco1IYr",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwACSegBYV68Ts5YFAq6NgLoNMnPs5ovnChNmSvn0vssoozU6LQE-T5nvn_oK9h2vCEwv83cl-oiuQmcja9v2x3YraGKc21SOsPSxh5OMisT-XxVdKEVhK6MeaT1ubsaxco1IYr",
+      "url": "https://www.mp4upload.com/embed-z6nu0n8wksh0.html",
+      "embedUrl": "https://www.mp4upload.com/embed-z6nu0n8wksh0.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/dbde-1770474884003.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/dbde-1770474884003.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/z6nu0n8wksh0",
+          "embedUrl": "https://www.mp4upload.com/embed-z6nu0n8wksh0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/tarq2wopku3p",
+          "embedUrl": "https://www.mp4upload.com/embed-tarq2wopku3p.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/o8cy4omo6qio",
+          "embedUrl": "https://www.mp4upload.com/embed-o8cy4omo6qio.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwACSegBYV68Ts5YFAq6NgLoNMnPs5ovnChNmSvn0vssoozU6LQE-T5nvn_oK9h2vCEwv83cl-oiuQmcja9v2x3YraGKc21SOsPSxh5OMisT-XxVdKEVhK6MeaT1ubsaxco1IYr",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwACSegBYV68Ts5YFAq6NgLoNMnPs5ovnChNmSvn0vssoozU6LQE-T5nvn_oK9h2vCEwv83cl-oiuQmcja9v2x3YraGKc21SOsPSxh5OMisT-XxVdKEVhK6MeaT1ubsaxco1IYr"
         }
       ]
     },
     {
-      "number": 6.0,
-      "title": "Tensei shitara Dragon no Tamago datta Episode 6 Subtitle Indonesia",
+      "number": 6,
+      "title": "Saya Menjadi Manusia dan Bokong Saya Ditendang",
       "duration": "24m",
-      "synopsis": "Tensei shitara Dragon no Tamago datta — Tensei shitara Dragon no Tamago datta Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Tensei-shitara-Dragon-no-Tamago-datta.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzQD4Df0nIzPsaqk7VbqYjm-AWav3TmuvF9DVCujWSH-7ftYO036pSuLJDdT6iwBjdvn5Asx-TkY7zmyxiDmoltU6rqetHmaUSMU4PydZM8SQGtaqnUeeiexG9dUb5ty1RD74Q",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzQD4Df0nIzPsaqk7VbqYjm-AWav3TmuvF9DVCujWSH-7ftYO036pSuLJDdT6iwBjdvn5Asx-TkY7zmyxiDmoltU6rqetHmaUSMU4PydZM8SQGtaqnUeeiexG9dUb5ty1RD74Q",
+      "synopsis": "Naga wabah memperoleh keterampilan Transformasi Manusia, dan tepat pada waktunya: dua petualang telah menemukan gua naga. Namun keterampilan tersebut mungkin tidak membantu seperti yang diharapkan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/bBGZ7hoYqiI3y6fY1p0RpWy0WpU.jpg",
+      "url": "https://www.mp4upload.com/embed-pej7goloe9jj.html",
+      "embedUrl": "https://www.mp4upload.com/embed-pej7goloe9jj.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/e80f-1771082524867.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/e80f-1771082524867.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pej7goloe9jj",
+          "embedUrl": "https://www.mp4upload.com/embed-pej7goloe9jj.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/n2w010g1s00d",
+          "embedUrl": "https://www.mp4upload.com/embed-n2w010g1s00d.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/kosqrxn1wgq1",
+          "embedUrl": "https://www.mp4upload.com/embed-kosqrxn1wgq1.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzQD4Df0nIzPsaqk7VbqYjm-AWav3TmuvF9DVCujWSH-7ftYO036pSuLJDdT6iwBjdvn5Asx-TkY7zmyxiDmoltU6rqetHmaUSMU4PydZM8SQGtaqnUeeiexG9dUb5ty1RD74Q",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzQD4Df0nIzPsaqk7VbqYjm-AWav3TmuvF9DVCujWSH-7ftYO036pSuLJDdT6iwBjdvn5Asx-TkY7zmyxiDmoltU6rqetHmaUSMU4PydZM8SQGtaqnUeeiexG9dUb5ty1RD74Q"
         }
       ]
     },
     {
-      "number": 7.0,
-      "title": "Tensei shitara Dragon no Tamago datta Episode 7 Subtitle Indonesia",
+      "number": 7,
+      "title": "Saya Pergi Berkencan dan Ditinggal",
       "duration": "24m",
-      "synopsis": "Tensei shitara Dragon no Tamago datta — Tensei shitara Dragon no Tamago datta Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Tensei-shitara-Dragon-no-Tamago-datta.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dz76xO92RABgoYmTsPnRIhvF19SVlSqfMjzRGM4NYsHfPWYAgV56K0DzpMlRNZbkbAdXwmQk0kaBM8kiSgfemtfRvs2EuiQvioWuv4_j8WPFkR8DhZdoxeR0dEAxMQcwhRqolQ",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz76xO92RABgoYmTsPnRIhvF19SVlSqfMjzRGM4NYsHfPWYAgV56K0DzpMlRNZbkbAdXwmQk0kaBM8kiSgfemtfRvs2EuiQvioWuv4_j8WPFkR8DhZdoxeR0dEAxMQcwhRqolQ",
+      "synopsis": "Saat naga wabah menyesuaikan diri menjadi bos klan, Myria bertualang ke hutan sendirian.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/vCjatAdPufGfPJmAFbtw4QBJ6oG.jpg",
+      "url": "https://www.mp4upload.com/embed-rq3v2v9ldh0i.html",
+      "embedUrl": "https://www.mp4upload.com/embed-rq3v2v9ldh0i.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/d734-1771688185773.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/d734-1771688185773.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/rq3v2v9ldh0i",
+          "embedUrl": "https://www.mp4upload.com/embed-rq3v2v9ldh0i.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9x1z0nq4z1u6",
+          "embedUrl": "https://www.mp4upload.com/embed-9x1z0nq4z1u6.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/esk3g0lfifkf",
+          "embedUrl": "https://www.mp4upload.com/embed-esk3g0lfifkf.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dz76xO92RABgoYmTsPnRIhvF19SVlSqfMjzRGM4NYsHfPWYAgV56K0DzpMlRNZbkbAdXwmQk0kaBM8kiSgfemtfRvs2EuiQvioWuv4_j8WPFkR8DhZdoxeR0dEAxMQcwhRqolQ",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz76xO92RABgoYmTsPnRIhvF19SVlSqfMjzRGM4NYsHfPWYAgV56K0DzpMlRNZbkbAdXwmQk0kaBM8kiSgfemtfRvs2EuiQvioWuv4_j8WPFkR8DhZdoxeR0dEAxMQcwhRqolQ"
         }
       ]
     },
     {
-      "number": 8.0,
-      "title": "Tensei shitara Dragon no Tamago datta Episode 8 Subtitle Indonesia",
+      "number": 8,
+      "title": "Saya Sadar Saya Tidak Punya Nama",
       "duration": "24m",
-      "synopsis": "Tensei shitara Dragon no Tamago datta — Tensei shitara Dragon no Tamago datta Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Tensei-shitara-Dragon-no-Tamago-datta.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dz7gFCtKvBc0NtO8sD4yyWVVNz98SYUa8qZUx-IkA5OD9_ZBJrp1mYKjQxOgiXJEIT6YHepG41C1aQQCZvYZmyTJXYUO8snCR-3E49djQWgLly3OEHQ0fqFdxPSbvkEtz1LlHg",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz7gFCtKvBc0NtO8sD4yyWVVNz98SYUa8qZUx-IkA5OD9_ZBJrp1mYKjQxOgiXJEIT6YHepG41C1aQQCZvYZmyTJXYUO8snCR-3E49djQWgLly3OEHQ0fqFdxPSbvkEtz1LlHg",
+      "synopsis": "Saat naga wabah mempertimbangkan jalur evolusi baru, Myria mengajukan pertanyaan penting: Apakah Anda punya nama?",
+      "thumbnail": "https://image.tmdb.org/t/p/original/uvm9MPP9jsNeXbFhz1oSheHdwg6.jpg",
+      "url": "https://www.mp4upload.com/embed-p0mza9laabqf.html",
+      "embedUrl": "https://www.mp4upload.com/embed-p0mza9laabqf.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/163c-1772290625840.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/163c-1772290625840.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/p0mza9laabqf",
+          "embedUrl": "https://www.mp4upload.com/embed-p0mza9laabqf.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/tfhx72ofav24",
+          "embedUrl": "https://www.mp4upload.com/embed-tfhx72ofav24.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/az1vnigo1w1p",
+          "embedUrl": "https://www.mp4upload.com/embed-az1vnigo1w1p.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dz7gFCtKvBc0NtO8sD4yyWVVNz98SYUa8qZUx-IkA5OD9_ZBJrp1mYKjQxOgiXJEIT6YHepG41C1aQQCZvYZmyTJXYUO8snCR-3E49djQWgLly3OEHQ0fqFdxPSbvkEtz1LlHg",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz7gFCtKvBc0NtO8sD4yyWVVNz98SYUa8qZUx-IkA5OD9_ZBJrp1mYKjQxOgiXJEIT6YHepG41C1aQQCZvYZmyTJXYUO8snCR-3E49djQWgLly3OEHQ0fqFdxPSbvkEtz1LlHg"
         }
       ]
     },
     {
-      "number": 9.0,
-      "title": "Tensei shitara Dragon no Tamago datta Episode 9 Subtitle Indonesia",
+      "number": 9,
+      "title": "Saya Pergi ke Desa dan Menemukan Pembantaian",
       "duration": "24m",
-      "synopsis": "Tensei shitara Dragon no Tamago datta — Tensei shitara Dragon no Tamago datta Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Tensei-shitara-Dragon-no-Tamago-datta.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dx2CNlJ3cP9KOL8SKAzRQIOPTVKcnkEizKen2SL-klzwtiFKTix6qUh_--mTZEmExCaN6z_lZ1p5aDLEf2ns3cRkY_6R_73-yKI7C7L_AwSjafcvRKKGKf-ZjCiLoxMEJBCe8Jz",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx2CNlJ3cP9KOL8SKAzRQIOPTVKcnkEizKen2SL-klzwtiFKTix6qUh_--mTZEmExCaN6z_lZ1p5aDLEf2ns3cRkY_6R_73-yKI7C7L_AwSjafcvRKKGKf-ZjCiLoxMEJBCe8Jz",
+      "synopsis": "Illusia dan Myria harus menyelamatkan desa.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/4o9uAGYNqcnv774ZCs3FoU8RH5A.jpg",
+      "url": "https://www.mp4upload.com/embed-jusrl5advfaw.html",
+      "embedUrl": "https://www.mp4upload.com/embed-jusrl5advfaw.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/0abc-1772896632799.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/0abc-1772896632799.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/jusrl5advfaw",
+          "embedUrl": "https://www.mp4upload.com/embed-jusrl5advfaw.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1set7qki5hzd",
+          "embedUrl": "https://www.mp4upload.com/embed-1set7qki5hzd.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0qtlts1thgar",
+          "embedUrl": "https://www.mp4upload.com/embed-0qtlts1thgar.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dx2CNlJ3cP9KOL8SKAzRQIOPTVKcnkEizKen2SL-klzwtiFKTix6qUh_--mTZEmExCaN6z_lZ1p5aDLEf2ns3cRkY_6R_73-yKI7C7L_AwSjafcvRKKGKf-ZjCiLoxMEJBCe8Jz",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx2CNlJ3cP9KOL8SKAzRQIOPTVKcnkEizKen2SL-klzwtiFKTix6qUh_--mTZEmExCaN6z_lZ1p5aDLEf2ns3cRkY_6R_73-yKI7C7L_AwSjafcvRKKGKf-ZjCiLoxMEJBCe8Jz"
         }
       ]
     },
     {
-      "number": 10.0,
-      "title": "Tensei shitara Dragon no Tamago datta Episode 10 Subtitle Indonesia",
+      "number": 10,
+      "title": "Aku Berevolusi Menjadi Naga Jahat",
       "duration": "24m",
-      "synopsis": "Tensei shitara Dragon no Tamago datta — Tensei shitara Dragon no Tamago datta Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Tensei-shitara-Dragon-no-Tamago-datta.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxUIgPtySl3s-zqRTUYT48H4CjRScObRM23jDiwmFFWdOPNru8GhvxykM1ts92ATfF1LkOfwtSvdpv1UlYjGyt4T6RmYk7HrTLodgcH-nohOwQa_bVeMe2dfJaaUgYIIhJXy2Ui&origin=klapataru.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxUIgPtySl3s-zqRTUYT48H4CjRScObRM23jDiwmFFWdOPNru8GhvxykM1ts92ATfF1LkOfwtSvdpv1UlYjGyt4T6RmYk7HrTLodgcH-nohOwQa_bVeMe2dfJaaUgYIIhJXy2Ui&origin=klapataru.blogspot.com",
+      "synopsis": "Illusia harus berevolusi untuk mengalahkan Naga Batu, namun kekuatan tersebut harus dibayar mahal.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/1NGtVUOcfqjG2DGxermN7kWm4X8.jpg",
+      "url": "https://www.mp4upload.com/embed-9vckm5o8gtr0.html",
+      "embedUrl": "https://www.mp4upload.com/embed-9vckm5o8gtr0.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/2735-1773504094204.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/2735-1773504094204.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9vckm5o8gtr0",
+          "embedUrl": "https://www.mp4upload.com/embed-9vckm5o8gtr0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/yxteioly2iul",
+          "embedUrl": "https://www.mp4upload.com/embed-yxteioly2iul.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/o1evfoc09aoy",
+          "embedUrl": "https://www.mp4upload.com/embed-o1evfoc09aoy.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxUIgPtySl3s-zqRTUYT48H4CjRScObRM23jDiwmFFWdOPNru8GhvxykM1ts92ATfF1LkOfwtSvdpv1UlYjGyt4T6RmYk7HrTLodgcH-nohOwQa_bVeMe2dfJaaUgYIIhJXy2Ui&origin=klapataru.blogspot.com",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxUIgPtySl3s-zqRTUYT48H4CjRScObRM23jDiwmFFWdOPNru8GhvxykM1ts92ATfF1LkOfwtSvdpv1UlYjGyt4T6RmYk7HrTLodgcH-nohOwQa_bVeMe2dfJaaUgYIIhJXy2Ui&origin=klapataru.blogspot.com"
         }
       ]
     },
     {
-      "number": 11.0,
-      "title": "Tensei shitara Dragon no Tamago datta Episode 11 Subtitle Indonesia",
+      "number": 11,
+      "title": "Saya Melihat Dalang",
       "duration": "24m",
-      "synopsis": "Tensei shitara Dragon no Tamago datta — Tensei shitara Dragon no Tamago datta Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Tensei-shitara-Dragon-no-Tamago-datta.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dz0zzaPhEpkx_pHd8Gr0BoS7EGUHeTyVxEiXZp99QMNPMkhSLIoDxVvEvD0tPm87GZJs-n-MziSIHCFujNKmSB3DBXFTl4stF0qS0R7ozX2c2UBnx-jYeD5LlHCalo2AUd5Lyfn&origin=",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz0zzaPhEpkx_pHd8Gr0BoS7EGUHeTyVxEiXZp99QMNPMkhSLIoDxVvEvD0tPm87GZJs-n-MziSIHCFujNKmSB3DBXFTl4stF0qS0R7ozX2c2UBnx-jYeD5LlHCalo2AUd5Lyfn&origin=",
+      "synopsis": "Seekor naga wabah adalah ancaman yang mengerikan bagi umat manusia. Dicap sebagai musuh, Illusia bersiap meninggalkan hutan untuk selamanya, namun tidak sebelum melindungi desa untuk terakhir kalinya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/kNXFpTCPFjsyKED4dN4kdO7syJs.jpg",
+      "url": "https://www.mp4upload.com/embed-fi92qp4543a6.html",
+      "embedUrl": "https://www.mp4upload.com/embed-fi92qp4543a6.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/7569-1774104216141.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/7569-1774104216141.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/fi92qp4543a6",
+          "embedUrl": "https://www.mp4upload.com/embed-fi92qp4543a6.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/t4lxnj4i5hqu",
+          "embedUrl": "https://www.mp4upload.com/embed-t4lxnj4i5hqu.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/b7m855m4lceu",
+          "embedUrl": "https://www.mp4upload.com/embed-b7m855m4lceu.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dz0zzaPhEpkx_pHd8Gr0BoS7EGUHeTyVxEiXZp99QMNPMkhSLIoDxVvEvD0tPm87GZJs-n-MziSIHCFujNKmSB3DBXFTl4stF0qS0R7ozX2c2UBnx-jYeD5LlHCalo2AUd5Lyfn&origin=",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz0zzaPhEpkx_pHd8Gr0BoS7EGUHeTyVxEiXZp99QMNPMkhSLIoDxVvEvD0tPm87GZJs-n-MziSIHCFujNKmSB3DBXFTl4stF0qS0R7ozX2c2UBnx-jYeD5LlHCalo2AUd5Lyfn&origin="
         }
       ]
     },
     {
-      "number": 12.0,
-      "title": "Tensei shitara Dragon no Tamago datta Episode 12 (End) Subtitle Indonesia",
+      "number": 12,
+      "title": "Saya Melihat ke Langit dan Melihat Pahlawan",
       "duration": "24m",
-      "synopsis": "Tensei shitara Dragon no Tamago datta — Tensei shitara Dragon no Tamago datta Episode 12 (End) Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Tensei-shitara-Dragon-no-Tamago-datta.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyk0qcLyVBDG98lymHjrdMl8XVZJRaPYMv_TiQRm-TGAuyQuohikOmta2ZTJ-uz5JKY_SftdUkLCWuRrXmbhs1Ejo2Rw7omBSUctPtm04WwC8ChFdgv174D2ZQIUKguEytNpEvq&origin=",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyk0qcLyVBDG98lymHjrdMl8XVZJRaPYMv_TiQRm-TGAuyQuohikOmta2ZTJ-uz5JKY_SftdUkLCWuRrXmbhs1Ejo2Rw7omBSUctPtm04WwC8ChFdgv174D2ZQIUKguEytNpEvq&origin=",
+      "synopsis": "Saat pertarungan semakin sengit, Illusia akhirnya menyadari mengapa slime begitu berbahaya. Keputusan penting ada di depan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/ioCmnPfMCN8dOC0USftg2YQ77LH.jpg",
+      "url": "https://www.mp4upload.com/embed-vlya31e135f0.html",
+      "embedUrl": "https://www.mp4upload.com/embed-vlya31e135f0.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/24d3-1774711183145.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/24d3-1774711183145.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/vlya31e135f0",
+          "embedUrl": "https://www.mp4upload.com/embed-vlya31e135f0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/bajxw3nazol7",
+          "embedUrl": "https://www.mp4upload.com/embed-bajxw3nazol7.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/o8kui6rnbq9t",
+          "embedUrl": "https://www.mp4upload.com/embed-o8kui6rnbq9t.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyk0qcLyVBDG98lymHjrdMl8XVZJRaPYMv_TiQRm-TGAuyQuohikOmta2ZTJ-uz5JKY_SftdUkLCWuRrXmbhs1Ejo2Rw7omBSUctPtm04WwC8ChFdgv174D2ZQIUKguEytNpEvq&origin=",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyk0qcLyVBDG98lymHjrdMl8XVZJRaPYMv_TiQRm-TGAuyQuohikOmta2ZTJ-uz5JKY_SftdUkLCWuRrXmbhs1Ejo2Rw7omBSUctPtm04WwC8ChFdgv174D2ZQIUKguEytNpEvq&origin="
         }

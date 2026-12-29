@@ -4,37 +4,37 @@
   "total": 1,
   "episodes": [
     {
-      "number": 1,
-      "title": "Sword Art Online Movie: Ordinal Scale BD Subtitle Indonesia",
-      "duration": "1j 45m",
+      "number": 1.0,
+      "title": "Episode Movie",
+      "duration": "24m",
       "synopsis": "Sword Art Online Movie: Ordinal Scale — Sword Art Online Movie: Ordinal Scale BD Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2017/09/Sword-Art-Online-Movie-Ordinal-Scale-Subtitle-Indonesia.jpg",
-      "url": "https://odvidhide.com/embed/9hs6jd0gok1x",
-      "embedUrl": "https://odvidhide.com/embed/9hs6jd0gok1x",
+      "url": "https://storage.animekita.org/ro/c293-1743220152635.mp4",
+      "embedUrl": "https://storage.animekita.org/ro/c293-1743220152635.mp4",
       "servers": [
         {
-          "serverName": "[Otakudesu] Default 720p",
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/9hs6jd0gok1x",
-          "embedUrl": "https://odvidhide.com/embed/9hs6jd0gok1x"
-        },
-        {
-          "serverName": "[Otakudesu] pdrain 480p",
-          "quality": "480p SD",
-          "url": "https://pixeldrain.com/u/ACoUC3Nc?embed",
-          "embedUrl": "https://pixeldrain.com/u/ACoUC3Nc?embed"
+          "url": "https://storage.animekita.org/ro/c293-1743220152635.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/c293-1743220152635.mp4",
+          "label": "720p HD",
+          "bitrate": ""
         },
         {
           "serverName": "LK21 P2P",
           "quality": "1080p FHD",
           "url": "https://videonode.de/iframe3/p2p/l59hQGbTTnSyuwGU1LvJtw",
-          "embedUrl": "https://videonode.de/iframe3/p2p/l59hQGbTTnSyuwGU1LvJtw"
+          "embedUrl": "https://videonode.de/iframe3/p2p/l59hQGbTTnSyuwGU1LvJtw",
+          "bitrate": "",
+          "label": "1080p FHD"
         },
         {
           "serverName": "LK21 HYDRAX",
           "quality": "1080p FHD",
           "url": "https://videonode.de/iframe3/hydrax/3VDNr1y9Xw5tfyKFRmU4-w",
-          "embedUrl": "https://videonode.de/iframe3/hydrax/3VDNr1y9Xw5tfyKFRmU4-w"
+          "embedUrl": "https://videonode.de/iframe3/hydrax/3VDNr1y9Xw5tfyKFRmU4-w",
+          "label": "1080p FHD",
+          "bitrate": ""
         }
       ]
     }

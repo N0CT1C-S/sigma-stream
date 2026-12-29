@@ -1,102 +1,216 @@
 {
   "id": "tensei-shitara-ken-deshita-season-2",
   "title": "Tensei shitara Ken deshita Season 2",
-  "total": 12,
+  "total": 13,
   "episodes": [
     {
       "number": 1.0,
-      "title": "Tensei shitara Ken deshita Season 2 Episode 1 Subtitle Indonesia",
+      "title": "Episode 1",
       "duration": "24m",
       "synopsis": "Tensei shitara Ken deshita Season 2 — Tensei shitara Ken deshita Season 2 Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/159559.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dz3gMCRUbgqE8-TRCaQSBwTsm1nFdf8jePilExYTRzgP2gMSm4sm2tWl0Ho-RhprneXIIpqlIzZzUw1ddnYBbbG8vqwJWE_LeeZqjhUX2gyPvEj0DyoojHzLgU4xoqLaKNB01Y",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz3gMCRUbgqE8-TRCaQSBwTsm1nFdf8jePilExYTRzgP2gMSm4sm2tWl0Ho-RhprneXIIpqlIzZzUw1ddnYBbbG8vqwJWE_LeeZqjhUX2gyPvEj0DyoojHzLgU4xoqLaKNB01Y",
+      "thumbnail": "https://image.tmdb.org/t/p/original/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a98d68f-cbd5-4625-9cca-50cad53e5eb2%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a98d68f-cbd5-4625-9cca-50cad53e5eb2%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/5a98d68f-cbd5-4625-9cca-50cad53e5eb2/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a98d68f-cbd5-4625-9cca-50cad53e5eb2%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/a68xayhav3ef",
+          "embedUrl": "https://www.mp4upload.com/embed-a68xayhav3ef.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dz3gMCRUbgqE8-TRCaQSBwTsm1nFdf8jePilExYTRzgP2gMSm4sm2tWl0Ho-RhprneXIIpqlIzZzUw1ddnYBbbG8vqwJWE_LeeZqjhUX2gyPvEj0DyoojHzLgU4xoqLaKNB01Y",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz3gMCRUbgqE8-TRCaQSBwTsm1nFdf8jePilExYTRzgP2gMSm4sm2tWl0Ho-RhprneXIIpqlIzZzUw1ddnYBbbG8vqwJWE_LeeZqjhUX2gyPvEj0DyoojHzLgU4xoqLaKNB01Y"
+          "url": "https://www.mp4upload.com/abmt9iwyjq4y",
+          "embedUrl": "https://www.mp4upload.com/embed-abmt9iwyjq4y.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/s8o1r5tgvs0k",
+          "embedUrl": "https://www.mp4upload.com/embed-s8o1r5tgvs0k.html"
         }
       ]
     },
     {
       "number": 2.0,
-      "title": "Tensei shitara Ken deshita Season 2 Episode 2 Subtitle Indonesia",
+      "title": "Episode 2",
       "duration": "24m",
       "synopsis": "Tensei shitara Ken deshita Season 2 — Tensei shitara Ken deshita Season 2 Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/159559.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyvM3L8UHBoolmXCCCpaZQrp4GyFfsKaKXQC54xo-EQWpjUA-59_dcRGxRVxjafK-pW5ZiRqiDz4MNsaY0zeZ_-j_lRpDq-DuySGSxi4LkPlD_Dg9Or9d0-ioXY-UKSrCf0fvUX",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyvM3L8UHBoolmXCCCpaZQrp4GyFfsKaKXQC54xo-EQWpjUA-59_dcRGxRVxjafK-pW5ZiRqiDz4MNsaY0zeZ_-j_lRpDq-DuySGSxi4LkPlD_Dg9Or9d0-ioXY-UKSrCf0fvUX",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/fad88f75-93c0-4043-9f17-8061b62d9ec5/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffad88f75-93c0-4043-9f17-8061b62d9ec5%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffad88f75-93c0-4043-9f17-8061b62d9ec5%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/fad88f75-93c0-4043-9f17-8061b62d9ec5/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffad88f75-93c0-4043-9f17-8061b62d9ec5%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/hg3wj0d6gshw",
+          "embedUrl": "https://www.mp4upload.com/embed-hg3wj0d6gshw.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyvM3L8UHBoolmXCCCpaZQrp4GyFfsKaKXQC54xo-EQWpjUA-59_dcRGxRVxjafK-pW5ZiRqiDz4MNsaY0zeZ_-j_lRpDq-DuySGSxi4LkPlD_Dg9Or9d0-ioXY-UKSrCf0fvUX",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyvM3L8UHBoolmXCCCpaZQrp4GyFfsKaKXQC54xo-EQWpjUA-59_dcRGxRVxjafK-pW5ZiRqiDz4MNsaY0zeZ_-j_lRpDq-DuySGSxi4LkPlD_Dg9Or9d0-ioXY-UKSrCf0fvUX"
+          "url": "https://www.mp4upload.com/6d1w92ino6c7",
+          "embedUrl": "https://www.mp4upload.com/embed-6d1w92ino6c7.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/ajwfkxnyfrgy",
+          "embedUrl": "https://www.mp4upload.com/embed-ajwfkxnyfrgy.html"
         }
       ]
     },
     {
       "number": 3.0,
-      "title": "Tensei shitara Ken deshita Season 2 Episode 3 Subtitle Indonesia",
+      "title": "Episode 3",
       "duration": "24m",
       "synopsis": "Tensei shitara Ken deshita Season 2 — Tensei shitara Ken deshita Season 2 Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/159559.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyZhq-JvG03xBXE2eb-iARRSA1wH0haWWj62g-j8zR1rdBBTE7kzNPoRrvxpHDFjHQd8MW5VToVWO1m28mSXhvESHXDTn9dLyJtyKNdlGpN9Vr4KpfKacXn-fyiBemYdjPu6UI",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyZhq-JvG03xBXE2eb-iARRSA1wH0haWWj62g-j8zR1rdBBTE7kzNPoRrvxpHDFjHQd8MW5VToVWO1m28mSXhvESHXDTn9dLyJtyKNdlGpN9Vr4KpfKacXn-fyiBemYdjPu6UI",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/5b64d4d9-e891-429e-8bda-87e4942fa9b4/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5b64d4d9-e891-429e-8bda-87e4942fa9b4%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5b64d4d9-e891-429e-8bda-87e4942fa9b4%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/5b64d4d9-e891-429e-8bda-87e4942fa9b4/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5b64d4d9-e891-429e-8bda-87e4942fa9b4%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/i1uy3im5a7lf",
+          "embedUrl": "https://www.mp4upload.com/embed-i1uy3im5a7lf.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyZhq-JvG03xBXE2eb-iARRSA1wH0haWWj62g-j8zR1rdBBTE7kzNPoRrvxpHDFjHQd8MW5VToVWO1m28mSXhvESHXDTn9dLyJtyKNdlGpN9Vr4KpfKacXn-fyiBemYdjPu6UI",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyZhq-JvG03xBXE2eb-iARRSA1wH0haWWj62g-j8zR1rdBBTE7kzNPoRrvxpHDFjHQd8MW5VToVWO1m28mSXhvESHXDTn9dLyJtyKNdlGpN9Vr4KpfKacXn-fyiBemYdjPu6UI"
+          "url": "https://www.mp4upload.com/514argns8hox",
+          "embedUrl": "https://www.mp4upload.com/embed-514argns8hox.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/1t3i0ylwjajb",
+          "embedUrl": "https://www.mp4upload.com/embed-1t3i0ylwjajb.html"
         }
       ]
     },
     {
       "number": 4.0,
-      "title": "Tensei shitara Ken deshita Season 2 Episode 4 Subtitle Indonesia",
+      "title": "Episode 2",
       "duration": "24m",
       "synopsis": "Tensei shitara Ken deshita Season 2 — Tensei shitara Ken deshita Season 2 Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/159559.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dximqOs8XPVt8GNaQXJteTlhCkz4fGngulhdKUNO4dtMHkYXp-wlu78lwmEUzp9cyPbP7wSVuAPlihZX3D5is0G3kXSfD214B3-iJA2Np8eSC4g0OLWUVYdmgzCqn35k8F_12m1",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dximqOs8XPVt8GNaQXJteTlhCkz4fGngulhdKUNO4dtMHkYXp-wlu78lwmEUzp9cyPbP7wSVuAPlihZX3D5is0G3kXSfD214B3-iJA2Np8eSC4g0OLWUVYdmgzCqn35k8F_12m1",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/e69b988f-c237-48a3-9243-acac71eab422/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe69b988f-c237-48a3-9243-acac71eab422%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe69b988f-c237-48a3-9243-acac71eab422%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/e69b988f-c237-48a3-9243-acac71eab422/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe69b988f-c237-48a3-9243-acac71eab422%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/w3itl48qej02",
+          "embedUrl": "https://www.mp4upload.com/embed-w3itl48qej02.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dximqOs8XPVt8GNaQXJteTlhCkz4fGngulhdKUNO4dtMHkYXp-wlu78lwmEUzp9cyPbP7wSVuAPlihZX3D5is0G3kXSfD214B3-iJA2Np8eSC4g0OLWUVYdmgzCqn35k8F_12m1",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dximqOs8XPVt8GNaQXJteTlhCkz4fGngulhdKUNO4dtMHkYXp-wlu78lwmEUzp9cyPbP7wSVuAPlihZX3D5is0G3kXSfD214B3-iJA2Np8eSC4g0OLWUVYdmgzCqn35k8F_12m1"
+          "url": "https://www.mp4upload.com/srzb1b760dzo",
+          "embedUrl": "https://www.mp4upload.com/embed-srzb1b760dzo.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/a8k1a2b645mi",
+          "embedUrl": "https://www.mp4upload.com/embed-a8k1a2b645mi.html"
         }
       ]
     },
     {
       "number": 5.0,
-      "title": "Tensei shitara Ken deshita Season 2 Episode 5 Subtitle Indonesia",
+      "title": "Episode 5",
       "duration": "24m",
       "synopsis": "Tensei shitara Ken deshita Season 2 — Tensei shitara Ken deshita Season 2 Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/159559.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxIczX2B5uDeieG3BJ9hwU1GJsol-qNCuF-W9UKYRdA5DFRPDF2Afdrc6QPL_Z2RmNv5qd_nO1ybTAMdpS7dBHJKlx690fP9IhLTHKgGwBISF6J2xEpcZ0zdOpU0LFk8dXCt7Fq",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxIczX2B5uDeieG3BJ9hwU1GJsol-qNCuF-W9UKYRdA5DFRPDF2Afdrc6QPL_Z2RmNv5qd_nO1ybTAMdpS7dBHJKlx690fP9IhLTHKgGwBISF6J2xEpcZ0zdOpU0LFk8dXCt7Fq",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/4b8de522-68f4-4df2-b1f6-d7d8b52337f9/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4b8de522-68f4-4df2-b1f6-d7d8b52337f9%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4b8de522-68f4-4df2-b1f6-d7d8b52337f9%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/4b8de522-68f4-4df2-b1f6-d7d8b52337f9/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4b8de522-68f4-4df2-b1f6-d7d8b52337f9%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/r4o6tpiaifrt",
+          "embedUrl": "https://www.mp4upload.com/embed-r4o6tpiaifrt.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxIczX2B5uDeieG3BJ9hwU1GJsol-qNCuF-W9UKYRdA5DFRPDF2Afdrc6QPL_Z2RmNv5qd_nO1ybTAMdpS7dBHJKlx690fP9IhLTHKgGwBISF6J2xEpcZ0zdOpU0LFk8dXCt7Fq",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxIczX2B5uDeieG3BJ9hwU1GJsol-qNCuF-W9UKYRdA5DFRPDF2Afdrc6QPL_Z2RmNv5qd_nO1ybTAMdpS7dBHJKlx690fP9IhLTHKgGwBISF6J2xEpcZ0zdOpU0LFk8dXCt7Fq"
+          "url": "https://www.mp4upload.com/2gya2hxw682t",
+          "embedUrl": "https://www.mp4upload.com/embed-2gya2hxw682t.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/erwwhl24cygc",
+          "embedUrl": "https://www.mp4upload.com/embed-erwwhl24cygc.html"
         }
       ]
     },
     {
       "number": 6.0,
-      "title": "Tensei shitara Ken deshita Season 2 Episode 6 Subtitle Indonesia",
+      "title": "Episode 6",
       "duration": "24m",
       "synopsis": "Tensei shitara Ken deshita Season 2 — Tensei shitara Ken deshita Season 2 Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/159559.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwOppCO1sRdOIBn0Dl9AhIFwVA_ISDMJee5NrpsaqqmrG0smkIUVvsbTN2Ir6CTXX6TOlawCqgBUQ83KCc0Jhn6RkanRHKJ6coOBRuzYvl_7HRyd1fvhNZDoVjq1GgcwWm72Bk",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwOppCO1sRdOIBn0Dl9AhIFwVA_ISDMJee5NrpsaqqmrG0smkIUVvsbTN2Ir6CTXX6TOlawCqgBUQ83KCc0Jhn6RkanRHKJ6coOBRuzYvl_7HRyd1fvhNZDoVjq1GgcwWm72Bk",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/174efaa4-0bc2-49fa-8cc3-dc9cf281ad98/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F174efaa4-0bc2-49fa-8cc3-dc9cf281ad98%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F174efaa4-0bc2-49fa-8cc3-dc9cf281ad98%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/174efaa4-0bc2-49fa-8cc3-dc9cf281ad98/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F174efaa4-0bc2-49fa-8cc3-dc9cf281ad98%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/b1mgvw7kb0h1",
+          "embedUrl": "https://www.mp4upload.com/embed-b1mgvw7kb0h1.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/9doz921qy6s2",
+          "embedUrl": "https://www.mp4upload.com/embed-9doz921qy6s2.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/2qx5t0je3xr2",
+          "embedUrl": "https://www.mp4upload.com/embed-2qx5t0je3xr2.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
@@ -107,52 +221,124 @@
     },
     {
       "number": 7.0,
-      "title": "Tensei shitara Ken deshita Season 2 Episode 7 Subtitle Indonesia",
+      "title": "Episode 7",
       "duration": "24m",
       "synopsis": "Tensei shitara Ken deshita Season 2 — Tensei shitara Ken deshita Season 2 Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/159559.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzyC5anwd11hF-_HrJCCIG6vmE--Otk3HU1t49e3Btv5cDV2Q6XBM_k9KgLZnUhWv3_C6qUjGnA27tGefFIZd-9rr99UJDqGXnVDO_e7pV1HiJ2wq8G1DB0ilacdOGV090h0qHD",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzyC5anwd11hF-_HrJCCIG6vmE--Otk3HU1t49e3Btv5cDV2Q6XBM_k9KgLZnUhWv3_C6qUjGnA27tGefFIZd-9rr99UJDqGXnVDO_e7pV1HiJ2wq8G1DB0ilacdOGV090h0qHD",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/91ddb7fe-53d3-40eb-9fbf-74b7d6d8c169/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F91ddb7fe-53d3-40eb-9fbf-74b7d6d8c169%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F91ddb7fe-53d3-40eb-9fbf-74b7d6d8c169%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/91ddb7fe-53d3-40eb-9fbf-74b7d6d8c169/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F91ddb7fe-53d3-40eb-9fbf-74b7d6d8c169%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzyC5anwd11hF-_HrJCCIG6vmE--Otk3HU1t49e3Btv5cDV2Q6XBM_k9KgLZnUhWv3_C6qUjGnA27tGefFIZd-9rr99UJDqGXnVDO_e7pV1HiJ2wq8G1DB0ilacdOGV090h0qHD",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzyC5anwd11hF-_HrJCCIG6vmE--Otk3HU1t49e3Btv5cDV2Q6XBM_k9KgLZnUhWv3_C6qUjGnA27tGefFIZd-9rr99UJDqGXnVDO_e7pV1HiJ2wq8G1DB0ilacdOGV090h0qHD"
+          "url": "https://player.abyssplayer.com/ttuY8pjpT",
+          "embedUrl": "https://player.abyssplayer.com/ttuY8pjpT"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/bd7gkei0ulp1",
+          "embedUrl": "https://www.mp4upload.com/embed-bd7gkei0ulp1.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/a5m27x0h73ow",
+          "embedUrl": "https://www.mp4upload.com/embed-a5m27x0h73ow.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/t7uwwawtpbcr",
+          "embedUrl": "https://www.mp4upload.com/embed-t7uwwawtpbcr.html"
         }
       ]
     },
     {
       "number": 8.0,
-      "title": "Tensei shitara Ken deshita Season 2 Episode 8 Subtitle Indonesia",
+      "title": "Episode 8",
       "duration": "24m",
       "synopsis": "Tensei shitara Ken deshita Season 2 — Tensei shitara Ken deshita Season 2 Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/159559.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dywsV7fN0qgSspe3A_Hpv8oEF1OjP_6Cjy17ROLZ6DOng869W8cV_qskrZyxMtevaEwySX-SP3XI7464Z9UvwoVysUb3KnnBW4zg8iZRLlef7fBRaMX7v3QDltgYKOrzH6VAsg",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dywsV7fN0qgSspe3A_Hpv8oEF1OjP_6Cjy17ROLZ6DOng869W8cV_qskrZyxMtevaEwySX-SP3XI7464Z9UvwoVysUb3KnnBW4zg8iZRLlef7fBRaMX7v3QDltgYKOrzH6VAsg",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/f66efe23-59ce-45cf-bd91-860eb82e6bd3/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff66efe23-59ce-45cf-bd91-860eb82e6bd3%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff66efe23-59ce-45cf-bd91-860eb82e6bd3%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/f66efe23-59ce-45cf-bd91-860eb82e6bd3/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff66efe23-59ce-45cf-bd91-860eb82e6bd3%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dywsV7fN0qgSspe3A_Hpv8oEF1OjP_6Cjy17ROLZ6DOng869W8cV_qskrZyxMtevaEwySX-SP3XI7464Z9UvwoVysUb3KnnBW4zg8iZRLlef7fBRaMX7v3QDltgYKOrzH6VAsg",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dywsV7fN0qgSspe3A_Hpv8oEF1OjP_6Cjy17ROLZ6DOng869W8cV_qskrZyxMtevaEwySX-SP3XI7464Z9UvwoVysUb3KnnBW4zg8iZRLlef7fBRaMX7v3QDltgYKOrzH6VAsg"
+          "url": "https://player.abyssplayer.com/SukGijFF5",
+          "embedUrl": "https://player.abyssplayer.com/SukGijFF5"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/3it5j8pkes82",
+          "embedUrl": "https://www.mp4upload.com/embed-3it5j8pkes82.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/7fr3q5kx38an",
+          "embedUrl": "https://www.mp4upload.com/embed-7fr3q5kx38an.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/lhkrw27a9hkl",
+          "embedUrl": "https://www.mp4upload.com/embed-lhkrw27a9hkl.html"
         }
       ]
     },
     {
       "number": 9.0,
-      "title": "Tensei shitara Ken deshita Season 2 Episode 9 Subtitle Indonesia",
+      "title": "Episode 9",
       "duration": "24m",
       "synopsis": "Tensei shitara Ken deshita Season 2 — Tensei shitara Ken deshita Season 2 Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/159559.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzqqp4oSvgcpeGQ12kyjArM61vrA67rilGK853_hV0LRmtMe3xIJbpMpSOvut0qmFFpzecqpRBiDFHIXnZ6W37G9cB2pDmh74670vwF1D4cSiJ-1AT1_WzOIXtWrfrWvhe0O6U",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzqqp4oSvgcpeGQ12kyjArM61vrA67rilGK853_hV0LRmtMe3xIJbpMpSOvut0qmFFpzecqpRBiDFHIXnZ6W37G9cB2pDmh74670vwF1D4cSiJ-1AT1_WzOIXtWrfrWvhe0O6U",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/32fd0752-d8e3-447f-9cef-71b832a00619/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F32fd0752-d8e3-447f-9cef-71b832a00619%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F32fd0752-d8e3-447f-9cef-71b832a00619%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/32fd0752-d8e3-447f-9cef-71b832a00619/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F32fd0752-d8e3-447f-9cef-71b832a00619%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzqqp4oSvgcpeGQ12kyjArM61vrA67rilGK853_hV0LRmtMe3xIJbpMpSOvut0qmFFpzecqpRBiDFHIXnZ6W37G9cB2pDmh74670vwF1D4cSiJ-1AT1_WzOIXtWrfrWvhe0O6U",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzqqp4oSvgcpeGQ12kyjArM61vrA67rilGK853_hV0LRmtMe3xIJbpMpSOvut0qmFFpzecqpRBiDFHIXnZ6W37G9cB2pDmh74670vwF1D4cSiJ-1AT1_WzOIXtWrfrWvhe0O6U"
+          "url": "https://player.abyssplayer.com/GvxzZ7AGS",
+          "embedUrl": "https://player.abyssplayer.com/GvxzZ7AGS"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/n8rx1tg2kvz9",
+          "embedUrl": "https://www.mp4upload.com/embed-n8rx1tg2kvz9.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/72ar95ctykbq",
+          "embedUrl": "https://www.mp4upload.com/embed-72ar95ctykbq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/5gal951dafdj",
+          "embedUrl": "https://www.mp4upload.com/embed-5gal951dafdj.html"
         }
       ]
     },
@@ -162,9 +348,27 @@
       "duration": "24m",
       "synopsis": "Tensei shitara Ken deshita Season 2 — Tensei shitara Ken deshita Season 2 Episode 10 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/159559.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxBiabkr_f5-YfCwg5rlG50adqonw1ANIK0R_6_6zuOu7LQOfaZx3M8-raTZcF2deoNDsWFKAZMLgAVk008rqYvytAaJ4K74OjBxXRLYoyWpvlM0MUcUHu8vrcoLM2lVEXO_I98",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxBiabkr_f5-YfCwg5rlG50adqonw1ANIK0R_6_6zuOu7LQOfaZx3M8-raTZcF2deoNDsWFKAZMLgAVk008rqYvytAaJ4K74OjBxXRLYoyWpvlM0MUcUHu8vrcoLM2lVEXO_I98",
+      "url": "https://www.mp4upload.com/embed-erbwa5ctzkq2.html",
+      "embedUrl": "https://www.mp4upload.com/embed-erbwa5ctzkq2.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/erbwa5ctzkq2",
+          "embedUrl": "https://www.mp4upload.com/embed-erbwa5ctzkq2.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/ciwmmqt0jsaq",
+          "embedUrl": "https://www.mp4upload.com/embed-ciwmmqt0jsaq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/laxylj7h6oxf",
+          "embedUrl": "https://www.mp4upload.com/embed-laxylj7h6oxf.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
@@ -178,10 +382,28 @@
       "title": "Tensei shitara Ken deshita Season 2 Episode 11 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Tensei shitara Ken deshita Season 2 — Tensei shitara Ken deshita Season 2 Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/159559.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dztpd6bVZAI2mvxjgLQq330hKzgdffRlWdSnPG-T5G78tZSxsmnNiQjpqsgUvf5Lw-HgVxVj7oww8LLY3dm7sxUtz1Kcnqb4qC8Q82v2gqCMEak8Q7drS4_HvWtzv4xwqObXfiR",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dztpd6bVZAI2mvxjgLQq330hKzgdffRlWdSnPG-T5G78tZSxsmnNiQjpqsgUvf5Lw-HgVxVj7oww8LLY3dm7sxUtz1Kcnqb4qC8Q82v2gqCMEak8Q7drS4_HvWtzv4xwqObXfiR",
+      "thumbnail": "https://a4.mp4upload.com/i/03184/76katdrtidky.jpg",
+      "url": "https://www.mp4upload.com/embed-l20mxa8nyxvx.html",
+      "embedUrl": "https://www.mp4upload.com/embed-l20mxa8nyxvx.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/l20mxa8nyxvx",
+          "embedUrl": "https://www.mp4upload.com/embed-l20mxa8nyxvx.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/axzaj88iik20",
+          "embedUrl": "https://www.mp4upload.com/embed-axzaj88iik20.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/rbgsc0th45nr",
+          "embedUrl": "https://www.mp4upload.com/embed-rbgsc0th45nr.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
@@ -196,14 +418,43 @@
       "duration": "24m",
       "synopsis": "Tensei shitara Ken deshita Season 2 — 12 Black Clover 2nd Season Episode 12 Subtitle Indonesia Sub December 19, 2026",
       "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx159042-GGFwlDskc5vR.png",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF",
+      "url": "https://www.mp4upload.com/embed-9tf7enih41o3.html",
+      "embedUrl": "https://www.mp4upload.com/embed-9tf7enih41o3.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/9tf7enih41o3",
+          "embedUrl": "https://www.mp4upload.com/embed-9tf7enih41o3.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/k8ctu4d9yuj7",
+          "embedUrl": "https://www.mp4upload.com/embed-k8ctu4d9yuj7.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/xr2m3qrmhlyo",
+          "embedUrl": "https://www.mp4upload.com/embed-xr2m3qrmhlyo.html"
+        }
+      ]
+    },
+    {
+      "number": 13.0,
+      "title": "13 Black Clover 2nd Season Episode 13 Subtitle Indonesia Sub December 26, 2026",
+      "duration": "24m",
+      "synopsis": "Tensei shitara Ken deshita Season 2 — 13 Black Clover 2nd Season Episode 13 Subtitle Indonesia Sub December 26, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx159042-GGFwlDskc5vR.png",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv",
       "servers": [
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF"
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv"
         }
       ]
     }

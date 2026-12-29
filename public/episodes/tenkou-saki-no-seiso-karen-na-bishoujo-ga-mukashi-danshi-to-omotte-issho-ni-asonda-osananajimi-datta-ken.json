@@ -1,169 +1,579 @@
 {
   "id": "tenkou-saki-no-seiso-karen-na-bishoujo-ga-mukashi-danshi-to-omotte-issho-ni-asonda-osananajimi-datta-ken",
-  "title": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken Sub Indo",
+  "title": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",
   "total": 12,
   "episodes": [
     {
-      "number": 1,
-      "title": "Tenkou-saki no Seiso Karen na Bishoujo ga Episode 1 Subtitle Indonesia",
+      "number": 1.0,
+      "title": "Dimulai dengan Hari Musim Panas",
       "duration": "24m",
-      "synopsis": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken Sub Indo — Tenkou-saki no Seiso Karen na Bishoujo ga Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Tenkou-saki-no-Seiso-Karen-na-Bishoujo-ga-Mukashi-Danshi-to-Omotte-Issho-ni-Asonda-Osananajimi-Datta-Ken.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxFKdoOl3saj_0X2WBVYzRjlUD3MN5-l75UYTwBVJxiZjkYnwm8Nx1lmHzVZGvGPb7tfGkC_qDsb0DyPDRnsckfelYtyAmzzhmUhnyRviOE_IgyrRxCDqEjCBHM20NNCk2Xb6o&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxFKdoOl3saj_0X2WBVYzRjlUD3MN5-l75UYTwBVJxiZjkYnwm8Nx1lmHzVZGvGPb7tfGkC_qDsb0DyPDRnsckfelYtyAmzzhmUhnyRviOE_IgyrRxCDqEjCBHM20NNCk2Xb6o&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
+      "synopsis": "Teman masa kecil Hayato dan Haruki bertemu kembali ketika Hayato pindah ke Tokyo dan melihat Haruki di sekolah barunya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/viUUyyGeTq06gVQNBG3iylWd7up.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F554caec6-ea78-4ee9-bc6a-95430e290cd8%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F554caec6-ea78-4ee9-bc6a-95430e290cd8%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/554caec6-ea78-4ee9-bc6a-95430e290cd8/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F554caec6-ea78-4ee9-bc6a-95430e290cd8%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/0p4ncjnil29e",
+          "embedUrl": "https://www.mp4upload.com/embed-0p4ncjnil29e.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/nxj9qbxfk9m4",
+          "embedUrl": "https://www.mp4upload.com/embed-nxj9qbxfk9m4.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/n9vxxox465bg",
+          "embedUrl": "https://www.mp4upload.com/embed-n9vxxox465bg.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxFKdoOl3saj_0X2WBVYzRjlUD3MN5-l75UYTwBVJxiZjkYnwm8Nx1lmHzVZGvGPb7tfGkC_qDsb0DyPDRnsckfelYtyAmzzhmUhnyRviOE_IgyrRxCDqEjCBHM20NNCk2Xb6o&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxFKdoOl3saj_0X2WBVYzRjlUD3MN5-l75UYTwBVJxiZjkYnwm8Nx1lmHzVZGvGPb7tfGkC_qDsb0DyPDRnsckfelYtyAmzzhmUhnyRviOE_IgyrRxCDqEjCBHM20NNCk2Xb6o&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxFKdoOl3saj_0X2WBVYzRjlUD3MN5-l75UYTwBVJxiZjkYnwm8Nx1lmHzVZGvGPb7tfGkC_qDsb0DyPDRnsckfelYtyAmzzhmUhnyRviOE_IgyrRxCDqEjCBHM20NNCk2Xb6o&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
-      "number": 2,
-      "title": "Tenkou-saki no Seiso Karen na Bishoujo ga Episode 2 Subtitle Indonesia",
+      "number": 2.0,
+      "title": "Aku Benar-Benar Mengisap Girl Talk",
       "duration": "24m",
-      "synopsis": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken Sub Indo — Tenkou-saki no Seiso Karen na Bishoujo ga Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Tenkou-saki-no-Seiso-Karen-na-Bishoujo-ga-Mukashi-Danshi-to-Omotte-Issho-ni-Asonda-Osananajimi-Datta-Ken.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwVd2Q2zSoirEgCfGSE_n3mCTDBP-Bu8kBPbp6J-gNtmG8XLiX_K0eYnWNhionWJydi9ebgLsXKFd8I0a6NnGR4JMc7onVdFhbbBymcg2RaV7Fmj3-ZG1HPvAXjAzMljrXLiyVJ&origin=desudesudesuongosdesu.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwVd2Q2zSoirEgCfGSE_n3mCTDBP-Bu8kBPbp6J-gNtmG8XLiX_K0eYnWNhionWJydi9ebgLsXKFd8I0a6NnGR4JMc7onVdFhbbBymcg2RaV7Fmj3-ZG1HPvAXjAzMljrXLiyVJ&origin=desudesudesuongosdesu.blogspot.com",
+      "synopsis": "Saat kedua teman lama itu terus berkenalan kembali, Haruki mulai menggoda Hayato karena tidak memiliki ponsel.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/cwdAHlTyqNTClxFPvnu0DG4xpv4.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe284bcef-acab-4daf-aedf-eb0cf93b100c%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe284bcef-acab-4daf-aedf-eb0cf93b100c%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/e284bcef-acab-4daf-aedf-eb0cf93b100c/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe284bcef-acab-4daf-aedf-eb0cf93b100c%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/wnq2g5ipzilc",
+          "embedUrl": "https://www.mp4upload.com/embed-wnq2g5ipzilc.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/z62ysfugx1og",
+          "embedUrl": "https://www.mp4upload.com/embed-z62ysfugx1og.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/bhf9xahxu714",
+          "embedUrl": "https://www.mp4upload.com/embed-bhf9xahxu714.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwVd2Q2zSoirEgCfGSE_n3mCTDBP-Bu8kBPbp6J-gNtmG8XLiX_K0eYnWNhionWJydi9ebgLsXKFd8I0a6NnGR4JMc7onVdFhbbBymcg2RaV7Fmj3-ZG1HPvAXjAzMljrXLiyVJ&origin=desudesudesuongosdesu.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwVd2Q2zSoirEgCfGSE_n3mCTDBP-Bu8kBPbp6J-gNtmG8XLiX_K0eYnWNhionWJydi9ebgLsXKFd8I0a6NnGR4JMc7onVdFhbbBymcg2RaV7Fmj3-ZG1HPvAXjAzMljrXLiyVJ&origin=desudesudesuongosdesu.blogspot.com"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwVd2Q2zSoirEgCfGSE_n3mCTDBP-Bu8kBPbp6J-gNtmG8XLiX_K0eYnWNhionWJydi9ebgLsXKFd8I0a6NnGR4JMc7onVdFhbbBymcg2RaV7Fmj3-ZG1HPvAXjAzMljrXLiyVJ&origin=desudesudesuongosdesu.blogspot.com",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
-      "number": 3,
-      "title": "Tenkou-saki no Seiso Karen na Bishoujo ga Episode 3 Subtitle Indonesia",
+      "number": 3.0,
+      "title": "Diproduksi oleh Himeko",
       "duration": "24m",
-      "synopsis": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken Sub Indo — Tenkou-saki no Seiso Karen na Bishoujo ga Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Tenkou-saki-no-Seiso-Karen-na-Bishoujo-ga-Mukashi-Danshi-to-Omotte-Issho-ni-Asonda-Osananajimi-Datta-Ken.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzZqaPoScYUSKZAotNKshB3CaKxAP2Ln6phjke7mE6cPxcBWD_tkhTyiqLVCEH0Me1NnZHHH9xgC_jE1Mm32vmnTQaUOEdySvzUfy5wgBHoyJKTG5K1u_Ti0G83cB5hXabXpoY&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzZqaPoScYUSKZAotNKshB3CaKxAP2Ln6phjke7mE6cPxcBWD_tkhTyiqLVCEH0Me1NnZHHH9xgC_jE1Mm32vmnTQaUOEdySvzUfy5wgBHoyJKTG5K1u_Ti0G83cB5hXabXpoY&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
+      "synopsis": "Himeko bertemu Haruki untuk pertama kalinya setelah bertahun-tahun dan memutuskan untuk mengajaknya berbelanja guna membantu memperbarui lemari pakaiannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/45VMWEw5YpAF1prXFNFQrcTuXZs.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0267d4ad-30db-4a38-81d5-2ee7292f77e2%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0267d4ad-30db-4a38-81d5-2ee7292f77e2%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/0267d4ad-30db-4a38-81d5-2ee7292f77e2/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0267d4ad-30db-4a38-81d5-2ee7292f77e2%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/t3zkxgotk93t",
+          "embedUrl": "https://www.mp4upload.com/embed-t3zkxgotk93t.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/m9ta6l2jy771",
+          "embedUrl": "https://www.mp4upload.com/embed-m9ta6l2jy771.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/0glnwjejvua7",
+          "embedUrl": "https://www.mp4upload.com/embed-0glnwjejvua7.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzZqaPoScYUSKZAotNKshB3CaKxAP2Ln6phjke7mE6cPxcBWD_tkhTyiqLVCEH0Me1NnZHHH9xgC_jE1Mm32vmnTQaUOEdySvzUfy5wgBHoyJKTG5K1u_Ti0G83cB5hXabXpoY&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzZqaPoScYUSKZAotNKshB3CaKxAP2Ln6phjke7mE6cPxcBWD_tkhTyiqLVCEH0Me1NnZHHH9xgC_jE1Mm32vmnTQaUOEdySvzUfy5wgBHoyJKTG5K1u_Ti0G83cB5hXabXpoY&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzZqaPoScYUSKZAotNKshB3CaKxAP2Ln6phjke7mE6cPxcBWD_tkhTyiqLVCEH0Me1NnZHHH9xgC_jE1Mm32vmnTQaUOEdySvzUfy5wgBHoyJKTG5K1u_Ti0G83cB5hXabXpoY&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
-      "number": 4,
-      "title": "Tenkou-saki no Seiso Karen na Bishoujo ga Episode 4 Subtitle Indonesia",
+      "number": 4.0,
+      "title": "Tangan Kecil, Bahu Lebar",
       "duration": "24m",
-      "synopsis": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken Sub Indo — Tenkou-saki no Seiso Karen na Bishoujo ga Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Tenkou-saki-no-Seiso-Karen-na-Bishoujo-ga-Mukashi-Danshi-to-Omotte-Issho-ni-Asonda-Osananajimi-Datta-Ken.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dw9c3tdtQcyZcs4xJy6EsjfSdIKhPt7Jjx25YTzsCNFdt5MOA4egmhqxDPmzDf3ZMtF7nHiMzz18hDbZtBqaHhpAwvGP-dPgNtFOUfR1Ghf73XdtDyp2c0WwFrgLgFWTYHfd9DX&origin=odgoingthree.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw9c3tdtQcyZcs4xJy6EsjfSdIKhPt7Jjx25YTzsCNFdt5MOA4egmhqxDPmzDf3ZMtF7nHiMzz18hDbZtBqaHhpAwvGP-dPgNtFOUfR1Ghf73XdtDyp2c0WwFrgLgFWTYHfd9DX&origin=odgoingthree.blogspot.com",
+      "synopsis": "Hayato dan Haruki pergi berbelanja melalui telepon bersama dan kemudian Haruki akhirnya bermalam di apartemen Hayato.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/4iDK2WBOftbhKqjQ1bGb7gIusXM.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49d0978d-61cf-47a8-98b0-efd2e8eef945%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49d0978d-61cf-47a8-98b0-efd2e8eef945%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/49d0978d-61cf-47a8-98b0-efd2e8eef945/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49d0978d-61cf-47a8-98b0-efd2e8eef945%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/kug7nme1qpip",
+          "embedUrl": "https://www.mp4upload.com/embed-kug7nme1qpip.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/u01m3tsfl50q",
+          "embedUrl": "https://www.mp4upload.com/embed-u01m3tsfl50q.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/44bl0k3kdlho",
+          "embedUrl": "https://www.mp4upload.com/embed-44bl0k3kdlho.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dw9c3tdtQcyZcs4xJy6EsjfSdIKhPt7Jjx25YTzsCNFdt5MOA4egmhqxDPmzDf3ZMtF7nHiMzz18hDbZtBqaHhpAwvGP-dPgNtFOUfR1Ghf73XdtDyp2c0WwFrgLgFWTYHfd9DX&origin=odgoingthree.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw9c3tdtQcyZcs4xJy6EsjfSdIKhPt7Jjx25YTzsCNFdt5MOA4egmhqxDPmzDf3ZMtF7nHiMzz18hDbZtBqaHhpAwvGP-dPgNtFOUfR1Ghf73XdtDyp2c0WwFrgLgFWTYHfd9DX&origin=odgoingthree.blogspot.com"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw9c3tdtQcyZcs4xJy6EsjfSdIKhPt7Jjx25YTzsCNFdt5MOA4egmhqxDPmzDf3ZMtF7nHiMzz18hDbZtBqaHhpAwvGP-dPgNtFOUfR1Ghf73XdtDyp2c0WwFrgLgFWTYHfd9DX&origin=odgoingthree.blogspot.com",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
-      "number": 5,
-      "title": "Tenkou-saki no Seiso Karen na Bishoujo ga Episode 5 Subtitle Indonesia",
+      "number": 5.0,
+      "title": "Disiplin, Gadis Muda",
       "duration": "24m",
-      "synopsis": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken Sub Indo — Tenkou-saki no Seiso Karen na Bishoujo ga Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Tenkou-saki-no-Seiso-Karen-na-Bishoujo-ga-Mukashi-Danshi-to-Omotte-Issho-ni-Asonda-Osananajimi-Datta-Ken.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwFEt3fCbR0Z_wi21ou1BUT6cbSrWIf_ZLuqs8YFdseAR5HoBjJg-luBkO0F5okuR2eKpkyCA2TppVLUkwub4ttiqrD38a2t622SmrjOQIKutFlN1yfeA59oOHL0uQcVc7ls3IQ&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwFEt3fCbR0Z_wi21ou1BUT6cbSrWIf_ZLuqs8YFdseAR5HoBjJg-luBkO0F5okuR2eKpkyCA2TppVLUkwub4ttiqrD38a2t622SmrjOQIKutFlN1yfeA59oOHL0uQcVc7ls3IQ&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
+      "synopsis": "Himeko dan Haruki memutuskan untuk melakukan diet, jadi Hayato mulai bertanya kepada temannya tentang ide resep yang peduli kesehatan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/rr96qpumot11oSIngkLwgFmeVQZ.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4637352c-01f9-47bc-872c-1c0fe66e3763%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4637352c-01f9-47bc-872c-1c0fe66e3763%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/4637352c-01f9-47bc-872c-1c0fe66e3763/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4637352c-01f9-47bc-872c-1c0fe66e3763%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/2ld6en03q5wf",
+          "embedUrl": "https://www.mp4upload.com/embed-2ld6en03q5wf.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/xxq6o4f0y9un",
+          "embedUrl": "https://www.mp4upload.com/embed-xxq6o4f0y9un.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/n5tyiiwf2gtp",
+          "embedUrl": "https://www.mp4upload.com/embed-n5tyiiwf2gtp.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwFEt3fCbR0Z_wi21ou1BUT6cbSrWIf_ZLuqs8YFdseAR5HoBjJg-luBkO0F5okuR2eKpkyCA2TppVLUkwub4ttiqrD38a2t622SmrjOQIKutFlN1yfeA59oOHL0uQcVc7ls3IQ&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwFEt3fCbR0Z_wi21ou1BUT6cbSrWIf_ZLuqs8YFdseAR5HoBjJg-luBkO0F5okuR2eKpkyCA2TppVLUkwub4ttiqrD38a2t622SmrjOQIKutFlN1yfeA59oOHL0uQcVc7ls3IQ&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwFEt3fCbR0Z_wi21ou1BUT6cbSrWIf_ZLuqs8YFdseAR5HoBjJg-luBkO0F5okuR2eKpkyCA2TppVLUkwub4ttiqrD38a2t622SmrjOQIKutFlN1yfeA59oOHL0uQcVc7ls3IQ&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
-      "number": 6,
-      "title": "Tenkou-saki no Seiso Karen na Bishoujo ga Episode 6 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken Sub Indo — Tenkou-saki no Seiso Karen na Bishoujo ga Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Tenkou-saki-no-Seiso-Karen-na-Bishoujo-ga-Mukashi-Danshi-to-Omotte-Issho-ni-Asonda-Osananajimi-Datta-Ken.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwh_6u6Ouo6d9EbjHzNNlPerQbDEd-9AtgaJ1rUxMaG092W3QBKzx5yvv0REFPbob_Y_o_KqdKJJZh-OwVB7y_cc-v6tENmmxl9I9cwD-lgm9-6Od5qnvug6i1NZH50UVb6TMQf",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwh_6u6Ouo6d9EbjHzNNlPerQbDEd-9AtgaJ1rUxMaG092W3QBKzx5yvv0REFPbob_Y_o_KqdKJJZh-OwVB7y_cc-v6tENmmxl9I9cwD-lgm9-6Od5qnvug6i1NZH50UVb6TMQf",
+      "number": 6.0,
+      "title": "Bagaimana dengan Kamuflasemu!?",
+      "duration": "25m",
+      "synopsis": "Hayato turun tangan ketika dia melihat Kazuki mencoba mendekati Haruki, yang terus-menerus mengabaikan penampilan gadis baik-baiknya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/xwI3mqFtTRBeyzuBYJi2Plz2JUA.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe31caee0-67cb-4edb-a9f5-814acc2c7ee5%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe31caee0-67cb-4edb-a9f5-814acc2c7ee5%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/e31caee0-67cb-4edb-a9f5-814acc2c7ee5/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe31caee0-67cb-4edb-a9f5-814acc2c7ee5%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/d5vyy1arbsoy",
+          "embedUrl": "https://www.mp4upload.com/embed-d5vyy1arbsoy.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/jkrqrrqcmy2e",
+          "embedUrl": "https://www.mp4upload.com/embed-jkrqrrqcmy2e.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/q8ldwctzr0sv",
+          "embedUrl": "https://www.mp4upload.com/embed-q8ldwctzr0sv.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwh_6u6Ouo6d9EbjHzNNlPerQbDEd-9AtgaJ1rUxMaG092W3QBKzx5yvv0REFPbob_Y_o_KqdKJJZh-OwVB7y_cc-v6tENmmxl9I9cwD-lgm9-6Od5qnvug6i1NZH50UVb6TMQf",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwh_6u6Ouo6d9EbjHzNNlPerQbDEd-9AtgaJ1rUxMaG092W3QBKzx5yvv0REFPbob_Y_o_KqdKJJZh-OwVB7y_cc-v6tENmmxl9I9cwD-lgm9-6Od5qnvug6i1NZH50UVb6TMQf"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwh_6u6Ouo6d9EbjHzNNlPerQbDEd-9AtgaJ1rUxMaG092W3QBKzx5yvv0REFPbob_Y_o_KqdKJJZh-OwVB7y_cc-v6tENmmxl9I9cwD-lgm9-6Od5qnvug6i1NZH50UVb6TMQf",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
-      "number": 7,
-      "title": "Tenkou-saki no Seiso Karen na Bishoujo ga Episode 7 Subtitle Indonesia",
+      "number": 7.0,
+      "title": "Anda Istimewa",
       "duration": "24m",
-      "synopsis": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken Sub Indo — Tenkou-saki no Seiso Karen na Bishoujo ga Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Tenkou-saki-no-Seiso-Karen-na-Bishoujo-ga-Mukashi-Danshi-to-Omotte-Issho-ni-Asonda-Osananajimi-Datta-Ken.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Hayato mengunjungi ibunya di rumah sakit dan kemudian membuat rencana bersama Haruki dan Himeko untuk pergi ke suatu tempat bersama.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/kgVK05oDSbtLZN0eBjklrWENOCu.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F45ed52ba-95af-4dcf-9ce9-382b0cad24dc%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F45ed52ba-95af-4dcf-9ce9-382b0cad24dc%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/45ed52ba-95af-4dcf-9ce9-382b0cad24dc/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F45ed52ba-95af-4dcf-9ce9-382b0cad24dc%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/s9wky2rdq0p7",
+          "embedUrl": "https://www.mp4upload.com/embed-s9wky2rdq0p7.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/1xz1uoskyel2",
+          "embedUrl": "https://www.mp4upload.com/embed-1xz1uoskyel2.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/e0y4pk1l7zed",
+          "embedUrl": "https://www.mp4upload.com/embed-e0y4pk1l7zed.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
     },
     {
-      "number": 8,
-      "title": "Tenkou-saki no Seiso Karen na Bishoujo ga Episode 8 Subtitle Indonesia",
+      "number": 8.0,
+      "title": "Dimana Hati Berada",
       "duration": "24m",
-      "synopsis": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken Sub Indo — Tenkou-saki no Seiso Karen na Bishoujo ga Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Tenkou-saki-no-Seiso-Karen-na-Bishoujo-ga-Mukashi-Danshi-to-Omotte-Issho-ni-Asonda-Osananajimi-Datta-Ken.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Hayato, Haruki, dan Himeko pergi ke bioskop sesuai rencana, tetapi akhirnya kedatangan tamu tak terduga di sepanjang jalan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/kSWa2eTcx0mjU5iNWijHsL4Ntk3.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6407d10-51fe-44d2-b035-fcc14a720f64%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6407d10-51fe-44d2-b035-fcc14a720f64%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/f6407d10-51fe-44d2-b035-fcc14a720f64/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6407d10-51fe-44d2-b035-fcc14a720f64%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/g7e9r2kuapd0",
+          "embedUrl": "https://www.mp4upload.com/embed-g7e9r2kuapd0.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/1l7yno7pheex",
+          "embedUrl": "https://www.mp4upload.com/embed-1l7yno7pheex.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/zpjblj2243rt",
+          "embedUrl": "https://www.mp4upload.com/embed-zpjblj2243rt.html",
+          "bitrate": "",
+          "label": "480p SD"
+        }
+      ]
     },
     {
-      "number": 9,
-      "title": "Tenkou-saki no Seiso Karen na Bishoujo ga Episode 9 Subtitle Indonesia",
+      "number": 9.0,
+      "title": "Benar-benar Istimewa",
       "duration": "24m",
-      "synopsis": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken Sub Indo — Tenkou-saki no Seiso Karen na Bishoujo ga Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Tenkou-saki-no-Seiso-Karen-na-Bishoujo-ga-Mukashi-Danshi-to-Omotte-Issho-ni-Asonda-Osananajimi-Datta-Ken.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Haruki bercerita tentang masalah keluarga setelah malam yang sulit dan Kazuki terus mencoba membuat drama di sekolah.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/2x6an4rqUwCQ1OEJvR5wMHYbQDy.jpg",
+      "url": "https://www.mp4upload.com/embed-oirzk4ss2bt2.html",
+      "embedUrl": "https://www.mp4upload.com/embed-oirzk4ss2bt2.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/kprlfepaqf3n",
+          "embedUrl": "https://www.mp4upload.com/embed-kprlfepaqf3n.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/919rzmsbdeud",
+          "embedUrl": "https://www.mp4upload.com/embed-919rzmsbdeud.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/oirzk4ss2bt2",
+          "embedUrl": "https://www.mp4upload.com/embed-oirzk4ss2bt2.html",
+          "bitrate": "",
+          "label": "480p SD"
+        }
+      ]
     },
     {
-      "number": 10,
-      "title": "Tenkou-saki no Seiso Karen na Bishoujo ga Episode 10 Subtitle Indonesia",
+      "number": 10.0,
+      "title": "Kita Berteman, Benar?",
       "duration": "24m",
-      "synopsis": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken Sub Indo — Tenkou-saki no Seiso Karen na Bishoujo ga Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Tenkou-saki-no-Seiso-Karen-na-Bishoujo-ga-Mukashi-Danshi-to-Omotte-Issho-ni-Asonda-Osananajimi-Datta-Ken.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Himeko membuat obrolan grup dengan Saki dari Tsukinose dan Hayato serta teman-temannya membuat rencana untuk sehari di kolam renang.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/dGbC7Na0dcrRSQoUvBUhZbsstGu.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F59a74e3b-f7c3-4587-95d6-4c2f636df103%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F59a74e3b-f7c3-4587-95d6-4c2f636df103%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/59a74e3b-f7c3-4587-95d6-4c2f636df103/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F59a74e3b-f7c3-4587-95d6-4c2f636df103%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/klb0j50br9kj",
+          "embedUrl": "https://www.mp4upload.com/embed-klb0j50br9kj.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/ieflnj069sar",
+          "embedUrl": "https://www.mp4upload.com/embed-ieflnj069sar.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/npbc8jxqpjvb",
+          "embedUrl": "https://www.mp4upload.com/embed-npbc8jxqpjvb.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
     },
     {
-      "number": 11,
-      "title": "Tenkou-saki no Seiso Karen na Bishoujo ga Episode 11 Subtitle Indonesia",
+      "number": 11.0,
+      "title": "Selama Kita Bersama",
       "duration": "24m",
-      "synopsis": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken Sub Indo — Tenkou-saki no Seiso Karen na Bishoujo ga Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Tenkou-saki-no-Seiso-Karen-na-Bishoujo-ga-Mukashi-Danshi-to-Omotte-Issho-ni-Asonda-Osananajimi-Datta-Ken.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Hayato dan Haruki menyesuaikan diri dengan pekerjaan baru mereka dan para gadis berbelanja pakaian renang baru untuk dikenakan pada kencan besar mereka di kolam renang.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/neplCRItC6WZGMo5g3FeAaZpQ3T.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F052163f9-a0d8-40f2-b0db-7f81bf29bb96%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F052163f9-a0d8-40f2-b0db-7f81bf29bb96%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/052163f9-a0d8-40f2-b0db-7f81bf29bb96/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F052163f9-a0d8-40f2-b0db-7f81bf29bb96%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/6ufj6b7wbfq4",
+          "embedUrl": "https://www.mp4upload.com/embed-6ufj6b7wbfq4.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/uaijat0t99pa",
+          "embedUrl": "https://www.mp4upload.com/embed-uaijat0t99pa.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/hp3xvtepwm0t",
+          "embedUrl": "https://www.mp4upload.com/embed-hp3xvtepwm0t.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
     },
     {
-      "number": 12,
-      "title": "Tenkou-saki no Seiso Karen na Bishoujo ga Episode 12 (End) Subtitle Indonesia",
+      "number": 12.0,
+      "title": "Awal yang Baru",
       "duration": "24m",
-      "synopsis": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken Sub Indo — Tenkou-saki no Seiso Karen na Bishoujo ga Episode 12 (End) Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/Tenkou-saki-no-Seiso-Karen-na-Bishoujo-ga-Mukashi-Danshi-to-Omotte-Issho-ni-Asonda-Osananajimi-Datta-Ken.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Hayato dan teman-temannya menikmati hari biliar yang telah lama ditunggu-tunggu, lalu melakukan perjalanan untuk mengunjungi kembali asal usul mereka di Tsukinose.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/vTkuLee2HhpTonr1OagO6Wnd1VS.jpg",
+      "url": "https://www.mp4upload.com/embed-b4ou4jfadc6n.html",
+      "embedUrl": "https://www.mp4upload.com/embed-b4ou4jfadc6n.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
+          "quality": "720p HD",
+          "url": "https://playernontonku.my.id/e/z17x2qndvy9g",
+          "embedUrl": "https://playernontonku.my.id/e/z17x2qndvy9g",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
+          "quality": "720p HD",
+          "url": "https://playernontonku.my.id/e/17s8nt665d49",
+          "embedUrl": "https://playernontonku.my.id/e/17s8nt665d49",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
+          "quality": "720p HD",
+          "url": "https://playernontonku.my.id/e/gls7c8e0ieqb",
+          "embedUrl": "https://playernontonku.my.id/e/gls7c8e0ieqb",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/b4ou4jfadc6n",
+          "embedUrl": "https://www.mp4upload.com/embed-b4ou4jfadc6n.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/getqn2m9sfts",
+          "embedUrl": "https://www.mp4upload.com/embed-getqn2m9sfts.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/p15wbix6oeci",
+          "embedUrl": "https://www.mp4upload.com/embed-p15wbix6oeci.html",
+          "bitrate": "",
+          "label": "480p SD"
+        }
+      ]
     }
   ]
 }

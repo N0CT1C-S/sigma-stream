@@ -4,221 +4,671 @@
   "total": 13,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 1 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCrvH99hosMsdIPM6/zC0LdEoCB8RdKXcDY8M8pYLcixyxBL3SCNQcE6K5xDxTk7m3ZSCiEctMq8Ojt/ar16jZ3jh+E8DfEGygD/YkZVN+i3cygdqTu2jynKyyeA/KQc6E84l1OhMsMjbL62j/yIMl+EdOKfHVHLjBjx+TiZnbREMpebO1tP6YjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq",
-      "embedUrl": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCrvH99hosMsdIPM6/zC0LdEoCB8RdKXcDY8M8pYLcixyxBL3SCNQcE6K5xDxTk7m3ZSCiEctMq8Ojt/ar16jZ3jh+E8DfEGygD/YkZVN+i3cygdqTu2jynKyyeA/KQc6E84l1OhMsMjbL62j/yIMl+EdOKfHVHLjBjx+TiZnbREMpebO1tP6YjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq",
+      "number": 1,
+      "title": "Misanthrope dan Ruang Kelas yang Nasib",
+      "duration": "23m",
+      "synopsis": "Rei Hitoma menerima pekerjaan mengajar, hanya untuk mengetahui bahwa murid-muridnya adalah demi-human yang ingin menjadi manusia.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/chrzoZGwudq9mHaoJjGNQOs9N30.jpg",
+      "url": "https://www.mp4upload.com/embed-2t7kg5gasxvq.html",
+      "embedUrl": "https://www.mp4upload.com/embed-2t7kg5gasxvq.html",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
-          "url": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCrvH99hosMsdIPM6/zC0LdEoCB8RdKXcDY8M8pYLcixyxBL3SCNQcE6K5xDxTk7m3ZSCiEctMq8Ojt/ar16jZ3jh+E8DfEGygD/YkZVN+i3cygdqTu2jynKyyeA/KQc6E84l1OhMsMjbL62j/yIMl+EdOKfHVHLjBjx+TiZnbREMpebO1tP6YjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq",
-          "embedUrl": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCrvH99hosMsdIPM6/zC0LdEoCB8RdKXcDY8M8pYLcixyxBL3SCNQcE6K5xDxTk7m3ZSCiEctMq8Ojt/ar16jZ3jh+E8DfEGygD/YkZVN+i3cygdqTu2jynKyyeA/KQc6E84l1OhMsMjbL62j/yIMl+EdOKfHVHLjBjx+TiZnbREMpebO1tP6YjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/407b-1768063390339.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/407b-1768063390339.mp4"
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/233d-1768063382537.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/233d-1768063382537.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2t7kg5gasxvq",
+          "embedUrl": "https://www.mp4upload.com/embed-2t7kg5gasxvq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/8x2zezj4pxuq",
+          "embedUrl": "https://www.mp4upload.com/embed-8x2zezj4pxuq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/axzfudbp3iag",
+          "embedUrl": "https://www.mp4upload.com/embed-axzfudbp3iag.html"
         }
       ]
     },
     {
-      "number": 2.0,
-      "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 2 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "https://blogger.com/video.g?token=AD6v5dwtAIWCuMyvXD5nD3_awC2Tnugs2KlZ2ivxfP4_PL96MDqtSawflVxzLg3wXp07DV8roTgD2kJrpohD4sXbu6ynEi8zKQc44C2JLnRATbOdNnsmmnMrX7VOnqWYxcssrpB44EA",
-      "embedUrl": "https://blogger.com/video.g?token=AD6v5dwtAIWCuMyvXD5nD3_awC2Tnugs2KlZ2ivxfP4_PL96MDqtSawflVxzLg3wXp07DV8roTgD2kJrpohD4sXbu6ynEi8zKQc44C2JLnRATbOdNnsmmnMrX7VOnqWYxcssrpB44EA",
+      "number": 2,
+      "title": "Misanthrope dan Mahkota Gelembung yang Sekejap",
+      "duration": "23m",
+      "synopsis": "Rei mengetahui alasan Kyoka ingin menjadi penari.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/42n1adebJZ6ingQQXHUtFdDEFSe.jpg",
+      "url": "https://www.mp4upload.com/embed-xdc8n5b8o68k.html",
+      "embedUrl": "https://www.mp4upload.com/embed-xdc8n5b8o68k.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/fd5a-1768669411961.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/fd5a-1768669411961.mp4"
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/e1b2-1768669547264.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/e1b2-1768669547264.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xdc8n5b8o68k",
+          "embedUrl": "https://www.mp4upload.com/embed-xdc8n5b8o68k.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ip6yfb12vlvf",
+          "embedUrl": "https://www.mp4upload.com/embed-ip6yfb12vlvf.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xk41m095euto",
+          "embedUrl": "https://www.mp4upload.com/embed-xk41m095euto.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://blogger.com/video.g?token=AD6v5dwtAIWCuMyvXD5nD3_awC2Tnugs2KlZ2ivxfP4_PL96MDqtSawflVxzLg3wXp07DV8roTgD2kJrpohD4sXbu6ynEi8zKQc44C2JLnRATbOdNnsmmnMrX7VOnqWYxcssrpB44EA",
           "embedUrl": "https://blogger.com/video.g?token=AD6v5dwtAIWCuMyvXD5nD3_awC2Tnugs2KlZ2ivxfP4_PL96MDqtSawflVxzLg3wXp07DV8roTgD2kJrpohD4sXbu6ynEi8zKQc44C2JLnRATbOdNnsmmnMrX7VOnqWYxcssrpB44EA"
         }
       ]
     },
     {
-      "number": 3.0,
-      "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 3 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dytKicsWPWBDcQrxLgR2Y6_6kaFbAPLxHlNTZhWQxEWb5fk_DC5ilWGROu2ZJHPdoSe-6uN4X5jUF2E3K4E2pRCfzqjNaF-5CbOlYPMUzinUrCLE6QRkFWmEqZHIJxp98dUX3lX",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dytKicsWPWBDcQrxLgR2Y6_6kaFbAPLxHlNTZhWQxEWb5fk_DC5ilWGROu2ZJHPdoSe-6uN4X5jUF2E3K4E2pRCfzqjNaF-5CbOlYPMUzinUrCLE6QRkFWmEqZHIJxp98dUX3lX",
+      "number": 3,
+      "title": "Misanthrope dan Kastil Kesepian di Bawah Bulan Purnama",
+      "duration": "23m",
+      "synopsis": "Isaki berhenti menghadiri kelas dan menolak meninggalkan kamarnya, sampai Rei bertemu dengannya secara kebetulan suatu malam.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/77TkuYxzqcUd9hLnfPvJsfb1GJX.jpg",
+      "url": "https://www.mp4upload.com/embed-z6kgmhixu2i0.html",
+      "embedUrl": "https://www.mp4upload.com/embed-z6kgmhixu2i0.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/b5ee-1769273818809.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/b5ee-1769273818809.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/z6kgmhixu2i0",
+          "embedUrl": "https://www.mp4upload.com/embed-z6kgmhixu2i0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/8f5dwofjqatj",
+          "embedUrl": "https://www.mp4upload.com/embed-8f5dwofjqatj.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/5wwkq7fgduhr",
+          "embedUrl": "https://www.mp4upload.com/embed-5wwkq7fgduhr.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dytKicsWPWBDcQrxLgR2Y6_6kaFbAPLxHlNTZhWQxEWb5fk_DC5ilWGROu2ZJHPdoSe-6uN4X5jUF2E3K4E2pRCfzqjNaF-5CbOlYPMUzinUrCLE6QRkFWmEqZHIJxp98dUX3lX",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dytKicsWPWBDcQrxLgR2Y6_6kaFbAPLxHlNTZhWQxEWb5fk_DC5ilWGROu2ZJHPdoSe-6uN4X5jUF2E3K4E2pRCfzqjNaF-5CbOlYPMUzinUrCLE6QRkFWmEqZHIJxp98dUX3lX"
         }
       ]
     },
     {
-      "number": 4.0,
-      "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 4 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzKDJC_4ARrZZVlAs9hCKLUWWtd3EwQj5ECXIQKSJjosCZ3BdoeesAhkwbq1nh64g-RqaMM9GBjCe2RtdWd1Zc820G6-pQGfdHiHCUMdSy53WcUBqTzwygmHg82iauPT89Lqm0",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzKDJC_4ARrZZVlAs9hCKLUWWtd3EwQj5ECXIQKSJjosCZ3BdoeesAhkwbq1nh64g-RqaMM9GBjCe2RtdWd1Zc820G6-pQGfdHiHCUMdSy53WcUBqTzwygmHg82iauPT89Lqm0",
+      "number": 4,
+      "title": "Misanthrope dan Komet Malaikat",
+      "duration": "23m",
+      "synopsis": "Sui mengetahui kabar tak terduga tentang Seiko Kizaki, manusia yang berhutang budi padanya, dan meminta bantuan Rei.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/uHkKy9A7N6cRvS73ldpR55iHUwh.jpg",
+      "url": "https://www.mp4upload.com/embed-0mpjv81r5hap.html",
+      "embedUrl": "https://www.mp4upload.com/embed-0mpjv81r5hap.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/a811-1769879130095.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/a811-1769879130095.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0mpjv81r5hap",
+          "embedUrl": "https://www.mp4upload.com/embed-0mpjv81r5hap.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/bman0319ngsq",
+          "embedUrl": "https://www.mp4upload.com/embed-bman0319ngsq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/3dk5vh54p1md",
+          "embedUrl": "https://www.mp4upload.com/embed-3dk5vh54p1md.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzKDJC_4ARrZZVlAs9hCKLUWWtd3EwQj5ECXIQKSJjosCZ3BdoeesAhkwbq1nh64g-RqaMM9GBjCe2RtdWd1Zc820G6-pQGfdHiHCUMdSy53WcUBqTzwygmHg82iauPT89Lqm0",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzKDJC_4ARrZZVlAs9hCKLUWWtd3EwQj5ECXIQKSJjosCZ3BdoeesAhkwbq1nh64g-RqaMM9GBjCe2RtdWd1Zc820G6-pQGfdHiHCUMdSy53WcUBqTzwygmHg82iauPT89Lqm0"
         }
       ]
     },
     {
-      "number": 5.0,
-      "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 5 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dw7cXARvFpsIQk-rrkT3hM_nIYcKHS30N0e4XoErZDuJAgvFAnuswi_doMkKA2z1-Ou-miQDm3TaCH5abXpVkvPNS7GIl6s8NydXFas79GrEcjK2Ctr7J02Z4TV7eZkR0PTn6w",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw7cXARvFpsIQk-rrkT3hM_nIYcKHS30N0e4XoErZDuJAgvFAnuswi_doMkKA2z1-Ou-miQDm3TaCH5abXpVkvPNS7GIl6s8NydXFas79GrEcjK2Ctr7J02Z4TV7eZkR0PTn6w",
+      "number": 5,
+      "title": "Misanthrope dan Himne Tobari",
+      "duration": "23m",
+      "synopsis": "Rei secara tidak sengaja menghancurkan saputangan rekannya, hanya untuk mengetahui bahwa Tobari menyaksikan semuanya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/noW8hGM9pZ3jNA9hyT30WIQaMYR.jpg",
+      "url": "https://www.mp4upload.com/embed-2htne7qxhh4j.html",
+      "embedUrl": "https://www.mp4upload.com/embed-2htne7qxhh4j.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/fd91-1770483207803.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/fd91-1770483207803.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2htne7qxhh4j",
+          "embedUrl": "https://www.mp4upload.com/embed-2htne7qxhh4j.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/24b1w8iw6rgf",
+          "embedUrl": "https://www.mp4upload.com/embed-24b1w8iw6rgf.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/wwacirgjzg6r",
+          "embedUrl": "https://www.mp4upload.com/embed-wwacirgjzg6r.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dw7cXARvFpsIQk-rrkT3hM_nIYcKHS30N0e4XoErZDuJAgvFAnuswi_doMkKA2z1-Ou-miQDm3TaCH5abXpVkvPNS7GIl6s8NydXFas79GrEcjK2Ctr7J02Z4TV7eZkR0PTn6w",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw7cXARvFpsIQk-rrkT3hM_nIYcKHS30N0e4XoErZDuJAgvFAnuswi_doMkKA2z1-Ou-miQDm3TaCH5abXpVkvPNS7GIl6s8NydXFas79GrEcjK2Ctr7J02Z4TV7eZkR0PTn6w"
         }
       ]
     },
     {
-      "number": 6.0,
-      "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 6 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "https://blogger.com/video.g?token=AD6v5dzl6cQMdwDYg6jqJxXhd5-Y2Zb1_hJRGLnuE8s2KW5gzOBX070tGcwy41stauizsOZSwoyy7yf94c1eVvOZDOTvCwofTFJxGZ0rfTRfCHgemXUIQ0Jr7Pv-5l6B6sUfHhUeefI",
-      "embedUrl": "https://blogger.com/video.g?token=AD6v5dzl6cQMdwDYg6jqJxXhd5-Y2Zb1_hJRGLnuE8s2KW5gzOBX070tGcwy41stauizsOZSwoyy7yf94c1eVvOZDOTvCwofTFJxGZ0rfTRfCHgemXUIQ0Jr7Pv-5l6B6sUfHhUeefI",
+      "number": 6,
+      "title": "Misanthrope dan Cahaya Fajar",
+      "duration": "23m",
+      "synopsis": "Kelas lanjutan mendapat tugas akhir yang diperlukan untuk lulus, namun ada satu siswa yang kesulitan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/r0kV5z1U3beKglTAXr2tyr0a8V2.jpg",
+      "url": "https://www.mp4upload.com/embed-2lt79qddyrrb.html",
+      "embedUrl": "https://www.mp4upload.com/embed-2lt79qddyrrb.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/6740-1771088148770.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/6740-1771088148770.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2lt79qddyrrb",
+          "embedUrl": "https://www.mp4upload.com/embed-2lt79qddyrrb.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/m4kq2u94p5vn",
+          "embedUrl": "https://www.mp4upload.com/embed-m4kq2u94p5vn.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/58uz3o77rd2f",
+          "embedUrl": "https://www.mp4upload.com/embed-58uz3o77rd2f.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://blogger.com/video.g?token=AD6v5dzl6cQMdwDYg6jqJxXhd5-Y2Zb1_hJRGLnuE8s2KW5gzOBX070tGcwy41stauizsOZSwoyy7yf94c1eVvOZDOTvCwofTFJxGZ0rfTRfCHgemXUIQ0Jr7Pv-5l6B6sUfHhUeefI",
           "embedUrl": "https://blogger.com/video.g?token=AD6v5dzl6cQMdwDYg6jqJxXhd5-Y2Zb1_hJRGLnuE8s2KW5gzOBX070tGcwy41stauizsOZSwoyy7yf94c1eVvOZDOTvCwofTFJxGZ0rfTRfCHgemXUIQ0Jr7Pv-5l6B6sUfHhUeefI"
         }
       ]
     },
     {
-      "number": 7.0,
-      "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 7 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzNcRw3UxfXFVcLIc73eCqLmSjjyR7m74n368sxEkMuqkQzd3P8Je-xTqv9HRkoOvKvSpKsiFB7Yn3VJxNp1FK0H3ZF74LyCaTHmlK5OMP-eo8XgJBBzrETMAW8fhi9bYDGPpNl",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzNcRw3UxfXFVcLIc73eCqLmSjjyR7m74n368sxEkMuqkQzd3P8Je-xTqv9HRkoOvKvSpKsiFB7Yn3VJxNp1FK0H3ZF74LyCaTHmlK5OMP-eo8XgJBBzrETMAW8fhi9bYDGPpNl",
+      "number": 7,
+      "title": "Misanthrope dan Keberuntungan Cinta yang Tak Berbuah",
+      "duration": "23m",
+      "synopsis": "Ini tahun ajaran baru, dan kelas lanjutan memiliki tiga siswa baru, termasuk seekor naga yang jatuh cinta pada Rei.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/bDZF5o0KU4tLFt61Y7OcdI7vPKI.jpg",
+      "url": "https://www.mp4upload.com/embed-09wbssb380q7.html",
+      "embedUrl": "https://www.mp4upload.com/embed-09wbssb380q7.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/65f6-1771727030660.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/65f6-1771727030660.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/09wbssb380q7",
+          "embedUrl": "https://www.mp4upload.com/embed-09wbssb380q7.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/23m7rluk12eo",
+          "embedUrl": "https://www.mp4upload.com/embed-23m7rluk12eo.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/uejc19rr0bsr",
+          "embedUrl": "https://www.mp4upload.com/embed-uejc19rr0bsr.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzNcRw3UxfXFVcLIc73eCqLmSjjyR7m74n368sxEkMuqkQzd3P8Je-xTqv9HRkoOvKvSpKsiFB7Yn3VJxNp1FK0H3ZF74LyCaTHmlK5OMP-eo8XgJBBzrETMAW8fhi9bYDGPpNl",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzNcRw3UxfXFVcLIc73eCqLmSjjyR7m74n368sxEkMuqkQzd3P8Je-xTqv9HRkoOvKvSpKsiFB7Yn3VJxNp1FK0H3ZF74LyCaTHmlK5OMP-eo8XgJBBzrETMAW8fhi9bYDGPpNl"
         }
       ]
     },
     {
-      "number": 8.0,
-      "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 8 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwKQx7xveoRBHbkNalKCUnp46TkuoeNimA10qspSXNcA32436AZb2yrVtd5xmlTgDTgoZllnbwetFJLuOlcQsFruFLT3TqXxsFtftF8MRCVJVBIpuvSKgeNGPXfiFFxmeWBQWkM",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwKQx7xveoRBHbkNalKCUnp46TkuoeNimA10qspSXNcA32436AZb2yrVtd5xmlTgDTgoZllnbwetFJLuOlcQsFruFLT3TqXxsFtftF8MRCVJVBIpuvSKgeNGPXfiFFxmeWBQWkM",
+      "number": 8,
+      "title": "Misanthrope dan Keajaiban untuk Kedamaian dan Ketenangan",
+      "duration": "23m",
+      "synopsis": "Rei bertemu dengan wali Neneko, seorang penyihir sakti, dan mengetahui alasan sebenarnya Neneko ingin menjadi manusia.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/3GfkY4wJl9Q1OhpbGzfqcPxh38j.jpg",
+      "url": "https://www.mp4upload.com/embed-q201eq6q0v4n.html",
+      "embedUrl": "https://www.mp4upload.com/embed-q201eq6q0v4n.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/b1a2-1772298356120.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/b1a2-1772298356120.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/q201eq6q0v4n",
+          "embedUrl": "https://www.mp4upload.com/embed-q201eq6q0v4n.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/hjqcveve2dzp",
+          "embedUrl": "https://www.mp4upload.com/embed-hjqcveve2dzp.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/5h2gvj2zmjiu",
+          "embedUrl": "https://www.mp4upload.com/embed-5h2gvj2zmjiu.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwKQx7xveoRBHbkNalKCUnp46TkuoeNimA10qspSXNcA32436AZb2yrVtd5xmlTgDTgoZllnbwetFJLuOlcQsFruFLT3TqXxsFtftF8MRCVJVBIpuvSKgeNGPXfiFFxmeWBQWkM",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwKQx7xveoRBHbkNalKCUnp46TkuoeNimA10qspSXNcA32436AZb2yrVtd5xmlTgDTgoZllnbwetFJLuOlcQsFruFLT3TqXxsFtftF8MRCVJVBIpuvSKgeNGPXfiFFxmeWBQWkM"
         }
       ]
     },
     {
-      "number": 9.0,
-      "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 9 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxKSJETQg4SNOQheebWLzbxMP1yTy_M6OvdnZiawuyzkvoFqY-FomZnf_3L4w5RwLll1Qmq-4-Kb3pbTJT-tU6rovfCVt4V7_NLPNUW8y6Gf0oBBZ-b10fAlPnkHQChIEh_-D8",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxKSJETQg4SNOQheebWLzbxMP1yTy_M6OvdnZiawuyzkvoFqY-FomZnf_3L4w5RwLll1Qmq-4-Kb3pbTJT-tU6rovfCVt4V7_NLPNUW8y6Gf0oBBZ-b10fAlPnkHQChIEh_-D8",
+      "number": 9,
+      "title": "Misanthrope dan Keinginan Hati yang Terdalam",
+      "duration": "23m",
+      "synopsis": "Musim tugas kelulusan telah tiba lagi, dan kelas lanjutan menangani tugas unik yang diberikan kepada mereka.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/2Em9As3be85vO52f1q0LgKzvDsb.jpg",
+      "url": "https://www.mp4upload.com/embed-wizwgp36oi8h.html",
+      "embedUrl": "https://www.mp4upload.com/embed-wizwgp36oi8h.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/e94e-1772903039956.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/e94e-1772903039956.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/wizwgp36oi8h",
+          "embedUrl": "https://www.mp4upload.com/embed-wizwgp36oi8h.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/3z8ne8g319q6",
+          "embedUrl": "https://www.mp4upload.com/embed-3z8ne8g319q6.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4cyulr9z4cpj",
+          "embedUrl": "https://www.mp4upload.com/embed-4cyulr9z4cpj.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxKSJETQg4SNOQheebWLzbxMP1yTy_M6OvdnZiawuyzkvoFqY-FomZnf_3L4w5RwLll1Qmq-4-Kb3pbTJT-tU6rovfCVt4V7_NLPNUW8y6Gf0oBBZ-b10fAlPnkHQChIEh_-D8",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxKSJETQg4SNOQheebWLzbxMP1yTy_M6OvdnZiawuyzkvoFqY-FomZnf_3L4w5RwLll1Qmq-4-Kb3pbTJT-tU6rovfCVt4V7_NLPNUW8y6Gf0oBBZ-b10fAlPnkHQChIEh_-D8"
         }
       ]
     },
     {
-      "number": 10.0,
-      "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 10 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dy2Yr6w7Z2p70SzD6cL0g5nn8Od0s-1IHZrY7VFo10ZxPUalhjsFeLryEmTVbVoSb-8MFhPHW6UJc5lYvespD378tKLH7OOcOmylfStunIdTm1lfukedlhkvNVYOWhGdYVEJyA",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy2Yr6w7Z2p70SzD6cL0g5nn8Od0s-1IHZrY7VFo10ZxPUalhjsFeLryEmTVbVoSb-8MFhPHW6UJc5lYvespD378tKLH7OOcOmylfStunIdTm1lfukedlhkvNVYOWhGdYVEJyA",
+      "number": 10,
+      "title": "Misanthrope dan Ziarah Komet",
+      "duration": "23m",
+      "synopsis": "Kelas lanjutan memutuskan untuk mengadakan upacara wisuda kejutan. Sui meminta Rei mengirimkan surat.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/vsziYAQlBw3wTkcTbyNDBNCYupE.jpg",
+      "url": "https://www.mp4upload.com/embed-qdagbp0dj09s.html",
+      "embedUrl": "https://www.mp4upload.com/embed-qdagbp0dj09s.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/543f-1773507220304.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/543f-1773507220304.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/qdagbp0dj09s",
+          "embedUrl": "https://www.mp4upload.com/embed-qdagbp0dj09s.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1u0j3zgmhz8i",
+          "embedUrl": "https://www.mp4upload.com/embed-1u0j3zgmhz8i.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/isb1w8tizme3",
+          "embedUrl": "https://www.mp4upload.com/embed-isb1w8tizme3.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dy2Yr6w7Z2p70SzD6cL0g5nn8Od0s-1IHZrY7VFo10ZxPUalhjsFeLryEmTVbVoSb-8MFhPHW6UJc5lYvespD378tKLH7OOcOmylfStunIdTm1lfukedlhkvNVYOWhGdYVEJyA",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy2Yr6w7Z2p70SzD6cL0g5nn8Od0s-1IHZrY7VFo10ZxPUalhjsFeLryEmTVbVoSb-8MFhPHW6UJc5lYvespD378tKLH7OOcOmylfStunIdTm1lfukedlhkvNVYOWhGdYVEJyA"
         }
       ]
     },
     {
-      "number": 11.0,
-      "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 11 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzU35GYudcHTS8asQbPkXADA_GMbmOAfUostK_ZhUk5vtOo948mUWWMrpnrXNmRDXL97SKLYQCjb0zWMmWVjVLP0UilwUm6mUlLSI1Z1orR8lrtWa0F6JNcpGCG-2-HGPsWt2eg&origin=",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzU35GYudcHTS8asQbPkXADA_GMbmOAfUostK_ZhUk5vtOo948mUWWMrpnrXNmRDXL97SKLYQCjb0zWMmWVjVLP0UilwUm6mUlLSI1Z1orR8lrtWa0F6JNcpGCG-2-HGPsWt2eg&origin=",
+      "number": 11,
+      "title": "Misanthrope dan Masa Lalu yang Dekat",
+      "duration": "23m",
+      "synopsis": "Asisten wali kelas baru untuk kelas lanjutan ternyata adalah wajah familiar dari masa lalu Rei.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/x0zyqW5bJnUMFjgkx3rRy1wXKQQ.jpg",
+      "url": "https://www.mp4upload.com/embed-wlxd1ondawff.html",
+      "embedUrl": "https://www.mp4upload.com/embed-wlxd1ondawff.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/c3c5-1774177054716.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/c3c5-1774177054716.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/wlxd1ondawff",
+          "embedUrl": "https://www.mp4upload.com/embed-wlxd1ondawff.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ijj42y6owwo4",
+          "embedUrl": "https://www.mp4upload.com/embed-ijj42y6owwo4.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/aji6w7tekaln",
+          "embedUrl": "https://www.mp4upload.com/embed-aji6w7tekaln.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzU35GYudcHTS8asQbPkXADA_GMbmOAfUostK_ZhUk5vtOo948mUWWMrpnrXNmRDXL97SKLYQCjb0zWMmWVjVLP0UilwUm6mUlLSI1Z1orR8lrtWa0F6JNcpGCG-2-HGPsWt2eg&origin=",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzU35GYudcHTS8asQbPkXADA_GMbmOAfUostK_ZhUk5vtOo948mUWWMrpnrXNmRDXL97SKLYQCjb0zWMmWVjVLP0UilwUm6mUlLSI1Z1orR8lrtWa0F6JNcpGCG-2-HGPsWt2eg&origin="
         }
       ]
     },
     {
-      "number": 12.0,
-      "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 12 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 12 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxqcboOx3V81rmorojVHis4CgyFSSV97Ualla_wJzjXoU9q4ls6BH0PWs4pYWAvVg7nCSpEUbbroIoRDrD98nTkg33hkNytYg-n3fwNGuDRKU3wOwL3qDMy0GHZ7pbSUpRwGMY&origin=",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqcboOx3V81rmorojVHis4CgyFSSV97Ualla_wJzjXoU9q4ls6BH0PWs4pYWAvVg7nCSpEUbbroIoRDrD98nTkg33hkNytYg-n3fwNGuDRKU3wOwL3qDMy0GHZ7pbSUpRwGMY&origin=",
+      "number": 12,
+      "title": "Kebencian dan Kepalsuan Sudah Dekat",
+      "duration": "23m",
+      "synopsis": "Kelas lanjutan melakukan kunjungan lapangan ke toko terdekat untuk belajar tentang masyarakat manusia.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/dhGHuOtHGABMkk7A70hMC40RSaM.jpg",
+      "url": "https://www.mp4upload.com/embed-oahf8cs7dzwv.html",
+      "embedUrl": "https://www.mp4upload.com/embed-oahf8cs7dzwv.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/f3dc-1774720223769.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/f3dc-1774720223769.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/oahf8cs7dzwv",
+          "embedUrl": "https://www.mp4upload.com/embed-oahf8cs7dzwv.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/87hktxge64hk",
+          "embedUrl": "https://www.mp4upload.com/embed-87hktxge64hk.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/fe9d2xa6ujwd",
+          "embedUrl": "https://www.mp4upload.com/embed-fe9d2xa6ujwd.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxqcboOx3V81rmorojVHis4CgyFSSV97Ualla_wJzjXoU9q4ls6BH0PWs4pYWAvVg7nCSpEUbbroIoRDrD98nTkg33hkNytYg-n3fwNGuDRKU3wOwL3qDMy0GHZ7pbSUpRwGMY&origin=",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqcboOx3V81rmorojVHis4CgyFSSV97Ualla_wJzjXoU9q4ls6BH0PWs4pYWAvVg7nCSpEUbbroIoRDrD98nTkg33hkNytYg-n3fwNGuDRKU3wOwL3qDMy0GHZ7pbSUpRwGMY&origin="
         }
       ]
     },
     {
-      "number": 13.0,
-      "title": "Jingai Kyoushitsu no Ningengirai Kyoushi Episode 13 (End) Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Jingai Kyoushitsu no Ningengirai Kyoushi — Jingai Kyoushitsu no Ningengirai Kyoushi Episode 13 (End) Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/154934.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxYGfOElB5etsdWhyL3yJJJj0Q3puShJCSZFzyacWEU7AhAqzgWfFQPNEta8HrVJNfFLWbK2EFq-fcRmEXKe5MKnp64tW8ApxowOQhLEcikXutyBka1Yo7Q6sQ8J8kbTfdn4qQ&origin=",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxYGfOElB5etsdWhyL3yJJJj0Q3puShJCSZFzyacWEU7AhAqzgWfFQPNEta8HrVJNfFLWbK2EFq-fcRmEXKe5MKnp64tW8ApxowOQhLEcikXutyBka1Yo7Q6sQ8J8kbTfdn4qQ&origin=",
+      "number": 13,
+      "title": "Misanthrope dan Masa Depan Dekat",
+      "duration": "23m",
+      "synopsis": "Tugas akhir kembali hadir, namun bukan hanya kelas lanjutan saja yang mengalami kesulitan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/viUCUWDQFKoWey0MiCdoozufopn.jpg",
+      "url": "https://www.mp4upload.com/embed-dff2045v2m6p.html",
+      "embedUrl": "https://www.mp4upload.com/embed-dff2045v2m6p.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/4ced-1775321945310.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/4ced-1775321945310.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/dff2045v2m6p",
+          "embedUrl": "https://www.mp4upload.com/embed-dff2045v2m6p.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/m77i6emwbecv",
+          "embedUrl": "https://www.mp4upload.com/embed-m77i6emwbecv.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/x5ikp1j1zvqz",
+          "embedUrl": "https://www.mp4upload.com/embed-x5ikp1j1zvqz.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxYGfOElB5etsdWhyL3yJJJj0Q3puShJCSZFzyacWEU7AhAqzgWfFQPNEta8HrVJNfFLWbK2EFq-fcRmEXKe5MKnp64tW8ApxowOQhLEcikXutyBka1Yo7Q6sQ8J8kbTfdn4qQ&origin=",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxYGfOElB5etsdWhyL3yJJJj0Q3puShJCSZFzyacWEU7AhAqzgWfFQPNEta8HrVJNfFLWbK2EFq-fcRmEXKe5MKnp64tW8ApxowOQhLEcikXutyBka1Yo7Q6sQ8J8kbTfdn4qQ&origin="
         }

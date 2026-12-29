@@ -5,205 +5,613 @@
   "episodes": [
     {
       "number": 1.0,
-      "title": "Hyakkano Season 3 Episode 1 Subtitle Indonesia",
+      "title": "2 Pacar Yang Sungguh, Sungguh, Sangat Mencintaimu (98 Lagi)",
       "duration": "24m",
-      "synopsis": "Hyakkano: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 3 — Hyakkano Season 3 Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Hyakkano-Season-3-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwJrkvgj1IY1uuew9_NaCs3HndDSGcXMu4rOIXbnz9lQGOW5wwt8DivdJI6wpsvozP5SZPWd35tV4Yac6lr6gfkfaVwedgGUppYoyMdRUUx7T1FIxbBS-SoFg6SCWj09wttKJo",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwJrkvgj1IY1uuew9_NaCs3HndDSGcXMu4rOIXbnz9lQGOW5wwt8DivdJI6wpsvozP5SZPWd35tV4Yac6lr6gfkfaVwedgGUppYoyMdRUUx7T1FIxbBS-SoFg6SCWj09wttKJo",
+      "synopsis": "Aijo Rentaro telah menghadapi 100 penolakan dalam hidupnya, dan ketika dia pergi ke kuil perjodohan untuk berdoa memohon cinta, dia menemukan bahwa dia akan mendapatkan lebih dari yang pernah dia harapkan di sekolah menengah.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/7czlU4yZTGaYGaBK1TyQxaak7nz.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcebfb33d-a10a-44a9-8613-31f8b9f57982%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcebfb33d-a10a-44a9-8613-31f8b9f57982%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/cebfb33d-a10a-44a9-8613-31f8b9f57982/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcebfb33d-a10a-44a9-8613-31f8b9f57982%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/r8el2wn8cedb",
+          "embedUrl": "https://www.mp4upload.com/embed-r8el2wn8cedb.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/mlza3hjen451",
+          "embedUrl": "https://www.mp4upload.com/embed-mlza3hjen451.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/ofjw5g2jevtz",
+          "embedUrl": "https://www.mp4upload.com/embed-ofjw5g2jevtz.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwJrkvgj1IY1uuew9_NaCs3HndDSGcXMu4rOIXbnz9lQGOW5wwt8DivdJI6wpsvozP5SZPWd35tV4Yac6lr6gfkfaVwedgGUppYoyMdRUUx7T1FIxbBS-SoFg6SCWj09wttKJo",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwJrkvgj1IY1uuew9_NaCs3HndDSGcXMu4rOIXbnz9lQGOW5wwt8DivdJI6wpsvozP5SZPWd35tV4Yac6lr6gfkfaVwedgGUppYoyMdRUUx7T1FIxbBS-SoFg6SCWj09wttKJo"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwJrkvgj1IY1uuew9_NaCs3HndDSGcXMu4rOIXbnz9lQGOW5wwt8DivdJI6wpsvozP5SZPWd35tV4Yac6lr6gfkfaVwedgGUppYoyMdRUUx7T1FIxbBS-SoFg6SCWj09wttKJo",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 2.0,
-      "title": "Hyakkano Season 3 Episode 2 Subtitle Indonesia",
+      "title": "Ciuman Pertama",
       "duration": "24m",
-      "synopsis": "Hyakkano: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 3 — Hyakkano Season 3 Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Hyakkano-Season-3-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxm-unO_QEMh4s0YXf6FS14931l4v-YAGNCE3NdFaHPVhYgqtm9OITN-s7949n7TTMJRK07AVlLhiEcnwNWR5m1AOKYubbzLSkUaQwkIANN-I_u1H8NvYz1kqYhQIIUsb8h9tma",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxm-unO_QEMh4s0YXf6FS14931l4v-YAGNCE3NdFaHPVhYgqtm9OITN-s7949n7TTMJRK07AVlLhiEcnwNWR5m1AOKYubbzLSkUaQwkIANN-I_u1H8NvYz1kqYhQIIUsb8h9tma",
+      "synopsis": "Hakari dan Karane mengetahui bahwa Rentaro belum melakukan ciuman pertamanya. Mereka berdua mungkin pacarnya, tapi mereka tetap menginginkan ciuman pertamanya untuk diri mereka sendiri!",
+      "thumbnail": "https://image.tmdb.org/t/p/original/8OhHXcb7HJw1Z2BANJGZW1vJN98.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc3faaf25-97e2-445e-8b08-5fbda4cf7e3a%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc3faaf25-97e2-445e-8b08-5fbda4cf7e3a%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/c3faaf25-97e2-445e-8b08-5fbda4cf7e3a/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc3faaf25-97e2-445e-8b08-5fbda4cf7e3a%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/zd2dirfig40p",
+          "embedUrl": "https://www.mp4upload.com/embed-zd2dirfig40p.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/0sgkmpv2qb8a",
+          "embedUrl": "https://www.mp4upload.com/embed-0sgkmpv2qb8a.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/1hiafy34hnlj",
+          "embedUrl": "https://www.mp4upload.com/embed-1hiafy34hnlj.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxm-unO_QEMh4s0YXf6FS14931l4v-YAGNCE3NdFaHPVhYgqtm9OITN-s7949n7TTMJRK07AVlLhiEcnwNWR5m1AOKYubbzLSkUaQwkIANN-I_u1H8NvYz1kqYhQIIUsb8h9tma",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxm-unO_QEMh4s0YXf6FS14931l4v-YAGNCE3NdFaHPVhYgqtm9OITN-s7949n7TTMJRK07AVlLhiEcnwNWR5m1AOKYubbzLSkUaQwkIANN-I_u1H8NvYz1kqYhQIIUsb8h9tma"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxm-unO_QEMh4s0YXf6FS14931l4v-YAGNCE3NdFaHPVhYgqtm9OITN-s7949n7TTMJRK07AVlLhiEcnwNWR5m1AOKYubbzLSkUaQwkIANN-I_u1H8NvYz1kqYhQIIUsb8h9tma",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 3.0,
-      "title": "Hyakkano Season 3 Episode 3 Subtitle Indonesia",
+      "title": "Putri Pendiam, Ksatria, dan Samurai",
       "duration": "24m",
-      "synopsis": "Hyakkano: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 3 — Hyakkano Season 3 Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Hyakkano-Season-3-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzEhAQvjN4xttfHudpPkDvzgQhxD5Ep5-kuCzoCZh8olGb6LfI8oz41p76O0xHo4wBFayoNh719Yu05a8lAj_BwA8K8RYY8RtuhTfzxpahNGWWzLouB-l87IFvvV2cRepao5Gw",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzEhAQvjN4xttfHudpPkDvzgQhxD5Ep5-kuCzoCZh8olGb6LfI8oz41p76O0xHo4wBFayoNh719Yu05a8lAj_BwA8K8RYY8RtuhTfzxpahNGWWzLouB-l87IFvvV2cRepao5Gw",
+      "synopsis": "Rentaro telah bertemu belahan jiwanya yang ketiga: Yoshimoto Shizuka yang pemalu dan pendiam. Bagaimana dia bisa membuat wanita itu terbuka padanya dan, yang lebih penting, bagaimana dia memilih untuk menghadapinya?",
+      "thumbnail": "https://image.tmdb.org/t/p/original/pX8ElXIZHyQLbgA4HOjMWiDZDDq.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3c9db27e-0760-41eb-983b-7ab9ab9b633b%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3c9db27e-0760-41eb-983b-7ab9ab9b633b%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/3c9db27e-0760-41eb-983b-7ab9ab9b633b/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3c9db27e-0760-41eb-983b-7ab9ab9b633b%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/mntbhmc1dpvz",
+          "embedUrl": "https://www.mp4upload.com/embed-mntbhmc1dpvz.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/6bma5jwpgnn8",
+          "embedUrl": "https://www.mp4upload.com/embed-6bma5jwpgnn8.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/9175p3kc9j9k",
+          "embedUrl": "https://www.mp4upload.com/embed-9175p3kc9j9k.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzEhAQvjN4xttfHudpPkDvzgQhxD5Ep5-kuCzoCZh8olGb6LfI8oz41p76O0xHo4wBFayoNh719Yu05a8lAj_BwA8K8RYY8RtuhTfzxpahNGWWzLouB-l87IFvvV2cRepao5Gw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzEhAQvjN4xttfHudpPkDvzgQhxD5Ep5-kuCzoCZh8olGb6LfI8oz41p76O0xHo4wBFayoNh719Yu05a8lAj_BwA8K8RYY8RtuhTfzxpahNGWWzLouB-l87IFvvV2cRepao5Gw"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzEhAQvjN4xttfHudpPkDvzgQhxD5Ep5-kuCzoCZh8olGb6LfI8oz41p76O0xHo4wBFayoNh719Yu05a8lAj_BwA8K8RYY8RtuhTfzxpahNGWWzLouB-l87IFvvV2cRepao5Gw",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 4.0,
-      "title": "Hyakkano Season 3 Episode 4 Subtitle Indonesia",
+      "title": "Tepat Saat Anda Menganggap Itu Episode Hanky-Panky",
       "duration": "24m",
-      "synopsis": "Hyakkano: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 3 — Hyakkano Season 3 Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Hyakkano-Season-3-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyammzioexJVg-TBZpL5Z-AMqGZI4VdEWfsJLgUo-iZEDy79eHHKsFBTkdI6qMXw2HFae6ZRuJhwapOeQfxMnlGgMdYEwkGLh-Rm9mTxuFCfC2TdciPsVtSS5bCYiuXAJczyns",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyammzioexJVg-TBZpL5Z-AMqGZI4VdEWfsJLgUo-iZEDy79eHHKsFBTkdI6qMXw2HFae6ZRuJhwapOeQfxMnlGgMdYEwkGLh-Rm9mTxuFCfC2TdciPsVtSS5bCYiuXAJczyns",
+      "synopsis": "Rentaro memiliki rencana untuk memecahkan kebekuan antara Hakari, Karane, dan Shizuka, dan itu melibatkan tawa dan Pembantu Tua. Namun keadaan berubah menjadi hal yang tidak terduga.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/1BkvKJB0cQGNNxoIGtyfR24dhr7.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3c738f46-e0cc-4ca2-859d-4c461c3dcf62%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3c738f46-e0cc-4ca2-859d-4c461c3dcf62%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/3c738f46-e0cc-4ca2-859d-4c461c3dcf62/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3c738f46-e0cc-4ca2-859d-4c461c3dcf62%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/n4hkjht25ecc",
+          "embedUrl": "https://www.mp4upload.com/embed-n4hkjht25ecc.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/g4dd24hfilbz",
+          "embedUrl": "https://www.mp4upload.com/embed-g4dd24hfilbz.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/8gs59gka785b",
+          "embedUrl": "https://www.mp4upload.com/embed-8gs59gka785b.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyammzioexJVg-TBZpL5Z-AMqGZI4VdEWfsJLgUo-iZEDy79eHHKsFBTkdI6qMXw2HFae6ZRuJhwapOeQfxMnlGgMdYEwkGLh-Rm9mTxuFCfC2TdciPsVtSS5bCYiuXAJczyns",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyammzioexJVg-TBZpL5Z-AMqGZI4VdEWfsJLgUo-iZEDy79eHHKsFBTkdI6qMXw2HFae6ZRuJhwapOeQfxMnlGgMdYEwkGLh-Rm9mTxuFCfC2TdciPsVtSS5bCYiuXAJczyns"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyammzioexJVg-TBZpL5Z-AMqGZI4VdEWfsJLgUo-iZEDy79eHHKsFBTkdI6qMXw2HFae6ZRuJhwapOeQfxMnlGgMdYEwkGLh-Rm9mTxuFCfC2TdciPsVtSS5bCYiuXAJczyns",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 5.0,
-      "title": "Hyakkano Season 3 Episode 5 Subtitle Indonesia",
+      "title": "Gadis yang Sangat Efisien",
       "duration": "24m",
-      "synopsis": "Hyakkano: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 3 — Hyakkano Season 3 Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Hyakkano-Season-3-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxEC8c1bdG1RmpAdHlEMy3Wtu75xFmIYPRkOvlqAbHujJ9kGTOyHTbIBuDXbYmltP3PpyzJwccQFCoV57dQ1wW0K560902kAO1ypqX5f9k-i3aNK1yj5KxQZXGa-CqEoObKGzk",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxEC8c1bdG1RmpAdHlEMy3Wtu75xFmIYPRkOvlqAbHujJ9kGTOyHTbIBuDXbYmltP3PpyzJwccQFCoV57dQ1wW0K560902kAO1ypqX5f9k-i3aNK1yj5KxQZXGa-CqEoObKGzk",
+      "synopsis": "Rentaro bertemu dengan siswa terpintar di sekolah, Eiai Nano, dan ternyata dia juga belahan jiwa! Namun, rasionalitas ekstremnya membuat dia mempertanyakan apakah mereka benar-benar dimaksudkan untuk satu sama lain.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/d11ozhBG09YrQakGAw8mbA9Fs7S.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2189d04c-be2a-4a55-82e6-bfefb7ff0ec4%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2189d04c-be2a-4a55-82e6-bfefb7ff0ec4%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/2189d04c-be2a-4a55-82e6-bfefb7ff0ec4/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2189d04c-be2a-4a55-82e6-bfefb7ff0ec4%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/8x9h036oi3a8",
+          "embedUrl": "https://www.mp4upload.com/embed-8x9h036oi3a8.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/ndapp027q0zm",
+          "embedUrl": "https://www.mp4upload.com/embed-ndapp027q0zm.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/lqp5avxcloob",
+          "embedUrl": "https://www.mp4upload.com/embed-lqp5avxcloob.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxEC8c1bdG1RmpAdHlEMy3Wtu75xFmIYPRkOvlqAbHujJ9kGTOyHTbIBuDXbYmltP3PpyzJwccQFCoV57dQ1wW0K560902kAO1ypqX5f9k-i3aNK1yj5KxQZXGa-CqEoObKGzk",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxEC8c1bdG1RmpAdHlEMy3Wtu75xFmIYPRkOvlqAbHujJ9kGTOyHTbIBuDXbYmltP3PpyzJwccQFCoV57dQ1wW0K560902kAO1ypqX5f9k-i3aNK1yj5KxQZXGa-CqEoObKGzk"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxEC8c1bdG1RmpAdHlEMy3Wtu75xFmIYPRkOvlqAbHujJ9kGTOyHTbIBuDXbYmltP3PpyzJwccQFCoV57dQ1wW0K560902kAO1ypqX5f9k-i3aNK1yj5KxQZXGa-CqEoObKGzk",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 6.0,
-      "title": "Hyakkano Season 3 Episode 6 Subtitle Indonesia",
+      "title": "Favorit Semua Orang: Episode Baju Renang",
       "duration": "24m",
-      "synopsis": "Hyakkano: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 3 — Hyakkano Season 3 Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Hyakkano-Season-3-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxqGuVmDZV-mRi5q0dCY07vE6XVyXNPEstyT2GJV0-g4ie39M6W6NMc_tayRoHt12iPuFmuKNfuE8LZUvzuJvMqYwRubtFgBEXbh2sjFxcAiNY_-Yq65vO08i9p136kSrNDV04",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqGuVmDZV-mRi5q0dCY07vE6XVyXNPEstyT2GJV0-g4ie39M6W6NMc_tayRoHt12iPuFmuKNfuE8LZUvzuJvMqYwRubtFgBEXbh2sjFxcAiNY_-Yq65vO08i9p136kSrNDV04",
+      "synopsis": "Rentaro dan para gadis mengunjungi taman air yang baru dibuka atas saran Hakari, tapi Karane tampaknya mengalami kedinginan yang misterius. Akankah geng tersebut benar-benar menikmati hari mereka di kolam renang?",
+      "thumbnail": "https://image.tmdb.org/t/p/original/bEGda6rYMChclgiIiUfYAsxuPrP.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffe9766e4-755d-4960-a393-beb856582764%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffe9766e4-755d-4960-a393-beb856582764%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/fe9766e4-755d-4960-a393-beb856582764/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffe9766e4-755d-4960-a393-beb856582764%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/59t6ezfccyng",
+          "embedUrl": "https://www.mp4upload.com/embed-59t6ezfccyng.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/rne26t702ful",
+          "embedUrl": "https://www.mp4upload.com/embed-rne26t702ful.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/5zl3rydycs9q",
+          "embedUrl": "https://www.mp4upload.com/embed-5zl3rydycs9q.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxqGuVmDZV-mRi5q0dCY07vE6XVyXNPEstyT2GJV0-g4ie39M6W6NMc_tayRoHt12iPuFmuKNfuE8LZUvzuJvMqYwRubtFgBEXbh2sjFxcAiNY_-Yq65vO08i9p136kSrNDV04",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqGuVmDZV-mRi5q0dCY07vE6XVyXNPEstyT2GJV0-g4ie39M6W6NMc_tayRoHt12iPuFmuKNfuE8LZUvzuJvMqYwRubtFgBEXbh2sjFxcAiNY_-Yq65vO08i9p136kSrNDV04"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqGuVmDZV-mRi5q0dCY07vE6XVyXNPEstyT2GJV0-g4ie39M6W6NMc_tayRoHt12iPuFmuKNfuE8LZUvzuJvMqYwRubtFgBEXbh2sjFxcAiNY_-Yq65vO08i9p136kSrNDV04",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 7.0,
-      "title": "Hyakkano Season 3 Episode 7 Subtitle Indonesia",
+      "title": "Mengucapkan Halo kepada Gadis Kimia",
       "duration": "24m",
-      "synopsis": "Hyakkano: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 3 — Hyakkano Season 3 Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Hyakkano-Season-3-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzskPu3vEmt_Xw7QIEmaNDG_48AOdC4M7Jzl_j13WZL5e1GANjsgYzYpbH9Y0EcbzMk04q4u1xjnKLjki6YQuF8xi7is2AZWfcKPMuWOnrW-WDNprAugKbY8yscgnI4y5irDFY",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzskPu3vEmt_Xw7QIEmaNDG_48AOdC4M7Jzl_j13WZL5e1GANjsgYzYpbH9Y0EcbzMk04q4u1xjnKLjki6YQuF8xi7is2AZWfcKPMuWOnrW-WDNprAugKbY8yscgnI4y5irDFY",
+      "synopsis": "Rentaro bertatapan dengan belahan jiwa lainnya: seorang gadis cantik di Lab Kimia. Namun ketika dia mengunjungi laboratorium keesokan harinya, dia malah menemukan seikat energi berukuran pint yang... terobsesi dengan narkoba?",
+      "thumbnail": "https://image.tmdb.org/t/p/original/6cxCrb8hdk5K59y1P2t2uediiNb.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7dbbcc98-1d11-4112-96a1-812f3378bdf9%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7dbbcc98-1d11-4112-96a1-812f3378bdf9%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/7dbbcc98-1d11-4112-96a1-812f3378bdf9/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7dbbcc98-1d11-4112-96a1-812f3378bdf9%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/h59aeui3igr3",
+          "embedUrl": "https://www.mp4upload.com/embed-h59aeui3igr3.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/gyk39vcynsar",
+          "embedUrl": "https://www.mp4upload.com/embed-gyk39vcynsar.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/ln06nu8et2vo",
+          "embedUrl": "https://www.mp4upload.com/embed-ln06nu8et2vo.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzskPu3vEmt_Xw7QIEmaNDG_48AOdC4M7Jzl_j13WZL5e1GANjsgYzYpbH9Y0EcbzMk04q4u1xjnKLjki6YQuF8xi7is2AZWfcKPMuWOnrW-WDNprAugKbY8yscgnI4y5irDFY",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzskPu3vEmt_Xw7QIEmaNDG_48AOdC4M7Jzl_j13WZL5e1GANjsgYzYpbH9Y0EcbzMk04q4u1xjnKLjki6YQuF8xi7is2AZWfcKPMuWOnrW-WDNprAugKbY8yscgnI4y5irDFY"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzskPu3vEmt_Xw7QIEmaNDG_48AOdC4M7Jzl_j13WZL5e1GANjsgYzYpbH9Y0EcbzMk04q4u1xjnKLjki6YQuF8xi7is2AZWfcKPMuWOnrW-WDNprAugKbY8yscgnI4y5irDFY",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 8.0,
-      "title": "Hyakkano Season 3 Episode 8 Subtitle Indonesia",
+      "title": "Cium Zombie Panik",
       "duration": "24m",
-      "synopsis": "Hyakkano: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 3 — Hyakkano Season 3 Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Hyakkano-Season-3-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyBntXH347SJfOXrHxyTXtUvvw8GFetfMZ7-MIhH2G3ZRwKaBhMcS6wPZHt57X7wp3MPcaeKOl1MFaFA2TVaCnM_ef1ZX9iy3cUJJ5qjIQV8RnpZETy5veJkjMSQ5stfcvfagA",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyBntXH347SJfOXrHxyTXtUvvw8GFetfMZ7-MIhH2G3ZRwKaBhMcS6wPZHt57X7wp3MPcaeKOl1MFaFA2TVaCnM_ef1ZX9iy3cUJJ5qjIQV8RnpZETy5veJkjMSQ5stfcvfagA",
+      "synopsis": "Diserang oleh ciuman zombie, bisakah Rentaro dan Kusuri menemukan cara untuk membuat mereka kembali normal? Atau apakah mereka ditakdirkan untuk berciuman selamanya?",
+      "thumbnail": "https://image.tmdb.org/t/p/original/fgKVGiAmu7s7ISb1zazCJCsehxj.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F645cdbfc-aa30-47c7-88de-78cb606b6218%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F645cdbfc-aa30-47c7-88de-78cb606b6218%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/645cdbfc-aa30-47c7-88de-78cb606b6218/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F645cdbfc-aa30-47c7-88de-78cb606b6218%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/eq24u5g32jfy",
+          "embedUrl": "https://www.mp4upload.com/embed-eq24u5g32jfy.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/egcy8zj8vk6b",
+          "embedUrl": "https://www.mp4upload.com/embed-egcy8zj8vk6b.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/bvwg41lqr7d7",
+          "embedUrl": "https://www.mp4upload.com/embed-bvwg41lqr7d7.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyBntXH347SJfOXrHxyTXtUvvw8GFetfMZ7-MIhH2G3ZRwKaBhMcS6wPZHt57X7wp3MPcaeKOl1MFaFA2TVaCnM_ef1ZX9iy3cUJJ5qjIQV8RnpZETy5veJkjMSQ5stfcvfagA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyBntXH347SJfOXrHxyTXtUvvw8GFetfMZ7-MIhH2G3ZRwKaBhMcS6wPZHt57X7wp3MPcaeKOl1MFaFA2TVaCnM_ef1ZX9iy3cUJJ5qjIQV8RnpZETy5veJkjMSQ5stfcvfagA"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyBntXH347SJfOXrHxyTXtUvvw8GFetfMZ7-MIhH2G3ZRwKaBhMcS6wPZHt57X7wp3MPcaeKOl1MFaFA2TVaCnM_ef1ZX9iy3cUJJ5qjIQV8RnpZETy5veJkjMSQ5stfcvfagA",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 9.0,
-      "title": "Hyakkano Season 3 Episode 9 Subtitle Indonesia",
+      "title": "Perang Suci Cinta dan Jiwa",
       "duration": "24m",
-      "synopsis": "Hyakkano: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 3 — Hyakkano Season 3 Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Hyakkano-Season-3-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyzQ0oQ0i3mhqlPxRxBiJt3BKR8kGizTCZYx1dUwXt8KIBt5uRmPoQD72m8DaiCiMBac45SMcmgz7jeGTswGQJSeBP6i2m-M0R2EIjGQHPPhQOn-hb5KbrtbkT0UREObXcMlycn",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyzQ0oQ0i3mhqlPxRxBiJt3BKR8kGizTCZYx1dUwXt8KIBt5uRmPoQD72m8DaiCiMBac45SMcmgz7jeGTswGQJSeBP6i2m-M0R2EIjGQHPPhQOn-hb5KbrtbkT0UREObXcMlycn",
+      "synopsis": "Geng tersebut jalan-jalan seharian di taman bunga atas saran Hakari. Mereka tidak tahu bahwa dia melakukannya karena suatu alasan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/38g8ajL1Goyvrgzum8MA7n5v8pR.jpg",
+      "url": "https://www.mp4upload.com/embed-mar9x0fivjd2.html",
+      "embedUrl": "https://www.mp4upload.com/embed-mar9x0fivjd2.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/tma8ayse7f6l",
+          "embedUrl": "https://www.mp4upload.com/embed-tma8ayse7f6l.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/kig65fwf76m6",
+          "embedUrl": "https://www.mp4upload.com/embed-kig65fwf76m6.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/mar9x0fivjd2",
+          "embedUrl": "https://www.mp4upload.com/embed-mar9x0fivjd2.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyzQ0oQ0i3mhqlPxRxBiJt3BKR8kGizTCZYx1dUwXt8KIBt5uRmPoQD72m8DaiCiMBac45SMcmgz7jeGTswGQJSeBP6i2m-M0R2EIjGQHPPhQOn-hb5KbrtbkT0UREObXcMlycn",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyzQ0oQ0i3mhqlPxRxBiJt3BKR8kGizTCZYx1dUwXt8KIBt5uRmPoQD72m8DaiCiMBac45SMcmgz7jeGTswGQJSeBP6i2m-M0R2EIjGQHPPhQOn-hb5KbrtbkT0UREObXcMlycn"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyzQ0oQ0i3mhqlPxRxBiJt3BKR8kGizTCZYx1dUwXt8KIBt5uRmPoQD72m8DaiCiMBac45SMcmgz7jeGTswGQJSeBP6i2m-M0R2EIjGQHPPhQOn-hb5KbrtbkT0UREObXcMlycn",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 10.0,
-      "title": "Hyakkano Season 3 Episode 10 Subtitle Indonesia",
+      "title": "Misi Cinta: Tidak Mungkin",
       "duration": "24m",
-      "synopsis": "Hyakkano: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 3 — Hyakkano Season 3 Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Hyakkano-Season-3-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxZBwz00LWtC3yyhLTfCdO6ytRdOSQK-JuybXnOb8tIlkGzqhUNvNxbzqg2BrYWLU-3QU7r8keWkM1AD3vmCQk5xY7K3orI2L1_MivATMktc-298EQoE1kY-5-tMEaE3NJ-fIY",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxZBwz00LWtC3yyhLTfCdO6ytRdOSQK-JuybXnOb8tIlkGzqhUNvNxbzqg2BrYWLU-3QU7r8keWkM1AD3vmCQk5xY7K3orI2L1_MivATMktc-298EQoE1kY-5-tMEaE3NJ-fIY",
+      "synopsis": "Keluarga Rentaro bersiap untuk menyerang rumah Hanazono untuk mengeluarkan Hakari.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/zNPw1CAtLs2ypyJhLiFQxZZK6de.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5532d8af-31aa-4f08-a049-cec979180519%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5532d8af-31aa-4f08-a049-cec979180519%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/5532d8af-31aa-4f08-a049-cec979180519/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5532d8af-31aa-4f08-a049-cec979180519%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/7ubhhv9f2y5x",
+          "embedUrl": "https://www.mp4upload.com/embed-7ubhhv9f2y5x.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/d6zr5roppd0p",
+          "embedUrl": "https://www.mp4upload.com/embed-d6zr5roppd0p.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/07h6v4961t9e",
+          "embedUrl": "https://www.mp4upload.com/embed-07h6v4961t9e.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxZBwz00LWtC3yyhLTfCdO6ytRdOSQK-JuybXnOb8tIlkGzqhUNvNxbzqg2BrYWLU-3QU7r8keWkM1AD3vmCQk5xY7K3orI2L1_MivATMktc-298EQoE1kY-5-tMEaE3NJ-fIY",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxZBwz00LWtC3yyhLTfCdO6ytRdOSQK-JuybXnOb8tIlkGzqhUNvNxbzqg2BrYWLU-3QU7r8keWkM1AD3vmCQk5xY7K3orI2L1_MivATMktc-298EQoE1kY-5-tMEaE3NJ-fIY"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxZBwz00LWtC3yyhLTfCdO6ytRdOSQK-JuybXnOb8tIlkGzqhUNvNxbzqg2BrYWLU-3QU7r8keWkM1AD3vmCQk5xY7K3orI2L1_MivATMktc-298EQoE1kY-5-tMEaE3NJ-fIY",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 11.0,
-      "title": "Hyakkano Season 3 Episode 11 Subtitle Indonesia",
+      "title": "Bahkan Jika Itu Membunuhku",
       "duration": "24m",
-      "synopsis": "Hyakkano: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 3 — Hyakkano Season 3 Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Hyakkano-Season-3-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzJHBgAdyUAnjmF2gpRfWBzY6JRb2TjRNI37_3rwiWQ-qk49SVGJ21V-Rm8vGxppnVF-vyzi2VN-uQpFYpUvJsG03GqrhUwKvUfeGJ6TyyCUhoGCEeaDlWHQHZ75vKYmqRBQSs",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzJHBgAdyUAnjmF2gpRfWBzY6JRb2TjRNI37_3rwiWQ-qk49SVGJ21V-Rm8vGxppnVF-vyzi2VN-uQpFYpUvJsG03GqrhUwKvUfeGJ6TyyCUhoGCEeaDlWHQHZ75vKYmqRBQSs",
+      "synopsis": "Hahari mungkin telah dibutakan oleh cinta, namun kebahagiaan Hakari tetap menjadi prioritas nomor satu. Bagaimana Rentaro bisa meyakinkannya bahwa cintanya nyata?",
+      "thumbnail": "https://image.tmdb.org/t/p/original/r3QLxukT6epv273G45R4QW2ludW.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f624cd2-2c95-4589-ae89-7c8258fcdd1f%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f624cd2-2c95-4589-ae89-7c8258fcdd1f%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/3f624cd2-2c95-4589-ae89-7c8258fcdd1f/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f624cd2-2c95-4589-ae89-7c8258fcdd1f%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/eohpaqr3xkfs",
+          "embedUrl": "https://www.mp4upload.com/embed-eohpaqr3xkfs.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/9m4e1n6wcxfj",
+          "embedUrl": "https://www.mp4upload.com/embed-9m4e1n6wcxfj.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/7xpghkhzwwu8",
+          "embedUrl": "https://www.mp4upload.com/embed-7xpghkhzwwu8.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzJHBgAdyUAnjmF2gpRfWBzY6JRb2TjRNI37_3rwiWQ-qk49SVGJ21V-Rm8vGxppnVF-vyzi2VN-uQpFYpUvJsG03GqrhUwKvUfeGJ6TyyCUhoGCEeaDlWHQHZ75vKYmqRBQSs",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzJHBgAdyUAnjmF2gpRfWBzY6JRb2TjRNI37_3rwiWQ-qk49SVGJ21V-Rm8vGxppnVF-vyzi2VN-uQpFYpUvJsG03GqrhUwKvUfeGJ6TyyCUhoGCEeaDlWHQHZ75vKYmqRBQSs"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzJHBgAdyUAnjmF2gpRfWBzY6JRb2TjRNI37_3rwiWQ-qk49SVGJ21V-Rm8vGxppnVF-vyzi2VN-uQpFYpUvJsG03GqrhUwKvUfeGJ6TyyCUhoGCEeaDlWHQHZ75vKYmqRBQSs",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 12.0,
-      "title": "Hyakkano Season 3 Episode 12 (End) Subtitle Indonesia",
+      "title": "100 Pacar Yang Sungguh, Sungguh, Sungguh, Sungguh, BENAR-BENAR Mencintaimu (94 lagi)",
       "duration": "24m",
-      "synopsis": "Hyakkano: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 3 — Hyakkano Season 3 Episode 12 (End) Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Hyakkano-Season-3-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dy0Fff-7AXOorbkBVypKXG1qGj3lmSvW0sOOTm-Q-q9yhbxAkxSTy4x3q4EBVqeVAHSmopLerwmktbJ1HecTV6TMUDUPL3ofV_0BhBj-ZqElYGANCRkplozKOwgaWowaWW0givk",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy0Fff-7AXOorbkBVypKXG1qGj3lmSvW0sOOTm-Q-q9yhbxAkxSTy4x3q4EBVqeVAHSmopLerwmktbJ1HecTV6TMUDUPL3ofV_0BhBj-ZqElYGANCRkplozKOwgaWowaWW0givk",
+      "synopsis": "Bagaimana geng tersebut akan menyesuaikan diri dengan pacar terbarunya, dan kejahatan apa yang akan dia lakukan selama menginap ini?",
+      "thumbnail": "https://image.tmdb.org/t/p/original/oOh36MUXeK0hKx0VIwU5Oga6vEj.jpg",
+      "url": "https://www.mp4upload.com/embed-air5wcydxx6e.html",
+      "embedUrl": "https://www.mp4upload.com/embed-air5wcydxx6e.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] hgcloud.to 720p HD",
+          "quality": "720p HD",
+          "url": "https://hgcloud.to/e/q70hazh4tu82",
+          "embedUrl": "https://hgcloud.to/e/q70hazh4tu82",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[NontonAnime] hgcloud.to 720p HD",
+          "quality": "720p HD",
+          "url": "https://hgcloud.to/e/qjip229njhj4",
+          "embedUrl": "https://hgcloud.to/e/qjip229njhj4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/air5wcydxx6e",
+          "embedUrl": "https://www.mp4upload.com/embed-air5wcydxx6e.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/nuwh338629zy",
+          "embedUrl": "https://www.mp4upload.com/embed-nuwh338629zy.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/16qnvc9pwz4t",
+          "embedUrl": "https://www.mp4upload.com/embed-16qnvc9pwz4t.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dy0Fff-7AXOorbkBVypKXG1qGj3lmSvW0sOOTm-Q-q9yhbxAkxSTy4x3q4EBVqeVAHSmopLerwmktbJ1HecTV6TMUDUPL3ofV_0BhBj-ZqElYGANCRkplozKOwgaWowaWW0givk",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy0Fff-7AXOorbkBVypKXG1qGj3lmSvW0sOOTm-Q-q9yhbxAkxSTy4x3q4EBVqeVAHSmopLerwmktbJ1HecTV6TMUDUPL3ofV_0BhBj-ZqElYGANCRkplozKOwgaWowaWW0givk"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy0Fff-7AXOorbkBVypKXG1qGj3lmSvW0sOOTm-Q-q9yhbxAkxSTy4x3q4EBVqeVAHSmopLerwmktbJ1HecTV6TMUDUPL3ofV_0BhBj-ZqElYGANCRkplozKOwgaWowaWW0givk",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     }

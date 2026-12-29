@@ -5,409 +5,1209 @@
   "episodes": [
     {
       "number": 1.0,
-      "title": "Yuusha no Kuzu Episode 1 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCl+n8ol7Yvv80dbubgTVH2I6yL+BFKb9DP5p81eJ4OhF99WQ2cABos0Y5mVijW82XPQSPGctBUsvTuu4nY+DB7riraw0LHFysQoroWE+Or58WrUdvggVO9SHfJI/m3GpRz/H0asvUhmLKV8gnMY9d5bfGyX0ZdJwZ5ws3xPmr/eIxDFOpMQKYjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq",
-      "embedUrl": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCl+n8ol7Yvv80dbubgTVH2I6yL+BFKb9DP5p81eJ4OhF99WQ2cABos0Y5mVijW82XPQSPGctBUsvTuu4nY+DB7riraw0LHFysQoroWE+Or58WrUdvggVO9SHfJI/m3GpRz/H0asvUhmLKV8gnMY9d5bfGyX0ZdJwZ5ws3xPmr/eIxDFOpMQKYjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq",
+      "title": "Pertemuan Para Pemberani",
+      "duration": "23m",
+      "synopsis": "Di dunia di mana kejahatan telah berubah menjadi hal yang fantastik, Pemberani seperti Yashiro akan mengalahkan penjahat ajaib.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/tH7rWolIVXDfNb3thrjgQ21gpeB.jpg",
+      "url": "https://www.mp4upload.com/embed-gyp19at4mleh.html",
+      "embedUrl": "https://www.mp4upload.com/embed-gyp19at4mleh.html",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
-          "url": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCl+n8ol7Yvv80dbubgTVH2I6yL+BFKb9DP5p81eJ4OhF99WQ2cABos0Y5mVijW82XPQSPGctBUsvTuu4nY+DB7riraw0LHFysQoroWE+Or58WrUdvggVO9SHfJI/m3GpRz/H0asvUhmLKV8gnMY9d5bfGyX0ZdJwZ5ws3xPmr/eIxDFOpMQKYjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq",
-          "embedUrl": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHueTDLBnojulp+jYQXYz+qx9uFwg2iV0ZaBXMkAzv0+qscdgAqCl+n8ol7Yvv80dbubgTVH2I6yL+BFKb9DP5p81eJ4OhF99WQ2cABos0Y5mVijW82XPQSPGctBUsvTuu4nY+DB7riraw0LHFysQoroWE+Or58WrUdvggVO9SHfJI/m3GpRz/H0asvUhmLKV8gnMY9d5bfGyX0ZdJwZ5ws3xPmr/eIxDFOpMQKYjuukmQCd+UvcYYHnloFTey2jCCAb5kLMe2XlHMiHpSGNq"
+          "url": "https://storage.animekita.org/ro/d3ab-1768069100976.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/d3ab-1768069100976.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/00c7-1768069126739.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/00c7-1768069126739.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/gyp19at4mleh",
+          "embedUrl": "https://www.mp4upload.com/embed-gyp19at4mleh.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/ul32pdquilob",
+          "embedUrl": "https://www.mp4upload.com/embed-ul32pdquilob.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/x98xbfm0xi6o",
+          "embedUrl": "https://www.mp4upload.com/embed-x98xbfm0xi6o.html",
+          "label": "480p SD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 2.0,
-      "title": "Yuusha no Kuzu Episode 2 Subtitle Indonesia",
+      "title": "Keajaiban Seorang Pemberani",
       "duration": "24m",
       "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzGZBYNmioLdrcwTWyUdZDLNbhATPsT6A08o9GoNRPcKuy08tWoIjRUdLAYtd0HddLidpWhUO74AWU-Bpb-tyCJjU7TMfHRsYApmNvHUMluo3_mnNwY4pVwDk-H34adCUtCgkI",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzGZBYNmioLdrcwTWyUdZDLNbhATPsT6A08o9GoNRPcKuy08tWoIjRUdLAYtd0HddLidpWhUO74AWU-Bpb-tyCJjU7TMfHRsYApmNvHUMluo3_mnNwY4pVwDk-H34adCUtCgkI",
+      "thumbnail": "https://image.tmdb.org/t/p/original/dMOr1wWdcbhGan4fu6oGHZPTGZL.jpg",
+      "url": "https://www.mp4upload.com/embed-jujvr2hre9yq.html",
+      "embedUrl": "https://www.mp4upload.com/embed-jujvr2hre9yq.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/6858-1768674618349.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/6858-1768674618349.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/1b94-1768674824817.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/1b94-1768674824817.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/jujvr2hre9yq",
+          "embedUrl": "https://www.mp4upload.com/embed-jujvr2hre9yq.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/hp60p79vkd9m",
+          "embedUrl": "https://www.mp4upload.com/embed-hp60p79vkd9m.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/e47ezo9tc7q1",
+          "embedUrl": "https://www.mp4upload.com/embed-e47ezo9tc7q1.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzGZBYNmioLdrcwTWyUdZDLNbhATPsT6A08o9GoNRPcKuy08tWoIjRUdLAYtd0HddLidpWhUO74AWU-Bpb-tyCJjU7TMfHRsYApmNvHUMluo3_mnNwY4pVwDk-H34adCUtCgkI",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzGZBYNmioLdrcwTWyUdZDLNbhATPsT6A08o9GoNRPcKuy08tWoIjRUdLAYtd0HddLidpWhUO74AWU-Bpb-tyCJjU7TMfHRsYApmNvHUMluo3_mnNwY4pVwDk-H34adCUtCgkI"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzGZBYNmioLdrcwTWyUdZDLNbhATPsT6A08o9GoNRPcKuy08tWoIjRUdLAYtd0HddLidpWhUO74AWU-Bpb-tyCJjU7TMfHRsYApmNvHUMluo3_mnNwY4pVwDk-H34adCUtCgkI",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 3.0,
-      "title": "Yuusha no Kuzu Episode 3 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxsNBneZaB_2cYz05SNIo_O2FX3qnl-h4z_4DYZXC2PVDa1fKfq_mDp3Eh41Ti3K-Jz0ubxvTb45L2fMHGcw-WBuv5LAlPbb62uWpF68Tbbbl8zAoe1sLVkoIOfX5GV2LSRxjY",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxsNBneZaB_2cYz05SNIo_O2FX3qnl-h4z_4DYZXC2PVDa1fKfq_mDp3Eh41Ti3K-Jz0ubxvTb45L2fMHGcw-WBuv5LAlPbb62uWpF68Tbbbl8zAoe1sLVkoIOfX5GV2LSRxjY",
+      "title": "Seorang Guru bagi Pemberani",
+      "duration": "23m",
+      "synopsis": "Yashiro bersikeras untuk tidak mengajari gadis-gadis itu, tapi Indo bertekad untuk menjadi lebih kuat dengan bantuannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/w78zXr6tGQuMs3G4zzmv3tFkw2q.jpg",
+      "url": "https://www.mp4upload.com/embed-18gn99f6uqix.html",
+      "embedUrl": "https://www.mp4upload.com/embed-18gn99f6uqix.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/518f-1769280176366.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/518f-1769280176366.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/18gn99f6uqix",
+          "embedUrl": "https://www.mp4upload.com/embed-18gn99f6uqix.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/2hobl1c1byef",
+          "embedUrl": "https://www.mp4upload.com/embed-2hobl1c1byef.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/b80s693z6v42",
+          "embedUrl": "https://www.mp4upload.com/embed-b80s693z6v42.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxsNBneZaB_2cYz05SNIo_O2FX3qnl-h4z_4DYZXC2PVDa1fKfq_mDp3Eh41Ti3K-Jz0ubxvTb45L2fMHGcw-WBuv5LAlPbb62uWpF68Tbbbl8zAoe1sLVkoIOfX5GV2LSRxjY",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxsNBneZaB_2cYz05SNIo_O2FX3qnl-h4z_4DYZXC2PVDa1fKfq_mDp3Eh41Ti3K-Jz0ubxvTb45L2fMHGcw-WBuv5LAlPbb62uWpF68Tbbbl8zAoe1sLVkoIOfX5GV2LSRxjY"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxsNBneZaB_2cYz05SNIo_O2FX3qnl-h4z_4DYZXC2PVDa1fKfq_mDp3Eh41Ti3K-Jz0ubxvTb45L2fMHGcw-WBuv5LAlPbb62uWpF68Tbbbl8zAoe1sLVkoIOfX5GV2LSRxjY",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 4.0,
-      "title": "Yuusha no Kuzu Episode 4 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzNDThLCvXIk1R_eZOtA50nOHoztWl2AG7Ul3U3FI5Gdo_UCDhyeS4JCppKPGaSoOq5-SF9gKsOQewAflNa3KK5J7V9VLtm2KrsnjZ985ykssytgt5ZYBk_Ybau4UYreQn_5Ek",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzNDThLCvXIk1R_eZOtA50nOHoztWl2AG7Ul3U3FI5Gdo_UCDhyeS4JCppKPGaSoOq5-SF9gKsOQewAflNa3KK5J7V9VLtm2KrsnjZ985ykssytgt5ZYBk_Ybau4UYreQn_5Ek",
+      "title": "Tugas Seorang Pemberani",
+      "duration": "23m",
+      "synopsis": "Yashiro mendapati dirinya dengan enggan dipasangkan dengan Jogamine untuk keperluan Ishino.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/2OhcxXcBCHVzrA0YLaOLdpw9Gxy.jpg",
+      "url": "https://www.mp4upload.com/embed-pq39jax1665z.html",
+      "embedUrl": "https://www.mp4upload.com/embed-pq39jax1665z.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/5a43-1769886618764.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/5a43-1769886618764.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/pq39jax1665z",
+          "embedUrl": "https://www.mp4upload.com/embed-pq39jax1665z.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/6hzeizxkda3p",
+          "embedUrl": "https://www.mp4upload.com/embed-6hzeizxkda3p.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/rmjzgz3b5xbq",
+          "embedUrl": "https://www.mp4upload.com/embed-rmjzgz3b5xbq.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzNDThLCvXIk1R_eZOtA50nOHoztWl2AG7Ul3U3FI5Gdo_UCDhyeS4JCppKPGaSoOq5-SF9gKsOQewAflNa3KK5J7V9VLtm2KrsnjZ985ykssytgt5ZYBk_Ybau4UYreQn_5Ek",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzNDThLCvXIk1R_eZOtA50nOHoztWl2AG7Ul3U3FI5Gdo_UCDhyeS4JCppKPGaSoOq5-SF9gKsOQewAflNa3KK5J7V9VLtm2KrsnjZ985ykssytgt5ZYBk_Ybau4UYreQn_5Ek"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzNDThLCvXIk1R_eZOtA50nOHoztWl2AG7Ul3U3FI5Gdo_UCDhyeS4JCppKPGaSoOq5-SF9gKsOQewAflNa3KK5J7V9VLtm2KrsnjZ985ykssytgt5ZYBk_Ybau4UYreQn_5Ek",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 5.0,
-      "title": "Yuusha no Kuzu Episode 5 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dy87puTrAmVFilm7BSndpdirp4hFK_rwZWPfX6e83VYPjPHDjN99irWVyoeMrbAuFHGGkNHm6N1unw3quiSqnr1lcRHieC_NLICX9vryQkZDH_DCNPHydkp1iHchL_8mNqlf24",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy87puTrAmVFilm7BSndpdirp4hFK_rwZWPfX6e83VYPjPHDjN99irWVyoeMrbAuFHGGkNHm6N1unw3quiSqnr1lcRHieC_NLICX9vryQkZDH_DCNPHydkp1iHchL_8mNqlf24",
+      "title": "Seorang Guru yang Berani",
+      "duration": "23m",
+      "synopsis": "Sara datang ke Yashiro membutuhkan pengawasan untuk tugas dari akademi.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/TAP8SJrIsVn6QM2hinxHVkF3O8.jpg",
+      "url": "https://www.mp4upload.com/embed-15yx1oz68tiy.html",
+      "embedUrl": "https://www.mp4upload.com/embed-15yx1oz68tiy.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/7d7b-1770490666144.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/7d7b-1770490666144.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/15yx1oz68tiy",
+          "embedUrl": "https://www.mp4upload.com/embed-15yx1oz68tiy.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/h60kpamdvnu2",
+          "embedUrl": "https://www.mp4upload.com/embed-h60kpamdvnu2.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/1mml4j1i52zg",
+          "embedUrl": "https://www.mp4upload.com/embed-1mml4j1i52zg.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dy87puTrAmVFilm7BSndpdirp4hFK_rwZWPfX6e83VYPjPHDjN99irWVyoeMrbAuFHGGkNHm6N1unw3quiSqnr1lcRHieC_NLICX9vryQkZDH_DCNPHydkp1iHchL_8mNqlf24",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy87puTrAmVFilm7BSndpdirp4hFK_rwZWPfX6e83VYPjPHDjN99irWVyoeMrbAuFHGGkNHm6N1unw3quiSqnr1lcRHieC_NLICX9vryQkZDH_DCNPHydkp1iHchL_8mNqlf24"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy87puTrAmVFilm7BSndpdirp4hFK_rwZWPfX6e83VYPjPHDjN99irWVyoeMrbAuFHGGkNHm6N1unw3quiSqnr1lcRHieC_NLICX9vryQkZDH_DCNPHydkp1iHchL_8mNqlf24",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 6.0,
-      "title": "Yuusha no Kuzu Episode 6 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxfOni1omVIPhOS-DNJmiH9YP6tDlKHBe6O_bzwc-yhNBLJCI0B_rzqvW1D-D0yv7iNv0DxoPd-EGOu-DJBgVDzpnGkqgG26Rw3vlXXOB4V4KwfK0cHUVo69kCH0-qB6O-QL30",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxfOni1omVIPhOS-DNJmiH9YP6tDlKHBe6O_bzwc-yhNBLJCI0B_rzqvW1D-D0yv7iNv0DxoPd-EGOu-DJBgVDzpnGkqgG26Rw3vlXXOB4V4KwfK0cHUVo69kCH0-qB6O-QL30",
+      "title": "Pelatihan Khusus Seorang Pemberani",
+      "duration": "23m",
+      "synopsis": "Yashiro mendapati dirinya membutuhkan uang tunai dengan cepat, sehingga dia mengikuti beberapa pelajaran berkelahi dengan para gadis.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/t3765kLwWa8TdTj1ThbU6HJ6K10.jpg",
+      "url": "https://www.mp4upload.com/embed-ygdolkxnhtwj.html",
+      "embedUrl": "https://www.mp4upload.com/embed-ygdolkxnhtwj.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/117c-1771093678440.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/117c-1771093678440.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/ygdolkxnhtwj",
+          "embedUrl": "https://www.mp4upload.com/embed-ygdolkxnhtwj.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/p62fc1s0lasb",
+          "embedUrl": "https://www.mp4upload.com/embed-p62fc1s0lasb.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/gcff3vw6yb6c",
+          "embedUrl": "https://www.mp4upload.com/embed-gcff3vw6yb6c.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxfOni1omVIPhOS-DNJmiH9YP6tDlKHBe6O_bzwc-yhNBLJCI0B_rzqvW1D-D0yv7iNv0DxoPd-EGOu-DJBgVDzpnGkqgG26Rw3vlXXOB4V4KwfK0cHUVo69kCH0-qB6O-QL30",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxfOni1omVIPhOS-DNJmiH9YP6tDlKHBe6O_bzwc-yhNBLJCI0B_rzqvW1D-D0yv7iNv0DxoPd-EGOu-DJBgVDzpnGkqgG26Rw3vlXXOB4V4KwfK0cHUVo69kCH0-qB6O-QL30"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxfOni1omVIPhOS-DNJmiH9YP6tDlKHBe6O_bzwc-yhNBLJCI0B_rzqvW1D-D0yv7iNv0DxoPd-EGOu-DJBgVDzpnGkqgG26Rw3vlXXOB4V4KwfK0cHUVo69kCH0-qB6O-QL30",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 7.0,
-      "title": "Yuusha no Kuzu Episode 7 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyJLcvyWrijkVNpW20C5zv0-4vg_fDwYJb_P7_W2bJMMnZb4IA9gZJcXFilD9rJS9rZKeAL7_uHEQbO9VjUvFHK3emgHXWod3krWwVo5hNwz8wgiJd2yZo7a1CEOpqCD-8pn6nG",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyJLcvyWrijkVNpW20C5zv0-4vg_fDwYJb_P7_W2bJMMnZb4IA9gZJcXFilD9rJS9rZKeAL7_uHEQbO9VjUvFHK3emgHXWod3krWwVo5hNwz8wgiJd2yZo7a1CEOpqCD-8pn6nG",
+      "title": "Kematian Seorang Pemberani",
+      "duration": "23m",
+      "synopsis": "Yashiro, sang Malaikat Maut, dengan enggan mengambil Aki Jogamine sebagai muridnya untuk memburu Raja Iblis.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/vegtCLNMGjhxp4eYdOI1cTqgw9b.jpg",
+      "url": "https://www.mp4upload.com/embed-9f47kjxkrphv.html",
+      "embedUrl": "https://www.mp4upload.com/embed-9f47kjxkrphv.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/0d77-1771700867563.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/0d77-1771700867563.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/9f47kjxkrphv",
+          "embedUrl": "https://www.mp4upload.com/embed-9f47kjxkrphv.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/e2qgcaluphld",
+          "embedUrl": "https://www.mp4upload.com/embed-e2qgcaluphld.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/veuguk0bww9j",
+          "embedUrl": "https://www.mp4upload.com/embed-veuguk0bww9j.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyJLcvyWrijkVNpW20C5zv0-4vg_fDwYJb_P7_W2bJMMnZb4IA9gZJcXFilD9rJS9rZKeAL7_uHEQbO9VjUvFHK3emgHXWod3krWwVo5hNwz8wgiJd2yZo7a1CEOpqCD-8pn6nG",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyJLcvyWrijkVNpW20C5zv0-4vg_fDwYJb_P7_W2bJMMnZb4IA9gZJcXFilD9rJS9rZKeAL7_uHEQbO9VjUvFHK3emgHXWod3krWwVo5hNwz8wgiJd2yZo7a1CEOpqCD-8pn6nG"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyJLcvyWrijkVNpW20C5zv0-4vg_fDwYJb_P7_W2bJMMnZb4IA9gZJcXFilD9rJS9rZKeAL7_uHEQbO9VjUvFHK3emgHXWod3krWwVo5hNwz8wgiJd2yZo7a1CEOpqCD-8pn6nG",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 8.0,
-      "title": "Yuusha no Kuzu Episode 8 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwXcFZrm8P6oGw4Hndx1_u2leDIOKGB7r_6wGI7HTDapPylntQ8ZWH0A-YX30VFutsw10ex8fw2XFCl0--BnGMr7S5uE0mxYUOL2IIqX4XFdIADW0jJRHBx7sdI3MQr17E3pY3q",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwXcFZrm8P6oGw4Hndx1_u2leDIOKGB7r_6wGI7HTDapPylntQ8ZWH0A-YX30VFutsw10ex8fw2XFCl0--BnGMr7S5uE0mxYUOL2IIqX4XFdIADW0jJRHBx7sdI3MQr17E3pY3q",
+      "title": "Dosa Seorang Pemberani",
+      "duration": "23m",
+      "synopsis": "Dengan kematian salah satu pengikutnya, Yashiro bertekad membalas dendam.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/2ZiAvvQnNDrlani803cY4hjJaUZ.jpg",
+      "url": "https://www.mp4upload.com/embed-2ugj9uphmlz9.html",
+      "embedUrl": "https://www.mp4upload.com/embed-2ugj9uphmlz9.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/6b67-1772304223122.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/6b67-1772304223122.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/2ugj9uphmlz9",
+          "embedUrl": "https://www.mp4upload.com/embed-2ugj9uphmlz9.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/n4vllzkb9qt0",
+          "embedUrl": "https://www.mp4upload.com/embed-n4vllzkb9qt0.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/7b2sqqfmue53",
+          "embedUrl": "https://www.mp4upload.com/embed-7b2sqqfmue53.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwXcFZrm8P6oGw4Hndx1_u2leDIOKGB7r_6wGI7HTDapPylntQ8ZWH0A-YX30VFutsw10ex8fw2XFCl0--BnGMr7S5uE0mxYUOL2IIqX4XFdIADW0jJRHBx7sdI3MQr17E3pY3q",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwXcFZrm8P6oGw4Hndx1_u2leDIOKGB7r_6wGI7HTDapPylntQ8ZWH0A-YX30VFutsw10ex8fw2XFCl0--BnGMr7S5uE0mxYUOL2IIqX4XFdIADW0jJRHBx7sdI3MQr17E3pY3q"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwXcFZrm8P6oGw4Hndx1_u2leDIOKGB7r_6wGI7HTDapPylntQ8ZWH0A-YX30VFutsw10ex8fw2XFCl0--BnGMr7S5uE0mxYUOL2IIqX4XFdIADW0jJRHBx7sdI3MQr17E3pY3q",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 9.0,
-      "title": "Yuusha no Kuzu Episode 9 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dx4MyOqp5_t7qkeNHIecApD5hEyrVWBUF1SbLYxvjybdkDw5iL1Z5MuerKc9uQuiZP1OKmxoKVcD-nLY2YGacP4uZ_rljAvcdNIxYz9XEZ577d0pSRF5YrarNTNFxbNmkDFiU3H",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx4MyOqp5_t7qkeNHIecApD5hEyrVWBUF1SbLYxvjybdkDw5iL1Z5MuerKc9uQuiZP1OKmxoKVcD-nLY2YGacP4uZ_rljAvcdNIxYz9XEZ577d0pSRF5YrarNTNFxbNmkDFiU3H",
+      "title": "Warisan Seorang Pemberani",
+      "duration": "23m",
+      "synopsis": "Pencarian untuk melacak pembunuh Ishino membawa Yashiro ke pesta yang diadakan oleh musuh bebuyutannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/n8eSJnhILE5ErPVjMOdKagrpRGo.jpg",
+      "url": "https://www.mp4upload.com/embed-lpgnz3jcjlpz.html",
+      "embedUrl": "https://www.mp4upload.com/embed-lpgnz3jcjlpz.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/ac2e-1772909803158.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/ac2e-1772909803158.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/lpgnz3jcjlpz",
+          "embedUrl": "https://www.mp4upload.com/embed-lpgnz3jcjlpz.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/hnj6jvceundm",
+          "embedUrl": "https://www.mp4upload.com/embed-hnj6jvceundm.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/q8xynl5lztmx",
+          "embedUrl": "https://www.mp4upload.com/embed-q8xynl5lztmx.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dx4MyOqp5_t7qkeNHIecApD5hEyrVWBUF1SbLYxvjybdkDw5iL1Z5MuerKc9uQuiZP1OKmxoKVcD-nLY2YGacP4uZ_rljAvcdNIxYz9XEZ577d0pSRF5YrarNTNFxbNmkDFiU3H",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx4MyOqp5_t7qkeNHIecApD5hEyrVWBUF1SbLYxvjybdkDw5iL1Z5MuerKc9uQuiZP1OKmxoKVcD-nLY2YGacP4uZ_rljAvcdNIxYz9XEZ577d0pSRF5YrarNTNFxbNmkDFiU3H"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx4MyOqp5_t7qkeNHIecApD5hEyrVWBUF1SbLYxvjybdkDw5iL1Z5MuerKc9uQuiZP1OKmxoKVcD-nLY2YGacP4uZ_rljAvcdNIxYz9XEZ577d0pSRF5YrarNTNFxbNmkDFiU3H",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 10.0,
-      "title": "Yuusha no Kuzu Episode 10 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwPzq_5csbQDP6X6vzmhYT6JJCzDtE7ROSm89ghTf6TFdMcaBu3I2K6RwNXFmYbPz1443qroBhCeT_6gYk8WKiQszya_WuKTRnQFG4aS4Y5TA-XyKkHIj-m1iZ44TXF8kgZj9Mh&origin=",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwPzq_5csbQDP6X6vzmhYT6JJCzDtE7ROSm89ghTf6TFdMcaBu3I2K6RwNXFmYbPz1443qroBhCeT_6gYk8WKiQszya_WuKTRnQFG4aS4Y5TA-XyKkHIj-m1iZ44TXF8kgZj9Mh&origin=",
+      "title": "Instruksi Seorang Pemberani",
+      "duration": "23m",
+      "synopsis": "Konfrontasi Yashiro dengan Coffin Count of Storms terhenti ketika Half Dragon mengirimkan penyerang.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/kwKEChHIDMDqjbfnl4Dx1xK0Bie.jpg",
+      "url": "https://www.mp4upload.com/embed-seqqkvjl72mi.html",
+      "embedUrl": "https://www.mp4upload.com/embed-seqqkvjl72mi.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/1338-1773514027608.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/1338-1773514027608.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/seqqkvjl72mi",
+          "embedUrl": "https://www.mp4upload.com/embed-seqqkvjl72mi.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/n9pj7pozhx26",
+          "embedUrl": "https://www.mp4upload.com/embed-n9pj7pozhx26.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/zyowhl8u6p4f",
+          "embedUrl": "https://www.mp4upload.com/embed-zyowhl8u6p4f.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwPzq_5csbQDP6X6vzmhYT6JJCzDtE7ROSm89ghTf6TFdMcaBu3I2K6RwNXFmYbPz1443qroBhCeT_6gYk8WKiQszya_WuKTRnQFG4aS4Y5TA-XyKkHIj-m1iZ44TXF8kgZj9Mh&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwPzq_5csbQDP6X6vzmhYT6JJCzDtE7ROSm89ghTf6TFdMcaBu3I2K6RwNXFmYbPz1443qroBhCeT_6gYk8WKiQszya_WuKTRnQFG4aS4Y5TA-XyKkHIj-m1iZ44TXF8kgZj9Mh&origin="
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwPzq_5csbQDP6X6vzmhYT6JJCzDtE7ROSm89ghTf6TFdMcaBu3I2K6RwNXFmYbPz1443qroBhCeT_6gYk8WKiQszya_WuKTRnQFG4aS4Y5TA-XyKkHIj-m1iZ44TXF8kgZj9Mh&origin=",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 11.0,
-      "title": "Yuusha no Kuzu Episode 11 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzXdsTFl5-iibl6VLbGOQOdp-MfyhrY7SrTPZI1Y4hXIWF6anEylWI4tBHiBTdYZd1r3ZwPHdN05vMTIUuJ2UmoDrZN4rIEMWuZUbQnAj-AGnerTk9ZTyKv3lDH67Sh8ck8rcmy",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzXdsTFl5-iibl6VLbGOQOdp-MfyhrY7SrTPZI1Y4hXIWF6anEylWI4tBHiBTdYZd1r3ZwPHdN05vMTIUuJ2UmoDrZN4rIEMWuZUbQnAj-AGnerTk9ZTyKv3lDH67Sh8ck8rcmy",
+      "title": "Kerja Sama Tim yang Berani",
+      "duration": "23m",
+      "synopsis": "Saat Jogamine membuat Yashiro gila karena penolakannya untuk mendengarkan taktiknya, dia menyadari.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/eitya4s7pCpzX6oYmXK56q8ED5a.jpg",
+      "url": "https://www.mp4upload.com/embed-ihzdgq0ta1xz.html",
+      "embedUrl": "https://www.mp4upload.com/embed-ihzdgq0ta1xz.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/32af-1774118329862.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/32af-1774118329862.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/ihzdgq0ta1xz",
+          "embedUrl": "https://www.mp4upload.com/embed-ihzdgq0ta1xz.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/5l3rhzci7l4n",
+          "embedUrl": "https://www.mp4upload.com/embed-5l3rhzci7l4n.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/poqmj187kwap",
+          "embedUrl": "https://www.mp4upload.com/embed-poqmj187kwap.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzXdsTFl5-iibl6VLbGOQOdp-MfyhrY7SrTPZI1Y4hXIWF6anEylWI4tBHiBTdYZd1r3ZwPHdN05vMTIUuJ2UmoDrZN4rIEMWuZUbQnAj-AGnerTk9ZTyKv3lDH67Sh8ck8rcmy",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzXdsTFl5-iibl6VLbGOQOdp-MfyhrY7SrTPZI1Y4hXIWF6anEylWI4tBHiBTdYZd1r3ZwPHdN05vMTIUuJ2UmoDrZN4rIEMWuZUbQnAj-AGnerTk9ZTyKv3lDH67Sh8ck8rcmy"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzXdsTFl5-iibl6VLbGOQOdp-MfyhrY7SrTPZI1Y4hXIWF6anEylWI4tBHiBTdYZd1r3ZwPHdN05vMTIUuJ2UmoDrZN4rIEMWuZUbQnAj-AGnerTk9ZTyKv3lDH67Sh8ck8rcmy",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 12.0,
-      "title": "Yuusha no Kuzu Episode 12 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 12 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzPbLMzhyNuxk7SMYsV6lG1-7IABsi-iaZj79Q98CNQmbGub7PeEabqREQB52mCmu88FHzHvxX0nl-fFxP67YwgMLxda3m8VhOA3MhEakr4H5m9s2trhbRhP-tXsqMj2Nn-jAW8",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzPbLMzhyNuxk7SMYsV6lG1-7IABsi-iaZj79Q98CNQmbGub7PeEabqREQB52mCmu88FHzHvxX0nl-fFxP67YwgMLxda3m8VhOA3MhEakr4H5m9s2trhbRhP-tXsqMj2Nn-jAW8",
+      "title": "Rahasia Seorang Pemberani",
+      "duration": "23m",
+      "synopsis": "Konfrontasi di pesta tersebut akan segera berakhir, dan Jogamine kini menjadi pusat misteri lainnya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/AhzgoWfQ63GH3pgHzwk8ktQ9jxj.jpg",
+      "url": "https://www.mp4upload.com/embed-1hlw86nipr6i.html",
+      "embedUrl": "https://www.mp4upload.com/embed-1hlw86nipr6i.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/cf0b-1774724832067.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/cf0b-1774724832067.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/1hlw86nipr6i",
+          "embedUrl": "https://www.mp4upload.com/embed-1hlw86nipr6i.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/nxd6o68nf538",
+          "embedUrl": "https://www.mp4upload.com/embed-nxd6o68nf538.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/qkoordnifmtt",
+          "embedUrl": "https://www.mp4upload.com/embed-qkoordnifmtt.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzPbLMzhyNuxk7SMYsV6lG1-7IABsi-iaZj79Q98CNQmbGub7PeEabqREQB52mCmu88FHzHvxX0nl-fFxP67YwgMLxda3m8VhOA3MhEakr4H5m9s2trhbRhP-tXsqMj2Nn-jAW8",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzPbLMzhyNuxk7SMYsV6lG1-7IABsi-iaZj79Q98CNQmbGub7PeEabqREQB52mCmu88FHzHvxX0nl-fFxP67YwgMLxda3m8VhOA3MhEakr4H5m9s2trhbRhP-tXsqMj2Nn-jAW8"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzPbLMzhyNuxk7SMYsV6lG1-7IABsi-iaZj79Q98CNQmbGub7PeEabqREQB52mCmu88FHzHvxX0nl-fFxP67YwgMLxda3m8VhOA3MhEakr4H5m9s2trhbRhP-tXsqMj2Nn-jAW8",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 13.0,
-      "title": "Yuusha no Kuzu Episode 13 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 13 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dz6RYO97qXuj2Jqarq_W2JQeQxDlcdcn8nl0NL2kbioD0L72X4cirhJmi5_De4y5qqvpaxXJ9HdqNvf88XuM4bXAStNb0bFZss71oA6uXzLn6tnw2X_-k6ZzmrfADZNObnlFCzb",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz6RYO97qXuj2Jqarq_W2JQeQxDlcdcn8nl0NL2kbioD0L72X4cirhJmi5_De4y5qqvpaxXJ9HdqNvf88XuM4bXAStNb0bFZss71oA6uXzLn6tnw2X_-k6ZzmrfADZNObnlFCzb",
+      "title": "Keraguan Seorang Pemberani",
+      "duration": "23m",
+      "synopsis": "Yashiro dan para gadis pergi ke Hokkaido untuk mencoba mencari fakta tentang Setengah Naga.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/pV8GdzB8HftjN6queAqFgsYfzPf.jpg",
+      "url": "https://www.mp4upload.com/embed-1gzsrp9crqfw.html",
+      "embedUrl": "https://www.mp4upload.com/embed-1gzsrp9crqfw.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/5110-1775941089468.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/5110-1775941089468.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/1gzsrp9crqfw",
+          "embedUrl": "https://www.mp4upload.com/embed-1gzsrp9crqfw.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/msdq2pawlqe3",
+          "embedUrl": "https://www.mp4upload.com/embed-msdq2pawlqe3.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/0ij4u7lewbo2",
+          "embedUrl": "https://www.mp4upload.com/embed-0ij4u7lewbo2.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dz6RYO97qXuj2Jqarq_W2JQeQxDlcdcn8nl0NL2kbioD0L72X4cirhJmi5_De4y5qqvpaxXJ9HdqNvf88XuM4bXAStNb0bFZss71oA6uXzLn6tnw2X_-k6ZzmrfADZNObnlFCzb",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz6RYO97qXuj2Jqarq_W2JQeQxDlcdcn8nl0NL2kbioD0L72X4cirhJmi5_De4y5qqvpaxXJ9HdqNvf88XuM4bXAStNb0bFZss71oA6uXzLn6tnw2X_-k6ZzmrfADZNObnlFCzb"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz6RYO97qXuj2Jqarq_W2JQeQxDlcdcn8nl0NL2kbioD0L72X4cirhJmi5_De4y5qqvpaxXJ9HdqNvf88XuM4bXAStNb0bFZss71oA6uXzLn6tnw2X_-k6ZzmrfADZNObnlFCzb",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 14.0,
-      "title": "Yuusha no Kuzu Episode 14 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 14 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token==AD6v5dznDNrmB7rGAmfbAtbdLp23u2yksHM9f-D_qajWSzwh9mvVE4_Yqg_Jva7HVg4DUeH3Por-kdekamMm-XxpBx6idBRZcq-gnuLiMRCydDN07lL6Ego3U4Rps6kB744c6cpv-As",
-      "embedUrl": "https://www.blogger.com/video.g?token==AD6v5dznDNrmB7rGAmfbAtbdLp23u2yksHM9f-D_qajWSzwh9mvVE4_Yqg_Jva7HVg4DUeH3Por-kdekamMm-XxpBx6idBRZcq-gnuLiMRCydDN07lL6Ego3U4Rps6kB744c6cpv-As",
+      "title": "Seorang Imam Pemberani",
+      "duration": "23m",
+      "synopsis": "Yashiro dan murid-muridnya menjalankan misi untuk melakukan serangan terhadap sekutu Setengah Naga.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/jFagBgZyKbelCGXnUkq0gBthVV1.jpg",
+      "url": "https://www.mp4upload.com/embed-7g5xtdllthss.html",
+      "embedUrl": "https://www.mp4upload.com/embed-7g5xtdllthss.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/5adb-1776542033555.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/5adb-1776542033555.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/7g5xtdllthss",
+          "embedUrl": "https://www.mp4upload.com/embed-7g5xtdllthss.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/spyx57pw6v1c",
+          "embedUrl": "https://www.mp4upload.com/embed-spyx57pw6v1c.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/pt417tyfemmj",
+          "embedUrl": "https://www.mp4upload.com/embed-pt417tyfemmj.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token==AD6v5dznDNrmB7rGAmfbAtbdLp23u2yksHM9f-D_qajWSzwh9mvVE4_Yqg_Jva7HVg4DUeH3Por-kdekamMm-XxpBx6idBRZcq-gnuLiMRCydDN07lL6Ego3U4Rps6kB744c6cpv-As",
-          "embedUrl": "https://www.blogger.com/video.g?token==AD6v5dznDNrmB7rGAmfbAtbdLp23u2yksHM9f-D_qajWSzwh9mvVE4_Yqg_Jva7HVg4DUeH3Por-kdekamMm-XxpBx6idBRZcq-gnuLiMRCydDN07lL6Ego3U4Rps6kB744c6cpv-As"
+          "embedUrl": "https://www.blogger.com/video.g?token==AD6v5dznDNrmB7rGAmfbAtbdLp23u2yksHM9f-D_qajWSzwh9mvVE4_Yqg_Jva7HVg4DUeH3Por-kdekamMm-XxpBx6idBRZcq-gnuLiMRCydDN07lL6Ego3U4Rps6kB744c6cpv-As",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 15.0,
-      "title": "Yuusha no Kuzu Episode 15 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 15 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dycJFAZ0JGgEHJRZui1RYqdcYFTO1eJORP8Jc_Wim6koAuiXERLbu6QOni8jgRMnltfsZByrzRIybgdHPDgJf1MkOewsaovZ1GVbQYqrvNvZP6LLhdEUxAQE8JQVkN5YWcm8Okx",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dycJFAZ0JGgEHJRZui1RYqdcYFTO1eJORP8Jc_Wim6koAuiXERLbu6QOni8jgRMnltfsZByrzRIybgdHPDgJf1MkOewsaovZ1GVbQYqrvNvZP6LLhdEUxAQE8JQVkN5YWcm8Okx",
+      "title": "Jarak Dekat Seorang Pemberani",
+      "duration": "23m",
+      "synopsis": "Yashiro dan Malta mencari informasi tentang Setengah Naga di dalam benteng Pangeran Kerudung Venus.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/wf47gBD3vxSui0CakkEBuXgb4jy.jpg",
+      "url": "https://www.mp4upload.com/embed-5ulj9j6d7gfo.html",
+      "embedUrl": "https://www.mp4upload.com/embed-5ulj9j6d7gfo.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/5a91-1777145935297.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/5a91-1777145935297.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/5ulj9j6d7gfo",
+          "embedUrl": "https://www.mp4upload.com/embed-5ulj9j6d7gfo.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/w4fn2f1x4g3z",
+          "embedUrl": "https://www.mp4upload.com/embed-w4fn2f1x4g3z.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/tbebzvcthjz6",
+          "embedUrl": "https://www.mp4upload.com/embed-tbebzvcthjz6.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dycJFAZ0JGgEHJRZui1RYqdcYFTO1eJORP8Jc_Wim6koAuiXERLbu6QOni8jgRMnltfsZByrzRIybgdHPDgJf1MkOewsaovZ1GVbQYqrvNvZP6LLhdEUxAQE8JQVkN5YWcm8Okx",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dycJFAZ0JGgEHJRZui1RYqdcYFTO1eJORP8Jc_Wim6koAuiXERLbu6QOni8jgRMnltfsZByrzRIybgdHPDgJf1MkOewsaovZ1GVbQYqrvNvZP6LLhdEUxAQE8JQVkN5YWcm8Okx"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dycJFAZ0JGgEHJRZui1RYqdcYFTO1eJORP8Jc_Wim6koAuiXERLbu6QOni8jgRMnltfsZByrzRIybgdHPDgJf1MkOewsaovZ1GVbQYqrvNvZP6LLhdEUxAQE8JQVkN5YWcm8Okx",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 16.0,
-      "title": "Yuusha no Kuzu Episode 16 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 16 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzhtZIG-5ttgscrhQCbkxFX8eOFkc5CYEXs-JVyOxeV5vHzxyeYRHkl0zkfxkj6I3JSln18LtFTzjkd7o3HLV5wKpQPAoIv9CobWmAwmHIH0MEYfdKKxONVcfMVDz1Ssin55lYO",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzhtZIG-5ttgscrhQCbkxFX8eOFkc5CYEXs-JVyOxeV5vHzxyeYRHkl0zkfxkj6I3JSln18LtFTzjkd7o3HLV5wKpQPAoIv9CobWmAwmHIH0MEYfdKKxONVcfMVDz1Ssin55lYO",
+      "title": "Kegelapan Pemberani",
+      "duration": "23m",
+      "synopsis": "Yashiro dan para gadis menghadapi sekutu Setengah Naga, dengan harapan bisa mengetahui lebih banyak tentang musuh.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/i91el4y82SGBMmz4LVYbewUtFRL.jpg",
+      "url": "https://www.mp4upload.com/embed-0pfskpyingsi.html",
+      "embedUrl": "https://www.mp4upload.com/embed-0pfskpyingsi.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/3440-1777748759258.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/3440-1777748759258.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/0pfskpyingsi",
+          "embedUrl": "https://www.mp4upload.com/embed-0pfskpyingsi.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/3ct0vpu4ort0",
+          "embedUrl": "https://www.mp4upload.com/embed-3ct0vpu4ort0.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/251yosevexjq",
+          "embedUrl": "https://www.mp4upload.com/embed-251yosevexjq.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzhtZIG-5ttgscrhQCbkxFX8eOFkc5CYEXs-JVyOxeV5vHzxyeYRHkl0zkfxkj6I3JSln18LtFTzjkd7o3HLV5wKpQPAoIv9CobWmAwmHIH0MEYfdKKxONVcfMVDz1Ssin55lYO",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzhtZIG-5ttgscrhQCbkxFX8eOFkc5CYEXs-JVyOxeV5vHzxyeYRHkl0zkfxkj6I3JSln18LtFTzjkd7o3HLV5wKpQPAoIv9CobWmAwmHIH0MEYfdKKxONVcfMVDz1Ssin55lYO"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzhtZIG-5ttgscrhQCbkxFX8eOFkc5CYEXs-JVyOxeV5vHzxyeYRHkl0zkfxkj6I3JSln18LtFTzjkd7o3HLV5wKpQPAoIv9CobWmAwmHIH0MEYfdKKxONVcfMVDz1Ssin55lYO",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     },
     {
       "number": 17.0,
-      "title": "Yuusha no Kuzu Episode 17 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 17 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwSYcQd5AoP95KNdxrxvE9mhawiH33nZbJPTbArIsy4KcWyUSE4w752p1zZ7m0d0sM8jfS4x3Y01H_Q-HBS7OhGbDmrG3CU0euv4YJ5Sfn6vml1f4qErzzjtvMoIBbc9T7n1cuI",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwSYcQd5AoP95KNdxrxvE9mhawiH33nZbJPTbArIsy4KcWyUSE4w752p1zZ7m0d0sM8jfS4x3Y01H_Q-HBS7OhGbDmrG3CU0euv4YJ5Sfn6vml1f4qErzzjtvMoIBbc9T7n1cuI",
+      "title": "Kembalinya Para Pemberani",
+      "duration": "23m",
+      "synopsis": "Dibebani dengan informasi baru dari misi ke Hokkaido, Yashiro kembali menemukan Tokyo sebagai zona perang.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/t8t8PWNsUnxZqej31gmNTpcOgHa.jpg",
+      "url": "https://www.mp4upload.com/embed-llsq8athlnvt.html",
+      "embedUrl": "https://www.mp4upload.com/embed-llsq8athlnvt.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/5b97-1778353805816.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/5b97-1778353805816.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/llsq8athlnvt",
+          "embedUrl": "https://www.mp4upload.com/embed-llsq8athlnvt.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/a4wxzcevdsir",
+          "embedUrl": "https://www.mp4upload.com/embed-a4wxzcevdsir.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/4jdwiq6rtyhi",
+          "embedUrl": "https://www.mp4upload.com/embed-4jdwiq6rtyhi.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwSYcQd5AoP95KNdxrxvE9mhawiH33nZbJPTbArIsy4KcWyUSE4w752p1zZ7m0d0sM8jfS4x3Y01H_Q-HBS7OhGbDmrG3CU0euv4YJ5Sfn6vml1f4qErzzjtvMoIBbc9T7n1cuI",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwSYcQd5AoP95KNdxrxvE9mhawiH33nZbJPTbArIsy4KcWyUSE4w752p1zZ7m0d0sM8jfS4x3Y01H_Q-HBS7OhGbDmrG3CU0euv4YJ5Sfn6vml1f4qErzzjtvMoIBbc9T7n1cuI"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwSYcQd5AoP95KNdxrxvE9mhawiH33nZbJPTbArIsy4KcWyUSE4w752p1zZ7m0d0sM8jfS4x3Y01H_Q-HBS7OhGbDmrG3CU0euv4YJ5Sfn6vml1f4qErzzjtvMoIBbc9T7n1cuI",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 18.0,
-      "title": "Yuusha no Kuzu Episode 18 Subtitle Indonesia",
-      "duration": "24m",
+      "title": "Pemberani dalam Bahaya",
+      "duration": "23m",
       "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 18 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyNhai_Fm5k1inRiy0t_wKbik_KIUfrVuno2vQN2stXZFdHNKUWYh1-kTS_yFW39BueXkSOHtHDKa6wK1tJujJCWIyfPQBhrJPBGxOe9oJedY4p7BCCK-U9DhUeP7OqaBbXSA",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyNhai_Fm5k1inRiy0t_wKbik_KIUfrVuno2vQN2stXZFdHNKUWYh1-kTS_yFW39BueXkSOHtHDKa6wK1tJujJCWIyfPQBhrJPBGxOe9oJedY4p7BCCK-U9DhUeP7OqaBbXSA",
+      "thumbnail": "https://image.tmdb.org/t/p/original/fqPN15CcR3jFjaZyHaM8PuA0Ssb.jpg",
+      "url": "https://www.mp4upload.com/embed-qanqi93gz349.html",
+      "embedUrl": "https://www.mp4upload.com/embed-qanqi93gz349.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/d660-1778959265499.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/d660-1778959265499.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/qanqi93gz349",
+          "embedUrl": "https://www.mp4upload.com/embed-qanqi93gz349.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/u3qh86tj1d15",
+          "embedUrl": "https://www.mp4upload.com/embed-u3qh86tj1d15.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/v6dwk0gbu1t7",
+          "embedUrl": "https://www.mp4upload.com/embed-v6dwk0gbu1t7.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyNhai_Fm5k1inRiy0t_wKbik_KIUfrVuno2vQN2stXZFdHNKUWYh1-kTS_yFW39BueXkSOHtHDKa6wK1tJujJCWIyfPQBhrJPBGxOe9oJedY4p7BCCK-U9DhUeP7OqaBbXSA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyNhai_Fm5k1inRiy0t_wKbik_KIUfrVuno2vQN2stXZFdHNKUWYh1-kTS_yFW39BueXkSOHtHDKa6wK1tJujJCWIyfPQBhrJPBGxOe9oJedY4p7BCCK-U9DhUeP7OqaBbXSA"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyNhai_Fm5k1inRiy0t_wKbik_KIUfrVuno2vQN2stXZFdHNKUWYh1-kTS_yFW39BueXkSOHtHDKa6wK1tJujJCWIyfPQBhrJPBGxOe9oJedY4p7BCCK-U9DhUeP7OqaBbXSA",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 19.0,
-      "title": "Yuusha no Kuzu Episode 19 Subtitle Indonesia",
-      "duration": "24m",
+      "title": "Motivasi Seorang Pemberani",
+      "duration": "23m",
       "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 19 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxutjwfXEJiglimJ6zpfV82BRe1IDZvPnGNciCQJkm7toUslAjMacwlPuSXzYJyHTi-7Xs9iN3u762T2bmSgTqpk8zbF29row2bMsXmxllrazJBATCLPRpaSUMeNPf3IC4jbbl0",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxutjwfXEJiglimJ6zpfV82BRe1IDZvPnGNciCQJkm7toUslAjMacwlPuSXzYJyHTi-7Xs9iN3u762T2bmSgTqpk8zbF29row2bMsXmxllrazJBATCLPRpaSUMeNPf3IC4jbbl0",
+      "thumbnail": "https://image.tmdb.org/t/p/original/vQMU3RCigtWqRCrhOVW8lUPy007.jpg",
+      "url": "https://www.mp4upload.com/embed-y0fusgqbo0vx.html",
+      "embedUrl": "https://www.mp4upload.com/embed-y0fusgqbo0vx.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/f4cb-1779572060634.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/f4cb-1779572060634.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/y0fusgqbo0vx",
+          "embedUrl": "https://www.mp4upload.com/embed-y0fusgqbo0vx.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/lv9agsqquoe0",
+          "embedUrl": "https://www.mp4upload.com/embed-lv9agsqquoe0.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/856b8dtmrkc0",
+          "embedUrl": "https://www.mp4upload.com/embed-856b8dtmrkc0.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxutjwfXEJiglimJ6zpfV82BRe1IDZvPnGNciCQJkm7toUslAjMacwlPuSXzYJyHTi-7Xs9iN3u762T2bmSgTqpk8zbF29row2bMsXmxllrazJBATCLPRpaSUMeNPf3IC4jbbl0",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxutjwfXEJiglimJ6zpfV82BRe1IDZvPnGNciCQJkm7toUslAjMacwlPuSXzYJyHTi-7Xs9iN3u762T2bmSgTqpk8zbF29row2bMsXmxllrazJBATCLPRpaSUMeNPf3IC4jbbl0"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxutjwfXEJiglimJ6zpfV82BRe1IDZvPnGNciCQJkm7toUslAjMacwlPuSXzYJyHTi-7Xs9iN3u762T2bmSgTqpk8zbF29row2bMsXmxllrazJBATCLPRpaSUMeNPf3IC4jbbl0",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 20.0,
-      "title": "Yuusha no Kuzu Episode 20 Subtitle Indonesia",
-      "duration": "24m",
+      "title": "Penyelamatan Seorang Pemberani",
+      "duration": "23m",
       "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 20 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dw0ErB3m4zaVrTdzq84X5QjRgr5685JjgsgQEaX4Y8pK3cV_ALBC97T0sY6rEOT0qBfX4-ozQ2JI2APWAH2raKBehSkbJgHtQ5pd0mJDdBwC1KZIL5Mz5YKu7skaDicbYabCVo",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw0ErB3m4zaVrTdzq84X5QjRgr5685JjgsgQEaX4Y8pK3cV_ALBC97T0sY6rEOT0qBfX4-ozQ2JI2APWAH2raKBehSkbJgHtQ5pd0mJDdBwC1KZIL5Mz5YKu7skaDicbYabCVo",
+      "thumbnail": "https://image.tmdb.org/t/p/original/mCuKpTKGAQRNUEjwhnFLAXgSiPg.jpg",
+      "url": "https://www.mp4upload.com/embed-e1p45qbo7pck.html",
+      "embedUrl": "https://www.mp4upload.com/embed-e1p45qbo7pck.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/3811-1780168214418.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/3811-1780168214418.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/e1p45qbo7pck",
+          "embedUrl": "https://www.mp4upload.com/embed-e1p45qbo7pck.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/jnxcilrkgv5r",
+          "embedUrl": "https://www.mp4upload.com/embed-jnxcilrkgv5r.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/jash7eaib6fh",
+          "embedUrl": "https://www.mp4upload.com/embed-jash7eaib6fh.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dw0ErB3m4zaVrTdzq84X5QjRgr5685JjgsgQEaX4Y8pK3cV_ALBC97T0sY6rEOT0qBfX4-ozQ2JI2APWAH2raKBehSkbJgHtQ5pd0mJDdBwC1KZIL5Mz5YKu7skaDicbYabCVo",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw0ErB3m4zaVrTdzq84X5QjRgr5685JjgsgQEaX4Y8pK3cV_ALBC97T0sY6rEOT0qBfX4-ozQ2JI2APWAH2raKBehSkbJgHtQ5pd0mJDdBwC1KZIL5Mz5YKu7skaDicbYabCVo"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw0ErB3m4zaVrTdzq84X5QjRgr5685JjgsgQEaX4Y8pK3cV_ALBC97T0sY6rEOT0qBfX4-ozQ2JI2APWAH2raKBehSkbJgHtQ5pd0mJDdBwC1KZIL5Mz5YKu7skaDicbYabCVo",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 21.0,
-      "title": "Yuusha no Kuzu Episode 21 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 21 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dy5A_FmVDYD5U50mHQXdzdaTK3qf5SIt4FBHPN4jUtPy3C03KA0_0ES_ZKeUmj7JAROyC7Qi419R8v1v60TqQLLSuohg1YHfPlvx3mHw3MLEI3bP_stryEY5Ekdc24MqroAeCk",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy5A_FmVDYD5U50mHQXdzdaTK3qf5SIt4FBHPN4jUtPy3C03KA0_0ES_ZKeUmj7JAROyC7Qi419R8v1v60TqQLLSuohg1YHfPlvx3mHw3MLEI3bP_stryEY5Ekdc24MqroAeCk",
+      "title": "Kebanggaan Seorang Pemberani",
+      "duration": "23m",
+      "synopsis": "Saat anggota Half Dragon muncul untuk mengganggu penyelamatan Yashiro, pertarungan berubah menjadi 4 lawan 4.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/8ypo0QMLLEH7wCCys0pXEKQ99o0.jpg",
+      "url": "https://www.mp4upload.com/embed-n7qgpyqcxb1z.html",
+      "embedUrl": "https://www.mp4upload.com/embed-n7qgpyqcxb1z.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/78a7ksug1o00",
+          "embedUrl": "https://www.mp4upload.com/embed-78a7ksug1o00.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/i5n7ar357g8d",
+          "embedUrl": "https://www.mp4upload.com/embed-i5n7ar357g8d.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/n7qgpyqcxb1z",
+          "embedUrl": "https://www.mp4upload.com/embed-n7qgpyqcxb1z.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dy5A_FmVDYD5U50mHQXdzdaTK3qf5SIt4FBHPN4jUtPy3C03KA0_0ES_ZKeUmj7JAROyC7Qi419R8v1v60TqQLLSuohg1YHfPlvx3mHw3MLEI3bP_stryEY5Ekdc24MqroAeCk",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy5A_FmVDYD5U50mHQXdzdaTK3qf5SIt4FBHPN4jUtPy3C03KA0_0ES_ZKeUmj7JAROyC7Qi419R8v1v60TqQLLSuohg1YHfPlvx3mHw3MLEI3bP_stryEY5Ekdc24MqroAeCk"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy5A_FmVDYD5U50mHQXdzdaTK3qf5SIt4FBHPN4jUtPy3C03KA0_0ES_ZKeUmj7JAROyC7Qi419R8v1v60TqQLLSuohg1YHfPlvx3mHw3MLEI3bP_stryEY5Ekdc24MqroAeCk",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 22.0,
-      "title": "Yuusha no Kuzu Episode 22 Subtitle Indonesia",
-      "duration": "24m",
+      "title": "Cita-cita Seorang Pemberani",
+      "duration": "23m",
       "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 22 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dx8Ko88HWvOUdJO2KmKf0l1WBMPie5I6HerdSzH-vk6EISnsWz3insoVkMkzYag9tnslF28KFqwMMioPjocFbg6IcdmvqK28C_P7hGgRjTSDTBfvSs4hneCXpw0yXrFLGI4Dw",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx8Ko88HWvOUdJO2KmKf0l1WBMPie5I6HerdSzH-vk6EISnsWz3insoVkMkzYag9tnslF28KFqwMMioPjocFbg6IcdmvqK28C_P7hGgRjTSDTBfvSs4hneCXpw0yXrFLGI4Dw",
+      "url": "https://www.mp4upload.com/embed-eqcukcgzr6ds.html",
+      "embedUrl": "https://www.mp4upload.com/embed-eqcukcgzr6ds.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/qga1xualneb3",
+          "embedUrl": "https://www.mp4upload.com/embed-qga1xualneb3.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/frllrjsxwff0",
+          "embedUrl": "https://www.mp4upload.com/embed-frllrjsxwff0.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/eqcukcgzr6ds",
+          "embedUrl": "https://www.mp4upload.com/embed-eqcukcgzr6ds.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dx8Ko88HWvOUdJO2KmKf0l1WBMPie5I6HerdSzH-vk6EISnsWz3insoVkMkzYag9tnslF28KFqwMMioPjocFbg6IcdmvqK28C_P7hGgRjTSDTBfvSs4hneCXpw0yXrFLGI4Dw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx8Ko88HWvOUdJO2KmKf0l1WBMPie5I6HerdSzH-vk6EISnsWz3insoVkMkzYag9tnslF28KFqwMMioPjocFbg6IcdmvqK28C_P7hGgRjTSDTBfvSs4hneCXpw0yXrFLGI4Dw"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx8Ko88HWvOUdJO2KmKf0l1WBMPie5I6HerdSzH-vk6EISnsWz3insoVkMkzYag9tnslF28KFqwMMioPjocFbg6IcdmvqK28C_P7hGgRjTSDTBfvSs4hneCXpw0yXrFLGI4Dw",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 23.0,
-      "title": "Yuusha no Kuzu Episode 23 Subtitle Indonesia",
-      "duration": "24m",
+      "title": "Kebenaran yang Berani",
+      "duration": "23m",
       "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 23 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dx1whF9yWiAIaYoIlQdU6CdzyeEyyU2EEXHca8nYcwtlz1JsZX8LFmFLdyA82sEnlTKngjMNIxD-WemR4K2_EsHeHWmUCjgicT4DEPSI79TfXn-txLMDQP2dpkdZr_UOJagSTI",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx1whF9yWiAIaYoIlQdU6CdzyeEyyU2EEXHca8nYcwtlz1JsZX8LFmFLdyA82sEnlTKngjMNIxD-WemR4K2_EsHeHWmUCjgicT4DEPSI79TfXn-txLMDQP2dpkdZr_UOJagSTI",
+      "thumbnail": "https://image.tmdb.org/t/p/original/fx5vPbRU5p2FlSRPhThhpPgRUr9.jpg",
+      "url": "https://www.mp4upload.com/embed-35zjwsuclf23.html",
+      "embedUrl": "https://www.mp4upload.com/embed-35zjwsuclf23.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/mmzwnxlztjtc",
+          "embedUrl": "https://www.mp4upload.com/embed-mmzwnxlztjtc.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/w2g00a84vnj9",
+          "embedUrl": "https://www.mp4upload.com/embed-w2g00a84vnj9.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/35zjwsuclf23",
+          "embedUrl": "https://www.mp4upload.com/embed-35zjwsuclf23.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dx1whF9yWiAIaYoIlQdU6CdzyeEyyU2EEXHca8nYcwtlz1JsZX8LFmFLdyA82sEnlTKngjMNIxD-WemR4K2_EsHeHWmUCjgicT4DEPSI79TfXn-txLMDQP2dpkdZr_UOJagSTI",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx1whF9yWiAIaYoIlQdU6CdzyeEyyU2EEXHca8nYcwtlz1JsZX8LFmFLdyA82sEnlTKngjMNIxD-WemR4K2_EsHeHWmUCjgicT4DEPSI79TfXn-txLMDQP2dpkdZr_UOJagSTI"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx1whF9yWiAIaYoIlQdU6CdzyeEyyU2EEXHca8nYcwtlz1JsZX8LFmFLdyA82sEnlTKngjMNIxD-WemR4K2_EsHeHWmUCjgicT4DEPSI79TfXn-txLMDQP2dpkdZr_UOJagSTI",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     },
     {
       "number": 24.0,
-      "title": "Yuusha no Kuzu Episode 24 (End) Subtitle Indonesia",
+      "title": "Kebohongan yang Berani",
       "duration": "24m",
       "synopsis": "Yuusha no Kuzu — Yuusha no Kuzu Episode 24 (End) Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/Yuusha-no-Kuzu.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyPwJwFP65mvAd8VOzUh1zwfi3GT1WFGbD4GSl5v3T3JOb0yvvvbU5KTSdbdiTwncwfjjRkG77iqG-IQwpmAuarWoSTBZnHSW8qqmu4h2gOckYtlYjn3MZVrZcy2BiT3CnkCq9I",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyPwJwFP65mvAd8VOzUh1zwfi3GT1WFGbD4GSl5v3T3JOb0yvvvbU5KTSdbdiTwncwfjjRkG77iqG-IQwpmAuarWoSTBZnHSW8qqmu4h2gOckYtlYjn3MZVrZcy2BiT3CnkCq9I",
+      "thumbnail": "https://image.tmdb.org/t/p/original/scq9I3GV08MpHxV9XKkUXAbrvLI.jpg",
+      "url": "https://www.mp4upload.com/embed-wxt4dp7sgbt9.html",
+      "embedUrl": "https://www.mp4upload.com/embed-wxt4dp7sgbt9.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/dfa3-1782588887254.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/dfa3-1782588887254.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/wxt4dp7sgbt9",
+          "embedUrl": "https://www.mp4upload.com/embed-wxt4dp7sgbt9.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/h2kzumlmt587",
+          "embedUrl": "https://www.mp4upload.com/embed-h2kzumlmt587.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/8ysjwzb5tnmk",
+          "embedUrl": "https://www.mp4upload.com/embed-8ysjwzb5tnmk.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyPwJwFP65mvAd8VOzUh1zwfi3GT1WFGbD4GSl5v3T3JOb0yvvvbU5KTSdbdiTwncwfjjRkG77iqG-IQwpmAuarWoSTBZnHSW8qqmu4h2gOckYtlYjn3MZVrZcy2BiT3CnkCq9I",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyPwJwFP65mvAd8VOzUh1zwfi3GT1WFGbD4GSl5v3T3JOb0yvvvbU5KTSdbdiTwncwfjjRkG77iqG-IQwpmAuarWoSTBZnHSW8qqmu4h2gOckYtlYjn3MZVrZcy2BiT3CnkCq9I"
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyPwJwFP65mvAd8VOzUh1zwfi3GT1WFGbD4GSl5v3T3JOb0yvvvbU5KTSdbdiTwncwfjjRkG77iqG-IQwpmAuarWoSTBZnHSW8qqmu4h2gOckYtlYjn3MZVrZcy2BiT3CnkCq9I",
+          "bitrate": "",
+          "label": "720p HD"
         }
       ]
     }

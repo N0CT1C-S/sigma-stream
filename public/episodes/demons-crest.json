@@ -1,34 +1,64 @@
 {
   "id": "demons-crest",
   "title": "Demons’ Crest",
-  "total": 8,
+  "total": 9,
   "episodes": [
     {
-      "number": 1,
-      "title": "Episode 1",
-      "duration": "24m",
-      "synopsis": "Demons’ Crest — Episode 1.",
-      "thumbnail": "",
-      "url": "https://upbolt.to/e/625m6xv5jhnm",
-      "embedUrl": "https://upbolt.to/e/625m6xv5jhnm",
+      "number": 1.0,
+      "title": "Gangguan",
+      "duration": "25m",
+      "synopsis": "Actual Magic adalah VRMMORPG fulldive pertama di dunia, dan Kelas 6-1 SD Yukihana telah diundang untuk mengujinya. Yuma, Sawa, Konken, dan Nagi membentuk pesta dan menuju ke penjara bawah tanah untuk mengalahkan bosnya. Meskipun pertarungan berakhir dengan sukses, mereka menyadari bahwa tidak ada cara untuk keluar dari permainan. Garis antara permainan dan kenyataan mulai kabur. Apa yang Yuma lihat saat dia bangun?",
+      "thumbnail": "https://image.tmdb.org/t/p/original/9u7aphLw8Mw44OKCjjiCJ6coL7g.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbf07f30d-1d81-44a9-859e-949e76eeec55%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbf07f30d-1d81-44a9-859e-949e76eeec55%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Video",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/bf07f30d-1d81-44a9-859e-949e76eeec55/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbf07f30d-1d81-44a9-859e-949e76eeec55%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://upbolt.to/e/625m6xv5jhnm",
-          "embedUrl": "https://upbolt.to/e/625m6xv5jhnm"
+          "url": "https://player.abyssplayer.com/Ffsl7fVj08",
+          "embedUrl": "https://player.abyssplayer.com/Ffsl7fVj08"
+        },
+        {
+          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
+          "quality": "720p HD",
+          "url": "https://playernontonku.my.id/e/uzchudicjsce",
+          "embedUrl": "https://playernontonku.my.id/e/uzchudicjsce"
         }
       ]
     },
     {
-      "number": 2,
-      "title": "Episode 2",
-      "duration": "24m",
-      "synopsis": "Demons’ Crest — Episode 2.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzcrxVuGk3WupnkOEeJ8v-IuiOWIqBSvyKLudFpgPuZHWAlpnvF6u7fBjw9Q0SQuYggwn_5z5JDdlTT9KRlu60lAkpaDjcG-KUezoiPZrLXQUttjqGX9wa98tB-XIyqE9mKkN8",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzcrxVuGk3WupnkOEeJ8v-IuiOWIqBSvyKLudFpgPuZHWAlpnvF6u7fBjw9Q0SQuYggwn_5z5JDdlTT9KRlu60lAkpaDjcG-KUezoiPZrLXQUttjqGX9wa98tB-XIyqE9mKkN8",
+      "number": 2.0,
+      "title": "Transformasi",
+      "duration": "25m",
+      "synopsis": "Yuma terbangun di dunia nyata dan melihat teman sekelasnya Watamaki berubah dengan cara yang menentang kenyataan. Dia menyerang Yuma, tapi Konken dan Sawa datang membantunya. Sawa memberitahu Yuma untuk meluncurkan Sihir Aktual, dan dia menemukan bahwa statistik permainan mereka berlaku di dunia nyata. Mereka menggunakan sihir untuk menaklukkan Watamaki, tapi Yuma bertekad untuk tidak menyakiti teman sekelasnya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/y0MCOYVDN6xbQKts7zmaojKC9W9.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe6c6a47a-9b86-48be-a8f4-83da6c0c15ad%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe6c6a47a-9b86-48be-a8f4-83da6c0c15ad%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/e6c6a47a-9b86-48be-a8f4-83da6c0c15ad/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe6c6a47a-9b86-48be-a8f4-83da6c0c15ad%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "url": "https://player.abyssplayer.com/nTdINgQRB",
+          "embedUrl": "https://player.abyssplayer.com/nTdINgQRB"
+        },
+        {
+          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
+          "quality": "720p HD",
+          "url": "https://playernontonku.my.id/e/jqfepciynknd",
+          "embedUrl": "https://playernontonku.my.id/e/jqfepciynknd"
+        },
         {
           "serverName": "Video",
           "quality": "720p HD",
@@ -38,31 +68,55 @@
       ]
     },
     {
-      "number": 3,
-      "title": "Episode 3",
-      "duration": "24m",
-      "synopsis": "Demons’ Crest — Episode 3.",
-      "thumbnail": "",
-      "url": "https://play.xtwap.top/btube3.php?url=5rzwfqP8vOAhKss0y98F7LnEJds2qA%3D%3D",
-      "embedUrl": "https://play.xtwap.top/btube3.php?url=5rzwfqP8vOAhKss0y98F7LnEJds2qA%3D%3D",
+      "number": 3.0,
+      "title": "Bangun",
+      "duration": "25m",
+      "synopsis": "Setelah menangkap Watamaki, Yuma dan yang lainnya menuju ke lobi Altea di lantai pertama. Di sana, mereka menemukan anggota Kelas 6-1, yang telah terpojok oleh monster besar yang dikenal sebagai Conehead Bruiser. Ketiganya menghadapi makhluk itu untuk menyelamatkan teman sekelas mereka. Meskipun pada awalnya strategi mereka tampaknya berhasil, kemenangan mereka digagalkan, dan mereka harus menemukan cara untuk bertarung tanpa MP atau senjata.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/1OhPfE0IlzwcdsSYtkBnQ4LJ5vG.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F120a1b80-0e8e-4b68-846a-c9be5676bd42%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F120a1b80-0e8e-4b68-846a-c9be5676bd42%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Video",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/120a1b80-0e8e-4b68-846a-c9be5676bd42/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F120a1b80-0e8e-4b68-846a-c9be5676bd42%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://play.xtwap.top/btube3.php?url=5rzwfqP8vOAhKss0y98F7LnEJds2qA%3D%3D",
-          "embedUrl": "https://play.xtwap.top/btube3.php?url=5rzwfqP8vOAhKss0y98F7LnEJds2qA%3D%3D"
+          "url": "https://player.abyssplayer.com/4_9ew3b9J",
+          "embedUrl": "https://player.abyssplayer.com/4_9ew3b9J"
+        },
+        {
+          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
+          "quality": "720p HD",
+          "url": "https://playernontonku.my.id/e/5nokn0a1b9w0",
+          "embedUrl": "https://playernontonku.my.id/e/5nokn0a1b9w0"
         }
       ]
     },
     {
-      "number": 4,
-      "title": "Episode 4",
-      "duration": "24m",
-      "synopsis": "Demons’ Crest — Episode 4.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dw5kwWp7b4-Ap-8sn6kvvE-cxv0Wz0mPSUJmmAdSBiAkkqgfuO5H4FpjREY7D71OicU_g3kDXiu252av9LgX5C37zx1KYaAyfZQ2_g9xAmGQ8UdGwv5CaXXSnu7eM3sE_hJR4Dr",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw5kwWp7b4-Ap-8sn6kvvE-cxv0Wz0mPSUJmmAdSBiAkkqgfuO5H4FpjREY7D71OicU_g3kDXiu252av9LgX5C37zx1KYaAyfZQ2_g9xAmGQ8UdGwv5CaXXSnu7eM3sE_hJR4Dr",
+      "number": 4.0,
+      "title": "Kecurigaan",
+      "duration": "25m",
+      "synopsis": "Yuma dan teman-temannya bertemu kembali dengan teman-teman sekelasnya, tetapi Sugamo, ketua kelas, mencurigai mereka sebagai monster. Penjelasan Yuma tentang kematian Beroshi, transformasi Watamaki, dan bagaimana mereka menetralisir Watamaki tanpa membunuhnya hanya semakin menambah kecurigaan Sugamo. Akhirnya, dia meyakinkan Ohno dan mengajari semua orang cara menggunakan Sihir Aktual, namun ancaman lain mendekat.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/rWPRKTIZfe0SqXkT7Ulp2TCVriF.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc2e25955-a8a4-461e-ad16-bed6f664d8b0%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc2e25955-a8a4-461e-ad16-bed6f664d8b0%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/c2e25955-a8a4-461e-ad16-bed6f664d8b0/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc2e25955-a8a4-461e-ad16-bed6f664d8b0%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "url": "https://player.abyssplayer.com/oh5CmcQzr",
+          "embedUrl": "https://player.abyssplayer.com/oh5CmcQzr"
+        },
         {
           "serverName": "Video",
           "quality": "720p HD",
@@ -72,14 +126,26 @@
       ]
     },
     {
-      "number": 5,
-      "title": "Episode 5",
-      "duration": "24m",
-      "synopsis": "Demons’ Crest — Episode 5.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwcm51rfupYSS5JKrrGR20bZ9ytdL9kxSEFthPzgaf1PMlNN3g8mkAOr03ekUnXl0zmiLUHkL7oQKBxLB5NpUWevUO2L9EDM-1MuD2omeqmFI4tpqI8owx_FZmmWFqIDJxXAlM",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwcm51rfupYSS5JKrrGR20bZ9ytdL9kxSEFthPzgaf1PMlNN3g8mkAOr03ekUnXl0zmiLUHkL7oQKBxLB5NpUWevUO2L9EDM-1MuD2omeqmFI4tpqI8owx_FZmmWFqIDJxXAlM",
+      "number": 5.0,
+      "title": "Iblis",
+      "duration": "25m",
+      "synopsis": "Moro terbunuh dalam serangan monster cacing, mengguncang semua orang, dan meninggalkan Shimizu dan Soga sebagai satu-satunya pendeta yang tersisa dengan sihir penyembuhan. Sugamo menyalahkan Yuma atas kematian Moro dan mengadilinya. Dia dinyatakan bersalah dan dipaksa mengamankan makanan untuk tempat penampungan sebagai hukuman. Sawa mengambil kesempatan itu untuk menyelidiki apa yang terjadi pada Nagi, namun mengungkap kebenaran mengerikan di balik dunia ini.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/3xwovV3bskGTH4yeUVlOrpvwBy9.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9cf189a2-0fa7-4dbf-a8cb-45bd90c54eac%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9cf189a2-0fa7-4dbf-a8cb-45bd90c54eac%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/9cf189a2-0fa7-4dbf-a8cb-45bd90c54eac/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9cf189a2-0fa7-4dbf-a8cb-45bd90c54eac%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "url": "https://player.abyssplayer.com/2GZqKxPTx",
+          "embedUrl": "https://player.abyssplayer.com/2GZqKxPTx"
+        },
         {
           "serverName": "Video",
           "quality": "720p HD",
@@ -89,33 +155,39 @@
       ]
     },
     {
-      "number": 6,
-      "title": "Episode 6",
-      "duration": "24m",
-      "synopsis": "Demons’ Crest — Episode 6.",
-      "thumbnail": "",
-      "url": "https://upbolt.to/e/ovwsoc2l68ku",
-      "embedUrl": "https://upbolt.to/e/ovwsoc2l68ku",
+      "number": 6.0,
+      "title": "Bersatu kembali",
+      "duration": "25m",
+      "synopsis": "Mencari Nagi, Yuma dan kelompoknya terjun ke Sihir Aktual mengikuti saran Valac, iblis yang merasuki Sawa. Percaya Nagi mungkin meninggalkan petunjuk, Yuma menuju ke penjara bawah tanah hutan tempat mereka dipisahkan. Di sebuah kastil tua jauh di dalam hutan, mereka bertemu dengan Pembawa Kapak Varanian yang kuat. Yuma menemukan kelemahannya dan membalikkan keadaan, namun lawan tak terduga ikut bertarung.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/tzlgO31bvFpCXK7T0a1GPER9X3u.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feb6910c2-8497-4953-a1f2-4761eedb4cd1%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feb6910c2-8497-4953-a1f2-4761eedb4cd1%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Video",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/eb6910c2-8497-4953-a1f2-4761eedb4cd1/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feb6910c2-8497-4953-a1f2-4761eedb4cd1%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://upbolt.to/e/ovwsoc2l68ku",
-          "embedUrl": "https://upbolt.to/e/ovwsoc2l68ku"
+          "url": "https://player.abyssplayer.com/SMZDNC9Jz0",
+          "embedUrl": "https://player.abyssplayer.com/SMZDNC9Jz0"
         }
       ]
     },
     {
-      "number": 7,
-      "title": "Episode 7",
+      "number": 7.0,
+      "title": "7 Demons’ Crest Episode 7 Subtitle Indonesia Sub December 11, 2026",
       "duration": "24m",
-      "synopsis": "Demons’ Crest — Episode 7.",
-      "thumbnail": "",
+      "synopsis": "Demons’ Crest — 7 Demons’ Crest Episode 7 Subtitle Indonesia Sub December 11, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
       "url": "https://www.blogger.com/video.g?token=AD6v5dwS4u0npBDsO7jnv3qzOyErZX97OpreF0Zv3PZlxVgKhOzvbtmV9-pp7-wHXjXRwZVaUVMYq8s4LdAR9xQ7DaAWQcOeDzspHDL42NVOH3mQeXdkJDsKRplBJ5MPkJE3fudh2qQ",
       "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwS4u0npBDsO7jnv3qzOyErZX97OpreF0Zv3PZlxVgKhOzvbtmV9-pp7-wHXjXRwZVaUVMYq8s4LdAR9xQ7DaAWQcOeDzspHDL42NVOH3mQeXdkJDsKRplBJ5MPkJE3fudh2qQ",
       "servers": [
         {
-          "serverName": "Video",
+          "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwS4u0npBDsO7jnv3qzOyErZX97OpreF0Zv3PZlxVgKhOzvbtmV9-pp7-wHXjXRwZVaUVMYq8s4LdAR9xQ7DaAWQcOeDzspHDL42NVOH3mQeXdkJDsKRplBJ5MPkJE3fudh2qQ",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwS4u0npBDsO7jnv3qzOyErZX97OpreF0Zv3PZlxVgKhOzvbtmV9-pp7-wHXjXRwZVaUVMYq8s4LdAR9xQ7DaAWQcOeDzspHDL42NVOH3mQeXdkJDsKRplBJ5MPkJE3fudh2qQ"
@@ -123,19 +195,36 @@
       ]
     },
     {
-      "number": 8,
-      "title": "Episode 8",
+      "number": 8.0,
+      "title": "8 Demons’ Crest Episode 8 Subtitle Indonesia Sub December 18, 2026",
       "duration": "24m",
-      "synopsis": "Demons’ Crest — Episode 8.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwS4u0npBDsO7jnv3qzOyErZX97OpreF0Zv3PZlxVgKhOzvbtmV9-pp7-wHXjXRwZVaUVMYq8s4LdAR9xQ7DaAWQcOeDzspHDL42NVOH3mQeXdkJDsKRplBJ5MPkJE3fudh2qQ",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwS4u0npBDsO7jnv3qzOyErZX97OpreF0Zv3PZlxVgKhOzvbtmV9-pp7-wHXjXRwZVaUVMYq8s4LdAR9xQ7DaAWQcOeDzspHDL42NVOH3mQeXdkJDsKRplBJ5MPkJE3fudh2qQ",
+      "synopsis": "Demons’ Crest — 8 Demons’ Crest Episode 8 Subtitle Indonesia Sub December 18, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwauGxOuMRnxMEHGbaWTms-Erp_YlaQVN_DFeFUKfShWC5IddmhFtWfuP9IgNZ5zj3Y_NUWv2OC62jRUENjVlmXv6R6rPf0CCbEVzJS2tNF_nu5EsHAbe7mUeHf7QRtl5lfqa4",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwauGxOuMRnxMEHGbaWTms-Erp_YlaQVN_DFeFUKfShWC5IddmhFtWfuP9IgNZ5zj3Y_NUWv2OC62jRUENjVlmXv6R6rPf0CCbEVzJS2tNF_nu5EsHAbe7mUeHf7QRtl5lfqa4",
       "servers": [
         {
-          "serverName": "Video",
+          "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwS4u0npBDsO7jnv3qzOyErZX97OpreF0Zv3PZlxVgKhOzvbtmV9-pp7-wHXjXRwZVaUVMYq8s4LdAR9xQ7DaAWQcOeDzspHDL42NVOH3mQeXdkJDsKRplBJ5MPkJE3fudh2qQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwS4u0npBDsO7jnv3qzOyErZX97OpreF0Zv3PZlxVgKhOzvbtmV9-pp7-wHXjXRwZVaUVMYq8s4LdAR9xQ7DaAWQcOeDzspHDL42NVOH3mQeXdkJDsKRplBJ5MPkJE3fudh2qQ"
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwauGxOuMRnxMEHGbaWTms-Erp_YlaQVN_DFeFUKfShWC5IddmhFtWfuP9IgNZ5zj3Y_NUWv2OC62jRUENjVlmXv6R6rPf0CCbEVzJS2tNF_nu5EsHAbe7mUeHf7QRtl5lfqa4",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwauGxOuMRnxMEHGbaWTms-Erp_YlaQVN_DFeFUKfShWC5IddmhFtWfuP9IgNZ5zj3Y_NUWv2OC62jRUENjVlmXv6R6rPf0CCbEVzJS2tNF_nu5EsHAbe7mUeHf7QRtl5lfqa4"
+        }
+      ]
+    },
+    {
+      "number": 9.0,
+      "title": "9 Demons’ Crest Episode 9 Subtitle Indonesia Sub December 25, 2026",
+      "duration": "24m",
+      "synopsis": "Demons’ Crest — 9 Demons’ Crest Episode 9 Subtitle Indonesia Sub December 25, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwbL9UFBnXVxD9Y_7U1egPv7a4wOiE0OCIXdhjbMd2WBMWrnyhp4mK4rDp7T2Y4DsQ2G476bdpJ5yhQ-rEhfA9FNJiMU9uyPtgLdju3H6b9veX4rS8WqeDYPcgQcBL-TJm2Dpe6",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwbL9UFBnXVxD9Y_7U1egPv7a4wOiE0OCIXdhjbMd2WBMWrnyhp4mK4rDp7T2Y4DsQ2G476bdpJ5yhQ-rEhfA9FNJiMU9uyPtgLdju3H6b9veX4rS8WqeDYPcgQcBL-TJm2Dpe6",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwbL9UFBnXVxD9Y_7U1egPv7a4wOiE0OCIXdhjbMd2WBMWrnyhp4mK4rDp7T2Y4DsQ2G476bdpJ5yhQ-rEhfA9FNJiMU9uyPtgLdju3H6b9veX4rS8WqeDYPcgQcBL-TJm2Dpe6",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwbL9UFBnXVxD9Y_7U1egPv7a4wOiE0OCIXdhjbMd2WBMWrnyhp4mK4rDp7T2Y4DsQ2G476bdpJ5yhQ-rEhfA9FNJiMU9uyPtgLdju3H6b9veX4rS8WqeDYPcgQcBL-TJm2Dpe6"
         }
       ]
     }

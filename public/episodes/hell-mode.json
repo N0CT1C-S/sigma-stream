@@ -4,127 +4,531 @@
   "total": 13,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "Hell Mode Episode 1 Subtitle Indonesia",
+      "number": 1,
+      "title": "LAHIR KEMBALI DI TINGKAT BAWAH",
       "duration": "24m",
-      "synopsis": "Hell Mode — Hell Mode Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/152479.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Seorang gamer hardcore terlahir kembali ketika dia memilih untuk bermain pada tingkat kesulitan Mode Neraka. Sekarang dia perlu memikirkan cara kerja keterampilan pemanggilannya. Saat masih bayi.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/11q69qAKej3YxEn5phl0YOQlZSv.jpg",
+      "url": "https://www.mp4upload.com/embed-hqg37r5z3ova.html",
+      "embedUrl": "https://www.mp4upload.com/embed-hqg37r5z3ova.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/10f3-1767984651757.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/10f3-1767984651757.mp4"
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/11c0-1767984686490.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/11c0-1767984686490.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/hqg37r5z3ova",
+          "embedUrl": "https://www.mp4upload.com/embed-hqg37r5z3ova.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xnmmq5ut1634",
+          "embedUrl": "https://www.mp4upload.com/embed-xnmmq5ut1634.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/7jnge2k6bjbq",
+          "embedUrl": "https://www.mp4upload.com/embed-7jnge2k6bjbq.html"
+        }
+      ]
     },
     {
-      "number": 2.0,
-      "title": "Hell Mode Episode 2 Subtitle Indonesia",
+      "number": 2,
+      "title": "Upacara Penilaian",
       "duration": "24m",
-      "synopsis": "Hell Mode — Hell Mode Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/152479.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Allen tidak tahu bahwa Upacara Penilaian akan mengungkap kenyataan brutal bermain di Mode Neraka.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/61JZqIjoluiEmOEdylPQfT1iNnq.jpg",
+      "url": "https://www.mp4upload.com/embed-80h8wu4riecu.html",
+      "embedUrl": "https://www.mp4upload.com/embed-80h8wu4riecu.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/73e6-1768609031248.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/73e6-1768609031248.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/80h8wu4riecu",
+          "embedUrl": "https://www.mp4upload.com/embed-80h8wu4riecu.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mo0pl7h27gcb",
+          "embedUrl": "https://www.mp4upload.com/embed-mo0pl7h27gcb.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0a85pkmphay4",
+          "embedUrl": "https://www.mp4upload.com/embed-0a85pkmphay4.html"
+        }
+      ]
     },
     {
-      "number": 3.0,
-      "title": "Hell Mode Episode 3 Subtitle Indonesia",
+      "number": 3,
+      "title": "Masalah",
       "duration": "24m",
-      "synopsis": "Hell Mode — Hell Mode Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/152479.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Allen bereksperimen dengan kemampuan Summonernya, tanpa menyadari bahwa krisis yang akan datang akan mengingatkannya bahwa dunia yang dia perlakukan sebagai permainan adalah kenyataan pahit bagi orang lain.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/9vKPBwWbkeWXdLb96RKFdZyieI0.jpg",
+      "url": "https://www.mp4upload.com/embed-ijwy0xpspmdu.html",
+      "embedUrl": "https://www.mp4upload.com/embed-ijwy0xpspmdu.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/1342-1769194501080.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/1342-1769194501080.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ijwy0xpspmdu",
+          "embedUrl": "https://www.mp4upload.com/embed-ijwy0xpspmdu.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/i5icxgmmgydd",
+          "embedUrl": "https://www.mp4upload.com/embed-i5icxgmmgydd.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2a9nz1i3r6aa",
+          "embedUrl": "https://www.mp4upload.com/embed-2a9nz1i3r6aa.html"
+        }
+      ]
     },
     {
-      "number": 4.0,
-      "title": "Hell Mode Episode 4 Subtitle Indonesia",
+      "number": 4,
+      "title": "Allen Menumpahkan Kacang",
       "duration": "24m",
-      "synopsis": "Hell Mode — Hell Mode Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/152479.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Allen memutuskan untuk memberi tahu orang tuanya tentang kemampuannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/9DtJWWQvX04thPrsTbcrtvlhOBV.jpg",
+      "url": "https://www.mp4upload.com/embed-pysfdwtke0n8.html",
+      "embedUrl": "https://www.mp4upload.com/embed-pysfdwtke0n8.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/bd2f-1769798835717.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/bd2f-1769798835717.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pysfdwtke0n8",
+          "embedUrl": "https://www.mp4upload.com/embed-pysfdwtke0n8.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/g50bvpbe94st",
+          "embedUrl": "https://www.mp4upload.com/embed-g50bvpbe94st.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ngl0qptq5x18",
+          "embedUrl": "https://www.mp4upload.com/embed-ngl0qptq5x18.html"
+        }
+      ]
     },
     {
-      "number": 5.0,
-      "title": "Hell Mode Episode 5 Subtitle Indonesia",
+      "number": 5,
+      "title": "Potensi Seorang Pemanggil",
       "duration": "24m",
-      "synopsis": "Hell Mode — Hell Mode Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/152479.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Strategi berburu Allen telah membuahkan hasil, tetapi jalan yang harus ditempuh oleh pemanggil yang masih baru itu masih panjang.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/gfPuPHHOEpJLnvP236XUHXGDoDH.jpg",
+      "url": "https://www.mp4upload.com/embed-fpuoaf6i0f0t.html",
+      "embedUrl": "https://www.mp4upload.com/embed-fpuoaf6i0f0t.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/f9fe-1770402081179.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/f9fe-1770402081179.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/fpuoaf6i0f0t",
+          "embedUrl": "https://www.mp4upload.com/embed-fpuoaf6i0f0t.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2ggs0btkmtq4",
+          "embedUrl": "https://www.mp4upload.com/embed-2ggs0btkmtq4.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/uqpm45vedixl",
+          "embedUrl": "https://www.mp4upload.com/embed-uqpm45vedixl.html"
+        }
+      ]
     },
     {
-      "number": 6.0,
-      "title": "Hell Mode Episode 6 Subtitle Indonesia",
+      "number": 6,
+      "title": "Batas Luar",
       "duration": "24m",
-      "synopsis": "Hell Mode — Hell Mode Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/152479.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Baron ingin mengamati perburuan babi hutan Allen secara langsung. Jika dia terkesan, mungkin ada hadiahnya; salah satu yang bisa mengubah kehidupan Allen dan keluarganya selamanya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/czFdPjNa7MUKYGRJPw6ipwug4qd.jpg",
+      "url": "https://www.mp4upload.com/embed-wmw0lmhool0m.html",
+      "embedUrl": "https://www.mp4upload.com/embed-wmw0lmhool0m.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/4350-1771006285735.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/4350-1771006285735.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/wmw0lmhool0m",
+          "embedUrl": "https://www.mp4upload.com/embed-wmw0lmhool0m.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1huwsvobermw",
+          "embedUrl": "https://www.mp4upload.com/embed-1huwsvobermw.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mu1xi2prfn6w",
+          "embedUrl": "https://www.mp4upload.com/embed-mu1xi2prfn6w.html"
+        }
+      ]
     },
     {
-      "number": 7.0,
-      "title": "Hell Mode Episode 7 Subtitle Indonesia",
+      "number": 7,
+      "title": "Hidup Bersama Keluarga Granvelles",
       "duration": "24m",
-      "synopsis": "Hell Mode — Hell Mode Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/152479.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Allen memulai kehidupan barunya sebagai pelayan Keluarga Gravelle. Untungnya baginya, itu tidak berarti akhir dari kehidupan berburu monster.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/aLmCeK2zxO8FHyM0PqGt2c1GRyM.jpg",
+      "url": "https://www.mp4upload.com/embed-515szn1ojg8d.html",
+      "embedUrl": "https://www.mp4upload.com/embed-515szn1ojg8d.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/fe9e-1771612467931.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/fe9e-1771612467931.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/515szn1ojg8d",
+          "embedUrl": "https://www.mp4upload.com/embed-515szn1ojg8d.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/fa8wrlt4bd9a",
+          "embedUrl": "https://www.mp4upload.com/embed-fa8wrlt4bd9a.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/6otd23zj2oqs",
+          "embedUrl": "https://www.mp4upload.com/embed-6otd23zj2oqs.html"
+        }
+      ]
     },
     {
-      "number": 8.0,
-      "title": "Hell Mode Episode 8 Subtitle Indonesia",
+      "number": 8,
+      "title": "Pemburu",
       "duration": "24m",
-      "synopsis": "Hell Mode — Hell Mode Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/152479.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Kemampuan Allen yang luar biasa dalam berburu monster memberinya promosi, dan keluarga baron menunggu kunjungan putra sulungnya. Hidup itu baik. Untuk saat ini.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/801BQAj1EICQ1A8S8OhZLQmL8MY.jpg",
+      "url": "https://www.mp4upload.com/embed-6s2egm2g8l2i.html",
+      "embedUrl": "https://www.mp4upload.com/embed-6s2egm2g8l2i.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/64b6-1772217103917.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/64b6-1772217103917.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/6s2egm2g8l2i",
+          "embedUrl": "https://www.mp4upload.com/embed-6s2egm2g8l2i.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/n8agrmvq97nj",
+          "embedUrl": "https://www.mp4upload.com/embed-n8agrmvq97nj.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/u03oxts47x0o",
+          "embedUrl": "https://www.mp4upload.com/embed-u03oxts47x0o.html"
+        }
+      ]
     },
     {
-      "number": 9.0,
-      "title": "Hell Mode Episode 9 Subtitle Indonesia",
+      "number": 9,
+      "title": "Pembunuhan Galsh",
       "duration": "24m",
-      "synopsis": "Hell Mode — Hell Mode Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/152479.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Allen menyadari perjalanannya masih panjang setelah monster peringkat B menyerang kota. Jika dia ingin menghadapi tantangan di depan, dia harus mengeluarkan potensi kelasnya yang sebenarnya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/rURj4QOs6F6fzSQlkfck1CrC5n.jpg",
+      "url": "https://www.mp4upload.com/embed-5ao5ukq6yh55.html",
+      "embedUrl": "https://www.mp4upload.com/embed-5ao5ukq6yh55.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/f792-1772823847244.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/f792-1772823847244.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/5ao5ukq6yh55",
+          "embedUrl": "https://www.mp4upload.com/embed-5ao5ukq6yh55.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/orhmf5tdgsvo",
+          "embedUrl": "https://www.mp4upload.com/embed-orhmf5tdgsvo.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/idsqh5vg18fb",
+          "embedUrl": "https://www.mp4upload.com/embed-idsqh5vg18fb.html"
+        }
+      ]
     },
     {
-      "number": 10.0,
-      "title": "Hell Mode Episode 10 Subtitle Indonesia",
+      "number": 10,
+      "title": "Tugas Yang Mulia",
       "duration": "24m",
-      "synopsis": "Hell Mode — Hell Mode Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/152479.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Allen mungkin sudah mengetahui kelasnya, tapi itu tidak berarti dia sudah mengetahui dunianya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/bBjJSd20JuDgKCRmH3ikqeryqNk.jpg",
+      "url": "https://www.mp4upload.com/embed-t92vuew678di.html",
+      "embedUrl": "https://www.mp4upload.com/embed-t92vuew678di.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/a9e2-1773426399161.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/a9e2-1773426399161.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/t92vuew678di",
+          "embedUrl": "https://www.mp4upload.com/embed-t92vuew678di.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/jaj73rye30gc",
+          "embedUrl": "https://www.mp4upload.com/embed-jaj73rye30gc.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/g7pdtfa3edrm",
+          "embedUrl": "https://www.mp4upload.com/embed-g7pdtfa3edrm.html"
+        }
+      ]
     },
     {
-      "number": 11.0,
-      "title": "Hell Mode Episode 11 Subtitle Indonesia",
+      "number": 11,
+      "title": "Serangan Menyelinap",
       "duration": "24m",
-      "synopsis": "Hell Mode — Hell Mode Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/152479.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Allen hanya melihat koloni Semut Lapis Baja sebagai ujian kemampuannya. Dia tidak tahu bahwa kemenangan bisa menimbulkan konsekuensi politik.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/wGpRdsUqTYvtSuJdlWG4Qe3ma1T.jpg",
+      "url": "https://www.mp4upload.com/embed-cbv1bgwbvp5l.html",
+      "embedUrl": "https://www.mp4upload.com/embed-cbv1bgwbvp5l.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/d2e2-1774031112193.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/d2e2-1774031112193.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/cbv1bgwbvp5l",
+          "embedUrl": "https://www.mp4upload.com/embed-cbv1bgwbvp5l.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/6pt134rzb4sq",
+          "embedUrl": "https://www.mp4upload.com/embed-6pt134rzb4sq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9eh38tkcxx5p",
+          "embedUrl": "https://www.mp4upload.com/embed-9eh38tkcxx5p.html"
+        }
+      ]
     },
     {
-      "number": 12.0,
-      "title": "Hell Mode Episode 12 (End) Subtitle Indonesia",
+      "number": 12,
+      "title": "Pelarian",
       "duration": "24m",
-      "synopsis": "Hell Mode — Hell Mode Episode 12 (End) Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/152479.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Allen dan Cecil menghadapi jalan panjang dan berbahaya. Mencapai keamanan berarti menghadapi lebih dari satu ancaman.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/hYviedK1726OQkL7P81ECm8PGeg.jpg",
+      "url": "https://www.mp4upload.com/embed-f7pfl0wdb30z.html",
+      "embedUrl": "https://www.mp4upload.com/embed-f7pfl0wdb30z.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/4aa8-1774635660961.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/4aa8-1774635660961.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/f7pfl0wdb30z",
+          "embedUrl": "https://www.mp4upload.com/embed-f7pfl0wdb30z.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zv0p60mrae4d",
+          "embedUrl": "https://www.mp4upload.com/embed-zv0p60mrae4d.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ebbw1bz4jj5b",
+          "embedUrl": "https://www.mp4upload.com/embed-ebbw1bz4jj5b.html"
+        }
+      ]
     },
     {
-      "number": 13.0,
+      "number": 13,
       "title": "13 Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season Episode 13 Subtitle Indonesia Sub September 24, 2026",
       "duration": "24m",
       "synopsis": "Hell Mode — 13 Hell Mode: Yarikomizuki no Gamer wa Hai Settei no Isekai de Musou suru 2nd Season Episode 13 Subtitle Indonesia Sub September 24, 2026",
@@ -135,6 +539,8 @@
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxmUoBUaomMa9yu1Bv0-alEQPaQEIGPKrAJBWa4U2a3IN3HOhvRus0tPzvYvjyNW1Mxmnb4Gz32-ea3WxLWIZg26g2TPpfL5c8CzetADIpKcO9jfdx8jyXzOiPpdpFrome5v8tF",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxmUoBUaomMa9yu1Bv0-alEQPaQEIGPKrAJBWa4U2a3IN3HOhvRus0tPzvYvjyNW1Mxmnb4Gz32-ea3WxLWIZg26g2TPpfL5c8CzetADIpKcO9jfdx8jyXzOiPpdpFrome5v8tF"
         }

@@ -4,204 +4,364 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "1 Kanata kara Episode 1 Subtitle Indonesia Sub November 9, 2026",
+      "number": 1,
+      "title": "Kebangkitan",
       "duration": "24m",
-      "synopsis": "Kanata kara — 1 Kanata kara Episode 1 Subtitle Indonesia Sub November 9, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794204760-3811-159816.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dy1iwULVxvRIxpykJ-75wTvn0f2E74cMzCEJAcMxGshM_qCEunyS9XQgeRf_IFtyXLsH6Eu8ITSDJAFmi3ZaXdFTA8J9TNORkEpRQ29uhKS7G60i_sXPS6DLdea3edMuCQDIpt_",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy1iwULVxvRIxpykJ-75wTvn0f2E74cMzCEJAcMxGshM_qCEunyS9XQgeRf_IFtyXLsH6Eu8ITSDJAFmi3ZaXdFTA8J9TNORkEpRQ29uhKS7G60i_sXPS6DLdea3edMuCQDIpt_",
+      "synopsis": "Noriko bermimpi tentang dunia lain dan suatu hari tiba-tiba menghilang dari dunianya sendiri.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/m0bSJx1Xy8BD3lO2DZMLOUM5Pch.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb833ef2f-b0a6-4bc9-852f-b245bd3bd7cf%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb833ef2f-b0a6-4bc9-852f-b245bd3bd7cf%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/b833ef2f-b0a6-4bc9-852f-b245bd3bd7cf/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb833ef2f-b0a6-4bc9-852f-b245bd3bd7cf%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/h17x2pfyeoif",
+          "embedUrl": "https://www.mp4upload.com/embed-h17x2pfyeoif.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dy1iwULVxvRIxpykJ-75wTvn0f2E74cMzCEJAcMxGshM_qCEunyS9XQgeRf_IFtyXLsH6Eu8ITSDJAFmi3ZaXdFTA8J9TNORkEpRQ29uhKS7G60i_sXPS6DLdea3edMuCQDIpt_",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy1iwULVxvRIxpykJ-75wTvn0f2E74cMzCEJAcMxGshM_qCEunyS9XQgeRf_IFtyXLsH6Eu8ITSDJAFmi3ZaXdFTA8J9TNORkEpRQ29uhKS7G60i_sXPS6DLdea3edMuCQDIpt_"
         }
       ]
     },
     {
-      "number": 2.0,
-      "title": "2 Kanata kara Episode 2 Subtitle Indonesia Sub November 9, 2026",
+      "number": 2,
+      "title": "Hambatan Bahasa",
       "duration": "24m",
-      "synopsis": "Kanata kara — 2 Kanata kara Episode 2 Subtitle Indonesia Sub November 9, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794204760-3811-159816.jpg?resize=247,350",
-      "url": "https://draft.blogger.com/video.g?token=AD6v5dymjnln8HKCGYkFnNeRKA_q76xxgLRPgkieNKlDQEXTRoRl1AR5g1amEZmUsnVpoa-KCXmFSvuO9PdrvW_VOuNc71HmCixXYB2MPd09L3zuBiDEfPeltEcu_bcFnvyoFilHjwOx",
-      "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dymjnln8HKCGYkFnNeRKA_q76xxgLRPgkieNKlDQEXTRoRl1AR5g1amEZmUsnVpoa-KCXmFSvuO9PdrvW_VOuNc71HmCixXYB2MPd09L3zuBiDEfPeltEcu_bcFnvyoFilHjwOx",
+      "synopsis": "Noriko memutuskan untuk mengikuti Izark, tapi merasa frustrasi karena dia tidak bisa berkomunikasi dengan siapa pun.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/obzHxCKLmy6EBresAEGdvcVRc9K.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F361fdc2b-1de3-4769-ab83-7161f6646c0e%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F361fdc2b-1de3-4769-ab83-7161f6646c0e%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/361fdc2b-1de3-4769-ab83-7161f6646c0e/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F361fdc2b-1de3-4769-ab83-7161f6646c0e%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ru47dwpamwj0",
+          "embedUrl": "https://www.mp4upload.com/embed-ru47dwpamwj0.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://draft.blogger.com/video.g?token=AD6v5dymjnln8HKCGYkFnNeRKA_q76xxgLRPgkieNKlDQEXTRoRl1AR5g1amEZmUsnVpoa-KCXmFSvuO9PdrvW_VOuNc71HmCixXYB2MPd09L3zuBiDEfPeltEcu_bcFnvyoFilHjwOx",
           "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dymjnln8HKCGYkFnNeRKA_q76xxgLRPgkieNKlDQEXTRoRl1AR5g1amEZmUsnVpoa-KCXmFSvuO9PdrvW_VOuNc71HmCixXYB2MPd09L3zuBiDEfPeltEcu_bcFnvyoFilHjwOx"
         }
       ]
     },
     {
-      "number": 3.0,
-      "title": "3 Kanata kara Episode 3 Subtitle Indonesia Sub November 9, 2026",
+      "number": 3,
+      "title": "Mimpi buruk",
       "duration": "24m",
-      "synopsis": "Kanata kara — 3 Kanata kara Episode 3 Subtitle Indonesia Sub November 9, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794204760-3811-159816.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyS7Tcawq-6M2-9b8S8WQ1h7yqbTLEhLXyZ2RbnjwDFDDZl0gWqTCwaAP9pYW19xfz4yw_bLC0QkAypD71U7zhpSAfINs5grBUdYgUWymN45baskAkjEfgqyd0nrY5vCLb2ph8o",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyS7Tcawq-6M2-9b8S8WQ1h7yqbTLEhLXyZ2RbnjwDFDDZl0gWqTCwaAP9pYW19xfz4yw_bLC0QkAypD71U7zhpSAfINs5grBUdYgUWymN45baskAkjEfgqyd0nrY5vCLb2ph8o",
+      "synopsis": "Izark jatuh sakit dan para bandit yang meneror Kota Calco memanfaatkan kesempatan ini untuk membalas dendam.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/7pequCncrz2uryGV8WcTUAvqOqt.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0628edac-0a2f-4ee5-b7f2-31f2a4f20956%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0628edac-0a2f-4ee5-b7f2-31f2a4f20956%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/0628edac-0a2f-4ee5-b7f2-31f2a4f20956/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0628edac-0a2f-4ee5-b7f2-31f2a4f20956%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/s6rti8hz7inw",
+          "embedUrl": "https://www.mp4upload.com/embed-s6rti8hz7inw.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyS7Tcawq-6M2-9b8S8WQ1h7yqbTLEhLXyZ2RbnjwDFDDZl0gWqTCwaAP9pYW19xfz4yw_bLC0QkAypD71U7zhpSAfINs5grBUdYgUWymN45baskAkjEfgqyd0nrY5vCLb2ph8o",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyS7Tcawq-6M2-9b8S8WQ1h7yqbTLEhLXyZ2RbnjwDFDDZl0gWqTCwaAP9pYW19xfz4yw_bLC0QkAypD71U7zhpSAfINs5grBUdYgUWymN45baskAkjEfgqyd0nrY5vCLb2ph8o"
         }
       ]
     },
     {
-      "number": 4.0,
-      "title": "4 Kanata kara Episode 4 Subtitle Indonesia Sub November 9, 2026",
+      "number": 4,
+      "title": "Lawan yang Tangguh",
       "duration": "24m",
-      "synopsis": "Kanata kara — 4 Kanata kara Episode 4 Subtitle Indonesia Sub November 9, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794204760-3811-159816.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzZd5CICsECz-vRlJkpbrQkWfSQJ1rixgh-83eNce_JoBEzUISoJb_54JyqOyMsje1W9M0SF2PyR3Jgohf5gZ0V4_1NVpMPpxqsiF8a5kLmBiWVpL17vdJi5V3EKlHsnR1m4QM",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzZd5CICsECz-vRlJkpbrQkWfSQJ1rixgh-83eNce_JoBEzUISoJb_54JyqOyMsje1W9M0SF2PyR3Jgohf5gZ0V4_1NVpMPpxqsiF8a5kLmBiWVpL17vdJi5V3EKlHsnR1m4QM",
+      "synopsis": "Dengan kekalahan pemimpin bandit, pedagang Niva dengan putus asa meminta perlindungan kepada Keimos.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/hD8MnvzcSii2HE7duTRsebOi3Qo.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffa64f03d-d1b0-4e72-abb0-9eff315bcf8f%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffa64f03d-d1b0-4e72-abb0-9eff315bcf8f%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/fa64f03d-d1b0-4e72-abb0-9eff315bcf8f/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffa64f03d-d1b0-4e72-abb0-9eff315bcf8f%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xxmx8afm0am0",
+          "embedUrl": "https://www.mp4upload.com/embed-xxmx8afm0am0.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzZd5CICsECz-vRlJkpbrQkWfSQJ1rixgh-83eNce_JoBEzUISoJb_54JyqOyMsje1W9M0SF2PyR3Jgohf5gZ0V4_1NVpMPpxqsiF8a5kLmBiWVpL17vdJi5V3EKlHsnR1m4QM",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzZd5CICsECz-vRlJkpbrQkWfSQJ1rixgh-83eNce_JoBEzUISoJb_54JyqOyMsje1W9M0SF2PyR3Jgohf5gZ0V4_1NVpMPpxqsiF8a5kLmBiWVpL17vdJi5V3EKlHsnR1m4QM"
         }
       ]
     },
     {
-      "number": 5.0,
-      "title": "5 Kanata kara Episode 5 Subtitle Indonesia Sub November 9, 2026",
+      "number": 5,
+      "title": "Konflik",
       "duration": "24m",
-      "synopsis": "Kanata kara — 5 Kanata kara Episode 5 Subtitle Indonesia Sub November 9, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794204760-3811-159816.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwa7Vq5s1iH1zXIwEsmWHsGpn1NckojuQg5FD6O0S1UcryOGEBLCij5Y_MmQ69tcvzrRbjzf0mB39e1_4uZpZnR1i4zrTVC0yePfmSJfGxoaop0QmmOmVjZ2hB5c8WV3AabtwYW",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwa7Vq5s1iH1zXIwEsmWHsGpn1NckojuQg5FD6O0S1UcryOGEBLCij5Y_MmQ69tcvzrRbjzf0mB39e1_4uZpZnR1i4zrTVC0yePfmSJfGxoaop0QmmOmVjZ2hB5c8WV3AabtwYW",
+      "synopsis": "Noriko sekarang bisa berkomunikasi dengan orang lain dan Izark memutuskan untuk meninggalkannya bersama seseorang yang dia percayai.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/ino1nxpfZ0hfWWrPt7cB4np1m4U.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe96fdb72-ab05-4321-9006-b33d1bd91b1a%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe96fdb72-ab05-4321-9006-b33d1bd91b1a%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/e96fdb72-ab05-4321-9006-b33d1bd91b1a/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe96fdb72-ab05-4321-9006-b33d1bd91b1a%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/o2q58bms1as0",
+          "embedUrl": "https://www.mp4upload.com/embed-o2q58bms1as0.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwa7Vq5s1iH1zXIwEsmWHsGpn1NckojuQg5FD6O0S1UcryOGEBLCij5Y_MmQ69tcvzrRbjzf0mB39e1_4uZpZnR1i4zrTVC0yePfmSJfGxoaop0QmmOmVjZ2hB5c8WV3AabtwYW",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwa7Vq5s1iH1zXIwEsmWHsGpn1NckojuQg5FD6O0S1UcryOGEBLCij5Y_MmQ69tcvzrRbjzf0mB39e1_4uZpZnR1i4zrTVC0yePfmSJfGxoaop0QmmOmVjZ2hB5c8WV3AabtwYW"
         }
       ]
     },
     {
-      "number": 6.0,
-      "title": "6 Kanata kara Episode 6 Subtitle Indonesia Sub November 9, 2026",
+      "number": 6,
+      "title": "Bertemu",
       "duration": "24m",
-      "synopsis": "Kanata kara — 6 Kanata kara Episode 6 Subtitle Indonesia Sub November 9, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794204760-3811-159816.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxkqJxo6rRJ4JrgTHqWmaSYVpGQKxWd3gvaiYJ-gOoXiDVSaHLlENsZuYhdw04tzhKSS6nuVr_8GGAQvpEhLo896gRGnMHcmC51Zl9WO4XEzFb_B40_4x4Nz2AIHz4brZNSHKc",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxkqJxo6rRJ4JrgTHqWmaSYVpGQKxWd3gvaiYJ-gOoXiDVSaHLlENsZuYhdw04tzhKSS6nuVr_8GGAQvpEhLo896gRGnMHcmC51Zl9WO4XEzFb_B40_4x4Nz2AIHz4brZNSHKc",
+      "synopsis": "Noriko bertemu Agol dan putrinya Geena yang curiga bahwa dia mungkin adalah Sang Kebangkitan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/nhOAmJxJByhcrfsorUR7E7lA2Rc.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F474f84cb-8594-44cb-ac07-7090d8bbaa81%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F474f84cb-8594-44cb-ac07-7090d8bbaa81%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/474f84cb-8594-44cb-ac07-7090d8bbaa81/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F474f84cb-8594-44cb-ac07-7090d8bbaa81%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxkqJxo6rRJ4JrgTHqWmaSYVpGQKxWd3gvaiYJ-gOoXiDVSaHLlENsZuYhdw04tzhKSS6nuVr_8GGAQvpEhLo896gRGnMHcmC51Zl9WO4XEzFb_B40_4x4Nz2AIHz4brZNSHKc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxkqJxo6rRJ4JrgTHqWmaSYVpGQKxWd3gvaiYJ-gOoXiDVSaHLlENsZuYhdw04tzhKSS6nuVr_8GGAQvpEhLo896gRGnMHcmC51Zl9WO4XEzFb_B40_4x4Nz2AIHz4brZNSHKc"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/wgvOldHx_",
+          "embedUrl": "https://player.abyssplayer.com/wgvOldHx_"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/rz632ymbw5k8",
+          "embedUrl": "https://www.mp4upload.com/embed-rz632ymbw5k8.html"
         }
       ]
     },
     {
-      "number": 7.0,
-      "title": "7 Kanata kara Episode 7 Subtitle Indonesia Sub November 9, 2026",
+      "number": 7,
+      "title": "Tujuh Belas Melawan Satu",
       "duration": "24m",
-      "synopsis": "Kanata kara — 7 Kanata kara Episode 7 Subtitle Indonesia Sub November 9, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794204760-3811-159816.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxkqJxo6rRJ4JrgTHqWmaSYVpGQKxWd3gvaiYJ-gOoXiDVSaHLlENsZuYhdw04tzhKSS6nuVr_8GGAQvpEhLo896gRGnMHcmC51Zl9WO4XEzFb_B40_4x4Nz2AIHz4brZNSHKc",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxkqJxo6rRJ4JrgTHqWmaSYVpGQKxWd3gvaiYJ-gOoXiDVSaHLlENsZuYhdw04tzhKSS6nuVr_8GGAQvpEhLo896gRGnMHcmC51Zl9WO4XEzFb_B40_4x4Nz2AIHz4brZNSHKc",
+      "synopsis": "Izark harus menghadapi pertarungan yang tidak adil, tanpa mengetahui apakah dia bisa keluar tanpa cedera.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/rCfeQ7q6Kcbqr4Zm0TQCDPvZ994.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1c49e314-c447-4fad-9e84-36e4d5544aaf%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1c49e314-c447-4fad-9e84-36e4d5544aaf%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/1c49e314-c447-4fad-9e84-36e4d5544aaf/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1c49e314-c447-4fad-9e84-36e4d5544aaf%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxkqJxo6rRJ4JrgTHqWmaSYVpGQKxWd3gvaiYJ-gOoXiDVSaHLlENsZuYhdw04tzhKSS6nuVr_8GGAQvpEhLo896gRGnMHcmC51Zl9WO4XEzFb_B40_4x4Nz2AIHz4brZNSHKc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxkqJxo6rRJ4JrgTHqWmaSYVpGQKxWd3gvaiYJ-gOoXiDVSaHLlENsZuYhdw04tzhKSS6nuVr_8GGAQvpEhLo896gRGnMHcmC51Zl9WO4XEzFb_B40_4x4Nz2AIHz4brZNSHKc"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/9eFmcJtTF",
+          "embedUrl": "https://player.abyssplayer.com/9eFmcJtTF"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/dza9q2dpkavw",
+          "embedUrl": "https://www.mp4upload.com/embed-dza9q2dpkavw.html"
         }
       ]
     },
     {
-      "number": 8.0,
-      "title": "8 Kanata kara Episode 8 Subtitle Indonesia Sub November 22, 2026",
+      "number": 8,
+      "title": "Hutan Kabut Putih",
       "duration": "24m",
-      "synopsis": "Kanata kara — 8 Kanata kara Episode 8 Subtitle Indonesia Sub November 22, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794204760-3811-159816.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxwVk9kt05W3n_zMuIvGBjqvlPHomIIwHtit2BPn7OYLW0E7MTu4h-O5KphqUE02_RKfmjsrFnfHIFwcuOU2FOmQVDuI3Fe-XVdIQWRPA_OmOt038_6CwM0FcT5gz1zu5lUMsE",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxwVk9kt05W3n_zMuIvGBjqvlPHomIIwHtit2BPn7OYLW0E7MTu4h-O5KphqUE02_RKfmjsrFnfHIFwcuOU2FOmQVDuI3Fe-XVdIQWRPA_OmOt038_6CwM0FcT5gz1zu5lUMsE",
+      "synopsis": "Noriko dan kelompoknya memasuki Hutan Kabut Putih untuk melepaskan diri dari cengkeraman Nada.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/9CvtHs3g1zxS6J6APgttZVoyJBe.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd7bfecb8-e7c8-440d-b4db-0f9648794223%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd7bfecb8-e7c8-440d-b4db-0f9648794223%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/d7bfecb8-e7c8-440d-b4db-0f9648794223/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd7bfecb8-e7c8-440d-b4db-0f9648794223%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxwVk9kt05W3n_zMuIvGBjqvlPHomIIwHtit2BPn7OYLW0E7MTu4h-O5KphqUE02_RKfmjsrFnfHIFwcuOU2FOmQVDuI3Fe-XVdIQWRPA_OmOt038_6CwM0FcT5gz1zu5lUMsE",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxwVk9kt05W3n_zMuIvGBjqvlPHomIIwHtit2BPn7OYLW0E7MTu4h-O5KphqUE02_RKfmjsrFnfHIFwcuOU2FOmQVDuI3Fe-XVdIQWRPA_OmOt038_6CwM0FcT5gz1zu5lUMsE"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/zXgTkeYcx",
+          "embedUrl": "https://player.abyssplayer.com/zXgTkeYcx"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/96ds46gnql00",
+          "embedUrl": "https://www.mp4upload.com/embed-96ds46gnql00.html"
         }
       ]
     },
     {
-      "number": 9.0,
+      "number": 9,
       "title": "9 Kanata kara Episode 9 Subtitle Indonesia Sub November 23, 2026",
       "duration": "24m",
       "synopsis": "Kanata kara — 9 Kanata kara Episode 9 Subtitle Indonesia Sub November 23, 2026",
       "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794204760-3811-159816.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxwVk9kt05W3n_zMuIvGBjqvlPHomIIwHtit2BPn7OYLW0E7MTu4h-O5KphqUE02_RKfmjsrFnfHIFwcuOU2FOmQVDuI3Fe-XVdIQWRPA_OmOt038_6CwM0FcT5gz1zu5lUMsE",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxwVk9kt05W3n_zMuIvGBjqvlPHomIIwHtit2BPn7OYLW0E7MTu4h-O5KphqUE02_RKfmjsrFnfHIFwcuOU2FOmQVDuI3Fe-XVdIQWRPA_OmOt038_6CwM0FcT5gz1zu5lUMsE",
+      "url": "https://www.mp4upload.com/embed-5xuy0z8ry8ns.html",
+      "embedUrl": "https://www.mp4upload.com/embed-5xuy0z8ry8ns.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxwVk9kt05W3n_zMuIvGBjqvlPHomIIwHtit2BPn7OYLW0E7MTu4h-O5KphqUE02_RKfmjsrFnfHIFwcuOU2FOmQVDuI3Fe-XVdIQWRPA_OmOt038_6CwM0FcT5gz1zu5lUMsE",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxwVk9kt05W3n_zMuIvGBjqvlPHomIIwHtit2BPn7OYLW0E7MTu4h-O5KphqUE02_RKfmjsrFnfHIFwcuOU2FOmQVDuI3Fe-XVdIQWRPA_OmOt038_6CwM0FcT5gz1zu5lUMsE"
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/5xuy0z8ry8ns",
+          "embedUrl": "https://www.mp4upload.com/embed-5xuy0z8ry8ns.html"
         }
       ]
     },
     {
-      "number": 10.0,
+      "number": 10,
       "title": "10 Kanata kara Episode 10 Subtitle Indonesia Sub December 7, 2026",
       "duration": "24m",
       "synopsis": "Kanata kara — 10 Kanata kara Episode 10 Subtitle Indonesia Sub December 7, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794204760-3811-159816.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyW8TBLyy0rKI-DLL1-yZD4PTWtqvpE4NDFGO4E-l15t_6pZZUGQal87BZ357FSVNEajHvrGkrgCDXJWhYe0zslfg-EJXRj_7UvZ206klIsTreNWwr9yyZ_3QB7VHPJXjON5Q",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyW8TBLyy0rKI-DLL1-yZD4PTWtqvpE4NDFGO4E-l15t_6pZZUGQal87BZ357FSVNEajHvrGkrgCDXJWhYe0zslfg-EJXRj_7UvZ206klIsTreNWwr9yyZ_3QB7VHPJXjON5Q",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/655/1639892.jpg",
+      "url": "https://www.mp4upload.com/embed-r10efaxkt1e4.html",
+      "embedUrl": "https://www.mp4upload.com/embed-r10efaxkt1e4.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyW8TBLyy0rKI-DLL1-yZD4PTWtqvpE4NDFGO4E-l15t_6pZZUGQal87BZ357FSVNEajHvrGkrgCDXJWhYe0zslfg-EJXRj_7UvZ206klIsTreNWwr9yyZ_3QB7VHPJXjON5Q",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyW8TBLyy0rKI-DLL1-yZD4PTWtqvpE4NDFGO4E-l15t_6pZZUGQal87BZ357FSVNEajHvrGkrgCDXJWhYe0zslfg-EJXRj_7UvZ206klIsTreNWwr9yyZ_3QB7VHPJXjON5Q"
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/r10efaxkt1e4",
+          "embedUrl": "https://www.mp4upload.com/embed-r10efaxkt1e4.html"
         }
       ]
     },
     {
-      "number": 11.0,
+      "number": 11,
       "title": "New Episode Episode 11",
       "duration": "24m",
       "synopsis": "Kanata kara — New Episode Episode 11",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794204760-3811-159816.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyW8TBLyy0rKI-DLL1-yZD4PTWtqvpE4NDFGO4E-l15t_6pZZUGQal87BZ357FSVNEajHvrGkrgCDXJWhYe0zslfg-EJXRj_7UvZ206klIsTreNWwr9yyZ_3QB7VHPJXjON5Q",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyW8TBLyy0rKI-DLL1-yZD4PTWtqvpE4NDFGO4E-l15t_6pZZUGQal87BZ357FSVNEajHvrGkrgCDXJWhYe0zslfg-EJXRj_7UvZ206klIsTreNWwr9yyZ_3QB7VHPJXjON5Q",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/657/1644425.jpg",
+      "url": "https://www.mp4upload.com/embed-v4wkl5s03ppc.html",
+      "embedUrl": "https://www.mp4upload.com/embed-v4wkl5s03ppc.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyW8TBLyy0rKI-DLL1-yZD4PTWtqvpE4NDFGO4E-l15t_6pZZUGQal87BZ357FSVNEajHvrGkrgCDXJWhYe0zslfg-EJXRj_7UvZ206klIsTreNWwr9yyZ_3QB7VHPJXjON5Q",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyW8TBLyy0rKI-DLL1-yZD4PTWtqvpE4NDFGO4E-l15t_6pZZUGQal87BZ357FSVNEajHvrGkrgCDXJWhYe0zslfg-EJXRj_7UvZ206klIsTreNWwr9yyZ_3QB7VHPJXjON5Q"
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/v4wkl5s03ppc",
+          "embedUrl": "https://www.mp4upload.com/embed-v4wkl5s03ppc.html"
         }
       ]
     },
     {
-      "number": 12.0,
+      "number": 12,
       "title": "12 Kanata kara Episode 12 Subtitle Indonesia Sub December 20, 2026",
       "duration": "24m",
       "synopsis": "Kanata kara — 12 Kanata kara Episode 12 Subtitle Indonesia Sub December 20, 2026",
       "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209463-Yxk2q10RXgg8.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzr-XRfnksQXgRVFQIgvikYuA-t0WDR5LlWYaStOgCXUxz4L22anW81EqfDdf429jwNAzB5ff4qgLor8LHgv1VsPpl7iyuYYxWiY6aTygXx_bex9TPefR-zDloWwU2YbxF9O98H",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzr-XRfnksQXgRVFQIgvikYuA-t0WDR5LlWYaStOgCXUxz4L22anW81EqfDdf429jwNAzB5ff4qgLor8LHgv1VsPpl7iyuYYxWiY6aTygXx_bex9TPefR-zDloWwU2YbxF9O98H",
+      "url": "https://www.mp4upload.com/embed-o3davtixp346.html",
+      "embedUrl": "https://www.mp4upload.com/embed-o3davtixp346.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/o3davtixp346",
+          "embedUrl": "https://www.mp4upload.com/embed-o3davtixp346.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzr-XRfnksQXgRVFQIgvikYuA-t0WDR5LlWYaStOgCXUxz4L22anW81EqfDdf429jwNAzB5ff4qgLor8LHgv1VsPpl7iyuYYxWiY6aTygXx_bex9TPefR-zDloWwU2YbxF9O98H",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzr-XRfnksQXgRVFQIgvikYuA-t0WDR5LlWYaStOgCXUxz4L22anW81EqfDdf429jwNAzB5ff4qgLor8LHgv1VsPpl7iyuYYxWiY6aTygXx_bex9TPefR-zDloWwU2YbxF9O98H"
         }

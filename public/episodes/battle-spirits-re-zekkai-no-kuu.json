@@ -4,187 +4,329 @@
   "total": 11,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "Episode 1",
+      "number": 1,
+      "title": "Tidak termaafkan",
       "duration": "24m",
-      "synopsis": "Battle Spirits [Re] Zekkai no Kuu — Episode 1.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyabuYJKqSyqXqqQ-F8_aIHBLyMz1QJPMVOkFAs3xXvn6fVtipwz3SecLoq0SWV-629UKpAoX-4D0p58ZJpoCatw9kJ-QUBp304i_uIsGHql1l22P0JI5BO367s2yxxyM00ztE",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyabuYJKqSyqXqqQ-F8_aIHBLyMz1QJPMVOkFAs3xXvn6fVtipwz3SecLoq0SWV-629UKpAoX-4D0p58ZJpoCatw9kJ-QUBp304i_uIsGHql1l22P0JI5BO367s2yxxyM00ztE",
+      "synopsis": "Saingan Battle Spirits, Ku dan Ibuki, tidak tahu bahwa gelombang sejarah sedang bergeser di sekitar mereka...",
+      "thumbnail": "https://image.tmdb.org/t/p/original/tjUiruiuPAjAw2wqZE4X6QgOgpM.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff0a0d822-d2f2-4713-9eec-18fe48f142ef%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff0a0d822-d2f2-4713-9eec-18fe48f142ef%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyabuYJKqSyqXqqQ-F8_aIHBLyMz1QJPMVOkFAs3xXvn6fVtipwz3SecLoq0SWV-629UKpAoX-4D0p58ZJpoCatw9kJ-QUBp304i_uIsGHql1l22P0JI5BO367s2yxxyM00ztE",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyabuYJKqSyqXqqQ-F8_aIHBLyMz1QJPMVOkFAs3xXvn6fVtipwz3SecLoq0SWV-629UKpAoX-4D0p58ZJpoCatw9kJ-QUBp304i_uIsGHql1l22P0JI5BO367s2yxxyM00ztE"
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/f0a0d822-d2f2-4713-9eec-18fe48f142ef/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff0a0d822-d2f2-4713-9eec-18fe48f142ef%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9rdcoac6ht02",
+          "embedUrl": "https://www.mp4upload.com/embed-9rdcoac6ht02.html"
         }
       ]
     },
     {
-      "number": 2.0,
-      "title": "Episode 2",
+      "number": 2,
+      "title": "Kolektor",
       "duration": "24m",
-      "synopsis": "Battle Spirits [Re] Zekkai no Kuu — Episode 2.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyabuYJKqSyqXqqQ-F8_aIHBLyMz1QJPMVOkFAs3xXvn6fVtipwz3SecLoq0SWV-629UKpAoX-4D0p58ZJpoCatw9kJ-QUBp304i_uIsGHql1l22P0JI5BO367s2yxxyM00ztE",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyabuYJKqSyqXqqQ-F8_aIHBLyMz1QJPMVOkFAs3xXvn6fVtipwz3SecLoq0SWV-629UKpAoX-4D0p58ZJpoCatw9kJ-QUBp304i_uIsGHql1l22P0JI5BO367s2yxxyM00ztE",
+      "synopsis": "Ku terjebak dalam berbagai skema saat mencoba melindungi temannya dari pemburu kartu.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/1v1Ia6uu8qAX6hZ3M9222pP1Oi9.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F42da9247-fff6-4dde-a5dd-dbd654e28321%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F42da9247-fff6-4dde-a5dd-dbd654e28321%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyabuYJKqSyqXqqQ-F8_aIHBLyMz1QJPMVOkFAs3xXvn6fVtipwz3SecLoq0SWV-629UKpAoX-4D0p58ZJpoCatw9kJ-QUBp304i_uIsGHql1l22P0JI5BO367s2yxxyM00ztE",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyabuYJKqSyqXqqQ-F8_aIHBLyMz1QJPMVOkFAs3xXvn6fVtipwz3SecLoq0SWV-629UKpAoX-4D0p58ZJpoCatw9kJ-QUBp304i_uIsGHql1l22P0JI5BO367s2yxxyM00ztE"
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/42da9247-fff6-4dde-a5dd-dbd654e28321/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F42da9247-fff6-4dde-a5dd-dbd654e28321%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/7x8k45pm9pc4",
+          "embedUrl": "https://www.mp4upload.com/embed-7x8k45pm9pc4.html"
         }
       ]
     },
     {
-      "number": 3.0,
-      "title": "Episode 3",
+      "number": 3,
+      "title": "Pemain",
       "duration": "24m",
-      "synopsis": "Battle Spirits [Re] Zekkai no Kuu — Episode 3.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyabuYJKqSyqXqqQ-F8_aIHBLyMz1QJPMVOkFAs3xXvn6fVtipwz3SecLoq0SWV-629UKpAoX-4D0p58ZJpoCatw9kJ-QUBp304i_uIsGHql1l22P0JI5BO367s2yxxyM00ztE",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyabuYJKqSyqXqqQ-F8_aIHBLyMz1QJPMVOkFAs3xXvn6fVtipwz3SecLoq0SWV-629UKpAoX-4D0p58ZJpoCatw9kJ-QUBp304i_uIsGHql1l22P0JI5BO367s2yxxyM00ztE",
+      "synopsis": "Ku dihadapkan pada pertempuran untuk mempertahankan peninggalan suci Kuil Bashin.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/zvYVsPV2NJQb6NBLepLeThxpUkq.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faba04005-0909-4d1f-ba56-521a1e1baa0b%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faba04005-0909-4d1f-ba56-521a1e1baa0b%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyabuYJKqSyqXqqQ-F8_aIHBLyMz1QJPMVOkFAs3xXvn6fVtipwz3SecLoq0SWV-629UKpAoX-4D0p58ZJpoCatw9kJ-QUBp304i_uIsGHql1l22P0JI5BO367s2yxxyM00ztE",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyabuYJKqSyqXqqQ-F8_aIHBLyMz1QJPMVOkFAs3xXvn6fVtipwz3SecLoq0SWV-629UKpAoX-4D0p58ZJpoCatw9kJ-QUBp304i_uIsGHql1l22P0JI5BO367s2yxxyM00ztE"
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/aba04005-0909-4d1f-ba56-521a1e1baa0b/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faba04005-0909-4d1f-ba56-521a1e1baa0b%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/fp7sz8usrbnx",
+          "embedUrl": "https://www.mp4upload.com/embed-fp7sz8usrbnx.html"
         }
       ]
     },
     {
-      "number": 4.0,
-      "title": "Episode 4",
+      "number": 4,
+      "title": "Yang Satu Bernyanyi, Yang Lain Tidak",
       "duration": "24m",
-      "synopsis": "Battle Spirits [Re] Zekkai no Kuu — Episode 4.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxc4ElBefRD0pBXj-IXFaqOIvsEbN8NfO9dLUjVBhmFZzdiOuOd8yerd32ztf7WZvzV8RSkPFgcXGm0v65vauzfzGaD6wpQCLsZSUS7NulklWWs81Xg_yVUJD7Jwpg6vPa-MAU",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxc4ElBefRD0pBXj-IXFaqOIvsEbN8NfO9dLUjVBhmFZzdiOuOd8yerd32ztf7WZvzV8RSkPFgcXGm0v65vauzfzGaD6wpQCLsZSUS7NulklWWs81Xg_yVUJD7Jwpg6vPa-MAU",
+      "synopsis": "Shie, teman Ku dan anak-anaknya, memiliki ibu yang tidak ingin dia bermain Battle Spirits...",
+      "thumbnail": "https://image.tmdb.org/t/p/original/xMXRV0SW7A9JKD1J83wkwbUox7n.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F584e5a71-d39f-4e91-a13c-30f576b8442d%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F584e5a71-d39f-4e91-a13c-30f576b8442d%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/584e5a71-d39f-4e91-a13c-30f576b8442d/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F584e5a71-d39f-4e91-a13c-30f576b8442d%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/nlc62pnrv8b3",
+          "embedUrl": "https://www.mp4upload.com/embed-nlc62pnrv8b3.html"
+        },
         {
           "serverName": "Video",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxc4ElBefRD0pBXj-IXFaqOIvsEbN8NfO9dLUjVBhmFZzdiOuOd8yerd32ztf7WZvzV8RSkPFgcXGm0v65vauzfzGaD6wpQCLsZSUS7NulklWWs81Xg_yVUJD7Jwpg6vPa-MAU",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxc4ElBefRD0pBXj-IXFaqOIvsEbN8NfO9dLUjVBhmFZzdiOuOd8yerd32ztf7WZvzV8RSkPFgcXGm0v65vauzfzGaD6wpQCLsZSUS7NulklWWs81Xg_yVUJD7Jwpg6vPa-MAU"
         }
       ]
     },
     {
-      "number": 5.0,
-      "title": "Episode 5",
+      "number": 5,
+      "title": "Cermin",
       "duration": "24m",
-      "synopsis": "Battle Spirits [Re] Zekkai no Kuu — Episode 5.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxQgxJHG3ZbmdPlmtowrEGHgcGvHqfbmb-t0hnH7eir68aiZfhOKzrhG_Jzw0pGFd419JGUt6PUxervEBckoNBBiPhtsRkjRy_QZtZ2olF-cv7N8dCK3Dxh21KVBS5dGSJqVc0",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxQgxJHG3ZbmdPlmtowrEGHgcGvHqfbmb-t0hnH7eir68aiZfhOKzrhG_Jzw0pGFd419JGUt6PUxervEBckoNBBiPhtsRkjRy_QZtZ2olF-cv7N8dCK3Dxh21KVBS5dGSJqVc0",
+      "synopsis": "Ku dan Zetsu mengalami pertemuan misterius saat mencoba menyerahkan pedang.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/kkfcRWap0DmPT8HYTzuMYmzlAlw.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc890ca68-dfcb-4710-8235-7b802a562e15%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc890ca68-dfcb-4710-8235-7b802a562e15%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/c890ca68-dfcb-4710-8235-7b802a562e15/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc890ca68-dfcb-4710-8235-7b802a562e15%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/wnwaq3msqk6k",
+          "embedUrl": "https://www.mp4upload.com/embed-wnwaq3msqk6k.html"
+        },
         {
           "serverName": "Video",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxQgxJHG3ZbmdPlmtowrEGHgcGvHqfbmb-t0hnH7eir68aiZfhOKzrhG_Jzw0pGFd419JGUt6PUxervEBckoNBBiPhtsRkjRy_QZtZ2olF-cv7N8dCK3Dxh21KVBS5dGSJqVc0",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxQgxJHG3ZbmdPlmtowrEGHgcGvHqfbmb-t0hnH7eir68aiZfhOKzrhG_Jzw0pGFd419JGUt6PUxervEBckoNBBiPhtsRkjRy_QZtZ2olF-cv7N8dCK3Dxh21KVBS5dGSJqVc0"
         }
       ]
     },
     {
-      "number": 6.0,
-      "title": "Episode 6",
+      "number": 6,
+      "title": "Anda Hanya Hidup Sekali",
       "duration": "24m",
-      "synopsis": "Battle Spirits [Re] Zekkai no Kuu — Episode 6.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwGyVMzIolJG6kWX3deOS7oc3ZBECRhOwe6o8IUaN33f6dGZGRMKGI_78Qiq02LhaHVtdSURfhfa6r_U_YeUd8N519YTsZkRNIHi4qBJHB1B7Xx6t7PKSm3YsrRH94R76Lm_2mj",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwGyVMzIolJG6kWX3deOS7oc3ZBECRhOwe6o8IUaN33f6dGZGRMKGI_78Qiq02LhaHVtdSURfhfa6r_U_YeUd8N519YTsZkRNIHi4qBJHB1B7Xx6t7PKSm3YsrRH94R76Lm_2mj",
+      "synopsis": "Takasugi kehabisan darah saat bertarung melawan Zetsu untuk membalas dendam.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/AtkoS6LPHBJJck4wi5XEbn3CRKk.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a62fad6-ba3e-4bbf-a482-0d6b4169308f%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a62fad6-ba3e-4bbf-a482-0d6b4169308f%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/5a62fad6-ba3e-4bbf-a482-0d6b4169308f/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a62fad6-ba3e-4bbf-a482-0d6b4169308f%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/510BFLHhh",
+          "embedUrl": "https://player.abyssplayer.com/510BFLHhh"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/guba6y21frgz",
+          "embedUrl": "https://www.mp4upload.com/embed-guba6y21frgz.html"
+        },
         {
           "serverName": "Video",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwGyVMzIolJG6kWX3deOS7oc3ZBECRhOwe6o8IUaN33f6dGZGRMKGI_78Qiq02LhaHVtdSURfhfa6r_U_YeUd8N519YTsZkRNIHi4qBJHB1B7Xx6t7PKSm3YsrRH94R76Lm_2mj",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwGyVMzIolJG6kWX3deOS7oc3ZBECRhOwe6o8IUaN33f6dGZGRMKGI_78Qiq02LhaHVtdSURfhfa6r_U_YeUd8N519YTsZkRNIHi4qBJHB1B7Xx6t7PKSm3YsrRH94R76Lm_2mj"
         }
       ]
     },
     {
-      "number": 7.0,
-      "title": "Episode 7",
+      "number": 7,
+      "title": "Memiliki dan Tidak Memiliki",
       "duration": "24m",
-      "synopsis": "Battle Spirits [Re] Zekkai no Kuu — Episode 7.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzqmTTNo22lT9TgU9sFF9WTyA82TW798PJQfhZdiiaC81yLTqdu62dGvpRi5oYn-BMMg1li_LOo7sqqRdRdyYu6bg1GK4Nxh_GF-FQymo6MHTMuqz9oWLY8RgioREUaX6tl2Rg6",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzqmTTNo22lT9TgU9sFF9WTyA82TW798PJQfhZdiiaC81yLTqdu62dGvpRi5oYn-BMMg1li_LOo7sqqRdRdyYu6bg1GK4Nxh_GF-FQymo6MHTMuqz9oWLY8RgioREUaX6tl2Rg6",
+      "synopsis": "Setelah pertandingan Battle Spirits yang mematikan antara Zetsu dan Takasugi, rekan-rekan Takasugi mengunjungi Kuil Bashin.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/6Pmd7VTNKrdwFlgGY6cwPI5C0kp.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F82681339-b009-4dc4-981b-8cffe011ef4a%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F82681339-b009-4dc4-981b-8cffe011ef4a%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Video",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/82681339-b009-4dc4-981b-8cffe011ef4a/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F82681339-b009-4dc4-981b-8cffe011ef4a%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzqmTTNo22lT9TgU9sFF9WTyA82TW798PJQfhZdiiaC81yLTqdu62dGvpRi5oYn-BMMg1li_LOo7sqqRdRdyYu6bg1GK4Nxh_GF-FQymo6MHTMuqz9oWLY8RgioREUaX6tl2Rg6",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzqmTTNo22lT9TgU9sFF9WTyA82TW798PJQfhZdiiaC81yLTqdu62dGvpRi5oYn-BMMg1li_LOo7sqqRdRdyYu6bg1GK4Nxh_GF-FQymo6MHTMuqz9oWLY8RgioREUaX6tl2Rg6"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/tWs6-ehl0",
+          "embedUrl": "https://player.abyssplayer.com/tWs6-ehl0"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/j530hawj7epu",
+          "embedUrl": "https://www.mp4upload.com/embed-j530hawj7epu.html"
         }
       ]
     },
     {
-      "number": 8.0,
-      "title": "Episode 8",
+      "number": 8,
+      "title": "Masukkan Naga",
       "duration": "24m",
-      "synopsis": "Battle Spirits [Re] Zekkai no Kuu — Episode 8.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzqmTTNo22lT9TgU9sFF9WTyA82TW798PJQfhZdiiaC81yLTqdu62dGvpRi5oYn-BMMg1li_LOo7sqqRdRdyYu6bg1GK4Nxh_GF-FQymo6MHTMuqz9oWLY8RgioREUaX6tl2Rg6",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzqmTTNo22lT9TgU9sFF9WTyA82TW798PJQfhZdiiaC81yLTqdu62dGvpRi5oYn-BMMg1li_LOo7sqqRdRdyYu6bg1GK4Nxh_GF-FQymo6MHTMuqz9oWLY8RgioREUaX6tl2Rg6",
+      "synopsis": "Zetsu tiba di Kyotow dan bertemu dengan kawan lama yang berubah menjadi musuh dan musuh lama berubah menjadi sekutu.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/wwRuN0vXiAPuJvwMXI8DgBgmCl1.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa2a1308a-6881-4412-8c56-f485f8795a30%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa2a1308a-6881-4412-8c56-f485f8795a30%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Video",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/a2a1308a-6881-4412-8c56-f485f8795a30/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa2a1308a-6881-4412-8c56-f485f8795a30%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzqmTTNo22lT9TgU9sFF9WTyA82TW798PJQfhZdiiaC81yLTqdu62dGvpRi5oYn-BMMg1li_LOo7sqqRdRdyYu6bg1GK4Nxh_GF-FQymo6MHTMuqz9oWLY8RgioREUaX6tl2Rg6",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzqmTTNo22lT9TgU9sFF9WTyA82TW798PJQfhZdiiaC81yLTqdu62dGvpRi5oYn-BMMg1li_LOo7sqqRdRdyYu6bg1GK4Nxh_GF-FQymo6MHTMuqz9oWLY8RgioREUaX6tl2Rg6"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/pkCUh-c8N",
+          "embedUrl": "https://player.abyssplayer.com/pkCUh-c8N"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/yq0nvfav57ka",
+          "embedUrl": "https://www.mp4upload.com/embed-yq0nvfav57ka.html"
         }
       ]
     },
     {
-      "number": 9.0,
+      "number": 9,
       "title": "Episode 9",
       "duration": "24m",
       "synopsis": "Battle Spirits [Re] Zekkai no Kuu — Episode 9.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dz2s271hbt1ar0RAaqsXyDLqqiKwp3ElC3ifCESzh9pME4u8lFzW3-UWqnOOWQ-KFelL8bYBGI5a4VJHdxRLTqUlU9g9XctzxuP7BseTX5RNgmCBuHV-lsyP4gxoqVsqyY8Grs",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz2s271hbt1ar0RAaqsXyDLqqiKwp3ElC3ifCESzh9pME4u8lFzW3-UWqnOOWQ-KFelL8bYBGI5a4VJHdxRLTqUlU9g9XctzxuP7BseTX5RNgmCBuHV-lsyP4gxoqVsqyY8Grs",
+      "thumbnail": "https://a2.mp4upload.com/i/03173/3fbrx6qgix55.jpg",
+      "url": "https://www.mp4upload.com/embed-3fbrx6qgix55.html",
+      "embedUrl": "https://www.mp4upload.com/embed-3fbrx6qgix55.html",
       "servers": [
         {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dz2s271hbt1ar0RAaqsXyDLqqiKwp3ElC3ifCESzh9pME4u8lFzW3-UWqnOOWQ-KFelL8bYBGI5a4VJHdxRLTqUlU9g9XctzxuP7BseTX5RNgmCBuHV-lsyP4gxoqVsqyY8Grs",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz2s271hbt1ar0RAaqsXyDLqqiKwp3ElC3ifCESzh9pME4u8lFzW3-UWqnOOWQ-KFelL8bYBGI5a4VJHdxRLTqUlU9g9XctzxuP7BseTX5RNgmCBuHV-lsyP4gxoqVsqyY8Grs"
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/3fbrx6qgix55",
+          "embedUrl": "https://www.mp4upload.com/embed-3fbrx6qgix55.html"
         }
       ]
     },
     {
-      "number": 10.0,
+      "number": 10,
       "title": "Episode 10",
       "duration": "24m",
       "synopsis": "Battle Spirits [Re] Zekkai no Kuu — Episode 10.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dz2s271hbt1ar0RAaqsXyDLqqiKwp3ElC3ifCESzh9pME4u8lFzW3-UWqnOOWQ-KFelL8bYBGI5a4VJHdxRLTqUlU9g9XctzxuP7BseTX5RNgmCBuHV-lsyP4gxoqVsqyY8Grs",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz2s271hbt1ar0RAaqsXyDLqqiKwp3ElC3ifCESzh9pME4u8lFzW3-UWqnOOWQ-KFelL8bYBGI5a4VJHdxRLTqUlU9g9XctzxuP7BseTX5RNgmCBuHV-lsyP4gxoqVsqyY8Grs",
+      "thumbnail": "https://a4.mp4upload.com/i/03194/temqpwip6sxf.jpg",
+      "url": "https://www.mp4upload.com/embed-temqpwip6sxf.html",
+      "embedUrl": "https://www.mp4upload.com/embed-temqpwip6sxf.html",
       "servers": [
         {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dz2s271hbt1ar0RAaqsXyDLqqiKwp3ElC3ifCESzh9pME4u8lFzW3-UWqnOOWQ-KFelL8bYBGI5a4VJHdxRLTqUlU9g9XctzxuP7BseTX5RNgmCBuHV-lsyP4gxoqVsqyY8Grs",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz2s271hbt1ar0RAaqsXyDLqqiKwp3ElC3ifCESzh9pME4u8lFzW3-UWqnOOWQ-KFelL8bYBGI5a4VJHdxRLTqUlU9g9XctzxuP7BseTX5RNgmCBuHV-lsyP4gxoqVsqyY8Grs"
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/temqpwip6sxf",
+          "embedUrl": "https://www.mp4upload.com/embed-temqpwip6sxf.html"
         }
       ]
     },
     {
-      "number": 11.0,
+      "number": 11,
       "title": "11 Battle Spirits [Re]: Zekkai no Kuu Episode 11 Subtitle Indonesia Sub December 22, 2026",
       "duration": "24m",
       "synopsis": "Battle Spirits [Re] Zekkai no Kuu — 11 Battle Spirits [Re]: Zekkai no Kuu Episode 11 Subtitle Indonesia Sub December 22, 2026",
       "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187990-tNyQPmr9TkYi.png",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dx-HkzpMbZn9UmKXvW3m62TuqooI8pxdCrBWX3FVfP9VcVMjdyJV5gw717XJeRTeKAuW1lJgaJD6xCx5-W7eWNTH9FyMyEp4Mk8YDip7WRehifoofjJV0Tj9VS73sytcG0jI3s",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx-HkzpMbZn9UmKXvW3m62TuqooI8pxdCrBWX3FVfP9VcVMjdyJV5gw717XJeRTeKAuW1lJgaJD6xCx5-W7eWNTH9FyMyEp4Mk8YDip7WRehifoofjJV0Tj9VS73sytcG0jI3s",
+      "url": "https://www.mp4upload.com/embed-s0x0vqw368bp.html",
+      "embedUrl": "https://www.mp4upload.com/embed-s0x0vqw368bp.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/s0x0vqw368bp",
+          "embedUrl": "https://www.mp4upload.com/embed-s0x0vqw368bp.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dx-HkzpMbZn9UmKXvW3m62TuqooI8pxdCrBWX3FVfP9VcVMjdyJV5gw717XJeRTeKAuW1lJgaJD6xCx5-W7eWNTH9FyMyEp4Mk8YDip7WRehifoofjJV0Tj9VS73sytcG0jI3s",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx-HkzpMbZn9UmKXvW3m62TuqooI8pxdCrBWX3FVfP9VcVMjdyJV5gw717XJeRTeKAuW1lJgaJD6xCx5-W7eWNTH9FyMyEp4Mk8YDip7WRehifoofjJV0Tj9VS73sytcG0jI3s"
         }

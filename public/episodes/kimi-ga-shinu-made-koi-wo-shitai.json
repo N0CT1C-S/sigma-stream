@@ -4,221 +4,663 @@
   "total": 13,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "Kimi ga Shinu made Koi wo Shitai Episode 1 Subtitle Indonesia",
+      "number": 1,
+      "title": "Episode 1",
       "duration": "24m",
       "synopsis": "Kimi ga Shinu made Koi wo Shitai — Kimi ga Shinu made Koi wo Shitai Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/06/158429.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwfj44Wb1QrtyzwDo4FwrGEOxqIx4--jNe5f5GDxXytKW7rSogbphQztgGwMBnabHS8sMIl6525rsGdp1Zk6gQgWDl7aXEhL_gA9NiPT9OJ6uM13YNUKFSGgQEZ70d2yMp94Nc&origin=odgoingthree.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwfj44Wb1QrtyzwDo4FwrGEOxqIx4--jNe5f5GDxXytKW7rSogbphQztgGwMBnabHS8sMIl6525rsGdp1Zk6gQgWDl7aXEhL_gA9NiPT9OJ6uM13YNUKFSGgQEZ70d2yMp94Nc&origin=odgoingthree.blogspot.com",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/b8c58c11-06ca-4cbf-932e-ca2e523f1d99/thumbnail.jpg",
+      "url": "https://www.mp4upload.com/embed-vhhy2ilawtqg.html",
+      "embedUrl": "https://www.mp4upload.com/embed-vhhy2ilawtqg.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/89f6-1782223338192.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/89f6-1782223338192.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/vhhy2ilawtqg",
+          "embedUrl": "https://www.mp4upload.com/embed-vhhy2ilawtqg.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ejufgse6ot8o",
+          "embedUrl": "https://www.mp4upload.com/embed-ejufgse6ot8o.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/6qrapnj3lloy",
+          "embedUrl": "https://www.mp4upload.com/embed-6qrapnj3lloy.html"
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwfj44Wb1QrtyzwDo4FwrGEOxqIx4--jNe5f5GDxXytKW7rSogbphQztgGwMBnabHS8sMIl6525rsGdp1Zk6gQgWDl7aXEhL_gA9NiPT9OJ6uM13YNUKFSGgQEZ70d2yMp94Nc&origin=odgoingthree.blogspot.com",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwfj44Wb1QrtyzwDo4FwrGEOxqIx4--jNe5f5GDxXytKW7rSogbphQztgGwMBnabHS8sMIl6525rsGdp1Zk6gQgWDl7aXEhL_gA9NiPT9OJ6uM13YNUKFSGgQEZ70d2yMp94Nc&origin=odgoingthree.blogspot.com"
         }
       ]
     },
     {
-      "number": 2.0,
-      "title": "Kimi ga Shinu made Koi wo Shitai Episode 2 Subtitle Indonesia",
+      "number": 2,
+      "title": "Itu Menyakitkan",
       "duration": "24m",
-      "synopsis": "Kimi ga Shinu made Koi wo Shitai — Kimi ga Shinu made Koi wo Shitai Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/06/158429.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dy2gKdcRgYM-RKR_4XIueOWNoklq0uTzqEQRBHbnqHW1PbPRqcKOrJcnL3EDNCyjGZXNmOmaw2u-cSeW4TP0teMAHeyfsqz8yeKh8bO4arY16dRWdaZhxG1ltJESGam4LqJuQ&origin=odgoingthree.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy2gKdcRgYM-RKR_4XIueOWNoklq0uTzqEQRBHbnqHW1PbPRqcKOrJcnL3EDNCyjGZXNmOmaw2u-cSeW4TP0teMAHeyfsqz8yeKh8bO4arY16dRWdaZhxG1ltJESGam4LqJuQ&origin=odgoingthree.blogspot.com",
+      "synopsis": "Sheena, Mimi, dan teman sekelas mereka dikirim ke hutan untuk melawan 100 musuh ajaib dalam latihan tempur.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/q8q13RnxFH67tNJxcUQIQFJhzhu.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a15267d-d0c4-44d9-bf41-9521fff8c6a4%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a15267d-d0c4-44d9-bf41-9521fff8c6a4%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/3a15267d-d0c4-44d9-bf41-9521fff8c6a4/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a15267d-d0c4-44d9-bf41-9521fff8c6a4%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/21r5gs5s7zno",
+          "embedUrl": "https://www.mp4upload.com/embed-21r5gs5s7zno.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/oj8stkkhsd9k",
+          "embedUrl": "https://www.mp4upload.com/embed-oj8stkkhsd9k.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/hdebwa8i6dwb",
+          "embedUrl": "https://www.mp4upload.com/embed-hdebwa8i6dwb.html"
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dy2gKdcRgYM-RKR_4XIueOWNoklq0uTzqEQRBHbnqHW1PbPRqcKOrJcnL3EDNCyjGZXNmOmaw2u-cSeW4TP0teMAHeyfsqz8yeKh8bO4arY16dRWdaZhxG1ltJESGam4LqJuQ&origin=odgoingthree.blogspot.com",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy2gKdcRgYM-RKR_4XIueOWNoklq0uTzqEQRBHbnqHW1PbPRqcKOrJcnL3EDNCyjGZXNmOmaw2u-cSeW4TP0teMAHeyfsqz8yeKh8bO4arY16dRWdaZhxG1ltJESGam4LqJuQ&origin=odgoingthree.blogspot.com"
         }
       ]
     },
     {
-      "number": 3.0,
-      "title": "Kimi ga Shinu made Koi wo Shitai Episode 3 Subtitle Indonesia",
+      "number": 3,
+      "title": "Teman-teman",
       "duration": "24m",
-      "synopsis": "Kimi ga Shinu made Koi wo Shitai — Kimi ga Shinu made Koi wo Shitai Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/06/158429.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxCSNQFgD_e3JeKS9-vzLCeUDfVrwDh8r5bFjEavgfEy1mSUOpvBbLdSYrsQ_IrS1CzPuLRHmxHl8V2a2meHFZxFm_iVzl3iA4_AbK9sSxbr242y_yi32EcdgvYPmsEdHZm9LE&origin=odongoing2deredesu.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxCSNQFgD_e3JeKS9-vzLCeUDfVrwDh8r5bFjEavgfEy1mSUOpvBbLdSYrsQ_IrS1CzPuLRHmxHl8V2a2meHFZxFm_iVzl3iA4_AbK9sSxbr242y_yi32EcdgvYPmsEdHZm9LE&origin=odongoing2deredesu.blogspot.com",
+      "synopsis": "Setelah Sheena menyadari bahwa dia ingin berteman dengan Mimi, Mimi memutuskan untuk berbagi rahasia penting dengannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/ny8ltLGRKOFdMcNDHMEHfciqBGM.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fea633e47-7a90-473d-948f-3f74b4aa15ee%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fea633e47-7a90-473d-948f-3f74b4aa15ee%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/ea633e47-7a90-473d-948f-3f74b4aa15ee/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fea633e47-7a90-473d-948f-3f74b4aa15ee%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/vm516ci50e6d",
+          "embedUrl": "https://www.mp4upload.com/embed-vm516ci50e6d.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/k9zzmxc1y3fv",
+          "embedUrl": "https://www.mp4upload.com/embed-k9zzmxc1y3fv.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mb0w8uiojbni",
+          "embedUrl": "https://www.mp4upload.com/embed-mb0w8uiojbni.html"
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxCSNQFgD_e3JeKS9-vzLCeUDfVrwDh8r5bFjEavgfEy1mSUOpvBbLdSYrsQ_IrS1CzPuLRHmxHl8V2a2meHFZxFm_iVzl3iA4_AbK9sSxbr242y_yi32EcdgvYPmsEdHZm9LE&origin=odongoing2deredesu.blogspot.com",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxCSNQFgD_e3JeKS9-vzLCeUDfVrwDh8r5bFjEavgfEy1mSUOpvBbLdSYrsQ_IrS1CzPuLRHmxHl8V2a2meHFZxFm_iVzl3iA4_AbK9sSxbr242y_yi32EcdgvYPmsEdHZm9LE&origin=odongoing2deredesu.blogspot.com"
         }
       ]
     },
     {
-      "number": 4.0,
-      "title": "Kimi ga Shinu made Koi wo Shitai Episode 4 Subtitle Indonesia",
+      "number": 4,
+      "title": "Kaki tangan",
       "duration": "24m",
-      "synopsis": "Kimi ga Shinu made Koi wo Shitai — Kimi ga Shinu made Koi wo Shitai Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/06/158429.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dy2NVxopB4Mx6m6xuYUa0HTGHqGaPo20_PMPKTLL4ODebyl3NE6ElsNG_WOCMBbTpG3BC7vIMTkcwYcG8l-933o4eqKIWwtVR9xDuYH7KY7S9FUGYeiO5jZRA0adk2f88d2TIoM&origin=desudesudesuongosdesu.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy2NVxopB4Mx6m6xuYUa0HTGHqGaPo20_PMPKTLL4ODebyl3NE6ElsNG_WOCMBbTpG3BC7vIMTkcwYcG8l-933o4eqKIWwtVR9xDuYH7KY7S9FUGYeiO5jZRA0adk2f88d2TIoM&origin=desudesudesuongosdesu.blogspot.com",
+      "synopsis": "Sheena mencoba mempelajari lebih lanjut tentang kondisi Mimi tetapi dihadang oleh Ms. Fran dan bersumpah untuk merahasiakannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/CgcPCeP0iYm7V7eEoFW4tv4FEU.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb259f4b-be57-49a7-9b52-c4eca1638898%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb259f4b-be57-49a7-9b52-c4eca1638898%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/fb259f4b-be57-49a7-9b52-c4eca1638898/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb259f4b-be57-49a7-9b52-c4eca1638898%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/efczp25mv84v",
+          "embedUrl": "https://www.mp4upload.com/embed-efczp25mv84v.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1so68lb35u3p",
+          "embedUrl": "https://www.mp4upload.com/embed-1so68lb35u3p.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/r2iraypqelkr",
+          "embedUrl": "https://www.mp4upload.com/embed-r2iraypqelkr.html"
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dy2NVxopB4Mx6m6xuYUa0HTGHqGaPo20_PMPKTLL4ODebyl3NE6ElsNG_WOCMBbTpG3BC7vIMTkcwYcG8l-933o4eqKIWwtVR9xDuYH7KY7S9FUGYeiO5jZRA0adk2f88d2TIoM&origin=desudesudesuongosdesu.blogspot.com",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy2NVxopB4Mx6m6xuYUa0HTGHqGaPo20_PMPKTLL4ODebyl3NE6ElsNG_WOCMBbTpG3BC7vIMTkcwYcG8l-933o4eqKIWwtVR9xDuYH7KY7S9FUGYeiO5jZRA0adk2f88d2TIoM&origin=desudesudesuongosdesu.blogspot.com"
         }
       ]
     },
     {
-      "number": 5.0,
-      "title": "Kimi ga Shinu made Koi wo Shitai Episode 5 Subtitle Indonesia",
+      "number": 5,
+      "title": "Malam Tanpa Akhir",
       "duration": "24m",
-      "synopsis": "Kimi ga Shinu made Koi wo Shitai — Kimi ga Shinu made Koi wo Shitai Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/06/158429.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzBbGtBvDuBNEN7DW0-xWJMQ0mZibXKNb2XKSefeTlZ4xcBtM_amwyesH8byxPHygTLeuXTI22nxqudcpurPfibVpO2VVnYmYWy3Ls70LxQdzbA6pNWqdQIW7oi6LLRNXwaGUgL&origin=odongoing2deredesu.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzBbGtBvDuBNEN7DW0-xWJMQ0mZibXKNb2XKSefeTlZ4xcBtM_amwyesH8byxPHygTLeuXTI22nxqudcpurPfibVpO2VVnYmYWy3Ls70LxQdzbA6pNWqdQIW7oi6LLRNXwaGUgL&origin=odongoing2deredesu.blogspot.com",
+      "synopsis": "Sheena kesulitan memahami kutukan misterius Mimi dan sikapnya yang tampak acuh tak acuh terhadap perang.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/iLpCR0wRDEROjPM1v3Zjf5FY3ie.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7487967d-5c73-4044-9ecb-a5a2abb52eaf%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7487967d-5c73-4044-9ecb-a5a2abb52eaf%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/7487967d-5c73-4044-9ecb-a5a2abb52eaf/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7487967d-5c73-4044-9ecb-a5a2abb52eaf%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1fzvfeu2mqt0",
+          "embedUrl": "https://www.mp4upload.com/embed-1fzvfeu2mqt0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0h8bc9649gwx",
+          "embedUrl": "https://www.mp4upload.com/embed-0h8bc9649gwx.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/bd9zfhxtjuqp",
+          "embedUrl": "https://www.mp4upload.com/embed-bd9zfhxtjuqp.html"
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzBbGtBvDuBNEN7DW0-xWJMQ0mZibXKNb2XKSefeTlZ4xcBtM_amwyesH8byxPHygTLeuXTI22nxqudcpurPfibVpO2VVnYmYWy3Ls70LxQdzbA6pNWqdQIW7oi6LLRNXwaGUgL&origin=odongoing2deredesu.blogspot.com",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzBbGtBvDuBNEN7DW0-xWJMQ0mZibXKNb2XKSefeTlZ4xcBtM_amwyesH8byxPHygTLeuXTI22nxqudcpurPfibVpO2VVnYmYWy3Ls70LxQdzbA6pNWqdQIW7oi6LLRNXwaGUgL&origin=odongoing2deredesu.blogspot.com"
         }
       ]
     },
     {
-      "number": 6.0,
-      "title": "Kimi ga Shinu made Koi wo Shitai Episode 6 Subtitle Indonesia",
+      "number": 6,
+      "title": "Selamat Datang di rumah",
       "duration": "24m",
-      "synopsis": "Kimi ga Shinu made Koi wo Shitai — Kimi ga Shinu made Koi wo Shitai Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/06/158429.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyEPDjML21bUegSXFYiinUDpgVdEokCDG29B1APLWU691gAkUGx6ap3g91dERHt5NO38LjbQ1GXSjfsFjd2ogKzjdK8Jm330z0ugC-M5ukHTdDaxvTamu1i83ErHvBONXrF&origin=odongoing2deredesu.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyEPDjML21bUegSXFYiinUDpgVdEokCDG29B1APLWU691gAkUGx6ap3g91dERHt5NO38LjbQ1GXSjfsFjd2ogKzjdK8Jm330z0ugC-M5ukHTdDaxvTamu1i83ErHvBONXrF&origin=odongoing2deredesu.blogspot.com",
+      "synopsis": "Perang meningkat. Saat Mimi merasa tidak cukup, sekolah mengambil keputusan drastis.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/jEDhDg4PJ6W8Z3jlnSaTqEnuAz0.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd27ff4c5-40c8-4cdb-9ce0-b7a98b21e9b5%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd27ff4c5-40c8-4cdb-9ce0-b7a98b21e9b5%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/d27ff4c5-40c8-4cdb-9ce0-b7a98b21e9b5/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd27ff4c5-40c8-4cdb-9ce0-b7a98b21e9b5%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/sjoqynykw8sj",
+          "embedUrl": "https://www.mp4upload.com/embed-sjoqynykw8sj.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/67gnb0bz83ee",
+          "embedUrl": "https://www.mp4upload.com/embed-67gnb0bz83ee.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/3aapiignpdgz",
+          "embedUrl": "https://www.mp4upload.com/embed-3aapiignpdgz.html"
+        },
         {
           "serverName": "[Otakudesu] Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyEPDjML21bUegSXFYiinUDpgVdEokCDG29B1APLWU691gAkUGx6ap3g91dERHt5NO38LjbQ1GXSjfsFjd2ogKzjdK8Jm330z0ugC-M5ukHTdDaxvTamu1i83ErHvBONXrF&origin=odongoing2deredesu.blogspot.com",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyEPDjML21bUegSXFYiinUDpgVdEokCDG29B1APLWU691gAkUGx6ap3g91dERHt5NO38LjbQ1GXSjfsFjd2ogKzjdK8Jm330z0ugC-M5ukHTdDaxvTamu1i83ErHvBONXrF&origin=odongoing2deredesu.blogspot.com"
         }
       ]
     },
     {
-      "number": 7.0,
-      "title": "Kimi ga Shinu made Koi wo Shitai Episode 7 Subtitle Indonesia",
+      "number": 7,
+      "title": "Tidak Takut Lagi",
       "duration": "24m",
-      "synopsis": "Kimi ga Shinu made Koi wo Shitai — Kimi ga Shinu made Koi wo Shitai Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/06/158429.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyfNYwtb50FJpUXMJ0YzGmCvDzqwQNiLGWh4_S8UyAgTpOuwGYjOuPlgFc12RvoWdQdYdlakdcrfa9SkLhx9GG0rxUYSSmB7k4NaLvUUBa5Xs3hVot_JoExa6nmi6m1tlE1Hxhi",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyfNYwtb50FJpUXMJ0YzGmCvDzqwQNiLGWh4_S8UyAgTpOuwGYjOuPlgFc12RvoWdQdYdlakdcrfa9SkLhx9GG0rxUYSSmB7k4NaLvUUBa5Xs3hVot_JoExa6nmi6m1tlE1Hxhi",
+      "synopsis": "Meskipun agak kesulitan selama uji tempurnya melawan Mimi, Seiran dengan sukarela terjun ke pertarungan sebenarnya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/qjqTlsyFNRI6tOqnBHwvygz91If.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a3cfe8c-3f64-4803-8d31-888701188eb4%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a3cfe8c-3f64-4803-8d31-888701188eb4%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/8a3cfe8c-3f64-4803-8d31-888701188eb4/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a3cfe8c-3f64-4803-8d31-888701188eb4%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/07e4geystaew",
+          "embedUrl": "https://www.mp4upload.com/embed-07e4geystaew.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/584ergs2bxjt",
+          "embedUrl": "https://www.mp4upload.com/embed-584ergs2bxjt.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ng4rh8l4jvbs",
+          "embedUrl": "https://www.mp4upload.com/embed-ng4rh8l4jvbs.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyfNYwtb50FJpUXMJ0YzGmCvDzqwQNiLGWh4_S8UyAgTpOuwGYjOuPlgFc12RvoWdQdYdlakdcrfa9SkLhx9GG0rxUYSSmB7k4NaLvUUBa5Xs3hVot_JoExa6nmi6m1tlE1Hxhi",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyfNYwtb50FJpUXMJ0YzGmCvDzqwQNiLGWh4_S8UyAgTpOuwGYjOuPlgFc12RvoWdQdYdlakdcrfa9SkLhx9GG0rxUYSSmB7k4NaLvUUBa5Xs3hVot_JoExa6nmi6m1tlE1Hxhi"
         }
       ]
     },
     {
-      "number": 8.0,
-      "title": "Kimi ga Shinu made Koi wo Shitai Episode 8 Subtitle Indonesia",
+      "number": 8,
+      "title": "saya kembali",
       "duration": "24m",
-      "synopsis": "Kimi ga Shinu made Koi wo Shitai — Kimi ga Shinu made Koi wo Shitai Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/06/158429.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwAbn4CvBLjThp0shEcii4NHS4l2bIPRTitI_Kwk8qbqR8vHuTb5zQx35gRo4bWpRiW0bgtez0vINAjSdY6NV7Ah-yjm6knO3tnkMbsDMl3qiM9YMYpF6fpPVSNnPrnfnhpRzY",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwAbn4CvBLjThp0shEcii4NHS4l2bIPRTitI_Kwk8qbqR8vHuTb5zQx35gRo4bWpRiW0bgtez0vINAjSdY6NV7Ah-yjm6knO3tnkMbsDMl3qiM9YMYpF6fpPVSNnPrnfnhpRzY",
+      "synopsis": "Ari berjuang untuk memproses konsekuensi material dan emosional dari masa jabatan Seiran yang singkat di medan perang.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/uUHEfl2n7z3mkltNRi8iCC8gHBu.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fca10b037-b75b-48aa-9ed6-cf1b6609f772%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fca10b037-b75b-48aa-9ed6-cf1b6609f772%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/ca10b037-b75b-48aa-9ed6-cf1b6609f772/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fca10b037-b75b-48aa-9ed6-cf1b6609f772%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ywjpxehhbc6h",
+          "embedUrl": "https://www.mp4upload.com/embed-ywjpxehhbc6h.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ucpze0kw3gxz",
+          "embedUrl": "https://www.mp4upload.com/embed-ucpze0kw3gxz.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/x7tnybb6ky74",
+          "embedUrl": "https://www.mp4upload.com/embed-x7tnybb6ky74.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwAbn4CvBLjThp0shEcii4NHS4l2bIPRTitI_Kwk8qbqR8vHuTb5zQx35gRo4bWpRiW0bgtez0vINAjSdY6NV7Ah-yjm6knO3tnkMbsDMl3qiM9YMYpF6fpPVSNnPrnfnhpRzY",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwAbn4CvBLjThp0shEcii4NHS4l2bIPRTitI_Kwk8qbqR8vHuTb5zQx35gRo4bWpRiW0bgtez0vINAjSdY6NV7Ah-yjm6knO3tnkMbsDMl3qiM9YMYpF6fpPVSNnPrnfnhpRzY"
         }
       ]
     },
     {
-      "number": 9.0,
-      "title": "Kimi ga Shinu made Koi wo Shitai Episode 9 Subtitle Indonesia",
+      "number": 9,
+      "title": "Sihirku",
       "duration": "24m",
-      "synopsis": "Kimi ga Shinu made Koi wo Shitai — Kimi ga Shinu made Koi wo Shitai Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/06/158429.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dz8AuD5vjjNNRq2gqPRPap4IdS96CiPwDQapxRyyspnaVzL5SE5tb7vvgCevfD1_oOdU1NvYYgWxNABvHTb7E8EVx-rTDlOI_FrOF6G6QSsqKWK2ToDG5ierSVEwKKyMTxT3qQ",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz8AuD5vjjNNRq2gqPRPap4IdS96CiPwDQapxRyyspnaVzL5SE5tb7vvgCevfD1_oOdU1NvYYgWxNABvHTb7E8EVx-rTDlOI_FrOF6G6QSsqKWK2ToDG5ierSVEwKKyMTxT3qQ",
+      "synopsis": "Sheena mengunjungi Bu Fran untuk meminta nasihat tentang cara menggunakan kemampuan magisnya untuk membantu sekolah dan teman-temannya dengan lebih baik.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/kpcziA1v2NlL4yRtp1I5rdm7MTI.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa1ae0a84-84b5-43ea-a728-81e42f9be8dd%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa1ae0a84-84b5-43ea-a728-81e42f9be8dd%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/a1ae0a84-84b5-43ea-a728-81e42f9be8dd/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa1ae0a84-84b5-43ea-a728-81e42f9be8dd%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/gmpmn9zwyas7",
+          "embedUrl": "https://www.mp4upload.com/embed-gmpmn9zwyas7.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/6279nsy48dmj",
+          "embedUrl": "https://www.mp4upload.com/embed-6279nsy48dmj.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/op1516d88qqp",
+          "embedUrl": "https://www.mp4upload.com/embed-op1516d88qqp.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dz8AuD5vjjNNRq2gqPRPap4IdS96CiPwDQapxRyyspnaVzL5SE5tb7vvgCevfD1_oOdU1NvYYgWxNABvHTb7E8EVx-rTDlOI_FrOF6G6QSsqKWK2ToDG5ierSVEwKKyMTxT3qQ",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz8AuD5vjjNNRq2gqPRPap4IdS96CiPwDQapxRyyspnaVzL5SE5tb7vvgCevfD1_oOdU1NvYYgWxNABvHTb7E8EVx-rTDlOI_FrOF6G6QSsqKWK2ToDG5ierSVEwKKyMTxT3qQ"
         }
       ]
     },
     {
-      "number": 10.0,
-      "title": "Kimi ga Shinu made Koi wo Shitai Episode 10 Subtitle Indonesia",
+      "number": 10,
+      "title": "Hari yang Tak Terlupakan",
       "duration": "24m",
-      "synopsis": "Kimi ga Shinu made Koi wo Shitai — Kimi ga Shinu made Koi wo Shitai Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/06/158429.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyu7IIgWxa1bBHNCR3VChry7dWA5PwacOcYnCukOL18lnt4WklbuqVKZraWukzEf73OzHqUuinTrWQRx8hFL14bB7s938ZzeWcOrQ4QqdQEmRn5BscUgT-r-jLULQDJOJBoMeyH",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyu7IIgWxa1bBHNCR3VChry7dWA5PwacOcYnCukOL18lnt4WklbuqVKZraWukzEf73OzHqUuinTrWQRx8hFL14bB7s938ZzeWcOrQ4QqdQEmRn5BscUgT-r-jLULQDJOJBoMeyH",
+      "synopsis": "Saat Sheena terus berupaya meningkatkan sihirnya, dia dan Mimi berkenalan dengan teman sekelas yang agak tertutup.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/v4a6nHewsFIjztICU2HptqjBJLk.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37b435a0-d2e3-4a22-9628-53b2191d27f3%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37b435a0-d2e3-4a22-9628-53b2191d27f3%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/37b435a0-d2e3-4a22-9628-53b2191d27f3/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37b435a0-d2e3-4a22-9628-53b2191d27f3%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xum4s2w0fcog",
+          "embedUrl": "https://www.mp4upload.com/embed-xum4s2w0fcog.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4ngqeambxx33",
+          "embedUrl": "https://www.mp4upload.com/embed-4ngqeambxx33.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/int778p882br",
+          "embedUrl": "https://www.mp4upload.com/embed-int778p882br.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyu7IIgWxa1bBHNCR3VChry7dWA5PwacOcYnCukOL18lnt4WklbuqVKZraWukzEf73OzHqUuinTrWQRx8hFL14bB7s938ZzeWcOrQ4QqdQEmRn5BscUgT-r-jLULQDJOJBoMeyH",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyu7IIgWxa1bBHNCR3VChry7dWA5PwacOcYnCukOL18lnt4WklbuqVKZraWukzEf73OzHqUuinTrWQRx8hFL14bB7s938ZzeWcOrQ4QqdQEmRn5BscUgT-r-jLULQDJOJBoMeyH"
         }
       ]
     },
     {
-      "number": 11.0,
-      "title": "Kimi ga Shinu made Koi wo Shitai Episode 11 Subtitle Indonesia",
+      "number": 11,
+      "title": "Tidak ternoda",
       "duration": "24m",
-      "synopsis": "Kimi ga Shinu made Koi wo Shitai — Kimi ga Shinu made Koi wo Shitai Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/06/158429.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxA92sW0OJX8ghteLmoIi-dnhzsrSYrOTqtM4kLbUy9qhHeavd2r_x3ITdIifBIx4dc8_QsRekK9x01rIgesT4QtSHcgRRmhrtj0yQXFIYfZ8on8EVvgLSiTDFmCbOU-Cl3Xeg",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxA92sW0OJX8ghteLmoIi-dnhzsrSYrOTqtM4kLbUy9qhHeavd2r_x3ITdIifBIx4dc8_QsRekK9x01rIgesT4QtSHcgRRmhrtj0yQXFIYfZ8on8EVvgLSiTDFmCbOU-Cl3Xeg",
+      "synopsis": "Mimi terus dipanggil berperang, tapi Sheena lega karena dia terus pulang tanpa tersentuh.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/vP3deg3rzKI7Sorf1F07yK5O3nx.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F28881c96-7321-45ef-acab-77ae5dc620cd%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F28881c96-7321-45ef-acab-77ae5dc620cd%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/28881c96-7321-45ef-acab-77ae5dc620cd/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F28881c96-7321-45ef-acab-77ae5dc620cd%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/wciqu1072kdt",
+          "embedUrl": "https://www.mp4upload.com/embed-wciqu1072kdt.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/cwg3kinsc3lm",
+          "embedUrl": "https://www.mp4upload.com/embed-cwg3kinsc3lm.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/lvu97166hcnz",
+          "embedUrl": "https://www.mp4upload.com/embed-lvu97166hcnz.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxA92sW0OJX8ghteLmoIi-dnhzsrSYrOTqtM4kLbUy9qhHeavd2r_x3ITdIifBIx4dc8_QsRekK9x01rIgesT4QtSHcgRRmhrtj0yQXFIYfZ8on8EVvgLSiTDFmCbOU-Cl3Xeg",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxA92sW0OJX8ghteLmoIi-dnhzsrSYrOTqtM4kLbUy9qhHeavd2r_x3ITdIifBIx4dc8_QsRekK9x01rIgesT4QtSHcgRRmhrtj0yQXFIYfZ8on8EVvgLSiTDFmCbOU-Cl3Xeg"
         }
       ]
     },
     {
-      "number": 12.0,
-      "title": "Kimi ga Shinu made Koi wo Shitai Episode 12 Subtitle Indonesia",
+      "number": 12,
+      "title": "Seperti Saya",
       "duration": "24m",
-      "synopsis": "Kimi ga Shinu made Koi wo Shitai — Kimi ga Shinu made Koi wo Shitai Episode 12 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/06/158429.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzilVQoLFllo67FufQTomqEvSqQ3sxkHQJkg1t9m77QrvdHB57bxPuCnJnaKADQ5bT5xhWqzz9OgD-f3eGJkSq8fr5XnZm4Br5LsK4mV9HNmixyAiGO7tM61hiOOJwrPR4XqIkE",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzilVQoLFllo67FufQTomqEvSqQ3sxkHQJkg1t9m77QrvdHB57bxPuCnJnaKADQ5bT5xhWqzz9OgD-f3eGJkSq8fr5XnZm4Br5LsK4mV9HNmixyAiGO7tM61hiOOJwrPR4XqIkE",
+      "synopsis": "Sheena dan Mimi mencari cara untuk mencapai pemahaman dan menegaskan kembali persahabatan mereka setelah bertengkar.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/szpAzhhax1mwdmG23Xcr6dV0nlx.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2c711fbb-61c2-4ae5-902e-630627c1fef9%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2c711fbb-61c2-4ae5-902e-630627c1fef9%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/2c711fbb-61c2-4ae5-902e-630627c1fef9/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2c711fbb-61c2-4ae5-902e-630627c1fef9%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/qzwgktkhqz1s",
+          "embedUrl": "https://www.mp4upload.com/embed-qzwgktkhqz1s.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/czx87f60yb0l",
+          "embedUrl": "https://www.mp4upload.com/embed-czx87f60yb0l.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/knl0df3mtqb2",
+          "embedUrl": "https://www.mp4upload.com/embed-knl0df3mtqb2.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzilVQoLFllo67FufQTomqEvSqQ3sxkHQJkg1t9m77QrvdHB57bxPuCnJnaKADQ5bT5xhWqzz9OgD-f3eGJkSq8fr5XnZm4Br5LsK4mV9HNmixyAiGO7tM61hiOOJwrPR4XqIkE",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzilVQoLFllo67FufQTomqEvSqQ3sxkHQJkg1t9m77QrvdHB57bxPuCnJnaKADQ5bT5xhWqzz9OgD-f3eGJkSq8fr5XnZm4Br5LsK4mV9HNmixyAiGO7tM61hiOOJwrPR4XqIkE"
         }
       ]
     },
     {
-      "number": 13.0,
-      "title": "Kimi ga Shinu made Koi wo Shitai Episode 13 (End) Subtitle Indonesia",
+      "number": 13,
+      "title": "Aku merindukanmu",
       "duration": "24m",
-      "synopsis": "Kimi ga Shinu made Koi wo Shitai — Kimi ga Shinu made Koi wo Shitai Episode 13 (End) Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/06/158429.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyIK8GQ7G2CrS7IYOKpBBmXjXBGHHlw8rSW0HfRi1RyvKUpjvadJm0HL9wHYBa6D8oopX4E78DOTl-Wy_7uH1VT6dJ_UkVO_3h-K6qXSp8_OMf1syfI2rysbW0pUA1LOgtn-5Zt",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyIK8GQ7G2CrS7IYOKpBBmXjXBGHHlw8rSW0HfRi1RyvKUpjvadJm0HL9wHYBa6D8oopX4E78DOTl-Wy_7uH1VT6dJ_UkVO_3h-K6qXSp8_OMf1syfI2rysbW0pUA1LOgtn-5Zt",
+      "synopsis": "Ari dengan sedih mengingat bagaimana kehidupan sebelumnya dan berjuang untuk menyesuaikan diri dengan kehilangan Seiran yang dicintainya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/aAOH9Lziz98F0LELCrhZViM7Csl.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff37597bf-cd41-4e60-a3a7-23df5444f79e%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff37597bf-cd41-4e60-a3a7-23df5444f79e%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/f37597bf-cd41-4e60-a3a7-23df5444f79e/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff37597bf-cd41-4e60-a3a7-23df5444f79e%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/yczlc73uh9fi",
+          "embedUrl": "https://www.mp4upload.com/embed-yczlc73uh9fi.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/uoz50pj6i65w",
+          "embedUrl": "https://www.mp4upload.com/embed-uoz50pj6i65w.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9nv2a92l0t3w",
+          "embedUrl": "https://www.mp4upload.com/embed-9nv2a92l0t3w.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyIK8GQ7G2CrS7IYOKpBBmXjXBGHHlw8rSW0HfRi1RyvKUpjvadJm0HL9wHYBa6D8oopX4E78DOTl-Wy_7uH1VT6dJ_UkVO_3h-K6qXSp8_OMf1syfI2rysbW0pUA1LOgtn-5Zt",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyIK8GQ7G2CrS7IYOKpBBmXjXBGHHlw8rSW0HfRi1RyvKUpjvadJm0HL9wHYBa6D8oopX4E78DOTl-Wy_7uH1VT6dJ_UkVO_3h-K6qXSp8_OMf1syfI2rysbW0pUA1LOgtn-5Zt"
         }

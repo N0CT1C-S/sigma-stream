@@ -1,20 +1,54 @@
 {
   "id": "tank-chair",
   "title": "Tank Chair",
-  "total": 11,
+  "total": 12,
   "episodes": [
     {
       "number": 1,
-      "title": "1 Tank Chair Episode 1 Subtitle Indonesia Sub October 31, 2026",
+      "title": "episode 1",
       "duration": "24m",
-      "synopsis": "Tank Chair — 1 Tank Chair Episode 1 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375436-7018-160543.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dx2f16_966lPUcRT4d2khnWnA4vd8n4s9NvL5j-fXlglqdBJViovz2hnGRb-lS2S6SinOLGJhxNdI7AuHOUCt-Bzv8zXqObTteijaG-uvjeRi5quuQHVdcEIGeUaso1gksqnEQs",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx2f16_966lPUcRT4d2khnWnA4vd8n4s9NvL5j-fXlglqdBJViovz2hnGRb-lS2S6SinOLGJhxNdI7AuHOUCt-Bzv8zXqObTteijaG-uvjeRi5quuQHVdcEIGeUaso1gksqnEQs",
+      "synopsis": "Pernah menjadi pembunuh terkuat di kota, Nagi Taira tidak responsif setelah melindungi adik perempuannya, Shizuka, dan sekarang tinggal di kursi roda. Bekerja sebagai broker pembunuh, Shizuka mengambil pekerjaan pembunuhan dan membawa kakaknya ke medan perang untuk \"rehabilitasi\". Berharap untuk membangunkan Nagi sepenuhnya, Shizuka menerima kontrak untuk mengalahkan Goro Arashiyama, bos geng perampok terkenal.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/l0LGZr4AtEcgSSuYjWffaTRTxHd.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F76794f25-8f2d-48ed-825d-6d002f4976ea%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F76794f25-8f2d-48ed-825d-6d002f4976ea%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/76794f25-8f2d-48ed-825d-6d002f4976ea/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F76794f25-8f2d-48ed-825d-6d002f4976ea%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/obwd62y1cucb",
+          "embedUrl": "https://www.mp4upload.com/embed-obwd62y1cucb.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/stusjwmmvswl",
+          "embedUrl": "https://www.mp4upload.com/embed-stusjwmmvswl.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2bhx8ece4yy8",
+          "embedUrl": "https://www.mp4upload.com/embed-2bhx8ece4yy8.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dx2f16_966lPUcRT4d2khnWnA4vd8n4s9NvL5j-fXlglqdBJViovz2hnGRb-lS2S6SinOLGJhxNdI7AuHOUCt-Bzv8zXqObTteijaG-uvjeRi5quuQHVdcEIGeUaso1gksqnEQs",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx2f16_966lPUcRT4d2khnWnA4vd8n4s9NvL5j-fXlglqdBJViovz2hnGRb-lS2S6SinOLGJhxNdI7AuHOUCt-Bzv8zXqObTteijaG-uvjeRi5quuQHVdcEIGeUaso1gksqnEQs"
         }
@@ -22,16 +56,50 @@
     },
     {
       "number": 2,
-      "title": "2 Tank Chair Episode 2 Subtitle Indonesia Sub October 31, 2026",
+      "title": "episode 2",
       "duration": "24m",
-      "synopsis": "Tank Chair — 2 Tank Chair Episode 2 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375436-7018-160543.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyRCJQ6NRu5uLMFZMGO6ylK4B43PzkGCmhuWMVzeDB0aExfRMmfawZa2zhMLnyp-LM8RE7VLxPudOHyhPOoIhlbLeFgvWbp-1Y05TEljncziDxyNUbIoz76Qnp1AQUdZAOexkQ",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyRCJQ6NRu5uLMFZMGO6ylK4B43PzkGCmhuWMVzeDB0aExfRMmfawZa2zhMLnyp-LM8RE7VLxPudOHyhPOoIhlbLeFgvWbp-1Y05TEljncziDxyNUbIoz76Qnp1AQUdZAOexkQ",
+      "synopsis": "Untuk rehabilitasi Nagi, Shizuka mencari seseorang dengan niat membunuh yang lebih kuat dan mengarahkan perhatiannya pada Ryo Takanashi, seorang penembak jitu yang sangat terampil. Takanashi adalah pria gila yang hanya tertarik pada \"target bagus\". Shizuka memintanya untuk menembak Nagi, berharap niat membunuhnya yang kuat akan membangunkan kakaknya sepenuhnya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/z1MlUsItKb9H8NhHZhZDWZuFp55.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb9a81910-2b0e-4d43-85ba-d04ba3a7c5f1%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb9a81910-2b0e-4d43-85ba-d04ba3a7c5f1%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/b9a81910-2b0e-4d43-85ba-d04ba3a7c5f1/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb9a81910-2b0e-4d43-85ba-d04ba3a7c5f1%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/wg7m76fogg9g",
+          "embedUrl": "https://www.mp4upload.com/embed-wg7m76fogg9g.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/w9onxxk2y0ck",
+          "embedUrl": "https://www.mp4upload.com/embed-w9onxxk2y0ck.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ynpbsqfr10b9",
+          "embedUrl": "https://www.mp4upload.com/embed-ynpbsqfr10b9.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyRCJQ6NRu5uLMFZMGO6ylK4B43PzkGCmhuWMVzeDB0aExfRMmfawZa2zhMLnyp-LM8RE7VLxPudOHyhPOoIhlbLeFgvWbp-1Y05TEljncziDxyNUbIoz76Qnp1AQUdZAOexkQ",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyRCJQ6NRu5uLMFZMGO6ylK4B43PzkGCmhuWMVzeDB0aExfRMmfawZa2zhMLnyp-LM8RE7VLxPudOHyhPOoIhlbLeFgvWbp-1Y05TEljncziDxyNUbIoz76Qnp1AQUdZAOexkQ"
         }
@@ -39,50 +107,136 @@
     },
     {
       "number": 3,
-      "title": "3 Tank Chair Episode 3 Subtitle Indonesia Sub October 31, 2026",
+      "title": "episode 3",
       "duration": "24m",
-      "synopsis": "Tank Chair — 3 Tank Chair Episode 3 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375436-7018-160543.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxNIRBYJHOvNnkT-83jLlMd2s12juU__yOuycTeDjxosWYOV2q6acaESp2wAK7Ddtewscig7cz1v4RQkdCmDGKrhaLpfKhKSuEDFDM7wHKE8P1C0tJ-urcI1Av8XYqXGt-BN-SQ",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxNIRBYJHOvNnkT-83jLlMd2s12juU__yOuycTeDjxosWYOV2q6acaESp2wAK7Ddtewscig7cz1v4RQkdCmDGKrhaLpfKhKSuEDFDM7wHKE8P1C0tJ-urcI1Av8XYqXGt-BN-SQ",
+      "synopsis": "Naozumi Kurosaka dan adik perempuannya Touko, siswa di lembaga pelatihan pembunuh \"Akademi\" yang pernah dihadiri Nagi dan Shizuka, tiba di Pulau Guicheng untuk mengejar mereka. Anggota Kelas A, mereka mencurigai Nagi berada di balik serentetan pembunuhan aneh di pulau itu. Saat Shizuka bertemu dengan mereka, mereka memberitahunya tentang keberadaan Nagi, dan dia mendapati dirinya dalam bahaya besar.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/qIectDCcNKD7siRXJsGVh61FwPG.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd5ad615f-efc7-47e1-ae1b-e47edc2368f0%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd5ad615f-efc7-47e1-ae1b-e47edc2368f0%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/d5ad615f-efc7-47e1-ae1b-e47edc2368f0/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd5ad615f-efc7-47e1-ae1b-e47edc2368f0%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/51nkz1smywlv",
+          "embedUrl": "https://www.mp4upload.com/embed-51nkz1smywlv.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxNIRBYJHOvNnkT-83jLlMd2s12juU__yOuycTeDjxosWYOV2q6acaESp2wAK7Ddtewscig7cz1v4RQkdCmDGKrhaLpfKhKSuEDFDM7wHKE8P1C0tJ-urcI1Av8XYqXGt-BN-SQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxNIRBYJHOvNnkT-83jLlMd2s12juU__yOuycTeDjxosWYOV2q6acaESp2wAK7Ddtewscig7cz1v4RQkdCmDGKrhaLpfKhKSuEDFDM7wHKE8P1C0tJ-urcI1Av8XYqXGt-BN-SQ"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mgjeqgdifswk",
+          "embedUrl": "https://www.mp4upload.com/embed-mgjeqgdifswk.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/vgbwp26zcely",
+          "embedUrl": "https://www.mp4upload.com/embed-vgbwp26zcely.html"
         }
       ]
     },
     {
       "number": 4,
-      "title": "4 Tank Chair Episode 4 Subtitle Indonesia Sub October 31, 2026",
+      "title": "episode 4",
       "duration": "24m",
-      "synopsis": "Tank Chair — 4 Tank Chair Episode 4 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375436-7018-160543.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxNIRBYJHOvNnkT-83jLlMd2s12juU__yOuycTeDjxosWYOV2q6acaESp2wAK7Ddtewscig7cz1v4RQkdCmDGKrhaLpfKhKSuEDFDM7wHKE8P1C0tJ-urcI1Av8XYqXGt-BN-SQ",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxNIRBYJHOvNnkT-83jLlMd2s12juU__yOuycTeDjxosWYOV2q6acaESp2wAK7Ddtewscig7cz1v4RQkdCmDGKrhaLpfKhKSuEDFDM7wHKE8P1C0tJ-urcI1Av8XYqXGt-BN-SQ",
+      "synopsis": "Saudara Kurosaka melacak Nagi dan Shizuka, meninggalkan mereka terpojok. Bertekad untuk menggunakan situasi ini sebagai bagian dari rehabilitasi Nagi, Shizuka memprovokasi Touko, memicu pertarungan sengit antara Nagi dan dia. Nagi bertarung dengan Tank Chair Mark III: \"Iron Fists\" tetapi segera dipaksa ke dalam pertempuran yang sulit ketika Naozumi ikut serta.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/jCE58aiYayl3qxJWfXl5tJmM7hJ.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6f892788-f3c5-434e-8cd0-305d4b53f99b%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6f892788-f3c5-434e-8cd0-305d4b53f99b%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/6f892788-f3c5-434e-8cd0-305d4b53f99b/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6f892788-f3c5-434e-8cd0-305d4b53f99b%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/b6qqxmhdcd2z",
+          "embedUrl": "https://www.mp4upload.com/embed-b6qqxmhdcd2z.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxNIRBYJHOvNnkT-83jLlMd2s12juU__yOuycTeDjxosWYOV2q6acaESp2wAK7Ddtewscig7cz1v4RQkdCmDGKrhaLpfKhKSuEDFDM7wHKE8P1C0tJ-urcI1Av8XYqXGt-BN-SQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxNIRBYJHOvNnkT-83jLlMd2s12juU__yOuycTeDjxosWYOV2q6acaESp2wAK7Ddtewscig7cz1v4RQkdCmDGKrhaLpfKhKSuEDFDM7wHKE8P1C0tJ-urcI1Av8XYqXGt-BN-SQ"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/q3vog620lffp",
+          "embedUrl": "https://www.mp4upload.com/embed-q3vog620lffp.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/qn8znidzq0fv",
+          "embedUrl": "https://www.mp4upload.com/embed-qn8znidzq0fv.html"
         }
       ]
     },
     {
       "number": 5,
-      "title": "5 Tank Chair Episode 5 Subtitle Indonesia Sub November 8, 2026",
+      "title": "episode 5",
       "duration": "24m",
-      "synopsis": "Tank Chair — 5 Tank Chair Episode 5 Subtitle Indonesia Sub November 8, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375436-7018-160543.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxwepZ-A799tEynPueUUP0rsIpRxy221zdaE-tRWKE7BrTZCCOan8fedCeFtEB0jprtKCFPG82hQvhTpAXyvvu-_0zeE8DQRewsxsjTgUvmH0rXu_eP_rOk3UjESri6UgWxMOA&origin",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxwepZ-A799tEynPueUUP0rsIpRxy221zdaE-tRWKE7BrTZCCOan8fedCeFtEB0jprtKCFPG82hQvhTpAXyvvu-_0zeE8DQRewsxsjTgUvmH0rXu_eP_rOk3UjESri6UgWxMOA&origin",
+      "synopsis": "Para Kurosaka melapor kembali ke Sensei, pendiri Akademi, setelah kekalahan mereka oleh Taira, dan diberi satu kesempatan terakhir untuk mengejar mereka. Uzu, rekrutan baru dari Kelas A, dikirim untuk membantu. Uzu tampaknya terobsesi dengan Nagi dan terus mengamuk dengan kedok menjalankan misinya, membuat para Kurosaka bingung dengan kekuatannya yang luar biasa dan perilakunya yang tidak menentu.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/pZelbvgLBt7tLiaDDynP7syJE1K.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F588da74f-3358-47bc-903c-aee9c17d7219%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F588da74f-3358-47bc-903c-aee9c17d7219%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/588da74f-3358-47bc-903c-aee9c17d7219/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F588da74f-3358-47bc-903c-aee9c17d7219%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pypj1sjkoxqp",
+          "embedUrl": "https://www.mp4upload.com/embed-pypj1sjkoxqp.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ce3infipg0p3",
+          "embedUrl": "https://www.mp4upload.com/embed-ce3infipg0p3.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/j4hpx8h70bp1",
+          "embedUrl": "https://www.mp4upload.com/embed-j4hpx8h70bp1.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxwepZ-A799tEynPueUUP0rsIpRxy221zdaE-tRWKE7BrTZCCOan8fedCeFtEB0jprtKCFPG82hQvhTpAXyvvu-_0zeE8DQRewsxsjTgUvmH0rXu_eP_rOk3UjESri6UgWxMOA&origin",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxwepZ-A799tEynPueUUP0rsIpRxy221zdaE-tRWKE7BrTZCCOan8fedCeFtEB0jprtKCFPG82hQvhTpAXyvvu-_0zeE8DQRewsxsjTgUvmH0rXu_eP_rOk3UjESri6UgWxMOA&origin"
         }
@@ -90,50 +244,160 @@
     },
     {
       "number": 6,
-      "title": "6 Tank Chair Episode 6 Subtitle Indonesia Sub November 8, 2026",
+      "title": "episode 6",
       "duration": "24m",
-      "synopsis": "Tank Chair — 6 Tank Chair Episode 6 Subtitle Indonesia Sub November 8, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375436-7018-160543.jpg?resize=247,350",
-      "url": "https://vkspeed.com/embed-za2v03q41oq0.html",
-      "embedUrl": "https://vkspeed.com/embed-za2v03q41oq0.html",
+      "synopsis": "Saat Akademi ditutup, Shizuka menyadari bahwa niat membunuh Sensei akan membangunkan Nagi sepenuhnya. Shizuka dan Nagi pergi ke Dr. Radio, perancang Kursi Tank, untuk menyelesaikan No Mark, sarana mereka melawan Sensei. Mengendarai Mark Six: \"Kecepatan Mach,\" mereka berlomba melalui rute yang dipenuhi jebakan menuju laboratorium dan mencoba menerobos dengan paksa.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/cGWohiEtcf75NvVLqFYhk84mwcp.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F83368147-65c4-4518-bca2-2fde7894e930%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F83368147-65c4-4518-bca2-2fde7894e930%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/83368147-65c4-4518-bca2-2fde7894e930/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F83368147-65c4-4518-bca2-2fde7894e930%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://vkspeed.com/embed-za2v03q41oq0.html",
-          "embedUrl": "https://vkspeed.com/embed-za2v03q41oq0.html"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/pCzalg0ZL",
+          "embedUrl": "https://player.abyssplayer.com/pCzalg0ZL"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/l9p3pl4zbxzw",
+          "embedUrl": "https://www.mp4upload.com/embed-l9p3pl4zbxzw.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4bokhc9kjii5",
+          "embedUrl": "https://www.mp4upload.com/embed-4bokhc9kjii5.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/3iiyt7u922wj",
+          "embedUrl": "https://www.mp4upload.com/embed-3iiyt7u922wj.html"
         }
       ]
     },
     {
       "number": 7,
-      "title": "7 Tank Chair Episode 7 Subtitle Indonesia Sub November 15, 2026",
+      "title": "episode 7",
       "duration": "24m",
-      "synopsis": "Tank Chair — 7 Tank Chair Episode 7 Subtitle Indonesia Sub November 15, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375436-7018-160543.jpg?resize=247,350",
-      "url": "https://vkspeed.com/embed-jqz2up34sani.html",
-      "embedUrl": "https://vkspeed.com/embed-jqz2up34sani.html",
+      "synopsis": "Nagi dan Shizuka menghubungi Dr. Radio, tapi dia awalnya menolak membantu mereka, tidak mau mengambil risiko perang habis-habisan dengan Akademi. Namun, melihat tekad mereka, dia setuju untuk membantu. Untuk mendapatkan Meta Metal yang diperlukan untuk menyelesaikan No Mark, Nagi dan Shizuka menuju ke gurun yang dikendalikan oleh kelompok yang menyebut diri mereka \"Neo-Bushido.\"",
+      "thumbnail": "https://image.tmdb.org/t/p/original/u5IfP757PLJmsWo7PGZ2NJnI4N9.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faaf42fe8-a2af-4f8a-a71d-d3151032219b%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faaf42fe8-a2af-4f8a-a71d-d3151032219b%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/aaf42fe8-a2af-4f8a-a71d-d3151032219b/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faaf42fe8-a2af-4f8a-a71d-d3151032219b%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://vkspeed.com/embed-jqz2up34sani.html",
-          "embedUrl": "https://vkspeed.com/embed-jqz2up34sani.html"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/cWgyuQzFz",
+          "embedUrl": "https://player.abyssplayer.com/cWgyuQzFz"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/x9boo1jpqa1v",
+          "embedUrl": "https://www.mp4upload.com/embed-x9boo1jpqa1v.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/68di0btfy2w3",
+          "embedUrl": "https://www.mp4upload.com/embed-68di0btfy2w3.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/uqcrj6l0k5nh",
+          "embedUrl": "https://www.mp4upload.com/embed-uqcrj6l0k5nh.html"
         }
       ]
     },
     {
       "number": 8,
-      "title": "8 Tank Chair Episode 8 Subtitle Indonesia Sub November 22, 2026",
+      "title": "episode 8",
       "duration": "24m",
-      "synopsis": "Tank Chair — 8 Tank Chair Episode 8 Subtitle Indonesia Sub November 22, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375436-7018-160543.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dz_zTwVXNpFaPTru0ekCwivMTr_RrEpTXyySpDzMgqrS07-cms4wVSUuW2gP-2P_w-m037cXLQlbWzL2PxrBqtvQmKIHsgRwnnQLojJrmEnFZcw8MX1PQ0u58wwE0NqvHCiaMfX",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz_zTwVXNpFaPTru0ekCwivMTr_RrEpTXyySpDzMgqrS07-cms4wVSUuW2gP-2P_w-m037cXLQlbWzL2PxrBqtvQmKIHsgRwnnQLojJrmEnFZcw8MX1PQ0u58wwE0NqvHCiaMfX",
+      "synopsis": "Uzu tetap terobsesi untuk mengalahkan Nagi dan mendapatkan bantuan Sensei. Setelah nyaris membiarkan Nagi dan Shizuka melarikan diri, saudara Kurosaka terpojok. Saat Nagi, Shizuka, dan Dr. Radio bergegas menyelesaikan No Mark, motif mereka bertabrakan. Sementara itu, Nagi dan Sensei saling berhadapan di ruang parapsik, mengungkap sekilas masa lalu Sensei dan obsesi mereka terhadap Nagi.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/oK4me7xaeCv20b9Q4msGvTf1ePa.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc7661835-c5fd-4f9c-b998-fff7ba220fba%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc7661835-c5fd-4f9c-b998-fff7ba220fba%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/c7661835-c5fd-4f9c-b998-fff7ba220fba/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc7661835-c5fd-4f9c-b998-fff7ba220fba%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/WhFXUxvnH",
+          "embedUrl": "https://player.abyssplayer.com/WhFXUxvnH"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/5f67xfqhb5jn",
+          "embedUrl": "https://www.mp4upload.com/embed-5f67xfqhb5jn.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/yqzzn974h5ai",
+          "embedUrl": "https://www.mp4upload.com/embed-yqzzn974h5ai.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xinkwd2tzzvb",
+          "embedUrl": "https://www.mp4upload.com/embed-xinkwd2tzzvb.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dz_zTwVXNpFaPTru0ekCwivMTr_RrEpTXyySpDzMgqrS07-cms4wVSUuW2gP-2P_w-m037cXLQlbWzL2PxrBqtvQmKIHsgRwnnQLojJrmEnFZcw8MX1PQ0u58wwE0NqvHCiaMfX",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz_zTwVXNpFaPTru0ekCwivMTr_RrEpTXyySpDzMgqrS07-cms4wVSUuW2gP-2P_w-m037cXLQlbWzL2PxrBqtvQmKIHsgRwnnQLojJrmEnFZcw8MX1PQ0u58wwE0NqvHCiaMfX"
         }
@@ -145,14 +409,32 @@
       "duration": "24m",
       "synopsis": "Tank Chair — 9 Tank Chair Episode 9 Subtitle Indonesia Sub November 29, 2026",
       "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375436-7018-160543.jpg?resize=247,350",
-      "url": "https://vkspeed.com/embed-259uhfh3fum6.html",
-      "embedUrl": "https://vkspeed.com/embed-259uhfh3fum6.html",
+      "url": "https://www.mp4upload.com/embed-82shpxnav4r0.html",
+      "embedUrl": "https://www.mp4upload.com/embed-82shpxnav4r0.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/82shpxnav4r0",
+          "embedUrl": "https://www.mp4upload.com/embed-82shpxnav4r0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://vkspeed.com/embed-259uhfh3fum6.html",
-          "embedUrl": "https://vkspeed.com/embed-259uhfh3fum6.html"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/7rdpnl33i1vr",
+          "embedUrl": "https://www.mp4upload.com/embed-7rdpnl33i1vr.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/l79xmq27gfwl",
+          "embedUrl": "https://www.mp4upload.com/embed-l79xmq27gfwl.html"
         }
       ]
     },
@@ -161,13 +443,39 @@
       "title": "10 Tank Chair Episode 10 Subtitle Indonesia Sub December 6, 2026",
       "duration": "24m",
       "synopsis": "Tank Chair — 10 Tank Chair Episode 10 Subtitle Indonesia Sub December 6, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375436-7018-160543.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dz-yO5D-FlVOYpt9_UkaUBEKZoxp7GsPp-aRmMWIZz1kaqseGvgphmG5vGSIKXxsP9PE1TXLreQ_BNqZYNeWASaYjMBPt5XeMXZuAKe-whpWiTo9267YHJTeR_7PeJJCfFPTw",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz-yO5D-FlVOYpt9_UkaUBEKZoxp7GsPp-aRmMWIZz1kaqseGvgphmG5vGSIKXxsP9PE1TXLreQ_BNqZYNeWASaYjMBPt5XeMXZuAKe-whpWiTo9267YHJTeR_7PeJJCfFPTw",
+      "thumbnail": "https://a4.mp4upload.com/i/03178/93fpctrhrf9e.jpg",
+      "url": "https://www.mp4upload.com/embed-rt1ug7hnprzp.html",
+      "embedUrl": "https://www.mp4upload.com/embed-rt1ug7hnprzp.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/rt1ug7hnprzp",
+          "embedUrl": "https://www.mp4upload.com/embed-rt1ug7hnprzp.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/30mxqm0lwj8h",
+          "embedUrl": "https://www.mp4upload.com/embed-30mxqm0lwj8h.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/wq5cmvptt7zg",
+          "embedUrl": "https://www.mp4upload.com/embed-wq5cmvptt7zg.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dz-yO5D-FlVOYpt9_UkaUBEKZoxp7GsPp-aRmMWIZz1kaqseGvgphmG5vGSIKXxsP9PE1TXLreQ_BNqZYNeWASaYjMBPt5XeMXZuAKe-whpWiTo9267YHJTeR_7PeJJCfFPTw",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz-yO5D-FlVOYpt9_UkaUBEKZoxp7GsPp-aRmMWIZz1kaqseGvgphmG5vGSIKXxsP9PE1TXLreQ_BNqZYNeWASaYjMBPt5XeMXZuAKe-whpWiTo9267YHJTeR_7PeJJCfFPTw"
         }
@@ -178,15 +486,68 @@
       "title": "New Episode Episode 11",
       "duration": "24m",
       "synopsis": "Tank Chair — New Episode Episode 11",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375436-7018-160543.jpg?resize=247,350",
-      "url": "https://vkspeed.com/embed-1a1tod32sun3.html",
-      "embedUrl": "https://vkspeed.com/embed-1a1tod32sun3.html",
+      "thumbnail": "https://a2.mp4upload.com/i/03191/ct40zsff755t.jpg",
+      "url": "https://www.mp4upload.com/embed-kegn7xcniwnu.html",
+      "embedUrl": "https://www.mp4upload.com/embed-kegn7xcniwnu.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/kegn7xcniwnu",
+          "embedUrl": "https://www.mp4upload.com/embed-kegn7xcniwnu.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://vkspeed.com/embed-1a1tod32sun3.html",
-          "embedUrl": "https://vkspeed.com/embed-1a1tod32sun3.html"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/i69dfb7uxn26",
+          "embedUrl": "https://www.mp4upload.com/embed-i69dfb7uxn26.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pus2w1898az8",
+          "embedUrl": "https://www.mp4upload.com/embed-pus2w1898az8.html"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Episode 12",
+      "duration": "24m",
+      "synopsis": "Tank Chair — Episode 12.",
+      "thumbnail": "https://a3.mp4upload.com/i/03202/vt6nuunltfxa.jpg",
+      "url": "https://www.mp4upload.com/embed-r7n8g19fg33e.html",
+      "embedUrl": "https://www.mp4upload.com/embed-r7n8g19fg33e.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/r7n8g19fg33e",
+          "embedUrl": "https://www.mp4upload.com/embed-r7n8g19fg33e.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/sx2t4furmuli",
+          "embedUrl": "https://www.mp4upload.com/embed-sx2t4furmuli.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/479gg1n09t7z",
+          "embedUrl": "https://www.mp4upload.com/embed-479gg1n09t7z.html"
         }
       ]
     }

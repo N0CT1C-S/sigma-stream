@@ -4,124 +4,512 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1,
-      "title": "Saijo no Osewa Episode 1 Subtitle Indonesia",
+      "number": 1.0,
+      "title": "Nona Muda yang Sempurna",
       "duration": "24m",
-      "synopsis": "Saijo no Osewa — Saijo no Osewa Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Saijo-no-Osewa-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Itsuki, seorang pria biasa, bertemu dengan Hinako, seorang gadis kaya dan sempurna yang merupakan kebalikannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/bh2aDPh9UhzuAb6PBUAxvm43OTd.jpg",
+      "url": "https://www.mp4upload.com/embed-khldk1vt7gxn.html",
+      "embedUrl": "https://www.mp4upload.com/embed-khldk1vt7gxn.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/video/2026/07/episode-154095-fc2ad0d0e81757d6.mp4",
+          "embedUrl": "https://storage.animekita.org/video/2026/07/episode-154095-fc2ad0d0e81757d6.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/khldk1vt7gxn",
+          "embedUrl": "https://www.mp4upload.com/embed-khldk1vt7gxn.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/62lagb1r2h3l",
+          "embedUrl": "https://www.mp4upload.com/embed-62lagb1r2h3l.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/hf5ls2fh1by0",
+          "embedUrl": "https://www.mp4upload.com/embed-hf5ls2fh1by0.html",
+          "bitrate": "",
+          "label": "480p SD"
+        }
+      ]
     },
     {
-      "number": 2,
-      "title": "Saijo no Osewa Episode 2 Subtitle Indonesia",
+      "number": 2.0,
+      "title": "Penjaga Hari 1",
       "duration": "24m",
-      "synopsis": "Saijo no Osewa — Saijo no Osewa Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Saijo-no-Osewa-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Itsuki memulai hari pertamanya sebagai pengasuh Hinako dan mengalami kehidupan di sekolah kelas atas.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/17wBBOzdtRx8HYvblLcbM6A5Z9H.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F338b0e41-a27a-4af0-b3cf-6bc400e768ad%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F338b0e41-a27a-4af0-b3cf-6bc400e768ad%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/338b0e41-a27a-4af0-b3cf-6bc400e768ad/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F338b0e41-a27a-4af0-b3cf-6bc400e768ad%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/6k1mh2rj1gxt",
+          "embedUrl": "https://www.mp4upload.com/embed-6k1mh2rj1gxt.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/c5wb3h0px43m",
+          "embedUrl": "https://www.mp4upload.com/embed-c5wb3h0px43m.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/scve8kd4ofr3",
+          "embedUrl": "https://www.mp4upload.com/embed-scve8kd4ofr3.html",
+          "bitrate": "",
+          "label": "480p SD"
+        }
+      ]
     },
     {
-      "number": 3,
-      "title": "Saijo no Osewa Episode 3 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Saijo no Osewa — Saijo no Osewa Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Saijo-no-Osewa-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "number": 3.0,
+      "title": "Reuni",
+      "duration": "26m",
+      "synopsis": "Itsuki bertemu kembali dengan Miyakojima Narika, yang sikap angkuhnya menghalanginya untuk berteman.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/qgwrRkOU20PWE9xURhhtjMzqcqD.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F31d95efc-3956-4e51-973a-2ce3479424a9%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F31d95efc-3956-4e51-973a-2ce3479424a9%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/31d95efc-3956-4e51-973a-2ce3479424a9/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F31d95efc-3956-4e51-973a-2ce3479424a9%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/9abvorwk0xk1",
+          "embedUrl": "https://www.mp4upload.com/embed-9abvorwk0xk1.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/l4c7w2xmhbuq",
+          "embedUrl": "https://www.mp4upload.com/embed-l4c7w2xmhbuq.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/qgk5og85goyt",
+          "embedUrl": "https://www.mp4upload.com/embed-qgk5og85goyt.html",
+          "bitrate": "",
+          "label": "480p SD"
+        }
+      ]
     },
     {
-      "number": 4,
-      "title": "Saijo no Osewa Episode 4 Subtitle Indonesia",
+      "number": 4.0,
+      "title": "Kebohongan dan Rahasia",
       "duration": "24m",
-      "synopsis": "Saijo no Osewa — Saijo no Osewa Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Saijo-no-Osewa-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Itsuki semakin dekat dengan Hinako setelah dia pingsan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/7II5En8bc94vVwyx6vJccTpAtwj.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8d31c478-9a79-4c35-a35e-a7fa2204182f%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8d31c478-9a79-4c35-a35e-a7fa2204182f%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/8d31c478-9a79-4c35-a35e-a7fa2204182f/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8d31c478-9a79-4c35-a35e-a7fa2204182f%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/prybtssf40ls",
+          "embedUrl": "https://www.mp4upload.com/embed-prybtssf40ls.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/bkcor8n4l0im",
+          "embedUrl": "https://www.mp4upload.com/embed-bkcor8n4l0im.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/vm2l0dn6u6ih",
+          "embedUrl": "https://www.mp4upload.com/embed-vm2l0dn6u6ih.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
     },
     {
-      "number": 5,
-      "title": "Saijo no Osewa Episode 5 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Saijo no Osewa — Saijo no Osewa Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Saijo-no-Osewa-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "number": 5.0,
+      "title": "Menculikku",
+      "duration": "25m",
+      "synopsis": "Itsuki menghadiri makan siang bisnis bersama Hinako.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/uiKi8PiQRkJAYAuqMYmV5Tb15W7.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F68568249-42c7-4055-bdda-b5828a2e5bf6%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F68568249-42c7-4055-bdda-b5828a2e5bf6%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/68568249-42c7-4055-bdda-b5828a2e5bf6/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F68568249-42c7-4055-bdda-b5828a2e5bf6%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/en9ioapxo3fg",
+          "embedUrl": "https://www.mp4upload.com/embed-en9ioapxo3fg.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/w9vlrzr84pgp",
+          "embedUrl": "https://www.mp4upload.com/embed-w9vlrzr84pgp.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/2xqa9cwwibeh",
+          "embedUrl": "https://www.mp4upload.com/embed-2xqa9cwwibeh.html",
+          "bitrate": "",
+          "label": "480p SD"
+        }
+      ]
     },
     {
-      "number": 6,
-      "title": "Saijo no Osewa Episode 6 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Saijo no Osewa — Saijo no Osewa Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Saijo-no-Osewa-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "number": 6.0,
+      "title": "Usulan Tennoji Mirei",
+      "duration": "25m",
+      "synopsis": "Mirei memberikan tawaran menarik kepada Itsuki.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/vhZOrUBmVekiZBR5cSLMcWiAlQm.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F44eb8d0d-07ec-473d-9982-d5a73034d4a0%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F44eb8d0d-07ec-473d-9982-d5a73034d4a0%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/44eb8d0d-07ec-473d-9982-d5a73034d4a0/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F44eb8d0d-07ec-473d-9982-d5a73034d4a0%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/7xujnal7xqu4",
+          "embedUrl": "https://www.mp4upload.com/embed-7xujnal7xqu4.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/dqcb23n9udjd",
+          "embedUrl": "https://www.mp4upload.com/embed-dqcb23n9udjd.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/oc6fcnup7baj",
+          "embedUrl": "https://www.mp4upload.com/embed-oc6fcnup7baj.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
     },
     {
-      "number": 7,
-      "title": "Saijo no Osewa Episode 7 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Saijo no Osewa — Saijo no Osewa Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Saijo-no-Osewa-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "number": 7.0,
+      "title": "Kekhawatiran Seorang Wanita",
+      "duration": "26m",
+      "synopsis": "Hinako kesal setelah Itsuki menghabiskan malam di luar, dan Mirei tampak cemas untuk menikah.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/m3QQ6pV8uSpdp92zuv9M64YsLuI.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff602eb5c-b1a2-4ae7-8971-8d36a924c880%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff602eb5c-b1a2-4ae7-8971-8d36a924c880%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/f602eb5c-b1a2-4ae7-8971-8d36a924c880/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff602eb5c-b1a2-4ae7-8971-8d36a924c880%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/1jhtqi5qisrw",
+          "embedUrl": "https://www.mp4upload.com/embed-1jhtqi5qisrw.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/oliqrhi3l275",
+          "embedUrl": "https://www.mp4upload.com/embed-oliqrhi3l275.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/bzl60jtz7sy4",
+          "embedUrl": "https://www.mp4upload.com/embed-bzl60jtz7sy4.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
     },
     {
-      "number": 8,
-      "title": "Saijo no Osewa Episode 8 Subtitle Indonesia",
+      "number": 8.0,
+      "title": "Tidak ada kebohongan",
       "duration": "24m",
-      "synopsis": "Saijo no Osewa — Saijo no Osewa Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Saijo-no-Osewa-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Mirei menanyakan Itsuki tentang rahasia yang dia simpan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/eablCcfEGvc9UvhUNBErS30b4ig.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F15c608f9-cffa-416a-8b1e-30c5ab4c8f81%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F15c608f9-cffa-416a-8b1e-30c5ab4c8f81%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/15c608f9-cffa-416a-8b1e-30c5ab4c8f81/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F15c608f9-cffa-416a-8b1e-30c5ab4c8f81%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/utjwfgagzqx0",
+          "embedUrl": "https://www.mp4upload.com/embed-utjwfgagzqx0.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/uppc05m97jbx",
+          "embedUrl": "https://www.mp4upload.com/embed-uppc05m97jbx.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/gxnx3wg009xj",
+          "embedUrl": "https://www.mp4upload.com/embed-gxnx3wg009xj.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
     },
     {
-      "number": 9,
-      "title": "Saijo no Osewa Episode 9 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Saijo no Osewa — Saijo no Osewa Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Saijo-no-Osewa-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "number": 9.0,
+      "title": "Hari Libur Wanita",
+      "duration": "25m",
+      "synopsis": "Itsuki mengajak Mirei jalan-jalan yang sangat dibutuhkannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/6ML1pAvyMiZpCWKgspjI4J0hT3O.jpg",
+      "url": "https://www.mp4upload.com/embed-tw5s5ja0s1jo.html",
+      "embedUrl": "https://www.mp4upload.com/embed-tw5s5ja0s1jo.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/nmnwfnh7c5wm",
+          "embedUrl": "https://www.mp4upload.com/embed-nmnwfnh7c5wm.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/l7yg21f0bomm",
+          "embedUrl": "https://www.mp4upload.com/embed-l7yg21f0bomm.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/tw5s5ja0s1jo",
+          "embedUrl": "https://www.mp4upload.com/embed-tw5s5ja0s1jo.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
     },
     {
-      "number": 10,
-      "title": "Saijo no Osewa Episode 10 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Saijo no Osewa — Saijo no Osewa Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Saijo-no-Osewa-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "number": 10.0,
+      "title": "Rencana Membebaskan Narika dari Isolasi",
+      "duration": "25m",
+      "synopsis": "Hinako dan Itsuki mencoba beberapa strategi agar Narika lebih mudah didekati oleh teman-teman sekelasnya.",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/074117f6-df01-40b4-b8d6-a9f3e51b7766/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F074117f6-df01-40b4-b8d6-a9f3e51b7766%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F074117f6-df01-40b4-b8d6-a9f3e51b7766%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/074117f6-df01-40b4-b8d6-a9f3e51b7766/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F074117f6-df01-40b4-b8d6-a9f3e51b7766%2Fplaylist.m3u8",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/pn6fnyld2c7e",
+          "embedUrl": "https://www.mp4upload.com/embed-pn6fnyld2c7e.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/pbzjvw27gmu3",
+          "embedUrl": "https://www.mp4upload.com/embed-pbzjvw27gmu3.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/ofmxvbtl9he8",
+          "embedUrl": "https://www.mp4upload.com/embed-ofmxvbtl9he8.html",
+          "bitrate": "",
+          "label": "480p SD"
+        }
+      ]
     },
     {
-      "number": 11,
-      "title": "Saijo no Osewa Episode 11 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Saijo no Osewa — Saijo no Osewa Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Saijo-no-Osewa-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "number": 11.0,
+      "title": "Pertarungan Wanita",
+      "duration": "25m",
+      "synopsis": "Hinako dan Narika berhadapan dalam pertandingan tenis untuk mendapatkan hak jalan-jalan bersama Itsuki.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/cbaKHTheBgbBJXmrwd7au3HETZb.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbce5b8a0-6990-4608-b656-55313c726d0e%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbce5b8a0-6990-4608-b656-55313c726d0e%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/bce5b8a0-6990-4608-b656-55313c726d0e/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbce5b8a0-6990-4608-b656-55313c726d0e%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/7n26c5atff6a",
+          "embedUrl": "https://www.mp4upload.com/embed-7n26c5atff6a.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/un68qy2j9o26",
+          "embedUrl": "https://www.mp4upload.com/embed-un68qy2j9o26.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/pv5gnn7v0gt6",
+          "embedUrl": "https://www.mp4upload.com/embed-pv5gnn7v0gt6.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
     },
     {
-      "number": 12,
-      "title": "Saijo no Osewa Episode 12 (End) Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Saijo no Osewa — Saijo no Osewa Episode 12 (End) Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Saijo-no-Osewa-Sub-Indo.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "number": 12.0,
+      "title": "Semua Keluar dari Liga Saya",
+      "duration": "25m",
+      "synopsis": "Narika merasa percaya diri saat hari kompetisi olahraga tiba.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/mv4DBpjlcByhIVVzkqrYYCE8plC.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1573cc57-458b-450b-a507-1d4ecaa48601%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1573cc57-458b-450b-a507-1d4ecaa48601%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/1573cc57-458b-450b-a507-1d4ecaa48601/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1573cc57-458b-450b-a507-1d4ecaa48601%2Fplaylist.m3u8",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/bkrv6gbza4ql",
+          "embedUrl": "https://www.mp4upload.com/embed-bkrv6gbza4ql.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/1baamgmgenkx",
+          "embedUrl": "https://www.mp4upload.com/embed-1baamgmgenkx.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/9tnnu97295je",
+          "embedUrl": "https://www.mp4upload.com/embed-9tnnu97295je.html",
+          "label": "480p SD",
+          "bitrate": ""
+        }
+      ]
     }
   ]
 }

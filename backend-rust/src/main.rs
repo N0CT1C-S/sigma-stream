@@ -163,6 +163,8 @@ async fn proxy_stream(Query(params): Query<ProxyQuery>, req: Request) -> impl In
 
     if params.url.contains("mp4upload.com") {
         builder = builder.header(reqwest::header::REFERER, "https://www.mp4upload.com/");
+    } else if params.url.contains("b-cdn.net") {
+        builder = builder.header(reqwest::header::REFERER, "https://iframe.mediadelivery.net/");
     }
 
     if let Some(r) = &range {
@@ -183,6 +185,16 @@ async fn proxy_stream(Query(params): Query<ProxyQuery>, req: Request) -> impl In
         .and_then(|v| v.to_str().ok())
         .unwrap_or("application/octet-stream")
         .to_string();
+
+    if !status.is_success() {
+        let body = resp.bytes().await.unwrap_or_default();
+        return Response::builder()
+            .status(status)
+            .header(header::CONTENT_TYPE, content_type)
+            .header(header::ACCESS_CONTROL_ALLOW_ORIGIN, HeaderValue::from_static("*"))
+            .body(Body::from(body))
+            .unwrap_or_else(|_| StatusCode::BAD_GATEWAY.into_response());
+    }
 
     let is_playlist = content_type.contains("mpegurl")
         || content_type.contains("m3u8")
@@ -235,10 +247,7 @@ async fn proxy_stream(Query(params): Query<ProxyQuery>, req: Request) -> impl In
         headers.insert(header::ACCEPT_RANGES, HeaderValue::from_static("bytes"));
         headers.insert(header::CACHE_CONTROL, HeaderValue::from_static("no-cache"));
 
-        match resp.bytes().await {
-            Ok(bytes) => (status, headers, bytes).into_response(),
-            Err(_) => StatusCode::BAD_GATEWAY.into_response(),
-        }
+        (status, headers, Body::from_stream(resp.bytes_stream())).into_response()
     }
 }
 
@@ -251,48 +260,110 @@ async fn extract_stream(Query(params): Query<ExtractQuery>) -> impl IntoResponse
     let raw = params.url.trim();
     if !raw.contains("mp4upload.com") {
         return (
-            axum::http::StatusCode::BAD_REQUEST,
+            StatusCode::BAD_REQUEST,
             Json(serde_json::json!({ "error": "host belum didukung" })),
         );
     }
 
-    let id = regex::Regex::new(r"(?:embed-)?([a-zA-Z0-9]+)\.html?$")
+    let client = reqwest::Client::builder()
+        .timeout(std::time::Duration::from_secs(15))
+        .build()
+        .unwrap_or_default();
+
+    let is_direct_mp4 = raw.contains(".mp4") && raw.contains("/d/");
+    if is_direct_mp4 {
+        let probe = client
+            .get(raw)
+            .header(
+                reqwest::header::USER_AGENT,
+                "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36",
+            )
+            .header(reqwest::header::REFERER, "https://www.mp4upload.com/")
+            .header(reqwest::header::RANGE, "bytes=0-0")
+            .send()
+            .await;
+
+        return match probe {
+            Ok(r) if r.status().is_success() => {
+                let proxy_url = format!("/api/proxy?url={}", urlencoding::encode(raw));
+                (
+                    StatusCode::OK,
+                    Json(serde_json::json!({ "url": raw, "proxyUrl": proxy_url })),
+                )
+            }
+            Ok(r) => (
+                StatusCode::from_u16(r.status().as_u16()).unwrap_or(StatusCode::NOT_FOUND),
+                Json(serde_json::json!({ "error": "link mp4 sudah expired" })),
+            ),
+            Err(_) => (
+                StatusCode::BAD_GATEWAY,
+                Json(serde_json::json!({ "error": "gagal memeriksa link mp4" })),
+            ),
+        };
+    }
+
+    let id = regex::Regex::new(r"mp4upload\.com/(?:embed-)?([a-zA-Z0-9]+)(?:\.html?)?(?:[?#].*)?$")
         .ok()
         .and_then(|re| re.captures(raw))
         .and_then(|c| c.get(1).map(|m| m.as_str().to_string()))
-        .or_else(|| raw.split("/").last().map(|x| x.trim_end_matches(".html").to_string()))
         .unwrap_or_default();
 
+    if id.is_empty() {
+        return (
+            StatusCode::BAD_REQUEST,
+            Json(serde_json::json!({ "error": "id mp4upload tidak valid" })),
+        );
+    }
+
     let embed_url = format!("https://www.mp4upload.com/embed-{}.html", id);
-    let client = reqwest::Client::new();
-    let html = match client
+    let resp = match client
         .get(&embed_url)
-        .header("User-Agent", "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36")
-        .header("Referer", "https://www.mp4upload.com/")
+        .header(
+            reqwest::header::USER_AGENT,
+            "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36",
+        )
+        .header(reqwest::header::REFERER, "https://www.mp4upload.com/")
         .send()
         .await
     {
-        Ok(r) => r.text().await.unwrap_or_default(),
+        Ok(r) => r,
         Err(_) => {
             return (
-                axum::http::StatusCode::BAD_GATEWAY,
+                StatusCode::BAD_GATEWAY,
                 Json(serde_json::json!({ "error": "gagal fetch halaman" })),
             );
         }
     };
 
-    let re = regex::Regex::new(r#"(?:<video[^>]+src=|src:\s*)"(https?://[^"]+\.mp4[^"]*)""#).unwrap();
-    if let Some(cap) = re.captures(&html) {
-        let direct = cap[1].to_string();
-        let proxy_url = format!("/api/proxy?url={}", urlencoding::encode(&direct));
+    if !resp.status().is_success() {
+        let code = StatusCode::from_u16(resp.status().as_u16()).unwrap_or(StatusCode::NOT_FOUND);
         return (
-            axum::http::StatusCode::OK,
-            Json(serde_json::json!({ "url": direct, "proxyUrl": proxy_url })),
+            code,
+            Json(serde_json::json!({ "error": "halaman embed tidak tersedia" })),
         );
     }
 
+    let html = resp.text().await.unwrap_or_default();
+    let patterns = [
+        r#"(?:<video[^>]+src=|src:\s*)["'](https?://[^"']+\.mp4[^"']*)["']"#,
+        r#"<source[^>]+src=["'](https?://[^"']+\.mp4[^"']*)["']"#,
+    ];
+
+    for pattern in patterns {
+        if let Ok(re) = regex::Regex::new(pattern) {
+            if let Some(cap) = re.captures(&html) {
+                let direct = cap[1].to_string();
+                let proxy_url = format!("/api/proxy?url={}", urlencoding::encode(&direct));
+                return (
+                    StatusCode::OK,
+                    Json(serde_json::json!({ "url": direct, "proxyUrl": proxy_url })),
+                );
+            }
+        }
+    }
+
     (
-        axum::http::StatusCode::NOT_FOUND,
+        StatusCode::NOT_FOUND,
         Json(serde_json::json!({ "error": "link mp4 tidak ketemu" })),
     )
 }

@@ -1,139 +1,268 @@
 {
   "id": "saikyosoubi",
   "title": "Saikyosoubi",
-  "total": 12,
+  "total": 13,
   "episodes": [
     {
       "number": 1.0,
-      "title": "Saikyosoubi Episode 1 Subtitle Indonesia",
+      "title": "Kunjungan Koloni Luar Angkasa Pertama",
       "duration": "24m",
-      "synopsis": "Saikyosoubi — Saikyosoubi Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/160053.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Satou Takahiro terbangun dan mendapati dirinya berada di alam semesta yang identik dengan game fiksi ilmiah favoritnya.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/644/1610616.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe3f3c5d3-c8d5-4ec5-bed7-2f449ad73f7e%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe3f3c5d3-c8d5-4ec5-bed7-2f449ad73f7e%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/e3f3c5d3-c8d5-4ec5-bed7-2f449ad73f7e/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe3f3c5d3-c8d5-4ec5-bed7-2f449ad73f7e%2Fplaylist.m3u8"
+        }
+      ]
     },
     {
       "number": 2.0,
-      "title": "Saikyosoubi Episode 2 Subtitle Indonesia",
+      "title": "Mimi si Gadis",
       "duration": "24m",
-      "synopsis": "Saikyosoubi — Saikyosoubi Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/160053.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Setelah mendarat di koloni perdagangan Tarmein Prime, Hiro menyelamatkan seorang anak yatim piatu bernama Mimi.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/645/1614057.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19cd8418-9836-4838-b035-14d6421cee71%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19cd8418-9836-4838-b035-14d6421cee71%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/19cd8418-9836-4838-b035-14d6421cee71/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19cd8418-9836-4838-b035-14d6421cee71%2Fplaylist.m3u8"
+        }
+      ]
     },
     {
       "number": 3.0,
-      "title": "Saikyosoubi Episode 3 Subtitle Indonesia",
+      "title": "Elma",
       "duration": "24m",
-      "synopsis": "Saikyosoubi — Saikyosoubi Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/160053.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Angkatan luar angkasa menuntut Elma membayar kerusakan yang ditimbulkannya selama pertempuran sebelumnya.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/646/1616475.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F525d3c9c-f654-412b-ac64-59ecc67204a6%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F525d3c9c-f654-412b-ac64-59ecc67204a6%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/525d3c9c-f654-412b-ac64-59ecc67204a6/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F525d3c9c-f654-412b-ac64-59ecc67204a6%2Fplaylist.m3u8"
+        }
+      ]
     },
     {
       "number": 4.0,
-      "title": "Saikyosoubi Episode 4 Subtitle Indonesia",
+      "title": "Kehidupan Sehari-hari yang Baru",
       "duration": "24m",
-      "synopsis": "Saikyosoubi — Saikyosoubi Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/160053.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Kru Hiro beristirahat untuk berbelanja dan memperoleh beberapa data penting setelah mengalahkan beberapa kapal yang mencurigakan.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/647/1619545.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffed48271-ed54-462c-8c54-d07dc68a5df9%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffed48271-ed54-462c-8c54-d07dc68a5df9%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/fed48271-ed54-462c-8c54-d07dc68a5df9/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffed48271-ed54-462c-8c54-d07dc68a5df9%2Fplaylist.m3u8"
+        }
+      ]
     },
     {
       "number": 5.0,
-      "title": "Saikyosoubi Episode 5 Subtitle Indonesia",
+      "title": "Kristal Bernyanyi",
       "duration": "24m",
-      "synopsis": "Saikyosoubi — Saikyosoubi Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/160053.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Melawan armada besar, Hiro dan krunya menjalankan misi pembunuhan raksasa yang sembrono.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/649/1622944.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff0d90c35-1e6c-4902-a4dc-207a36e4dbde%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff0d90c35-1e6c-4902-a4dc-207a36e4dbde%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/f0d90c35-1e6c-4902-a4dc-207a36e4dbde/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff0d90c35-1e6c-4902-a4dc-207a36e4dbde%2Fplaylist.m3u8"
+        }
+      ]
     },
     {
       "number": 6.0,
-      "title": "Saikyosoubi Episode 6 Subtitle Indonesia",
+      "title": "Sistem Arein",
       "duration": "24m",
-      "synopsis": "Saikyosoubi — Saikyosoubi Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/160053.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Hiro dan krunya menjalani pemeriksaan medis oleh Shouko, seorang dokter yang penuh rasa ingin tahu.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/650/1625863.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4e7eff55-ed8f-42b6-a696-33a0692c66f9%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4e7eff55-ed8f-42b6-a696-33a0692c66f9%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/4e7eff55-ed8f-42b6-a696-33a0692c66f9/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4e7eff55-ed8f-42b6-a696-33a0692c66f9%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "url": "https://player.abyssplayer.com/pdiY7f3bsC",
+          "embedUrl": "https://player.abyssplayer.com/pdiY7f3bsC"
+        }
+      ]
     },
     {
       "number": 7.0,
-      "title": "Saikyosoubi Episode 7 Subtitle Indonesia",
+      "title": "Unit Pemburu Bajak Laut",
       "duration": "24m",
-      "synopsis": "Saikyosoubi — Saikyosoubi Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/160053.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Saat kru Hiro hendak berangkat berlibur, mereka menerima panggilan darurat dari otoritas pelabuhan setempat.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/651/1629080.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2b91c613-f4e4-4283-a9b3-c62751f96a1a%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2b91c613-f4e4-4283-a9b3-c62751f96a1a%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/2b91c613-f4e4-4283-a9b3-c62751f96a1a/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2b91c613-f4e4-4283-a9b3-c62751f96a1a%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "url": "https://player.abyssplayer.com/q-PnqTEXf",
+          "embedUrl": "https://player.abyssplayer.com/q-PnqTEXf"
+        }
+      ]
     },
     {
       "number": 8.0,
-      "title": "Saikyosoubi Episode 8 Subtitle Indonesia",
+      "title": "Putri Tidur",
       "duration": "24m",
-      "synopsis": "Saikyosoubi — Saikyosoubi Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/160053.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Setelah pertempuran melawan bajak laut luar angkasa, kru Hiro menemukan pod tidur dingin dari puing-puing yang mengambang.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/652/1632093.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F06f581f8-aa04-4e5c-8ffe-8768e7609100%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F06f581f8-aa04-4e5c-8ffe-8768e7609100%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/06f581f8-aa04-4e5c-8ffe-8768e7609100/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F06f581f8-aa04-4e5c-8ffe-8768e7609100%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "url": "https://player.abyssplayer.com/ZdWieEXYj",
+          "embedUrl": "https://player.abyssplayer.com/ZdWieEXYj"
+        }
+      ]
     },
     {
       "number": 9.0,
-      "title": "Saikyosoubi Episode 9 Subtitle Indonesia",
+      "title": "Planet Resor Mengunci III",
       "duration": "24m",
-      "synopsis": "Saikyosoubi — Saikyosoubi Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/160053.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Kru Hiro mendarat di planet samudra Cierra III dan menikmati liburan mewah.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/653/1634970.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F17bf2096-1a45-4419-9be6-a32c9bc508da%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F17bf2096-1a45-4419-9be6-a32c9bc508da%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/17bf2096-1a45-4419-9be6-a32c9bc508da/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F17bf2096-1a45-4419-9be6-a32c9bc508da%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "url": "https://player.abyssplayer.com/6PemijDNu",
+          "embedUrl": "https://player.abyssplayer.com/6PemijDNu"
+        }
+      ]
     },
     {
       "number": 10.0,
-      "title": "Saikyosoubi Episode 10 Subtitle Indonesia",
+      "title": "Maidroid Sempurnaku",
       "duration": "24m",
-      "synopsis": "Saikyosoubi — Saikyosoubi Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/160053.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "synopsis": "Maidroid ideal Hiro telah selesai dan bergabung dengan kru dalam liburan pulau mereka.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/655/1639854.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fab3cf83a-8faf-44b7-918e-7e36752ed0b7%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fab3cf83a-8faf-44b7-918e-7e36752ed0b7%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/ab3cf83a-8faf-44b7-918e-7e36752ed0b7/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fab3cf83a-8faf-44b7-918e-7e36752ed0b7%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "url": "https://player.abyssplayer.com/oDeDIvRYK",
+          "embedUrl": "https://player.abyssplayer.com/oDeDIvRYK"
+        }
+      ]
     },
     {
       "number": 11.0,
-      "title": "11 Black Clover 2nd Season Episode 11 Subtitle Indonesia Sub December 12, 2026",
+      "title": "Menyerang",
       "duration": "24m",
-      "synopsis": "Saikyosoubi — 11 Black Clover 2nd Season Episode 11 Subtitle Indonesia Sub December 12, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
-      "url": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH",
-      "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH",
+      "synopsis": "Hiro mengawal konvoi ke sistem Dexar ketika armada tiba-tiba menghalangi jalan mereka.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/657/1644361.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5583a434-c038-40ea-a8a5-21d33e5f5008%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5583a434-c038-40ea-a8a5-21d33e5f5008%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/5583a434-c038-40ea-a8a5-21d33e5f5008/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5583a434-c038-40ea-a8a5-21d33e5f5008%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH",
-          "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH"
+          "url": "https://player.abyssplayer.com/jVntPXNAN",
+          "embedUrl": "https://player.abyssplayer.com/jVntPXNAN"
         }
       ]
     },
     {
       "number": 12.0,
-      "title": "12 Black Clover 2nd Season Episode 12 Subtitle Indonesia Sub December 19, 2026",
+      "title": "Apa yang Terjadi Dua Kali Terjadi Tiga Kali",
       "duration": "24m",
-      "synopsis": "Saikyosoubi — 12 Black Clover 2nd Season Episode 12 Subtitle Indonesia Sub December 19, 2026",
+      "synopsis": "Hiro mengawal Count Dalenwald kembali ke wilayahnya, dan mereka disergap oleh musuh segera setelah mereka keluar.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/658/1646964.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9b1224c9-cd36-4c9d-b688-07dabd08c650%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9b1224c9-cd36-4c9d-b688-07dabd08c650%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/9b1224c9-cd36-4c9d-b688-07dabd08c650/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9b1224c9-cd36-4c9d-b688-07dabd08c650%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "url": "https://player.abyssplayer.com/GR2-ckVgR",
+          "embedUrl": "https://player.abyssplayer.com/GR2-ckVgR"
+        }
+      ]
+    },
+    {
+      "number": 13.0,
+      "title": "13 Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai Episode 13 Subtitle Indonesia Sub December 27, 2026",
+      "duration": "24m",
+      "synopsis": "Saikyosoubi — 13 Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai Episode 13 Subtitle Indonesia Sub December 27, 2026",
       "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF",
+      "url": "https://vkspeed.com/embed-7x61r0wfmx6f.html",
+      "embedUrl": "https://vkspeed.com/embed-7x61r0wfmx6f.html",
       "servers": [
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF"
+          "url": "https://vkspeed.com/embed-7x61r0wfmx6f.html",
+          "embedUrl": "https://vkspeed.com/embed-7x61r0wfmx6f.html"
         }
       ]
     }

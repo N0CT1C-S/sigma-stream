@@ -4,204 +4,572 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "1 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 1 Subtitle Indonesia Sub October 31, 2026",
+      "number": 1,
+      "title": "Episode 1",
       "duration": "24m",
       "synopsis": "Kikansha no Mahou wa Tokubetsu desu 2nd Season — 1 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 1 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376474-9213-160052.jpg?resize=247,350",
-      "url": "https://vkspeed.com/embed-jg11an25xvgf.html",
-      "embedUrl": "https://vkspeed.com/embed-jg11an25xvgf.html",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/0c064e3d-11af-48a5-9f00-1a2a2f27d111/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0c064e3d-11af-48a5-9f00-1a2a2f27d111%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0c064e3d-11af-48a5-9f00-1a2a2f27d111%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/0c064e3d-11af-48a5-9f00-1a2a2f27d111/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0c064e3d-11af-48a5-9f00-1a2a2f27d111%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/7vc84oh5wwxs",
+          "embedUrl": "https://www.mp4upload.com/embed-7vc84oh5wwxs.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://vkspeed.com/embed-jg11an25xvgf.html",
-          "embedUrl": "https://vkspeed.com/embed-jg11an25xvgf.html"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/j7dcomdlo4qv",
+          "embedUrl": "https://www.mp4upload.com/embed-j7dcomdlo4qv.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4fcmgfxw8cut",
+          "embedUrl": "https://www.mp4upload.com/embed-4fcmgfxw8cut.html"
         }
       ]
     },
     {
-      "number": 2.0,
-      "title": "2 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 2 Subtitle Indonesia Sub October 31, 2026",
+      "number": 2,
+      "title": "Episode 2",
       "duration": "24m",
       "synopsis": "Kikansha no Mahou wa Tokubetsu desu 2nd Season — 2 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 2 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376474-9213-160052.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dw25RfiAHmYsHTqLxOgBpIPXYdMpJXO0tdt0fD3D3B4nWCWT1BC-byu4dvwChXFI6jK6hKWfWBEBFFc0kDDJzTiZPg9i2AiOo59_8Faz5863yS8tvHQGXvsM-fmDI1L3N_Pmpc",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw25RfiAHmYsHTqLxOgBpIPXYdMpJXO0tdt0fD3D3B4nWCWT1BC-byu4dvwChXFI6jK6hKWfWBEBFFc0kDDJzTiZPg9i2AiOo59_8Faz5863yS8tvHQGXvsM-fmDI1L3N_Pmpc",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/9683eeea-2e52-47c7-893a-31169eb1f32b/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9683eeea-2e52-47c7-893a-31169eb1f32b%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9683eeea-2e52-47c7-893a-31169eb1f32b%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/9683eeea-2e52-47c7-893a-31169eb1f32b/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9683eeea-2e52-47c7-893a-31169eb1f32b%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/htloo96p9x3c",
+          "embedUrl": "https://www.mp4upload.com/embed-htloo96p9x3c.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0w9dhxtsr4t9",
+          "embedUrl": "https://www.mp4upload.com/embed-0w9dhxtsr4t9.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/6v5hlr6r7z1v",
+          "embedUrl": "https://www.mp4upload.com/embed-6v5hlr6r7z1v.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dw25RfiAHmYsHTqLxOgBpIPXYdMpJXO0tdt0fD3D3B4nWCWT1BC-byu4dvwChXFI6jK6hKWfWBEBFFc0kDDJzTiZPg9i2AiOo59_8Faz5863yS8tvHQGXvsM-fmDI1L3N_Pmpc",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw25RfiAHmYsHTqLxOgBpIPXYdMpJXO0tdt0fD3D3B4nWCWT1BC-byu4dvwChXFI6jK6hKWfWBEBFFc0kDDJzTiZPg9i2AiOo59_8Faz5863yS8tvHQGXvsM-fmDI1L3N_Pmpc"
         }
       ]
     },
     {
-      "number": 3.0,
-      "title": "3 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 3 Subtitle Indonesia Sub October 31, 2026",
+      "number": 3,
+      "title": "Episode 3",
       "duration": "24m",
       "synopsis": "Kikansha no Mahou wa Tokubetsu desu 2nd Season — 3 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 3 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376474-9213-160052.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxq7nVTLNWroyhkAQKiEPmbCHMLNlp2IrTGnLrEz7FDgDiRP5UVcz-HQf3B4xR7UrntMxt7Z-4XlqUurnPOqqL83Y4GM1MiCzDJIgide0ZgjVivFsf_eVNL1Q-vrMe3vGpyeGaS",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxq7nVTLNWroyhkAQKiEPmbCHMLNlp2IrTGnLrEz7FDgDiRP5UVcz-HQf3B4xR7UrntMxt7Z-4XlqUurnPOqqL83Y4GM1MiCzDJIgide0ZgjVivFsf_eVNL1Q-vrMe3vGpyeGaS",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/499e6e3e-e141-4250-852b-8297546f3070/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F499e6e3e-e141-4250-852b-8297546f3070%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F499e6e3e-e141-4250-852b-8297546f3070%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/499e6e3e-e141-4250-852b-8297546f3070/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F499e6e3e-e141-4250-852b-8297546f3070%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/imdq13urynmh",
+          "embedUrl": "https://www.mp4upload.com/embed-imdq13urynmh.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/wxea1piv1typ",
+          "embedUrl": "https://www.mp4upload.com/embed-wxea1piv1typ.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ktnvr1artzdu",
+          "embedUrl": "https://www.mp4upload.com/embed-ktnvr1artzdu.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxq7nVTLNWroyhkAQKiEPmbCHMLNlp2IrTGnLrEz7FDgDiRP5UVcz-HQf3B4xR7UrntMxt7Z-4XlqUurnPOqqL83Y4GM1MiCzDJIgide0ZgjVivFsf_eVNL1Q-vrMe3vGpyeGaS",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxq7nVTLNWroyhkAQKiEPmbCHMLNlp2IrTGnLrEz7FDgDiRP5UVcz-HQf3B4xR7UrntMxt7Z-4XlqUurnPOqqL83Y4GM1MiCzDJIgide0ZgjVivFsf_eVNL1Q-vrMe3vGpyeGaS"
         }
       ]
     },
     {
-      "number": 4.0,
-      "title": "4 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 4 Subtitle Indonesia Sub October 31, 2026",
+      "number": 4,
+      "title": "Episode 4",
       "duration": "24m",
       "synopsis": "Kikansha no Mahou wa Tokubetsu desu 2nd Season — 4 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 4 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376474-9213-160052.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dymHJzxryDKVcXCR9R0nY5-jcgYDxAs2XzqGLOA9BAxGXQtL5oQHjvPOrBQlz3svUv1C9TYyGo0Ovb6CpXg1bkHkdr_5sV3y5xthqlqOtcmUFp54mYOZKfc8we-KsLaT-n2ughE",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dymHJzxryDKVcXCR9R0nY5-jcgYDxAs2XzqGLOA9BAxGXQtL5oQHjvPOrBQlz3svUv1C9TYyGo0Ovb6CpXg1bkHkdr_5sV3y5xthqlqOtcmUFp54mYOZKfc8we-KsLaT-n2ughE",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/693ae67b-4e56-4493-a1c1-3579734329a5/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F693ae67b-4e56-4493-a1c1-3579734329a5%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F693ae67b-4e56-4493-a1c1-3579734329a5%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/693ae67b-4e56-4493-a1c1-3579734329a5/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F693ae67b-4e56-4493-a1c1-3579734329a5%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/jpog6hxc4l9r",
+          "embedUrl": "https://www.mp4upload.com/embed-jpog6hxc4l9r.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/27o3utdfkeip",
+          "embedUrl": "https://www.mp4upload.com/embed-27o3utdfkeip.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/7yfb0izgdqd4",
+          "embedUrl": "https://www.mp4upload.com/embed-7yfb0izgdqd4.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dymHJzxryDKVcXCR9R0nY5-jcgYDxAs2XzqGLOA9BAxGXQtL5oQHjvPOrBQlz3svUv1C9TYyGo0Ovb6CpXg1bkHkdr_5sV3y5xthqlqOtcmUFp54mYOZKfc8we-KsLaT-n2ughE",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dymHJzxryDKVcXCR9R0nY5-jcgYDxAs2XzqGLOA9BAxGXQtL5oQHjvPOrBQlz3svUv1C9TYyGo0Ovb6CpXg1bkHkdr_5sV3y5xthqlqOtcmUFp54mYOZKfc8we-KsLaT-n2ughE"
         }
       ]
     },
     {
-      "number": 5.0,
-      "title": "5 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 5 Subtitle Indonesia Sub November 5, 2026",
+      "number": 5,
+      "title": "Episode 5",
       "duration": "24m",
       "synopsis": "Kikansha no Mahou wa Tokubetsu desu 2nd Season — 5 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 5 Subtitle Indonesia Sub November 5, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376474-9213-160052.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzzMYRCmnKwXifN4JEZrx0dE5I4GD3vMys9J4Xqv_0VqShPKVL9idVRUh_k_gM0A9cebzVtms7rG3c2S35qAi3JCbf0qqjC8fu8F8cK5YtPFwb4VFbmM-dumOdCYKGmSuj6Azg",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzzMYRCmnKwXifN4JEZrx0dE5I4GD3vMys9J4Xqv_0VqShPKVL9idVRUh_k_gM0A9cebzVtms7rG3c2S35qAi3JCbf0qqjC8fu8F8cK5YtPFwb4VFbmM-dumOdCYKGmSuj6Azg",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/e423626a-c137-472c-b245-e1a57b900ac8/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe423626a-c137-472c-b245-e1a57b900ac8%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe423626a-c137-472c-b245-e1a57b900ac8%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/e423626a-c137-472c-b245-e1a57b900ac8/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe423626a-c137-472c-b245-e1a57b900ac8%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/oh87e4btlw32",
+          "embedUrl": "https://www.mp4upload.com/embed-oh87e4btlw32.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/00r70ke4mske",
+          "embedUrl": "https://www.mp4upload.com/embed-00r70ke4mske.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ysagkaufob0m",
+          "embedUrl": "https://www.mp4upload.com/embed-ysagkaufob0m.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzzMYRCmnKwXifN4JEZrx0dE5I4GD3vMys9J4Xqv_0VqShPKVL9idVRUh_k_gM0A9cebzVtms7rG3c2S35qAi3JCbf0qqjC8fu8F8cK5YtPFwb4VFbmM-dumOdCYKGmSuj6Azg",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzzMYRCmnKwXifN4JEZrx0dE5I4GD3vMys9J4Xqv_0VqShPKVL9idVRUh_k_gM0A9cebzVtms7rG3c2S35qAi3JCbf0qqjC8fu8F8cK5YtPFwb4VFbmM-dumOdCYKGmSuj6Azg"
         }
       ]
     },
     {
-      "number": 6.0,
-      "title": "6 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 6 Subtitle Indonesia Sub November 11, 2026",
+      "number": 6,
+      "title": "Episode 6",
       "duration": "24m",
       "synopsis": "Kikansha no Mahou wa Tokubetsu desu 2nd Season — 6 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 6 Subtitle Indonesia Sub November 11, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376474-9213-160052.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dygn8gY2ml8AjWPnsaHc_bvhu6ImZSHWb4r5h2ZDcrci23sKFTGOtVYXQJlOW3uUlT8fsoNTUeIpJcbWAY1bZbeKghRDxR4QdD5AQhBVN5kqdbZa8jDCAkruuvS6jjPjgC2xUo",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dygn8gY2ml8AjWPnsaHc_bvhu6ImZSHWb4r5h2ZDcrci23sKFTGOtVYXQJlOW3uUlT8fsoNTUeIpJcbWAY1bZbeKghRDxR4QdD5AQhBVN5kqdbZa8jDCAkruuvS6jjPjgC2xUo",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/7de0b2a3-898b-4ec0-acdb-6f869e58c507/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7de0b2a3-898b-4ec0-acdb-6f869e58c507%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7de0b2a3-898b-4ec0-acdb-6f869e58c507%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/7de0b2a3-898b-4ec0-acdb-6f869e58c507/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7de0b2a3-898b-4ec0-acdb-6f869e58c507%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/rkLiA5ieGY",
+          "embedUrl": "https://player.abyssplayer.com/rkLiA5ieGY"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/b7cthasygs80",
+          "embedUrl": "https://www.mp4upload.com/embed-b7cthasygs80.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/w0wasvpq8ibg",
+          "embedUrl": "https://www.mp4upload.com/embed-w0wasvpq8ibg.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/tdeef6dxcgg7",
+          "embedUrl": "https://www.mp4upload.com/embed-tdeef6dxcgg7.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dygn8gY2ml8AjWPnsaHc_bvhu6ImZSHWb4r5h2ZDcrci23sKFTGOtVYXQJlOW3uUlT8fsoNTUeIpJcbWAY1bZbeKghRDxR4QdD5AQhBVN5kqdbZa8jDCAkruuvS6jjPjgC2xUo",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dygn8gY2ml8AjWPnsaHc_bvhu6ImZSHWb4r5h2ZDcrci23sKFTGOtVYXQJlOW3uUlT8fsoNTUeIpJcbWAY1bZbeKghRDxR4QdD5AQhBVN5kqdbZa8jDCAkruuvS6jjPjgC2xUo"
         }
       ]
     },
     {
-      "number": 7.0,
-      "title": "7 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 7 Subtitle Indonesia Sub November 18, 2026",
+      "number": 7,
+      "title": "Episode 7",
       "duration": "24m",
       "synopsis": "Kikansha no Mahou wa Tokubetsu desu 2nd Season — 7 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 7 Subtitle Indonesia Sub November 18, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376474-9213-160052.jpg?resize=247,350",
-      "url": "https://upbolt.to/e/jz8xky0ik6i7",
-      "embedUrl": "https://upbolt.to/e/jz8xky0ik6i7",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/e1f9747d-f13e-4077-a9d0-9d85453635f3/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe1f9747d-f13e-4077-a9d0-9d85453635f3%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe1f9747d-f13e-4077-a9d0-9d85453635f3%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/e1f9747d-f13e-4077-a9d0-9d85453635f3/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe1f9747d-f13e-4077-a9d0-9d85453635f3%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://upbolt.to/e/jz8xky0ik6i7",
-          "embedUrl": "https://upbolt.to/e/jz8xky0ik6i7"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/GZUBLvUPK",
+          "embedUrl": "https://player.abyssplayer.com/GZUBLvUPK"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/hxq7v742sqqt",
+          "embedUrl": "https://www.mp4upload.com/embed-hxq7v742sqqt.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xjtbp5gc493b",
+          "embedUrl": "https://www.mp4upload.com/embed-xjtbp5gc493b.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/946mecjjmlkr",
+          "embedUrl": "https://www.mp4upload.com/embed-946mecjjmlkr.html"
         }
       ]
     },
     {
-      "number": 8.0,
-      "title": "8 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 8 Subtitle Indonesia Sub November 25, 2026",
+      "number": 8,
+      "title": "Episode 8",
       "duration": "24m",
       "synopsis": "Kikansha no Mahou wa Tokubetsu desu 2nd Season — 8 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 8 Subtitle Indonesia Sub November 25, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376474-9213-160052.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxr6Kr_AAbtfS3PZ-10Bte4-yKJX4EqoqgvqTef4g5TXpIUuNJofr7QEKRB4LRimAn3KxugguwQjse_TOZkGNXr0WRCHX1ncmjKus3lvFFUvS-FvjCmyHFh2ZQjEi66cnsnPMM",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxr6Kr_AAbtfS3PZ-10Bte4-yKJX4EqoqgvqTef4g5TXpIUuNJofr7QEKRB4LRimAn3KxugguwQjse_TOZkGNXr0WRCHX1ncmjKus3lvFFUvS-FvjCmyHFh2ZQjEi66cnsnPMM",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/53872d59-5984-40db-8b7f-99f6e4cd5c50/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F53872d59-5984-40db-8b7f-99f6e4cd5c50%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F53872d59-5984-40db-8b7f-99f6e4cd5c50%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/53872d59-5984-40db-8b7f-99f6e4cd5c50/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F53872d59-5984-40db-8b7f-99f6e4cd5c50%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/Oibw1jhCo",
+          "embedUrl": "https://player.abyssplayer.com/Oibw1jhCo"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/irddvz8trep8",
+          "embedUrl": "https://www.mp4upload.com/embed-irddvz8trep8.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/13ycg16lzm95",
+          "embedUrl": "https://www.mp4upload.com/embed-13ycg16lzm95.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/bg25kmgqv1n3",
+          "embedUrl": "https://www.mp4upload.com/embed-bg25kmgqv1n3.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxr6Kr_AAbtfS3PZ-10Bte4-yKJX4EqoqgvqTef4g5TXpIUuNJofr7QEKRB4LRimAn3KxugguwQjse_TOZkGNXr0WRCHX1ncmjKus3lvFFUvS-FvjCmyHFh2ZQjEi66cnsnPMM",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxr6Kr_AAbtfS3PZ-10Bte4-yKJX4EqoqgvqTef4g5TXpIUuNJofr7QEKRB4LRimAn3KxugguwQjse_TOZkGNXr0WRCHX1ncmjKus3lvFFUvS-FvjCmyHFh2ZQjEi66cnsnPMM"
         }
       ]
     },
     {
-      "number": 9.0,
+      "number": 9,
       "title": "9 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 9 Subtitle Indonesia Sub December 2, 2026",
       "duration": "24m",
       "synopsis": "Kikansha no Mahou wa Tokubetsu desu 2nd Season — 9 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 9 Subtitle Indonesia Sub December 2, 2026",
       "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376474-9213-160052.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxFcNb5ph0X32FMBhPnL8qLALOapvx6CIxJlvm-MBw_SQee4kHN4YKFGYQPxrfkCCXXQI0y8NZBS-YpIvueHeAG78ufn1YVd_glDlYZ3bml5djElDEGHmnNCO5eXaJt0cE0BpVn",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxFcNb5ph0X32FMBhPnL8qLALOapvx6CIxJlvm-MBw_SQee4kHN4YKFGYQPxrfkCCXXQI0y8NZBS-YpIvueHeAG78ufn1YVd_glDlYZ3bml5djElDEGHmnNCO5eXaJt0cE0BpVn",
+      "url": "https://www.mp4upload.com/embed-va0zf7s5tvu0.html",
+      "embedUrl": "https://www.mp4upload.com/embed-va0zf7s5tvu0.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/va0zf7s5tvu0",
+          "embedUrl": "https://www.mp4upload.com/embed-va0zf7s5tvu0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/d372od52aorc",
+          "embedUrl": "https://www.mp4upload.com/embed-d372od52aorc.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/nnnz8a3puw7n",
+          "embedUrl": "https://www.mp4upload.com/embed-nnnz8a3puw7n.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxFcNb5ph0X32FMBhPnL8qLALOapvx6CIxJlvm-MBw_SQee4kHN4YKFGYQPxrfkCCXXQI0y8NZBS-YpIvueHeAG78ufn1YVd_glDlYZ3bml5djElDEGHmnNCO5eXaJt0cE0BpVn",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxFcNb5ph0X32FMBhPnL8qLALOapvx6CIxJlvm-MBw_SQee4kHN4YKFGYQPxrfkCCXXQI0y8NZBS-YpIvueHeAG78ufn1YVd_glDlYZ3bml5djElDEGHmnNCO5eXaJt0cE0BpVn"
         }
       ]
     },
     {
-      "number": 10.0,
+      "number": 10,
       "title": "10 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 10 Subtitle Indonesia Sub December 8, 2026",
       "duration": "24m",
       "synopsis": "Kikansha no Mahou wa Tokubetsu desu 2nd Season — 10 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 10 Subtitle Indonesia Sub December 8, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376474-9213-160052.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dynYUu8BjUJWcz5hD5l2MG-OpD2-bheSCeJ5Kl2fFKIZhPHAP3HDxhArdlDLVO2kGxgPxy0lbYjCmXjgR4loFftzQ68Zts3INA_2XTLyXOQBLZs8UDX7Zz5AL39Ul1beCNojNYn",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dynYUu8BjUJWcz5hD5l2MG-OpD2-bheSCeJ5Kl2fFKIZhPHAP3HDxhArdlDLVO2kGxgPxy0lbYjCmXjgR4loFftzQ68Zts3INA_2XTLyXOQBLZs8UDX7Zz5AL39Ul1beCNojNYn",
+      "thumbnail": "https://a4.mp4upload.com/i/03184/kgjgfb4xp3b0.jpg",
+      "url": "https://www.mp4upload.com/embed-k7ejipehwd9u.html",
+      "embedUrl": "https://www.mp4upload.com/embed-k7ejipehwd9u.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/k7ejipehwd9u",
+          "embedUrl": "https://www.mp4upload.com/embed-k7ejipehwd9u.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dynYUu8BjUJWcz5hD5l2MG-OpD2-bheSCeJ5Kl2fFKIZhPHAP3HDxhArdlDLVO2kGxgPxy0lbYjCmXjgR4loFftzQ68Zts3INA_2XTLyXOQBLZs8UDX7Zz5AL39Ul1beCNojNYn",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dynYUu8BjUJWcz5hD5l2MG-OpD2-bheSCeJ5Kl2fFKIZhPHAP3HDxhArdlDLVO2kGxgPxy0lbYjCmXjgR4loFftzQ68Zts3INA_2XTLyXOQBLZs8UDX7Zz5AL39Ul1beCNojNYn"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pp0w6daco71a",
+          "embedUrl": "https://www.mp4upload.com/embed-pp0w6daco71a.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/onbavgrqp85q",
+          "embedUrl": "https://www.mp4upload.com/embed-onbavgrqp85q.html"
         }
       ]
     },
     {
-      "number": 11.0,
+      "number": 11,
       "title": "New Episode Episode 11",
       "duration": "24m",
       "synopsis": "Kikansha no Mahou wa Tokubetsu desu 2nd Season — New Episode Episode 11",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376474-9213-160052.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dynYUu8BjUJWcz5hD5l2MG-OpD2-bheSCeJ5Kl2fFKIZhPHAP3HDxhArdlDLVO2kGxgPxy0lbYjCmXjgR4loFftzQ68Zts3INA_2XTLyXOQBLZs8UDX7Zz5AL39Ul1beCNojNYn",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dynYUu8BjUJWcz5hD5l2MG-OpD2-bheSCeJ5Kl2fFKIZhPHAP3HDxhArdlDLVO2kGxgPxy0lbYjCmXjgR4loFftzQ68Zts3INA_2XTLyXOQBLZs8UDX7Zz5AL39Ul1beCNojNYn",
+      "thumbnail": "https://a3.mp4upload.com/i/03208/yabasznkz2qo.jpg",
+      "url": "https://www.mp4upload.com/embed-yabasznkz2qo.html",
+      "embedUrl": "https://www.mp4upload.com/embed-yabasznkz2qo.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/yabasznkz2qo",
+          "embedUrl": "https://www.mp4upload.com/embed-yabasznkz2qo.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dynYUu8BjUJWcz5hD5l2MG-OpD2-bheSCeJ5Kl2fFKIZhPHAP3HDxhArdlDLVO2kGxgPxy0lbYjCmXjgR4loFftzQ68Zts3INA_2XTLyXOQBLZs8UDX7Zz5AL39Ul1beCNojNYn",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dynYUu8BjUJWcz5hD5l2MG-OpD2-bheSCeJ5Kl2fFKIZhPHAP3HDxhArdlDLVO2kGxgPxy0lbYjCmXjgR4loFftzQ68Zts3INA_2XTLyXOQBLZs8UDX7Zz5AL39Ul1beCNojNYn"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ivmr2h2qvh0b",
+          "embedUrl": "https://www.mp4upload.com/embed-ivmr2h2qvh0b.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/fl7ddf3yxvw2",
+          "embedUrl": "https://www.mp4upload.com/embed-fl7ddf3yxvw2.html"
         }
       ]
     },
     {
-      "number": 12.0,
+      "number": 12,
       "title": "12 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 12 Subtitle Indonesia Sub December 23, 2026",
       "duration": "24m",
       "synopsis": "Kikansha no Mahou wa Tokubetsu desu 2nd Season — 12 Kikansha no Mahou wa Tokubetsu desu 2nd Season Episode 12 Subtitle Indonesia Sub December 23, 2026",
       "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172192-W7P5xEUaxF3y.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxzOIphiWWivj5zcpszX95iAueClV5SVZQJw8jn2TNrO-Yd24iSYZEZhX3yfopRdz0UXbJkzypzgKo5meaFtKd8rLX_X2PY4BJC_Y_q_Ks3XTt32zbEZBCFrUBlTBbAievF39eN",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxzOIphiWWivj5zcpszX95iAueClV5SVZQJw8jn2TNrO-Yd24iSYZEZhX3yfopRdz0UXbJkzypzgKo5meaFtKd8rLX_X2PY4BJC_Y_q_Ks3XTt32zbEZBCFrUBlTBbAievF39eN",
+      "url": "https://www.mp4upload.com/embed-1tf6q73cidpn.html",
+      "embedUrl": "https://www.mp4upload.com/embed-1tf6q73cidpn.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1tf6q73cidpn",
+          "embedUrl": "https://www.mp4upload.com/embed-1tf6q73cidpn.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/g8rc8redocz8",
+          "embedUrl": "https://www.mp4upload.com/embed-g8rc8redocz8.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/nxezvsxew7ej",
+          "embedUrl": "https://www.mp4upload.com/embed-nxezvsxew7ej.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxzOIphiWWivj5zcpszX95iAueClV5SVZQJw8jn2TNrO-Yd24iSYZEZhX3yfopRdz0UXbJkzypzgKo5meaFtKd8rLX_X2PY4BJC_Y_q_Ks3XTt32zbEZBCFrUBlTBbAievF39eN",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxzOIphiWWivj5zcpszX95iAueClV5SVZQJw8jn2TNrO-Yd24iSYZEZhX3yfopRdz0UXbJkzypzgKo5meaFtKd8rLX_X2PY4BJC_Y_q_Ks3XTt32zbEZBCFrUBlTBbAievF39eN"
         }

@@ -1,28 +1,40 @@
 {
   "id": "no-game-no-life-zero-bd",
-  "title": "No Game No Life: Zero BD",
+  "title": "No Game No Life: Zero",
   "total": 1,
   "episodes": [
     {
-      "number": 1,
-      "title": "No Game No Life: Zero BD Subtitle Indonesia",
-      "duration": "1j 45m",
+      "number": 1.0,
+      "title": "Episode Movie",
+      "duration": "24m",
       "synopsis": "No Game No Life: Zero BD — No Game No Life: Zero BD Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2017/05/Movie-No-Game-No-Life-Zero-Subtitle-Indonesia.jpg",
-      "url": "https://odvidhide.com/embed/6ntht1rwdjg2",
-      "embedUrl": "https://odvidhide.com/embed/6ntht1rwdjg2",
+      "url": "https://www.mp4upload.com/embed-65is40e6hq10.html",
+      "embedUrl": "https://www.mp4upload.com/embed-65is40e6hq10.html",
       "servers": [
         {
-          "serverName": "[Otakudesu] Default 720p",
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/6ntht1rwdjg2",
-          "embedUrl": "https://odvidhide.com/embed/6ntht1rwdjg2"
+          "url": "https://storage.animekita.org/ngentot/4KUDbaJu.mp4",
+          "embedUrl": "https://storage.animekita.org/ngentot/4KUDbaJu.mp4",
+          "bitrate": "",
+          "label": "720p HD"
         },
         {
-          "serverName": "[Otakudesu] pdrain 480p",
+          "serverName": "[Anoboy] MP4Upload 480p SD",
           "quality": "480p SD",
-          "url": "https://pixeldrain.com/u/sVPQ6t2z?embed",
-          "embedUrl": "https://pixeldrain.com/u/sVPQ6t2z?embed"
+          "url": "https://www.mp4upload.com/7qoyimayoo6t",
+          "embedUrl": "https://www.mp4upload.com/embed-7qoyimayoo6t.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/65is40e6hq10",
+          "embedUrl": "https://www.mp4upload.com/embed-65is40e6hq10.html",
+          "label": "720p HD",
+          "bitrate": ""
         }
       ]
     }

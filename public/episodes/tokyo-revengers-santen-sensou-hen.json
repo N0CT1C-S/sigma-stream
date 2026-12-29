@@ -1,209 +1,660 @@
 {
   "id": "tokyo-revengers-santen-sensou-hen",
   "title": "Tokyo Revengers: Santen Sensou-hen",
-  "total": 12,
+  "total": 13,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "1 Tokyo Revengers: Santen Sensou-hen Episode 1 Subtitle Indonesia Sub October 31, 2026",
+      "number": 1,
+      "title": "Episode 1",
       "duration": "24m",
       "synopsis": "Tokyo Revengers: Santen Sensou-hen — 1 Tokyo Revengers: Santen Sensou-hen Episode 1 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793368315-6971-159720.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzt8Wg6Y-CNy9-JOMhDOOa715njh_qox0VyHgq_nSO1QT079wvz2h0cU-vwRFT0D5Aj8Y65VA-bmh8h3Eyq6cZWAPgyZs0xEO9ww2wqpmk02LBWtyeVRNh_7FAkuvRqBf6IHS8&origin=sameguru2.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzt8Wg6Y-CNy9-JOMhDOOa715njh_qox0VyHgq_nSO1QT079wvz2h0cU-vwRFT0D5Aj8Y65VA-bmh8h3Eyq6cZWAPgyZs0xEO9ww2wqpmk02LBWtyeVRNh_7FAkuvRqBf6IHS8&origin=sameguru2.blogspot.com",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/d3faa351-ef58-4ff6-9231-a825204fe682/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd3faa351-ef58-4ff6-9231-a825204fe682%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd3faa351-ef58-4ff6-9231-a825204fe682%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/d3faa351-ef58-4ff6-9231-a825204fe682/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd3faa351-ef58-4ff6-9231-a825204fe682%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/frewxtjkxqw3",
+          "embedUrl": "https://www.mp4upload.com/embed-frewxtjkxqw3.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1pxbeidlu5xg",
+          "embedUrl": "https://www.mp4upload.com/embed-1pxbeidlu5xg.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/bkkb3ujazdzg",
+          "embedUrl": "https://www.mp4upload.com/embed-bkkb3ujazdzg.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzt8Wg6Y-CNy9-JOMhDOOa715njh_qox0VyHgq_nSO1QT079wvz2h0cU-vwRFT0D5Aj8Y65VA-bmh8h3Eyq6cZWAPgyZs0xEO9ww2wqpmk02LBWtyeVRNh_7FAkuvRqBf6IHS8&origin=sameguru2.blogspot.com",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzt8Wg6Y-CNy9-JOMhDOOa715njh_qox0VyHgq_nSO1QT079wvz2h0cU-vwRFT0D5Aj8Y65VA-bmh8h3Eyq6cZWAPgyZs0xEO9ww2wqpmk02LBWtyeVRNh_7FAkuvRqBf6IHS8&origin=sameguru2.blogspot.com"
         }
       ]
     },
     {
-      "number": 2.0,
-      "title": "2 Tokyo Revengers: Santen Sensou-hen Episode 2 Subtitle Indonesia Sub October 31, 2026",
+      "number": 2,
+      "title": "Episode 2",
       "duration": "24m",
       "synopsis": "Tokyo Revengers: Santen Sensou-hen — 2 Tokyo Revengers: Santen Sensou-hen Episode 2 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793368315-6971-159720.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxy5nFaUQ0APTUi-Zis2kAoAEEpp5XVR_wyDzyKZwPi19efggxpwZFDANPYpmuvRQt8EnjopPdH30Q0my6DtTElLEg9GFyis2VHkEHntetjZwILAntqoMHOJfIPalHzfUMzahRx&origin=sameguru2.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxy5nFaUQ0APTUi-Zis2kAoAEEpp5XVR_wyDzyKZwPi19efggxpwZFDANPYpmuvRQt8EnjopPdH30Q0my6DtTElLEg9GFyis2VHkEHntetjZwILAntqoMHOJfIPalHzfUMzahRx&origin=sameguru2.blogspot.com",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/655cb068-cbd7-40f1-a9ce-a1a8aeaad414/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F655cb068-cbd7-40f1-a9ce-a1a8aeaad414%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F655cb068-cbd7-40f1-a9ce-a1a8aeaad414%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/655cb068-cbd7-40f1-a9ce-a1a8aeaad414/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F655cb068-cbd7-40f1-a9ce-a1a8aeaad414%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0x2xplf28ewn",
+          "embedUrl": "https://www.mp4upload.com/embed-0x2xplf28ewn.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/po6dl4rlt9qq",
+          "embedUrl": "https://www.mp4upload.com/embed-po6dl4rlt9qq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/lheo8xtgfux2",
+          "embedUrl": "https://www.mp4upload.com/embed-lheo8xtgfux2.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxy5nFaUQ0APTUi-Zis2kAoAEEpp5XVR_wyDzyKZwPi19efggxpwZFDANPYpmuvRQt8EnjopPdH30Q0my6DtTElLEg9GFyis2VHkEHntetjZwILAntqoMHOJfIPalHzfUMzahRx&origin=sameguru2.blogspot.com",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxy5nFaUQ0APTUi-Zis2kAoAEEpp5XVR_wyDzyKZwPi19efggxpwZFDANPYpmuvRQt8EnjopPdH30Q0my6DtTElLEg9GFyis2VHkEHntetjZwILAntqoMHOJfIPalHzfUMzahRx&origin=sameguru2.blogspot.com"
         }
       ]
     },
     {
-      "number": 3.0,
-      "title": "3 Tokyo Revengers: Santen Sensou-hen Episode 3 Subtitle Indonesia Sub October 31, 2026",
+      "number": 3,
+      "title": "Episode 3",
       "duration": "24m",
       "synopsis": "Tokyo Revengers: Santen Sensou-hen — 3 Tokyo Revengers: Santen Sensou-hen Episode 3 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793368315-6971-159720.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzEbkss0wpoAZyVQqKQFmk-WPNz5JBAOdQFjVQWWUVEAKB96CVRVxo6L3tY7RF2dd90zhbxEc9b6I1Meb9BsE-qodz2cA_BsbumML-WJvg2rulGIu8cJp1gFv1EsD8uMjP8vz1c",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzEbkss0wpoAZyVQqKQFmk-WPNz5JBAOdQFjVQWWUVEAKB96CVRVxo6L3tY7RF2dd90zhbxEc9b6I1Meb9BsE-qodz2cA_BsbumML-WJvg2rulGIu8cJp1gFv1EsD8uMjP8vz1c",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/baaf102c-9cb9-4588-8e7b-a182163e0daa/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbaaf102c-9cb9-4588-8e7b-a182163e0daa%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbaaf102c-9cb9-4588-8e7b-a182163e0daa%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/baaf102c-9cb9-4588-8e7b-a182163e0daa/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbaaf102c-9cb9-4588-8e7b-a182163e0daa%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/SaaaFVRVr",
+          "embedUrl": "https://player.abyssplayer.com/SaaaFVRVr"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/z9nulrm3iv92",
+          "embedUrl": "https://www.mp4upload.com/embed-z9nulrm3iv92.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/iccg47pfanxt",
+          "embedUrl": "https://www.mp4upload.com/embed-iccg47pfanxt.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/uouf4avita42",
+          "embedUrl": "https://www.mp4upload.com/embed-uouf4avita42.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzEbkss0wpoAZyVQqKQFmk-WPNz5JBAOdQFjVQWWUVEAKB96CVRVxo6L3tY7RF2dd90zhbxEc9b6I1Meb9BsE-qodz2cA_BsbumML-WJvg2rulGIu8cJp1gFv1EsD8uMjP8vz1c",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzEbkss0wpoAZyVQqKQFmk-WPNz5JBAOdQFjVQWWUVEAKB96CVRVxo6L3tY7RF2dd90zhbxEc9b6I1Meb9BsE-qodz2cA_BsbumML-WJvg2rulGIu8cJp1gFv1EsD8uMjP8vz1c"
         }
       ]
     },
     {
-      "number": 4.0,
-      "title": "4 Tokyo Revengers: Santen Sensou-hen Episode 4 Subtitle Indonesia Sub October 31, 2026",
+      "number": 4,
+      "title": "Episode 4",
       "duration": "24m",
       "synopsis": "Tokyo Revengers: Santen Sensou-hen — 4 Tokyo Revengers: Santen Sensou-hen Episode 4 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793368315-6971-159720.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxLkrs5Di-RRaXA_goO8GBOnuIcpZyDxSeFRu3arGLAEeD1-1Otkh9aZ-AVjFHnDFZEnFgpHfVbQcudWQru1mmm8CTh5rNtLvSFQe8JaXOrzNWqiFf464vOuq5qkVIY1ijFMV0",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxLkrs5Di-RRaXA_goO8GBOnuIcpZyDxSeFRu3arGLAEeD1-1Otkh9aZ-AVjFHnDFZEnFgpHfVbQcudWQru1mmm8CTh5rNtLvSFQe8JaXOrzNWqiFf464vOuq5qkVIY1ijFMV0",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/fe3ec318-434b-4e38-a38f-ce16398f06e0/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffe3ec318-434b-4e38-a38f-ce16398f06e0%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffe3ec318-434b-4e38-a38f-ce16398f06e0%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/fe3ec318-434b-4e38-a38f-ce16398f06e0/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffe3ec318-434b-4e38-a38f-ce16398f06e0%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxLkrs5Di-RRaXA_goO8GBOnuIcpZyDxSeFRu3arGLAEeD1-1Otkh9aZ-AVjFHnDFZEnFgpHfVbQcudWQru1mmm8CTh5rNtLvSFQe8JaXOrzNWqiFf464vOuq5qkVIY1ijFMV0",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxLkrs5Di-RRaXA_goO8GBOnuIcpZyDxSeFRu3arGLAEeD1-1Otkh9aZ-AVjFHnDFZEnFgpHfVbQcudWQru1mmm8CTh5rNtLvSFQe8JaXOrzNWqiFf464vOuq5qkVIY1ijFMV0"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/Kds3wf2qUt",
+          "embedUrl": "https://player.abyssplayer.com/Kds3wf2qUt"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xm6hfddp7dl2",
+          "embedUrl": "https://www.mp4upload.com/embed-xm6hfddp7dl2.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/n2ejb87zcnyt",
+          "embedUrl": "https://www.mp4upload.com/embed-n2ejb87zcnyt.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/nnpw8ocgp19l",
+          "embedUrl": "https://www.mp4upload.com/embed-nnpw8ocgp19l.html"
         }
       ]
     },
     {
-      "number": 5.0,
-      "title": "5 Tokyo Revengers: Santen Sensou-hen Episode 5 Subtitle Indonesia Sub October 31, 2026",
+      "number": 5,
+      "title": "Episode 5",
       "duration": "24m",
       "synopsis": "Tokyo Revengers: Santen Sensou-hen — 5 Tokyo Revengers: Santen Sensou-hen Episode 5 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793368315-6971-159720.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwlRgYFpyvPfoWdN5PfPs8f0v75F-Vbh5k1y7-tlhmFnXisnJ10mW9oK-ImwX48BO5DW1CrOuHs6koYT7MwLqtVaY_tb_h8Pjw5pwvgpudTmSy19_aepECEnOBwgfyhLlq0JHsS",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwlRgYFpyvPfoWdN5PfPs8f0v75F-Vbh5k1y7-tlhmFnXisnJ10mW9oK-ImwX48BO5DW1CrOuHs6koYT7MwLqtVaY_tb_h8Pjw5pwvgpudTmSy19_aepECEnOBwgfyhLlq0JHsS",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/0ff9b8b2-6623-4ada-b02b-03f028a502b5/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0ff9b8b2-6623-4ada-b02b-03f028a502b5%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0ff9b8b2-6623-4ada-b02b-03f028a502b5%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/0ff9b8b2-6623-4ada-b02b-03f028a502b5/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0ff9b8b2-6623-4ada-b02b-03f028a502b5%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/cXQwDq9Mo",
+          "embedUrl": "https://player.abyssplayer.com/cXQwDq9Mo"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/n9phk9fk2h3c",
+          "embedUrl": "https://www.mp4upload.com/embed-n9phk9fk2h3c.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/d7zjfi8izgam",
+          "embedUrl": "https://www.mp4upload.com/embed-d7zjfi8izgam.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/3gxrezl2kw2y",
+          "embedUrl": "https://www.mp4upload.com/embed-3gxrezl2kw2y.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwlRgYFpyvPfoWdN5PfPs8f0v75F-Vbh5k1y7-tlhmFnXisnJ10mW9oK-ImwX48BO5DW1CrOuHs6koYT7MwLqtVaY_tb_h8Pjw5pwvgpudTmSy19_aepECEnOBwgfyhLlq0JHsS",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwlRgYFpyvPfoWdN5PfPs8f0v75F-Vbh5k1y7-tlhmFnXisnJ10mW9oK-ImwX48BO5DW1CrOuHs6koYT7MwLqtVaY_tb_h8Pjw5pwvgpudTmSy19_aepECEnOBwgfyhLlq0JHsS"
         }
       ]
     },
     {
-      "number": 6.0,
-      "title": "6 Tokyo Revengers: Santen Sensou-hen Episode 6 Subtitle Indonesia Sub November 7, 2026",
+      "number": 6,
+      "title": "Episode 6",
       "duration": "24m",
       "synopsis": "Tokyo Revengers: Santen Sensou-hen — 6 Tokyo Revengers: Santen Sensou-hen Episode 6 Subtitle Indonesia Sub November 7, 2026",
-      "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793368315-6971-159720.jpg?resize=247,350",
-      "url": "https://vkspeed.com/embed-fj0x3cx578np.html",
-      "embedUrl": "https://vkspeed.com/embed-fj0x3cx578np.html",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/3db1cdb9-f4ce-41e3-a199-22de7aeba7a5/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3db1cdb9-f4ce-41e3-a199-22de7aeba7a5%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3db1cdb9-f4ce-41e3-a199-22de7aeba7a5%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/3db1cdb9-f4ce-41e3-a199-22de7aeba7a5/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3db1cdb9-f4ce-41e3-a199-22de7aeba7a5%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://vkspeed.com/embed-fj0x3cx578np.html",
-          "embedUrl": "https://vkspeed.com/embed-fj0x3cx578np.html"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/L1-7nkSi5",
+          "embedUrl": "https://player.abyssplayer.com/L1-7nkSi5"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/y3luv9wlxu2u",
+          "embedUrl": "https://www.mp4upload.com/embed-y3luv9wlxu2u.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4yxpwrcvhbrq",
+          "embedUrl": "https://www.mp4upload.com/embed-4yxpwrcvhbrq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/i9koii1scq7d",
+          "embedUrl": "https://www.mp4upload.com/embed-i9koii1scq7d.html"
         }
       ]
     },
     {
-      "number": 7.0,
-      "title": "7 Tokyo Revengers: Santen Sensou-hen Episode 7 Subtitle Indonesia Sub November 13, 2026",
+      "number": 7,
+      "title": "Episode 7",
       "duration": "24m",
       "synopsis": "Tokyo Revengers: Santen Sensou-hen — 7 Tokyo Revengers: Santen Sensou-hen Episode 7 Subtitle Indonesia Sub November 13, 2026",
-      "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793368315-6971-159720.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dy5AtxBinGP66Sy-WH3c1S9HlZzvKo9yhwTYKlyAyo9C9lNp0YQMBahPFKrHi7buNFReHhuI0zezp7yHahetLUa7s3ImqX9E_3DwoKQzR66ROQZ3stwvU05D30OacY7JC02K8w",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy5AtxBinGP66Sy-WH3c1S9HlZzvKo9yhwTYKlyAyo9C9lNp0YQMBahPFKrHi7buNFReHhuI0zezp7yHahetLUa7s3ImqX9E_3DwoKQzR66ROQZ3stwvU05D30OacY7JC02K8w",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/0ec83edb-4b97-43f6-bc36-027df642ff94/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0ec83edb-4b97-43f6-bc36-027df642ff94%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0ec83edb-4b97-43f6-bc36-027df642ff94%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/0ec83edb-4b97-43f6-bc36-027df642ff94/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0ec83edb-4b97-43f6-bc36-027df642ff94%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/iNO9iu-Jq",
+          "embedUrl": "https://player.abyssplayer.com/iNO9iu-Jq"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/lwkbscf89zyl",
+          "embedUrl": "https://www.mp4upload.com/embed-lwkbscf89zyl.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/8df344ca13pb",
+          "embedUrl": "https://www.mp4upload.com/embed-8df344ca13pb.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/v8ifd9ghshuq",
+          "embedUrl": "https://www.mp4upload.com/embed-v8ifd9ghshuq.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dy5AtxBinGP66Sy-WH3c1S9HlZzvKo9yhwTYKlyAyo9C9lNp0YQMBahPFKrHi7buNFReHhuI0zezp7yHahetLUa7s3ImqX9E_3DwoKQzR66ROQZ3stwvU05D30OacY7JC02K8w",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy5AtxBinGP66Sy-WH3c1S9HlZzvKo9yhwTYKlyAyo9C9lNp0YQMBahPFKrHi7buNFReHhuI0zezp7yHahetLUa7s3ImqX9E_3DwoKQzR66ROQZ3stwvU05D30OacY7JC02K8w"
         }
       ]
     },
     {
-      "number": 8.0,
-      "title": "8 Tokyo Revengers: Santen Sensou-hen Episode 8 Subtitle Indonesia Sub November 20, 2026",
+      "number": 8,
+      "title": "Episode 8",
       "duration": "24m",
       "synopsis": "Tokyo Revengers: Santen Sensou-hen — 8 Tokyo Revengers: Santen Sensou-hen Episode 8 Subtitle Indonesia Sub November 20, 2026",
-      "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793368315-6971-159720.jpg?resize=247,350",
-      "url": "https://upbolt.to/e/2v1jev75z8pn",
-      "embedUrl": "https://upbolt.to/e/2v1jev75z8pn",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/e4b45e2c-395f-4144-b800-c088e5210e12/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe4b45e2c-395f-4144-b800-c088e5210e12%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe4b45e2c-395f-4144-b800-c088e5210e12%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/e4b45e2c-395f-4144-b800-c088e5210e12/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe4b45e2c-395f-4144-b800-c088e5210e12%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/rk6jqtfj750n",
+          "embedUrl": "https://www.mp4upload.com/embed-rk6jqtfj750n.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://upbolt.to/e/2v1jev75z8pn",
-          "embedUrl": "https://upbolt.to/e/2v1jev75z8pn"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pw1mtvio513e",
+          "embedUrl": "https://www.mp4upload.com/embed-pw1mtvio513e.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/t5hq4rd4jyej",
+          "embedUrl": "https://www.mp4upload.com/embed-t5hq4rd4jyej.html"
         }
       ]
     },
     {
-      "number": 9.0,
-      "title": "9 Tokyo Revengers: Santen Sensou-hen Episode 9 Subtitle Indonesia Sub November 27, 2026",
+      "number": 9,
+      "title": "Episode 9",
       "duration": "24m",
       "synopsis": "Tokyo Revengers: Santen Sensou-hen — 9 Tokyo Revengers: Santen Sensou-hen Episode 9 Subtitle Indonesia Sub November 27, 2026",
-      "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793368315-6971-159720.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dx7t4oNQ7dleuzOPGOB-Hioc0qMU9t2j4j_4NsJTHJkp-6sLjQCTQfndZABAQYD7erJDmR91ofdSb02b3LD1FHvGsPDthhXeBwVnN05tkdDKA65O9l33DTrI3RR-40tK7UMpPI",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx7t4oNQ7dleuzOPGOB-Hioc0qMU9t2j4j_4NsJTHJkp-6sLjQCTQfndZABAQYD7erJDmR91ofdSb02b3LD1FHvGsPDthhXeBwVnN05tkdDKA65O9l33DTrI3RR-40tK7UMpPI",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/31bd10c9-1eaa-412c-9c92-5f9c1f720d0c/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F31bd10c9-1eaa-412c-9c92-5f9c1f720d0c%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F31bd10c9-1eaa-412c-9c92-5f9c1f720d0c%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/31bd10c9-1eaa-412c-9c92-5f9c1f720d0c/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F31bd10c9-1eaa-412c-9c92-5f9c1f720d0c%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/fy00wgqi7cwz",
+          "embedUrl": "https://www.mp4upload.com/embed-fy00wgqi7cwz.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mtv5s77iw6em",
+          "embedUrl": "https://www.mp4upload.com/embed-mtv5s77iw6em.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/eck4cjky20ep",
+          "embedUrl": "https://www.mp4upload.com/embed-eck4cjky20ep.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dx7t4oNQ7dleuzOPGOB-Hioc0qMU9t2j4j_4NsJTHJkp-6sLjQCTQfndZABAQYD7erJDmR91ofdSb02b3LD1FHvGsPDthhXeBwVnN05tkdDKA65O9l33DTrI3RR-40tK7UMpPI",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx7t4oNQ7dleuzOPGOB-Hioc0qMU9t2j4j_4NsJTHJkp-6sLjQCTQfndZABAQYD7erJDmR91ofdSb02b3LD1FHvGsPDthhXeBwVnN05tkdDKA65O9l33DTrI3RR-40tK7UMpPI"
         }
       ]
     },
     {
-      "number": 10.0,
-      "title": "10 Tokyo Revengers: Santen Sensou-hen Episode 10 Subtitle Indonesia Sub December 4, 2026",
+      "number": 10,
+      "title": "Episode 10",
       "duration": "24m",
       "synopsis": "Tokyo Revengers: Santen Sensou-hen — 10 Tokyo Revengers: Santen Sensou-hen Episode 10 Subtitle Indonesia Sub December 4, 2026",
-      "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793368315-6971-159720.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzTdNuOWxTbzoWez28eAHQnRE-fS3v7nXa-f4x7ue-Wr9JbvE45k786Vyyw-c937dV0r5e6q2raCwhk78D9xWsI7wyWUs86XO3xW-IesRGLCsAycjGypGjwENOKmep_gyolwPc",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzTdNuOWxTbzoWez28eAHQnRE-fS3v7nXa-f4x7ue-Wr9JbvE45k786Vyyw-c937dV0r5e6q2raCwhk78D9xWsI7wyWUs86XO3xW-IesRGLCsAycjGypGjwENOKmep_gyolwPc",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/871ad379-b555-424a-9590-3b32ca85bea6/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F871ad379-b555-424a-9590-3b32ca85bea6%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F871ad379-b555-424a-9590-3b32ca85bea6%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/871ad379-b555-424a-9590-3b32ca85bea6/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F871ad379-b555-424a-9590-3b32ca85bea6%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zbkfgda4drhe",
+          "embedUrl": "https://www.mp4upload.com/embed-zbkfgda4drhe.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2mgya5bi6han",
+          "embedUrl": "https://www.mp4upload.com/embed-2mgya5bi6han.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/wlgchxw1trga",
+          "embedUrl": "https://www.mp4upload.com/embed-wlgchxw1trga.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzTdNuOWxTbzoWez28eAHQnRE-fS3v7nXa-f4x7ue-Wr9JbvE45k786Vyyw-c937dV0r5e6q2raCwhk78D9xWsI7wyWUs86XO3xW-IesRGLCsAycjGypGjwENOKmep_gyolwPc",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzTdNuOWxTbzoWez28eAHQnRE-fS3v7nXa-f4x7ue-Wr9JbvE45k786Vyyw-c937dV0r5e6q2raCwhk78D9xWsI7wyWUs86XO3xW-IesRGLCsAycjGypGjwENOKmep_gyolwPc"
         }
       ]
     },
     {
-      "number": 11.0,
-      "title": "11 Tokyo Revengers: Santen Sensou-hen Episode 11 Subtitle Indonesia Sub December 11, 2026",
+      "number": 11,
+      "title": "Episode 11",
       "duration": "24m",
       "synopsis": "Tokyo Revengers: Santen Sensou-hen — 11 Tokyo Revengers: Santen Sensou-hen Episode 11 Subtitle Indonesia Sub December 11, 2026",
-      "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793368315-6971-159720.jpg?resize=247,350",
-      "url": "https://upbolt.to/e/dp64e3y3c5va",
-      "embedUrl": "https://upbolt.to/e/dp64e3y3c5va",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/81d18132-8ea7-4570-a467-1bd8189d34f0/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F81d18132-8ea7-4570-a467-1bd8189d34f0%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F81d18132-8ea7-4570-a467-1bd8189d34f0%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/81d18132-8ea7-4570-a467-1bd8189d34f0/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F81d18132-8ea7-4570-a467-1bd8189d34f0%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ty0qwn0bswgb",
+          "embedUrl": "https://www.mp4upload.com/embed-ty0qwn0bswgb.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://upbolt.to/e/dp64e3y3c5va",
-          "embedUrl": "https://upbolt.to/e/dp64e3y3c5va"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zqrjfu751zd5",
+          "embedUrl": "https://www.mp4upload.com/embed-zqrjfu751zd5.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/qyajv7zwthak",
+          "embedUrl": "https://www.mp4upload.com/embed-qyajv7zwthak.html"
         }
       ]
     },
     {
-      "number": 12.0,
-      "title": "New Episode Episode 12",
+      "number": 12,
+      "title": "Episode 12",
       "duration": "24m",
       "synopsis": "Tokyo Revengers: Santen Sensou-hen — New Episode Episode 12",
-      "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793368315-6971-159720.jpg?resize=247,350",
-      "url": "https://upbolt.to/e/dp64e3y3c5va",
-      "embedUrl": "https://upbolt.to/e/dp64e3y3c5va",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/cb73f185-9e44-4869-b2ca-dc762d611fd1/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcb73f185-9e44-4869-b2ca-dc762d611fd1%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcb73f185-9e44-4869-b2ca-dc762d611fd1%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/cb73f185-9e44-4869-b2ca-dc762d611fd1/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcb73f185-9e44-4869-b2ca-dc762d611fd1%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/sfkwbwgzglm9",
+          "embedUrl": "https://www.mp4upload.com/embed-sfkwbwgzglm9.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/kfrvh5azmf2i",
+          "embedUrl": "https://www.mp4upload.com/embed-kfrvh5azmf2i.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/m1zsxyyx0orq",
+          "embedUrl": "https://www.mp4upload.com/embed-m1zsxyyx0orq.html"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "13 Tokyo Revengers: Santen Sensou-hen Episode 13 Subtitle Indonesia Sub December 25, 2026",
+      "duration": "24m",
+      "synopsis": "Tokyo Revengers: Santen Sensou-hen — 13 Tokyo Revengers: Santen Sensou-hen Episode 13 Subtitle Indonesia Sub December 25, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg",
+      "url": "https://www.mp4upload.com/embed-60kaxfp333vv.html",
+      "embedUrl": "https://www.mp4upload.com/embed-60kaxfp333vv.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/60kaxfp333vv",
+          "embedUrl": "https://www.mp4upload.com/embed-60kaxfp333vv.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/t49qyicb8ngq",
+          "embedUrl": "https://www.mp4upload.com/embed-t49qyicb8ngq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/bmh6jxavhxac",
+          "embedUrl": "https://www.mp4upload.com/embed-bmh6jxavhxac.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
-          "url": "https://upbolt.to/e/dp64e3y3c5va",
-          "embedUrl": "https://upbolt.to/e/dp64e3y3c5va"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzaBk_xFfsoUbO15WpNpSE4rM6X5JNxL57HFK_E0YlMy8OlNnU6lURou6ovyFt4iZfIjvFTeUAEhVJ0SXpsCsWCNfFL3-DEIB0qfUxwMR8n5ZHQ9fKzlFfAHOrLFAxoO5wVUhZx",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzaBk_xFfsoUbO15WpNpSE4rM6X5JNxL57HFK_E0YlMy8OlNnU6lURou6ovyFt4iZfIjvFTeUAEhVJ0SXpsCsWCNfFL3-DEIB0qfUxwMR8n5ZHQ9fKzlFfAHOrLFAxoO5wVUhZx"
         }
       ]
     }

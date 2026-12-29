@@ -5,53 +5,98 @@
   "episodes": [
     {
       "number": 1,
-      "title": "Watanare (2026) Episode 1 Subtitle Indonesia",
+      "title": "Episode 1",
       "duration": "24m",
       "synopsis": "Watashi ga Koibito ni Nareru Wake Nai jan, Muri Muri! (2026) — Watanare (2026) Episode 1 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/152182.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "url": "https://storage.animekita.org/ro/7340-1767256122506.mp4",
+      "embedUrl": "https://storage.animekita.org/ro/7340-1767256122506.mp4",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/7340-1767256122506.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/7340-1767256122506.mp4"
+        }
+      ]
     },
     {
       "number": 2,
-      "title": "Watanare (2026) Episode 2 Subtitle Indonesia",
+      "title": "Episode 2",
       "duration": "24m",
       "synopsis": "Watashi ga Koibito ni Nareru Wake Nai jan, Muri Muri! (2026) — Watanare (2026) Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/152182.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/578/1446485.jpg",
+      "url": "https://storage.animekita.org/ro/c612-1767256079249.mp4",
+      "embedUrl": "https://storage.animekita.org/ro/c612-1767256079249.mp4",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/c612-1767256079249.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/c612-1767256079249.mp4"
+        }
+      ]
     },
     {
       "number": 3,
-      "title": "Watanare (2026) Episode 3 Subtitle Indonesia",
+      "title": "Episode 3",
       "duration": "24m",
       "synopsis": "Watashi ga Koibito ni Nareru Wake Nai jan, Muri Muri! (2026) — Watanare (2026) Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/152182.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/579/1448732.jpg",
+      "url": "https://storage.animekita.org/ro/33bb-1767258380588.mp4",
+      "embedUrl": "https://storage.animekita.org/ro/33bb-1767258380588.mp4",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/33bb-1767258380588.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/33bb-1767258380588.mp4"
+        }
+      ]
     },
     {
       "number": 4,
-      "title": "Watanare (2026) Episode 4 Subtitle Indonesia",
+      "title": "Episode 4",
       "duration": "24m",
       "synopsis": "Watashi ga Koibito ni Nareru Wake Nai jan, Muri Muri! (2026) — Watanare (2026) Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/152182.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/580/1450769.jpg",
+      "url": "https://storage.animekita.org/ro/a71a-1767289416913.mp4",
+      "embedUrl": "https://storage.animekita.org/ro/a71a-1767289416913.mp4",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/a71a-1767289416913.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/a71a-1767289416913.mp4"
+        }
+      ]
     },
     {
       "number": 5,
-      "title": "Watanare (2026) Episode 5 (End) Subtitle Indonesia",
+      "title": "Episode 5",
       "duration": "24m",
       "synopsis": "Watashi ga Koibito ni Nareru Wake Nai jan, Muri Muri! (2026) — Watanare (2026) Episode 5 (End) Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/152182.jpg",
-      "url": "",
-      "embedUrl": "",
-      "servers": []
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/581/1453240.jpg",
+      "url": "https://storage.animekita.org/ro/255f-1767293214442.mp4",
+      "embedUrl": "https://storage.animekita.org/ro/255f-1767293214442.mp4",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/255f-1767293214442.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/255f-1767293214442.mp4"
+        }
+      ]
     }
   ]
 }

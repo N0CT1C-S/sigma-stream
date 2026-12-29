@@ -4,221 +4,623 @@
   "total": 13,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "1 Koori no Jouheki 2nd Season Episode 1 Subtitle Indonesia Sub October 31, 2026",
+      "number": 1,
+      "title": "Episode 1",
       "duration": "24m",
       "synopsis": "Koori no Jouheki 2nd Season — 1 Koori no Jouheki 2nd Season Episode 1 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376365-3706-159754.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxeIVV-y62InKxpPjbPFjsdAE3SOLKR5iCY8Ahz6JDhPpeuRbOzYhGesz71vvqlYs_67Xdf_Er1-NM741p7pyLWjoJHeO50LT9vlY4PZhPVLGaFpeMKBPCq8G9V2g9arJpzc45r",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxeIVV-y62InKxpPjbPFjsdAE3SOLKR5iCY8Ahz6JDhPpeuRbOzYhGesz71vvqlYs_67Xdf_Er1-NM741p7pyLWjoJHeO50LT9vlY4PZhPVLGaFpeMKBPCq8G9V2g9arJpzc45r",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/586c4291-8aac-473d-bd54-8f39eaa58cc6/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F586c4291-8aac-473d-bd54-8f39eaa58cc6%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F586c4291-8aac-473d-bd54-8f39eaa58cc6%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/586c4291-8aac-473d-bd54-8f39eaa58cc6/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F586c4291-8aac-473d-bd54-8f39eaa58cc6%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/er6bt49s8hyc",
+          "embedUrl": "https://www.mp4upload.com/embed-er6bt49s8hyc.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1taktus47esh",
+          "embedUrl": "https://www.mp4upload.com/embed-1taktus47esh.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/296vu59iseco",
+          "embedUrl": "https://www.mp4upload.com/embed-296vu59iseco.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxeIVV-y62InKxpPjbPFjsdAE3SOLKR5iCY8Ahz6JDhPpeuRbOzYhGesz71vvqlYs_67Xdf_Er1-NM741p7pyLWjoJHeO50LT9vlY4PZhPVLGaFpeMKBPCq8G9V2g9arJpzc45r",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxeIVV-y62InKxpPjbPFjsdAE3SOLKR5iCY8Ahz6JDhPpeuRbOzYhGesz71vvqlYs_67Xdf_Er1-NM741p7pyLWjoJHeO50LT9vlY4PZhPVLGaFpeMKBPCq8G9V2g9arJpzc45r"
         }
       ]
     },
     {
-      "number": 2.0,
-      "title": "2 Koori no Jouheki 2nd Season Episode 2 Subtitle Indonesia Sub October 31, 2026",
+      "number": 2,
+      "title": "Episode 2",
       "duration": "24m",
       "synopsis": "Koori no Jouheki 2nd Season — 2 Koori no Jouheki 2nd Season Episode 2 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376365-3706-159754.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwOdonGSaHoiOvosmJ-6vtNqa4RhXtzrQvZF28HkNPsR4j-QEIp9wmn_S6XGvMBwEQ4NheQ6UeycWFap2Lc4G-AKB6Xhy3gvptbXjjT9SExembBe1UPcS0xWRKiGHRvcUGIaJc",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwOdonGSaHoiOvosmJ-6vtNqa4RhXtzrQvZF28HkNPsR4j-QEIp9wmn_S6XGvMBwEQ4NheQ6UeycWFap2Lc4G-AKB6Xhy3gvptbXjjT9SExembBe1UPcS0xWRKiGHRvcUGIaJc",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/89530111-8490-43ff-98cf-b48c1bf36040/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F89530111-8490-43ff-98cf-b48c1bf36040%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F89530111-8490-43ff-98cf-b48c1bf36040%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/89530111-8490-43ff-98cf-b48c1bf36040/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F89530111-8490-43ff-98cf-b48c1bf36040%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ch9mklirzo8d",
+          "embedUrl": "https://www.mp4upload.com/embed-ch9mklirzo8d.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/aw0qx4q8dscx",
+          "embedUrl": "https://www.mp4upload.com/embed-aw0qx4q8dscx.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/rpzm5znxhz49",
+          "embedUrl": "https://www.mp4upload.com/embed-rpzm5znxhz49.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwOdonGSaHoiOvosmJ-6vtNqa4RhXtzrQvZF28HkNPsR4j-QEIp9wmn_S6XGvMBwEQ4NheQ6UeycWFap2Lc4G-AKB6Xhy3gvptbXjjT9SExembBe1UPcS0xWRKiGHRvcUGIaJc",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwOdonGSaHoiOvosmJ-6vtNqa4RhXtzrQvZF28HkNPsR4j-QEIp9wmn_S6XGvMBwEQ4NheQ6UeycWFap2Lc4G-AKB6Xhy3gvptbXjjT9SExembBe1UPcS0xWRKiGHRvcUGIaJc"
         }
       ]
     },
     {
-      "number": 3.0,
-      "title": "3 Koori no Jouheki 2nd Season Episode 3 Subtitle Indonesia Sub October 31, 2026",
+      "number": 3,
+      "title": "Episode 3",
       "duration": "24m",
       "synopsis": "Koori no Jouheki 2nd Season — 3 Koori no Jouheki 2nd Season Episode 3 Subtitle Indonesia Sub October 31, 2026",
       "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376365-3706-159754.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxwUXXuWe-LeYOdNXAf5fEX6lCfN7wZYrOyqf1LbxpNRAkjeY7P8LqpYhsayrUH-orwu-DfLYrlG2HcB7pQyiY5e64aXW6Lar72DP88XzS521cX8Lyjx3IqJj7x5MuQ_ganPnM",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxwUXXuWe-LeYOdNXAf5fEX6lCfN7wZYrOyqf1LbxpNRAkjeY7P8LqpYhsayrUH-orwu-DfLYrlG2HcB7pQyiY5e64aXW6Lar72DP88XzS521cX8Lyjx3IqJj7x5MuQ_ganPnM",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe4c78c03-26e3-4754-8d40-6a3c2730c6c6%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe4c78c03-26e3-4754-8d40-6a3c2730c6c6%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/e4c78c03-26e3-4754-8d40-6a3c2730c6c6/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe4c78c03-26e3-4754-8d40-6a3c2730c6c6%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/59q0wdge8ifa",
+          "embedUrl": "https://www.mp4upload.com/embed-59q0wdge8ifa.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/j3fj1qk102b5",
+          "embedUrl": "https://www.mp4upload.com/embed-j3fj1qk102b5.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/43lobodfs5ti",
+          "embedUrl": "https://www.mp4upload.com/embed-43lobodfs5ti.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxwUXXuWe-LeYOdNXAf5fEX6lCfN7wZYrOyqf1LbxpNRAkjeY7P8LqpYhsayrUH-orwu-DfLYrlG2HcB7pQyiY5e64aXW6Lar72DP88XzS521cX8Lyjx3IqJj7x5MuQ_ganPnM",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxwUXXuWe-LeYOdNXAf5fEX6lCfN7wZYrOyqf1LbxpNRAkjeY7P8LqpYhsayrUH-orwu-DfLYrlG2HcB7pQyiY5e64aXW6Lar72DP88XzS521cX8Lyjx3IqJj7x5MuQ_ganPnM"
         }
       ]
     },
     {
-      "number": 4.0,
-      "title": "4 Koori no Jouheki 2nd Season Episode 4 Subtitle Indonesia Sub October 31, 2026",
+      "number": 4,
+      "title": "Episode 4",
       "duration": "24m",
       "synopsis": "Koori no Jouheki 2nd Season — 4 Koori no Jouheki 2nd Season Episode 4 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376365-3706-159754.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dz2ZyZCTbelv09KWWRl0Za7ZkGaGkHZRhV0wmFOP0_Y-xcCdst22Nukb2DYL6gELzYRrwZP5k4XAONaqaBestDBKZbllkkmDdT4bkjyfBzBEP_7P6M7ns3y6bG-c0djtGFw6n0",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz2ZyZCTbelv09KWWRl0Za7ZkGaGkHZRhV0wmFOP0_Y-xcCdst22Nukb2DYL6gELzYRrwZP5k4XAONaqaBestDBKZbllkkmDdT4bkjyfBzBEP_7P6M7ns3y6bG-c0djtGFw6n0",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/1e9298ab-d4a5-4a5b-b4ea-619dc0b9142d/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1e9298ab-d4a5-4a5b-b4ea-619dc0b9142d%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1e9298ab-d4a5-4a5b-b4ea-619dc0b9142d%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/1e9298ab-d4a5-4a5b-b4ea-619dc0b9142d/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1e9298ab-d4a5-4a5b-b4ea-619dc0b9142d%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/SJDNi1Nsm",
+          "embedUrl": "https://player.abyssplayer.com/SJDNi1Nsm"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0rdulxirxev9",
+          "embedUrl": "https://www.mp4upload.com/embed-0rdulxirxev9.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/7mnsaase8st2",
+          "embedUrl": "https://www.mp4upload.com/embed-7mnsaase8st2.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/a3zlbj1ky1ss",
+          "embedUrl": "https://www.mp4upload.com/embed-a3zlbj1ky1ss.html"
+        },
         {
           "serverName": "Server Default 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dz2ZyZCTbelv09KWWRl0Za7ZkGaGkHZRhV0wmFOP0_Y-xcCdst22Nukb2DYL6gELzYRrwZP5k4XAONaqaBestDBKZbllkkmDdT4bkjyfBzBEP_7P6M7ns3y6bG-c0djtGFw6n0",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz2ZyZCTbelv09KWWRl0Za7ZkGaGkHZRhV0wmFOP0_Y-xcCdst22Nukb2DYL6gELzYRrwZP5k4XAONaqaBestDBKZbllkkmDdT4bkjyfBzBEP_7P6M7ns3y6bG-c0djtGFw6n0"
         }
       ]
     },
     {
-      "number": 5.0,
-      "title": "5 Koori no Jouheki 2nd Season Episode 5 Subtitle Indonesia Sub October 31, 2026",
+      "number": 5,
+      "title": "Episode 5",
       "duration": "24m",
       "synopsis": "Koori no Jouheki 2nd Season — 5 Koori no Jouheki 2nd Season Episode 5 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376365-3706-159754.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzVM_gdsRK9Aes0irDFpf84s0R_HM0ZUBOq86jCjU1ZxWECq46XJSmgctve5AFDpCIqs_GX4kUlMvEs5Ct-OcGs20bv6L4ks4X5mk0aqqctyF1p9eVhT7aBBUmS52xYWT-2-eJv",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzVM_gdsRK9Aes0irDFpf84s0R_HM0ZUBOq86jCjU1ZxWECq46XJSmgctve5AFDpCIqs_GX4kUlMvEs5Ct-OcGs20bv6L4ks4X5mk0aqqctyF1p9eVhT7aBBUmS52xYWT-2-eJv",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/b21ad6cd-fdb4-4772-9130-04971fca0dd4/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb21ad6cd-fdb4-4772-9130-04971fca0dd4%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb21ad6cd-fdb4-4772-9130-04971fca0dd4%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/b21ad6cd-fdb4-4772-9130-04971fca0dd4/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb21ad6cd-fdb4-4772-9130-04971fca0dd4%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/tdhQ2w6eE",
+          "embedUrl": "https://player.abyssplayer.com/tdhQ2w6eE"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/o2zfb24h41ia",
+          "embedUrl": "https://www.mp4upload.com/embed-o2zfb24h41ia.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/dr7gs9ann55t",
+          "embedUrl": "https://www.mp4upload.com/embed-dr7gs9ann55t.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xtr427v4x2rn",
+          "embedUrl": "https://www.mp4upload.com/embed-xtr427v4x2rn.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzVM_gdsRK9Aes0irDFpf84s0R_HM0ZUBOq86jCjU1ZxWECq46XJSmgctve5AFDpCIqs_GX4kUlMvEs5Ct-OcGs20bv6L4ks4X5mk0aqqctyF1p9eVhT7aBBUmS52xYWT-2-eJv",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzVM_gdsRK9Aes0irDFpf84s0R_HM0ZUBOq86jCjU1ZxWECq46XJSmgctve5AFDpCIqs_GX4kUlMvEs5Ct-OcGs20bv6L4ks4X5mk0aqqctyF1p9eVhT7aBBUmS52xYWT-2-eJv"
         }
       ]
     },
     {
-      "number": 6.0,
-      "title": "6 Koori no Jouheki 2nd Season Episode 6 Subtitle Indonesia Sub November 5, 2026",
+      "number": 6,
+      "title": "Episode 6",
       "duration": "24m",
       "synopsis": "Koori no Jouheki 2nd Season — 6 Koori no Jouheki 2nd Season Episode 6 Subtitle Indonesia Sub November 5, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376365-3706-159754.jpg?resize=247,350",
-      "url": "https://upbolt.to/e/6w89a8r4lkji",
-      "embedUrl": "https://upbolt.to/e/6w89a8r4lkji",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/2868caf5-9b2a-4d45-8fd2-a8829551a1a1/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2868caf5-9b2a-4d45-8fd2-a8829551a1a1%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2868caf5-9b2a-4d45-8fd2-a8829551a1a1%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/2868caf5-9b2a-4d45-8fd2-a8829551a1a1/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2868caf5-9b2a-4d45-8fd2-a8829551a1a1%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://upbolt.to/e/6w89a8r4lkji",
-          "embedUrl": "https://upbolt.to/e/6w89a8r4lkji"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/T6RuVXHS-",
+          "embedUrl": "https://player.abyssplayer.com/T6RuVXHS-"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/n3eahceui1zp",
+          "embedUrl": "https://www.mp4upload.com/embed-n3eahceui1zp.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/90tpsy0ane1m",
+          "embedUrl": "https://www.mp4upload.com/embed-90tpsy0ane1m.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/avno2o3m8ck6",
+          "embedUrl": "https://www.mp4upload.com/embed-avno2o3m8ck6.html"
         }
       ]
     },
     {
-      "number": 7.0,
-      "title": "7 Koori no Jouheki 2nd Season Episode 7 Subtitle Indonesia Sub November 12, 2026",
+      "number": 7,
+      "title": "Episode 7",
       "duration": "24m",
       "synopsis": "Koori no Jouheki 2nd Season — 7 Koori no Jouheki 2nd Season Episode 7 Subtitle Indonesia Sub November 12, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376365-3706-159754.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwVX2HS2-YkhKh1GB7Dih6wFs13Bg0UuiDTxLcovNImdh33Eb8tMJVtKB3_OJt6lYm03ZgbNCHeh_TKlrpujZhCn4P0Y-GN5esHrkH3T6GaMI76GP0f1ne02owh0ky7czA-DH2t",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwVX2HS2-YkhKh1GB7Dih6wFs13Bg0UuiDTxLcovNImdh33Eb8tMJVtKB3_OJt6lYm03ZgbNCHeh_TKlrpujZhCn4P0Y-GN5esHrkH3T6GaMI76GP0f1ne02owh0ky7czA-DH2t",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/a44179bd-db9e-4a64-9c16-ab9e4dce8965/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa44179bd-db9e-4a64-9c16-ab9e4dce8965%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa44179bd-db9e-4a64-9c16-ab9e4dce8965%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/a44179bd-db9e-4a64-9c16-ab9e4dce8965/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa44179bd-db9e-4a64-9c16-ab9e4dce8965%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwVX2HS2-YkhKh1GB7Dih6wFs13Bg0UuiDTxLcovNImdh33Eb8tMJVtKB3_OJt6lYm03ZgbNCHeh_TKlrpujZhCn4P0Y-GN5esHrkH3T6GaMI76GP0f1ne02owh0ky7czA-DH2t",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwVX2HS2-YkhKh1GB7Dih6wFs13Bg0UuiDTxLcovNImdh33Eb8tMJVtKB3_OJt6lYm03ZgbNCHeh_TKlrpujZhCn4P0Y-GN5esHrkH3T6GaMI76GP0f1ne02owh0ky7czA-DH2t"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/K66p7TNbg",
+          "embedUrl": "https://player.abyssplayer.com/K66p7TNbg"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ohnn1v88vj7m",
+          "embedUrl": "https://www.mp4upload.com/embed-ohnn1v88vj7m.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ketp2fyqcnww",
+          "embedUrl": "https://www.mp4upload.com/embed-ketp2fyqcnww.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/8o2pioi5sosr",
+          "embedUrl": "https://www.mp4upload.com/embed-8o2pioi5sosr.html"
         }
       ]
     },
     {
-      "number": 8.0,
-      "title": "8 Koori no Jouheki 2nd Season Episode 8 Subtitle Indonesia Sub November 19, 2026",
+      "number": 8,
+      "title": "Episode 8",
       "duration": "24m",
       "synopsis": "Koori no Jouheki 2nd Season — 8 Koori no Jouheki 2nd Season Episode 8 Subtitle Indonesia Sub November 19, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376365-3706-159754.jpg?resize=247,350",
-      "url": "https://vkspeed.com/embed-phtzse6i3umd.html",
-      "embedUrl": "https://vkspeed.com/embed-phtzse6i3umd.html",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/c3616715-53ca-42c8-9cd7-4f9ef40168f1/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc3616715-53ca-42c8-9cd7-4f9ef40168f1%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc3616715-53ca-42c8-9cd7-4f9ef40168f1%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/c3616715-53ca-42c8-9cd7-4f9ef40168f1/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc3616715-53ca-42c8-9cd7-4f9ef40168f1%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://vkspeed.com/embed-phtzse6i3umd.html",
-          "embedUrl": "https://vkspeed.com/embed-phtzse6i3umd.html"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/6y1bqslY_v",
+          "embedUrl": "https://player.abyssplayer.com/6y1bqslY_v"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ikcmu05ahnrz",
+          "embedUrl": "https://www.mp4upload.com/embed-ikcmu05ahnrz.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/svwj4al6bwpl",
+          "embedUrl": "https://www.mp4upload.com/embed-svwj4al6bwpl.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/53y6eehiref8",
+          "embedUrl": "https://www.mp4upload.com/embed-53y6eehiref8.html"
         }
       ]
     },
     {
-      "number": 9.0,
-      "title": "10 Koori no Jouheki 2nd Season Episode 10 Subtitle Indonesia Sub November 26, 2026",
+      "number": 9,
+      "title": "Episode 9",
       "duration": "24m",
       "synopsis": "Koori no Jouheki 2nd Season — 10 Koori no Jouheki 2nd Season Episode 10 Subtitle Indonesia Sub November 26, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376365-3706-159754.jpg?resize=247,350",
-      "url": "https://vkspeed.com/embed-phtzse6i3umd.html",
-      "embedUrl": "https://vkspeed.com/embed-phtzse6i3umd.html",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/00f94879-0a03-49fe-8ac2-adc88d2287c1/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00f94879-0a03-49fe-8ac2-adc88d2287c1%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00f94879-0a03-49fe-8ac2-adc88d2287c1%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/00f94879-0a03-49fe-8ac2-adc88d2287c1/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00f94879-0a03-49fe-8ac2-adc88d2287c1%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://vkspeed.com/embed-phtzse6i3umd.html",
-          "embedUrl": "https://vkspeed.com/embed-phtzse6i3umd.html"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/iTAuqPabf",
+          "embedUrl": "https://player.abyssplayer.com/iTAuqPabf"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xfs9epavo9nq",
+          "embedUrl": "https://www.mp4upload.com/embed-xfs9epavo9nq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/7caswxaryl85",
+          "embedUrl": "https://www.mp4upload.com/embed-7caswxaryl85.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mdl8d920vsbg",
+          "embedUrl": "https://www.mp4upload.com/embed-mdl8d920vsbg.html"
         }
       ]
     },
     {
-      "number": 10.0,
+      "number": 10,
       "title": "10 Koori no Jouheki 2nd Season Episode 10 Subtitle Indonesia Sub December 3, 2026",
       "duration": "24m",
       "synopsis": "Koori no Jouheki 2nd Season — 10 Koori no Jouheki 2nd Season Episode 10 Subtitle Indonesia Sub December 3, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376365-3706-159754.jpg?resize=247,350",
-      "url": "https://fembed.co/embed/r0GapUTW_1-ap",
-      "embedUrl": "https://fembed.co/embed/r0GapUTW_1-ap",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/654/1636750.jpg",
+      "url": "https://www.mp4upload.com/embed-uuvgfo3d9s7r.html",
+      "embedUrl": "https://www.mp4upload.com/embed-uuvgfo3d9s7r.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/uuvgfo3d9s7r",
+          "embedUrl": "https://www.mp4upload.com/embed-uuvgfo3d9s7r.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://fembed.co/embed/r0GapUTW_1-ap",
-          "embedUrl": "https://fembed.co/embed/r0GapUTW_1-ap"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/y5hkqshlotdy",
+          "embedUrl": "https://www.mp4upload.com/embed-y5hkqshlotdy.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/3d32b7wmj4s0",
+          "embedUrl": "https://www.mp4upload.com/embed-3d32b7wmj4s0.html"
         }
       ]
     },
     {
-      "number": 11.0,
+      "number": 11,
       "title": "11 Koori no Jouheki 2nd Season Episode 11 Subtitle Indonesia Sub December 10, 2026",
       "duration": "24m",
       "synopsis": "Koori no Jouheki 2nd Season — 11 Koori no Jouheki 2nd Season Episode 11 Subtitle Indonesia Sub December 10, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376365-3706-159754.jpg?resize=247,350",
-      "url": "https://fembed.co/embed/q8G-cFQA_BhUm",
-      "embedUrl": "https://fembed.co/embed/q8G-cFQA_BhUm",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/657/1642659.jpg",
+      "url": "https://www.mp4upload.com/embed-jo82cm4ettfv.html",
+      "embedUrl": "https://www.mp4upload.com/embed-jo82cm4ettfv.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/jo82cm4ettfv",
+          "embedUrl": "https://www.mp4upload.com/embed-jo82cm4ettfv.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://fembed.co/embed/q8G-cFQA_BhUm",
-          "embedUrl": "https://fembed.co/embed/q8G-cFQA_BhUm"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/g9pee6iv3ouw",
+          "embedUrl": "https://www.mp4upload.com/embed-g9pee6iv3ouw.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/jz6fwj8xc6up",
+          "embedUrl": "https://www.mp4upload.com/embed-jz6fwj8xc6up.html"
         }
       ]
     },
     {
-      "number": 12.0,
+      "number": 12,
       "title": "New Episode Episode 12",
       "duration": "24m",
       "synopsis": "Koori no Jouheki 2nd Season — New Episode Episode 12",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376365-3706-159754.jpg?resize=247,350",
-      "url": "https://fembed.co/embed/q8G-cFQA_BhUm",
-      "embedUrl": "https://fembed.co/embed/q8G-cFQA_BhUm",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/658/1647051.jpg",
+      "url": "https://www.mp4upload.com/embed-z1tvlipmm40e.html",
+      "embedUrl": "https://www.mp4upload.com/embed-z1tvlipmm40e.html",
       "servers": [
         {
-          "serverName": "Server Default 720p",
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/z1tvlipmm40e",
+          "embedUrl": "https://www.mp4upload.com/embed-z1tvlipmm40e.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
-          "url": "https://fembed.co/embed/q8G-cFQA_BhUm",
-          "embedUrl": "https://fembed.co/embed/q8G-cFQA_BhUm"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/m7eiyy00xiy3",
+          "embedUrl": "https://www.mp4upload.com/embed-m7eiyy00xiy3.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ogu9ebnrkriy",
+          "embedUrl": "https://www.mp4upload.com/embed-ogu9ebnrkriy.html"
         }
       ]
     },
     {
-      "number": 13.0,
+      "number": 13,
       "title": "13 Koori no Jouheki 2nd Season Episode 13 Subtitle Indonesia Sub December 24, 2026",
       "duration": "24m",
       "synopsis": "Koori no Jouheki 2nd Season — 13 Koori no Jouheki 2nd Season Episode 13 Subtitle Indonesia Sub December 24, 2026",
       "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzh9RV1fYGbxKHlikBnM0H7mEPvSN4GjhH4vkuU6hBUwEW0sZNposINkmzRuLttj1-1cxYRc-fujf42E59E6h_8jiZL6KzlaZbYaXZTvjgHfMWdog43_i-uIXxu2KJN_prYD8xZ",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzh9RV1fYGbxKHlikBnM0H7mEPvSN4GjhH4vkuU6hBUwEW0sZNposINkmzRuLttj1-1cxYRc-fujf42E59E6h_8jiZL6KzlaZbYaXZTvjgHfMWdog43_i-uIXxu2KJN_prYD8xZ",
+      "url": "https://www.mp4upload.com/embed-k7e3a3pxmd71.html",
+      "embedUrl": "https://www.mp4upload.com/embed-k7e3a3pxmd71.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/k7e3a3pxmd71",
+          "embedUrl": "https://www.mp4upload.com/embed-k7e3a3pxmd71.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/z307b3pmjofw",
+          "embedUrl": "https://www.mp4upload.com/embed-z307b3pmjofw.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/6k4g4sixodnc",
+          "embedUrl": "https://www.mp4upload.com/embed-6k4g4sixodnc.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzh9RV1fYGbxKHlikBnM0H7mEPvSN4GjhH4vkuU6hBUwEW0sZNposINkmzRuLttj1-1cxYRc-fujf42E59E6h_8jiZL6KzlaZbYaXZTvjgHfMWdog43_i-uIXxu2KJN_prYD8xZ",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzh9RV1fYGbxKHlikBnM0H7mEPvSN4GjhH4vkuU6hBUwEW0sZNposINkmzRuLttj1-1cxYRc-fujf42E59E6h_8jiZL6KzlaZbYaXZTvjgHfMWdog43_i-uIXxu2KJN_prYD8xZ"
         }

@@ -4,204 +4,612 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "Rakudai Kenja no Gakuin Musou Episode 1 Subtitle Indonesia",
+      "number": 1,
+      "title": "Kaisar Petir -PROLOG-",
       "duration": "24m",
-      "synopsis": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku — Rakudai Kenja no Gakuin Musou Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Rakudai-Kenja-no-Gakuin-Musou-Sub-Indo.jpg",
-      "url": "https://draft.blogger.com/video.g?token=AD6v5dwwOHWqUhtlevdOQ5oeCfcSCLVNYNTOJRgwCdF3I1pljHxZwT0SfM3mniBJjk90B0CA_tRML1DvnZBHxWZ3ljaC1s_VhUpP9wUCcGhvYj-4aq6YJKM_owzVGQNivuEJsjvYiZOw&origin=",
-      "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dwwOHWqUhtlevdOQ5oeCfcSCLVNYNTOJRgwCdF3I1pljHxZwT0SfM3mniBJjk90B0CA_tRML1DvnZBHxWZ3ljaC1s_VhUpP9wUCcGhvYj-4aq6YJKM_owzVGQNivuEJsjvYiZOw&origin=",
+      "synopsis": "Seorang bijak yang tidak memiliki bakat magis memulai reinkarnasi keduanya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/5VFIVQqPcSiJRV7ukwobwabBR8u.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29707b7a-0d29-4639-a38e-792426fe0b49%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29707b7a-0d29-4639-a38e-792426fe0b49%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/29707b7a-0d29-4639-a38e-792426fe0b49/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29707b7a-0d29-4639-a38e-792426fe0b49%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0s47m28nm0k7",
+          "embedUrl": "https://www.mp4upload.com/embed-0s47m28nm0k7.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ay97sallgxh7",
+          "embedUrl": "https://www.mp4upload.com/embed-ay97sallgxh7.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mqztpkwbdply",
+          "embedUrl": "https://www.mp4upload.com/embed-mqztpkwbdply.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://draft.blogger.com/video.g?token=AD6v5dwwOHWqUhtlevdOQ5oeCfcSCLVNYNTOJRgwCdF3I1pljHxZwT0SfM3mniBJjk90B0CA_tRML1DvnZBHxWZ3ljaC1s_VhUpP9wUCcGhvYj-4aq6YJKM_owzVGQNivuEJsjvYiZOw&origin=",
           "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dwwOHWqUhtlevdOQ5oeCfcSCLVNYNTOJRgwCdF3I1pljHxZwT0SfM3mniBJjk90B0CA_tRML1DvnZBHxWZ3ljaC1s_VhUpP9wUCcGhvYj-4aq6YJKM_owzVGQNivuEJsjvYiZOw&origin="
         }
       ]
     },
     {
-      "number": 2.0,
-      "title": "Rakudai Kenja no Gakuin Musou Episode 2 Subtitle Indonesia",
+      "number": 2,
+      "title": "Teknologi yang Hilang",
       "duration": "24m",
-      "synopsis": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku — Rakudai Kenja no Gakuin Musou Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Rakudai-Kenja-no-Gakuin-Musou-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dz3rN3C6WHqwi6Z4EcPjB0yuPxFUql9SFCcg7Mk85HFcDdQ5Eb4CSnfd5nhUsklKMc96B4nAbyCdW-YdW1eiHB_ggeC-STk42BRViduRKZ7i8t5vYNY0EnzBd6KnQRhxgbTcy8",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz3rN3C6WHqwi6Z4EcPjB0yuPxFUql9SFCcg7Mk85HFcDdQ5Eb4CSnfd5nhUsklKMc96B4nAbyCdW-YdW1eiHB_ggeC-STk42BRViduRKZ7i8t5vYNY0EnzBd6KnQRhxgbTcy8",
+      "synopsis": "Eftal mengetahui bahwa sihir di era baru ini jauh lebih lemah dari yang dia kira.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/qeXs1gla848K2TRtaiKFdsgCdtD.jpg",
+      "url": "https://www.mp4upload.com/embed-72lk9inkevey.html",
+      "embedUrl": "https://www.mp4upload.com/embed-72lk9inkevey.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/cbb6-1783010902283.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/cbb6-1783010902283.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/72lk9inkevey",
+          "embedUrl": "https://www.mp4upload.com/embed-72lk9inkevey.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/7pw0tsmzyrdc",
+          "embedUrl": "https://www.mp4upload.com/embed-7pw0tsmzyrdc.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/w315vy2qudvu",
+          "embedUrl": "https://www.mp4upload.com/embed-w315vy2qudvu.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dz3rN3C6WHqwi6Z4EcPjB0yuPxFUql9SFCcg7Mk85HFcDdQ5Eb4CSnfd5nhUsklKMc96B4nAbyCdW-YdW1eiHB_ggeC-STk42BRViduRKZ7i8t5vYNY0EnzBd6KnQRhxgbTcy8",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz3rN3C6WHqwi6Z4EcPjB0yuPxFUql9SFCcg7Mk85HFcDdQ5Eb4CSnfd5nhUsklKMc96B4nAbyCdW-YdW1eiHB_ggeC-STk42BRViduRKZ7i8t5vYNY0EnzBd6KnQRhxgbTcy8"
         }
       ]
     },
     {
-      "number": 3.0,
-      "title": "Rakudai Kenja no Gakuin Musou Episode 3 Subtitle Indonesia",
+      "number": 3,
+      "title": "BERLEBIHAN",
       "duration": "24m",
-      "synopsis": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku — Rakudai Kenja no Gakuin Musou Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Rakudai-Kenja-no-Gakuin-Musou-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzsE2jlGdTKAHMCa2iuQtapJ-ZDQsk55sKiBmT7mHEtblkPussCCdEd7BAn_iqxxEvbixxAtt_oefCfh3MIHe-y-NpXw-my4J21GZC9wDyCDrPtGOboPOAfJoCrZj8FCwIGy08v",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzsE2jlGdTKAHMCa2iuQtapJ-ZDQsk55sKiBmT7mHEtblkPussCCdEd7BAn_iqxxEvbixxAtt_oefCfh3MIHe-y-NpXw-my4J21GZC9wDyCDrPtGOboPOAfJoCrZj8FCwIGy08v",
+      "synopsis": "Ayah Eftal merencanakan pembunuhan putra mahkota, dan Eftal terlibat.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/3IlvadOf49nG7IhDCZ0xw601c7Q.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F499b2e23-411d-4ff3-8b36-912747e360fc%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F499b2e23-411d-4ff3-8b36-912747e360fc%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/499b2e23-411d-4ff3-8b36-912747e360fc/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F499b2e23-411d-4ff3-8b36-912747e360fc%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/di9stykfqq1b",
+          "embedUrl": "https://www.mp4upload.com/embed-di9stykfqq1b.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/qz3vlcfwsfho",
+          "embedUrl": "https://www.mp4upload.com/embed-qz3vlcfwsfho.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xfbxsxuon5xf",
+          "embedUrl": "https://www.mp4upload.com/embed-xfbxsxuon5xf.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzsE2jlGdTKAHMCa2iuQtapJ-ZDQsk55sKiBmT7mHEtblkPussCCdEd7BAn_iqxxEvbixxAtt_oefCfh3MIHe-y-NpXw-my4J21GZC9wDyCDrPtGOboPOAfJoCrZj8FCwIGy08v",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzsE2jlGdTKAHMCa2iuQtapJ-ZDQsk55sKiBmT7mHEtblkPussCCdEd7BAn_iqxxEvbixxAtt_oefCfh3MIHe-y-NpXw-my4J21GZC9wDyCDrPtGOboPOAfJoCrZj8FCwIGy08v"
         }
       ]
     },
     {
-      "number": 4.0,
-      "title": "Rakudai Kenja no Gakuin Musou Episode 4 Subtitle Indonesia",
+      "number": 4,
+      "title": "Carilah Kebebasan",
       "duration": "24m",
-      "synopsis": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku — Rakudai Kenja no Gakuin Musou Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Rakudai-Kenja-no-Gakuin-Musou-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxX8sAalWU9pL2alSQpxei1bb-kHq17tF-GLfyKN_RzCyVm1tLTSTNSyyYsP4CTU5w55XrAXkt4CrdCsrIUh5wZzW8PLwCpCLMQw546S9FdHzZ0_OHNR-493qQ9z9hGD0ScaWHY",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxX8sAalWU9pL2alSQpxei1bb-kHq17tF-GLfyKN_RzCyVm1tLTSTNSyyYsP4CTU5w55XrAXkt4CrdCsrIUh5wZzW8PLwCpCLMQw546S9FdHzZ0_OHNR-493qQ9z9hGD0ScaWHY",
+      "synopsis": "Eftal menimpa seorang budak dan membebaskannya dari tuannya yang jahat.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/cDt490shK0TXAkzs1jGerw45ztD.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0fae3010-aedc-40c3-9f6d-cd9de30e73bd%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0fae3010-aedc-40c3-9f6d-cd9de30e73bd%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/0fae3010-aedc-40c3-9f6d-cd9de30e73bd/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0fae3010-aedc-40c3-9f6d-cd9de30e73bd%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/kyotebhpfi1y",
+          "embedUrl": "https://www.mp4upload.com/embed-kyotebhpfi1y.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/o3elnbb6z87i",
+          "embedUrl": "https://www.mp4upload.com/embed-o3elnbb6z87i.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/hd3lzj46eurz",
+          "embedUrl": "https://www.mp4upload.com/embed-hd3lzj46eurz.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxX8sAalWU9pL2alSQpxei1bb-kHq17tF-GLfyKN_RzCyVm1tLTSTNSyyYsP4CTU5w55XrAXkt4CrdCsrIUh5wZzW8PLwCpCLMQw546S9FdHzZ0_OHNR-493qQ9z9hGD0ScaWHY",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxX8sAalWU9pL2alSQpxei1bb-kHq17tF-GLfyKN_RzCyVm1tLTSTNSyyYsP4CTU5w55XrAXkt4CrdCsrIUh5wZzW8PLwCpCLMQw546S9FdHzZ0_OHNR-493qQ9z9hGD0ScaWHY"
         }
       ]
     },
     {
-      "number": 5.0,
-      "title": "Rakudai Kenja no Gakuin Musou Episode 5 Subtitle Indonesia",
+      "number": 5,
+      "title": "Melalui Matanya",
       "duration": "24m",
-      "synopsis": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku — Rakudai Kenja no Gakuin Musou Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Rakudai-Kenja-no-Gakuin-Musou-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxLcp4_Ivj0CZz2sPg1OpVbvN4Jy1x7dyU625lPpRO8VEJXXq3BkirNXVp69CuX-0LXoKtrxmDK67oRcQl-ugSzY-Ad3xVT7cGW9u_zyn4zweHvzxUXaIDYuTkX7yg-tbt8AO0",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxLcp4_Ivj0CZz2sPg1OpVbvN4Jy1x7dyU625lPpRO8VEJXXq3BkirNXVp69CuX-0LXoKtrxmDK67oRcQl-ugSzY-Ad3xVT7cGW9u_zyn4zweHvzxUXaIDYuTkX7yg-tbt8AO0",
+      "synopsis": "Eftal bertemu kembali dengan murid lamanya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/rUu86cvqX40TqOFK97lAZYjmFxp.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7a72919b-8ecb-416e-aa1d-8b58d0a943d0%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7a72919b-8ecb-416e-aa1d-8b58d0a943d0%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/7a72919b-8ecb-416e-aa1d-8b58d0a943d0/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7a72919b-8ecb-416e-aa1d-8b58d0a943d0%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/kixdkb0e81h0",
+          "embedUrl": "https://www.mp4upload.com/embed-kixdkb0e81h0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/vttjkynptbv5",
+          "embedUrl": "https://www.mp4upload.com/embed-vttjkynptbv5.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/b6t66ylfvw56",
+          "embedUrl": "https://www.mp4upload.com/embed-b6t66ylfvw56.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxLcp4_Ivj0CZz2sPg1OpVbvN4Jy1x7dyU625lPpRO8VEJXXq3BkirNXVp69CuX-0LXoKtrxmDK67oRcQl-ugSzY-Ad3xVT7cGW9u_zyn4zweHvzxUXaIDYuTkX7yg-tbt8AO0",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxLcp4_Ivj0CZz2sPg1OpVbvN4Jy1x7dyU625lPpRO8VEJXXq3BkirNXVp69CuX-0LXoKtrxmDK67oRcQl-ugSzY-Ad3xVT7cGW9u_zyn4zweHvzxUXaIDYuTkX7yg-tbt8AO0"
         }
       ]
     },
     {
-      "number": 6.0,
-      "title": "Rakudai Kenja no Gakuin Musou Episode 6 Subtitle Indonesia",
+      "number": 6,
+      "title": "Eftal sayang",
       "duration": "24m",
-      "synopsis": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku — Rakudai Kenja no Gakuin Musou Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Rakudai-Kenja-no-Gakuin-Musou-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxVsjN6ZURihQBGvdgxic6nxHFjxTlKg3I7cRQq8Dvw2tliZXaYzHwJCEFtFBhniiVUFjzhmV9KBbjt5YZ--G9mdvaCt47gGAtbsZTYHDluPZKoTV9_XsZCnT-6PHcpcdk4A8Q",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxVsjN6ZURihQBGvdgxic6nxHFjxTlKg3I7cRQq8Dvw2tliZXaYzHwJCEFtFBhniiVUFjzhmV9KBbjt5YZ--G9mdvaCt47gGAtbsZTYHDluPZKoTV9_XsZCnT-6PHcpcdk4A8Q",
+      "synopsis": "Eftal bertarung melawan Merlin dan memamerkan mantra terkuatnya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/4xTDrmEvNUuyywxWJxBattBMUC9.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4b84e202-cabd-4517-bc6a-b72c501a136c%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4b84e202-cabd-4517-bc6a-b72c501a136c%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/4b84e202-cabd-4517-bc6a-b72c501a136c/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4b84e202-cabd-4517-bc6a-b72c501a136c%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4cifjuhfi05r",
+          "embedUrl": "https://www.mp4upload.com/embed-4cifjuhfi05r.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ncd58wqau6sz",
+          "embedUrl": "https://www.mp4upload.com/embed-ncd58wqau6sz.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/p3nv5yyngq3d",
+          "embedUrl": "https://www.mp4upload.com/embed-p3nv5yyngq3d.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxVsjN6ZURihQBGvdgxic6nxHFjxTlKg3I7cRQq8Dvw2tliZXaYzHwJCEFtFBhniiVUFjzhmV9KBbjt5YZ--G9mdvaCt47gGAtbsZTYHDluPZKoTV9_XsZCnT-6PHcpcdk4A8Q",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxVsjN6ZURihQBGvdgxic6nxHFjxTlKg3I7cRQq8Dvw2tliZXaYzHwJCEFtFBhniiVUFjzhmV9KBbjt5YZ--G9mdvaCt47gGAtbsZTYHDluPZKoTV9_XsZCnT-6PHcpcdk4A8Q"
         }
       ]
     },
     {
-      "number": 7.0,
-      "title": "Rakudai Kenja no Gakuin Musou Episode 7 Subtitle Indonesia",
+      "number": 7,
+      "title": "Tuan Senyum",
       "duration": "24m",
-      "synopsis": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku — Rakudai Kenja no Gakuin Musou Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Rakudai-Kenja-no-Gakuin-Musou-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyYbdjRH2hJ5ircUmzt9WN3d4QAsYdWQH4vIrJZ9TQqeqUA6l58WLwgIFs0K0dZKL-1lgpVZconjxwQZbTzlM2pJ8sLtP8vn6XXRaIFL1AppIyhS10qNPOyAdUIpxhcTiGb8g9m",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyYbdjRH2hJ5ircUmzt9WN3d4QAsYdWQH4vIrJZ9TQqeqUA6l58WLwgIFs0K0dZKL-1lgpVZconjxwQZbTzlM2pJ8sLtP8vn6XXRaIFL1AppIyhS10qNPOyAdUIpxhcTiGb8g9m",
+      "synopsis": "Eftal menjadi murid di akademi sihir baru.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/kj57MNdcRTuS8o7EeF1QX624Pdl.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a8f13ba-c71d-40e1-b877-b49f126cc027%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a8f13ba-c71d-40e1-b877-b49f126cc027%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/3a8f13ba-c71d-40e1-b877-b49f126cc027/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a8f13ba-c71d-40e1-b877-b49f126cc027%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/f5jznqedr0t2",
+          "embedUrl": "https://www.mp4upload.com/embed-f5jznqedr0t2.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/h8ymzgy9s1uj",
+          "embedUrl": "https://www.mp4upload.com/embed-h8ymzgy9s1uj.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/dsw76vw65od7",
+          "embedUrl": "https://www.mp4upload.com/embed-dsw76vw65od7.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyYbdjRH2hJ5ircUmzt9WN3d4QAsYdWQH4vIrJZ9TQqeqUA6l58WLwgIFs0K0dZKL-1lgpVZconjxwQZbTzlM2pJ8sLtP8vn6XXRaIFL1AppIyhS10qNPOyAdUIpxhcTiGb8g9m",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyYbdjRH2hJ5ircUmzt9WN3d4QAsYdWQH4vIrJZ9TQqeqUA6l58WLwgIFs0K0dZKL-1lgpVZconjxwQZbTzlM2pJ8sLtP8vn6XXRaIFL1AppIyhS10qNPOyAdUIpxhcTiGb8g9m"
         }
       ]
     },
     {
-      "number": 8.0,
-      "title": "Rakudai Kenja no Gakuin Musou Episode 8 Subtitle Indonesia",
+      "number": 8,
+      "title": "Tidak Ada Jalan Keluar",
       "duration": "24m",
-      "synopsis": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku — Rakudai Kenja no Gakuin Musou Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Rakudai-Kenja-no-Gakuin-Musou-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzpNSi_0C1eUQGB8iN49xsR6I-_-UHDkt2BV7LBmwgAO2mwbmidPsYQpS0unWFU_Qzf3Xy6CIRtt327xS-pb9JFeteEstTK68LxQc-jW_Qj_59Zn_4OMEd8njRcCTOsSlp9l0_w",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzpNSi_0C1eUQGB8iN49xsR6I-_-UHDkt2BV7LBmwgAO2mwbmidPsYQpS0unWFU_Qzf3Xy6CIRtt327xS-pb9JFeteEstTK68LxQc-jW_Qj_59Zn_4OMEd8njRcCTOsSlp9l0_w",
+      "synopsis": "Anastasia mencuri Raikiri dan kabur ke tuan aslinya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/qPe266Za6YEdVLf6EQh4FfkgdLc.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdf0a15f5-4b24-4c6c-90e7-ecfe16e0f2f7%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdf0a15f5-4b24-4c6c-90e7-ecfe16e0f2f7%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/df0a15f5-4b24-4c6c-90e7-ecfe16e0f2f7/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdf0a15f5-4b24-4c6c-90e7-ecfe16e0f2f7%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/nzvx50r0sffi",
+          "embedUrl": "https://www.mp4upload.com/embed-nzvx50r0sffi.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/nt8coy21kq4p",
+          "embedUrl": "https://www.mp4upload.com/embed-nt8coy21kq4p.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pcfwbzwcuexy",
+          "embedUrl": "https://www.mp4upload.com/embed-pcfwbzwcuexy.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzpNSi_0C1eUQGB8iN49xsR6I-_-UHDkt2BV7LBmwgAO2mwbmidPsYQpS0unWFU_Qzf3Xy6CIRtt327xS-pb9JFeteEstTK68LxQc-jW_Qj_59Zn_4OMEd8njRcCTOsSlp9l0_w",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzpNSi_0C1eUQGB8iN49xsR6I-_-UHDkt2BV7LBmwgAO2mwbmidPsYQpS0unWFU_Qzf3Xy6CIRtt327xS-pb9JFeteEstTK68LxQc-jW_Qj_59Zn_4OMEd8njRcCTOsSlp9l0_w"
         }
       ]
     },
     {
-      "number": 9.0,
-      "title": "Rakudai Kenja no Gakuin Musou Episode 9 Subtitle Indonesia",
+      "number": 9,
+      "title": "Biarkan Saya Membayar",
       "duration": "24m",
-      "synopsis": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku — Rakudai Kenja no Gakuin Musou Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Rakudai-Kenja-no-Gakuin-Musou-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxShihcr3Y1vehiVPEzYIcNCj3tr_XyUd5c7KYSlo221qCTSD6eSZs1WqxweOIoCGMA9qT8AMckiXyzEgLTbCeO_dWAn56aHNWzd8tyyFGF8mPsin35wKu6CiMNPJwPtUUprctn",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxShihcr3Y1vehiVPEzYIcNCj3tr_XyUd5c7KYSlo221qCTSD6eSZs1WqxweOIoCGMA9qT8AMckiXyzEgLTbCeO_dWAn56aHNWzd8tyyFGF8mPsin35wKu6CiMNPJwPtUUprctn",
+      "synopsis": "Anastasia meminta bantuan Eftal melawan tuannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/3J1V7o4hpkbHePxjSeX5xwyEkcR.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb1a0c637-8056-4464-a765-f895a2b9e77e%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb1a0c637-8056-4464-a765-f895a2b9e77e%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/b1a0c637-8056-4464-a765-f895a2b9e77e/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb1a0c637-8056-4464-a765-f895a2b9e77e%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/cih5x7al8wwe",
+          "embedUrl": "https://www.mp4upload.com/embed-cih5x7al8wwe.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/8wirov8cu26a",
+          "embedUrl": "https://www.mp4upload.com/embed-8wirov8cu26a.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/wtqoxwalogbg",
+          "embedUrl": "https://www.mp4upload.com/embed-wtqoxwalogbg.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxShihcr3Y1vehiVPEzYIcNCj3tr_XyUd5c7KYSlo221qCTSD6eSZs1WqxweOIoCGMA9qT8AMckiXyzEgLTbCeO_dWAn56aHNWzd8tyyFGF8mPsin35wKu6CiMNPJwPtUUprctn",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxShihcr3Y1vehiVPEzYIcNCj3tr_XyUd5c7KYSlo221qCTSD6eSZs1WqxweOIoCGMA9qT8AMckiXyzEgLTbCeO_dWAn56aHNWzd8tyyFGF8mPsin35wKu6CiMNPJwPtUUprctn"
         }
       ]
     },
     {
-      "number": 10.0,
-      "title": "Rakudai Kenja no Gakuin Musou Episode 10 Subtitle Indonesia",
+      "number": 10,
+      "title": "Kebenaran Terselubung",
       "duration": "24m",
-      "synopsis": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku — Rakudai Kenja no Gakuin Musou Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Rakudai-Kenja-no-Gakuin-Musou-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwudp346IrpClqA_U1rqP3C_vAy_-78xH1UqXheg8n1aPNKX8k-BNv-qbGUrag6EKIzQeVgt3wcFeB9sExZkU5IEV14UWcf2Ui8uYtr0Er2rotI9JZx2AZmf9QcpfkSa3T7Krci",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwudp346IrpClqA_U1rqP3C_vAy_-78xH1UqXheg8n1aPNKX8k-BNv-qbGUrag6EKIzQeVgt3wcFeB9sExZkU5IEV14UWcf2Ui8uYtr0Er2rotI9JZx2AZmf9QcpfkSa3T7Krci",
+      "synopsis": "Anastasia dan Merlin terkena kutukan yang mengubah mereka menjadi anak kecil.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/ozdnZp7kctPAMbXFcnOz1b7et0q.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc81330dc-abca-44b6-93bb-eee1168537d0%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc81330dc-abca-44b6-93bb-eee1168537d0%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/c81330dc-abca-44b6-93bb-eee1168537d0/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc81330dc-abca-44b6-93bb-eee1168537d0%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ig76gvbdorye",
+          "embedUrl": "https://www.mp4upload.com/embed-ig76gvbdorye.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/p4z1u0yhrr6m",
+          "embedUrl": "https://www.mp4upload.com/embed-p4z1u0yhrr6m.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1m7p831u6ydd",
+          "embedUrl": "https://www.mp4upload.com/embed-1m7p831u6ydd.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwudp346IrpClqA_U1rqP3C_vAy_-78xH1UqXheg8n1aPNKX8k-BNv-qbGUrag6EKIzQeVgt3wcFeB9sExZkU5IEV14UWcf2Ui8uYtr0Er2rotI9JZx2AZmf9QcpfkSa3T7Krci",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwudp346IrpClqA_U1rqP3C_vAy_-78xH1UqXheg8n1aPNKX8k-BNv-qbGUrag6EKIzQeVgt3wcFeB9sExZkU5IEV14UWcf2Ui8uYtr0Er2rotI9JZx2AZmf9QcpfkSa3T7Krci"
         }
       ]
     },
     {
-      "number": 11.0,
-      "title": "Rakudai Kenja no Gakuin Musou Episode 11 Subtitle Indonesia",
+      "number": 11,
+      "title": "False Dawn",
       "duration": "24m",
-      "synopsis": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku — Rakudai Kenja no Gakuin Musou Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Rakudai-Kenja-no-Gakuin-Musou-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyzs-ORM0HuxDmD3c5spjBzAFMww1rS0a-3j3ZFU1iX5Hrg3NboEp1fmiFqMeE2LyQy3sgiVOJCDc41xCl8eF50ScqDWUg9Pe7W3z5ZdhmkS2ahGesvj_R0uuKezJLhN-FTXr_e",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyzs-ORM0HuxDmD3c5spjBzAFMww1rS0a-3j3ZFU1iX5Hrg3NboEp1fmiFqMeE2LyQy3sgiVOJCDc41xCl8eF50ScqDWUg9Pe7W3z5ZdhmkS2ahGesvj_R0uuKezJLhN-FTXr_e",
+      "synopsis": "Eftal battles the contract beast to free Anastasia.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/jGXVb2wcUWg4yGbVjVSgDiUc6Mi.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4b604d67-ab9b-4c5b-aa55-85a0e217570f%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4b604d67-ab9b-4c5b-aa55-85a0e217570f%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/4b604d67-ab9b-4c5b-aa55-85a0e217570f/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4b604d67-ab9b-4c5b-aa55-85a0e217570f%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/cag2sofkn075",
+          "embedUrl": "https://www.mp4upload.com/embed-cag2sofkn075.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/o5zmph51qvs0",
+          "embedUrl": "https://www.mp4upload.com/embed-o5zmph51qvs0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ln2r8zfwjvov",
+          "embedUrl": "https://www.mp4upload.com/embed-ln2r8zfwjvov.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyzs-ORM0HuxDmD3c5spjBzAFMww1rS0a-3j3ZFU1iX5Hrg3NboEp1fmiFqMeE2LyQy3sgiVOJCDc41xCl8eF50ScqDWUg9Pe7W3z5ZdhmkS2ahGesvj_R0uuKezJLhN-FTXr_e",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyzs-ORM0HuxDmD3c5spjBzAFMww1rS0a-3j3ZFU1iX5Hrg3NboEp1fmiFqMeE2LyQy3sgiVOJCDc41xCl8eF50ScqDWUg9Pe7W3z5ZdhmkS2ahGesvj_R0uuKezJLhN-FTXr_e"
         }
       ]
     },
     {
-      "number": 12.0,
-      "title": "Rakudai Kenja no Gakuin Musou Episode 12 (End) Subtitle Indonesia",
+      "number": 12,
+      "title": "Saya Eftal",
       "duration": "24m",
-      "synopsis": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku — Rakudai Kenja no Gakuin Musou Episode 12 (End) Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/09/Rakudai-Kenja-no-Gakuin-Musou-Sub-Indo.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxF3Ffok15D-_3tky-LQHFuyMgaKVN9iWG7vpkmuoshX3PLIOwB-Vnhtac379GXajJXyMu1nOg4yqcaebVEnk4yAFeT4xJC9tr3BmW-paGHYx2xS2XbQ3_NcnS6YmWSpYufN5N1",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxF3Ffok15D-_3tky-LQHFuyMgaKVN9iWG7vpkmuoshX3PLIOwB-Vnhtac379GXajJXyMu1nOg4yqcaebVEnk4yAFeT4xJC9tr3BmW-paGHYx2xS2XbQ3_NcnS6YmWSpYufN5N1",
+      "synopsis": "Eftal menyelesaikan pertarungan untuk membebaskan Anastasia.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/fLUzRRppw96OIwGhgNJJtfIDjG9.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F83b67933-6cc4-4781-832e-9621311542b1%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F83b67933-6cc4-4781-832e-9621311542b1%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/83b67933-6cc4-4781-832e-9621311542b1/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F83b67933-6cc4-4781-832e-9621311542b1%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pr92ok24egyf",
+          "embedUrl": "https://www.mp4upload.com/embed-pr92ok24egyf.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/r2txmq10ubmo",
+          "embedUrl": "https://www.mp4upload.com/embed-r2txmq10ubmo.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/w93xc2ejwzil",
+          "embedUrl": "https://www.mp4upload.com/embed-w93xc2ejwzil.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxF3Ffok15D-_3tky-LQHFuyMgaKVN9iWG7vpkmuoshX3PLIOwB-Vnhtac379GXajJXyMu1nOg4yqcaebVEnk4yAFeT4xJC9tr3BmW-paGHYx2xS2XbQ3_NcnS6YmWSpYufN5N1",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxF3Ffok15D-_3tky-LQHFuyMgaKVN9iWG7vpkmuoshX3PLIOwB-Vnhtac379GXajJXyMu1nOg4yqcaebVEnk4yAFeT4xJC9tr3BmW-paGHYx2xS2XbQ3_NcnS6YmWSpYufN5N1"
         }

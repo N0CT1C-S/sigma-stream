@@ -5,82 +5,114 @@
   "episodes": [
     {
       "number": 1,
-      "title": "Gnosia Episode 1 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://odvidhide.com/embed/n6ccnziiu9i2",
-      "embedUrl": "https://odvidhide.com/embed/n6ccnziiu9i2",
+      "title": "Titik Awal",
+      "duration": "27m",
+      "synopsis": "Yuri, yang kehilangan ingatannya, terbangun di atas kapal Interstellar Cruiser D.Q.O.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/gOQCnxMinIAtTssR1wGiGxTcWqH.jpg",
+      "url": "https://www.mp4upload.com/embed-r9jrzw93pe06.html",
+      "embedUrl": "https://www.mp4upload.com/embed-r9jrzw93pe06.html",
       "servers": [
         {
-          "serverName": "[Otakudesu] vidhide 720p",
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/n6ccnziiu9i2",
-          "embedUrl": "https://odvidhide.com/embed/n6ccnziiu9i2"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/87f1-1760279365121.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/87f1-1760279365121.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2mj5lr6jrwso",
+          "embedUrl": "https://www.mp4upload.com/embed-2mj5lr6jrwso.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/b0lcwbailvg2",
+          "embedUrl": "https://www.mp4upload.com/embed-b0lcwbailvg2.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/r9jrzw93pe06",
+          "embedUrl": "https://www.mp4upload.com/embed-r9jrzw93pe06.html"
         },
         {
           "serverName": "[Otakudesu] pdrain 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://pixeldrain.com/u/fNRa6sQg?embed",
-          "embedUrl": "https://pixeldrain.com/u/fNRa6sQg?embed"
+          "embedUrl": "https://pixeldrain.com/u/fNRa6sQg"
         },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/EOqDV5J3UL",
           "embedUrl": "https://filedon.co/embed/EOqDV5J3UL"
         },
         {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/it43DT7B#gxLvkE-YWXx4RekzcfOgf84y-fDAI6GQZFABE8YRBEE",
           "embedUrl": "https://mega.nz/embed/it43DT7B#gxLvkE-YWXx4RekzcfOgf84y-fDAI6GQZFABE8YRBEE"
         },
         {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/gq5q4gdr45ww",
-          "embedUrl": "https://odvidhide.com/embed/gq5q4gdr45ww"
-        },
-        {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/R0RTFGv83n",
           "embedUrl": "https://filedon.co/embed/R0RTFGv83n"
         },
         {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/fwhlHBwJ#o0AtDPENVDGuaI5IqOAz3xbXDlDaiATOqaOqTsj1Q6s",
           "embedUrl": "https://mega.nz/embed/fwhlHBwJ#o0AtDPENVDGuaI5IqOAz3xbXDlDaiATOqaOqTsj1Q6s"
         },
         {
           "serverName": "[Otakudesu] pdrain 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://pixeldrain.com/u/cp7kP68H?embed",
-          "embedUrl": "https://pixeldrain.com/u/cp7kP68H?embed"
+          "embedUrl": "https://pixeldrain.com/u/cp7kP68H"
         },
         {
           "serverName": "[Otakudesu] pdrain 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://pixeldrain.com/u/HqDA7cxT?embed",
-          "embedUrl": "https://pixeldrain.com/u/HqDA7cxT?embed"
+          "embedUrl": "https://pixeldrain.com/u/HqDA7cxT"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/VvbXCPbYr4",
           "embedUrl": "https://filedon.co/embed/VvbXCPbYr4"
         },
         {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/staphd6owg48",
-          "embedUrl": "https://odvidhide.com/embed/staphd6owg48"
-        },
-        {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/TgY3DRaS#21E2Xg5i6u-FUtH9qEJXf89zG7JehBwTG4aPP19UrPc",
           "embedUrl": "https://mega.nz/embed/TgY3DRaS#21E2Xg5i6u-FUtH9qEJXf89zG7JehBwTG4aPP19UrPc"
         }
@@ -88,82 +120,114 @@
     },
     {
       "number": 2,
-      "title": "Gnosia Episode 2 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://odvidhide.com/embed/541XnLAmxo",
-      "embedUrl": "https://odvidhide.com/embed/541XnLAmxo",
+      "title": "loop",
+      "duration": "27m",
+      "synopsis": "Yuri, yang kembali ke hari pertama, menghadiri pertemuan tersebut dengan mengetahui siapa Gnosia itu.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/2xesA8YFSifs7538ahg2u17vre5.jpg",
+      "url": "https://www.mp4upload.com/embed-zi7e2sno3faf.html",
+      "embedUrl": "https://www.mp4upload.com/embed-zi7e2sno3faf.html",
       "servers": [
         {
-          "serverName": "[Otakudesu] vidhide 720p",
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/541XnLAmxo",
-          "embedUrl": "https://odvidhide.com/embed/541XnLAmxo"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/1e30-1760879097402.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/1e30-1760879097402.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1mqf5h6wjp2u",
+          "embedUrl": "https://www.mp4upload.com/embed-1mqf5h6wjp2u.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/jyso44vnbkgz",
+          "embedUrl": "https://www.mp4upload.com/embed-jyso44vnbkgz.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zi7e2sno3faf",
+          "embedUrl": "https://www.mp4upload.com/embed-zi7e2sno3faf.html"
         },
         {
           "serverName": "[Otakudesu] pdrain 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://pixeldrain.com/u/pTRQhAFi?embed",
-          "embedUrl": "https://pixeldrain.com/u/pTRQhAFi?embed"
+          "embedUrl": "https://pixeldrain.com/u/pTRQhAFi"
         },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/fn5i87h4mzbw",
           "embedUrl": "https://filedon.co/embed/fn5i87h4mzbw"
         },
         {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/XBdQgZ7C#uYT080ORBKJqT5paQ1Z3UoxfoH2bYL1mZytSJ2CYops",
           "embedUrl": "https://mega.nz/embed/XBdQgZ7C#uYT080ORBKJqT5paQ1Z3UoxfoH2bYL1mZytSJ2CYops"
         },
         {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/v9s1wajx8udh",
-          "embedUrl": "https://odvidhide.com/embed/v9s1wajx8udh"
-        },
-        {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/WF9G0L7A#V5gpo3C1S5NsfIpn1INMw_5mWBUbc8iNO2gSwHyH7JE",
           "embedUrl": "https://mega.nz/embed/WF9G0L7A#V5gpo3C1S5NsfIpn1INMw_5mWBUbc8iNO2gSwHyH7JE"
         },
         {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/QtJDDjMZcU",
           "embedUrl": "https://filedon.co/embed/QtJDDjMZcU"
         },
         {
           "serverName": "[Otakudesu] pdrain 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://pixeldrain.com/u/sjYqCnVm?embed",
-          "embedUrl": "https://pixeldrain.com/u/sjYqCnVm?embed"
+          "embedUrl": "https://pixeldrain.com/u/sjYqCnVm"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/14MwNzO88f",
           "embedUrl": "https://filedon.co/embed/14MwNzO88f"
         },
         {
           "serverName": "[Otakudesu] pdrain 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://pixeldrain.com/u/RAT5DHPR?embed",
-          "embedUrl": "https://pixeldrain.com/u/RAT5DHPR?embed"
-        },
-        {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/hucxbhsa0ts5",
-          "embedUrl": "https://odvidhide.com/embed/hucxbhsa0ts5"
+          "embedUrl": "https://pixeldrain.com/u/RAT5DHPR"
         },
         {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/KYUgybLA#7dIgeyxZn1XRR3o8aXzgDy60nQwLgAcSePcgB333zMY",
           "embedUrl": "https://mega.nz/embed/KYUgybLA#7dIgeyxZn1XRR3o8aXzgDy60nQwLgAcSePcgB333zMY"
         }
@@ -171,82 +235,114 @@
     },
     {
       "number": 3,
-      "title": "Gnosia Episode 3 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://filedon.co/embed/ZgSUaDvkBQ",
-      "embedUrl": "https://filedon.co/embed/ZgSUaDvkBQ",
+      "title": "Anggota Kru Baru",
+      "duration": "26m",
+      "synopsis": "Shigemichi dan Stella bergabung dengan grup tersebut, dan diadakan pertemuan dengan tujuh orang.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/oFH3MeNlhVt12yjJHMIHGZ38VGp.jpg",
+      "url": "https://www.mp4upload.com/embed-1u23zffvd638.html",
+      "embedUrl": "https://www.mp4upload.com/embed-1u23zffvd638.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/dbee-1761494186351.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/dbee-1761494186351.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zp9x5e69vh4o",
+          "embedUrl": "https://www.mp4upload.com/embed-zp9x5e69vh4o.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/z6ov4lccaslf",
+          "embedUrl": "https://www.mp4upload.com/embed-z6ov4lccaslf.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1u23zffvd638",
+          "embedUrl": "https://www.mp4upload.com/embed-1u23zffvd638.html"
+        },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/ZgSUaDvkBQ",
           "embedUrl": "https://filedon.co/embed/ZgSUaDvkBQ"
         },
         {
-          "serverName": "[Otakudesu] vidhide 720p",
-          "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/4xqlpfqots9a",
-          "embedUrl": "https://odvidhide.com/embed/4xqlpfqots9a"
-        },
-        {
           "serverName": "[Otakudesu] pdrain 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://pixeldrain.com/u/YZ3yu88G?embed",
-          "embedUrl": "https://pixeldrain.com/u/YZ3yu88G?embed"
+          "embedUrl": "https://pixeldrain.com/u/YZ3yu88G"
         },
         {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/ywBGEAJb#A0jYWViztTz1gcmIAp4k6SGAdhCXzowWCf6U_DqMH9o",
           "embedUrl": "https://mega.nz/embed/ywBGEAJb#A0jYWViztTz1gcmIAp4k6SGAdhCXzowWCf6U_DqMH9o"
         },
         {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/yi2p4ye8zvna",
-          "embedUrl": "https://odvidhide.com/embed/yi2p4ye8zvna"
-        },
-        {
           "serverName": "[Otakudesu] pdrain 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://pixeldrain.com/u/a8awvJVn?embed",
-          "embedUrl": "https://pixeldrain.com/u/a8awvJVn?embed"
+          "embedUrl": "https://pixeldrain.com/u/a8awvJVn"
         },
         {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/ioAyBQwB#tDVZeW9d9jq2iLt72IhqC2rpDjavCl5WbCPQRrFpFQM",
           "embedUrl": "https://mega.nz/embed/ioAyBQwB#tDVZeW9d9jq2iLt72IhqC2rpDjavCl5WbCPQRrFpFQM"
         },
         {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/7cSm50VrIr",
           "embedUrl": "https://filedon.co/embed/7cSm50VrIr"
         },
         {
           "serverName": "[Otakudesu] pdrain 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://pixeldrain.com/u/CfSJtsmG?embed",
-          "embedUrl": "https://pixeldrain.com/u/CfSJtsmG?embed"
-        },
-        {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/xzzigj4ghi3j",
-          "embedUrl": "https://odvidhide.com/embed/xzzigj4ghi3j"
+          "embedUrl": "https://pixeldrain.com/u/CfSJtsmG"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/ckS7L931Qo",
           "embedUrl": "https://filedon.co/embed/ckS7L931Qo"
         },
         {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/O4IXjIDL#NvKEefGX98ZZzqWp459xYruSIr9o3yKF6SuwT4jPHjs",
           "embedUrl": "https://mega.nz/embed/O4IXjIDL#NvKEefGX98ZZzqWp459xYruSIr9o3yKF6SuwT4jPHjs"
         }
@@ -254,82 +350,114 @@
     },
     {
       "number": 4,
-      "title": "Gnosia Episode 4 Subtitle Indonesia",
+      "title": "Kunci Perak",
       "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://odvidhide.com/embed/pxpn5plowhv1",
-      "embedUrl": "https://odvidhide.com/embed/pxpn5plowhv1",
+      "synopsis": "Meskipun mengidentifikasi Gnosia dan selamat, Yuri mendapati dirinya kembali pada hari pertama dalam keadaan linglung, ketika seseorang dengan kehadiran yang tidak biasa, Yuriko, muncul di hadapan mereka.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/qwIZ9DJpp8kOv2MNnx9d9Yw7DLZ.jpg",
+      "url": "https://www.mp4upload.com/embed-bwlghke32jnt.html",
+      "embedUrl": "https://www.mp4upload.com/embed-bwlghke32jnt.html",
       "servers": [
         {
-          "serverName": "[Otakudesu] vidhide 720p",
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/pxpn5plowhv1",
-          "embedUrl": "https://odvidhide.com/embed/pxpn5plowhv1"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/9751-1762067215343.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/9751-1762067215343.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xag388jirmhi",
+          "embedUrl": "https://www.mp4upload.com/embed-xag388jirmhi.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/oo3ykynvqxs4",
+          "embedUrl": "https://www.mp4upload.com/embed-oo3ykynvqxs4.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/bwlghke32jnt",
+          "embedUrl": "https://www.mp4upload.com/embed-bwlghke32jnt.html"
         },
         {
           "serverName": "[Otakudesu] pdrain 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://pixeldrain.com/u/NGQX6yia?embed",
-          "embedUrl": "https://pixeldrain.com/u/NGQX6yia?embed"
+          "embedUrl": "https://pixeldrain.com/u/NGQX6yia"
         },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/TyLOd85Fff",
           "embedUrl": "https://filedon.co/embed/TyLOd85Fff"
         },
         {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/wUsSmRaY#h2gMedSZ0yiOacl2kmz1RC249uLJIKr9rFD6hJYnuGI",
           "embedUrl": "https://mega.nz/embed/wUsSmRaY#h2gMedSZ0yiOacl2kmz1RC249uLJIKr9rFD6hJYnuGI"
         },
         {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/yshzdu7e8gbo",
-          "embedUrl": "https://odvidhide.com/embed/yshzdu7e8gbo"
-        },
-        {
           "serverName": "[Otakudesu] pdrain 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://pixeldrain.com/u/1xnEBdLC?embed",
-          "embedUrl": "https://pixeldrain.com/u/1xnEBdLC?embed"
+          "embedUrl": "https://pixeldrain.com/u/1xnEBdLC"
         },
         {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/kvmkljOk60",
           "embedUrl": "https://filedon.co/embed/kvmkljOk60"
         },
         {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/lMMDCaKA#fGtsGRQM3GKAAurmqLTH80EC2QhlRqyhTt5wi61vyis",
           "embedUrl": "https://mega.nz/embed/lMMDCaKA#fGtsGRQM3GKAAurmqLTH80EC2QhlRqyhTt5wi61vyis"
         },
         {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/h0l3zhcjp9pl",
-          "embedUrl": "https://odvidhide.com/embed/h0l3zhcjp9pl"
-        },
-        {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/bsyN773c52",
           "embedUrl": "https://filedon.co/embed/bsyN773c52"
         },
         {
           "serverName": "[Otakudesu] pdrain 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://pixeldrain.com/u/u6p2X6p6?embed",
-          "embedUrl": "https://pixeldrain.com/u/u6p2X6p6?embed"
+          "embedUrl": "https://pixeldrain.com/u/u6p2X6p6"
         },
         {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/ZRF31ZLD#ITibFaNwWvKqI1Vhof_lXzOVX1qDqWN-C6GO6Ukrfl4",
           "embedUrl": "https://mega.nz/embed/ZRF31ZLD#ITibFaNwWvKqI1Vhof_lXzOVX1qDqWN-C6GO6Ukrfl4"
         }
@@ -337,64 +465,90 @@
     },
     {
       "number": 5,
-      "title": "Gnosia Episode 5 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://filedon.co/embed/wPr75tbRXn",
-      "embedUrl": "https://filedon.co/embed/wPr75tbRXn",
+      "title": "Intuisi Liar",
+      "duration": "26m",
+      "synopsis": "Anggota kru baru Comet dan Chipie bergabung dalam pertemuan tersebut.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/7VB71CwuYZ0aLOLPsrLTuNLMeKy.jpg",
+      "url": "https://www.mp4upload.com/embed-y9yp6vw05ayn.html",
+      "embedUrl": "https://www.mp4upload.com/embed-y9yp6vw05ayn.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/da74-1762836966578.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/da74-1762836966578.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/sb31lj0x5u63",
+          "embedUrl": "https://www.mp4upload.com/embed-sb31lj0x5u63.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/yr04zma5jxoy",
+          "embedUrl": "https://www.mp4upload.com/embed-yr04zma5jxoy.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/y9yp6vw05ayn",
+          "embedUrl": "https://www.mp4upload.com/embed-y9yp6vw05ayn.html"
+        },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/wPr75tbRXn",
           "embedUrl": "https://filedon.co/embed/wPr75tbRXn"
         },
         {
-          "serverName": "[Otakudesu] vidhide 720p",
-          "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/p9tk0lgsa07b",
-          "embedUrl": "https://odvidhide.com/embed/p9tk0lgsa07b"
-        },
-        {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/e9QHEZzb#pFoKqk4zah2FYuR2b8LuFpLtSvT_s0ZgLClHoe3AJSI",
           "embedUrl": "https://mega.nz/embed/e9QHEZzb#pFoKqk4zah2FYuR2b8LuFpLtSvT_s0ZgLClHoe3AJSI"
         },
         {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/c9lp1dg06yxi",
-          "embedUrl": "https://odvidhide.com/embed/c9lp1dg06yxi"
-        },
-        {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/S0Gx8NkNqW",
           "embedUrl": "https://filedon.co/embed/S0Gx8NkNqW"
         },
         {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/v1x3DRbB#bOKIwlFVbTYCkEg_diF42ao9sLVBk3mAWhXd2lQCDqI",
           "embedUrl": "https://mega.nz/embed/v1x3DRbB#bOKIwlFVbTYCkEg_diF42ao9sLVBk3mAWhXd2lQCDqI"
         },
         {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/sq1fm8c21kjg",
-          "embedUrl": "https://odvidhide.com/embed/sq1fm8c21kjg"
-        },
-        {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/zpBSVDaT#COF85fbSM1VH4aAMgm2qZdLWNH_ycVDDGKPofQtdrGs",
           "embedUrl": "https://mega.nz/embed/zpBSVDaT#COF85fbSM1VH4aAMgm2qZdLWNH_ycVDDGKPofQtdrGs"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/zMaeUxXZLZ",
           "embedUrl": "https://filedon.co/embed/zMaeUxXZLZ"
         }
@@ -402,64 +556,90 @@
     },
     {
       "number": 6,
-      "title": "Gnosia Episode 6 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://filedon.co/embed/05aDcT61aI",
-      "embedUrl": "https://filedon.co/embed/05aDcT61aI",
+      "title": "Bunga Nostalgia",
+      "duration": "26m",
+      "synopsis": "Yuri menghadiri pertemuan tersebut dalam peran barunya sebagai \"Malaikat Penjaga\".",
+      "thumbnail": "https://image.tmdb.org/t/p/original/atzV3MTDxOkUOsj1oNfpaYzwHMJ.jpg",
+      "url": "https://www.mp4upload.com/embed-sq5kxgyl2o0x.html",
+      "embedUrl": "https://www.mp4upload.com/embed-sq5kxgyl2o0x.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/46f3-1763287962224.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/46f3-1763287962224.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/kbcluew7dh4y",
+          "embedUrl": "https://www.mp4upload.com/embed-kbcluew7dh4y.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/laro46v9mci5",
+          "embedUrl": "https://www.mp4upload.com/embed-laro46v9mci5.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/sq5kxgyl2o0x",
+          "embedUrl": "https://www.mp4upload.com/embed-sq5kxgyl2o0x.html"
+        },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/05aDcT61aI",
           "embedUrl": "https://filedon.co/embed/05aDcT61aI"
         },
         {
-          "serverName": "[Otakudesu] vidhide 720p",
-          "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/qwjx58qltwck",
-          "embedUrl": "https://odvidhide.com/embed/qwjx58qltwck"
-        },
-        {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/HwgVlLpb#gcrnYrJSMivNeJvBkUATKIY9uF1fWzRpWV4Spkyzceo",
           "embedUrl": "https://mega.nz/embed/HwgVlLpb#gcrnYrJSMivNeJvBkUATKIY9uF1fWzRpWV4Spkyzceo"
         },
         {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/ljcm25ira43u",
-          "embedUrl": "https://odvidhide.com/embed/ljcm25ira43u"
-        },
-        {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/9izDup8wRd",
           "embedUrl": "https://filedon.co/embed/9izDup8wRd"
         },
         {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/L4wRXCqb#besTx2giVDsVl54RvLxr2SazXeWq_XiuTYGgG8OEetE",
           "embedUrl": "https://mega.nz/embed/L4wRXCqb#besTx2giVDsVl54RvLxr2SazXeWq_XiuTYGgG8OEetE"
         },
         {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/uhm0oun6g4ca",
-          "embedUrl": "https://odvidhide.com/embed/uhm0oun6g4ca"
-        },
-        {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/f1B1zICQ#rcjy1wrDUov41q1F0QRV6DQPCga43TNwJrfxdbIHgu4",
           "embedUrl": "https://mega.nz/embed/f1B1zICQ#rcjy1wrDUov41q1F0QRV6DQPCga43TNwJrfxdbIHgu4"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/atrz8zWZf3",
           "embedUrl": "https://filedon.co/embed/atrz8zWZf3"
         }
@@ -467,82 +647,114 @@
     },
     {
       "number": 7,
-      "title": "Gnosia Episode 7 Subtitle Indonesia",
+      "title": "Memahami?",
       "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://filedon.co/embed/GAdXMQUCcI",
-      "embedUrl": "https://filedon.co/embed/GAdXMQUCcI",
+      "synopsis": "Otome dan Remnan bergabung dan pertemuan akan segera dimulai, namun anggota kru baru lainnya, Sha-Ming, menolak keluar dari kamarnya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/z89SOi7fSTyuKiY2yjkEFscZt4z.jpg",
+      "url": "https://www.mp4upload.com/embed-s1r5rtt4t0fa.html",
+      "embedUrl": "https://www.mp4upload.com/embed-s1r5rtt4t0fa.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/5ce7-1764174696466.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/5ce7-1764174696466.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/lw5eyozp3ttc",
+          "embedUrl": "https://www.mp4upload.com/embed-lw5eyozp3ttc.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/d0qbtfnk614r",
+          "embedUrl": "https://www.mp4upload.com/embed-d0qbtfnk614r.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/s1r5rtt4t0fa",
+          "embedUrl": "https://www.mp4upload.com/embed-s1r5rtt4t0fa.html"
+        },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/GAdXMQUCcI",
           "embedUrl": "https://filedon.co/embed/GAdXMQUCcI"
         },
         {
           "serverName": "[Otakudesu] pdrain 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://pixeldrain.com/u/2vtYaJ1u?embed",
-          "embedUrl": "https://pixeldrain.com/u/2vtYaJ1u?embed"
-        },
-        {
-          "serverName": "[Otakudesu] vidhide 720p",
-          "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/dr7ck7kk5tgv",
-          "embedUrl": "https://odvidhide.com/embed/dr7ck7kk5tgv"
+          "embedUrl": "https://pixeldrain.com/u/2vtYaJ1u"
         },
         {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/KFt1gAQJ#Qlm2x40ECh_jTM0CJHMNaOW4JviSZ67pM-BTiEokS_E",
           "embedUrl": "https://mega.nz/embed/KFt1gAQJ#Qlm2x40ECh_jTM0CJHMNaOW4JviSZ67pM-BTiEokS_E"
         },
         {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/5ue1y4p3tu2y",
-          "embedUrl": "https://odvidhide.com/embed/5ue1y4p3tu2y"
-        },
-        {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/qsr1j3M1vD",
           "embedUrl": "https://filedon.co/embed/qsr1j3M1vD"
         },
         {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/LBFzhTRB#WLa_4OpCL2ovi_Y3fQnS9LPyEDU4ipoaMceQbQrgSlU",
           "embedUrl": "https://mega.nz/embed/LBFzhTRB#WLa_4OpCL2ovi_Y3fQnS9LPyEDU4ipoaMceQbQrgSlU"
         },
         {
           "serverName": "[Otakudesu] pdrain 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://pixeldrain.com/u/ySzSiXjS?embed",
-          "embedUrl": "https://pixeldrain.com/u/ySzSiXjS?embed"
+          "embedUrl": "https://pixeldrain.com/u/ySzSiXjS"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/RwNd4xOLdR",
           "embedUrl": "https://filedon.co/embed/RwNd4xOLdR"
         },
         {
           "serverName": "[Otakudesu] pdrain 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://pixeldrain.com/u/NytR2Mr4?embed",
-          "embedUrl": "https://pixeldrain.com/u/NytR2Mr4?embed"
-        },
-        {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/6q5yne8bkmjo",
-          "embedUrl": "https://odvidhide.com/embed/6q5yne8bkmjo"
+          "embedUrl": "https://pixeldrain.com/u/NytR2Mr4"
         },
         {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/HF9BxBqa#LDrTXp89XL08EvQ1IzVcNsJZuaeLyo6rbHSzQ5JoEFQ",
           "embedUrl": "https://mega.nz/embed/HF9BxBqa#LDrTXp89XL08EvQ1IzVcNsJZuaeLyo6rbHSzQ5JoEFQ"
         }
@@ -550,64 +762,90 @@
     },
     {
       "number": 8,
-      "title": "Gnosia Episode 8 Subtitle Indonesia",
+      "title": "Tugas Penjaga",
       "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://filedon.co/embed/l0nfQdbxrv",
-      "embedUrl": "https://filedon.co/embed/l0nfQdbxrv",
+      "synopsis": "Remnan dan Kukrushka melangkah maju sebagai \"Tugas Penjaga\", sebuah peran yang menegaskan bahwa mereka adalah manusia.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/8omDeTvqX8XceTQVfkae9cPZ4A2.jpg",
+      "url": "https://www.mp4upload.com/embed-ow9a4g9skfgx.html",
+      "embedUrl": "https://www.mp4upload.com/embed-ow9a4g9skfgx.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/6795-1765105836786.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/6795-1765105836786.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4xoway1xjshq",
+          "embedUrl": "https://www.mp4upload.com/embed-4xoway1xjshq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/nil966y61j2f",
+          "embedUrl": "https://www.mp4upload.com/embed-nil966y61j2f.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ow9a4g9skfgx",
+          "embedUrl": "https://www.mp4upload.com/embed-ow9a4g9skfgx.html"
+        },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/l0nfQdbxrv",
           "embedUrl": "https://filedon.co/embed/l0nfQdbxrv"
         },
         {
-          "serverName": "[Otakudesu] vidhide 720p",
-          "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/ot9yvs8ai7de",
-          "embedUrl": "https://odvidhide.com/embed/ot9yvs8ai7de"
-        },
-        {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/v1Y1QaZR#1nc5J0yXYRzFsSwZnrBZfvZJhyW5MWuDbx4gxJPOhHA",
           "embedUrl": "https://mega.nz/embed/v1Y1QaZR#1nc5J0yXYRzFsSwZnrBZfvZJhyW5MWuDbx4gxJPOhHA"
         },
         {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/L9hwnK6R#vc1fL3fONyqeNi0VqvVLWjtL4MU4F3hIO_qKJUeMIJk",
           "embedUrl": "https://mega.nz/embed/L9hwnK6R#vc1fL3fONyqeNi0VqvVLWjtL4MU4F3hIO_qKJUeMIJk"
         },
         {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/p0g529h5d46e",
-          "embedUrl": "https://odvidhide.com/embed/p0g529h5d46e"
-        },
-        {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/9mP50hU9py",
           "embedUrl": "https://filedon.co/embed/9mP50hU9py"
         },
         {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/lz6vxso2x6y5",
-          "embedUrl": "https://odvidhide.com/embed/lz6vxso2x6y5"
-        },
-        {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/LpBCgLLA#MB_dE1QgA66WdJsIfDtiypmgIF3Wl59M8z0SK36TQ8o",
           "embedUrl": "https://mega.nz/embed/LpBCgLLA#MB_dE1QgA66WdJsIfDtiypmgIF3Wl59M8z0SK36TQ8o"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/VcCfDfepr9",
           "embedUrl": "https://filedon.co/embed/VcCfDfepr9"
         }
@@ -615,64 +853,90 @@
     },
     {
       "number": 9,
-      "title": "Gnosia Episode 9 Subtitle Indonesia",
+      "title": "Dunia Gnosia",
       "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://filedon.co/embed/Y9GPaYBbQ6",
-      "embedUrl": "https://filedon.co/embed/Y9GPaYBbQ6",
+      "synopsis": "Yuri terbangun sebagai Gnosia.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/9WG4E5UgdGTWoRElwy9MGsiE0nA.jpg",
+      "url": "https://www.mp4upload.com/embed-89jp87uy2yzr.html",
+      "embedUrl": "https://www.mp4upload.com/embed-89jp87uy2yzr.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/b5f1-1765105774239.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/b5f1-1765105774239.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/r77s8m776aqb",
+          "embedUrl": "https://www.mp4upload.com/embed-r77s8m776aqb.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pvbv10qiyr8v",
+          "embedUrl": "https://www.mp4upload.com/embed-pvbv10qiyr8v.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/89jp87uy2yzr",
+          "embedUrl": "https://www.mp4upload.com/embed-89jp87uy2yzr.html"
+        },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/Y9GPaYBbQ6",
           "embedUrl": "https://filedon.co/embed/Y9GPaYBbQ6"
         },
         {
-          "serverName": "[Otakudesu] vidhide 720p",
-          "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/qqiilytg9b15",
-          "embedUrl": "https://odvidhide.com/embed/qqiilytg9b15"
-        },
-        {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/CkhkmRxD#7FDpIIDQ3W8jg0feBSShtpKhvyv6cg0VgcYgSATq1yE",
           "embedUrl": "https://mega.nz/embed/CkhkmRxD#7FDpIIDQ3W8jg0feBSShtpKhvyv6cg0VgcYgSATq1yE"
         },
         {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/qaptd0lfnhyj",
-          "embedUrl": "https://odvidhide.com/embed/qaptd0lfnhyj"
-        },
-        {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/nlYCRBSS#PvHgGKsJfz7xXa4ul8X4RpqCkX-L65-DTWcaUwFgeSw",
           "embedUrl": "https://mega.nz/embed/nlYCRBSS#PvHgGKsJfz7xXa4ul8X4RpqCkX-L65-DTWcaUwFgeSw"
         },
         {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/YfIlCU8sCk",
           "embedUrl": "https://filedon.co/embed/YfIlCU8sCk"
         },
         {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/esxBQbLS#Uqm9gyon1X6KtPHAt6YHAMbH0V--ea3Dz7SSoODetrE",
           "embedUrl": "https://mega.nz/embed/esxBQbLS#Uqm9gyon1X6KtPHAt6YHAMbH0V--ea3Dz7SSoODetrE"
         },
         {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/z34wmi4vd4ly",
-          "embedUrl": "https://odvidhide.com/embed/z34wmi4vd4ly"
-        },
-        {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/UP74hBQpjU",
           "embedUrl": "https://filedon.co/embed/UP74hBQpjU"
         }
@@ -680,64 +944,90 @@
     },
     {
       "number": 10,
-      "title": "Gnosia Episode 10 Subtitle Indonesia",
+      "title": "Lendir Warga",
       "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://filedon.co/embed/whbZDPiJ5Z",
-      "embedUrl": "https://filedon.co/embed/whbZDPiJ5Z",
+      "synopsis": "Yuri yang berulang kali terkesima dengan penampilan baru mereka.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/aAMDWLuB1PGJgqeJm86x3dIv2f2.jpg",
+      "url": "https://www.mp4upload.com/embed-n1viildwvffw.html",
+      "embedUrl": "https://www.mp4upload.com/embed-n1viildwvffw.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/727b-1765993757671.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/727b-1765993757671.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/fhyseffd23yd",
+          "embedUrl": "https://www.mp4upload.com/embed-fhyseffd23yd.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ih58gz28662d",
+          "embedUrl": "https://www.mp4upload.com/embed-ih58gz28662d.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/n1viildwvffw",
+          "embedUrl": "https://www.mp4upload.com/embed-n1viildwvffw.html"
+        },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/whbZDPiJ5Z",
           "embedUrl": "https://filedon.co/embed/whbZDPiJ5Z"
         },
         {
-          "serverName": "[Otakudesu] vidhide 720p",
-          "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/ereho05lgz17",
-          "embedUrl": "https://odvidhide.com/embed/ereho05lgz17"
-        },
-        {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/KZ03ja6I#8pzwmYXNG_u6CVTmvSEYOKvztxd4y2baJBe9G4SYLXo",
           "embedUrl": "https://mega.nz/embed/KZ03ja6I#8pzwmYXNG_u6CVTmvSEYOKvztxd4y2baJBe9G4SYLXo"
         },
         {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/NP8Q9rvbxh",
           "embedUrl": "https://filedon.co/embed/NP8Q9rvbxh"
         },
         {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/79ob51nhjxih",
-          "embedUrl": "https://odvidhide.com/embed/79ob51nhjxih"
-        },
-        {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/XUFSASrA#7ZnwjkUoS0baiMG_9Xz_C1T89NJ14nCbZ6YyfRd7vvU",
           "embedUrl": "https://mega.nz/embed/XUFSASrA#7ZnwjkUoS0baiMG_9Xz_C1T89NJ14nCbZ6YyfRd7vvU"
         },
         {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/6ugvbjxdq5ne",
-          "embedUrl": "https://odvidhide.com/embed/6ugvbjxdq5ne"
-        },
-        {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/fAF2GRxQ#ORMm0R3v5LiN9b1W1JI5-ziw2e5ydRuwmm55aQLNdpk",
           "embedUrl": "https://mega.nz/embed/fAF2GRxQ#ORMm0R3v5LiN9b1W1JI5-ziw2e5ydRuwmm55aQLNdpk"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/jJyHuemxnt",
           "embedUrl": "https://filedon.co/embed/jJyHuemxnt"
         }
@@ -745,129 +1035,181 @@
     },
     {
       "number": 11,
-      "title": "Gnosia Episode 11 Subtitle Indonesia",
+      "title": "Episode 511",
       "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://filedon.co/embed/fE3pMTGHyp",
-      "embedUrl": "https://filedon.co/embed/fE3pMTGHyp",
+      "synopsis": "Setelah bangun, Yuri mendapati dirinya berada dalam lingkaran di mana mereka dan SQ sedang menjalankan Tugas Penjagaan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/ihjN9WbQ4awXesy1A3880ptkIVj.jpg",
+      "url": "https://www.mp4upload.com/embed-0cjajyewehly.html",
+      "embedUrl": "https://www.mp4upload.com/embed-0cjajyewehly.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/b51e-1766333004185.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/b51e-1766333004185.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ffze45gpgh36",
+          "embedUrl": "https://www.mp4upload.com/embed-ffze45gpgh36.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zwqgja2sqlj5",
+          "embedUrl": "https://www.mp4upload.com/embed-zwqgja2sqlj5.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0cjajyewehly",
+          "embedUrl": "https://www.mp4upload.com/embed-0cjajyewehly.html"
+        },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/fE3pMTGHyp",
           "embedUrl": "https://filedon.co/embed/fE3pMTGHyp"
         },
         {
-          "serverName": "[Otakudesu] vidhide 720p",
-          "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/jjgui727xn1c",
-          "embedUrl": "https://odvidhide.com/embed/jjgui727xn1c"
-        },
-        {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/gcUE0Zja#kUJOAaG9d-oGGejsjKEjnkI05biIIrHbJg5Lt0Xceq0",
           "embedUrl": "https://mega.nz/embed/gcUE0Zja#kUJOAaG9d-oGGejsjKEjnkI05biIIrHbJg5Lt0Xceq0"
         },
         {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/ffg0b9rcm2k0",
-          "embedUrl": "https://odvidhide.com/embed/ffg0b9rcm2k0"
-        },
-        {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/7KZUlXGf9V",
           "embedUrl": "https://filedon.co/embed/7KZUlXGf9V"
         },
         {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/IBk2CabL#D2S-sglqoYke6G2-DmvkGqThCuK0UHNkH6JNbcgI11Y",
           "embedUrl": "https://mega.nz/embed/IBk2CabL#D2S-sglqoYke6G2-DmvkGqThCuK0UHNkH6JNbcgI11Y"
         },
         {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/0M1nBBiB#34t0vlGMUtJOMys4eFiXByae_95x8hvXTpp79J4JtUc",
           "embedUrl": "https://mega.nz/embed/0M1nBBiB#34t0vlGMUtJOMys4eFiXByae_95x8hvXTpp79J4JtUc"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/cvTkwjCqbk",
           "embedUrl": "https://filedon.co/embed/cvTkwjCqbk"
-        },
-        {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/tu6llffapsjm",
-          "embedUrl": "https://odvidhide.com/embed/tu6llffapsjm"
         }
       ]
     },
     {
       "number": 12,
-      "title": "Gnosia Episode 12 Subtitle Indonesia",
+      "title": "Allacosia",
       "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 12 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://filedon.co/embed/fOeOU4cNyJ",
-      "embedUrl": "https://filedon.co/embed/fOeOU4cNyJ",
+      "synopsis": "Gina, yang sangat tidak suka berbohong dan menipu orang lain, diceritakan oleh Yuri tentang hal itu.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/iGmX51UNyC2tv1eRHVEWaqR7bwf.jpg",
+      "url": "https://www.mp4upload.com/embed-xh2tkgpxkdy2.html",
+      "embedUrl": "https://www.mp4upload.com/embed-xh2tkgpxkdy2.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/8a9d-1767980743038.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/8a9d-1767980743038.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/w9l6h79wfbnq",
+          "embedUrl": "https://www.mp4upload.com/embed-w9l6h79wfbnq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/dic98kzzd928",
+          "embedUrl": "https://www.mp4upload.com/embed-dic98kzzd928.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xh2tkgpxkdy2",
+          "embedUrl": "https://www.mp4upload.com/embed-xh2tkgpxkdy2.html"
+        },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/fOeOU4cNyJ",
           "embedUrl": "https://filedon.co/embed/fOeOU4cNyJ"
         },
         {
-          "serverName": "[Otakudesu] vidhide 720p",
-          "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/8fpkp5d9041r",
-          "embedUrl": "https://odvidhide.com/embed/8fpkp5d9041r"
-        },
-        {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/aRlmzTQK#LHJXIb9gHX-JsRTPwTUTImbDOY3V4khCBgUH8zTbJjc",
           "embedUrl": "https://mega.nz/embed/aRlmzTQK#LHJXIb9gHX-JsRTPwTUTImbDOY3V4khCBgUH8zTbJjc"
         },
         {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/HJtmxCjb#fUcLmEU86RpW2_hX-_ofuAiv5qyh791NKeoTskVIAM8",
           "embedUrl": "https://mega.nz/embed/HJtmxCjb#fUcLmEU86RpW2_hX-_ofuAiv5qyh791NKeoTskVIAM8"
         },
         {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/ywwwoxz7k0w6",
-          "embedUrl": "https://odvidhide.com/embed/ywwwoxz7k0w6"
-        },
-        {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/UM740WmMaI",
           "embedUrl": "https://filedon.co/embed/UM740WmMaI"
         },
         {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/jrke0almskdh",
-          "embedUrl": "https://odvidhide.com/embed/jrke0almskdh"
-        },
-        {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/SEtzHYKA#NHoW9EpFS0h2p30-VtOR7MCa9kCOTTvDyZCglXUxqKM",
           "embedUrl": "https://mega.nz/embed/SEtzHYKA#NHoW9EpFS0h2p30-VtOR7MCa9kCOTTvDyZCglXUxqKM"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/IXbkR4uiil",
           "embedUrl": "https://filedon.co/embed/IXbkR4uiil"
         }
@@ -875,64 +1217,98 @@
     },
     {
       "number": 13,
-      "title": "Gnosia Episode 13 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 13 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://mega.nz/embed/GENCGLyC#uw7KGEKQwOXf6Z4Q6_ZjgEcfnTn68uuGof9CJfylZ1w",
-      "embedUrl": "https://mega.nz/embed/GENCGLyC#uw7KGEKQwOXf6Z4Q6_ZjgEcfnTn68uuGof9CJfylZ1w",
+      "title": "Selingan",
+      "duration": "25m",
+      "synopsis": "Sebelum pertemuan tersebut, Setsu kehilangan kesadaran dan dibawa ke Sickbay.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/90CXug1MYtdE3DX3OVY1EaY6kmZ.jpg",
+      "url": "https://www.mp4upload.com/embed-zw1ry78d4mrr.html",
+      "embedUrl": "https://www.mp4upload.com/embed-zw1ry78d4mrr.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/405d-1768133626374.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/405d-1768133626374.mp4"
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/eaa4-1768133659946.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/eaa4-1768133659946.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/aomt7ope7x9v",
+          "embedUrl": "https://www.mp4upload.com/embed-aomt7ope7x9v.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/wqr7y6237kg8",
+          "embedUrl": "https://www.mp4upload.com/embed-wqr7y6237kg8.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zw1ry78d4mrr",
+          "embedUrl": "https://www.mp4upload.com/embed-zw1ry78d4mrr.html"
+        },
         {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/GENCGLyC#uw7KGEKQwOXf6Z4Q6_ZjgEcfnTn68uuGof9CJfylZ1w",
           "embedUrl": "https://mega.nz/embed/GENCGLyC#uw7KGEKQwOXf6Z4Q6_ZjgEcfnTn68uuGof9CJfylZ1w"
         },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/ExuQklS1ym",
           "embedUrl": "https://filedon.co/embed/ExuQklS1ym"
         },
         {
-          "serverName": "[Otakudesu] vidhide 720p",
-          "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/0o19to00pewf",
-          "embedUrl": "https://odvidhide.com/embed/0o19to00pewf"
-        },
-        {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/6yxal9jnn8pq",
-          "embedUrl": "https://odvidhide.com/embed/6yxal9jnn8pq"
-        },
-        {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/WcdiFJSA#nVcpFY31cRs2bCBdTSY4Qv7eSfJ6-MpKJa3HPVg-_cc",
           "embedUrl": "https://mega.nz/embed/WcdiFJSA#nVcpFY31cRs2bCBdTSY4Qv7eSfJ6-MpKJa3HPVg-_cc"
         },
         {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/VymkMZL1tc",
           "embedUrl": "https://filedon.co/embed/VymkMZL1tc"
         },
         {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/tb63i1vw9524",
-          "embedUrl": "https://odvidhide.com/embed/tb63i1vw9524"
-        },
-        {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/vNFhnAwR#gVcJ19gHXcWXoakCXxTY6ey5vF2j2oSgw1W894fJ-4g",
           "embedUrl": "https://mega.nz/embed/vNFhnAwR#gVcJ19gHXcWXoakCXxTY6ey5vF2j2oSgw1W894fJ-4g"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/7Axyz0DPdF",
           "embedUrl": "https://filedon.co/embed/7Axyz0DPdF"
         }
@@ -940,64 +1316,98 @@
     },
     {
       "number": 14,
-      "title": "Gnosia Episode 14 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 14 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://filedon.co/embed/eSWZcqCLIU",
-      "embedUrl": "https://filedon.co/embed/eSWZcqCLIU",
+      "title": "Pertemuan 15 Orang",
+      "duration": "25m",
+      "synopsis": "“Jika kamu selamat dari putaran ini, aku akan menceritakan semuanya padamu.”",
+      "thumbnail": "https://image.tmdb.org/t/p/original/lUUMG5CrBkn5GRh7fXX461IVNeD.jpg",
+      "url": "https://www.mp4upload.com/embed-89xo2mmvb6is.html",
+      "embedUrl": "https://www.mp4upload.com/embed-89xo2mmvb6is.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/ce0f-1769337543256.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/ce0f-1769337543256.mp4"
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/1806-1769338325466.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/1806-1769338325466.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/icme7d0aa0pb",
+          "embedUrl": "https://www.mp4upload.com/embed-icme7d0aa0pb.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/a9occ4en4z1w",
+          "embedUrl": "https://www.mp4upload.com/embed-a9occ4en4z1w.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/89xo2mmvb6is",
+          "embedUrl": "https://www.mp4upload.com/embed-89xo2mmvb6is.html"
+        },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/eSWZcqCLIU",
           "embedUrl": "https://filedon.co/embed/eSWZcqCLIU"
         },
         {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/n1oS3CSZ#_h8F-AlPQ3XecEdBx0MHXQ5A7xW9w9zsTnioIgYnADI",
           "embedUrl": "https://mega.nz/embed/n1oS3CSZ#_h8F-AlPQ3XecEdBx0MHXQ5A7xW9w9zsTnioIgYnADI"
         },
         {
-          "serverName": "[Otakudesu] vidhide 720p",
-          "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/if08fhcs8qzw",
-          "embedUrl": "https://odvidhide.com/embed/if08fhcs8qzw"
-        },
-        {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/gsjtfwl20sjj",
-          "embedUrl": "https://odvidhide.com/embed/gsjtfwl20sjj"
-        },
-        {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/L5JBDJyZ#8YbhPAR2fhqMwXoXPUVxILFshsR2L6q7MbnL--l9ikM",
           "embedUrl": "https://mega.nz/embed/L5JBDJyZ#8YbhPAR2fhqMwXoXPUVxILFshsR2L6q7MbnL--l9ikM"
         },
         {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/LB4vQR7t3C",
           "embedUrl": "https://filedon.co/embed/LB4vQR7t3C"
         },
         {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/qsugh84k2ak4",
-          "embedUrl": "https://odvidhide.com/embed/qsugh84k2ak4"
-        },
-        {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/PsYFXCjC#9MaaQ6rxLZ0dy16Zi_kKAu6VFMsAOLdY1i8MgMHKinI",
           "embedUrl": "https://mega.nz/embed/PsYFXCjC#9MaaQ6rxLZ0dy16Zi_kKAu6VFMsAOLdY1i8MgMHKinI"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/3aG0kRkTbA",
           "embedUrl": "https://filedon.co/embed/3aG0kRkTbA"
         }
@@ -1005,64 +1415,98 @@
     },
     {
       "number": 15,
-      "title": "Gnosia Episode 15 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 15 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://filedon.co/embed/AY47PS6JZW",
-      "embedUrl": "https://filedon.co/embed/AY47PS6JZW",
+      "title": "Masalah Terakhir",
+      "duration": "25m",
+      "synopsis": "Raqio, yang diidentifikasi sebagai Gnosia oleh Insinyur, Yuri, mengaku tidak bersalah berdasarkan tindakan tertentu.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/T5lIIm78hsqRSsYBniyQEVdYyg.jpg",
+      "url": "https://www.mp4upload.com/embed-19f8nhde5khc.html",
+      "embedUrl": "https://www.mp4upload.com/embed-19f8nhde5khc.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/601f-1769337687258.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/601f-1769337687258.mp4"
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/24b8-1769338180483.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/24b8-1769338180483.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/jj8h67bp8ext",
+          "embedUrl": "https://www.mp4upload.com/embed-jj8h67bp8ext.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/i5j5w309z957",
+          "embedUrl": "https://www.mp4upload.com/embed-i5j5w309z957.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/19f8nhde5khc",
+          "embedUrl": "https://www.mp4upload.com/embed-19f8nhde5khc.html"
+        },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/AY47PS6JZW",
           "embedUrl": "https://filedon.co/embed/AY47PS6JZW"
         },
         {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/zlxizZIB#E5ikIQEFLVN1Xc__-A-O7rhniup_2RlYrD_dlJ8Q2Rc",
           "embedUrl": "https://mega.nz/embed/zlxizZIB#E5ikIQEFLVN1Xc__-A-O7rhniup_2RlYrD_dlJ8Q2Rc"
         },
         {
-          "serverName": "[Otakudesu] vidhide 720p",
-          "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/mskzgs9jemfw",
-          "embedUrl": "https://odvidhide.com/embed/mskzgs9jemfw"
-        },
-        {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/zx5pv3kqssnh",
-          "embedUrl": "https://odvidhide.com/embed/zx5pv3kqssnh"
-        },
-        {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/A1weQeMDje",
           "embedUrl": "https://filedon.co/embed/A1weQeMDje"
         },
         {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/ih5VAKBQ#nFkZiBbjUNF5wyAIwTcIkjeEl6EPtdb4D-TbaaeaSUU",
           "embedUrl": "https://mega.nz/embed/ih5VAKBQ#nFkZiBbjUNF5wyAIwTcIkjeEl6EPtdb4D-TbaaeaSUU"
         },
         {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/w1wypum5pyhe",
-          "embedUrl": "https://odvidhide.com/embed/w1wypum5pyhe"
-        },
-        {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/K0RCxKhb#qi4L22mfELFJTsxbFTMTZrON-4uhTcuW1pCeyuejT-o",
           "embedUrl": "https://mega.nz/embed/K0RCxKhb#qi4L22mfELFJTsxbFTMTZrON-4uhTcuW1pCeyuejT-o"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/um4iBrbR1G",
           "embedUrl": "https://filedon.co/embed/um4iBrbR1G"
         }
@@ -1070,129 +1514,197 @@
     },
     {
       "number": 16,
-      "title": "Gnosia Episode 16 Subtitle Indonesia",
+      "title": "Kebenaran",
       "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 16 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://filedon.co/embed/SPzD4IuoV0",
-      "embedUrl": "https://filedon.co/embed/SPzD4IuoV0",
+      "synopsis": "Saat Yuri terbangun, ia berada di garis dunia tempat kapalnya lolos dari kontaminasi GnosiaGnosia.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/jUwTJZeJP3b5R7uD7jlTN73YesZ.jpg",
+      "url": "https://www.mp4upload.com/embed-nl2hlq18kjm8.html",
+      "embedUrl": "https://www.mp4upload.com/embed-nl2hlq18kjm8.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/6bf5-1769967190121.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/6bf5-1769967190121.mp4"
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/62e2-1769967564437.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/62e2-1769967564437.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/tgvf0g4060t4",
+          "embedUrl": "https://www.mp4upload.com/embed-tgvf0g4060t4.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/tflnqb2lcoat",
+          "embedUrl": "https://www.mp4upload.com/embed-tflnqb2lcoat.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/nl2hlq18kjm8",
+          "embedUrl": "https://www.mp4upload.com/embed-nl2hlq18kjm8.html"
+        },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/SPzD4IuoV0",
           "embedUrl": "https://filedon.co/embed/SPzD4IuoV0"
         },
         {
-          "serverName": "[Otakudesu] vidhide 720p",
-          "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/dzf7pc5781n0",
-          "embedUrl": "https://odvidhide.com/embed/dzf7pc5781n0"
-        },
-        {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/QmhFQDQR#xXFBSMkXVtZgnWVgkXFtVbZo-y2Yz6SlPcDEv7J1NGs",
           "embedUrl": "https://mega.nz/embed/QmhFQDQR#xXFBSMkXVtZgnWVgkXFtVbZo-y2Yz6SlPcDEv7J1NGs"
         },
         {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/pinsmiq3q4go",
-          "embedUrl": "https://odvidhide.com/embed/pinsmiq3q4go"
-        },
-        {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/MuJGUTwb#mR4vJrrqPemjiR8BKu6LGU4QSDQGuhcASPLqmDUQ8K4",
           "embedUrl": "https://mega.nz/embed/MuJGUTwb#mR4vJrrqPemjiR8BKu6LGU4QSDQGuhcASPLqmDUQ8K4"
         },
         {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/x18um3H4Mq",
           "embedUrl": "https://filedon.co/embed/x18um3H4Mq"
         },
         {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/hvJQ2AKZ#aFpVKmdmj7ttDgEgrwhP-3AU7Yp6yqLRvHx6NJ8mLKQ",
           "embedUrl": "https://mega.nz/embed/hvJQ2AKZ#aFpVKmdmj7ttDgEgrwhP-3AU7Yp6yqLRvHx6NJ8mLKQ"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/UuNor4SVAU",
           "embedUrl": "https://filedon.co/embed/UuNor4SVAU"
-        },
-        {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/kipnibk016ho",
-          "embedUrl": "https://odvidhide.com/embed/kipnibk016ho"
         }
       ]
     },
     {
       "number": 17,
-      "title": "Gnosia Episode 17 Subtitle Indonesia",
+      "title": "Serangga",
       "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 17 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://filedon.co/embed/F8lJ79g7bQ",
-      "embedUrl": "https://filedon.co/embed/F8lJ79g7bQ",
+      "synopsis": "Yuri mengetahui kebenarannya: bahwa mereka adalah \"Bug\" yang seharusnya tidak ada.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/iHYgOuB7GpdPHJJGN9Qd1phVs0r.jpg",
+      "url": "https://www.mp4upload.com/embed-tqwk52py7a3s.html",
+      "embedUrl": "https://www.mp4upload.com/embed-tqwk52py7a3s.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/a891-1770557289992.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/a891-1770557289992.mp4"
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/6cb8-1770557769696.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/6cb8-1770557769696.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2diy41ux7mdv",
+          "embedUrl": "https://www.mp4upload.com/embed-2diy41ux7mdv.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/c9wia19ivblj",
+          "embedUrl": "https://www.mp4upload.com/embed-c9wia19ivblj.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/tqwk52py7a3s",
+          "embedUrl": "https://www.mp4upload.com/embed-tqwk52py7a3s.html"
+        },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/F8lJ79g7bQ",
           "embedUrl": "https://filedon.co/embed/F8lJ79g7bQ"
         },
         {
-          "serverName": "[Otakudesu] vidhide 720p",
-          "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/cgzujgfujr2v",
-          "embedUrl": "https://odvidhide.com/embed/cgzujgfujr2v"
-        },
-        {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/PwomDZIZ#CyuteaJY9PM5qfmVp8knTcWwLwUd_Zeyt3l1pf8sYgQ",
           "embedUrl": "https://mega.nz/embed/PwomDZIZ#CyuteaJY9PM5qfmVp8knTcWwLwUd_Zeyt3l1pf8sYgQ"
         },
         {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/P9ZWyQST#ZTKMLgkhRuamxwS4pNBbgHL1TpJpf3OwFDuS7nRRN6E",
           "embedUrl": "https://mega.nz/embed/P9ZWyQST#ZTKMLgkhRuamxwS4pNBbgHL1TpJpf3OwFDuS7nRRN6E"
         },
         {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/RBxHYt2OEe",
           "embedUrl": "https://filedon.co/embed/RBxHYt2OEe"
         },
         {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/63dvkp8f17rs",
-          "embedUrl": "https://odvidhide.com/embed/63dvkp8f17rs"
-        },
-        {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/0xupdqdijwqx",
-          "embedUrl": "https://odvidhide.com/embed/0xupdqdijwqx"
-        },
-        {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/jhhVjaIa#ge1g84x7s72HmO4-LhuuXVZbGgDOaMhSXmr61Hpu8qI",
           "embedUrl": "https://mega.nz/embed/jhhVjaIa#ge1g84x7s72HmO4-LhuuXVZbGgDOaMhSXmr61Hpu8qI"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/2weuc3G9b3",
           "embedUrl": "https://filedon.co/embed/2weuc3G9b3"
         }
@@ -1200,64 +1712,90 @@
     },
     {
       "number": 18,
-      "title": "Gnosia Episode 18 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 18 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://mega.nz/embed/tVEkjaoa#VsLTLpIgQCdZf7Mwa5v3VsQDyvnZTRF9xX1cKX6VR84",
-      "embedUrl": "https://mega.nz/embed/tVEkjaoa#VsLTLpIgQCdZf7Mwa5v3VsQDyvnZTRF9xX1cKX6VR84",
+      "title": "Dunia dengan Masa Depan",
+      "duration": "27m",
+      "synopsis": "Yuri terbangun pada \"HARI 0\", sehari sebelum putaran yang selalu mereka alami dan sebelum melarikan diri dari Liu-An. Mereka bertemu Setsu di sana, tapi Setsu sepertinya tidak menyadari Kunci Perak atau loopnya...",
+      "thumbnail": "https://image.tmdb.org/t/p/original/pNC9Wp1sKcYjUhQXhzr4jh8NHDF.jpg",
+      "url": "https://www.mp4upload.com/embed-pxvg5z5ivdi5.html",
+      "embedUrl": "https://www.mp4upload.com/embed-pxvg5z5ivdi5.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/9b91-1771177836572.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/9b91-1771177836572.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ftnkj5776iw3",
+          "embedUrl": "https://www.mp4upload.com/embed-ftnkj5776iw3.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/3gw17rzcwnzp",
+          "embedUrl": "https://www.mp4upload.com/embed-3gw17rzcwnzp.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pxvg5z5ivdi5",
+          "embedUrl": "https://www.mp4upload.com/embed-pxvg5z5ivdi5.html"
+        },
         {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/tVEkjaoa#VsLTLpIgQCdZf7Mwa5v3VsQDyvnZTRF9xX1cKX6VR84",
           "embedUrl": "https://mega.nz/embed/tVEkjaoa#VsLTLpIgQCdZf7Mwa5v3VsQDyvnZTRF9xX1cKX6VR84"
         },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/bxfnUkvKph",
           "embedUrl": "https://filedon.co/embed/bxfnUkvKph"
         },
         {
-          "serverName": "[Otakudesu] vidhide 720p",
-          "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/xc07wzsr07pg",
-          "embedUrl": "https://odvidhide.com/embed/xc07wzsr07pg"
-        },
-        {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/hrrtpi963sa9",
-          "embedUrl": "https://odvidhide.com/embed/hrrtpi963sa9"
-        },
-        {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/n7AmIg4jL1",
           "embedUrl": "https://filedon.co/embed/n7AmIg4jL1"
         },
         {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/wRkzlbyT#0tYqoUDO5y7BEvluaZKbXOzqYJpeWnaGY7jUFl562UA",
           "embedUrl": "https://mega.nz/embed/wRkzlbyT#0tYqoUDO5y7BEvluaZKbXOzqYJpeWnaGY7jUFl562UA"
         },
         {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/0n290q1urkmq",
-          "embedUrl": "https://odvidhide.com/embed/0n290q1urkmq"
-        },
-        {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/QYNh1axS#zx4UNm65ouK5jh6PIQlNUPVOTUewW6-ZV54L32l8Ufc",
           "embedUrl": "https://mega.nz/embed/QYNh1axS#zx4UNm65ouK5jh6PIQlNUPVOTUewW6-ZV54L32l8Ufc"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/X6IsU3KDBn",
           "embedUrl": "https://filedon.co/embed/X6IsU3KDBn"
         }
@@ -1265,64 +1803,90 @@
     },
     {
       "number": 19,
-      "title": "Gnosia Episode 19 Subtitle Indonesia",
+      "title": "Epilog",
       "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 19 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://filedon.co/embed/isJoIOPQEt",
-      "embedUrl": "https://filedon.co/embed/isJoIOPQEt",
+      "synopsis": "Yuri telah lolos dari perulangan, tetapi anggota kru telah kehilangan semua ingatan tentang Setsu. Di planet tempat mereka mendarat, Yuri mengikuti jejak Setsu, hanya untuk dihadapkan pada kenyataan pahit bahwa keberadaan Setsu telah lenyap.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/nTCOMYoA4OhFYoroTwFSXF9KjMn.jpg",
+      "url": "https://www.mp4upload.com/embed-9qzo3y77b4l1.html",
+      "embedUrl": "https://www.mp4upload.com/embed-9qzo3y77b4l1.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/20e5-1772358606386.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/20e5-1772358606386.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4owwlop2rkcl",
+          "embedUrl": "https://www.mp4upload.com/embed-4owwlop2rkcl.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0mc3xourtvgp",
+          "embedUrl": "https://www.mp4upload.com/embed-0mc3xourtvgp.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9qzo3y77b4l1",
+          "embedUrl": "https://www.mp4upload.com/embed-9qzo3y77b4l1.html"
+        },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/isJoIOPQEt",
           "embedUrl": "https://filedon.co/embed/isJoIOPQEt"
         },
         {
-          "serverName": "[Otakudesu] vidhide 720p",
-          "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/vxznt0oz8fbh",
-          "embedUrl": "https://odvidhide.com/embed/vxznt0oz8fbh"
-        },
-        {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/fL4GWQoB#gnbxyLWX87qtBDt69si-wHFjMoiZeBkjh-jQr2_wFkQ",
           "embedUrl": "https://mega.nz/embed/fL4GWQoB#gnbxyLWX87qtBDt69si-wHFjMoiZeBkjh-jQr2_wFkQ"
         },
         {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/9nu2kxav9fck",
-          "embedUrl": "https://odvidhide.com/embed/9nu2kxav9fck"
-        },
-        {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/7T4GTJqQ#DE3SWNuLsiQe3SxYjFTY365DDZUJonsl5Ea9DaspKJA",
           "embedUrl": "https://mega.nz/embed/7T4GTJqQ#DE3SWNuLsiQe3SxYjFTY365DDZUJonsl5Ea9DaspKJA"
         },
         {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/uI55KbYIyf",
           "embedUrl": "https://filedon.co/embed/uI55KbYIyf"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/qtMjAwjiyz",
           "embedUrl": "https://filedon.co/embed/qtMjAwjiyz"
         },
         {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/ao9qxdmzsr0d",
-          "embedUrl": "https://odvidhide.com/embed/ao9qxdmzsr0d"
-        },
-        {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/nTQhWAqY#McsdEMGWz1AHgqTx0zwK30KFwX-uc1DGMX2V8PDR2Ds",
           "embedUrl": "https://mega.nz/embed/nTQhWAqY#McsdEMGWz1AHgqTx0zwK30KFwX-uc1DGMX2V8PDR2Ds"
         }
@@ -1330,64 +1894,90 @@
     },
     {
       "number": 20,
-      "title": "Gnosia Episode 20 Subtitle Indonesia",
+      "title": "Ke Dunia Bintang",
       "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 20 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://filedon.co/embed/BK4sfVWjL5",
-      "embedUrl": "https://filedon.co/embed/BK4sfVWjL5",
+      "synopsis": "Untuk mengakhiri perulangan Setsu, Yuri mendapatkan \"Kunci Perak\" Raqio. Saat Yuri mencoba mengambil kuncinya sekali lagi, Raqio memanggil mereka.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/mCDtdXJ8jjxkNldZEfST5YDbYrA.jpg",
+      "url": "https://www.mp4upload.com/embed-n53dxp2d78mk.html",
+      "embedUrl": "https://www.mp4upload.com/embed-n53dxp2d78mk.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/fcf9-1772965644791.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/fcf9-1772965644791.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/rv1hdi5ho128",
+          "embedUrl": "https://www.mp4upload.com/embed-rv1hdi5ho128.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ystsqqfxqlrs",
+          "embedUrl": "https://www.mp4upload.com/embed-ystsqqfxqlrs.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/n53dxp2d78mk",
+          "embedUrl": "https://www.mp4upload.com/embed-n53dxp2d78mk.html"
+        },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/BK4sfVWjL5",
           "embedUrl": "https://filedon.co/embed/BK4sfVWjL5"
         },
         {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/D3RUgJBJ#viiB5RjS5k14YhPk1AEZCoUypHhkfiL2PtQ0K2YQYz8",
           "embedUrl": "https://mega.nz/embed/D3RUgJBJ#viiB5RjS5k14YhPk1AEZCoUypHhkfiL2PtQ0K2YQYz8"
         },
         {
-          "serverName": "[Otakudesu] vidhide 720p",
-          "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/a4hnq07nb04u",
-          "embedUrl": "https://odvidhide.com/embed/a4hnq07nb04u"
-        },
-        {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/3f338sy05obb",
-          "embedUrl": "https://odvidhide.com/embed/3f338sy05obb"
-        },
-        {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/PywmCBgR#IMUySPimG6azb_LsVvuPScoewQSmkvR52xQMTJ2jN6A",
           "embedUrl": "https://mega.nz/embed/PywmCBgR#IMUySPimG6azb_LsVvuPScoewQSmkvR52xQMTJ2jN6A"
         },
         {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/x5oSmhONXC",
           "embedUrl": "https://filedon.co/embed/x5oSmhONXC"
         },
         {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/alh6gn6ye48g",
-          "embedUrl": "https://odvidhide.com/embed/alh6gn6ye48g"
-        },
-        {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/v3RBnbCY#ZYgPvGIzhu0hWfF4FAUdj1L8x0UnppiYWsBpXEfrcSI",
           "embedUrl": "https://mega.nz/embed/v3RBnbCY#ZYgPvGIzhu0hWfF4FAUdj1L8x0UnppiYWsBpXEfrcSI"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/fzUIXD2RHO",
           "embedUrl": "https://filedon.co/embed/fzUIXD2RHO"
         }
@@ -1395,64 +1985,90 @@
     },
     {
       "number": 21,
-      "title": "Gnosia Episode 21 (End) Subtitle Indonesia",
+      "title": "Titik Akhir dan Titik Awal",
       "duration": "24m",
-      "synopsis": "Gnosia — Gnosia Episode 21 (End) Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2025/10/152352.jpg",
-      "url": "https://filedon.co/embed/eXobzHhj7o",
-      "embedUrl": "https://filedon.co/embed/eXobzHhj7o",
+      "synopsis": "Yuri bertemu kembali dengan Setsu di sisi lain pintu dimensional. Mereka menemukan diri mereka berada di garis dunia sebelum mereka menerima Kunci Perak yang pertama kali membangunkan mereka. Maka, diskusi terakhir mereka dimulai――",
+      "thumbnail": "https://image.tmdb.org/t/p/original/tDB1HrjhSup3jpcFOHW9sNetWaW.jpg",
+      "url": "https://www.mp4upload.com/embed-y4hhotdksmh1.html",
+      "embedUrl": "https://www.mp4upload.com/embed-y4hhotdksmh1.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/1e6b-1774152664779.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/1e6b-1774152664779.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/qsnbr5ysd5a2",
+          "embedUrl": "https://www.mp4upload.com/embed-qsnbr5ysd5a2.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/w7s9lih8esd9",
+          "embedUrl": "https://www.mp4upload.com/embed-w7s9lih8esd9.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/y4hhotdksmh1",
+          "embedUrl": "https://www.mp4upload.com/embed-y4hhotdksmh1.html"
+        },
         {
           "serverName": "[Otakudesu] filedon 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/eXobzHhj7o",
           "embedUrl": "https://filedon.co/embed/eXobzHhj7o"
         },
         {
-          "serverName": "[Otakudesu] vidhide 720p",
-          "quality": "720p HD",
-          "url": "https://odvidhide.com/embed/ritt8un9u0j0",
-          "embedUrl": "https://odvidhide.com/embed/ritt8un9u0j0"
-        },
-        {
           "serverName": "[Otakudesu] mega 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/aTxQTILY#cj8SHuMU4KclGE-DN4Z_cqmV40L1AKO2JdnEwSygXAs",
           "embedUrl": "https://mega.nz/embed/aTxQTILY#cj8SHuMU4KclGE-DN4Z_cqmV40L1AKO2JdnEwSygXAs"
         },
         {
           "serverName": "[Otakudesu] mega 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/yHgDla4I#RxLueYEiSsM1xrdeni2EwlCeeibHiIFf54_drM0RPUU",
           "embedUrl": "https://mega.nz/embed/yHgDla4I#RxLueYEiSsM1xrdeni2EwlCeeibHiIFf54_drM0RPUU"
         },
         {
-          "serverName": "[Otakudesu] vidhide 360p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/2z7il1aced05",
-          "embedUrl": "https://odvidhide.com/embed/2z7il1aced05"
-        },
-        {
           "serverName": "[Otakudesu] filedon 360p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/N6AmOgqFg9",
           "embedUrl": "https://filedon.co/embed/N6AmOgqFg9"
         },
         {
-          "serverName": "[Otakudesu] vidhide 480p",
-          "quality": "480p SD",
-          "url": "https://odvidhide.com/embed/xps8gr4paj5m",
-          "embedUrl": "https://odvidhide.com/embed/xps8gr4paj5m"
-        },
-        {
           "serverName": "[Otakudesu] mega 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://mega.nz/embed/jKRB0aTY#0UL1XyCDYLNF1WIPqCwPhTDLdT1-FUVL4SjbAPGAU7M",
           "embedUrl": "https://mega.nz/embed/jKRB0aTY#0UL1XyCDYLNF1WIPqCwPhTDLdT1-FUVL4SjbAPGAU7M"
         },
         {
           "serverName": "[Otakudesu] filedon 480p",
           "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
           "url": "https://filedon.co/embed/6lHxrjr73Z",
           "embedUrl": "https://filedon.co/embed/6lHxrjr73Z"
         }

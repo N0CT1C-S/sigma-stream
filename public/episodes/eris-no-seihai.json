@@ -4,204 +4,612 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "Eris no Seihai Episode 1 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Eris no Seihai — Eris no Seihai Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHvSWGvhx4Daur+rNCmdy9J8/khoy1i4/bbFEYl85uheFyLBSAbLn70IplpgqnfxQOKDCJX3OKJmi/TJca8nmwY0UOIADliEjcDqEOWYKrZQnWTDF8ljdRFSdMYt105i7gcDV6zF3rBnFyAHHdlQumeAkWND459ekZ7HcnT+FZUHNPNWYIZMw/E9stdIR2rbX9CPdWv5xYeuFX3U3DyNDy864enHweKRxUfBOD+s+urVrQzxoVLBQYGHroAuJ2j+aUR7H3JEc12ZGY3PpUDw1SjI=",
-      "embedUrl": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHvSWGvhx4Daur+rNCmdy9J8/khoy1i4/bbFEYl85uheFyLBSAbLn70IplpgqnfxQOKDCJX3OKJmi/TJca8nmwY0UOIADliEjcDqEOWYKrZQnWTDF8ljdRFSdMYt105i7gcDV6zF3rBnFyAHHdlQumeAkWND459ekZ7HcnT+FZUHNPNWYIZMw/E9stdIR2rbX9CPdWv5xYeuFX3U3DyNDy864enHweKRxUfBOD+s+urVrQzxoVLBQYGHroAuJ2j+aUR7H3JEc12ZGY3PpUDw1SjI=",
+      "number": 1,
+      "title": "Di Grand Merillian",
+      "duration": "23m",
+      "synopsis": "Constance Grail menghadiri pesta hanya untuk menemukan tunangannya mencium wanita lain dan dirinya sendiri dituduh melakukan kejahatan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/7fJB7cmxSnkQdwKQEhJeytDOcrE.jpg",
+      "url": "https://www.mp4upload.com/embed-wduj9gfr6pq1.html",
+      "embedUrl": "https://www.mp4upload.com/embed-wduj9gfr6pq1.html",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
-          "url": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHvSWGvhx4Daur+rNCmdy9J8/khoy1i4/bbFEYl85uheFyLBSAbLn70IplpgqnfxQOKDCJX3OKJmi/TJca8nmwY0UOIADliEjcDqEOWYKrZQnWTDF8ljdRFSdMYt105i7gcDV6zF3rBnFyAHHdlQumeAkWND459ekZ7HcnT+FZUHNPNWYIZMw/E9stdIR2rbX9CPdWv5xYeuFX3U3DyNDy864enHweKRxUfBOD+s+urVrQzxoVLBQYGHroAuJ2j+aUR7H3JEc12ZGY3PpUDw1SjI=",
-          "embedUrl": "https://bioskop.si/token/source_cpanel/embed.php?data=q96F7jdq2QFdRiT+YaaFCmyZHvSWGvhx4Daur+rNCmdy9J8/khoy1i4/bbFEYl85uheFyLBSAbLn70IplpgqnfxQOKDCJX3OKJmi/TJca8nmwY0UOIADliEjcDqEOWYKrZQnWTDF8ljdRFSdMYt105i7gcDV6zF3rBnFyAHHdlQumeAkWND459ekZ7HcnT+FZUHNPNWYIZMw/E9stdIR2rbX9CPdWv5xYeuFX3U3DyNDy864enHweKRxUfBOD+s+urVrQzxoVLBQYGHroAuJ2j+aUR7H3JEc12ZGY3PpUDw1SjI="
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/a75c-1767892836325.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/a75c-1767892836325.mp4"
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/17a8-1767892887352.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/17a8-1767892887352.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/wduj9gfr6pq1",
+          "embedUrl": "https://www.mp4upload.com/embed-wduj9gfr6pq1.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/qc27tok3pynw",
+          "embedUrl": "https://www.mp4upload.com/embed-qc27tok3pynw.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/hstxjcyp4eoz",
+          "embedUrl": "https://www.mp4upload.com/embed-hstxjcyp4eoz.html"
         }
       ]
     },
     {
-      "number": 2.0,
-      "title": "Eris no Seihai Episode 2 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Eris no Seihai — Eris no Seihai Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyFaQH_zuxPSLrF_I15v7TB52HCHlr6gC1qCo5w-Z3Sw90DNbAt94aCozyDLnLBRzoDt1B6qRSC6BOEWaxu2czNqvPWj19AU2YSvLZe0K93SU84F6dMKPbozYck85la7__SxjAz",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyFaQH_zuxPSLrF_I15v7TB52HCHlr6gC1qCo5w-Z3Sw90DNbAt94aCozyDLnLBRzoDt1B6qRSC6BOEWaxu2czNqvPWj19AU2YSvLZe0K93SU84F6dMKPbozYck85la7__SxjAz",
+      "number": 2,
+      "title": "Seorang Penjahat Luar Biasa dan Gadis Biasa",
+      "duration": "23m",
+      "synopsis": "Scarlett yang hantu menuntut Constance membalas bantuannya dengan membalas kematiannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/80hGfaNHoWhtjLlebLs7WUMFCMd.jpg",
+      "url": "https://www.mp4upload.com/embed-royv9ukk6au8.html",
+      "embedUrl": "https://www.mp4upload.com/embed-royv9ukk6au8.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/c789-1768812153750.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/c789-1768812153750.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/royv9ukk6au8",
+          "embedUrl": "https://www.mp4upload.com/embed-royv9ukk6au8.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1omlznnin5y9",
+          "embedUrl": "https://www.mp4upload.com/embed-1omlznnin5y9.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/al0156t065p4",
+          "embedUrl": "https://www.mp4upload.com/embed-al0156t065p4.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyFaQH_zuxPSLrF_I15v7TB52HCHlr6gC1qCo5w-Z3Sw90DNbAt94aCozyDLnLBRzoDt1B6qRSC6BOEWaxu2czNqvPWj19AU2YSvLZe0K93SU84F6dMKPbozYck85la7__SxjAz",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyFaQH_zuxPSLrF_I15v7TB52HCHlr6gC1qCo5w-Z3Sw90DNbAt94aCozyDLnLBRzoDt1B6qRSC6BOEWaxu2czNqvPWj19AU2YSvLZe0K93SU84F6dMKPbozYck85la7__SxjAz"
         }
       ]
     },
     {
-      "number": 3.0,
-      "title": "Eris no Seihai Episode 3 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Eris no Seihai — Eris no Seihai Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzybWPrRPHokMOjciaggKkfMkpHyJP_LN4rgzQZUgaCKC7JktHhSDautC_56MND2Qz6FKPWt-5rQ8cSHuIHMDwQv9Uni0FcN_sNHdPSGn6W0W_CgdCqs6905l8m3jXElgIexPg",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzybWPrRPHokMOjciaggKkfMkpHyJP_LN4rgzQZUgaCKC7JktHhSDautC_56MND2Qz6FKPWt-5rQ8cSHuIHMDwQv9Uni0FcN_sNHdPSGn6W0W_CgdCqs6905l8m3jXElgIexPg",
+      "number": 3,
+      "title": "Jawaban dan Awal Masing-Masing",
+      "duration": "23m",
+      "synopsis": "Constance dan Scarlett mengikuti petunjuk menuju pesta bertopeng dengan reputasi jahat.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/qKWfnPqhq6O1WnMxkLRRaImPUSI.jpg",
+      "url": "https://www.mp4upload.com/embed-vfdmkstl5omw.html",
+      "embedUrl": "https://www.mp4upload.com/embed-vfdmkstl5omw.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/58df-1769735231496.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/58df-1769735231496.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/vfdmkstl5omw",
+          "embedUrl": "https://www.mp4upload.com/embed-vfdmkstl5omw.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/qfqqrkdp0z6w",
+          "embedUrl": "https://www.mp4upload.com/embed-qfqqrkdp0z6w.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/nc7qr3b8mysq",
+          "embedUrl": "https://www.mp4upload.com/embed-nc7qr3b8mysq.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzybWPrRPHokMOjciaggKkfMkpHyJP_LN4rgzQZUgaCKC7JktHhSDautC_56MND2Qz6FKPWt-5rQ8cSHuIHMDwQv9Uni0FcN_sNHdPSGn6W0W_CgdCqs6905l8m3jXElgIexPg",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzybWPrRPHokMOjciaggKkfMkpHyJP_LN4rgzQZUgaCKC7JktHhSDautC_56MND2Qz6FKPWt-5rQ8cSHuIHMDwQv9Uni0FcN_sNHdPSGn6W0W_CgdCqs6905l8m3jXElgIexPg"
         }
       ]
     },
     {
-      "number": 4.0,
-      "title": "Eris no Seihai Episode 4 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Eris no Seihai — Eris no Seihai Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dx5lU87LvLZ4dIKMFwGIxjdqHJOfAZyP8lB0w9VUZsBidxSutA3ylZTitHatIyxtfCvt05ngS_eGa1mSMqYgitg5J3lCAmmeReFNah0PO74Twfq9IMgXwtOwnynxA_Fx5zo4SI",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx5lU87LvLZ4dIKMFwGIxjdqHJOfAZyP8lB0w9VUZsBidxSutA3ylZTitHatIyxtfCvt05ngS_eGa1mSMqYgitg5J3lCAmmeReFNah0PO74Twfq9IMgXwtOwnynxA_Fx5zo4SI",
+      "number": 4,
+      "title": "Pesta Teh Wanita Sunyi",
+      "duration": "23m",
+      "synopsis": "Constance menerima panggilan dari komite investigasi yang bertekad untuk mengadilinya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/v9dRuY2u7VSbg8feuN3uVxOWSq6.jpg",
+      "url": "https://www.mp4upload.com/embed-p61ukc6wacw8.html",
+      "embedUrl": "https://www.mp4upload.com/embed-p61ukc6wacw8.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/f7f7-1769762463449.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/f7f7-1769762463449.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/p61ukc6wacw8",
+          "embedUrl": "https://www.mp4upload.com/embed-p61ukc6wacw8.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/n1xj1xn2fbgt",
+          "embedUrl": "https://www.mp4upload.com/embed-n1xj1xn2fbgt.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/uf7s2nkxsngq",
+          "embedUrl": "https://www.mp4upload.com/embed-uf7s2nkxsngq.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dx5lU87LvLZ4dIKMFwGIxjdqHJOfAZyP8lB0w9VUZsBidxSutA3ylZTitHatIyxtfCvt05ngS_eGa1mSMqYgitg5J3lCAmmeReFNah0PO74Twfq9IMgXwtOwnynxA_Fx5zo4SI",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx5lU87LvLZ4dIKMFwGIxjdqHJOfAZyP8lB0w9VUZsBidxSutA3ylZTitHatIyxtfCvt05ngS_eGa1mSMqYgitg5J3lCAmmeReFNah0PO74Twfq9IMgXwtOwnynxA_Fx5zo4SI"
         }
       ]
     },
     {
-      "number": 5.0,
-      "title": "Eris no Seihai Episode 5 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Eris no Seihai — Eris no Seihai Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyIRwtTzepbIBcxbZVdFcah1xL6_5ZsIBxPIQCzvwz4GtzEd-g1jMKVNij_gIdUkild8VMZTLeLpZver78hdvt73yqOc8zxUAJAZYWizVqSqaHe90_hKeUSUmGbzl7QwPIeuxk",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyIRwtTzepbIBcxbZVdFcah1xL6_5ZsIBxPIQCzvwz4GtzEd-g1jMKVNij_gIdUkild8VMZTLeLpZver78hdvt73yqOc8zxUAJAZYWizVqSqaHe90_hKeUSUmGbzl7QwPIeuxk",
+      "number": 5,
+      "title": "Dan Ayam Berkokok untuk Menyambut Fajar",
+      "duration": "23m",
+      "synopsis": "Kereta Constance mengalami serangan yang mengejutkan dan penyelamatan yang lebih mengejutkan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/uzgh2fyiDOxpM9kUd5ywvsn2sJX.jpg",
+      "url": "https://www.mp4upload.com/embed-zbf0fi5nr494.html",
+      "embedUrl": "https://www.mp4upload.com/embed-zbf0fi5nr494.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/c061-1770334409436.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/c061-1770334409436.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zbf0fi5nr494",
+          "embedUrl": "https://www.mp4upload.com/embed-zbf0fi5nr494.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/cuj43jpx6uj2",
+          "embedUrl": "https://www.mp4upload.com/embed-cuj43jpx6uj2.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/m4b9fiqd1qhh",
+          "embedUrl": "https://www.mp4upload.com/embed-m4b9fiqd1qhh.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyIRwtTzepbIBcxbZVdFcah1xL6_5ZsIBxPIQCzvwz4GtzEd-g1jMKVNij_gIdUkild8VMZTLeLpZver78hdvt73yqOc8zxUAJAZYWizVqSqaHe90_hKeUSUmGbzl7QwPIeuxk",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyIRwtTzepbIBcxbZVdFcah1xL6_5ZsIBxPIQCzvwz4GtzEd-g1jMKVNij_gIdUkild8VMZTLeLpZver78hdvt73yqOc8zxUAJAZYWizVqSqaHe90_hKeUSUmGbzl7QwPIeuxk"
         }
       ]
     },
     {
-      "number": 6.0,
-      "title": "Eris no Seihai Episode 6 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Eris no Seihai — Eris no Seihai Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dx3PhJwhZgEccJA2cijkSq0br0Rb7kBefRbwR3fOKrswSIJfh4cbStqptuzNoxDcZOcIFOuEytA1NyWTwziKq-jIJjQNK86MQQKobR4ln_hlpLk2ztEM1tMcy8hHYYZs_oBh2A",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx3PhJwhZgEccJA2cijkSq0br0Rb7kBefRbwR3fOKrswSIJfh4cbStqptuzNoxDcZOcIFOuEytA1NyWTwziKq-jIJjQNK86MQQKobR4ln_hlpLk2ztEM1tMcy8hHYYZs_oBh2A",
+      "number": 6,
+      "title": "Perintah Dewi",
+      "duration": "23m",
+      "synopsis": "Constance dan Randolph mengungkap petunjuk baru, namun pesan terakhir Lily masih diselimuti misteri.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/13JOT0eKM3JGbxp0BK7wovlV8Xg.jpg",
+      "url": "https://www.mp4upload.com/embed-v0sz0qwy7g9j.html",
+      "embedUrl": "https://www.mp4upload.com/embed-v0sz0qwy7g9j.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/4fd2-1770976465261.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/4fd2-1770976465261.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/v0sz0qwy7g9j",
+          "embedUrl": "https://www.mp4upload.com/embed-v0sz0qwy7g9j.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ofghkmpqu7u2",
+          "embedUrl": "https://www.mp4upload.com/embed-ofghkmpqu7u2.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ti3zrb3ermn1",
+          "embedUrl": "https://www.mp4upload.com/embed-ti3zrb3ermn1.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dx3PhJwhZgEccJA2cijkSq0br0Rb7kBefRbwR3fOKrswSIJfh4cbStqptuzNoxDcZOcIFOuEytA1NyWTwziKq-jIJjQNK86MQQKobR4ln_hlpLk2ztEM1tMcy8hHYYZs_oBh2A",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx3PhJwhZgEccJA2cijkSq0br0Rb7kBefRbwR3fOKrswSIJfh4cbStqptuzNoxDcZOcIFOuEytA1NyWTwziKq-jIJjQNK86MQQKobR4ln_hlpLk2ztEM1tMcy8hHYYZs_oBh2A"
         }
       ]
     },
     {
-      "number": 7.0,
-      "title": "Eris no Seihai Episode 7 Subtitle Indonesia",
+      "number": 7,
+      "title": "Perjamuan Tanaman Pemakan Serangga",
       "duration": "24m",
-      "synopsis": "Eris no Seihai — Eris no Seihai Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxxmDbm6MyPxClI2cfVBHVPH6z17ex5qlymAIfgdHQm6ys6wZXBw-nCSEnmBITWCK5t_Wr-KLsCmBY-WR-_Fvseq-HV_H9g1UpGzWQEpHDn8UtG2ld-Pl57Lg_eDsZmntx-7Aw",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxxmDbm6MyPxClI2cfVBHVPH6z17ex5qlymAIfgdHQm6ys6wZXBw-nCSEnmBITWCK5t_Wr-KLsCmBY-WR-_Fvseq-HV_H9g1UpGzWQEpHDn8UtG2ld-Pl57Lg_eDsZmntx-7Aw",
+      "synopsis": "Daeg Gallus berencana membunuh Aisha sebelum dia bisa mengungkapkan kebenaran dan menimbulkan kecurigaan pada Abigail.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/omDpusDpfXgsN6Q7mH6ROoluOYi.jpg",
+      "url": "https://www.mp4upload.com/embed-w2u6basbz7ml.html",
+      "embedUrl": "https://www.mp4upload.com/embed-w2u6basbz7ml.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/f278-1771547470353.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/f278-1771547470353.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/w2u6basbz7ml",
+          "embedUrl": "https://www.mp4upload.com/embed-w2u6basbz7ml.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/nuiy1okv0xjh",
+          "embedUrl": "https://www.mp4upload.com/embed-nuiy1okv0xjh.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/r3i7er4wx1zx",
+          "embedUrl": "https://www.mp4upload.com/embed-r3i7er4wx1zx.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxxmDbm6MyPxClI2cfVBHVPH6z17ex5qlymAIfgdHQm6ys6wZXBw-nCSEnmBITWCK5t_Wr-KLsCmBY-WR-_Fvseq-HV_H9g1UpGzWQEpHDn8UtG2ld-Pl57Lg_eDsZmntx-7Aw",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxxmDbm6MyPxClI2cfVBHVPH6z17ex5qlymAIfgdHQm6ys6wZXBw-nCSEnmBITWCK5t_Wr-KLsCmBY-WR-_Fvseq-HV_H9g1UpGzWQEpHDn8UtG2ld-Pl57Lg_eDsZmntx-7Aw"
         }
       ]
     },
     {
-      "number": 8.0,
-      "title": "Eris no Seihai Episode 8 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Eris no Seihai — Eris no Seihai Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyVlCC4fdHqIXQCJDQmmzXpUGcu1T-78SWccrI5P4NBzYRDgWbXgQDci-KTGu8MV2zsCIAkvydRwGAft3y_zx0iNbyuv9TvAl-zg-toaVk_EuVIY5LasFnrjUOAMi84ivDlxsih",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyVlCC4fdHqIXQCJDQmmzXpUGcu1T-78SWccrI5P4NBzYRDgWbXgQDci-KTGu8MV2zsCIAkvydRwGAft3y_zx0iNbyuv9TvAl-zg-toaVk_EuVIY5LasFnrjUOAMi84ivDlxsih",
+      "number": 8,
+      "title": "Lily Orlamunde",
+      "duration": "23m",
+      "synopsis": "Constance, Scarlett, dan Randolph menemukan surat yang mengungkap perjuangan Lily dan kebenaran yang dia temukan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/j8zMLiw0T2R2sfkbPmatxzKM96K.jpg",
+      "url": "https://www.mp4upload.com/embed-qv2bdm8ve4ou.html",
+      "embedUrl": "https://www.mp4upload.com/embed-qv2bdm8ve4ou.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/7139-1772132431848.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/7139-1772132431848.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/qv2bdm8ve4ou",
+          "embedUrl": "https://www.mp4upload.com/embed-qv2bdm8ve4ou.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/jzi9pp3qhcjg",
+          "embedUrl": "https://www.mp4upload.com/embed-jzi9pp3qhcjg.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/o8ixzvb1wlph",
+          "embedUrl": "https://www.mp4upload.com/embed-o8ixzvb1wlph.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyVlCC4fdHqIXQCJDQmmzXpUGcu1T-78SWccrI5P4NBzYRDgWbXgQDci-KTGu8MV2zsCIAkvydRwGAft3y_zx0iNbyuv9TvAl-zg-toaVk_EuVIY5LasFnrjUOAMi84ivDlxsih",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyVlCC4fdHqIXQCJDQmmzXpUGcu1T-78SWccrI5P4NBzYRDgWbXgQDci-KTGu8MV2zsCIAkvydRwGAft3y_zx0iNbyuv9TvAl-zg-toaVk_EuVIY5LasFnrjUOAMi84ivDlxsih"
         }
       ]
     },
     {
-      "number": 9.0,
-      "title": "Eris no Seihai Episode 9 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Eris no Seihai — Eris no Seihai Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwV2jU33d-nXt-X90sCWsGv5-mwy6ncIdwJKxY4zmD7o7LsiLTumbs9um-gh6poaaBG1vw-_i4QFfsT9aSY2pj2-R-VBAk-9-3N6kyop6XxK1ucY2UD6Tb0ImyZTt_h81woLvQ",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwV2jU33d-nXt-X90sCWsGv5-mwy6ncIdwJKxY4zmD7o7LsiLTumbs9um-gh6poaaBG1vw-_i4QFfsT9aSY2pj2-R-VBAk-9-3N6kyop6XxK1ucY2UD6Tb0ImyZTt_h81woLvQ",
+      "number": 9,
+      "title": "Cawan Suci Eris",
+      "duration": "23m",
+      "synopsis": "Scarlett merasuki Constance untuk menghadapi ayahnya sendiri.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/aT1QZyEfmTKDCSh4pO8i2DBePRr.jpg",
+      "url": "https://www.mp4upload.com/embed-712esguwtdkt.html",
+      "embedUrl": "https://www.mp4upload.com/embed-712esguwtdkt.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/749a-1772738678268.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/749a-1772738678268.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/712esguwtdkt",
+          "embedUrl": "https://www.mp4upload.com/embed-712esguwtdkt.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/m4rcxdqdijkt",
+          "embedUrl": "https://www.mp4upload.com/embed-m4rcxdqdijkt.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/outjhw1t0373",
+          "embedUrl": "https://www.mp4upload.com/embed-outjhw1t0373.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwV2jU33d-nXt-X90sCWsGv5-mwy6ncIdwJKxY4zmD7o7LsiLTumbs9um-gh6poaaBG1vw-_i4QFfsT9aSY2pj2-R-VBAk-9-3N6kyop6XxK1ucY2UD6Tb0ImyZTt_h81woLvQ",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwV2jU33d-nXt-X90sCWsGv5-mwy6ncIdwJKxY4zmD7o7LsiLTumbs9um-gh6poaaBG1vw-_i4QFfsT9aSY2pj2-R-VBAk-9-3N6kyop6XxK1ucY2UD6Tb0ImyZTt_h81woLvQ"
         }
       ]
     },
     {
-      "number": 10.0,
-      "title": "Eris no Seihai Episode 10 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Eris no Seihai — Eris no Seihai Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dy_cDc-TpNaIPE2EbT5JZFgCBpqr9vPQAP7NsbU5kCyfKFoE8MKLHOeKjcQ8A0aYqbXOUo_1tm58VxR-sF6Bh5ACf4Lh2XNv7rh_k_UX7rL_y6NkxUqRBGOb0PfCZY7qc5X7XA",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy_cDc-TpNaIPE2EbT5JZFgCBpqr9vPQAP7NsbU5kCyfKFoE8MKLHOeKjcQ8A0aYqbXOUo_1tm58VxR-sF6Bh5ACf4Lh2XNv7rh_k_UX7rL_y6NkxUqRBGOb0PfCZY7qc5X7XA",
+      "number": 10,
+      "title": "Untuk Masa Depan",
+      "duration": "23m",
+      "synopsis": "Constance, Scarlett, dan Randolph mengejar Ulysses yang diculik dan terlibat baku tembak.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/l9Pqft5yRSq4DQ9tCXQsRdwrYNn.jpg",
+      "url": "https://www.mp4upload.com/embed-o84aactgojs6.html",
+      "embedUrl": "https://www.mp4upload.com/embed-o84aactgojs6.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/2ace-1773380477120.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/2ace-1773380477120.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/o84aactgojs6",
+          "embedUrl": "https://www.mp4upload.com/embed-o84aactgojs6.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/urw4w7nos8jm",
+          "embedUrl": "https://www.mp4upload.com/embed-urw4w7nos8jm.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/krnro2gmjh96",
+          "embedUrl": "https://www.mp4upload.com/embed-krnro2gmjh96.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dy_cDc-TpNaIPE2EbT5JZFgCBpqr9vPQAP7NsbU5kCyfKFoE8MKLHOeKjcQ8A0aYqbXOUo_1tm58VxR-sF6Bh5ACf4Lh2XNv7rh_k_UX7rL_y6NkxUqRBGOb0PfCZY7qc5X7XA",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy_cDc-TpNaIPE2EbT5JZFgCBpqr9vPQAP7NsbU5kCyfKFoE8MKLHOeKjcQ8A0aYqbXOUo_1tm58VxR-sF6Bh5ACf4Lh2XNv7rh_k_UX7rL_y6NkxUqRBGOb0PfCZY7qc5X7XA"
         }
       ]
     },
     {
-      "number": 11.0,
-      "title": "Eris no Seihai Episode 11 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Eris no Seihai — Eris no Seihai Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyK4igHhA8TRM22n7lnEILb0r84sdX9mlZJPZ_3IdrAH1cXvRf5t2-qh6bcVLPNlJkrBLgefIqAEnnR-8cJSw8t-YTqhnI2r_IidVSjDEimnMzQm-YHFvx8Ew_3fWfNIGDk4dG_",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyK4igHhA8TRM22n7lnEILb0r84sdX9mlZJPZ_3IdrAH1cXvRf5t2-qh6bcVLPNlJkrBLgefIqAEnnR-8cJSw8t-YTqhnI2r_IidVSjDEimnMzQm-YHFvx8Ew_3fWfNIGDk4dG_",
+      "number": 11,
+      "title": "Mereka yang Menentang Takdir",
+      "duration": "23m",
+      "synopsis": "Constance dipenjara atas kesaksiannya sendiri dan dijatuhi hukuman mati.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/gBDy8a5u99BJ5rLU1pE3dyv0YaS.jpg",
+      "url": "https://www.mp4upload.com/embed-cr94shpshzt3.html",
+      "embedUrl": "https://www.mp4upload.com/embed-cr94shpshzt3.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/c6b1-1773962065691.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/c6b1-1773962065691.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/cr94shpshzt3",
+          "embedUrl": "https://www.mp4upload.com/embed-cr94shpshzt3.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/tmtyk1vs7nay",
+          "embedUrl": "https://www.mp4upload.com/embed-tmtyk1vs7nay.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/066zhgtgkjfg",
+          "embedUrl": "https://www.mp4upload.com/embed-066zhgtgkjfg.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyK4igHhA8TRM22n7lnEILb0r84sdX9mlZJPZ_3IdrAH1cXvRf5t2-qh6bcVLPNlJkrBLgefIqAEnnR-8cJSw8t-YTqhnI2r_IidVSjDEimnMzQm-YHFvx8Ew_3fWfNIGDk4dG_",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyK4igHhA8TRM22n7lnEILb0r84sdX9mlZJPZ_3IdrAH1cXvRf5t2-qh6bcVLPNlJkrBLgefIqAEnnR-8cJSw8t-YTqhnI2r_IidVSjDEimnMzQm-YHFvx8Ew_3fWfNIGDk4dG_"
         }
       ]
     },
     {
-      "number": 12.0,
-      "title": "Eris no Seihai Episode 12 (End) Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Eris no Seihai — Eris no Seihai Episode 12 (End) Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153574.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxtF_GiomBX7Gp3-EQ39H1AlCLaNPqj3iZkxa2dcLWjVwuJJbKmIjT2fTAaDAxNl3WoFndZgFVWxb1Zu3WHsiVXRTz80hFTYUQKsX-Le-sJF3uzSYbE-HKzaijOmTFQyavfqqk&origin=",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxtF_GiomBX7Gp3-EQ39H1AlCLaNPqj3iZkxa2dcLWjVwuJJbKmIjT2fTAaDAxNl3WoFndZgFVWxb1Zu3WHsiVXRTz80hFTYUQKsX-Le-sJF3uzSYbE-HKzaijOmTFQyavfqqk&origin=",
+      "number": 12,
+      "title": "Babak Terakhir: Di Grand Merillian",
+      "duration": "23m",
+      "synopsis": "Saat jam eksekusi Constance semakin dekat, Scarlett menemukan dokumen penting dan Cecilia mengambil tindakan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/ssloY1dfI2lTuCTbmBxFIUASeEB.jpg",
+      "url": "https://www.mp4upload.com/embed-hruzr23imzq6.html",
+      "embedUrl": "https://www.mp4upload.com/embed-hruzr23imzq6.html",
       "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://storage.animekita.org/ro/e1a6-1774569458643.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/e1a6-1774569458643.mp4"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/hruzr23imzq6",
+          "embedUrl": "https://www.mp4upload.com/embed-hruzr23imzq6.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/w0vygnou0fro",
+          "embedUrl": "https://www.mp4upload.com/embed-w0vygnou0fro.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/6icrk1rkx935",
+          "embedUrl": "https://www.mp4upload.com/embed-6icrk1rkx935.html"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxtF_GiomBX7Gp3-EQ39H1AlCLaNPqj3iZkxa2dcLWjVwuJJbKmIjT2fTAaDAxNl3WoFndZgFVWxb1Zu3WHsiVXRTz80hFTYUQKsX-Le-sJF3uzSYbE-HKzaijOmTFQyavfqqk&origin=",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxtF_GiomBX7Gp3-EQ39H1AlCLaNPqj3iZkxa2dcLWjVwuJJbKmIjT2fTAaDAxNl3WoFndZgFVWxb1Zu3WHsiVXRTz80hFTYUQKsX-Le-sJF3uzSYbE-HKzaijOmTFQyavfqqk&origin="
         }

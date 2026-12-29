@@ -4,204 +4,316 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1.0,
-      "title": "1 Dark Summoner to Dekiteiru Episode 1 Subtitle Indonesia – UC Sub November 9, 2026",
-      "duration": "24m",
-      "synopsis": "Dark Summoner to Dekiteiru — 1 Dark Summoner to Dekiteiru Episode 1 Subtitle Indonesia – UC Sub November 9, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205491-6052-159860.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyzrXUJU4gcaczbmm_a1bQFP5alSuwD1A3cfPThHDc8b9faquxF3FqVNpvy3SLibrufoQCGyA3Nb8MjHuqrsGMZGDmCXcTw-HlBmrNVk_KmFqHMIz2PO9H7RiP9gYzXpNlmYE2V",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyzrXUJU4gcaczbmm_a1bQFP5alSuwD1A3cfPThHDc8b9faquxF3FqVNpvy3SLibrufoQCGyA3Nb8MjHuqrsGMZGDmCXcTw-HlBmrNVk_KmFqHMIz2PO9H7RiP9gYzXpNlmYE2V",
+      "number": 1,
+      "title": "Pemanggil Kegelapan dan Pendeta Keras Kepala",
+      "duration": "12m",
+      "synopsis": "Amora dan Roni tidak ada urusannya untuk berhubungan. Mereka tetap melakukannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/4Z3YWd2veKotBa0ee1hklNK2kd8.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F10417dbf-08d7-46c8-8e7b-0861e0a150dc%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F10417dbf-08d7-46c8-8e7b-0861e0a150dc%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/10417dbf-08d7-46c8-8e7b-0861e0a150dc/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F10417dbf-08d7-46c8-8e7b-0861e0a150dc%2Fplaylist.m3u8"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dyzrXUJU4gcaczbmm_a1bQFP5alSuwD1A3cfPThHDc8b9faquxF3FqVNpvy3SLibrufoQCGyA3Nb8MjHuqrsGMZGDmCXcTw-HlBmrNVk_KmFqHMIz2PO9H7RiP9gYzXpNlmYE2V",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyzrXUJU4gcaczbmm_a1bQFP5alSuwD1A3cfPThHDc8b9faquxF3FqVNpvy3SLibrufoQCGyA3Nb8MjHuqrsGMZGDmCXcTw-HlBmrNVk_KmFqHMIz2PO9H7RiP9gYzXpNlmYE2V"
         }
       ]
     },
     {
-      "number": 2.0,
-      "title": "2 Dark Summoner to Dekiteiru Episode 2 Subtitle Indonesia – UC Sub November 9, 2026",
-      "duration": "24m",
-      "synopsis": "Dark Summoner to Dekiteiru — 2 Dark Summoner to Dekiteiru Episode 2 Subtitle Indonesia – UC Sub November 9, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205491-6052-159860.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxza4I78nDSuoziqhslEZjQgvZhRxVBOM5h-ON3P3l0BdzGtFOKUvZNKIcAmqEI9F21X_9OnkJ4HLSuDeAJfL9lc_Im07_9CXTKPDeu469zERbBr7Mj5bJ5___R71uQgpqulWin",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxza4I78nDSuoziqhslEZjQgvZhRxVBOM5h-ON3P3l0BdzGtFOKUvZNKIcAmqEI9F21X_9OnkJ4HLSuDeAJfL9lc_Im07_9CXTKPDeu469zERbBr7Mj5bJ5___R71uQgpqulWin",
+      "number": 2,
+      "title": "Pemanggil Kegelapan Terjebak di Sebuah Ruangan",
+      "duration": "12m",
+      "synopsis": "Amona dan Roni terjebak di sebuah ruangan. Imp menambahkan tempat tidur.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/thMCYK1R68JfYAxbqIxcO76oquB.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F58af5e13-63b4-4e95-9bb7-e9fc379469cf%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F58af5e13-63b4-4e95-9bb7-e9fc379469cf%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/58af5e13-63b4-4e95-9bb7-e9fc379469cf/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F58af5e13-63b4-4e95-9bb7-e9fc379469cf%2Fplaylist.m3u8"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxza4I78nDSuoziqhslEZjQgvZhRxVBOM5h-ON3P3l0BdzGtFOKUvZNKIcAmqEI9F21X_9OnkJ4HLSuDeAJfL9lc_Im07_9CXTKPDeu469zERbBr7Mj5bJ5___R71uQgpqulWin",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxza4I78nDSuoziqhslEZjQgvZhRxVBOM5h-ON3P3l0BdzGtFOKUvZNKIcAmqEI9F21X_9OnkJ4HLSuDeAJfL9lc_Im07_9CXTKPDeu469zERbBr7Mj5bJ5___R71uQgpqulWin"
         }
       ]
     },
     {
-      "number": 3.0,
-      "title": "3 Dark Summoner to Dekiteiru Episode 3 Subtitle Indonesia Sub November 9, 2026",
-      "duration": "24m",
-      "synopsis": "Dark Summoner to Dekiteiru — 3 Dark Summoner to Dekiteiru Episode 3 Subtitle Indonesia Sub November 9, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205491-6052-159860.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwD-pdhmtsHoDGg8ltIb8RQ2hgLGIG2fALIlVKlEUFaP6OsI2L_TpC9Xs3afbR5vK9YyFf2SVKEfzI5WXCMEE2Wti2Nx5zSiKem_NqZ8D_fOn1UD1Ihpns8XrDRWJ880OGvCRtX",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwD-pdhmtsHoDGg8ltIb8RQ2hgLGIG2fALIlVKlEUFaP6OsI2L_TpC9Xs3afbR5vK9YyFf2SVKEfzI5WXCMEE2Wti2Nx5zSiKem_NqZ8D_fOn1UD1Ihpns8XrDRWJ880OGvCRtX",
+      "number": 3,
+      "title": "Pemanggil Kegelapan dan Pencuri Phantom S*men",
+      "duration": "12m",
+      "synopsis": "Pencuri Hantu bermaksud mencuri harta karun dari Roni kecil milik Roni!",
+      "thumbnail": "https://image.tmdb.org/t/p/original/8P7LyCnGbX2RY8Jb2YPkL5duYEX.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8f35a1c4-4d8b-4230-b5d3-1022286cda37%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8f35a1c4-4d8b-4230-b5d3-1022286cda37%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/8f35a1c4-4d8b-4230-b5d3-1022286cda37/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8f35a1c4-4d8b-4230-b5d3-1022286cda37%2Fplaylist.m3u8"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwD-pdhmtsHoDGg8ltIb8RQ2hgLGIG2fALIlVKlEUFaP6OsI2L_TpC9Xs3afbR5vK9YyFf2SVKEfzI5WXCMEE2Wti2Nx5zSiKem_NqZ8D_fOn1UD1Ihpns8XrDRWJ880OGvCRtX",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwD-pdhmtsHoDGg8ltIb8RQ2hgLGIG2fALIlVKlEUFaP6OsI2L_TpC9Xs3afbR5vK9YyFf2SVKEfzI5WXCMEE2Wti2Nx5zSiKem_NqZ8D_fOn1UD1Ihpns8XrDRWJ880OGvCRtX"
         }
       ]
     },
     {
-      "number": 4.0,
-      "title": "4 Dark Summoner to Dekiteiru Episode 4 Subtitle Indonesia Sub November 9, 2026",
-      "duration": "24m",
-      "synopsis": "Dark Summoner to Dekiteiru — 4 Dark Summoner to Dekiteiru Episode 4 Subtitle Indonesia Sub November 9, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205491-6052-159860.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxXOvd5cwqZnJ4D55R6GJ2sznyxsufguRr-hwYfmrAtLppz62qulV9ApewEcgztWPBgmdIUfnypGT51iTq1SY_-DIs3KuHxmj5wIigqNLQpumLZf4UGK3E9efvMKG9Ttfapi_c",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxXOvd5cwqZnJ4D55R6GJ2sznyxsufguRr-hwYfmrAtLppz62qulV9ApewEcgztWPBgmdIUfnypGT51iTq1SY_-DIs3KuHxmj5wIigqNLQpumLZf4UGK3E9efvMKG9Ttfapi_c",
+      "number": 4,
+      "title": "Pemanggil Kegelapan dan Sarang Orc",
+      "duration": "12m",
+      "synopsis": "Roni menceritakan kejadian ketika Amona ditangkap oleh para Orc.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/3yOgvLWKyQ96xSc1XSq6nm9CWzy.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdf077cca-1426-4643-b2c5-bdbcb998aba9%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdf077cca-1426-4643-b2c5-bdbcb998aba9%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/df077cca-1426-4643-b2c5-bdbcb998aba9/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdf077cca-1426-4643-b2c5-bdbcb998aba9%2Fplaylist.m3u8"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxXOvd5cwqZnJ4D55R6GJ2sznyxsufguRr-hwYfmrAtLppz62qulV9ApewEcgztWPBgmdIUfnypGT51iTq1SY_-DIs3KuHxmj5wIigqNLQpumLZf4UGK3E9efvMKG9Ttfapi_c",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxXOvd5cwqZnJ4D55R6GJ2sznyxsufguRr-hwYfmrAtLppz62qulV9ApewEcgztWPBgmdIUfnypGT51iTq1SY_-DIs3KuHxmj5wIigqNLQpumLZf4UGK3E9efvMKG9Ttfapi_c"
         }
       ]
     },
     {
-      "number": 5.0,
-      "title": "5 Dark Summoner to Dekiteiru Episode 5 Subtitle Indonesia Sub November 9, 2026",
-      "duration": "24m",
-      "synopsis": "Dark Summoner to Dekiteiru — 5 Dark Summoner to Dekiteiru Episode 5 Subtitle Indonesia Sub November 9, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205491-6052-159860.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dz4ncNiuarXicgTk-I33TkONEfi5DR80-MbQCNTZcejr0DtAmn2IfiABKGZgAOdqAKXW7bakOtFyowRWipACjuuBKcCuUS5FhrG9XJdPEN2gsrBHIl7GjDhBgTZJbXle5pUNTNA",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz4ncNiuarXicgTk-I33TkONEfi5DR80-MbQCNTZcejr0DtAmn2IfiABKGZgAOdqAKXW7bakOtFyowRWipACjuuBKcCuUS5FhrG9XJdPEN2gsrBHIl7GjDhBgTZJbXle5pUNTNA",
+      "number": 5,
+      "title": "Pemanggil Kegelapan dan Masa Lalu Peri",
+      "duration": "12m",
+      "synopsis": "Petualangan dan hubungan tidak bisa digabungkan, setidaknya menurut pengalaman Eury. Sial baginya, menjaga Roni dan Amona tetap sejalan adalah tanggung jawabnya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/xxj2fhNoStmpHRVa1c1dG1H7ntD.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5357c4b3-2919-4118-9674-16c0eba99fb5%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5357c4b3-2919-4118-9674-16c0eba99fb5%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/5357c4b3-2919-4118-9674-16c0eba99fb5/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5357c4b3-2919-4118-9674-16c0eba99fb5%2Fplaylist.m3u8"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dz4ncNiuarXicgTk-I33TkONEfi5DR80-MbQCNTZcejr0DtAmn2IfiABKGZgAOdqAKXW7bakOtFyowRWipACjuuBKcCuUS5FhrG9XJdPEN2gsrBHIl7GjDhBgTZJbXle5pUNTNA",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz4ncNiuarXicgTk-I33TkONEfi5DR80-MbQCNTZcejr0DtAmn2IfiABKGZgAOdqAKXW7bakOtFyowRWipACjuuBKcCuUS5FhrG9XJdPEN2gsrBHIl7GjDhBgTZJbXle5pUNTNA"
         }
       ]
     },
     {
-      "number": 6.0,
-      "title": "6 Dark Summoner to Dekiteiru Episode 6 Subtitle Indonesia Sub November 9, 2026",
-      "duration": "24m",
-      "synopsis": "Dark Summoner to Dekiteiru — 6 Dark Summoner to Dekiteiru Episode 6 Subtitle Indonesia Sub November 9, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205491-6052-159860.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxL6H-keW0uqqhQcsx3asi4525KyM_RzBbb7vtbtP08F-6L6VSnl5UoAWwF42wfqJ3GE2urk0lFeAhjDKED0kE6Byk5iQ12-EWib2HaKYt2D_qwLUXKHH5W0CJKVyB1X-N6JVsw",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxL6H-keW0uqqhQcsx3asi4525KyM_RzBbb7vtbtP08F-6L6VSnl5UoAWwF42wfqJ3GE2urk0lFeAhjDKED0kE6Byk5iQ12-EWib2HaKYt2D_qwLUXKHH5W0CJKVyB1X-N6JVsw",
+      "number": 6,
+      "title": "Pemanggil Kegelapan dan Pencari Balas Dendam yang Misterius",
+      "duration": "12m",
+      "synopsis": "Partai mendapatkan lebih dari yang mereka harapkan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/3oPHklB04rHgv6S62KxrrKp9ciO.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F887dc7f2-e298-44de-9e99-022256ea0154%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F887dc7f2-e298-44de-9e99-022256ea0154%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/887dc7f2-e298-44de-9e99-022256ea0154/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F887dc7f2-e298-44de-9e99-022256ea0154%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/q3cIfU2V1X",
+          "embedUrl": "https://player.abyssplayer.com/q3cIfU2V1X"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxL6H-keW0uqqhQcsx3asi4525KyM_RzBbb7vtbtP08F-6L6VSnl5UoAWwF42wfqJ3GE2urk0lFeAhjDKED0kE6Byk5iQ12-EWib2HaKYt2D_qwLUXKHH5W0CJKVyB1X-N6JVsw",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxL6H-keW0uqqhQcsx3asi4525KyM_RzBbb7vtbtP08F-6L6VSnl5UoAWwF42wfqJ3GE2urk0lFeAhjDKED0kE6Byk5iQ12-EWib2HaKYt2D_qwLUXKHH5W0CJKVyB1X-N6JVsw"
         }
       ]
     },
     {
-      "number": 7.0,
-      "title": "7 Dark Summoner to Dekiteiru Episode 7 Subtitle Indonesia Sub November 15, 2026",
-      "duration": "24m",
-      "synopsis": "Dark Summoner to Dekiteiru — 7 Dark Summoner to Dekiteiru Episode 7 Subtitle Indonesia Sub November 15, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205491-6052-159860.jpg?resize=247,350",
-      "url": "https://upbolt.to/e/p604bzgjsgli",
-      "embedUrl": "https://upbolt.to/e/p604bzgjsgli",
+      "number": 7,
+      "title": "Pemanggil Kegelapan dan Gadis Terbaik Residen",
+      "duration": "12m",
+      "synopsis": "Kurangnya kemurnian Amona menjadi kontroversi di kalangan goblin.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/7FnJ79x5I85YOCnL5V9XivjQoWY.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fee65e23b-9da9-4edf-929a-ba9a4d161992%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fee65e23b-9da9-4edf-929a-ba9a4d161992%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/ee65e23b-9da9-4edf-929a-ba9a4d161992/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fee65e23b-9da9-4edf-929a-ba9a4d161992%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://upbolt.to/e/p604bzgjsgli",
-          "embedUrl": "https://upbolt.to/e/p604bzgjsgli"
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/dBm_hh_WX",
+          "embedUrl": "https://player.abyssplayer.com/dBm_hh_WX"
         }
       ]
     },
     {
-      "number": 8.0,
-      "title": "8 Dark Summoner to Dekiteiru Episode 8 Subtitle Indonesia Sub November 22, 2026",
-      "duration": "24m",
-      "synopsis": "Dark Summoner to Dekiteiru — 8 Dark Summoner to Dekiteiru Episode 8 Subtitle Indonesia Sub November 22, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205491-6052-159860.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwzT1nkG9ixuMZ4tBCDhIsbx7i1eVNwBT4KZv8ykJeSBUmeefQurRfnnUhNWwpZFcq4clagx96OUh08fxZJ3Yf-l5A891hvJEfBU-ZTIZZASCoM0KyERsJJ5D_mLDncfJCchXVj",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwzT1nkG9ixuMZ4tBCDhIsbx7i1eVNwBT4KZv8ykJeSBUmeefQurRfnnUhNWwpZFcq4clagx96OUh08fxZJ3Yf-l5A891hvJEfBU-ZTIZZASCoM0KyERsJJ5D_mLDncfJCchXVj",
+      "number": 8,
+      "title": "Pemanggil Kegelapan dan Penyelidik Gereja",
+      "duration": "13m",
+      "synopsis": "Roni diangkat menjadi pendeta resmi! Tapi jika hubungannya dengan Amona putus...",
+      "thumbnail": "https://image.tmdb.org/t/p/original/4ZX2itqywOXCcv4SYAOdTIZbueM.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6e1e6155-5731-45e5-801a-9e4b3d2acc72%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6e1e6155-5731-45e5-801a-9e4b3d2acc72%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/6e1e6155-5731-45e5-801a-9e4b3d2acc72/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6e1e6155-5731-45e5-801a-9e4b3d2acc72%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/kToPpf92I",
+          "embedUrl": "https://player.abyssplayer.com/kToPpf92I"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwzT1nkG9ixuMZ4tBCDhIsbx7i1eVNwBT4KZv8ykJeSBUmeefQurRfnnUhNWwpZFcq4clagx96OUh08fxZJ3Yf-l5A891hvJEfBU-ZTIZZASCoM0KyERsJJ5D_mLDncfJCchXVj",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwzT1nkG9ixuMZ4tBCDhIsbx7i1eVNwBT4KZv8ykJeSBUmeefQurRfnnUhNWwpZFcq4clagx96OUh08fxZJ3Yf-l5A891hvJEfBU-ZTIZZASCoM0KyERsJJ5D_mLDncfJCchXVj"
         }
       ]
     },
     {
-      "number": 9.0,
-      "title": "9 Dark Summoner to Dekiteiru Episode 9 Subtitle Indonesia Sub November 29, 2026",
-      "duration": "24m",
-      "synopsis": "Dark Summoner to Dekiteiru — 9 Dark Summoner to Dekiteiru Episode 9 Subtitle Indonesia Sub November 29, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205491-6052-159860.jpg?resize=247,350",
-      "url": "https://upbolt.to/e/4j471h0rkocd",
-      "embedUrl": "https://upbolt.to/e/4j471h0rkocd",
+      "number": 9,
+      "title": "Pemanggil Kegelapan dan Pengekangan Suci",
+      "duration": "12m",
+      "synopsis": "Roni punya masalah besar.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/eN6g7vID5hctb5FUMs3v1RT5QJf.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fad3c8783-4895-4b5c-a7e2-28deaf5f1ea9%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fad3c8783-4895-4b5c-a7e2-28deaf5f1ea9%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://upbolt.to/e/4j471h0rkocd",
-          "embedUrl": "https://upbolt.to/e/4j471h0rkocd"
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/ad3c8783-4895-4b5c-a7e2-28deaf5f1ea9/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fad3c8783-4895-4b5c-a7e2-28deaf5f1ea9%2Fplaylist.m3u8"
         }
       ]
     },
     {
-      "number": 10.0,
-      "title": "10 Dark Summoner to Dekiteiru Episode 10 Subtitle Indonesia Sub December 6, 2026",
-      "duration": "24m",
-      "synopsis": "Dark Summoner to Dekiteiru — 10 Dark Summoner to Dekiteiru Episode 10 Subtitle Indonesia Sub December 6, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205491-6052-159860.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwwcuQP1QdQSyfRG8hyu-hM7efbLG9BBqB19sw3-3k3Ai3QYnKZYalOzkenhzD-PhE5VMCdZcFssalok6UzVv-1aOMM4jUaxjuN8JvFz5t82JWRw2lQ-x8GdF4h1PzCpAep7VE",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwwcuQP1QdQSyfRG8hyu-hM7efbLG9BBqB19sw3-3k3Ai3QYnKZYalOzkenhzD-PhE5VMCdZcFssalok6UzVv-1aOMM4jUaxjuN8JvFz5t82JWRw2lQ-x8GdF4h1PzCpAep7VE",
+      "number": 10,
+      "title": "Pemanggil Kegelapan dan Rumah Hartencia",
+      "duration": "12m",
+      "synopsis": "Tidak ada yang seperti yang terlihat di rumah Haru. Pedagang misterius itu menaruh minat pada ibunya. Menyelamatkannya mungkin lebih sulit dari yang diperkirakan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/eSs8d9YZfYXQZr5WmjatbvKFjSj.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a53fbcb-9ab3-4192-a9b3-0663f65c6b95%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a53fbcb-9ab3-4192-a9b3-0663f65c6b95%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwwcuQP1QdQSyfRG8hyu-hM7efbLG9BBqB19sw3-3k3Ai3QYnKZYalOzkenhzD-PhE5VMCdZcFssalok6UzVv-1aOMM4jUaxjuN8JvFz5t82JWRw2lQ-x8GdF4h1PzCpAep7VE",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwwcuQP1QdQSyfRG8hyu-hM7efbLG9BBqB19sw3-3k3Ai3QYnKZYalOzkenhzD-PhE5VMCdZcFssalok6UzVv-1aOMM4jUaxjuN8JvFz5t82JWRw2lQ-x8GdF4h1PzCpAep7VE"
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/3a53fbcb-9ab3-4192-a9b3-0663f65c6b95/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a53fbcb-9ab3-4192-a9b3-0663f65c6b95%2Fplaylist.m3u8"
         }
       ]
     },
     {
-      "number": 11.0,
-      "title": "New Episode Episode 11",
-      "duration": "24m",
-      "synopsis": "Dark Summoner to Dekiteiru — New Episode Episode 11",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205491-6052-159860.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwwcuQP1QdQSyfRG8hyu-hM7efbLG9BBqB19sw3-3k3Ai3QYnKZYalOzkenhzD-PhE5VMCdZcFssalok6UzVv-1aOMM4jUaxjuN8JvFz5t82JWRw2lQ-x8GdF4h1PzCpAep7VE",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwwcuQP1QdQSyfRG8hyu-hM7efbLG9BBqB19sw3-3k3Ai3QYnKZYalOzkenhzD-PhE5VMCdZcFssalok6UzVv-1aOMM4jUaxjuN8JvFz5t82JWRw2lQ-x8GdF4h1PzCpAep7VE",
+      "number": 11,
+      "title": "Pemanggil Kegelapan dan Harta Karun Suci Kuno",
+      "duration": "12m",
+      "synopsis": "Pedagang itu bersikeras bahwa dia menginginkan harta keluarga. Ibu Haru bersikeras dia menginginkan sesuatu yang lain.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/qoTPYXxWQWxsaXp1Q5I05FjyuOz.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6bb6ac61-28e6-462b-8e51-6bdf2eefc2d3%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6bb6ac61-28e6-462b-8e51-6bdf2eefc2d3%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwwcuQP1QdQSyfRG8hyu-hM7efbLG9BBqB19sw3-3k3Ai3QYnKZYalOzkenhzD-PhE5VMCdZcFssalok6UzVv-1aOMM4jUaxjuN8JvFz5t82JWRw2lQ-x8GdF4h1PzCpAep7VE",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwwcuQP1QdQSyfRG8hyu-hM7efbLG9BBqB19sw3-3k3Ai3QYnKZYalOzkenhzD-PhE5VMCdZcFssalok6UzVv-1aOMM4jUaxjuN8JvFz5t82JWRw2lQ-x8GdF4h1PzCpAep7VE"
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/6bb6ac61-28e6-462b-8e51-6bdf2eefc2d3/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6bb6ac61-28e6-462b-8e51-6bdf2eefc2d3%2Fplaylist.m3u8"
         }
       ]
     },
     {
-      "number": 12.0,
-      "title": "12 Dark Summoner to Dekiteiru Episode 12 Subtitle Indonesia Sub December 20, 2026",
-      "duration": "24m",
-      "synopsis": "Dark Summoner to Dekiteiru — 12 Dark Summoner to Dekiteiru Episode 12 Subtitle Indonesia Sub December 20, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208025-JKvqWNr8rz8l.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dy5EJTSd__ASHgykNkpbtCOKUYFpSXoeDQDTacJAAckqw4uV2ONjvHIuGTc0NLqo52PJP4xF1y2kXPuj_h2n33Jfhu6N8aM-kikXnkkhhZZYu4pLMn9O96dTXs8SyAWXmebTBQ",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy5EJTSd__ASHgykNkpbtCOKUYFpSXoeDQDTacJAAckqw4uV2ONjvHIuGTc0NLqo52PJP4xF1y2kXPuj_h2n33Jfhu6N8aM-kikXnkkhhZZYu4pLMn9O96dTXs8SyAWXmebTBQ",
+      "number": 12,
+      "title": "Aku Berkencan dengan Pemanggil Kegelapan",
+      "duration": "12m",
+      "synopsis": "Memanggil succubus adalah ide yang buruk.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/cjqgJFx8iLLmGbkaI8a0jVGaNxl.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5aaf3eeb-a591-49bb-8ae3-a59715ac0b3d%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5aaf3eeb-a591-49bb-8ae3-a59715ac0b3d%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/5aaf3eeb-a591-49bb-8ae3-a59715ac0b3d/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5aaf3eeb-a591-49bb-8ae3-a59715ac0b3d%2Fplaylist.m3u8"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dy5EJTSd__ASHgykNkpbtCOKUYFpSXoeDQDTacJAAckqw4uV2ONjvHIuGTc0NLqo52PJP4xF1y2kXPuj_h2n33Jfhu6N8aM-kikXnkkhhZZYu4pLMn9O96dTXs8SyAWXmebTBQ",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy5EJTSd__ASHgykNkpbtCOKUYFpSXoeDQDTacJAAckqw4uV2ONjvHIuGTc0NLqo52PJP4xF1y2kXPuj_h2n33Jfhu6N8aM-kikXnkkhhZZYu4pLMn9O96dTXs8SyAWXmebTBQ"
         }

@@ -5,13 +5,19 @@
   "episodes": [
     {
       "number": 1.0,
-      "title": "Episode 1",
+      "title": "Petugas Patroli Psikis",
       "duration": "24m",
-      "synopsis": "Choujun! Choujou-senpai — Episode 1.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyprn-9aCcy33bq-5MTRcHBaMiqVoejEGOTmcKLqcUMVK3bO94JxZXnZZ2I3gzPHF64b1kZldJi3pIBWlLeMiDyuSajpIQ-qYiKd-BOTu_VnnhdPe4cPdNtXbEXbJjce1Zl-rc&origin=jkjlkjkjljl.blogspot.com",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyprn-9aCcy33bq-5MTRcHBaMiqVoejEGOTmcKLqcUMVK3bO94JxZXnZZ2I3gzPHF64b1kZldJi3pIBWlLeMiDyuSajpIQ-qYiKd-BOTu_VnnhdPe4cPdNtXbEXbJjce1Zl-rc&origin=jkjlkjkjljl.blogspot.com",
+      "synopsis": "Nao Ippongi adalah seorang petugas polisi pemula yang menemukan dirinya bermitra dengan polisi psikis yang kasar, Chojo.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/mOZQskRXK0QhqgVRVtoJXJrt6uN.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff0a0d822-d2f2-4713-9eec-18fe48f142ef%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff0a0d822-d2f2-4713-9eec-18fe48f142ef%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/f0a0d822-d2f2-4713-9eec-18fe48f142ef/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff0a0d822-d2f2-4713-9eec-18fe48f142ef%2Fplaylist.m3u8"
+        },
         {
           "serverName": "Video",
           "quality": "720p HD",
@@ -22,64 +28,70 @@
     },
     {
       "number": 2.0,
-      "title": "Episode 2",
+      "title": "Perwira Senior Pencari Kucing / Perwira Duelist Senior",
       "duration": "24m",
-      "synopsis": "Choujun! Choujou-senpai — Episode 2.",
-      "thumbnail": "",
-      "url": "https://play.xtwap.top/cepat2.php?url=FEukesqTUb08DNXFUkvJjijMwFZAeLPkDhDYIkY9OAPXqVCFrmDGbMr8eqCxau6ezL%252F3H5nYNr7kdLJGFjUqzDYU0TPNu7yES7t5%252FDfsfxA61YqMQo67tfbjQNDGEo5VrUMFdK5Itol0ecyJPFIHH6wIdb%252FSBm%252FOH1W6PWsmu%252F1KhizsofHm239cqkL7LeO6Kk2rCQI%253D",
-      "embedUrl": "https://play.xtwap.top/cepat2.php?url=FEukesqTUb08DNXFUkvJjijMwFZAeLPkDhDYIkY9OAPXqVCFrmDGbMr8eqCxau6ezL%252F3H5nYNr7kdLJGFjUqzDYU0TPNu7yES7t5%252FDfsfxA61YqMQo67tfbjQNDGEo5VrUMFdK5Itol0ecyJPFIHH6wIdb%252FSBm%252FOH1W6PWsmu%252F1KhizsofHm239cqkL7LeO6Kk2rCQI%253D",
+      "synopsis": "Seorang pengunjung stasiun meminta Chojo dan Ippongi untuk menemukan kucingnya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/rHo7KWA0L4ZQuK5NnNss7ywemPu.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffa5f74a9-f6bf-4854-9074-1cd26f3b5351%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffa5f74a9-f6bf-4854-9074-1cd26f3b5351%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://play.xtwap.top/cepat2.php?url=FEukesqTUb08DNXFUkvJjijMwFZAeLPkDhDYIkY9OAPXqVCFrmDGbMr8eqCxau6ezL%252F3H5nYNr7kdLJGFjUqzDYU0TPNu7yES7t5%252FDfsfxA61YqMQo67tfbjQNDGEo5VrUMFdK5Itol0ecyJPFIHH6wIdb%252FSBm%252FOH1W6PWsmu%252F1KhizsofHm239cqkL7LeO6Kk2rCQI%253D",
-          "embedUrl": "https://play.xtwap.top/cepat2.php?url=FEukesqTUb08DNXFUkvJjijMwFZAeLPkDhDYIkY9OAPXqVCFrmDGbMr8eqCxau6ezL%252F3H5nYNr7kdLJGFjUqzDYU0TPNu7yES7t5%252FDfsfxA61YqMQo67tfbjQNDGEo5VrUMFdK5Itol0ecyJPFIHH6wIdb%252FSBm%252FOH1W6PWsmu%252F1KhizsofHm239cqkL7LeO6Kk2rCQI%253D"
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/fa5f74a9-f6bf-4854-9074-1cd26f3b5351/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffa5f74a9-f6bf-4854-9074-1cd26f3b5351%2Fplaylist.m3u8"
         }
       ]
     },
     {
       "number": 3.0,
-      "title": "Episode 3",
+      "title": "Perwira Senior Gofer / Perwira Senior Balap",
       "duration": "24m",
-      "synopsis": "Choujun! Choujou-senpai — Episode 3.",
-      "thumbnail": "",
-      "url": "https://play.xtwap.top/cepat2.php?url=FEukesqTUb08DNXFUkvJjijMwFZAeLPkDhDYIkY9OAPXqVCFrmDGbMr8eqCxau6ezL%252F3H5nYNr7kdLJGFjUqzDYU0TPNu7yES7t5%252FDfsfxA61YqMQo67tfbjQNDGEo5VrUMFdK5Itol0ecyJPFIHH6wIdb%252FSBm%252FOH1W6PWsmu%252F1KhizsofHm239cqkL7LeO6Kk2rCQI%253D",
-      "embedUrl": "https://play.xtwap.top/cepat2.php?url=FEukesqTUb08DNXFUkvJjijMwFZAeLPkDhDYIkY9OAPXqVCFrmDGbMr8eqCxau6ezL%252F3H5nYNr7kdLJGFjUqzDYU0TPNu7yES7t5%252FDfsfxA61YqMQo67tfbjQNDGEo5VrUMFdK5Itol0ecyJPFIHH6wIdb%252FSBm%252FOH1W6PWsmu%252F1KhizsofHm239cqkL7LeO6Kk2rCQI%253D",
+      "synopsis": "Chojo dan Ippongi mendapatkan rekan kerja baru, yang mungkin lebih dari yang terlihat.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/g5c6gfrYxUlDb3CABisuTrCKHOj.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3fc51e12-29e0-4efa-bd28-f2c0147cf480%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3fc51e12-29e0-4efa-bd28-f2c0147cf480%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://play.xtwap.top/cepat2.php?url=FEukesqTUb08DNXFUkvJjijMwFZAeLPkDhDYIkY9OAPXqVCFrmDGbMr8eqCxau6ezL%252F3H5nYNr7kdLJGFjUqzDYU0TPNu7yES7t5%252FDfsfxA61YqMQo67tfbjQNDGEo5VrUMFdK5Itol0ecyJPFIHH6wIdb%252FSBm%252FOH1W6PWsmu%252F1KhizsofHm239cqkL7LeO6Kk2rCQI%253D",
-          "embedUrl": "https://play.xtwap.top/cepat2.php?url=FEukesqTUb08DNXFUkvJjijMwFZAeLPkDhDYIkY9OAPXqVCFrmDGbMr8eqCxau6ezL%252F3H5nYNr7kdLJGFjUqzDYU0TPNu7yES7t5%252FDfsfxA61YqMQo67tfbjQNDGEo5VrUMFdK5Itol0ecyJPFIHH6wIdb%252FSBm%252FOH1W6PWsmu%252F1KhizsofHm239cqkL7LeO6Kk2rCQI%253D"
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/3fc51e12-29e0-4efa-bd28-f2c0147cf480/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3fc51e12-29e0-4efa-bd28-f2c0147cf480%2Fplaylist.m3u8"
         }
       ]
     },
     {
       "number": 4.0,
-      "title": "Episode 4",
+      "title": "Petugas Patroli Senior yang Tinggalkan Membaca / Petugas Patroli Senior Kuis",
       "duration": "24m",
-      "synopsis": "Choujun! Choujou-senpai — Episode 4.",
-      "thumbnail": "",
-      "url": "https://play.xtwap.top/btube3.php?url=tPci2zDaYMKFbA4civVWm426O7PNrA%3D%3D",
-      "embedUrl": "https://play.xtwap.top/btube3.php?url=tPci2zDaYMKFbA4civVWm426O7PNrA%3D%3D",
+      "synopsis": "Rekan lama Chojo, Yuki Inukai, datang ke stasiun Shinjuku Barat.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/lvKaEYFK7C8Gkvda2cMwCNWZyL9.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdb3ef170-3b2a-457a-ac07-660b920e89b4%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdb3ef170-3b2a-457a-ac07-660b920e89b4%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://play.xtwap.top/btube3.php?url=tPci2zDaYMKFbA4civVWm426O7PNrA%3D%3D",
-          "embedUrl": "https://play.xtwap.top/btube3.php?url=tPci2zDaYMKFbA4civVWm426O7PNrA%3D%3D"
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/db3ef170-3b2a-457a-ac07-660b920e89b4/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdb3ef170-3b2a-457a-ac07-660b920e89b4%2Fplaylist.m3u8"
         }
       ]
     },
     {
       "number": 5.0,
-      "title": "Episode 5",
+      "title": "Petugas Patroli Toko Serba Ada / Petugas Patroli Puber",
       "duration": "24m",
-      "synopsis": "Choujun! Choujou-senpai — Episode 5.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwRuPeuVBBT8x-2_bJlcz7gkLqFRx_bWQ78OiS926I12Ar4msju5JQZb4tV7TGNGwUbwt4OBNUuKtP0nLpJB-wazekrp1mA0oiQ8tx4zJq0SdpoWkL-vqjxPUAH29E-Y-Vnxfg",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwRuPeuVBBT8x-2_bJlcz7gkLqFRx_bWQ78OiS926I12Ar4msju5JQZb4tV7TGNGwUbwt4OBNUuKtP0nLpJB-wazekrp1mA0oiQ8tx4zJq0SdpoWkL-vqjxPUAH29E-Y-Vnxfg",
+      "synopsis": "Staf stasiun Chinjuku Barat mengisi toko serba ada yang diganggu oleh pengutil.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/bwoRWWVZHKre81erqZOz5gpPpa4.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7fbbcb4a-97be-46a0-8565-c7a9286cca94%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7fbbcb4a-97be-46a0-8565-c7a9286cca94%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/7fbbcb4a-97be-46a0-8565-c7a9286cca94/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7fbbcb4a-97be-46a0-8565-c7a9286cca94%2Fplaylist.m3u8"
+        },
         {
           "serverName": "Video",
           "quality": "720p HD",
@@ -90,13 +102,25 @@
     },
     {
       "number": 6.0,
-      "title": "Episode 6",
+      "title": "Petugas Patroli Senior Festival",
       "duration": "24m",
-      "synopsis": "Choujun! Choujou-senpai — Episode 6.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwpXQrjNnxJkKWSTAGyTIjINoCEHij9YEluXvYgxlP7WUs1iCiWZXKJL09n63ShrgVwohzOaU6L4fFjEZFeiVE9cruran4CEhQbvBhWqk1N8ISKAVr1UFwTdYGWlOws6H1VZ4n6",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpXQrjNnxJkKWSTAGyTIjINoCEHij9YEluXvYgxlP7WUs1iCiWZXKJL09n63ShrgVwohzOaU6L4fFjEZFeiVE9cruran4CEhQbvBhWqk1N8ISKAVr1UFwTdYGWlOws6H1VZ4n6",
+      "synopsis": "Ada Festival Bunga Sakura di Chinjuku, dan Chojo libur--tapi dia tetap saja menimbulkan masalah.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/t4rQhZXxcHGHvSzJu3n0LeO8nsM.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff7e938d9-748c-4691-8605-5f1a5f525fc5%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff7e938d9-748c-4691-8605-5f1a5f525fc5%2Fplaylist.m3u8",
       "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/f7e938d9-748c-4691-8605-5f1a5f525fc5/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff7e938d9-748c-4691-8605-5f1a5f525fc5%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "url": "https://player.abyssplayer.com/0aTaOKVxw",
+          "embedUrl": "https://player.abyssplayer.com/0aTaOKVxw"
+        },
         {
           "serverName": "Video",
           "quality": "720p HD",
@@ -107,49 +131,61 @@
     },
     {
       "number": 7.0,
-      "title": "Episode 7",
+      "title": "Petugas Patroli Senior yang Berubah",
       "duration": "24m",
-      "synopsis": "Choujun! Choujou-senpai — Episode 7.",
-      "thumbnail": "",
-      "url": "https://play.xtwap.top/btube3.php?url=pp0xPduZya%2B4CpPOrov0QZyZ5%2BK7oA%3D%3D",
-      "embedUrl": "https://play.xtwap.top/btube3.php?url=pp0xPduZya%2B4CpPOrov0QZyZ5%2BK7oA%3D%3D",
+      "synopsis": "Ketika reputasi buruk Chojo menjadi penghalang besar, dia mendapatkan identitas berkostum baru untuk digunakan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/lOxw6J2lxRwnhI1H0kpn6U3MYIm.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9abfb739-25e8-4a31-b99a-1ea0a0e161c8%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9abfb739-25e8-4a31-b99a-1ea0a0e161c8%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Video",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/9abfb739-25e8-4a31-b99a-1ea0a0e161c8/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9abfb739-25e8-4a31-b99a-1ea0a0e161c8%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://play.xtwap.top/btube3.php?url=pp0xPduZya%2B4CpPOrov0QZyZ5%2BK7oA%3D%3D",
-          "embedUrl": "https://play.xtwap.top/btube3.php?url=pp0xPduZya%2B4CpPOrov0QZyZ5%2BK7oA%3D%3D"
+          "url": "https://player.abyssplayer.com/OUtMsuvVv",
+          "embedUrl": "https://player.abyssplayer.com/OUtMsuvVv"
         }
       ]
     },
     {
       "number": 8.0,
-      "title": "Episode 8",
+      "title": "Petugas Patroli Senior Penghilang Anak / Petugas Patroli Senior Pendamping",
       "duration": "24m",
-      "synopsis": "Choujun! Choujou-senpai — Episode 8.",
-      "thumbnail": "",
-      "url": "https://vkspeed.com/embed-00cwva91khbu.html",
-      "embedUrl": "https://vkspeed.com/embed-00cwva91khbu.html",
+      "synopsis": "Chojo mengatasi rasa frustrasinya dengan menjebak anak-anak di arcade, dan Ippongi berkencan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/zcCrU0oE1IH8e5JRQbdfDYEEHi5.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50d797c7-f961-4221-acf5-2536eb94042d%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50d797c7-f961-4221-acf5-2536eb94042d%2Fplaylist.m3u8",
       "servers": [
         {
-          "serverName": "Video",
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/50d797c7-f961-4221-acf5-2536eb94042d/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50d797c7-f961-4221-acf5-2536eb94042d%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "url": "https://vkspeed.com/embed-00cwva91khbu.html",
-          "embedUrl": "https://vkspeed.com/embed-00cwva91khbu.html"
+          "url": "https://player.abyssplayer.com/pYpPP7PkK",
+          "embedUrl": "https://player.abyssplayer.com/pYpPP7PkK"
         }
       ]
     },
     {
       "number": 9.0,
-      "title": "Episode 9",
+      "title": "9 Choujun! Choujou-senpai Episode 9 Subtitle Indonesia Sub December 1, 2026",
       "duration": "24m",
-      "synopsis": "Choujun! Choujou-senpai — Episode 9.",
-      "thumbnail": "",
+      "synopsis": "Choujun! Choujou-senpai — 9 Choujun! Choujou-senpai Episode 9 Subtitle Indonesia Sub December 1, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200294-E6KIgkFaJOfG.jpg",
       "url": "https://upbolt.to/e/d65yhs06dn5t",
       "embedUrl": "https://upbolt.to/e/d65yhs06dn5t",
       "servers": [
         {
-          "serverName": "Video",
+          "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://upbolt.to/e/d65yhs06dn5t",
           "embedUrl": "https://upbolt.to/e/d65yhs06dn5t"
@@ -158,35 +194,35 @@
     },
     {
       "number": 10.0,
-      "title": "Episode 10",
+      "title": "10 Choujun! Choujou-senpai Episode 10 Subtitle Indonesia Sub December 8, 2026",
       "duration": "24m",
-      "synopsis": "Choujun! Choujou-senpai — Episode 10.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzAYugveVSIKjQm3RdlaII4jGAqjQ48T_XV96zV42MOhqtf1ZbRO_rWJxu8HYy2bUeke2r49q0Gy3ffqW4508lmNWkeHFFWHJRSyGoOiiP6WmuK7kSfOQpFNgj-EpEVWsO6Ekw",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzAYugveVSIKjQm3RdlaII4jGAqjQ48T_XV96zV42MOhqtf1ZbRO_rWJxu8HYy2bUeke2r49q0Gy3ffqW4508lmNWkeHFFWHJRSyGoOiiP6WmuK7kSfOQpFNgj-EpEVWsO6Ekw",
+      "synopsis": "Choujun! Choujou-senpai — 10 Choujun! Choujou-senpai Episode 10 Subtitle Indonesia Sub December 8, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200294-E6KIgkFaJOfG.jpg",
+      "url": "https://upbolt.to/e/gfdveay42ogw",
+      "embedUrl": "https://upbolt.to/e/gfdveay42ogw",
       "servers": [
         {
-          "serverName": "Video",
+          "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzAYugveVSIKjQm3RdlaII4jGAqjQ48T_XV96zV42MOhqtf1ZbRO_rWJxu8HYy2bUeke2r49q0Gy3ffqW4508lmNWkeHFFWHJRSyGoOiiP6WmuK7kSfOQpFNgj-EpEVWsO6Ekw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzAYugveVSIKjQm3RdlaII4jGAqjQ48T_XV96zV42MOhqtf1ZbRO_rWJxu8HYy2bUeke2r49q0Gy3ffqW4508lmNWkeHFFWHJRSyGoOiiP6WmuK7kSfOQpFNgj-EpEVWsO6Ekw"
+          "url": "https://upbolt.to/e/gfdveay42ogw",
+          "embedUrl": "https://upbolt.to/e/gfdveay42ogw"
         }
       ]
     },
     {
       "number": 11.0,
-      "title": "Episode 11",
+      "title": "11 Choujun! Choujou-senpai Episode 11 Subtitle Indonesia Sub December 15, 2026",
       "duration": "24m",
-      "synopsis": "Choujun! Choujou-senpai — Episode 11.",
-      "thumbnail": "",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzAYugveVSIKjQm3RdlaII4jGAqjQ48T_XV96zV42MOhqtf1ZbRO_rWJxu8HYy2bUeke2r49q0Gy3ffqW4508lmNWkeHFFWHJRSyGoOiiP6WmuK7kSfOQpFNgj-EpEVWsO6Ekw",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzAYugveVSIKjQm3RdlaII4jGAqjQ48T_XV96zV42MOhqtf1ZbRO_rWJxu8HYy2bUeke2r49q0Gy3ffqW4508lmNWkeHFFWHJRSyGoOiiP6WmuK7kSfOQpFNgj-EpEVWsO6Ekw",
+      "synopsis": "Choujun! Choujou-senpai — 11 Choujun! Choujou-senpai Episode 11 Subtitle Indonesia Sub December 15, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200294-E6KIgkFaJOfG.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dx3aDD9HJQheBMhzAEeDl1b4kggLuNz9dIAW719k6NOQ68z1YYoBQPF4FEFyKeF57BUjBcI4TvfoKn_oC-s-Eud_TJliIVpvjvM8BvbuYSj3ehStgIFZh5JKwfN-yfLWc1aHXqH",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx3aDD9HJQheBMhzAEeDl1b4kggLuNz9dIAW719k6NOQ68z1YYoBQPF4FEFyKeF57BUjBcI4TvfoKn_oC-s-Eud_TJliIVpvjvM8BvbuYSj3ehStgIFZh5JKwfN-yfLWc1aHXqH",
       "servers": [
         {
-          "serverName": "Video",
+          "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzAYugveVSIKjQm3RdlaII4jGAqjQ48T_XV96zV42MOhqtf1ZbRO_rWJxu8HYy2bUeke2r49q0Gy3ffqW4508lmNWkeHFFWHJRSyGoOiiP6WmuK7kSfOQpFNgj-EpEVWsO6Ekw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzAYugveVSIKjQm3RdlaII4jGAqjQ48T_XV96zV42MOhqtf1ZbRO_rWJxu8HYy2bUeke2r49q0Gy3ffqW4508lmNWkeHFFWHJRSyGoOiiP6WmuK7kSfOQpFNgj-EpEVWsO6Ekw"
+          "url": "https://www.blogger.com/video.g?token=AD6v5dx3aDD9HJQheBMhzAEeDl1b4kggLuNz9dIAW719k6NOQ68z1YYoBQPF4FEFyKeF57BUjBcI4TvfoKn_oC-s-Eud_TJliIVpvjvM8BvbuYSj3ehStgIFZh5JKwfN-yfLWc1aHXqH",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx3aDD9HJQheBMhzAEeDl1b4kggLuNz9dIAW719k6NOQ68z1YYoBQPF4FEFyKeF57BUjBcI4TvfoKn_oC-s-Eud_TJliIVpvjvM8BvbuYSj3ehStgIFZh5JKwfN-yfLWc1aHXqH"
         }
       ]
     },
