@@ -3015,23 +3015,31 @@ export default function App() {
   }, [activeSource]);
 
   const [extractedUrl, setExtractedUrl] = useState<string | null>(null);
+  const [extracting, setExtracting] = useState(false);
 
   useEffect(() => {
     let cancelled = false;
     setExtractedUrl(null);
-    if (!rawEmbedUrl || !/mp4upload\.com/i.test(rawEmbedUrl)) return;
+    if (!rawEmbedUrl || !/mp4upload\.com/i.test(rawEmbedUrl)) {
+      setExtracting(false);
+      return;
+    }
+    setExtracting(true);
     fetch(`/api/extract?url=${encodeURIComponent(rawEmbedUrl)}`)
       .then((r) => (r.ok ? r.json() : null))
       .then((d) => {
         if (!cancelled && d?.proxyUrl) setExtractedUrl(d.proxyUrl);
       })
-      .catch(() => {});
+      .catch(() => {})
+      .finally(() => {
+        if (!cancelled) setExtracting(false);
+      });
     return () => {
       cancelled = true;
     };
   }, [rawEmbedUrl]);
 
-  const activeEmbedUrl = extractedUrl ? null : rawEmbedUrl;
+  const activeEmbedUrl = extracting || extractedUrl ? null : rawEmbedUrl;
 
   const resolvedStreamCandidates = useMemo(() => {
     if (extractedUrl) return [extractedUrl];
