@@ -371,8 +371,9 @@ function cleanEpisodeTitle(
 
 function normalizeExternalCatalogEntry(entry: ExternalCatalogEntry): MediaItem {
   const safeType: 'Series' | 'Movie' = entry.type === 'Movie' ? 'Movie' : 'Series';
+  const rawStatus = String(entry.status || "").toLowerCase();
   const safeStatus: 'Ongoing' | 'Completed' =
-    entry.status === 'Completed' ? 'Completed' : 'Ongoing';
+    /complet|finish|tamat|selesai|ended/.test(rawStatus) ? 'Completed' : 'Ongoing';
   const totalEpCount = Math.max(1, Number(entry.totalEpisodes) || 1);
   const year = Number(entry.year) || new Date().getFullYear();
   const isBcS2 = isBlackCloverS2(entry.id, entry.title);
