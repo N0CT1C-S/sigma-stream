@@ -3006,7 +3006,7 @@ export default function App() {
     activeSource?.embedUrl,
   ]);
 
-  const activeEmbedUrl = useMemo(() => {
+  const rawEmbedUrl = useMemo(() => {
     if (!activeSource) return null;
     if (activeSource.embedUrl) {
       return resolveEmbedUrl(activeSource.embedUrl) || activeSource.embedUrl;
@@ -3014,7 +3014,27 @@ export default function App() {
     return resolveEmbedUrl(activeSource.url);
   }, [activeSource]);
 
+  const [extractedUrl, setExtractedUrl] = useState<string | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    setExtractedUrl(null);
+    if (!rawEmbedUrl || !/mp4upload\.com/i.test(rawEmbedUrl)) return;
+    fetch(`/api/extract?url=${encodeURIComponent(rawEmbedUrl)}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (!cancelled && d?.proxyUrl) setExtractedUrl(d.proxyUrl);
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [rawEmbedUrl]);
+
+  const activeEmbedUrl = extractedUrl ? null : rawEmbedUrl;
+
   const resolvedStreamCandidates = useMemo(() => {
+    if (extractedUrl) return [extractedUrl];
     if (!activeSource?.url) return [];
     const trimmed = activeSource.url.trim();
     if (!/^https?:\/\//i.test(trimmed)) return [];
@@ -3023,7 +3043,7 @@ export default function App() {
       return [`/api/proxy?url=${encodeURIComponent(trimmed)}`];
     }
     return [trimmed];
-  }, [activeSource]);
+  }, [activeSource, extractedUrl]);
 
   const availableQualityButtons = useMemo<StreamQuality[]>(() => {
     if (!activeEpisode) return [];
