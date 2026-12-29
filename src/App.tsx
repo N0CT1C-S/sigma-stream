@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
+import Hls from 'hls.js';
 import {
   Play,
   Info,
@@ -185,13 +186,6 @@ interface ExternalEpisodeJsonFile {
   episodes?: ExternalEpisodeJsonEntry[];
 }
 
-const VIDEO_POOL = {
-  v1: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4',
-  v2: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4',
-  v3: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4',
-  v4: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4',
-};
-
 const JJK_S1_EPISODE_TITLES: Record<number, string> = {
   1: 'Ryomen Sukuna',
   2: 'Untuk Diriku Sendiri',
@@ -315,11 +309,14 @@ function resolveEmbedUrl(rawUrl?: string): string | null {
     return `https://drive.google.com/file/d/${openIdMatch[1]}/preview`;
   }
 
+  const isDirectMedia = /\.(mp4|webm|ogg|mkv|m3u8)(\?|#|$)/i.test(url);
+  if (isDirectMedia) return null;
+
   if (
     url.includes('blogger.com/video.g') ||
     url.includes('/preview') ||
     url.includes('/embed') ||
-    !/\.(mp4|webm|ogg|m3u8)(\?|#|$)/i.test(url)
+    !/^https?:\/\//i.test(url)
   ) {
     if (/^https?:\/\//i.test(url)) {
       return url;
@@ -340,34 +337,13 @@ async function fetchExternalJson<T>(jsonPath: string): Promise<T | null> {
   }
 }
 
-const buildSources = (
-  primary: string,
-  alt: string,
-  embedUrl?: string,
-  lowRes?: string
-): StreamSource[] => [
-  {
-    quality: '1080p FHD',
-    label: 'Sub Indo • 1080p',
-    bitrate: '8.4 Mbps',
-    url: primary,
-    embedUrl,
-  },
-  {
-    quality: '720p HD',
-    label: 'Sub Indo • 720p',
-    bitrate: '4.2 Mbps',
-    url: alt,
-    embedUrl,
-  },
-  {
-    quality: '480p SD',
-    label: 'Hemat Data • 480p',
-    bitrate: '1.8 Mbps',
-    url: lowRes || alt || primary,
-    embedUrl,
-  },
-];
+async function fetchFirstJson<T>(jsonPaths: string[]): Promise<T | null> {
+  for (const jsonPath of jsonPaths) {
+    const data = await fetchExternalJson<T>(jsonPath);
+    if (data) return data;
+  }
+  return null;
+}
 
 function cleanEpisodeTitle(
   rawTitle: string | undefined,
@@ -422,7 +398,7 @@ function normalizeExternalCatalogEntry(entry: ExternalCatalogEntry): MediaItem {
                 duration: safeType === 'Movie' ? '1j 45m' : '24m',
                 synopsis: `${entry.title} — Episode ${epNum}.`,
                 thumbnail: entry.banner || entry.poster || '',
-                sources: buildSources(VIDEO_POOL.v1, VIDEO_POOL.v2),
+                sources: [],
               };
             }),
           },
@@ -532,120 +508,55 @@ function mergeExternalEpisodesIntoMedia(
   return items.map((item) => {
     if (item.id !== targetMediaId) return item;
 
-    const maxEpFromJson = Math.max(...Array.from(byNumber.keys()));
-    const targetTotal = Math.max(
-      Number(jsonData.total) || 0,
-      maxEpFromJson,
-      item.seasons[0]?.episodes.length || 0
-    );
-
     const updatedSeasons = item.seasons.map((season, sIdx) => {
       if (sIdx !== 0) return season;
 
-      const mergedEpisodes: Episode[] = Array.from({ length: targetTotal }, (_, idx) => {
-        const epNum = idx + 1;
-        const baseEp = season.episodes[idx];
+      const baseByNumber = new Map<number, Episode>();
+      for (const ep of season.episodes) {
+        if (Number.isFinite(ep?.number)) baseByNumber.set(ep.number, ep);
+      }
+
+      const mergedEpisodes: Episode[] = [];
+      for (const epNum of Array.from(byNumber.keys()).sort((a, b) => a - b)) {
+        const baseEp = baseByNumber.get(epNum);
         const jsonEp = byNumber.get(epNum);
 
         const jsonServers = Array.isArray(jsonEp?.servers)
           ? jsonEp.servers.filter((srv) => Boolean(srv?.embedUrl || srv?.url))
           : [];
 
-        let sources: StreamSource[] = [];
+        if (jsonServers.length === 0) continue;
 
-        if (jsonServers.length > 0) {
-          sources = jsonServers.map((srv, sIndex) => {
-            const candidateUrl = (srv.embedUrl || srv.url).trim();
-            const matchedEmbed = resolveEmbedUrl(candidateUrl) || undefined;
-            const q =
-              normalizeQualityLabel(String(srv.quality || '')) ||
-              normalizeQualityLabel(srv.serverName || '') ||
-              '720p HD';
-            const brand = detectServerBrand(candidateUrl, srv.serverName);
-            const isOfficial =
-              Boolean(srv.isOfficial) ||
-              brand === 'Muse Indonesia' ||
-              /youtube\.com|youtube-nocookie\.com|youtu\.be/i.test(candidateUrl);
-            const rawResMatch = (srv.serverName || '').match(/(1080p|720p|480p|360p)/i);
-            const shortRes = rawResMatch ? rawResMatch[1] : q.split(' ')[0];
+        const sources: StreamSource[] = jsonServers.map((srv, sIndex) => {
+          const candidateUrl = (srv.embedUrl || srv.url).trim();
+          const matchedEmbed = resolveEmbedUrl(candidateUrl) || undefined;
+          const q =
+            normalizeQualityLabel(String(srv.quality || '')) ||
+            normalizeQualityLabel(srv.serverName || '') ||
+            '720p HD';
+          const brand = detectServerBrand(candidateUrl, srv.serverName);
+          const isOfficial =
+            Boolean(srv.isOfficial) ||
+            brand === 'Muse Indonesia' ||
+            /youtube\.com|youtube-nocookie\.com|youtu\.be/i.test(candidateUrl);
+          const rawResMatch = (srv.serverName || '').match(/(1080p|720p|480p|360p)/i);
+          const shortRes = rawResMatch ? rawResMatch[1] : q.split(' ')[0];
 
-            return {
-              id: `${item.id}-e${epNum}-srv${sIndex}`,
-              serverName:
-                srv.serverName ||
-                (isOfficial ? `Muse Indonesia Resmi ${shortRes}` : `${brand} ${shortRes}`),
-              quality: q,
-              label: isOfficial ? `Muse Indonesia • ${shortRes}` : `${brand} • ${shortRes}`,
-              bitrate: getBitrateByQuality(q),
-              url: matchedEmbed || candidateUrl,
-              embedUrl: matchedEmbed,
-              isOfficial,
-            };
-          });
-        } else {
-          const poolList = [VIDEO_POOL.v1, VIDEO_POOL.v2, VIDEO_POOL.v3, VIDEO_POOL.v4];
-          const fallbackPrimary = baseEp?.sources?.[0]?.url || poolList[idx % poolList.length];
-          const fallbackAlt =
-            baseEp?.sources?.[1]?.url || poolList[(idx + 1) % poolList.length];
+          return {
+            id: `${item.id}-e${epNum}-srv${sIndex}`,
+            serverName:
+              srv.serverName ||
+              (isOfficial ? `Muse Indonesia Resmi ${shortRes}` : `${brand} ${shortRes}`),
+            quality: q,
+            label: isOfficial ? `Muse Indonesia • ${shortRes}` : `${brand} • ${shortRes}`,
+            bitrate: getBitrateByQuality(q),
+            url: matchedEmbed || candidateUrl,
+            embedUrl: matchedEmbed,
+            isOfficial,
+          };
+        });
 
-          const rawPrimaryUrl = (jsonEp?.url || '').trim();
-          const rawEmbedUrl = (jsonEp?.embedUrl || '').trim();
-          const resolvedEmbed =
-            resolveEmbedUrl(rawPrimaryUrl) ||
-            resolveEmbedUrl(rawEmbedUrl) ||
-            (rawEmbedUrl || undefined);
-          const directVideoUrl = !resolvedEmbed && rawPrimaryUrl ? rawPrimaryUrl : fallbackPrimary;
-          const altVideoUrl = (jsonEp?.url720p || '').trim();
-          const lowVideoUrl = (jsonEp?.url480p || '').trim();
-          const resolvedPrimaryOrEmbed = resolvedEmbed || (rawPrimaryUrl ? directVideoUrl : '');
-          const resolvedSecondaryUrl =
-            resolveEmbedUrl(altVideoUrl) || altVideoUrl || resolvedPrimaryOrEmbed || fallbackAlt;
-          const resolvedLowUrl =
-            resolveEmbedUrl(lowVideoUrl) || lowVideoUrl || resolvedSecondaryUrl;
-
-          const baseSources: StreamSource[] = baseEp?.sources?.length
-            ? baseEp.sources
-            : buildSources(
-                resolvedPrimaryOrEmbed || fallbackPrimary,
-                resolvedSecondaryUrl,
-                resolvedEmbed,
-                resolvedLowUrl
-              );
-
-          sources = baseSources.map((src) => {
-            if (src.disabled || (!resolvedPrimaryOrEmbed && !altVideoUrl && !lowVideoUrl)) {
-              return src;
-            }
-            const chosenUrl =
-              src.quality === '1080p FHD'
-                ? resolvedPrimaryOrEmbed || resolvedSecondaryUrl
-                : src.quality === '720p HD'
-                ? resolvedSecondaryUrl
-                : resolvedLowUrl;
-            const chosenEmbed = resolveEmbedUrl(chosenUrl) || resolvedEmbed || src.embedUrl;
-            const brand = detectServerBrand(chosenEmbed || chosenUrl);
-            const isOfficial =
-              brand === 'Muse Indonesia' ||
-              /youtube\.com|youtube-nocookie\.com|youtu\.be/i.test(chosenEmbed || chosenUrl);
-            const shortRes = src.quality.split(' ')[0];
-
-            return {
-              ...src,
-              serverName: isOfficial ? `Muse Indonesia Resmi ${shortRes}` : brand,
-              label:
-                isOfficial
-                  ? `Muse Indonesia • ${shortRes}`
-                  : brand !== 'Sub Indo'
-                  ? `${brand} • ${shortRes}`
-                  : src.label,
-              url: chosenEmbed || chosenUrl,
-              embedUrl: chosenEmbed,
-              isOfficial,
-            };
-          });
-        }
-
-        return {
+        mergedEpisodes.push({
           id: baseEp?.id || `${item.id}-e${epNum}`,
           number: epNum,
           title: cleanEpisodeTitle(jsonEp?.title, item.id, epNum, baseEp?.title),
@@ -654,17 +565,18 @@ function mergeExternalEpisodesIntoMedia(
             (jsonEp?.synopsis || '').trim() ||
             baseEp?.synopsis ||
             `${item.title} — Episode ${epNum}.`,
-          thumbnail:
-            (jsonEp?.thumbnail || '').trim() || baseEp?.thumbnail || item.banner || '',
+          thumbnail: (jsonEp?.thumbnail || '').trim() || baseEp?.thumbnail || item.banner || '',
           sources,
-        };
-      });
+        });
+      }
+
+      const targetTotal = mergedEpisodes.length;
 
       const seasonName =
         isBlackCloverS2(item.id, item.title)
           ? `Season 2 On-Going (1 - ${targetTotal})`
-          : jsonData.total && Number(jsonData.total) > 0
-          ? `All Episodes (1 - ${Number(jsonData.total)})`
+          : targetTotal > 0
+          ? `All Episodes (1 - ${targetTotal})`
           : season.name;
 
       return {
@@ -676,44 +588,11 @@ function mergeExternalEpisodesIntoMedia(
 
     return {
       ...item,
-      totalEpisodes: targetTotal,
+      totalEpisodes: updatedSeasons[0]?.episodes.length || 0,
       seasons: updatedSeasons,
     };
   });
 }
-
-const generateBulkEpisodes = (
-  prefix: string,
-  totalEpisodes: number,
-  customTitles: Record<number, string> = {},
-  customVideoUrls: Record<number, string> = {},
-  urlTemplate?: string,
-  url720pTemplate?: string
-): Episode[] => {
-  const pool = [VIDEO_POOL.v1, VIDEO_POOL.v2, VIDEO_POOL.v3, VIDEO_POOL.v4];
-  return Array.from({ length: totalEpisodes }, (_, idx) => {
-    const epNum = idx + 1;
-    const templated1080p = urlTemplate
-      ? urlTemplate.replace('{ep}', String(epNum))
-      : undefined;
-    const templated720p = url720pTemplate
-      ? url720pTemplate.replace('{ep}', String(epNum))
-      : undefined;
-    const videoUrl1080p =
-      customVideoUrls[epNum] || templated1080p || pool[idx % pool.length];
-    const videoUrl720p =
-      templated720p || videoUrl1080p || pool[(idx + 1) % pool.length];
-    return {
-      id: `${prefix}-e${epNum}`,
-      number: epNum,
-      title: customTitles[epNum] || `Episode ${epNum}`,
-      duration: '24m',
-      synopsis: `Petualangan Asta dan Yuno di Kerajaan Clover — Episode ${epNum}.`,
-      thumbnail: '',
-      sources: buildSources(videoUrl1080p, videoUrl720p),
-    };
-  });
-};
 
 const INITIAL_CATALOG: MediaItem[] = [
   {
@@ -751,7 +630,7 @@ const INITIAL_CATALOG: MediaItem[] = [
             synopsis:
               'Lima puluh tahun setelah mengalahkan Raja Iblis, kelompok pahlawan berkumpul kembali menyaksikan hujan meteor.',
             thumbnail: '',
-            sources: buildSources(VIDEO_POOL.v3, VIDEO_POOL.v1),
+            sources: [],
           },
         ],
       },
@@ -791,7 +670,7 @@ const INITIAL_CATALOG: MediaItem[] = [
             synopsis:
               'Hollow mulai menghilang secara misterius dari Kota Karakura dan Soul Society.',
             thumbnail: '',
-            sources: buildSources(VIDEO_POOL.v3, VIDEO_POOL.v2),
+            sources: [],
           },
         ],
       },
@@ -831,7 +710,7 @@ const INITIAL_CATALOG: MediaItem[] = [
             synopsis:
               'Masa kecil Thorfinn di desa es Islandia bersama ayahnya, Thors.',
             thumbnail: '',
-            sources: buildSources(VIDEO_POOL.v1, VIDEO_POOL.v2),
+            sources: [],
           },
         ],
       },
@@ -866,7 +745,6 @@ const INITIAL_CATALOG: MediaItem[] = [
         year: 2020,
         episodes: Array.from({ length: 24 }, (_, idx) => {
           const epNum = idx + 1;
-          const pool = [VIDEO_POOL.v1, VIDEO_POOL.v2, VIDEO_POOL.v3, VIDEO_POOL.v4];
           return {
             id: `jjk-s1-e${epNum}`,
             number: epNum,
@@ -875,7 +753,7 @@ const INITIAL_CATALOG: MediaItem[] = [
             synopsis: `Jujutsu Kaisen Season 1 — Episode ${epNum}: ${JJK_S1_EPISODE_TITLES[epNum] || ''}.`,
             thumbnail:
               'https://s4.anilist.co/file/anilistcdn/media/anime/banner/113415-jQBSkxWAAk83.jpg',
-            sources: buildSources(pool[idx % pool.length], pool[(idx + 1) % pool.length]),
+            sources: [],
           };
         }),
       },
@@ -894,7 +772,7 @@ const INITIAL_CATALOG: MediaItem[] = [
               'Kilas balik masa muda Satoru Gojo dan Suguru Geto saat ditugaskan mengawal Wadah Plasma Bintang.',
             thumbnail:
               'https://s4.anilist.co/file/anilistcdn/media/anime/banner/113415-jQBSkxWAAk83.jpg',
-            sources: buildSources(VIDEO_POOL.v2, VIDEO_POOL.v1),
+            sources: [],
           },
           {
             id: 'jjk-s2-e2',
@@ -905,7 +783,7 @@ const INITIAL_CATALOG: MediaItem[] = [
               'Tirai raksasa menyelimuti distrik Shibuya pada malam Halloween demi menjebak Satoru Gojo.',
             thumbnail:
               'https://s4.anilist.co/file/anilistcdn/media/anime/banner/113415-jQBSkxWAAk83.jpg',
-            sources: buildSources(VIDEO_POOL.v1, VIDEO_POOL.v4),
+            sources: [],
           },
         ],
       },
@@ -946,7 +824,7 @@ const INITIAL_CATALOG: MediaItem[] = [
             synopsis:
               'Sung Jinwoo memasuki dungeon peringkat D bersama tim raid Asosiasi Hunter.',
             thumbnail: '',
-            sources: buildSources(VIDEO_POOL.v2, VIDEO_POOL.v1),
+            sources: [],
           },
           {
             id: 'sl-e2',
@@ -956,7 +834,7 @@ const INITIAL_CATALOG: MediaItem[] = [
             synopsis:
               'Tiga perintah Kuil Cartenon menjebak para hunter di ruang patung raksasa.',
             thumbnail: '',
-            sources: buildSources(VIDEO_POOL.v3, VIDEO_POOL.v2),
+            sources: [],
           },
         ],
       },
@@ -995,7 +873,7 @@ const INITIAL_CATALOG: MediaItem[] = [
             duration: '1j 45m',
             synopsis: 'Parade Malam Seratus Iblis dimulai di Shinjuku dan Kyoto.',
             thumbnail: '',
-            sources: buildSources(VIDEO_POOL.v1, VIDEO_POOL.v2),
+            sources: [],
           },
         ],
       },
@@ -1035,7 +913,7 @@ const INITIAL_CATALOG: MediaItem[] = [
             synopsis:
               'Momo pergi ke rumah sakit terbengkalai sementara Okarun mengunjungi terowongan angker.',
             thumbnail: '',
-            sources: buildSources(VIDEO_POOL.v4, VIDEO_POOL.v1),
+            sources: [],
           },
         ],
       },
@@ -1075,7 +953,7 @@ const INITIAL_CATALOG: MediaItem[] = [
             synopsis:
               'David Martinez menghadapi kerasnya Akademi Arasaka dan menemukan implan militer Sandevistan.',
             thumbnail: '',
-            sources: buildSources(VIDEO_POOL.v1, VIDEO_POOL.v4),
+            sources: [],
           },
           {
             id: 'cp-e2',
@@ -1085,7 +963,7 @@ const INITIAL_CATALOG: MediaItem[] = [
             synopsis:
               'David memasang Sandevistan di ripperdoc dan bertemu netrunner misterius bernama Lucy.',
             thumbnail: '',
-            sources: buildSources(VIDEO_POOL.v2, VIDEO_POOL.v1),
+            sources: [],
           },
         ],
       },
@@ -1117,10 +995,7 @@ const INITIAL_CATALOG: MediaItem[] = [
         seasonNumber: 2,
         name: 'Season 2 On-Going',
         year: 2026,
-        episodes: generateBulkEpisodes('bc', 11, {
-          1: 'Episode 1',
-          2: 'Episode 2',
-        }),
+        episodes: [],
       },
     ],
   },
@@ -1158,7 +1033,7 @@ const INITIAL_CATALOG: MediaItem[] = [
             synopsis:
               'Perjalanan melintasi Kyushu hingga Tokyo demi mengunci pintu bencana.',
             thumbnail: '',
-            sources: buildSources(VIDEO_POOL.v2, VIDEO_POOL.v3),
+            sources: [],
           },
         ],
       },
@@ -1950,6 +1825,29 @@ function CinemaVideoPlayer({
   }, [streamCandidates]);
 
   useEffect(() => {
+    const video = videoRef.current;
+    if (!video || !activeSrc) return;
+    if (!/\.m3u8(\?|#|$)/i.test(activeSrc)) return;
+    if (!Hls.isSupported()) return;
+
+    const hls = new Hls({ enableWorker: true, lowLatencyMode: false });
+    hls.loadSource(activeSrc);
+    hls.attachMedia(video);
+    hls.on(Hls.Events.ERROR, (_evt, data) => {
+      if (data?.fatal) {
+        if (candidateIdx + 1 < streamCandidates.length) {
+          setCandidateIdx((prev) => prev + 1);
+        } else {
+          onAllSourcesFailed();
+        }
+      }
+    });
+    return () => {
+      hls.destroy();
+    };
+  }, [activeSrc, candidateIdx, streamCandidates, onAllSourcesFailed]);
+
+  useEffect(() => {
     const onFsChange = () => {
       setIsFullscreen(Boolean(document.fullscreenElement));
     };
@@ -2056,7 +1954,7 @@ function CinemaVideoPlayer({
       <video
         ref={videoRef}
         key={activeSrc}
-        src={activeSrc}
+        src={/\.m3u8(\?|#|$)/i.test(activeSrc) ? undefined : activeSrc}
         poster={poster}
         autoPlay
         playsInline
@@ -2405,9 +2303,10 @@ export default function App() {
       const req = (async () => {
         setLoadingEpisodesFor(mediaId);
         try {
-          const epJson = await fetchExternalJson<ExternalEpisodeJsonFile>(
-            `/api/episodes/${mediaId}`
-          );
+          const epJson = await fetchFirstJson<ExternalEpisodeJsonFile>([
+            `/api/episodes/${mediaId}`,
+            `/episodes/${mediaId}.json`,
+          ]);
           if (epJson) {
             loadedEpisodeIdsRef.current.add(mediaId);
           }
@@ -2437,9 +2336,10 @@ export default function App() {
   useEffect(() => {
     let active = true;
     const loadCatalog = async () => {
-      const externalCatalog = await fetchExternalJson<ExternalCatalogEntry[]>(
-        '/api/catalog'
-      );
+      const externalCatalog = await fetchFirstJson<ExternalCatalogEntry[]>([
+        '/api/catalog',
+        '/catalog.json',
+      ]);
       let currentCatalog = Array.isArray(externalCatalog)
         ? mergeCatalogEntries(externalCatalog, INITIAL_CATALOG)
         : INITIAL_CATALOG;
@@ -3113,23 +3013,16 @@ export default function App() {
     return resolveEmbedUrl(activeSource.url);
   }, [activeSource]);
 
-  const fallbackSampleUrl = useMemo(() => {
-    const pool = [VIDEO_POOL.v1, VIDEO_POOL.v2, VIDEO_POOL.v3, VIDEO_POOL.v4];
-    const epNumber = activeEpisode?.number || 1;
-    return pool[(epNumber - 1) % pool.length];
-  }, [activeEpisode?.number]);
-
   const resolvedStreamCandidates = useMemo(() => {
-    if (!activeSource?.url) return [fallbackSampleUrl];
+    if (!activeSource?.url) return [];
     const trimmed = activeSource.url.trim();
-    if (resolveEmbedUrl(trimmed)) {
-      return [fallbackSampleUrl];
+    if (!/^https?:\/\//i.test(trimmed)) return [];
+    if (resolveEmbedUrl(trimmed)) return [];
+    if (/\.m3u8(\?|#|$)/i.test(trimmed)) {
+      return [`/api/proxy?url=${encodeURIComponent(trimmed)}`];
     }
-    if (/^https?:\/\//i.test(trimmed)) {
-      return [trimmed, fallbackSampleUrl];
-    }
-    return [fallbackSampleUrl];
-  }, [activeSource, fallbackSampleUrl]);
+    return [trimmed];
+  }, [activeSource]);
 
   const availableQualityButtons = useMemo<StreamQuality[]>(() => {
     if (!activeEpisode) return [];
@@ -4215,7 +4108,7 @@ export default function App() {
                     <span className="px-2 py-0.5 rounded bg-white/10 text-zinc-200 font-semibold">
                       ★ {detailItem.rating}
                     </span>
-                    <span className="text-zinc-400">{detailItem.status}</span>
+                    <span className={detailItem.status === "Ongoing" ? "inline-flex items-center gap-1.5 rounded-md border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-xs font-medium text-emerald-400" : "inline-flex items-center gap-1.5 rounded-md border border-zinc-700 bg-zinc-800/80 px-2 py-0.5 text-xs font-medium text-zinc-300"}>{detailItem.status === "Ongoing" ? <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" /> : null}{detailItem.status === "Ongoing" ? "Ongoing" : "Tamat"}</span>
                   </div>
                   <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
                     {detailItem.synopsis}
