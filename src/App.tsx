@@ -3020,7 +3020,7 @@ export default function App() {
   useEffect(() => {
     let cancelled = false;
     setExtractedUrl(null);
-    if (!rawEmbedUrl || !/mp4upload\.com/i.test(rawEmbedUrl)) {
+    if (!rawEmbedUrl || !/(mp4upload|blogger)\.com/i.test(rawEmbedUrl)) {
       setExtracting(false);
       return;
     }
