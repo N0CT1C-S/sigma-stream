@@ -1753,6 +1753,13 @@ function AspectFillIcon({ className = 'w-5 h-5' }: { className?: string }) {
   );
 }
 
+interface SkipTimes {
+  introStart?: number;
+  introEnd?: number;
+  outroStart?: number;
+  outroEnd?: number;
+}
+
 interface CinemaVideoPlayerProps {
   videoRef: React.RefObject<HTMLVideoElement | null>;
   streamCandidates: string[];
@@ -1760,6 +1767,7 @@ interface CinemaVideoPlayerProps {
   quality: StreamQuality;
   availableQualities: StreamQuality[];
   resumeAtSec: number;
+  skipTimes?: SkipTimes | null;
   hasPrevEpisode: boolean;
   hasNextEpisode: boolean;
   onPrevEpisode: () => void;
@@ -1779,6 +1787,7 @@ function CinemaVideoPlayer({
   quality,
   availableQualities,
   resumeAtSec,
+  skipTimes,
   hasPrevEpisode,
   hasNextEpisode,
   onPrevEpisode,
@@ -1802,8 +1811,24 @@ function CinemaVideoPlayer({
   const [showHud, setShowHud] = useState<boolean>(true);
   const [qualityMenuOpen, setQualityMenuOpen] = useState<boolean>(false);
   const activeSrc = streamCandidates[candidateIdx] || '';
+  const isHlsSource =
+    /\.m3u8(\?|#|%3F|%23|&|$)/i.test(activeSrc) ||
+    /\/api\/proxy\?.*m3u8/i.test(activeSrc);
   const playbackSpeed = PLAYBACK_SPEEDS[speedIdx] || 1;
   const shortQualityLabel = quality.split(' ')[0];
+  const showSkipIntro = Boolean(
+    skipTimes?.introStart !== undefined &&
+      skipTimes?.introEnd !== undefined &&
+      currentTime >= skipTimes.introStart &&
+      currentTime < skipTimes.introEnd
+  );
+  const showSkipOutro = Boolean(
+    !showSkipIntro &&
+      skipTimes?.outroStart !== undefined &&
+      skipTimes?.outroEnd !== undefined &&
+      currentTime >= skipTimes.outroStart &&
+      currentTime < skipTimes.outroEnd
+  );
 
   const resetAutoHideTimer = () => {
     setShowHud(true);
@@ -1828,7 +1853,7 @@ function CinemaVideoPlayer({
   useEffect(() => {
     const video = videoRef.current;
     if (!video || !activeSrc) return;
-    if (!/\.m3u8(\?|#|$)/i.test(activeSrc)) return;
+    if (!isHlsSource) return;
     if (!Hls.isSupported()) return;
 
     const hls = new Hls({ enableWorker: true, lowLatencyMode: false });
@@ -1846,7 +1871,7 @@ function CinemaVideoPlayer({
     return () => {
       hls.destroy();
     };
-  }, [activeSrc, candidateIdx, streamCandidates, onAllSourcesFailed]);
+  }, [activeSrc, isHlsSource, candidateIdx, streamCandidates, onAllSourcesFailed]);
 
   useEffect(() => {
     const onFsChange = () => {
@@ -1955,7 +1980,7 @@ function CinemaVideoPlayer({
       <video
         ref={videoRef}
         key={activeSrc}
-        src={/\.m3u8(\?|#|$)/i.test(activeSrc) ? undefined : activeSrc}
+        src={isHlsSource ? undefined : activeSrc || undefined}
         poster={poster}
         autoPlay
         playsInline
@@ -2002,6 +2027,43 @@ function CinemaVideoPlayer({
           isFillMode ? 'object-cover' : 'object-contain'
         }`}
       />
+      {(showSkipIntro || showSkipOutro) && (
+        <div
+          onClick={(e) => e.stopPropagation()}
+          className="absolute bottom-16 sm:bottom-20 right-4 sm:right-6 z-30"
+        >
+          {showSkipIntro && skipTimes?.introEnd !== undefined && (
+            <button
+              type="button"
+              onClick={() => {
+                if (videoRef.current && skipTimes.introEnd !== undefined) {
+                  videoRef.current.currentTime = skipTimes.introEnd;
+                  setCurrentTime(skipTimes.introEnd);
+                }
+              }}
+              className="px-4 py-2 rounded-lg bg-white text-black font-bold text-xs sm:text-sm tracking-wide shadow-[0_6px_24px_rgba(0,0,0,0.65)] hover:bg-zinc-200 active:scale-95 transition cursor-pointer"
+            >
+              Skip Intro
+            </button>
+          )}
+          {showSkipOutro && (
+            <button
+              type="button"
+              onClick={() => {
+                if (hasNextEpisode) {
+                  onNextEpisode();
+                } else if (videoRef.current && skipTimes?.outroEnd !== undefined) {
+                  videoRef.current.currentTime = skipTimes.outroEnd;
+                  setCurrentTime(skipTimes.outroEnd);
+                }
+              }}
+              className="px-4 py-2 rounded-lg bg-white text-black font-bold text-xs sm:text-sm tracking-wide shadow-[0_6px_24px_rgba(0,0,0,0.65)] hover:bg-zinc-200 active:scale-95 transition cursor-pointer"
+            >
+              {hasNextEpisode ? 'Next Episode' : 'Skip Outro'}
+            </button>
+          )}
+        </div>
+      )}
       <div
         className={`absolute inset-0 flex flex-col justify-between p-3 sm:p-5 bg-gradient-to-t from-black/85 via-black/30 to-black/60 transition-opacity duration-300 ${
           showHud || !isPlaying
@@ -2240,7 +2302,7 @@ export default function App() {
   const [selectedDetailSeasonIdx, setSelectedDetailSeasonIdx] = useState<number>(0);
   const [selectedServerIdx, setSelectedServerIdx] = useState<number>(0);
   const [serverSourceFilter, setServerSourceFilter] = useState<
-    'ALL' | 'MUSE' | 'OTAKUDESU' | 'SAMEHADAKU'
+    'ALL' | 'MUSE' | 'NONTONANIME' | 'ANOBOY' | 'OTAKUDESU' | 'SAMEHADAKU'
   >('ALL');
   const [officialLinksByMalId, setOfficialLinksByMalId] = useState<
     Record<number, OfficialLink[]>
@@ -3049,11 +3111,11 @@ export default function App() {
     if (extractedUrl) return [extractedUrl];
     if (!activeSource?.url) return [];
     const trimmed = activeSource.url.trim();
-    if (!/^https?:\/\//i.test(trimmed)) return [];
-    if (resolveEmbedUrl(trimmed)) return [];
     if (trimmed.startsWith("/api/proxy")) {
       return [trimmed];
     }
+    if (!/^https?:\/\//i.test(trimmed)) return [];
+    if (resolveEmbedUrl(trimmed)) return [];
     if (/\.m3u8(\?|#|$)/i.test(trimmed)) {
       return [`/api/proxy?url=${encodeURIComponent(trimmed)}`];
     }
@@ -3078,6 +3140,47 @@ export default function App() {
     activePlayerMedia && activePlayerMedia.malId > 0
       ? officialLinksByMalId[activePlayerMedia.malId] || []
       : [];
+  const [skipTimes, setSkipTimes] = useState<SkipTimes | null>(null);
+
+  useEffect(() => {
+    const malId = activePlayerMedia?.malId;
+    const epNum = activeEpisode?.number;
+    if (!malId || malId <= 0 || !epNum || activeEmbedUrl) {
+      setSkipTimes(null);
+      return;
+    }
+    const controller = new AbortController();
+    fetch(
+      `https://api.aniskip.com/v2/skip-times/${malId}/${epNum}?types[]=op&types[]=ed&episodeLength=0`,
+      { signal: controller.signal }
+    )
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!data?.found || !Array.isArray(data.results)) {
+          setSkipTimes(null);
+          return;
+        }
+        const next: SkipTimes = {};
+        for (const item of data.results) {
+          if (item.skipType === 'op' && item.interval) {
+            next.introStart = item.interval.startTime;
+            next.introEnd = item.interval.endTime;
+          } else if (item.skipType === 'ed' && item.interval) {
+            next.outroStart = item.interval.startTime;
+            next.outroEnd = item.interval.endTime;
+          }
+        }
+        setSkipTimes(
+          next.introStart !== undefined || next.outroStart !== undefined
+            ? next
+            : null
+        );
+      })
+      .catch(() => {
+        setSkipTimes(null);
+      });
+    return () => controller.abort();
+  }, [activePlayerMedia?.malId, activeEpisode?.number, activeEmbedUrl]);
 
   return (
     <div className="min-h-screen bg-[#070707] text-white font-sans antialiased selection:bg-white selection:text-black overflow-x-hidden">
@@ -4386,6 +4489,7 @@ export default function App() {
                         .filter((s) => !(s.quality === '1080p FHD' && !has1080pAvailable))
                         .map((s) => s.quality)}
                       resumeAtSec={playerState.resumeAtSec}
+                      skipTimes={skipTimes}
                       hasPrevEpisode={playerState.episodeIndex > 0}
                       hasNextEpisode={
                         playerState.episodeIndex + 1 < activeSeason.episodes.length
@@ -4449,6 +4553,12 @@ export default function App() {
 
                 {(activeEpisode.sources.length > 0 || playerOfficialLinks.length > 0) && (() => {
                   const hasMuse = activeEpisode.sources.some((s) => s.isOfficial);
+                  const hasNontonAnime = activeEpisode.sources.some((s) =>
+                    (s.serverName || '').toLowerCase().includes('[nontonanime]')
+                  );
+                  const hasAnoboy = activeEpisode.sources.some((s) =>
+                    (s.serverName || '').toLowerCase().includes('[anoboy]')
+                  );
                   const hasOtaku = activeEpisode.sources.some((s) =>
                     (s.serverName || '').toLowerCase().includes('[otakudesu]')
                   );
@@ -4461,6 +4571,12 @@ export default function App() {
                       const name = (srv.serverName || '').toLowerCase();
                       if (serverSourceFilter === 'MUSE') {
                         return Boolean(srv.isOfficial);
+                      }
+                      if (serverSourceFilter === 'NONTONANIME') {
+                        return name.includes('[nontonanime]');
+                      }
+                      if (serverSourceFilter === 'ANOBOY') {
+                        return name.includes('[anoboy]');
                       }
                       if (serverSourceFilter === 'OTAKUDESU') {
                         return name.includes('[otakudesu]');
@@ -4480,13 +4596,19 @@ export default function App() {
                             Pilih Server ({indexedSources.length}/{activeEpisode.sources.length})
                           </span>
                         </span>
-                        {(hasMuse || hasOtaku || hasSameha) && (
-                          <div className="flex items-center gap-1 bg-black/50 p-1 rounded-lg border border-white/10">
+                        {(hasMuse || hasNontonAnime || hasAnoboy || hasOtaku || hasSameha) && (
+                          <div className="flex flex-wrap items-center gap-1 bg-black/50 p-1 rounded-lg border border-white/10">
                             {(
                               [
                                 { id: 'ALL', label: 'Semua' },
                                 ...(hasMuse
                                   ? [{ id: 'MUSE', label: 'Muse ID (Resmi)' }]
+                                  : []),
+                                ...(hasNontonAnime
+                                  ? [{ id: 'NONTONANIME', label: 'NontonAnime' }]
+                                  : []),
+                                ...(hasAnoboy
+                                  ? [{ id: 'ANOBOY', label: 'Anoboy' }]
                                   : []),
                                 ...(hasOtaku
                                   ? [{ id: 'OTAKUDESU', label: 'Otakudesu' }]
@@ -4495,7 +4617,7 @@ export default function App() {
                                   ? [{ id: 'SAMEHADAKU', label: 'Samehadaku' }]
                                   : []),
                               ] as Array<{
-                                id: 'ALL' | 'MUSE' | 'OTAKUDESU' | 'SAMEHADAKU';
+                                id: 'ALL' | 'MUSE' | 'NONTONANIME' | 'ANOBOY' | 'OTAKUDESU' | 'SAMEHADAKU';
                                 label: string;
                               }>
                             ).map((tab) => (
@@ -4515,13 +4637,13 @@ export default function App() {
                         )}
                       </div>
 
-                      <div className="flex flex-wrap items-center gap-2 max-h-36 overflow-y-auto no-scrollbar">
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 max-h-44 overflow-y-auto no-scrollbar">
                         {indexedSources.map(({ srv, originalIdx }) => {
                           const isCurrentServer = originalIdx === selectedServerIdx;
-                          const cleanLabel = (srv.serverName || srv.label).replace(
-                            /^\[(Otakudesu|Samehadaku)\]\s*/i,
-                            ''
-                          );
+                          const cleanLabel = (srv.serverName || srv.label)
+                            .replace(/^\[(NontonAnime|Anoboy|Otakudesu|Samehadaku)\]\s*/i, '')
+                            .replace(/\s+(1080p FHD|720p HD|480p SD)$/i, '');
+                          const shortQuality = (srv.quality || srv.label || '').split(' ')[0];
                           return (
                             <button
                               key={srv.id || `${srv.serverName || srv.label}-${originalIdx}`}
@@ -4532,7 +4654,7 @@ export default function App() {
                                   prev ? { ...prev, quality: srv.quality } : prev
                                 );
                               }}
-                              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold border transition cursor-pointer ${
+                              className={`inline-flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
                                 isCurrentServer
                                   ? 'bg-white text-black border-white shadow-sm'
                                   : srv.isOfficial
@@ -4540,6 +4662,18 @@ export default function App() {
                                   : 'bg-white/[0.06] text-zinc-300 border-white/10 hover:bg-white/15 hover:text-white'
                               }`}
                             >
+                              <span className="truncate">{cleanLabel}</span>
+                              {shortQuality && (
+                                <span
+                                  className={`px-1.5 py-0.5 rounded text-[10px] font-black flex-none ${
+                                    isCurrentServer
+                                      ? 'bg-black/15 text-black'
+                                      : 'bg-white/10 text-zinc-200'
+                                  }`}
+                                >
+                                  {shortQuality}
+                                </span>
+                              )}
                               {srv.isOfficial && <ShieldCheck className="w-3.5 h-3.5" />}
                               <span>{cleanLabel}</span>
                             </button>
