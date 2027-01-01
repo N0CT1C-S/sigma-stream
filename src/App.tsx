@@ -846,7 +846,7 @@ const INITIAL_CATALOG: MediaItem[] = [
     ],
   },
   {
-    id: 'solo-leveling',
+    id: 'ore-dake-level-up-na-ken',
     malId: 52299,
     title: 'Solo Leveling',
     japaneseTitle: '俺だけレベルアップな件',
@@ -2411,9 +2411,9 @@ export default function App() {
   const [myListIds, setMyListIds] = useState<string[]>(() => {
     try {
       const saved = localStorage.getItem(MYLIST_KEY);
-      return saved ? JSON.parse(saved) : ['jujutsu-kaisen', 'solo-leveling'];
+      return saved ? JSON.parse(saved) : ['jujutsu-kaisen', 'ore-dake-level-up-na-ken'];
     } catch {
-      return ['jujutsu-kaisen', 'solo-leveling'];
+      return ['jujutsu-kaisen', 'ore-dake-level-up-na-ken'];
     }
   });
 
@@ -3687,15 +3687,22 @@ export default function App() {
                     {activeHero.studio.toUpperCase()}
                   </p>
                 </div>
-                <div className="flex items-center gap-3">
-                  <div className="flex flex-col items-center justify-center w-9 h-9 rounded-md bg-white text-black font-black leading-none shadow-lg">
-                    <span className="text-[8px] tracking-tighter">TOP</span>
-                    <span className="text-sm">10</span>
-                  </div>
-                  <span className="text-sm sm:text-base font-bold text-white drop-shadow">
-                    #{activeHero.rank || heroSlideIdx + 1} di Indonesia Hari Ini
-                  </span>
-                </div>
+                {(() => {
+                  const displayRank = activeHero.rank || heroSlideIdx + 1;
+                  return (
+                    <div className="flex items-center gap-3">
+                      {displayRank <= 10 && (
+                        <div className="flex flex-col items-center justify-center w-9 h-9 rounded-md bg-white text-black font-black leading-none shadow-lg">
+                          <span className="text-[8px] tracking-tighter">TOP</span>
+                          <span className="text-sm">10</span>
+                        </div>
+                      )}
+                      <span className="text-sm sm:text-base font-bold text-white drop-shadow">
+                        #{displayRank} di Indonesia Hari Ini
+                      </span>
+                    </div>
+                  );
+                })()}
                 <div className="flex flex-wrap items-center gap-2.5 text-xs sm:text-sm text-zinc-200">
                   <span className="text-zinc-300 font-semibold">{activeHero.year}</span>
                   <span className="px-2 py-0.5 rounded bg-white/10 border border-white/25 text-xs font-semibold">
