@@ -1,619 +1,619 @@
 {
-  "id": "romelia-senki",
-  "title": "Romelia Senki",
-  "total": 12,
-  "episodes": [
+ "id": "romelia-senki",
+ "title": "Romelia Senki",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Episode 1",
+   "duration": "24m",
+   "synopsis": "Romelia Senki — 1 Romelia Senki Episode 1 Subtitle Indonesia Sub October 31, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/b28fea7e-7a54-4799-ad74-d5461f4adb6a/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb28fea7e-7a54-4799-ad74-d5461f4adb6a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb28fea7e-7a54-4799-ad74-d5461f4adb6a%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Episode 1",
-      "duration": "24m",
-      "synopsis": "Romelia Senki — 1 Romelia Senki Episode 1 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/b28fea7e-7a54-4799-ad74-d5461f4adb6a/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb28fea7e-7a54-4799-ad74-d5461f4adb6a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb28fea7e-7a54-4799-ad74-d5461f4adb6a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/b28fea7e-7a54-4799-ad74-d5461f4adb6a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb28fea7e-7a54-4799-ad74-d5461f4adb6a%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/18u3az9xnwrj",
-          "embedUrl": "https://www.mp4upload.com/embed-18u3az9xnwrj.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jo8qbwyfdpko",
-          "embedUrl": "https://www.mp4upload.com/embed-jo8qbwyfdpko.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/87g6hvifb65d",
-          "embedUrl": "https://www.mp4upload.com/embed-87g6hvifb65d.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy3bz5ra72Cnk-1iPktyAYRoFAjWmdGJMzt_dHPi8v-CVh7ePIxw7Q24P7Ky3fYuUkbwFNwVKQHtQ6TSI_2l89_HtXGc9C_4Yfz63H9rA1wqEMNcmuXXV1e_Uebw4IOALzDUcDg",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy3bz5ra72Cnk-1iPktyAYRoFAjWmdGJMzt_dHPi8v-CVh7ePIxw7Q24P7Ky3fYuUkbwFNwVKQHtQ6TSI_2l89_HtXGc9C_4Yfz63H9rA1wqEMNcmuXXV1e_Uebw4IOALzDUcDg"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/b28fea7e-7a54-4799-ad74-d5461f4adb6a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb28fea7e-7a54-4799-ad74-d5461f4adb6a%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Episode 2",
-      "duration": "24m",
-      "synopsis": "Romelia Senki — 2 Romelia Senki Episode 2 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/8a6059a8-45b0-4ef7-a548-8325f358cb47/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a6059a8-45b0-4ef7-a548-8325f358cb47%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a6059a8-45b0-4ef7-a548-8325f358cb47%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/8a6059a8-45b0-4ef7-a548-8325f358cb47/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a6059a8-45b0-4ef7-a548-8325f358cb47%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9g296ufa8k2d",
-          "embedUrl": "https://www.mp4upload.com/embed-9g296ufa8k2d.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/z7ok05huilf4",
-          "embedUrl": "https://www.mp4upload.com/embed-z7ok05huilf4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jgxhq1co69qw",
-          "embedUrl": "https://www.mp4upload.com/embed-jgxhq1co69qw.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzsEgbIe44D4bjHxXevrzHXfKT-cdmGInXYUqTKyzz3QmUcQdMDwYDBLfvo_wBu3DFNXnwr3K1CETFLygwdjK3SQ7OC7iVXOqxUyoDVJ2qi05HWDUnJFJUh8-vvSzWdofZ9Ww",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzsEgbIe44D4bjHxXevrzHXfKT-cdmGInXYUqTKyzz3QmUcQdMDwYDBLfvo_wBu3DFNXnwr3K1CETFLygwdjK3SQ7OC7iVXOqxUyoDVJ2qi05HWDUnJFJUh8-vvSzWdofZ9Ww"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/18u3az9xnwrj",
+     "embedUrl": "https://www.mp4upload.com/embed-18u3az9xnwrj.html"
     },
     {
-      "number": 3,
-      "title": "Episode 3",
-      "duration": "24m",
-      "synopsis": "Romelia Senki — 3 Romelia Senki Episode 3 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/27754166-819c-4a42-80ad-ca1f1e7e689c/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F27754166-819c-4a42-80ad-ca1f1e7e689c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F27754166-819c-4a42-80ad-ca1f1e7e689c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/27754166-819c-4a42-80ad-ca1f1e7e689c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F27754166-819c-4a42-80ad-ca1f1e7e689c%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/9kmsNVzgZ",
-          "embedUrl": "https://player.abyssplayer.com/9kmsNVzgZ"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0bcjq19xq2rv",
-          "embedUrl": "https://www.mp4upload.com/embed-0bcjq19xq2rv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/q6b6rjy65u62",
-          "embedUrl": "https://www.mp4upload.com/embed-q6b6rjy65u62.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/s9bf8blt7e35",
-          "embedUrl": "https://www.mp4upload.com/embed-s9bf8blt7e35.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzvwdMxRXf_zh9ub-jsqPAm-W1bIjWVojr8CFCkaD0L3O87V9AKSUUOvNmhqjGzUF8vVnF1dQqiy0id9HOzLPjG8tKYqIJlSUlPDsw4Jmj3ez_kBork_MwUZZrowwgMSGahDMBo",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzvwdMxRXf_zh9ub-jsqPAm-W1bIjWVojr8CFCkaD0L3O87V9AKSUUOvNmhqjGzUF8vVnF1dQqiy0id9HOzLPjG8tKYqIJlSUlPDsw4Jmj3ez_kBork_MwUZZrowwgMSGahDMBo"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/jo8qbwyfdpko",
+     "embedUrl": "https://www.mp4upload.com/embed-jo8qbwyfdpko.html"
     },
     {
-      "number": 4,
-      "title": "Episode 4",
-      "duration": "24m",
-      "synopsis": "Romelia Senki — 4 Romelia Senki Episode 4 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/a5311faf-8341-463c-a857-3ad5f4583993/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa5311faf-8341-463c-a857-3ad5f4583993%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa5311faf-8341-463c-a857-3ad5f4583993%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a5311faf-8341-463c-a857-3ad5f4583993/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa5311faf-8341-463c-a857-3ad5f4583993%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/OebMfvHPZ",
-          "embedUrl": "https://player.abyssplayer.com/OebMfvHPZ"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/w6l8vtzb2vii",
-          "embedUrl": "https://www.mp4upload.com/embed-w6l8vtzb2vii.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5g5l69nutuap",
-          "embedUrl": "https://www.mp4upload.com/embed-5g5l69nutuap.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9dgokg8kn4fz",
-          "embedUrl": "https://www.mp4upload.com/embed-9dgokg8kn4fz.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/87g6hvifb65d",
+     "embedUrl": "https://www.mp4upload.com/embed-87g6hvifb65d.html"
     },
     {
-      "number": 5,
-      "title": "Episode 5",
-      "duration": "24m",
-      "synopsis": "Romelia Senki — 5 Romelia Senki Episode 5 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/fb5d9dfa-7af1-4e16-bc21-9dd875aa4d19/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb5d9dfa-7af1-4e16-bc21-9dd875aa4d19%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb5d9dfa-7af1-4e16-bc21-9dd875aa4d19%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/fb5d9dfa-7af1-4e16-bc21-9dd875aa4d19/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb5d9dfa-7af1-4e16-bc21-9dd875aa4d19%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/jA0GoD1Ct",
-          "embedUrl": "https://player.abyssplayer.com/jA0GoD1Ct"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bf5bbaq842vv",
-          "embedUrl": "https://www.mp4upload.com/embed-bf5bbaq842vv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9vctvblnmdf9",
-          "embedUrl": "https://www.mp4upload.com/embed-9vctvblnmdf9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gdpftt62mkpz",
-          "embedUrl": "https://www.mp4upload.com/embed-gdpftt62mkpz.html"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Episode 6",
-      "duration": "24m",
-      "synopsis": "Romelia Senki — 6 Romelia Senki Episode 6 Subtitle Indonesia Sub November 7, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/2caedcf7-86a6-43b0-a220-a3bc7848ad84/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2caedcf7-86a6-43b0-a220-a3bc7848ad84%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2caedcf7-86a6-43b0-a220-a3bc7848ad84%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/2caedcf7-86a6-43b0-a220-a3bc7848ad84/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2caedcf7-86a6-43b0-a220-a3bc7848ad84%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/WYZ2AFh9f",
-          "embedUrl": "https://player.abyssplayer.com/WYZ2AFh9f"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n2tijuq57mko",
-          "embedUrl": "https://www.mp4upload.com/embed-n2tijuq57mko.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/icjf7tvdjp65",
-          "embedUrl": "https://www.mp4upload.com/embed-icjf7tvdjp65.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/96x3aal5lh6f",
-          "embedUrl": "https://www.mp4upload.com/embed-96x3aal5lh6f.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxLCqUt6eO-0OFjRo5lY9vLF8cYV_bb4_uQoQfgiw_cQplER2synSasXCX2q_vFEf3ns-UVQLV6ixG_mV9jcMuwiRvuIbtPGBsQn4NB4F_62GgptRCNZXPZ7TVG1w2F5lnCVHnZ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxLCqUt6eO-0OFjRo5lY9vLF8cYV_bb4_uQoQfgiw_cQplER2synSasXCX2q_vFEf3ns-UVQLV6ixG_mV9jcMuwiRvuIbtPGBsQn4NB4F_62GgptRCNZXPZ7TVG1w2F5lnCVHnZ"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Episode 7",
-      "duration": "24m",
-      "synopsis": "Romelia Senki — 7 Romelia Senki Episode 7 Subtitle Indonesia Sub November 14, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/27b2a7f6-abfe-4ffc-8619-220b0ffde513/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F27b2a7f6-abfe-4ffc-8619-220b0ffde513%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F27b2a7f6-abfe-4ffc-8619-220b0ffde513%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/27b2a7f6-abfe-4ffc-8619-220b0ffde513/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F27b2a7f6-abfe-4ffc-8619-220b0ffde513%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/SiQLgiBDo",
-          "embedUrl": "https://player.abyssplayer.com/SiQLgiBDo"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/frx1thdvlqgi",
-          "embedUrl": "https://www.mp4upload.com/embed-frx1thdvlqgi.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/prorqpb1y14h",
-          "embedUrl": "https://www.mp4upload.com/embed-prorqpb1y14h.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/u81lelekykza",
-          "embedUrl": "https://www.mp4upload.com/embed-u81lelekykza.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzTIdM4ZXTDdHPgt1s32RxiuhwEGTAhYskvLPOVngSY5x0CD6vsRMusJAlb0tLc6YwZpuaGcKyqYH_Ih3Gd-GUUdtLVRYUblXkX4h5IlqDf4nDvE03PLF0M5BOP4Ba8qqEIvCYn",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzTIdM4ZXTDdHPgt1s32RxiuhwEGTAhYskvLPOVngSY5x0CD6vsRMusJAlb0tLc6YwZpuaGcKyqYH_Ih3Gd-GUUdtLVRYUblXkX4h5IlqDf4nDvE03PLF0M5BOP4Ba8qqEIvCYn"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Episode 8",
-      "duration": "24m",
-      "synopsis": "Romelia Senki — 8 Romelia Senki Episode 8 Subtitle Indonesia Sub November 21, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/ba5f96d2-0079-428c-9468-4e6a6346850a/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fba5f96d2-0079-428c-9468-4e6a6346850a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fba5f96d2-0079-428c-9468-4e6a6346850a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/ba5f96d2-0079-428c-9468-4e6a6346850a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fba5f96d2-0079-428c-9468-4e6a6346850a%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bxic9qi6ojne",
-          "embedUrl": "https://www.mp4upload.com/embed-bxic9qi6ojne.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3i3bbxzckh0r",
-          "embedUrl": "https://www.mp4upload.com/embed-3i3bbxzckh0r.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/olk700tv5vgo",
-          "embedUrl": "https://www.mp4upload.com/embed-olk700tv5vgo.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Episode 9",
-      "duration": "24m",
-      "synopsis": "Romelia Senki — 9 Romelia Senki Episode 9 Subtitle Indonesia Sub November 28, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/7bf17df7-e53e-44f5-b4be-05663fd61b4f/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7bf17df7-e53e-44f5-b4be-05663fd61b4f%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7bf17df7-e53e-44f5-b4be-05663fd61b4f%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/7bf17df7-e53e-44f5-b4be-05663fd61b4f/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7bf17df7-e53e-44f5-b4be-05663fd61b4f%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nqtcwf8pfw20",
-          "embedUrl": "https://www.mp4upload.com/embed-nqtcwf8pfw20.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7ugc75isway4",
-          "embedUrl": "https://www.mp4upload.com/embed-7ugc75isway4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5cufdw1qu18l",
-          "embedUrl": "https://www.mp4upload.com/embed-5cufdw1qu18l.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Episode 10",
-      "duration": "24m",
-      "synopsis": "Romelia Senki — 10 Romelia Senki Episode 10 Subtitle Indonesia Sub December 5, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/6f62065e-6a68-469a-82cf-7dcca390f37b/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6f62065e-6a68-469a-82cf-7dcca390f37b%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6f62065e-6a68-469a-82cf-7dcca390f37b%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6f62065e-6a68-469a-82cf-7dcca390f37b/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6f62065e-6a68-469a-82cf-7dcca390f37b%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vtazoh61z422",
-          "embedUrl": "https://www.mp4upload.com/embed-vtazoh61z422.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mfx2jjyytudl",
-          "embedUrl": "https://www.mp4upload.com/embed-mfx2jjyytudl.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wgejdz2guhp8",
-          "embedUrl": "https://www.mp4upload.com/embed-wgejdz2guhp8.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Episode 11",
-      "duration": "24m",
-      "synopsis": "Romelia Senki — New Episode Episode 11",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/a29228f0-8482-496f-96f5-f77310253f6a/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa29228f0-8482-496f-96f5-f77310253f6a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa29228f0-8482-496f-96f5-f77310253f6a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a29228f0-8482-496f-96f5-f77310253f6a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa29228f0-8482-496f-96f5-f77310253f6a%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/j6o1j4vyfm5c",
-          "embedUrl": "https://www.mp4upload.com/embed-j6o1j4vyfm5c.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gg2ry0mohbz1",
-          "embedUrl": "https://www.mp4upload.com/embed-gg2ry0mohbz1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lv8lijif8aga",
-          "embedUrl": "https://www.mp4upload.com/embed-lv8lijif8aga.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx6oqTYZX3cB3Dwe7W0ELrhYX6lkfe6HgeYLMlDck56IKFS_Wy0OPFcZtwBjjqnCMCc9jgeSTNSNuePZcQM_vNwfaP-d4k7MZH_ZGfAEA4uDAL4pvnQwdcYF4nK5bpeFNlP1WPu",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx6oqTYZX3cB3Dwe7W0ELrhYX6lkfe6HgeYLMlDck56IKFS_Wy0OPFcZtwBjjqnCMCc9jgeSTNSNuePZcQM_vNwfaP-d4k7MZH_ZGfAEA4uDAL4pvnQwdcYF4nK5bpeFNlP1WPu"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Episode 12",
-      "duration": "24m",
-      "synopsis": "Romelia Senki — 12 Romelia Senki Episode 12 Subtitle Indonesia Sub December 19, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/2df2963b-704d-45e2-8e73-497d621ba7fe/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2df2963b-704d-45e2-8e73-497d621ba7fe%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2df2963b-704d-45e2-8e73-497d621ba7fe%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/2df2963b-704d-45e2-8e73-497d621ba7fe/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2df2963b-704d-45e2-8e73-497d621ba7fe%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8o3kgxuvgfyl",
-          "embedUrl": "https://www.mp4upload.com/embed-8o3kgxuvgfyl.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/f390hr57u8bd",
-          "embedUrl": "https://www.mp4upload.com/embed-f390hr57u8bd.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0d5ziqn9kbk4",
-          "embedUrl": "https://www.mp4upload.com/embed-0d5ziqn9kbk4.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxxtK7AjO_Yb8_8MQjbOKvVx1V_ZqQnMqtbodx2m1ZEX9Ggr_ns-x9wq2S_-lt8E_LgR-w4O3VzzEf04ht95d2KTeA1Ni-v-MWpIxjFefgH-2oA-C4zEena2yq5Uo6dUsx8sBQ-",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxxtK7AjO_Yb8_8MQjbOKvVx1V_ZqQnMqtbodx2m1ZEX9Ggr_ns-x9wq2S_-lt8E_LgR-w4O3VzzEf04ht95d2KTeA1Ni-v-MWpIxjFefgH-2oA-C4zEena2yq5Uo6dUsx8sBQ-"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy3bz5ra72Cnk-1iPktyAYRoFAjWmdGJMzt_dHPi8v-CVh7ePIxw7Q24P7Ky3fYuUkbwFNwVKQHtQ6TSI_2l89_HtXGc9C_4Yfz63H9rA1wqEMNcmuXXV1e_Uebw4IOALzDUcDg",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy3bz5ra72Cnk-1iPktyAYRoFAjWmdGJMzt_dHPi8v-CVh7ePIxw7Q24P7Ky3fYuUkbwFNwVKQHtQ6TSI_2l89_HtXGc9C_4Yfz63H9rA1wqEMNcmuXXV1e_Uebw4IOALzDUcDg"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Episode 2",
+   "duration": "24m",
+   "synopsis": "Romelia Senki — 2 Romelia Senki Episode 2 Subtitle Indonesia Sub October 31, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/8a6059a8-45b0-4ef7-a548-8325f358cb47/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a6059a8-45b0-4ef7-a548-8325f358cb47%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a6059a8-45b0-4ef7-a548-8325f358cb47%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/8a6059a8-45b0-4ef7-a548-8325f358cb47/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a6059a8-45b0-4ef7-a548-8325f358cb47%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9g296ufa8k2d",
+     "embedUrl": "https://www.mp4upload.com/embed-9g296ufa8k2d.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/z7ok05huilf4",
+     "embedUrl": "https://www.mp4upload.com/embed-z7ok05huilf4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/jgxhq1co69qw",
+     "embedUrl": "https://www.mp4upload.com/embed-jgxhq1co69qw.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzsEgbIe44D4bjHxXevrzHXfKT-cdmGInXYUqTKyzz3QmUcQdMDwYDBLfvo_wBu3DFNXnwr3K1CETFLygwdjK3SQ7OC7iVXOqxUyoDVJ2qi05HWDUnJFJUh8-vvSzWdofZ9Ww",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzsEgbIe44D4bjHxXevrzHXfKT-cdmGInXYUqTKyzz3QmUcQdMDwYDBLfvo_wBu3DFNXnwr3K1CETFLygwdjK3SQ7OC7iVXOqxUyoDVJ2qi05HWDUnJFJUh8-vvSzWdofZ9Ww"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Episode 3",
+   "duration": "24m",
+   "synopsis": "Romelia Senki — 3 Romelia Senki Episode 3 Subtitle Indonesia Sub October 31, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/27754166-819c-4a42-80ad-ca1f1e7e689c/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F27754166-819c-4a42-80ad-ca1f1e7e689c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F27754166-819c-4a42-80ad-ca1f1e7e689c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/27754166-819c-4a42-80ad-ca1f1e7e689c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F27754166-819c-4a42-80ad-ca1f1e7e689c%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/9kmsNVzgZ",
+     "embedUrl": "https://player.abyssplayer.com/9kmsNVzgZ"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0bcjq19xq2rv",
+     "embedUrl": "https://www.mp4upload.com/embed-0bcjq19xq2rv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/q6b6rjy65u62",
+     "embedUrl": "https://www.mp4upload.com/embed-q6b6rjy65u62.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/s9bf8blt7e35",
+     "embedUrl": "https://www.mp4upload.com/embed-s9bf8blt7e35.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzvwdMxRXf_zh9ub-jsqPAm-W1bIjWVojr8CFCkaD0L3O87V9AKSUUOvNmhqjGzUF8vVnF1dQqiy0id9HOzLPjG8tKYqIJlSUlPDsw4Jmj3ez_kBork_MwUZZrowwgMSGahDMBo",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzvwdMxRXf_zh9ub-jsqPAm-W1bIjWVojr8CFCkaD0L3O87V9AKSUUOvNmhqjGzUF8vVnF1dQqiy0id9HOzLPjG8tKYqIJlSUlPDsw4Jmj3ez_kBork_MwUZZrowwgMSGahDMBo"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Episode 4",
+   "duration": "24m",
+   "synopsis": "Romelia Senki — 4 Romelia Senki Episode 4 Subtitle Indonesia Sub October 31, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/a5311faf-8341-463c-a857-3ad5f4583993/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa5311faf-8341-463c-a857-3ad5f4583993%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa5311faf-8341-463c-a857-3ad5f4583993%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a5311faf-8341-463c-a857-3ad5f4583993/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa5311faf-8341-463c-a857-3ad5f4583993%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/OebMfvHPZ",
+     "embedUrl": "https://player.abyssplayer.com/OebMfvHPZ"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/w6l8vtzb2vii",
+     "embedUrl": "https://www.mp4upload.com/embed-w6l8vtzb2vii.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5g5l69nutuap",
+     "embedUrl": "https://www.mp4upload.com/embed-5g5l69nutuap.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9dgokg8kn4fz",
+     "embedUrl": "https://www.mp4upload.com/embed-9dgokg8kn4fz.html"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Episode 5",
+   "duration": "24m",
+   "synopsis": "Romelia Senki — 5 Romelia Senki Episode 5 Subtitle Indonesia Sub October 31, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/fb5d9dfa-7af1-4e16-bc21-9dd875aa4d19/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb5d9dfa-7af1-4e16-bc21-9dd875aa4d19%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb5d9dfa-7af1-4e16-bc21-9dd875aa4d19%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/fb5d9dfa-7af1-4e16-bc21-9dd875aa4d19/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb5d9dfa-7af1-4e16-bc21-9dd875aa4d19%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/jA0GoD1Ct",
+     "embedUrl": "https://player.abyssplayer.com/jA0GoD1Ct"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bf5bbaq842vv",
+     "embedUrl": "https://www.mp4upload.com/embed-bf5bbaq842vv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9vctvblnmdf9",
+     "embedUrl": "https://www.mp4upload.com/embed-9vctvblnmdf9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gdpftt62mkpz",
+     "embedUrl": "https://www.mp4upload.com/embed-gdpftt62mkpz.html"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Episode 6",
+   "duration": "24m",
+   "synopsis": "Romelia Senki — 6 Romelia Senki Episode 6 Subtitle Indonesia Sub November 7, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/2caedcf7-86a6-43b0-a220-a3bc7848ad84/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2caedcf7-86a6-43b0-a220-a3bc7848ad84%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2caedcf7-86a6-43b0-a220-a3bc7848ad84%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/2caedcf7-86a6-43b0-a220-a3bc7848ad84/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2caedcf7-86a6-43b0-a220-a3bc7848ad84%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/WYZ2AFh9f",
+     "embedUrl": "https://player.abyssplayer.com/WYZ2AFh9f"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n2tijuq57mko",
+     "embedUrl": "https://www.mp4upload.com/embed-n2tijuq57mko.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/icjf7tvdjp65",
+     "embedUrl": "https://www.mp4upload.com/embed-icjf7tvdjp65.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/96x3aal5lh6f",
+     "embedUrl": "https://www.mp4upload.com/embed-96x3aal5lh6f.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxLCqUt6eO-0OFjRo5lY9vLF8cYV_bb4_uQoQfgiw_cQplER2synSasXCX2q_vFEf3ns-UVQLV6ixG_mV9jcMuwiRvuIbtPGBsQn4NB4F_62GgptRCNZXPZ7TVG1w2F5lnCVHnZ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxLCqUt6eO-0OFjRo5lY9vLF8cYV_bb4_uQoQfgiw_cQplER2synSasXCX2q_vFEf3ns-UVQLV6ixG_mV9jcMuwiRvuIbtPGBsQn4NB4F_62GgptRCNZXPZ7TVG1w2F5lnCVHnZ"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Episode 7",
+   "duration": "24m",
+   "synopsis": "Romelia Senki — 7 Romelia Senki Episode 7 Subtitle Indonesia Sub November 14, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/27b2a7f6-abfe-4ffc-8619-220b0ffde513/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F27b2a7f6-abfe-4ffc-8619-220b0ffde513%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F27b2a7f6-abfe-4ffc-8619-220b0ffde513%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/27b2a7f6-abfe-4ffc-8619-220b0ffde513/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F27b2a7f6-abfe-4ffc-8619-220b0ffde513%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/SiQLgiBDo",
+     "embedUrl": "https://player.abyssplayer.com/SiQLgiBDo"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/frx1thdvlqgi",
+     "embedUrl": "https://www.mp4upload.com/embed-frx1thdvlqgi.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/prorqpb1y14h",
+     "embedUrl": "https://www.mp4upload.com/embed-prorqpb1y14h.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/u81lelekykza",
+     "embedUrl": "https://www.mp4upload.com/embed-u81lelekykza.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzTIdM4ZXTDdHPgt1s32RxiuhwEGTAhYskvLPOVngSY5x0CD6vsRMusJAlb0tLc6YwZpuaGcKyqYH_Ih3Gd-GUUdtLVRYUblXkX4h5IlqDf4nDvE03PLF0M5BOP4Ba8qqEIvCYn",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzTIdM4ZXTDdHPgt1s32RxiuhwEGTAhYskvLPOVngSY5x0CD6vsRMusJAlb0tLc6YwZpuaGcKyqYH_Ih3Gd-GUUdtLVRYUblXkX4h5IlqDf4nDvE03PLF0M5BOP4Ba8qqEIvCYn"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Episode 8",
+   "duration": "24m",
+   "synopsis": "Romelia Senki — 8 Romelia Senki Episode 8 Subtitle Indonesia Sub November 21, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/ba5f96d2-0079-428c-9468-4e6a6346850a/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fba5f96d2-0079-428c-9468-4e6a6346850a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fba5f96d2-0079-428c-9468-4e6a6346850a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/ba5f96d2-0079-428c-9468-4e6a6346850a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fba5f96d2-0079-428c-9468-4e6a6346850a%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bxic9qi6ojne",
+     "embedUrl": "https://www.mp4upload.com/embed-bxic9qi6ojne.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3i3bbxzckh0r",
+     "embedUrl": "https://www.mp4upload.com/embed-3i3bbxzckh0r.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/olk700tv5vgo",
+     "embedUrl": "https://www.mp4upload.com/embed-olk700tv5vgo.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Episode 9",
+   "duration": "24m",
+   "synopsis": "Romelia Senki — 9 Romelia Senki Episode 9 Subtitle Indonesia Sub November 28, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/7bf17df7-e53e-44f5-b4be-05663fd61b4f/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7bf17df7-e53e-44f5-b4be-05663fd61b4f%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7bf17df7-e53e-44f5-b4be-05663fd61b4f%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/7bf17df7-e53e-44f5-b4be-05663fd61b4f/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7bf17df7-e53e-44f5-b4be-05663fd61b4f%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/nqtcwf8pfw20",
+     "embedUrl": "https://www.mp4upload.com/embed-nqtcwf8pfw20.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7ugc75isway4",
+     "embedUrl": "https://www.mp4upload.com/embed-7ugc75isway4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5cufdw1qu18l",
+     "embedUrl": "https://www.mp4upload.com/embed-5cufdw1qu18l.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Episode 10",
+   "duration": "24m",
+   "synopsis": "Romelia Senki — 10 Romelia Senki Episode 10 Subtitle Indonesia Sub December 5, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/6f62065e-6a68-469a-82cf-7dcca390f37b/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6f62065e-6a68-469a-82cf-7dcca390f37b%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6f62065e-6a68-469a-82cf-7dcca390f37b%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6f62065e-6a68-469a-82cf-7dcca390f37b/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6f62065e-6a68-469a-82cf-7dcca390f37b%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vtazoh61z422",
+     "embedUrl": "https://www.mp4upload.com/embed-vtazoh61z422.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/mfx2jjyytudl",
+     "embedUrl": "https://www.mp4upload.com/embed-mfx2jjyytudl.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wgejdz2guhp8",
+     "embedUrl": "https://www.mp4upload.com/embed-wgejdz2guhp8.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Episode 11",
+   "duration": "24m",
+   "synopsis": "Romelia Senki — New Episode Episode 11",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/a29228f0-8482-496f-96f5-f77310253f6a/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa29228f0-8482-496f-96f5-f77310253f6a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa29228f0-8482-496f-96f5-f77310253f6a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a29228f0-8482-496f-96f5-f77310253f6a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa29228f0-8482-496f-96f5-f77310253f6a%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/j6o1j4vyfm5c",
+     "embedUrl": "https://www.mp4upload.com/embed-j6o1j4vyfm5c.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gg2ry0mohbz1",
+     "embedUrl": "https://www.mp4upload.com/embed-gg2ry0mohbz1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/lv8lijif8aga",
+     "embedUrl": "https://www.mp4upload.com/embed-lv8lijif8aga.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx6oqTYZX3cB3Dwe7W0ELrhYX6lkfe6HgeYLMlDck56IKFS_Wy0OPFcZtwBjjqnCMCc9jgeSTNSNuePZcQM_vNwfaP-d4k7MZH_ZGfAEA4uDAL4pvnQwdcYF4nK5bpeFNlP1WPu",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx6oqTYZX3cB3Dwe7W0ELrhYX6lkfe6HgeYLMlDck56IKFS_Wy0OPFcZtwBjjqnCMCc9jgeSTNSNuePZcQM_vNwfaP-d4k7MZH_ZGfAEA4uDAL4pvnQwdcYF4nK5bpeFNlP1WPu"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Episode 12",
+   "duration": "24m",
+   "synopsis": "Romelia Senki — 12 Romelia Senki Episode 12 Subtitle Indonesia Sub December 19, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/2df2963b-704d-45e2-8e73-497d621ba7fe/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2df2963b-704d-45e2-8e73-497d621ba7fe%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2df2963b-704d-45e2-8e73-497d621ba7fe%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/2df2963b-704d-45e2-8e73-497d621ba7fe/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2df2963b-704d-45e2-8e73-497d621ba7fe%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8o3kgxuvgfyl",
+     "embedUrl": "https://www.mp4upload.com/embed-8o3kgxuvgfyl.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/f390hr57u8bd",
+     "embedUrl": "https://www.mp4upload.com/embed-f390hr57u8bd.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0d5ziqn9kbk4",
+     "embedUrl": "https://www.mp4upload.com/embed-0d5ziqn9kbk4.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxxtK7AjO_Yb8_8MQjbOKvVx1V_ZqQnMqtbodx2m1ZEX9Ggr_ns-x9wq2S_-lt8E_LgR-w4O3VzzEf04ht95d2KTeA1Ni-v-MWpIxjFefgH-2oA-C4zEena2yq5Uo6dUsx8sBQ-",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxxtK7AjO_Yb8_8MQjbOKvVx1V_ZqQnMqtbodx2m1ZEX9Ggr_ns-x9wq2S_-lt8E_LgR-w4O3VzzEf04ht95d2KTeA1Ni-v-MWpIxjFefgH-2oA-C4zEena2yq5Uo6dUsx8sBQ-"
+    }
+   ]
+  }
+ ]
 }

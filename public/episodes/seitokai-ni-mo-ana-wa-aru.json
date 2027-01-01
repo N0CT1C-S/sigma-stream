@@ -1,271 +1,271 @@
 {
-  "id": "seitokai-ni-mo-ana-wa-aru",
-  "title": "Seitokai ni mo Ana wa Aru!",
-  "total": 12,
-  "episodes": [
+ "id": "seitokai-ni-mo-ana-wa-aru",
+ "title": "Seitokai ni mo Ana wa Aru!",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Bahkan Anak SMA pun Punya Lubangnya… / Ume Bertanggung Jawab",
+   "duration": "24m",
+   "synopsis": "Ume Mizunoe bergabung dengan OSIS sehingga dia tidak perlu mengulang satu tahun pun, tetapi semua orang di sana memiliki kepribadian yang unik. Dia dengan gugup mulai bekerja di sana dan dicampakkan oleh kepribadian kuat dewan!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/8mwGjt5COkuTWPvu307HxNYRe1E.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F25b2e003-3ccb-4c03-8774-75ac86c3f6cd%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F25b2e003-3ccb-4c03-8774-75ac86c3f6cd%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1.0,
-      "title": "Bahkan Anak SMA pun Punya Lubangnya… / Ume Bertanggung Jawab",
-      "duration": "24m",
-      "synopsis": "Ume Mizunoe bergabung dengan OSIS sehingga dia tidak perlu mengulang satu tahun pun, tetapi semua orang di sana memiliki kepribadian yang unik. Dia dengan gugup mulai bekerja di sana dan dicampakkan oleh kepribadian kuat dewan!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/8mwGjt5COkuTWPvu307HxNYRe1E.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F25b2e003-3ccb-4c03-8774-75ac86c3f6cd%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F25b2e003-3ccb-4c03-8774-75ac86c3f6cd%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/25b2e003-3ccb-4c03-8774-75ac86c3f6cd/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F25b2e003-3ccb-4c03-8774-75ac86c3f6cd%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyw0lp9rPqurRtrQseq52Fx9TpykPJ3mJXzfidTmiBSwNHTXSl7A-kUhS7aMctnIzWnayBCoJqVGRLQWyWwEW2jABC4JZtPiku9Nu2M9dxxYXUGHAziuepkr_Xi4OCKCr7iRh-f&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyw0lp9rPqurRtrQseq52Fx9TpykPJ3mJXzfidTmiBSwNHTXSl7A-kUhS7aMctnIzWnayBCoJqVGRLQWyWwEW2jABC4JZtPiku9Nu2M9dxxYXUGHAziuepkr_Xi4OCKCr7iRh-f&origin="
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/25b2e003-3ccb-4c03-8774-75ac86c3f6cd/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F25b2e003-3ccb-4c03-8774-75ac86c3f6cd%2Fplaylist.m3u8"
     },
     {
-      "number": 2.0,
-      "title": "Juru Selamat Tan / Tujuh Misteri Akademi dan Patroli Malam Dewan / Komaro Hadir!",
-      "duration": "24m",
-      "synopsis": "Ume mampir ke ruang OSIS saat dia mengurus sesuatu di pagi hari. Dia kemudian menemukan seorang gadis muda berlumuran darah tergeletak di atas meja! Dan sepertinya gadis itu menjadi sangat dekat dengan Ume!?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/eHvSM57hE07nFUnq7aeK2aYX41w.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc9513bd6-c05e-4d83-a98a-980383008715%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc9513bd6-c05e-4d83-a98a-980383008715%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/c9513bd6-c05e-4d83-a98a-980383008715/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc9513bd6-c05e-4d83-a98a-980383008715%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyw1wnQjghrApgIYrUrk8UTH2lvn0r_FY6qVgQ-mbcDJweHbspuB9aykd725GOs2QDrZvqcb-CTt0txs9cXb97cdFV2TAaiYq1e3DRJiu6F6PdwyY_43gu7A1Gl6YyjtTn1NV0",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyw1wnQjghrApgIYrUrk8UTH2lvn0r_FY6qVgQ-mbcDJweHbspuB9aykd725GOs2QDrZvqcb-CTt0txs9cXb97cdFV2TAaiYq1e3DRJiu6F6PdwyY_43gu7A1Gl6YyjtTn1NV0"
-        }
-      ]
-    },
-    {
-      "number": 3.0,
-      "title": "Episode Pembersihan Kolam Renang dan Baju Renang / Aku Bahagia untukmu",
-      "duration": "24m",
-      "synopsis": "Saat Ume sampai di rumah, dia menemukan sosok mencurigakan—yang ternyata tak lain adalah adiknya, Sho Mizunoe! Sho, Arisu, dan Komaro terlibat dalam pertarungan sengit antara Ume dan yang lainnya. Apa yang terjadi disini!?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/AuNDMinFYPeiI0kje2lggPGakiQ.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37e89506-5d45-4de4-a33f-68ae86793a83%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37e89506-5d45-4de4-a33f-68ae86793a83%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/37e89506-5d45-4de4-a33f-68ae86793a83/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37e89506-5d45-4de4-a33f-68ae86793a83%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyDxHaqynD7QZe7rfrpeC7T3e2HMDkYGOWKNGx5r9viRBmKqKXxsHbfQSFJmouoWM33H5TrYC-tx8YiskNvpCFYADyP_4Wn34atU38q78UWNICKk3Od097ZI2eu3GfH2GxYXGQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyDxHaqynD7QZe7rfrpeC7T3e2HMDkYGOWKNGx5r9viRBmKqKXxsHbfQSFJmouoWM33H5TrYC-tx8YiskNvpCFYADyP_4Wn34atU38q78UWNICKk3Od097ZI2eu3GfH2GxYXGQ"
-        }
-      ]
-    },
-    {
-      "number": 4.0,
-      "title": "Komaro dan Kotak Sarannya / Rahasia Terui-senpai / Koki-chan dan Klub Musik Ringan / Pertemuan di Ruang Penyimpanan Gym!!",
-      "duration": "24m",
-      "synopsis": "OSIS menerima keluhan dari klub upacara minum teh Inggris bahwa klub musik terdekat terlalu berisik. Bukan instrumennya yang menyebabkan kebisingan, tapi sesuatu yang sedikit lebih sensual!?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/bovL8nJ9p66gGkh9JlHKPKewtkF.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff9d6852e-fb08-438f-8aaf-e2fb5cfaa310%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff9d6852e-fb08-438f-8aaf-e2fb5cfaa310%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/f9d6852e-fb08-438f-8aaf-e2fb5cfaa310/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff9d6852e-fb08-438f-8aaf-e2fb5cfaa310%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/jHCVbtkbm",
-          "embedUrl": "https://player.abyssplayer.com/jHCVbtkbm"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw6pZk8DxWsoB9tRyzbkzF0etSAjhrVDzDmw2vpmyXBGlUeJVm9tDQRLIryPEoYsNBmwlYM7rISKmw-YqR_ixTeLwl9eApn265ysCh0J2ai8aPFh_EA8SXudQw-G-BcIC9EdzIN",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw6pZk8DxWsoB9tRyzbkzF0etSAjhrVDzDmw2vpmyXBGlUeJVm9tDQRLIryPEoYsNBmwlYM7rISKmw-YqR_ixTeLwl9eApn265ysCh0J2ai8aPFh_EA8SXudQw-G-BcIC9EdzIN"
-        }
-      ]
-    },
-    {
-      "number": 5.0,
-      "title": "Retret Ikatan OSIS!! / Operasi Ume Tan-Tan! / Ume Membagikan Payungnya",
-      "duration": "24m",
-      "synopsis": "Ume dan Tan menyelinap untuk mempelajari Arisu, yang sifat aslinya masih menjadi misteri. Saat mereka melihat celah dan menggeledah barang-barang Arisu, dia tiba-tiba muncul kembali entah dari mana! Apa yang akan mereka lakukan sekarang!?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/y7z912TEqLT92V5tzVsg81SFTz4.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8413cc24-a34b-4b12-a8b7-d3e486ca3146%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8413cc24-a34b-4b12-a8b7-d3e486ca3146%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/8413cc24-a34b-4b12-a8b7-d3e486ca3146/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8413cc24-a34b-4b12-a8b7-d3e486ca3146%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/LNdqtXVSQ",
-          "embedUrl": "https://player.abyssplayer.com/LNdqtXVSQ"
-        }
-      ]
-    },
-    {
-      "number": 6.0,
-      "title": "Tersesat dalam Momen / Ume dan Hiratsuka-sensei / Sehari dalam Hidup Komaro",
-      "duration": "24m",
-      "synopsis": "Sebagai rasa terima kasih atas bantuan mereka, OSIS bergabung dengan klub upacara minum teh Inggris untuk salah satu kegiatan mereka. Hisako selesai di kamar kecil, dan dia mencoba kembali ke tempat duduknya tetapi tidak dapat membuka pintu toilet!?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/g1FKcBY33Gf505v2zgljPNTU53Q.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2a6bc1d9-4914-4a51-b593-2d83bfd63a6c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2a6bc1d9-4914-4a51-b593-2d83bfd63a6c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/2a6bc1d9-4914-4a51-b593-2d83bfd63a6c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2a6bc1d9-4914-4a51-b593-2d83bfd63a6c%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/ZrxbLWfOW",
-          "embedUrl": "https://player.abyssplayer.com/ZrxbLWfOW"
-        }
-      ]
-    },
-    {
-      "number": 7.0,
-      "title": "Tantangan Komaro",
-      "duration": "24m",
-      "synopsis": "Ada komentar di kotak saran! Melihat saran tersebut, Komaro menyarankan untuk menjual nasi kepal dengan harga terjangkau untuk para siswa. OSIS bergerak untuk memenuhi keinginan Komaro dan para siswa!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/cHM7uUYuctrjwww5D5DL2NY0zJz.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fae78f857-14d4-4eef-8399-4f6a67e428e0%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fae78f857-14d4-4eef-8399-4f6a67e428e0%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/ae78f857-14d4-4eef-8399-4f6a67e428e0/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fae78f857-14d4-4eef-8399-4f6a67e428e0%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/pT-gWJ6iW",
-          "embedUrl": "https://player.abyssplayer.com/pT-gWJ6iW"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwFoL1JKDL6IPnG_VMc0XKmUkdFsx-8Zw4pSuI21HrMPJQ7UO8wYX3ZOP8F70-W_qHyB-j6D89lMvcwT_eBi0ncxfLB5WH1JhZGOrRTf9ebdvbFHr6h43FIcIZQiW-zA5b5h78",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwFoL1JKDL6IPnG_VMc0XKmUkdFsx-8Zw4pSuI21HrMPJQ7UO8wYX3ZOP8F70-W_qHyB-j6D89lMvcwT_eBi0ncxfLB5WH1JhZGOrRTf9ebdvbFHr6h43FIcIZQiW-zA5b5h78"
-        }
-      ]
-    },
-    {
-      "number": 8.0,
-      "title": "Sehari dalam Kehidupan Satomi / Tugas Bersih-Bersih dan Payudara / Segera Sembuh! / Tuduhan Playboy Ume / Skema Tan / Dingin Sendirian, Hangat Bersama",
-      "duration": "24m",
-      "synopsis": "Pada suatu hari di musim dingin, Tan berhasil mencuri sejumlah uang dari Ume dengan dalih memberinya penghangat tangan! Arisu melihat ini dan berpikir ada sesuatu yang lebih dalam cerita ini, jadi dia dan Ume mulai mengikuti Tan kemana-mana!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/A0xJkHckzAGj0dZ1MKGz0kOgXC4.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F675ec747-08d8-4181-a97f-fd9b988ef016%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F675ec747-08d8-4181-a97f-fd9b988ef016%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/675ec747-08d8-4181-a97f-fd9b988ef016/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F675ec747-08d8-4181-a97f-fd9b988ef016%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 9.0,
-      "title": "Komaro dan Kebun Binatang / Arisu di No-Bra-Land",
-      "duration": "24m",
-      "synopsis": "Arisu berangkat ke sekolah tanpa mengenakan bra karena kesalahan yang dilakukan ibunya. Sialnya bagi Arisu, Tan juga berbuat macam-macam dengannya! Untuk menghukum Arisu, mereka memainkan \"hit-the-xxx!\"",
-      "thumbnail": "https://image.tmdb.org/t/p/original/wZJGzxE7UwdJNIWVd21fgDUbDrm.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F129e1c07-6ff1-46f5-ae53-87a643615244%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F129e1c07-6ff1-46f5-ae53-87a643615244%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/129e1c07-6ff1-46f5-ae53-87a643615244/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F129e1c07-6ff1-46f5-ae53-87a643615244%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 10.0,
-      "title": "Komaro dan Rasa Ramen / Pekerjaan Paruh Waktu Pertama Komaro / Perasaan Hisako yang Sebenarnya",
-      "duration": "24m",
-      "synopsis": "Komaro memutuskan untuk memulai pekerjaan paruh waktu. Dia menuju wawancara dengan penuh motivasi, mengingat nasihat Ume dan Arisu. Mungkin dengan sedikit motivasi yang terlalu banyak… semuanya sekarang tiba-tiba berubah menjadi kekacauan!?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5AYBUUds3wi7HWs3rJv6u8ofW0a.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50747618-ba25-47a3-a512-1c2b85e8f961%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50747618-ba25-47a3-a512-1c2b85e8f961%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/50747618-ba25-47a3-a512-1c2b85e8f961/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50747618-ba25-47a3-a512-1c2b85e8f961%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 11.0,
-      "title": "Perjalanan Pantai Musim Panas OSIS!",
-      "duration": "24m",
-      "synopsis": "Liburan musim panas yang telah lama ditunggu-tunggu! OSIS memutuskan untuk melakukan perjalanan pantai semalaman bersama! Mereka pikir mereka akan berganti pakaian renang dan pergi ke laut, tapi sepertinya ada yang aneh dengan Hisako!?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/d1pbjWFqotVf1IvN2TPybOpM3u1.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F206129d3-021a-4e82-9e8d-974a5ce524bb%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F206129d3-021a-4e82-9e8d-974a5ce524bb%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/206129d3-021a-4e82-9e8d-974a5ce524bb/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F206129d3-021a-4e82-9e8d-974a5ce524bb%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyIf9toiZXUDo-vSJ6pArk_wj6K4ZRWIQkTxwR25ZUpA9oqG0khlJ5xApl7JUn2pbKVF5i4znWck-DwP8n_TM49SGILXLTzdrTExLQAdLf9ELe7K4pc8rM0oZWDkUSigHOLqCY",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyIf9toiZXUDo-vSJ6pArk_wj6K4ZRWIQkTxwR25ZUpA9oqG0khlJ5xApl7JUn2pbKVF5i4znWck-DwP8n_TM49SGILXLTzdrTExLQAdLf9ELe7K4pc8rM0oZWDkUSigHOLqCY"
-        }
-      ]
-    },
-    {
-      "number": 12.0,
-      "title": "12 Seitokai ni mo Ana wa Aru! Episode 12 Subtitle Indonesia Sub December 26, 2026",
-      "duration": "24m",
-      "synopsis": "Seitokai ni mo Ana wa Aru! — 12 Seitokai ni mo Ana wa Aru! Episode 12 Subtitle Indonesia Sub December 26, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191656-xFHtxM8SUTdU.png",
-      "url": "https://draft.blogger.com/video.g?token=AD6v5dzYcSvCnzxd8uFTrEqQd9UW9yhM3u8x3QEDO63xeGb66QHxLepUwYrN7NbKsIOfBiB1gPTQ9X81PgEFfC3NX0TMj4Nf-u7JUgy31cl_xtf0OWU0an2uLPK3DJ-RTjI5j22LGgQ",
-      "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dzYcSvCnzxd8uFTrEqQd9UW9yhM3u8x3QEDO63xeGb66QHxLepUwYrN7NbKsIOfBiB1gPTQ9X81PgEFfC3NX0TMj4Nf-u7JUgy31cl_xtf0OWU0an2uLPK3DJ-RTjI5j22LGgQ",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://draft.blogger.com/video.g?token=AD6v5dzYcSvCnzxd8uFTrEqQd9UW9yhM3u8x3QEDO63xeGb66QHxLepUwYrN7NbKsIOfBiB1gPTQ9X81PgEFfC3NX0TMj4Nf-u7JUgy31cl_xtf0OWU0an2uLPK3DJ-RTjI5j22LGgQ",
-          "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dzYcSvCnzxd8uFTrEqQd9UW9yhM3u8x3QEDO63xeGb66QHxLepUwYrN7NbKsIOfBiB1gPTQ9X81PgEFfC3NX0TMj4Nf-u7JUgy31cl_xtf0OWU0an2uLPK3DJ-RTjI5j22LGgQ"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyw0lp9rPqurRtrQseq52Fx9TpykPJ3mJXzfidTmiBSwNHTXSl7A-kUhS7aMctnIzWnayBCoJqVGRLQWyWwEW2jABC4JZtPiku9Nu2M9dxxYXUGHAziuepkr_Xi4OCKCr7iRh-f&origin=",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyw0lp9rPqurRtrQseq52Fx9TpykPJ3mJXzfidTmiBSwNHTXSl7A-kUhS7aMctnIzWnayBCoJqVGRLQWyWwEW2jABC4JZtPiku9Nu2M9dxxYXUGHAziuepkr_Xi4OCKCr7iRh-f&origin="
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Juru Selamat Tan / Tujuh Misteri Akademi dan Patroli Malam Dewan / Komaro Hadir!",
+   "duration": "24m",
+   "synopsis": "Ume mampir ke ruang OSIS saat dia mengurus sesuatu di pagi hari. Dia kemudian menemukan seorang gadis muda berlumuran darah tergeletak di atas meja! Dan sepertinya gadis itu menjadi sangat dekat dengan Ume!?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/eHvSM57hE07nFUnq7aeK2aYX41w.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc9513bd6-c05e-4d83-a98a-980383008715%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc9513bd6-c05e-4d83-a98a-980383008715%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/c9513bd6-c05e-4d83-a98a-980383008715/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc9513bd6-c05e-4d83-a98a-980383008715%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyw1wnQjghrApgIYrUrk8UTH2lvn0r_FY6qVgQ-mbcDJweHbspuB9aykd725GOs2QDrZvqcb-CTt0txs9cXb97cdFV2TAaiYq1e3DRJiu6F6PdwyY_43gu7A1Gl6YyjtTn1NV0",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyw1wnQjghrApgIYrUrk8UTH2lvn0r_FY6qVgQ-mbcDJweHbspuB9aykd725GOs2QDrZvqcb-CTt0txs9cXb97cdFV2TAaiYq1e3DRJiu6F6PdwyY_43gu7A1Gl6YyjtTn1NV0"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Episode Pembersihan Kolam Renang dan Baju Renang / Aku Bahagia untukmu",
+   "duration": "24m",
+   "synopsis": "Saat Ume sampai di rumah, dia menemukan sosok mencurigakan—yang ternyata tak lain adalah adiknya, Sho Mizunoe! Sho, Arisu, dan Komaro terlibat dalam pertarungan sengit antara Ume dan yang lainnya. Apa yang terjadi disini!?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/AuNDMinFYPeiI0kje2lggPGakiQ.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37e89506-5d45-4de4-a33f-68ae86793a83%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37e89506-5d45-4de4-a33f-68ae86793a83%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/37e89506-5d45-4de4-a33f-68ae86793a83/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37e89506-5d45-4de4-a33f-68ae86793a83%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyDxHaqynD7QZe7rfrpeC7T3e2HMDkYGOWKNGx5r9viRBmKqKXxsHbfQSFJmouoWM33H5TrYC-tx8YiskNvpCFYADyP_4Wn34atU38q78UWNICKk3Od097ZI2eu3GfH2GxYXGQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyDxHaqynD7QZe7rfrpeC7T3e2HMDkYGOWKNGx5r9viRBmKqKXxsHbfQSFJmouoWM33H5TrYC-tx8YiskNvpCFYADyP_4Wn34atU38q78UWNICKk3Od097ZI2eu3GfH2GxYXGQ"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Komaro dan Kotak Sarannya / Rahasia Terui-senpai / Koki-chan dan Klub Musik Ringan / Pertemuan di Ruang Penyimpanan Gym!!",
+   "duration": "24m",
+   "synopsis": "OSIS menerima keluhan dari klub upacara minum teh Inggris bahwa klub musik terdekat terlalu berisik. Bukan instrumennya yang menyebabkan kebisingan, tapi sesuatu yang sedikit lebih sensual!?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/bovL8nJ9p66gGkh9JlHKPKewtkF.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff9d6852e-fb08-438f-8aaf-e2fb5cfaa310%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff9d6852e-fb08-438f-8aaf-e2fb5cfaa310%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/f9d6852e-fb08-438f-8aaf-e2fb5cfaa310/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff9d6852e-fb08-438f-8aaf-e2fb5cfaa310%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/jHCVbtkbm",
+     "embedUrl": "https://player.abyssplayer.com/jHCVbtkbm"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw6pZk8DxWsoB9tRyzbkzF0etSAjhrVDzDmw2vpmyXBGlUeJVm9tDQRLIryPEoYsNBmwlYM7rISKmw-YqR_ixTeLwl9eApn265ysCh0J2ai8aPFh_EA8SXudQw-G-BcIC9EdzIN",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw6pZk8DxWsoB9tRyzbkzF0etSAjhrVDzDmw2vpmyXBGlUeJVm9tDQRLIryPEoYsNBmwlYM7rISKmw-YqR_ixTeLwl9eApn265ysCh0J2ai8aPFh_EA8SXudQw-G-BcIC9EdzIN"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Retret Ikatan OSIS!! / Operasi Ume Tan-Tan! / Ume Membagikan Payungnya",
+   "duration": "24m",
+   "synopsis": "Ume dan Tan menyelinap untuk mempelajari Arisu, yang sifat aslinya masih menjadi misteri. Saat mereka melihat celah dan menggeledah barang-barang Arisu, dia tiba-tiba muncul kembali entah dari mana! Apa yang akan mereka lakukan sekarang!?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/y7z912TEqLT92V5tzVsg81SFTz4.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8413cc24-a34b-4b12-a8b7-d3e486ca3146%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8413cc24-a34b-4b12-a8b7-d3e486ca3146%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/8413cc24-a34b-4b12-a8b7-d3e486ca3146/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8413cc24-a34b-4b12-a8b7-d3e486ca3146%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/LNdqtXVSQ",
+     "embedUrl": "https://player.abyssplayer.com/LNdqtXVSQ"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Tersesat dalam Momen / Ume dan Hiratsuka-sensei / Sehari dalam Hidup Komaro",
+   "duration": "24m",
+   "synopsis": "Sebagai rasa terima kasih atas bantuan mereka, OSIS bergabung dengan klub upacara minum teh Inggris untuk salah satu kegiatan mereka. Hisako selesai di kamar kecil, dan dia mencoba kembali ke tempat duduknya tetapi tidak dapat membuka pintu toilet!?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/g1FKcBY33Gf505v2zgljPNTU53Q.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2a6bc1d9-4914-4a51-b593-2d83bfd63a6c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2a6bc1d9-4914-4a51-b593-2d83bfd63a6c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/2a6bc1d9-4914-4a51-b593-2d83bfd63a6c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2a6bc1d9-4914-4a51-b593-2d83bfd63a6c%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/ZrxbLWfOW",
+     "embedUrl": "https://player.abyssplayer.com/ZrxbLWfOW"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Tantangan Komaro",
+   "duration": "24m",
+   "synopsis": "Ada komentar di kotak saran! Melihat saran tersebut, Komaro menyarankan untuk menjual nasi kepal dengan harga terjangkau untuk para siswa. OSIS bergerak untuk memenuhi keinginan Komaro dan para siswa!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/cHM7uUYuctrjwww5D5DL2NY0zJz.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fae78f857-14d4-4eef-8399-4f6a67e428e0%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fae78f857-14d4-4eef-8399-4f6a67e428e0%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/ae78f857-14d4-4eef-8399-4f6a67e428e0/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fae78f857-14d4-4eef-8399-4f6a67e428e0%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/pT-gWJ6iW",
+     "embedUrl": "https://player.abyssplayer.com/pT-gWJ6iW"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwFoL1JKDL6IPnG_VMc0XKmUkdFsx-8Zw4pSuI21HrMPJQ7UO8wYX3ZOP8F70-W_qHyB-j6D89lMvcwT_eBi0ncxfLB5WH1JhZGOrRTf9ebdvbFHr6h43FIcIZQiW-zA5b5h78",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwFoL1JKDL6IPnG_VMc0XKmUkdFsx-8Zw4pSuI21HrMPJQ7UO8wYX3ZOP8F70-W_qHyB-j6D89lMvcwT_eBi0ncxfLB5WH1JhZGOrRTf9ebdvbFHr6h43FIcIZQiW-zA5b5h78"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Sehari dalam Kehidupan Satomi / Tugas Bersih-Bersih dan Payudara / Segera Sembuh! / Tuduhan Playboy Ume / Skema Tan / Dingin Sendirian, Hangat Bersama",
+   "duration": "24m",
+   "synopsis": "Pada suatu hari di musim dingin, Tan berhasil mencuri sejumlah uang dari Ume dengan dalih memberinya penghangat tangan! Arisu melihat ini dan berpikir ada sesuatu yang lebih dalam cerita ini, jadi dia dan Ume mulai mengikuti Tan kemana-mana!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/A0xJkHckzAGj0dZ1MKGz0kOgXC4.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F675ec747-08d8-4181-a97f-fd9b988ef016%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F675ec747-08d8-4181-a97f-fd9b988ef016%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/675ec747-08d8-4181-a97f-fd9b988ef016/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F675ec747-08d8-4181-a97f-fd9b988ef016%2Fplaylist.m3u8"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Komaro dan Kebun Binatang / Arisu di No-Bra-Land",
+   "duration": "24m",
+   "synopsis": "Arisu berangkat ke sekolah tanpa mengenakan bra karena kesalahan yang dilakukan ibunya. Sialnya bagi Arisu, Tan juga berbuat macam-macam dengannya! Untuk menghukum Arisu, mereka memainkan \"hit-the-xxx!\"",
+   "thumbnail": "https://image.tmdb.org/t/p/original/wZJGzxE7UwdJNIWVd21fgDUbDrm.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F129e1c07-6ff1-46f5-ae53-87a643615244%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F129e1c07-6ff1-46f5-ae53-87a643615244%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/129e1c07-6ff1-46f5-ae53-87a643615244/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F129e1c07-6ff1-46f5-ae53-87a643615244%2Fplaylist.m3u8"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Komaro dan Rasa Ramen / Pekerjaan Paruh Waktu Pertama Komaro / Perasaan Hisako yang Sebenarnya",
+   "duration": "24m",
+   "synopsis": "Komaro memutuskan untuk memulai pekerjaan paruh waktu. Dia menuju wawancara dengan penuh motivasi, mengingat nasihat Ume dan Arisu. Mungkin dengan sedikit motivasi yang terlalu banyak… semuanya sekarang tiba-tiba berubah menjadi kekacauan!?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5AYBUUds3wi7HWs3rJv6u8ofW0a.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50747618-ba25-47a3-a512-1c2b85e8f961%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50747618-ba25-47a3-a512-1c2b85e8f961%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/50747618-ba25-47a3-a512-1c2b85e8f961/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50747618-ba25-47a3-a512-1c2b85e8f961%2Fplaylist.m3u8"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Perjalanan Pantai Musim Panas OSIS!",
+   "duration": "24m",
+   "synopsis": "Liburan musim panas yang telah lama ditunggu-tunggu! OSIS memutuskan untuk melakukan perjalanan pantai semalaman bersama! Mereka pikir mereka akan berganti pakaian renang dan pergi ke laut, tapi sepertinya ada yang aneh dengan Hisako!?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/d1pbjWFqotVf1IvN2TPybOpM3u1.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F206129d3-021a-4e82-9e8d-974a5ce524bb%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F206129d3-021a-4e82-9e8d-974a5ce524bb%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/206129d3-021a-4e82-9e8d-974a5ce524bb/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F206129d3-021a-4e82-9e8d-974a5ce524bb%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyIf9toiZXUDo-vSJ6pArk_wj6K4ZRWIQkTxwR25ZUpA9oqG0khlJ5xApl7JUn2pbKVF5i4znWck-DwP8n_TM49SGILXLTzdrTExLQAdLf9ELe7K4pc8rM0oZWDkUSigHOLqCY",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyIf9toiZXUDo-vSJ6pArk_wj6K4ZRWIQkTxwR25ZUpA9oqG0khlJ5xApl7JUn2pbKVF5i4znWck-DwP8n_TM49SGILXLTzdrTExLQAdLf9ELe7K4pc8rM0oZWDkUSigHOLqCY"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "12 Seitokai ni mo Ana wa Aru! Episode 12 Subtitle Indonesia Sub December 26, 2026",
+   "duration": "24m",
+   "synopsis": "Seitokai ni mo Ana wa Aru! — 12 Seitokai ni mo Ana wa Aru! Episode 12 Subtitle Indonesia Sub December 26, 2026",
+   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191656-xFHtxM8SUTdU.png",
+   "url": "https://draft.blogger.com/video.g?token=AD6v5dzYcSvCnzxd8uFTrEqQd9UW9yhM3u8x3QEDO63xeGb66QHxLepUwYrN7NbKsIOfBiB1gPTQ9X81PgEFfC3NX0TMj4Nf-u7JUgy31cl_xtf0OWU0an2uLPK3DJ-RTjI5j22LGgQ",
+   "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dzYcSvCnzxd8uFTrEqQd9UW9yhM3u8x3QEDO63xeGb66QHxLepUwYrN7NbKsIOfBiB1gPTQ9X81PgEFfC3NX0TMj4Nf-u7JUgy31cl_xtf0OWU0an2uLPK3DJ-RTjI5j22LGgQ",
+   "servers": [
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://draft.blogger.com/video.g?token=AD6v5dzYcSvCnzxd8uFTrEqQd9UW9yhM3u8x3QEDO63xeGb66QHxLepUwYrN7NbKsIOfBiB1gPTQ9X81PgEFfC3NX0TMj4Nf-u7JUgy31cl_xtf0OWU0an2uLPK3DJ-RTjI5j22LGgQ",
+     "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dzYcSvCnzxd8uFTrEqQd9UW9yhM3u8x3QEDO63xeGb66QHxLepUwYrN7NbKsIOfBiB1gPTQ9X81PgEFfC3NX0TMj4Nf-u7JUgy31cl_xtf0OWU0an2uLPK3DJ-RTjI5j22LGgQ"
+    }
+   ]
+  }
+ ]
 }

@@ -1,611 +1,611 @@
 {
-  "id": "neko-to-ryuu",
-  "title": "Neko to Ryuu",
-  "total": 12,
-  "episodes": [
+ "id": "neko-to-ryuu",
+ "title": "Neko to Ryuu",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Kucing dan Naga",
+   "duration": "24m",
+   "synopsis": "Seekor naga melindungi kucing-kucing di hutan dari manusia yang kejam. Suatu hari, salah satu muridnya berteman dengan seorang anak laki-laki.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/gHF7zX41f5dMnJMuFm4jXOCQ5.jpg",
+   "url": "https://www.mp4upload.com/embed-ay2noa9en5re.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ay2noa9en5re.html",
+   "servers": [
     {
-      "number": 1.0,
-      "title": "Kucing dan Naga",
-      "duration": "24m",
-      "synopsis": "Seekor naga melindungi kucing-kucing di hutan dari manusia yang kejam. Suatu hari, salah satu muridnya berteman dengan seorang anak laki-laki.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/gHF7zX41f5dMnJMuFm4jXOCQ5.jpg",
-      "url": "https://www.mp4upload.com/embed-ay2noa9en5re.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ay2noa9en5re.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/video/2026/07/episode-154124-a3bf1d6f8ce799e2.mp4",
-          "embedUrl": "https://storage.animekita.org/video/2026/07/episode-154124-a3bf1d6f8ce799e2.mp4",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/ay2noa9en5re",
-          "embedUrl": "https://www.mp4upload.com/embed-ay2noa9en5re.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/jxwb79kqs5eq",
-          "embedUrl": "https://www.mp4upload.com/embed-jxwb79kqs5eq.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/9sfp14zufpyt",
-          "embedUrl": "https://www.mp4upload.com/embed-9sfp14zufpyt.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dysiT-kCSRO77eaRrYSIUl2bRc2dz_iAYsiNnfsMTyqgnPbCR9eD7NL1aA8VAMRnpm5qkwJMUWvLeHPnyECxiXSn5H9iTdiAtPokqk-E9KNLDKTIzlk96jkGUM_71z-jxnr6PDw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dysiT-kCSRO77eaRrYSIUl2bRc2dz_iAYsiNnfsMTyqgnPbCR9eD7NL1aA8VAMRnpm5qkwJMUWvLeHPnyECxiXSn5H9iTdiAtPokqk-E9KNLDKTIzlk96jkGUM_71z-jxnr6PDw",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/video/2026/07/episode-154124-a3bf1d6f8ce799e2.mp4",
+     "embedUrl": "https://storage.animekita.org/video/2026/07/episode-154124-a3bf1d6f8ce799e2.mp4",
+     "label": "720p HD",
+     "bitrate": ""
     },
     {
-      "number": 2.0,
-      "title": "Induk Kucing dan Gadis",
-      "duration": "24m",
-      "synopsis": "Mom Cat bertemu Anne Rossa, gadis yang memanggilnya di sekolah sihir.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/gRvIuDtYCmeStqpdXinlJnfasAM.jpg",
-      "url": "https://www.mp4upload.com/embed-meh8x0wwc7bo.html",
-      "embedUrl": "https://www.mp4upload.com/embed-meh8x0wwc7bo.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/video/2026/07/episode-154125-5eaec1e5b22301f3.mp4",
-          "embedUrl": "https://storage.animekita.org/video/2026/07/episode-154125-5eaec1e5b22301f3.mp4",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/meh8x0wwc7bo",
-          "embedUrl": "https://www.mp4upload.com/embed-meh8x0wwc7bo.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/or3urg1qtrt5",
-          "embedUrl": "https://www.mp4upload.com/embed-or3urg1qtrt5.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/ncxjmno7afx7",
-          "embedUrl": "https://www.mp4upload.com/embed-ncxjmno7afx7.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwem_Bu0ZaEZXwNjqQDlE-5bBJoinNhc6tXK1dbAo4enF0Bspr78eps_Q8ZYR9Lm2kNvl7No68JxRWh8TI9shtOJcweKIHPYWS8rZiuWAjXjxJHWPDTgoqlcthz4o7ZXm1quWqx",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwem_Bu0ZaEZXwNjqQDlE-5bBJoinNhc6tXK1dbAo4enF0Bspr78eps_Q8ZYR9Lm2kNvl7No68JxRWh8TI9shtOJcweKIHPYWS8rZiuWAjXjxJHWPDTgoqlcthz4o7ZXm1quWqx",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/ay2noa9en5re",
+     "embedUrl": "https://www.mp4upload.com/embed-ay2noa9en5re.html",
+     "bitrate": "",
+     "label": "1080p FHD"
     },
     {
-      "number": 3.0,
-      "title": "Anak Kucing dan Paman Bersayap",
-      "duration": "24m",
-      "synopsis": "Dragon terus membesarkan anak-anak kucing dan mengajari mereka berburu dan sihir, dan beberapa anak kucing hanyalah salah satu dari jenisnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/jkJBKoPgB7FeD8x2ujoz703TogB.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F70262099-bb38-41f0-859f-128d8825e56c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F70262099-bb38-41f0-859f-128d8825e56c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/70262099-bb38-41f0-859f-128d8825e56c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F70262099-bb38-41f0-859f-128d8825e56c%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/lemn7p2xhyow",
-          "embedUrl": "https://www.mp4upload.com/embed-lemn7p2xhyow.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/r6kcdg88zn9f",
-          "embedUrl": "https://www.mp4upload.com/embed-r6kcdg88zn9f.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/gh0puxue73l0",
-          "embedUrl": "https://www.mp4upload.com/embed-gh0puxue73l0.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxhsxuBnGDJHi_qVRaiW0f3Z8L9mXDA0Q3RBFXJ15fBDg2ZejKsOTtQPaAryhzObozrI_44V-eZ-e2qMgDUmUULzQCaO5PcdYxZKFSWi9oO_hgoVPkSV1E39PwZR3uFuttV_hM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxhsxuBnGDJHi_qVRaiW0f3Z8L9mXDA0Q3RBFXJ15fBDg2ZejKsOTtQPaAryhzObozrI_44V-eZ-e2qMgDUmUULzQCaO5PcdYxZKFSWi9oO_hgoVPkSV1E39PwZR3uFuttV_hM",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/jxwb79kqs5eq",
+     "embedUrl": "https://www.mp4upload.com/embed-jxwb79kqs5eq.html",
+     "label": "720p HD",
+     "bitrate": ""
     },
     {
-      "number": 4.0,
-      "title": "Kucing Hitam dan Pangeran",
-      "duration": "24m",
-      "synopsis": "Seekor kucing hitam bernama Kurobane bertemu dengan seorang pangeran manusia, Stan, yang ingin menjadi seorang petualang.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/6f00S0l2mT23juNZybx47Wg614u.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6f87b433-9b2f-4334-9c9b-c56d9fe26f8a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6f87b433-9b2f-4334-9c9b-c56d9fe26f8a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6f87b433-9b2f-4334-9c9b-c56d9fe26f8a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6f87b433-9b2f-4334-9c9b-c56d9fe26f8a%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/lrl8rg2qbxmk",
-          "embedUrl": "https://www.mp4upload.com/embed-lrl8rg2qbxmk.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/5pf59iizfcmg",
-          "embedUrl": "https://www.mp4upload.com/embed-5pf59iizfcmg.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/21r8pfnmlmpz",
-          "embedUrl": "https://www.mp4upload.com/embed-21r8pfnmlmpz.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxqlU4hFNlOPYk3dTs8DwpTIL_-HghF13JP2jbmqufQjksu3U19mRWUlqZJ74tluFcPZJ_MM48r_PD8zRCUGWeDGxplNQVENI9_WmAj99lTKg__esDIA7BlQuF_ZkLBOmdB7g",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqlU4hFNlOPYk3dTs8DwpTIL_-HghF13JP2jbmqufQjksu3U19mRWUlqZJ74tluFcPZJ_MM48r_PD8zRCUGWeDGxplNQVENI9_WmAj99lTKg__esDIA7BlQuF_ZkLBOmdB7g",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/9sfp14zufpyt",
+     "embedUrl": "https://www.mp4upload.com/embed-9sfp14zufpyt.html",
+     "bitrate": "",
+     "label": "480p SD"
     },
     {
-      "number": 5.0,
-      "title": "Kucing Putih dan Gadis",
-      "duration": "24m",
-      "synopsis": "Seekor kucing putih bernama Shirotae berteman dengan seorang gadis yatim piatu bernama Gallie, yang sangat buruk dalam berburu.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ojGWEXcSaePcgFQftxANAXEmvTS.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F199a5e20-563b-469d-8088-d319f260cd1d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F199a5e20-563b-469d-8088-d319f260cd1d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/199a5e20-563b-469d-8088-d319f260cd1d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F199a5e20-563b-469d-8088-d319f260cd1d%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/m0ft7qu0zl5j",
-          "embedUrl": "https://www.mp4upload.com/embed-m0ft7qu0zl5j.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/ese1ar1c5tbp",
-          "embedUrl": "https://www.mp4upload.com/embed-ese1ar1c5tbp.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/94cwz1897nse",
-          "embedUrl": "https://www.mp4upload.com/embed-94cwz1897nse.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw-pXYmQ_gCCX_EnRL9ViALgGaJPzsEI_v1WKFeDa5CvvY1CiH7Ah1FLlBPWZKLMflWf629fJ6NN-f_Nl5xsoa9Y-ybeiajP0HjAYdUUTY325aYXSSGmvfL_JET_pbbQVbWe2k",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw-pXYmQ_gCCX_EnRL9ViALgGaJPzsEI_v1WKFeDa5CvvY1CiH7Ah1FLlBPWZKLMflWf629fJ6NN-f_Nl5xsoa9Y-ybeiajP0HjAYdUUTY325aYXSSGmvfL_JET_pbbQVbWe2k",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 6.0,
-      "title": "Malam Buntut Rubah",
-      "duration": "24m",
-      "synopsis": "Ekor rubah jarang ditemukan di hutan, namun pernah ada seekor kucing yang membuat ladang buntut rubah di hutan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/loDlYS4RhvxDYBG5QvWFUsV0H7W.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6e0a257f-9411-4889-b6e9-88de58bf948c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6e0a257f-9411-4889-b6e9-88de58bf948c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6e0a257f-9411-4889-b6e9-88de58bf948c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6e0a257f-9411-4889-b6e9-88de58bf948c%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/x4nh1d99y3pn",
-          "embedUrl": "https://www.mp4upload.com/embed-x4nh1d99y3pn.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/dqvjivckz8za",
-          "embedUrl": "https://www.mp4upload.com/embed-dqvjivckz8za.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/g4zp6os9bm3e",
-          "embedUrl": "https://www.mp4upload.com/embed-g4zp6os9bm3e.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyFliBuDqSlKxehAzavaA408oKu98v-fm2DQ4fOSLHJsZfT3jkXqVSgDt2xh9ZN33iWm_GOeQYdl5lcMT1_bk88VcIUj8k_5gX_GHb2loJ1APPDVTdxaMZG3RjM7dd1rm1hifo",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyFliBuDqSlKxehAzavaA408oKu98v-fm2DQ4fOSLHJsZfT3jkXqVSgDt2xh9ZN33iWm_GOeQYdl5lcMT1_bk88VcIUj8k_5gX_GHb2loJ1APPDVTdxaMZG3RjM7dd1rm1hifo",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 7.0,
-      "title": "Kembalinya Induk Kucing",
-      "duration": "24m",
-      "synopsis": "Akhirnya, Induk Kucing bertemu kembali dengan Naga di hutan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/pLrup9oA84h2nDZNe0v7bBzypRR.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F176d79e7-f130-4da8-8c30-49b9eedcab19%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F176d79e7-f130-4da8-8c30-49b9eedcab19%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/176d79e7-f130-4da8-8c30-49b9eedcab19/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F176d79e7-f130-4da8-8c30-49b9eedcab19%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/3rwq8ebiq1qr",
-          "embedUrl": "https://www.mp4upload.com/embed-3rwq8ebiq1qr.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/0cq0q8h01qpv",
-          "embedUrl": "https://www.mp4upload.com/embed-0cq0q8h01qpv.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/8doqgpuehrkd",
-          "embedUrl": "https://www.mp4upload.com/embed-8doqgpuehrkd.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzum2e9JCvToyab300iLwHH_-wYV_W3PZvEEJr42CVUZx1M6r4YOMXwNbgQYgrlZ0UbFMIB8pW13no97wdy6KYGG89pvHC_TxyWuPBYa1tOmWVnHmgem3hO179vHkVZ_oF7lE_o",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzum2e9JCvToyab300iLwHH_-wYV_W3PZvEEJr42CVUZx1M6r4YOMXwNbgQYgrlZ0UbFMIB8pW13no97wdy6KYGG89pvHC_TxyWuPBYa1tOmWVnHmgem3hO179vHkVZ_oF7lE_o",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 8.0,
-      "title": "Kehidupan di Kota Kastil & Kucing Hitam dan Pangeran Petualang",
-      "duration": "24m",
-      "synopsis": "Haibuchi menjelajahi kota untuk menghabiskan waktu. Kemudian, Stan dan Kurobane mengikuti kelas.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/clEl71Ca1M79QITiPVAumFeI9fU.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feda7e007-44e7-46f7-b004-7ead631f7c9c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feda7e007-44e7-46f7-b004-7ead631f7c9c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/eda7e007-44e7-46f7-b004-7ead631f7c9c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feda7e007-44e7-46f7-b004-7ead631f7c9c%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/gf938xeeqixu",
-          "embedUrl": "https://www.mp4upload.com/embed-gf938xeeqixu.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/ks92s5fin1lk",
-          "embedUrl": "https://www.mp4upload.com/embed-ks92s5fin1lk.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/nafu5ve797zp",
-          "embedUrl": "https://www.mp4upload.com/embed-nafu5ve797zp.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dynkc61kxwpKPfWJwbjNsbHwDo0xWuHu-J8mMRdJl4zfvSNAZGvXHTHqgboDRi34z-qF-g7DUvpXVSE_5rmL0iyyv28yeJQ8AtjGfdhJlHk-wHFHvNgoNPd3HGopNQZFpkd-WQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dynkc61kxwpKPfWJwbjNsbHwDo0xWuHu-J8mMRdJl4zfvSNAZGvXHTHqgboDRi34z-qF-g7DUvpXVSE_5rmL0iyyv28yeJQ8AtjGfdhJlHk-wHFHvNgoNPd3HGopNQZFpkd-WQ",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 9.0,
-      "title": "Kucing Putih dan Gadis Malas",
-      "duration": "24m",
-      "synopsis": "Shirotae mencoba memotivasi Gallie untuk belajar sihir.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/2EbYfD8XbE8yMahMcHke1IIOsDH.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3ae3ca9e-2b4d-451b-9691-9fad651d4f65%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3ae3ca9e-2b4d-451b-9691-9fad651d4f65%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/3ae3ca9e-2b4d-451b-9691-9fad651d4f65/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3ae3ca9e-2b4d-451b-9691-9fad651d4f65%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/d0geen16kwjl",
-          "embedUrl": "https://www.mp4upload.com/embed-d0geen16kwjl.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/izzb2whqhg1r",
-          "embedUrl": "https://www.mp4upload.com/embed-izzb2whqhg1r.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/dra8m2enavrn",
-          "embedUrl": "https://www.mp4upload.com/embed-dra8m2enavrn.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyhlVnVPkkmMssq_EcGTSRM0VhsxIOQZCkHHThtztbzcLon7laS4Rgkv0ecIrj3qmI_NrO0sbqqUKcWu0wsokU6qKjqQF3YZG2BRHLt2bK3op2lNjySrfrdMux9RkawRmqeATvi",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyhlVnVPkkmMssq_EcGTSRM0VhsxIOQZCkHHThtztbzcLon7laS4Rgkv0ecIrj3qmI_NrO0sbqqUKcWu0wsokU6qKjqQF3YZG2BRHLt2bK3op2lNjySrfrdMux9RkawRmqeATvi",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 10.0,
-      "title": "Setan dan Naga dan Hari Ibu",
-      "duration": "24m",
-      "synopsis": "Naga dan Iblis Besar memutuskan untuk mengejutkan ibu mereka dengan hadiah di Hari Ibu.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/8LyS8lZJvQHgZ4mgeixQYEmiktT.jpg",
-      "url": "https://www.mp4upload.com/embed-pi9q2vrwrnnw.html",
-      "embedUrl": "https://www.mp4upload.com/embed-pi9q2vrwrnnw.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/zq8kvxxusfx6",
-          "embedUrl": "https://www.mp4upload.com/embed-zq8kvxxusfx6.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/1u6v6a5cduoq",
-          "embedUrl": "https://www.mp4upload.com/embed-1u6v6a5cduoq.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/pi9q2vrwrnnw",
-          "embedUrl": "https://www.mp4upload.com/embed-pi9q2vrwrnnw.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzpaoBwyruoaEwTax1d5k4Sj5zEnNOvKTImyrWnai26Gyq6I_bTokbPkjt2UjcDqFsMP6TP3oihlN4Dfnk-3p4q0K7D_hx3uqukPSn5w9PApN-ZdT1k0jf0cZxYhHU5EdyfDp4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzpaoBwyruoaEwTax1d5k4Sj5zEnNOvKTImyrWnai26Gyq6I_bTokbPkjt2UjcDqFsMP6TP3oihlN4Dfnk-3p4q0K7D_hx3uqukPSn5w9PApN-ZdT1k0jf0cZxYhHU5EdyfDp4",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 11.0,
-      "title": "Tempat Peristirahatan Terakhir",
-      "duration": "24m",
-      "synopsis": "Pompora mengunjungi teman-temannya dan mengingat kembali kehidupannya sebelum menemukan tempat peristirahatannya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/n4T8vAYpKCSKvrXgrnuq65im6PF.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc0ca8eda-1422-42e1-a400-4c8cf0cde42d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc0ca8eda-1422-42e1-a400-4c8cf0cde42d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/c0ca8eda-1422-42e1-a400-4c8cf0cde42d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc0ca8eda-1422-42e1-a400-4c8cf0cde42d%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/hprkzyrndhfd",
-          "embedUrl": "https://www.mp4upload.com/embed-hprkzyrndhfd.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/3zor8gtvcuhc",
-          "embedUrl": "https://www.mp4upload.com/embed-3zor8gtvcuhc.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/vgnba5mneya6",
-          "embedUrl": "https://www.mp4upload.com/embed-vgnba5mneya6.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyn64y659KpZsf7v47vIOgSZ2p5By29YuokP85ssQz7yuI8o1nBqYQpJ92mQz5pWmIjKW8yZmYljUX6AEOJTlIz277AfArmlgAXjgvqKOmpC5Vd1q6fgcqEqTvcQnCbYjc3HbCI",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyn64y659KpZsf7v47vIOgSZ2p5By29YuokP85ssQz7yuI8o1nBqYQpJ92mQz5pWmIjKW8yZmYljUX6AEOJTlIz277AfArmlgAXjgvqKOmpC5Vd1q6fgcqEqTvcQnCbYjc3HbCI",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 12.0,
-      "title": "Kucing dan Festival Ibu Kota Kerajaan",
-      "duration": "24m",
-      "synopsis": "Cat Dragon sedang menuju ke Royal Capital Festival, tapi dia tampak tidak bersemangat.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/9B9HZH7fQ3rYLVYSZEXMMnBjZ1z.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb1e9f6ba-ae89-415b-9ce1-d1d0fae26e0f%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb1e9f6ba-ae89-415b-9ce1-d1d0fae26e0f%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/b1e9f6ba-ae89-415b-9ce1-d1d0fae26e0f/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb1e9f6ba-ae89-415b-9ce1-d1d0fae26e0f%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/44xsyxwq63o7",
-          "embedUrl": "https://www.mp4upload.com/embed-44xsyxwq63o7.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/l5acravmm8nt",
-          "embedUrl": "https://www.mp4upload.com/embed-l5acravmm8nt.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/cwgx39e1ranb",
-          "embedUrl": "https://www.mp4upload.com/embed-cwgx39e1ranb.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwW55i-Q94l9howMTKH49hSdKqRSIre6VNf9l_fEDagiZ2bdOJevmgwgFnpezd9uolicShHSn_FmcJpCtYpcxsc838EepVhMAmBRqeCg7qsWJmpTzvHTqfLeJ3sUuQNAxHCmvs",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwW55i-Q94l9howMTKH49hSdKqRSIre6VNf9l_fEDagiZ2bdOJevmgwgFnpezd9uolicShHSn_FmcJpCtYpcxsc838EepVhMAmBRqeCg7qsWJmpTzvHTqfLeJ3sUuQNAxHCmvs",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dysiT-kCSRO77eaRrYSIUl2bRc2dz_iAYsiNnfsMTyqgnPbCR9eD7NL1aA8VAMRnpm5qkwJMUWvLeHPnyECxiXSn5H9iTdiAtPokqk-E9KNLDKTIzlk96jkGUM_71z-jxnr6PDw",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dysiT-kCSRO77eaRrYSIUl2bRc2dz_iAYsiNnfsMTyqgnPbCR9eD7NL1aA8VAMRnpm5qkwJMUWvLeHPnyECxiXSn5H9iTdiAtPokqk-E9KNLDKTIzlk96jkGUM_71z-jxnr6PDw",
+     "label": "720p HD",
+     "bitrate": ""
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Induk Kucing dan Gadis",
+   "duration": "24m",
+   "synopsis": "Mom Cat bertemu Anne Rossa, gadis yang memanggilnya di sekolah sihir.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/gRvIuDtYCmeStqpdXinlJnfasAM.jpg",
+   "url": "https://www.mp4upload.com/embed-meh8x0wwc7bo.html",
+   "embedUrl": "https://www.mp4upload.com/embed-meh8x0wwc7bo.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/video/2026/07/episode-154125-5eaec1e5b22301f3.mp4",
+     "embedUrl": "https://storage.animekita.org/video/2026/07/episode-154125-5eaec1e5b22301f3.mp4",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/meh8x0wwc7bo",
+     "embedUrl": "https://www.mp4upload.com/embed-meh8x0wwc7bo.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/or3urg1qtrt5",
+     "embedUrl": "https://www.mp4upload.com/embed-or3urg1qtrt5.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/ncxjmno7afx7",
+     "embedUrl": "https://www.mp4upload.com/embed-ncxjmno7afx7.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwem_Bu0ZaEZXwNjqQDlE-5bBJoinNhc6tXK1dbAo4enF0Bspr78eps_Q8ZYR9Lm2kNvl7No68JxRWh8TI9shtOJcweKIHPYWS8rZiuWAjXjxJHWPDTgoqlcthz4o7ZXm1quWqx",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwem_Bu0ZaEZXwNjqQDlE-5bBJoinNhc6tXK1dbAo4enF0Bspr78eps_Q8ZYR9Lm2kNvl7No68JxRWh8TI9shtOJcweKIHPYWS8rZiuWAjXjxJHWPDTgoqlcthz4o7ZXm1quWqx",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Anak Kucing dan Paman Bersayap",
+   "duration": "24m",
+   "synopsis": "Dragon terus membesarkan anak-anak kucing dan mengajari mereka berburu dan sihir, dan beberapa anak kucing hanyalah salah satu dari jenisnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/jkJBKoPgB7FeD8x2ujoz703TogB.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F70262099-bb38-41f0-859f-128d8825e56c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F70262099-bb38-41f0-859f-128d8825e56c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/70262099-bb38-41f0-859f-128d8825e56c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F70262099-bb38-41f0-859f-128d8825e56c%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/lemn7p2xhyow",
+     "embedUrl": "https://www.mp4upload.com/embed-lemn7p2xhyow.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/r6kcdg88zn9f",
+     "embedUrl": "https://www.mp4upload.com/embed-r6kcdg88zn9f.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/gh0puxue73l0",
+     "embedUrl": "https://www.mp4upload.com/embed-gh0puxue73l0.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxhsxuBnGDJHi_qVRaiW0f3Z8L9mXDA0Q3RBFXJ15fBDg2ZejKsOTtQPaAryhzObozrI_44V-eZ-e2qMgDUmUULzQCaO5PcdYxZKFSWi9oO_hgoVPkSV1E39PwZR3uFuttV_hM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxhsxuBnGDJHi_qVRaiW0f3Z8L9mXDA0Q3RBFXJ15fBDg2ZejKsOTtQPaAryhzObozrI_44V-eZ-e2qMgDUmUULzQCaO5PcdYxZKFSWi9oO_hgoVPkSV1E39PwZR3uFuttV_hM",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Kucing Hitam dan Pangeran",
+   "duration": "24m",
+   "synopsis": "Seekor kucing hitam bernama Kurobane bertemu dengan seorang pangeran manusia, Stan, yang ingin menjadi seorang petualang.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/6f00S0l2mT23juNZybx47Wg614u.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6f87b433-9b2f-4334-9c9b-c56d9fe26f8a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6f87b433-9b2f-4334-9c9b-c56d9fe26f8a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6f87b433-9b2f-4334-9c9b-c56d9fe26f8a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6f87b433-9b2f-4334-9c9b-c56d9fe26f8a%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/lrl8rg2qbxmk",
+     "embedUrl": "https://www.mp4upload.com/embed-lrl8rg2qbxmk.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/5pf59iizfcmg",
+     "embedUrl": "https://www.mp4upload.com/embed-5pf59iizfcmg.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/21r8pfnmlmpz",
+     "embedUrl": "https://www.mp4upload.com/embed-21r8pfnmlmpz.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxqlU4hFNlOPYk3dTs8DwpTIL_-HghF13JP2jbmqufQjksu3U19mRWUlqZJ74tluFcPZJ_MM48r_PD8zRCUGWeDGxplNQVENI9_WmAj99lTKg__esDIA7BlQuF_ZkLBOmdB7g",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqlU4hFNlOPYk3dTs8DwpTIL_-HghF13JP2jbmqufQjksu3U19mRWUlqZJ74tluFcPZJ_MM48r_PD8zRCUGWeDGxplNQVENI9_WmAj99lTKg__esDIA7BlQuF_ZkLBOmdB7g",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Kucing Putih dan Gadis",
+   "duration": "24m",
+   "synopsis": "Seekor kucing putih bernama Shirotae berteman dengan seorang gadis yatim piatu bernama Gallie, yang sangat buruk dalam berburu.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ojGWEXcSaePcgFQftxANAXEmvTS.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F199a5e20-563b-469d-8088-d319f260cd1d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F199a5e20-563b-469d-8088-d319f260cd1d%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/199a5e20-563b-469d-8088-d319f260cd1d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F199a5e20-563b-469d-8088-d319f260cd1d%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/m0ft7qu0zl5j",
+     "embedUrl": "https://www.mp4upload.com/embed-m0ft7qu0zl5j.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/ese1ar1c5tbp",
+     "embedUrl": "https://www.mp4upload.com/embed-ese1ar1c5tbp.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/94cwz1897nse",
+     "embedUrl": "https://www.mp4upload.com/embed-94cwz1897nse.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw-pXYmQ_gCCX_EnRL9ViALgGaJPzsEI_v1WKFeDa5CvvY1CiH7Ah1FLlBPWZKLMflWf629fJ6NN-f_Nl5xsoa9Y-ybeiajP0HjAYdUUTY325aYXSSGmvfL_JET_pbbQVbWe2k",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw-pXYmQ_gCCX_EnRL9ViALgGaJPzsEI_v1WKFeDa5CvvY1CiH7Ah1FLlBPWZKLMflWf629fJ6NN-f_Nl5xsoa9Y-ybeiajP0HjAYdUUTY325aYXSSGmvfL_JET_pbbQVbWe2k",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Malam Buntut Rubah",
+   "duration": "24m",
+   "synopsis": "Ekor rubah jarang ditemukan di hutan, namun pernah ada seekor kucing yang membuat ladang buntut rubah di hutan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/loDlYS4RhvxDYBG5QvWFUsV0H7W.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6e0a257f-9411-4889-b6e9-88de58bf948c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6e0a257f-9411-4889-b6e9-88de58bf948c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6e0a257f-9411-4889-b6e9-88de58bf948c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6e0a257f-9411-4889-b6e9-88de58bf948c%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/x4nh1d99y3pn",
+     "embedUrl": "https://www.mp4upload.com/embed-x4nh1d99y3pn.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/dqvjivckz8za",
+     "embedUrl": "https://www.mp4upload.com/embed-dqvjivckz8za.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/g4zp6os9bm3e",
+     "embedUrl": "https://www.mp4upload.com/embed-g4zp6os9bm3e.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyFliBuDqSlKxehAzavaA408oKu98v-fm2DQ4fOSLHJsZfT3jkXqVSgDt2xh9ZN33iWm_GOeQYdl5lcMT1_bk88VcIUj8k_5gX_GHb2loJ1APPDVTdxaMZG3RjM7dd1rm1hifo",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyFliBuDqSlKxehAzavaA408oKu98v-fm2DQ4fOSLHJsZfT3jkXqVSgDt2xh9ZN33iWm_GOeQYdl5lcMT1_bk88VcIUj8k_5gX_GHb2loJ1APPDVTdxaMZG3RjM7dd1rm1hifo",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Kembalinya Induk Kucing",
+   "duration": "24m",
+   "synopsis": "Akhirnya, Induk Kucing bertemu kembali dengan Naga di hutan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/pLrup9oA84h2nDZNe0v7bBzypRR.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F176d79e7-f130-4da8-8c30-49b9eedcab19%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F176d79e7-f130-4da8-8c30-49b9eedcab19%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/176d79e7-f130-4da8-8c30-49b9eedcab19/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F176d79e7-f130-4da8-8c30-49b9eedcab19%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/3rwq8ebiq1qr",
+     "embedUrl": "https://www.mp4upload.com/embed-3rwq8ebiq1qr.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/0cq0q8h01qpv",
+     "embedUrl": "https://www.mp4upload.com/embed-0cq0q8h01qpv.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/8doqgpuehrkd",
+     "embedUrl": "https://www.mp4upload.com/embed-8doqgpuehrkd.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzum2e9JCvToyab300iLwHH_-wYV_W3PZvEEJr42CVUZx1M6r4YOMXwNbgQYgrlZ0UbFMIB8pW13no97wdy6KYGG89pvHC_TxyWuPBYa1tOmWVnHmgem3hO179vHkVZ_oF7lE_o",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzum2e9JCvToyab300iLwHH_-wYV_W3PZvEEJr42CVUZx1M6r4YOMXwNbgQYgrlZ0UbFMIB8pW13no97wdy6KYGG89pvHC_TxyWuPBYa1tOmWVnHmgem3hO179vHkVZ_oF7lE_o",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Kehidupan di Kota Kastil & Kucing Hitam dan Pangeran Petualang",
+   "duration": "24m",
+   "synopsis": "Haibuchi menjelajahi kota untuk menghabiskan waktu. Kemudian, Stan dan Kurobane mengikuti kelas.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/clEl71Ca1M79QITiPVAumFeI9fU.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feda7e007-44e7-46f7-b004-7ead631f7c9c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feda7e007-44e7-46f7-b004-7ead631f7c9c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/eda7e007-44e7-46f7-b004-7ead631f7c9c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feda7e007-44e7-46f7-b004-7ead631f7c9c%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/gf938xeeqixu",
+     "embedUrl": "https://www.mp4upload.com/embed-gf938xeeqixu.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/ks92s5fin1lk",
+     "embedUrl": "https://www.mp4upload.com/embed-ks92s5fin1lk.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/nafu5ve797zp",
+     "embedUrl": "https://www.mp4upload.com/embed-nafu5ve797zp.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dynkc61kxwpKPfWJwbjNsbHwDo0xWuHu-J8mMRdJl4zfvSNAZGvXHTHqgboDRi34z-qF-g7DUvpXVSE_5rmL0iyyv28yeJQ8AtjGfdhJlHk-wHFHvNgoNPd3HGopNQZFpkd-WQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dynkc61kxwpKPfWJwbjNsbHwDo0xWuHu-J8mMRdJl4zfvSNAZGvXHTHqgboDRi34z-qF-g7DUvpXVSE_5rmL0iyyv28yeJQ8AtjGfdhJlHk-wHFHvNgoNPd3HGopNQZFpkd-WQ",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Kucing Putih dan Gadis Malas",
+   "duration": "24m",
+   "synopsis": "Shirotae mencoba memotivasi Gallie untuk belajar sihir.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/2EbYfD8XbE8yMahMcHke1IIOsDH.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3ae3ca9e-2b4d-451b-9691-9fad651d4f65%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3ae3ca9e-2b4d-451b-9691-9fad651d4f65%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/3ae3ca9e-2b4d-451b-9691-9fad651d4f65/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3ae3ca9e-2b4d-451b-9691-9fad651d4f65%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/d0geen16kwjl",
+     "embedUrl": "https://www.mp4upload.com/embed-d0geen16kwjl.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/izzb2whqhg1r",
+     "embedUrl": "https://www.mp4upload.com/embed-izzb2whqhg1r.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/dra8m2enavrn",
+     "embedUrl": "https://www.mp4upload.com/embed-dra8m2enavrn.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyhlVnVPkkmMssq_EcGTSRM0VhsxIOQZCkHHThtztbzcLon7laS4Rgkv0ecIrj3qmI_NrO0sbqqUKcWu0wsokU6qKjqQF3YZG2BRHLt2bK3op2lNjySrfrdMux9RkawRmqeATvi",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyhlVnVPkkmMssq_EcGTSRM0VhsxIOQZCkHHThtztbzcLon7laS4Rgkv0ecIrj3qmI_NrO0sbqqUKcWu0wsokU6qKjqQF3YZG2BRHLt2bK3op2lNjySrfrdMux9RkawRmqeATvi",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Setan dan Naga dan Hari Ibu",
+   "duration": "24m",
+   "synopsis": "Naga dan Iblis Besar memutuskan untuk mengejutkan ibu mereka dengan hadiah di Hari Ibu.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/8LyS8lZJvQHgZ4mgeixQYEmiktT.jpg",
+   "url": "https://www.mp4upload.com/embed-pi9q2vrwrnnw.html",
+   "embedUrl": "https://www.mp4upload.com/embed-pi9q2vrwrnnw.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/zq8kvxxusfx6",
+     "embedUrl": "https://www.mp4upload.com/embed-zq8kvxxusfx6.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/1u6v6a5cduoq",
+     "embedUrl": "https://www.mp4upload.com/embed-1u6v6a5cduoq.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/pi9q2vrwrnnw",
+     "embedUrl": "https://www.mp4upload.com/embed-pi9q2vrwrnnw.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzpaoBwyruoaEwTax1d5k4Sj5zEnNOvKTImyrWnai26Gyq6I_bTokbPkjt2UjcDqFsMP6TP3oihlN4Dfnk-3p4q0K7D_hx3uqukPSn5w9PApN-ZdT1k0jf0cZxYhHU5EdyfDp4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzpaoBwyruoaEwTax1d5k4Sj5zEnNOvKTImyrWnai26Gyq6I_bTokbPkjt2UjcDqFsMP6TP3oihlN4Dfnk-3p4q0K7D_hx3uqukPSn5w9PApN-ZdT1k0jf0cZxYhHU5EdyfDp4",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Tempat Peristirahatan Terakhir",
+   "duration": "24m",
+   "synopsis": "Pompora mengunjungi teman-temannya dan mengingat kembali kehidupannya sebelum menemukan tempat peristirahatannya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/n4T8vAYpKCSKvrXgrnuq65im6PF.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc0ca8eda-1422-42e1-a400-4c8cf0cde42d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc0ca8eda-1422-42e1-a400-4c8cf0cde42d%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/c0ca8eda-1422-42e1-a400-4c8cf0cde42d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc0ca8eda-1422-42e1-a400-4c8cf0cde42d%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/hprkzyrndhfd",
+     "embedUrl": "https://www.mp4upload.com/embed-hprkzyrndhfd.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/3zor8gtvcuhc",
+     "embedUrl": "https://www.mp4upload.com/embed-3zor8gtvcuhc.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/vgnba5mneya6",
+     "embedUrl": "https://www.mp4upload.com/embed-vgnba5mneya6.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyn64y659KpZsf7v47vIOgSZ2p5By29YuokP85ssQz7yuI8o1nBqYQpJ92mQz5pWmIjKW8yZmYljUX6AEOJTlIz277AfArmlgAXjgvqKOmpC5Vd1q6fgcqEqTvcQnCbYjc3HbCI",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyn64y659KpZsf7v47vIOgSZ2p5By29YuokP85ssQz7yuI8o1nBqYQpJ92mQz5pWmIjKW8yZmYljUX6AEOJTlIz277AfArmlgAXjgvqKOmpC5Vd1q6fgcqEqTvcQnCbYjc3HbCI",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Kucing dan Festival Ibu Kota Kerajaan",
+   "duration": "24m",
+   "synopsis": "Cat Dragon sedang menuju ke Royal Capital Festival, tapi dia tampak tidak bersemangat.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/9B9HZH7fQ3rYLVYSZEXMMnBjZ1z.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb1e9f6ba-ae89-415b-9ce1-d1d0fae26e0f%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb1e9f6ba-ae89-415b-9ce1-d1d0fae26e0f%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/b1e9f6ba-ae89-415b-9ce1-d1d0fae26e0f/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb1e9f6ba-ae89-415b-9ce1-d1d0fae26e0f%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/44xsyxwq63o7",
+     "embedUrl": "https://www.mp4upload.com/embed-44xsyxwq63o7.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/l5acravmm8nt",
+     "embedUrl": "https://www.mp4upload.com/embed-l5acravmm8nt.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/cwgx39e1ranb",
+     "embedUrl": "https://www.mp4upload.com/embed-cwgx39e1ranb.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwW55i-Q94l9howMTKH49hSdKqRSIre6VNf9l_fEDagiZ2bdOJevmgwgFnpezd9uolicShHSn_FmcJpCtYpcxsc838EepVhMAmBRqeCg7qsWJmpTzvHTqfLeJ3sUuQNAxHCmvs",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwW55i-Q94l9howMTKH49hSdKqRSIre6VNf9l_fEDagiZ2bdOJevmgwgFnpezd9uolicShHSn_FmcJpCtYpcxsc838EepVhMAmBRqeCg7qsWJmpTzvHTqfLeJ3sUuQNAxHCmvs",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  }
+ ]
 }

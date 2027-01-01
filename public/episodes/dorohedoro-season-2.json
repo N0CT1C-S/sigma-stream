@@ -1,568 +1,560 @@
 {
-  "id": "dorohedoro-season-2",
-  "title": "Dorohedoro Season 2",
-  "total": 11,
-  "episodes": [
+ "id": "dorohedoro-season-2",
+ "title": "Dorohedoro Season 2",
+ "total": 11,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Mari Gunakan Sumber Daya Kita Dengan Hati-hati / Horor! Tarian Pembantaian Rumah Berdarah",
+   "duration": "26m",
+   "synopsis": "Sepertinya Risu pergi ke kota Berith untuk mencari tempat persembunyian Cross-Eyes! Orang-orang Cross-Eye itu hidup cukup sederhana, lho.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/sa27UhRUAkx45sGPPj8HPWeNkaz.jpg",
+   "url": "https://www.mp4upload.com/embed-pjb91m96vb65.html",
+   "embedUrl": "https://www.mp4upload.com/embed-pjb91m96vb65.html",
+   "servers": [
     {
-      "number": 1.0,
-      "title": "Mari Gunakan Sumber Daya Kita Dengan Hati-hati / Horor! Tarian Pembantaian Rumah Berdarah",
-      "duration": "26m",
-      "synopsis": "Sepertinya Risu pergi ke kota Berith untuk mencari tempat persembunyian Cross-Eyes! Orang-orang Cross-Eye itu hidup cukup sederhana, lho.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/sa27UhRUAkx45sGPPj8HPWeNkaz.jpg",
-      "url": "https://www.mp4upload.com/embed-pjb91m96vb65.html",
-      "embedUrl": "https://www.mp4upload.com/embed-pjb91m96vb65.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/c14e-1775102921693.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/c14e-1775102921693.mp4",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/pjb91m96vb65",
-          "embedUrl": "https://www.mp4upload.com/embed-pjb91m96vb65.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/36goapvfqhbz",
-          "embedUrl": "https://www.mp4upload.com/embed-36goapvfqhbz.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/8xh8gnkasvbo",
-          "embedUrl": "https://www.mp4upload.com/embed-8xh8gnkasvbo.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzfnHU44RUu89Sj-rFaFLRxaPks45dWTTVuDeXidtfE4g0gNAv8yjgZdHizXt90Cnj34HUNsG2cDyfUOBDPeCQYPa1IZFQXAv8sLRt8hlSYEjhsqyS_ALU7sy7p0yav4amWf2g&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzfnHU44RUu89Sj-rFaFLRxaPks45dWTTVuDeXidtfE4g0gNAv8yjgZdHizXt90Cnj34HUNsG2cDyfUOBDPeCQYPa1IZFQXAv8sLRt8hlSYEjhsqyS_ALU7sy7p0yav4amWf2g&origin=",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/c14e-1775102921693.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/c14e-1775102921693.mp4",
+     "label": "720p HD",
+     "bitrate": ""
     },
     {
-      "number": 2.0,
-      "title": "MEOTO ZENZAI / MASTEMA SUBNADE / KISAH TRAGIS MATA SILIP",
-      "duration": "26m",
-      "synopsis": "Pertarungan memanas saat Shin dan Noi berjuang demi nyawa mereka. Caiman dan Nikaido mendapati diri mereka diikuti saat mereka menjelajahi kota bawah tanah yang ramai.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/eYrkuWDRBB6ou8mEslr29Zgya83.jpg",
-      "url": "https://www.mp4upload.com/embed-eqgpdem5iwkp.html",
-      "embedUrl": "https://www.mp4upload.com/embed-eqgpdem5iwkp.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/1342-1775143587201.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/1342-1775143587201.mp4",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/eqgpdem5iwkp",
-          "embedUrl": "https://www.mp4upload.com/embed-eqgpdem5iwkp.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/lu4o5qn72j3u",
-          "embedUrl": "https://www.mp4upload.com/embed-lu4o5qn72j3u.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/nlskozps75jg",
-          "embedUrl": "https://www.mp4upload.com/embed-nlskozps75jg.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzDhrY6hS92bTsMC4-keLzljjcjrDjpeeVGnk0PBRuq5_ObIp34fefqUridIlrPOd0etZaI-4qqdjwRq0FLL9s0riJ7stW66rxhJTxH8TUGCuM89aJ7QNiGHKdVOWd_SoM_BSM&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzDhrY6hS92bTsMC4-keLzljjcjrDjpeeVGnk0PBRuq5_ObIp34fefqUridIlrPOd0etZaI-4qqdjwRq0FLL9s0riJ7stW66rxhJTxH8TUGCuM89aJ7QNiGHKdVOWd_SoM_BSM&origin=",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/pjb91m96vb65",
+     "embedUrl": "https://www.mp4upload.com/embed-pjb91m96vb65.html",
+     "bitrate": "",
+     "label": "1080p FHD"
     },
     {
-      "number": 3.0,
-      "title": "SWEET HOME / REMAJA BERSINAR / KENANGAN TERUS BERPUTAR-PUTAR / KEMBALI RUMAH",
-      "duration": "26m",
-      "synopsis": "Ebisu mendapatkan kembali ingatannya setelah memakan produk baru En. Sementara itu, Caiman mengalami kilas balik yang kejam dan Kasukabe menggali kuburan di dalam Lubang.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/8WCQqCGEx3cL6jSM93GicxNXq9p.jpg",
-      "url": "https://www.mp4upload.com/embed-izf9dc642gf0.html",
-      "embedUrl": "https://www.mp4upload.com/embed-izf9dc642gf0.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/65f0-1775232901568.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/65f0-1775232901568.mp4",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/izf9dc642gf0",
-          "embedUrl": "https://www.mp4upload.com/embed-izf9dc642gf0.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/b1kuijnug665",
-          "embedUrl": "https://www.mp4upload.com/embed-b1kuijnug665.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/2lk0hr9fgw4w",
-          "embedUrl": "https://www.mp4upload.com/embed-2lk0hr9fgw4w.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwImbTcR1Ul5Oxu4s8uKSVeT-Be3sExp4dUGD4L4qJ7eTkp2dA9pgfA8foKRntgfvtwCBOPrUaXt2yDS-5iE0_FDovKu--rb_rnE8dElfzM4sZ5ELDW-KEDDT3kcVHcS9uWTj8I&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwImbTcR1Ul5Oxu4s8uKSVeT-Be3sExp4dUGD4L4qJ7eTkp2dA9pgfA8foKRntgfvtwCBOPrUaXt2yDS-5iE0_FDovKu--rb_rnE8dElfzM4sZ5ELDW-KEDDT3kcVHcS9uWTj8I&origin=",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/36goapvfqhbz",
+     "embedUrl": "https://www.mp4upload.com/embed-36goapvfqhbz.html",
+     "label": "720p HD",
+     "bitrate": ""
     },
     {
-      "number": 4.0,
-      "title": "KUMBANG EMAS ADALAH PENJAGA KAYA / LUCU / PINTU KE MASA LALU",
-      "duration": "24m",
-      "synopsis": "Jadi geng Cross-Eyes mengira mereka akan membuat pembunuhan pemilik rumah terlihat seperti bunuh diri, ya? Sedangkan Asu yang berani menyembunyikan sesuatu dariku, aku pastikan dia membayarnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/1PkWmwdbtPVGfaPe7jPZxL6cNAJ.jpg",
-      "url": "https://www.mp4upload.com/embed-29mtddv5ps3k.html",
-      "embedUrl": "https://www.mp4upload.com/embed-29mtddv5ps3k.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/bc49-1775665378769.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/bc49-1775665378769.mp4",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/29mtddv5ps3k",
-          "embedUrl": "https://www.mp4upload.com/embed-29mtddv5ps3k.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/p30hakwfkccm",
-          "embedUrl": "https://www.mp4upload.com/embed-p30hakwfkccm.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/hhzr4jqt42qh",
-          "embedUrl": "https://www.mp4upload.com/embed-hhzr4jqt42qh.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzjQdz-osmlS960yu-KLyS1HIdXhXMRrJQI4tHxu9920Qv9BRT_N6irHFnfh-6dkRf_zNFq71JxU6JdBKr4cgVUN02aJgABH7l5DjcaDC6sAqrSt-iwcgKK16LBy5m_BrOWVfo&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzjQdz-osmlS960yu-KLyS1HIdXhXMRrJQI4tHxu9920Qv9BRT_N6irHFnfh-6dkRf_zNFq71JxU6JdBKr4cgVUN02aJgABH7l5DjcaDC6sAqrSt-iwcgKK16LBy5m_BrOWVfo&origin=",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/8xh8gnkasvbo",
+     "embedUrl": "https://www.mp4upload.com/embed-8xh8gnkasvbo.html",
+     "label": "480p SD",
+     "bitrate": ""
     },
     {
-      "number": 5.0,
-      "title": "PERTEMUAN DALAM HUJAN / TEMAN PERJALANAN / MALAM TERAKHIR UNTUK DUA",
-      "duration": "25m",
-      "synopsis": "Sepertinya ingatan Ebisu kembali, berkat memakan beberapa jamur aneh, dan sekarang dia sangat ingin kembali ke rumah orang tuanya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/jCTymybqm48wv7yYPGJibJKpELR.jpg",
-      "url": "https://www.mp4upload.com/embed-djyxmive39lx.html",
-      "embedUrl": "https://www.mp4upload.com/embed-djyxmive39lx.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/bed7-1776270222566.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/bed7-1776270222566.mp4",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/djyxmive39lx",
-          "embedUrl": "https://www.mp4upload.com/embed-djyxmive39lx.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/0lg92x2c28v2",
-          "embedUrl": "https://www.mp4upload.com/embed-0lg92x2c28v2.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/j2j5pbyho4zu",
-          "embedUrl": "https://www.mp4upload.com/embed-j2j5pbyho4zu.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwlzC9LNq84OtKFpa9icGe2e7i4W9yfK5RR7XXQ0WVZfqRvD6LKHtE77dgUlI0VRWEUPEOoX05aYsjWmlaJviVPtsQmI4yX1p0XUVy3ILDaOgBBTmNozGWl1oxbl5EaFndJC0Ux",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwlzC9LNq84OtKFpa9icGe2e7i4W9yfK5RR7XXQ0WVZfqRvD6LKHtE77dgUlI0VRWEUPEOoX05aYsjWmlaJviVPtsQmI4yX1p0XUVy3ILDaOgBBTmNozGWl1oxbl5EaFndJC0Ux",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 6.0,
-      "title": "SELAMAT DATANG, CAIMAN / GELEMBUNG MEMORI",
-      "duration": "25m",
-      "synopsis": "En telah menemukan si kadal dan Nikaido, dan mereka berusaha keras. Sementara itu, para anggota Cross-Eyes sedang duduk-duduk bertukar cerita tentang bos mereka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/k7czt5b867KEseSUMKEfJu931Kp.jpg",
-      "url": "https://www.mp4upload.com/embed-cokw1ta9sh1s.html",
-      "embedUrl": "https://www.mp4upload.com/embed-cokw1ta9sh1s.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/cc46-1776874021360.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/cc46-1776874021360.mp4",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/cokw1ta9sh1s",
-          "embedUrl": "https://www.mp4upload.com/embed-cokw1ta9sh1s.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/lshlxp7200q8",
-          "embedUrl": "https://www.mp4upload.com/embed-lshlxp7200q8.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/3xm7z9rjkxk1",
-          "embedUrl": "https://www.mp4upload.com/embed-3xm7z9rjkxk1.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxdmh3xxmY4zAGYPxVaoUislDLK6XJg2hSufrY1jr4V1OQWN_Fe1wcmdHeDdC4gNSclKr-H871Fve-F0pQlI_Bb-b77gR0xFueCSLGJ13Ck_IvcPEQMX7ixEhXaNDjO4kFoqsA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxdmh3xxmY4zAGYPxVaoUislDLK6XJg2hSufrY1jr4V1OQWN_Fe1wcmdHeDdC4gNSclKr-H871Fve-F0pQlI_Bb-b77gR0xFueCSLGJ13Ck_IvcPEQMX7ixEhXaNDjO4kFoqsA",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 7.0,
-      "title": "RENCANA RAHASIA SAYA / EKSPEDISI SILANG MATA / REUNI YANG CACAT",
-      "duration": "27m",
-      "synopsis": "Fujita kehilangan akal sehatnya saat mencoba membuat Kikurage menghidupkan kembali Ebisu. Orang-orang Cross-Eyes berebut uang, dan keadaan di sekitar En mulai menjadi tidak pasti.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/AoCSwOYwVIVAzpUXH8bLQR6RxvR.jpg",
-      "url": "https://www.mp4upload.com/embed-19va161xjzo4.html",
-      "embedUrl": "https://www.mp4upload.com/embed-19va161xjzo4.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/f373-1777477858850.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/f373-1777477858850.mp4",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/19va161xjzo4",
-          "embedUrl": "https://www.mp4upload.com/embed-19va161xjzo4.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/ts5mpt5yvvye",
-          "embedUrl": "https://www.mp4upload.com/embed-ts5mpt5yvvye.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/y1lkbeol9bn7",
-          "embedUrl": "https://www.mp4upload.com/embed-y1lkbeol9bn7.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx6EeUo6F1pmWBCPbVs9n1Dkag43IY9-KJF5762X1t1f6qAWVYxYuClseNDN1GC5EpQI3IzvWlcxMqwOjS7mgzWIP_lRUlWMA7yjYXRuwE-xdr4p1uZMJyYQITEKVpqkh9ODQY",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx6EeUo6F1pmWBCPbVs9n1Dkag43IY9-KJF5762X1t1f6qAWVYxYuClseNDN1GC5EpQI3IzvWlcxMqwOjS7mgzWIP_lRUlWMA7yjYXRuwE-xdr4p1uZMJyYQITEKVpqkh9ODQY",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 8.0,
-      "title": "CHAOS SHOCK / BLACK BOX / RUANG 501",
-      "duration": "25m",
-      "synopsis": "Saya tidak pernah membayangkan En akan jatuh semudah itu. Para penyihir dilemparkan ke dalam kekacauan total. Dan sekarang aku mengerti kenapa Nikaido tidak menggunakan sihir.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/naBmqKvSZvMAX6VlOVBwwJheeyE.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fpro.ultracloud.cc%2FzTlM7GtoUrClhoUISgrUh4siT_N7NhOxp4iAS01Tn9vEIBelIX1NrfzexQEGFNSGnHle-is0HKe3hcAGDUHehpx-W_orYRitsNLDUgkXjovHelutfmYb-ufQwwFfH9rYlC9d-ipgGfrnyIUTSwmAjdB1~zTlM7GtoUrC4kJkPEESVkQ%2Fpl.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fpro.ultracloud.cc%2FzTlM7GtoUrClhoUISgrUh4siT_N7NhOxp4iAS01Tn9vEIBelIX1NrfzexQEGFNSGnHle-is0HKe3hcAGDUHehpx-W_orYRitsNLDUgkXjovHelutfmYb-ufQwwFfH9rYlC9d-ipgGfrnyIUTSwmAjdB1~zTlM7GtoUrC4kJkPEESVkQ%2Fpl.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/2a2d-1778082724503.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/2a2d-1778082724503.mp4",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[NontonAnime] pro.ultracloud.cc 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://pro.ultracloud.cc/zTlM7GtoUrClhoUISgrUh4siT_N7NhOxp4iAS01Tn9vEIBelIX1NrfzexQEGFNSGnHle-is0HKe3hcAGDUHehpx-W_orYRitsNLDUgkXjovHelutfmYb-ufQwwFfH9rYlC9d-ipgGfrnyIUTSwmAjdB1~zTlM7GtoUrC4kJkPEESVkQ/pl.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fpro.ultracloud.cc%2FzTlM7GtoUrClhoUISgrUh4siT_N7NhOxp4iAS01Tn9vEIBelIX1NrfzexQEGFNSGnHle-is0HKe3hcAGDUHehpx-W_orYRitsNLDUgkXjovHelutfmYb-ufQwwFfH9rYlC9d-ipgGfrnyIUTSwmAjdB1~zTlM7GtoUrC4kJkPEESVkQ%2Fpl.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/z2s2n98tizq2",
-          "embedUrl": "https://www.mp4upload.com/embed-z2s2n98tizq2.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/rjjqm7ml8jx1",
-          "embedUrl": "https://www.mp4upload.com/embed-rjjqm7ml8jx1.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/x4fbhhrgfhzs",
-          "embedUrl": "https://www.mp4upload.com/embed-x4fbhhrgfhzs.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwzPnW9iJMjJzoLSnw2rRByUEpbeiG_Vod9CAfIboWe8W3NzgDVVCVCZ2OgAnIS8f6Kdiyu2kWN-2oYSnKjjPrGLWcDPCOj3zr9dg6ZUwm5kgHWn-rMdTLapDC4lp-yRP7-iPQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwzPnW9iJMjJzoLSnw2rRByUEpbeiG_Vod9CAfIboWe8W3NzgDVVCVCZ2OgAnIS8f6Kdiyu2kWN-2oYSnKjjPrGLWcDPCOj3zr9dg6ZUwm5kgHWn-rMdTLapDC4lp-yRP7-iPQ",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 9.0,
-      "title": "MOSH PIT / CROSS-EYES DALAM BERITA",
-      "duration": "27m",
-      "synopsis": "Bos Cross-Eyes akhirnya muncul. Keluarga En telah dimusnahkan, dan sepertinya Cross-Eyes telah mengambil alih rumah besar itu.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/czhNUbqaMX2eMcOzWED9JfKay7R.jpg",
-      "url": "https://www.mp4upload.com/embed-74iw60q7rb55.html",
-      "embedUrl": "https://www.mp4upload.com/embed-74iw60q7rb55.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/733d-1778688034239.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/733d-1778688034239.mp4",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/74iw60q7rb55",
-          "embedUrl": "https://www.mp4upload.com/embed-74iw60q7rb55.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/i7c5qeanj7wq",
-          "embedUrl": "https://www.mp4upload.com/embed-i7c5qeanj7wq.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/44cg3nhec0c4",
-          "embedUrl": "https://www.mp4upload.com/embed-44cg3nhec0c4.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxzvHd5diQUO7Oa8i4StaYsfrhMEO4-r8s6ynnCOS2jpxtauYIC9eOXt7xfTEuGtJAm1j7rIt5bsyovhoPBQG3afFzFROGj7FMbfz-YCQDMyb4XNsncTjCXeLAexTXUvXMwYSg",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxzvHd5diQUO7Oa8i4StaYsfrhMEO4-r8s6ynnCOS2jpxtauYIC9eOXt7xfTEuGtJAm1j7rIt5bsyovhoPBQG3afFzFROGj7FMbfz-YCQDMyb4XNsncTjCXeLAexTXUvXMwYSg",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 10.0,
-      "title": "Si Brengsek Beruntung / Sihir Tingkat Lanjut",
-      "duration": "25m",
-      "synopsis": "Dorohedoro Season 2 — Episode 10.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/21YUQl4hmEwedOWYcvDTrVPZAsw.jpg",
-      "url": "https://www.mp4upload.com/embed-xlcsxzplj50x.html",
-      "embedUrl": "https://www.mp4upload.com/embed-xlcsxzplj50x.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/s1ve5fe2suwq",
-          "embedUrl": "https://www.mp4upload.com/embed-s1ve5fe2suwq.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/s4ksh71vr1j3",
-          "embedUrl": "https://www.mp4upload.com/embed-s4ksh71vr1j3.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/xlcsxzplj50x",
-          "embedUrl": "https://www.mp4upload.com/embed-xlcsxzplj50x.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyICHojyK2hjvAuMlyBs2ZsT58JkzyMKH2KbQBgUuK4RRn8ayU-KaDgPSfbZqfjNekuyzI6PKdJNtz4-7XmO6iLb1DILovgyQyWPqOVuPa93KE2yujj9KhOzTp0JGHuQOHG8QVN",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyICHojyK2hjvAuMlyBs2ZsT58JkzyMKH2KbQBgUuK4RRn8ayU-KaDgPSfbZqfjNekuyzI6PKdJNtz4-7XmO6iLb1DILovgyQyWPqOVuPa93KE2yujj9KhOzTp0JGHuQOHG8QVN",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 11.0,
-      "title": "Balada Kehancuran Bahagia / Tanya Jawab",
-      "duration": "25m",
-      "synopsis": "Dorohedoro Season 2 — Episode 11.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/sGWM6AEf4URTjGdKCJMHsDbck64.jpg",
-      "url": "https://www.mp4upload.com/embed-kh204xtb4864.html",
-      "embedUrl": "https://www.mp4upload.com/embed-kh204xtb4864.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/c6d1-1779897218444.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/c6d1-1779897218444.mp4",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/kh204xtb4864",
-          "embedUrl": "https://www.mp4upload.com/embed-kh204xtb4864.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/wi66q2ijpsjv",
-          "embedUrl": "https://www.mp4upload.com/embed-wi66q2ijpsjv.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/6lc6cm3r1m2p",
-          "embedUrl": "https://www.mp4upload.com/embed-6lc6cm3r1m2p.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyWC2kOHw4PzR-D4f9UVVsIfmx9FMNH-dGrF5Dk_cZ80d5D2aK_RTUDks-BLOYtfzByayhuegyvasWu5xBg6YXW7zAeQ5bPgKxBxvth8IRssN5tmYBL_V0mAifve3aPudIJXX4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyWC2kOHw4PzR-D4f9UVVsIfmx9FMNH-dGrF5Dk_cZ80d5D2aK_RTUDks-BLOYtfzByayhuegyvasWu5xBg6YXW7zAeQ5bPgKxBxvth8IRssN5tmYBL_V0mAifve3aPudIJXX4",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzfnHU44RUu89Sj-rFaFLRxaPks45dWTTVuDeXidtfE4g0gNAv8yjgZdHizXt90Cnj34HUNsG2cDyfUOBDPeCQYPa1IZFQXAv8sLRt8hlSYEjhsqyS_ALU7sy7p0yav4amWf2g&origin=",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzfnHU44RUu89Sj-rFaFLRxaPks45dWTTVuDeXidtfE4g0gNAv8yjgZdHizXt90Cnj34HUNsG2cDyfUOBDPeCQYPa1IZFQXAv8sLRt8hlSYEjhsqyS_ALU7sy7p0yav4amWf2g&origin=",
+     "bitrate": "",
+     "label": "720p HD"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "MEOTO ZENZAI / MASTEMA SUBNADE / KISAH TRAGIS MATA SILIP",
+   "duration": "26m",
+   "synopsis": "Pertarungan memanas saat Shin dan Noi berjuang demi nyawa mereka. Caiman dan Nikaido mendapati diri mereka diikuti saat mereka menjelajahi kota bawah tanah yang ramai.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/eYrkuWDRBB6ou8mEslr29Zgya83.jpg",
+   "url": "https://www.mp4upload.com/embed-eqgpdem5iwkp.html",
+   "embedUrl": "https://www.mp4upload.com/embed-eqgpdem5iwkp.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/1342-1775143587201.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/1342-1775143587201.mp4",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/eqgpdem5iwkp",
+     "embedUrl": "https://www.mp4upload.com/embed-eqgpdem5iwkp.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/lu4o5qn72j3u",
+     "embedUrl": "https://www.mp4upload.com/embed-lu4o5qn72j3u.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/nlskozps75jg",
+     "embedUrl": "https://www.mp4upload.com/embed-nlskozps75jg.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzDhrY6hS92bTsMC4-keLzljjcjrDjpeeVGnk0PBRuq5_ObIp34fefqUridIlrPOd0etZaI-4qqdjwRq0FLL9s0riJ7stW66rxhJTxH8TUGCuM89aJ7QNiGHKdVOWd_SoM_BSM&origin=",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzDhrY6hS92bTsMC4-keLzljjcjrDjpeeVGnk0PBRuq5_ObIp34fefqUridIlrPOd0etZaI-4qqdjwRq0FLL9s0riJ7stW66rxhJTxH8TUGCuM89aJ7QNiGHKdVOWd_SoM_BSM&origin=",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "SWEET HOME / REMAJA BERSINAR / KENANGAN TERUS BERPUTAR-PUTAR / KEMBALI RUMAH",
+   "duration": "26m",
+   "synopsis": "Ebisu mendapatkan kembali ingatannya setelah memakan produk baru En. Sementara itu, Caiman mengalami kilas balik yang kejam dan Kasukabe menggali kuburan di dalam Lubang.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/8WCQqCGEx3cL6jSM93GicxNXq9p.jpg",
+   "url": "https://www.mp4upload.com/embed-izf9dc642gf0.html",
+   "embedUrl": "https://www.mp4upload.com/embed-izf9dc642gf0.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/65f0-1775232901568.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/65f0-1775232901568.mp4",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/izf9dc642gf0",
+     "embedUrl": "https://www.mp4upload.com/embed-izf9dc642gf0.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/b1kuijnug665",
+     "embedUrl": "https://www.mp4upload.com/embed-b1kuijnug665.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/2lk0hr9fgw4w",
+     "embedUrl": "https://www.mp4upload.com/embed-2lk0hr9fgw4w.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwImbTcR1Ul5Oxu4s8uKSVeT-Be3sExp4dUGD4L4qJ7eTkp2dA9pgfA8foKRntgfvtwCBOPrUaXt2yDS-5iE0_FDovKu--rb_rnE8dElfzM4sZ5ELDW-KEDDT3kcVHcS9uWTj8I&origin=",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwImbTcR1Ul5Oxu4s8uKSVeT-Be3sExp4dUGD4L4qJ7eTkp2dA9pgfA8foKRntgfvtwCBOPrUaXt2yDS-5iE0_FDovKu--rb_rnE8dElfzM4sZ5ELDW-KEDDT3kcVHcS9uWTj8I&origin=",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "KUMBANG EMAS ADALAH PENJAGA KAYA / LUCU / PINTU KE MASA LALU",
+   "duration": "24m",
+   "synopsis": "Jadi geng Cross-Eyes mengira mereka akan membuat pembunuhan pemilik rumah terlihat seperti bunuh diri, ya? Sedangkan Asu yang berani menyembunyikan sesuatu dariku, aku pastikan dia membayarnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/1PkWmwdbtPVGfaPe7jPZxL6cNAJ.jpg",
+   "url": "https://www.mp4upload.com/embed-29mtddv5ps3k.html",
+   "embedUrl": "https://www.mp4upload.com/embed-29mtddv5ps3k.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/bc49-1775665378769.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/bc49-1775665378769.mp4",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/29mtddv5ps3k",
+     "embedUrl": "https://www.mp4upload.com/embed-29mtddv5ps3k.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/p30hakwfkccm",
+     "embedUrl": "https://www.mp4upload.com/embed-p30hakwfkccm.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/hhzr4jqt42qh",
+     "embedUrl": "https://www.mp4upload.com/embed-hhzr4jqt42qh.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzjQdz-osmlS960yu-KLyS1HIdXhXMRrJQI4tHxu9920Qv9BRT_N6irHFnfh-6dkRf_zNFq71JxU6JdBKr4cgVUN02aJgABH7l5DjcaDC6sAqrSt-iwcgKK16LBy5m_BrOWVfo&origin=",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzjQdz-osmlS960yu-KLyS1HIdXhXMRrJQI4tHxu9920Qv9BRT_N6irHFnfh-6dkRf_zNFq71JxU6JdBKr4cgVUN02aJgABH7l5DjcaDC6sAqrSt-iwcgKK16LBy5m_BrOWVfo&origin=",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "PERTEMUAN DALAM HUJAN / TEMAN PERJALANAN / MALAM TERAKHIR UNTUK DUA",
+   "duration": "25m",
+   "synopsis": "Sepertinya ingatan Ebisu kembali, berkat memakan beberapa jamur aneh, dan sekarang dia sangat ingin kembali ke rumah orang tuanya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/jCTymybqm48wv7yYPGJibJKpELR.jpg",
+   "url": "https://www.mp4upload.com/embed-djyxmive39lx.html",
+   "embedUrl": "https://www.mp4upload.com/embed-djyxmive39lx.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/bed7-1776270222566.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/bed7-1776270222566.mp4",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/djyxmive39lx",
+     "embedUrl": "https://www.mp4upload.com/embed-djyxmive39lx.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/0lg92x2c28v2",
+     "embedUrl": "https://www.mp4upload.com/embed-0lg92x2c28v2.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/j2j5pbyho4zu",
+     "embedUrl": "https://www.mp4upload.com/embed-j2j5pbyho4zu.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwlzC9LNq84OtKFpa9icGe2e7i4W9yfK5RR7XXQ0WVZfqRvD6LKHtE77dgUlI0VRWEUPEOoX05aYsjWmlaJviVPtsQmI4yX1p0XUVy3ILDaOgBBTmNozGWl1oxbl5EaFndJC0Ux",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwlzC9LNq84OtKFpa9icGe2e7i4W9yfK5RR7XXQ0WVZfqRvD6LKHtE77dgUlI0VRWEUPEOoX05aYsjWmlaJviVPtsQmI4yX1p0XUVy3ILDaOgBBTmNozGWl1oxbl5EaFndJC0Ux",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "SELAMAT DATANG, CAIMAN / GELEMBUNG MEMORI",
+   "duration": "25m",
+   "synopsis": "En telah menemukan si kadal dan Nikaido, dan mereka berusaha keras. Sementara itu, para anggota Cross-Eyes sedang duduk-duduk bertukar cerita tentang bos mereka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/k7czt5b867KEseSUMKEfJu931Kp.jpg",
+   "url": "https://www.mp4upload.com/embed-cokw1ta9sh1s.html",
+   "embedUrl": "https://www.mp4upload.com/embed-cokw1ta9sh1s.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/cc46-1776874021360.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/cc46-1776874021360.mp4",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/cokw1ta9sh1s",
+     "embedUrl": "https://www.mp4upload.com/embed-cokw1ta9sh1s.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/lshlxp7200q8",
+     "embedUrl": "https://www.mp4upload.com/embed-lshlxp7200q8.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/3xm7z9rjkxk1",
+     "embedUrl": "https://www.mp4upload.com/embed-3xm7z9rjkxk1.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxdmh3xxmY4zAGYPxVaoUislDLK6XJg2hSufrY1jr4V1OQWN_Fe1wcmdHeDdC4gNSclKr-H871Fve-F0pQlI_Bb-b77gR0xFueCSLGJ13Ck_IvcPEQMX7ixEhXaNDjO4kFoqsA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxdmh3xxmY4zAGYPxVaoUislDLK6XJg2hSufrY1jr4V1OQWN_Fe1wcmdHeDdC4gNSclKr-H871Fve-F0pQlI_Bb-b77gR0xFueCSLGJ13Ck_IvcPEQMX7ixEhXaNDjO4kFoqsA",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "RENCANA RAHASIA SAYA / EKSPEDISI SILANG MATA / REUNI YANG CACAT",
+   "duration": "27m",
+   "synopsis": "Fujita kehilangan akal sehatnya saat mencoba membuat Kikurage menghidupkan kembali Ebisu. Orang-orang Cross-Eyes berebut uang, dan keadaan di sekitar En mulai menjadi tidak pasti.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/AoCSwOYwVIVAzpUXH8bLQR6RxvR.jpg",
+   "url": "https://www.mp4upload.com/embed-19va161xjzo4.html",
+   "embedUrl": "https://www.mp4upload.com/embed-19va161xjzo4.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/f373-1777477858850.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/f373-1777477858850.mp4",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/19va161xjzo4",
+     "embedUrl": "https://www.mp4upload.com/embed-19va161xjzo4.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/ts5mpt5yvvye",
+     "embedUrl": "https://www.mp4upload.com/embed-ts5mpt5yvvye.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/y1lkbeol9bn7",
+     "embedUrl": "https://www.mp4upload.com/embed-y1lkbeol9bn7.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx6EeUo6F1pmWBCPbVs9n1Dkag43IY9-KJF5762X1t1f6qAWVYxYuClseNDN1GC5EpQI3IzvWlcxMqwOjS7mgzWIP_lRUlWMA7yjYXRuwE-xdr4p1uZMJyYQITEKVpqkh9ODQY",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx6EeUo6F1pmWBCPbVs9n1Dkag43IY9-KJF5762X1t1f6qAWVYxYuClseNDN1GC5EpQI3IzvWlcxMqwOjS7mgzWIP_lRUlWMA7yjYXRuwE-xdr4p1uZMJyYQITEKVpqkh9ODQY",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "CHAOS SHOCK / BLACK BOX / RUANG 501",
+   "duration": "25m",
+   "synopsis": "Saya tidak pernah membayangkan En akan jatuh semudah itu. Para penyihir dilemparkan ke dalam kekacauan total. Dan sekarang aku mengerti kenapa Nikaido tidak menggunakan sihir.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/naBmqKvSZvMAX6VlOVBwwJheeyE.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fpro.ultracloud.cc%2FzTlM7GtoUrClhoUISgrUh4siT_N7NhOxp4iAS01Tn9vEIBelIX1NrfzexQEGFNSGnHle-is0HKe3hcAGDUHehpx-W_orYRitsNLDUgkXjovHelutfmYb-ufQwwFfH9rYlC9d-ipgGfrnyIUTSwmAjdB1~zTlM7GtoUrC4kJkPEESVkQ%2Fpl.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fpro.ultracloud.cc%2FzTlM7GtoUrClhoUISgrUh4siT_N7NhOxp4iAS01Tn9vEIBelIX1NrfzexQEGFNSGnHle-is0HKe3hcAGDUHehpx-W_orYRitsNLDUgkXjovHelutfmYb-ufQwwFfH9rYlC9d-ipgGfrnyIUTSwmAjdB1~zTlM7GtoUrC4kJkPEESVkQ%2Fpl.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/2a2d-1778082724503.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/2a2d-1778082724503.mp4",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/z2s2n98tizq2",
+     "embedUrl": "https://www.mp4upload.com/embed-z2s2n98tizq2.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/rjjqm7ml8jx1",
+     "embedUrl": "https://www.mp4upload.com/embed-rjjqm7ml8jx1.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/x4fbhhrgfhzs",
+     "embedUrl": "https://www.mp4upload.com/embed-x4fbhhrgfhzs.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwzPnW9iJMjJzoLSnw2rRByUEpbeiG_Vod9CAfIboWe8W3NzgDVVCVCZ2OgAnIS8f6Kdiyu2kWN-2oYSnKjjPrGLWcDPCOj3zr9dg6ZUwm5kgHWn-rMdTLapDC4lp-yRP7-iPQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwzPnW9iJMjJzoLSnw2rRByUEpbeiG_Vod9CAfIboWe8W3NzgDVVCVCZ2OgAnIS8f6Kdiyu2kWN-2oYSnKjjPrGLWcDPCOj3zr9dg6ZUwm5kgHWn-rMdTLapDC4lp-yRP7-iPQ",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "MOSH PIT / CROSS-EYES DALAM BERITA",
+   "duration": "27m",
+   "synopsis": "Bos Cross-Eyes akhirnya muncul. Keluarga En telah dimusnahkan, dan sepertinya Cross-Eyes telah mengambil alih rumah besar itu.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/czhNUbqaMX2eMcOzWED9JfKay7R.jpg",
+   "url": "https://www.mp4upload.com/embed-74iw60q7rb55.html",
+   "embedUrl": "https://www.mp4upload.com/embed-74iw60q7rb55.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/733d-1778688034239.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/733d-1778688034239.mp4",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/74iw60q7rb55",
+     "embedUrl": "https://www.mp4upload.com/embed-74iw60q7rb55.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/i7c5qeanj7wq",
+     "embedUrl": "https://www.mp4upload.com/embed-i7c5qeanj7wq.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/44cg3nhec0c4",
+     "embedUrl": "https://www.mp4upload.com/embed-44cg3nhec0c4.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxzvHd5diQUO7Oa8i4StaYsfrhMEO4-r8s6ynnCOS2jpxtauYIC9eOXt7xfTEuGtJAm1j7rIt5bsyovhoPBQG3afFzFROGj7FMbfz-YCQDMyb4XNsncTjCXeLAexTXUvXMwYSg",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxzvHd5diQUO7Oa8i4StaYsfrhMEO4-r8s6ynnCOS2jpxtauYIC9eOXt7xfTEuGtJAm1j7rIt5bsyovhoPBQG3afFzFROGj7FMbfz-YCQDMyb4XNsncTjCXeLAexTXUvXMwYSg",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Si Brengsek Beruntung / Sihir Tingkat Lanjut",
+   "duration": "25m",
+   "synopsis": "Dorohedoro Season 2 — Episode 10.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/21YUQl4hmEwedOWYcvDTrVPZAsw.jpg",
+   "url": "https://www.mp4upload.com/embed-xlcsxzplj50x.html",
+   "embedUrl": "https://www.mp4upload.com/embed-xlcsxzplj50x.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/s1ve5fe2suwq",
+     "embedUrl": "https://www.mp4upload.com/embed-s1ve5fe2suwq.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/s4ksh71vr1j3",
+     "embedUrl": "https://www.mp4upload.com/embed-s4ksh71vr1j3.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/xlcsxzplj50x",
+     "embedUrl": "https://www.mp4upload.com/embed-xlcsxzplj50x.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyICHojyK2hjvAuMlyBs2ZsT58JkzyMKH2KbQBgUuK4RRn8ayU-KaDgPSfbZqfjNekuyzI6PKdJNtz4-7XmO6iLb1DILovgyQyWPqOVuPa93KE2yujj9KhOzTp0JGHuQOHG8QVN",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyICHojyK2hjvAuMlyBs2ZsT58JkzyMKH2KbQBgUuK4RRn8ayU-KaDgPSfbZqfjNekuyzI6PKdJNtz4-7XmO6iLb1DILovgyQyWPqOVuPa93KE2yujj9KhOzTp0JGHuQOHG8QVN",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Balada Kehancuran Bahagia / Tanya Jawab",
+   "duration": "25m",
+   "synopsis": "Dorohedoro Season 2 — Episode 11.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/sGWM6AEf4URTjGdKCJMHsDbck64.jpg",
+   "url": "https://www.mp4upload.com/embed-kh204xtb4864.html",
+   "embedUrl": "https://www.mp4upload.com/embed-kh204xtb4864.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/c6d1-1779897218444.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/c6d1-1779897218444.mp4",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/kh204xtb4864",
+     "embedUrl": "https://www.mp4upload.com/embed-kh204xtb4864.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/wi66q2ijpsjv",
+     "embedUrl": "https://www.mp4upload.com/embed-wi66q2ijpsjv.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/6lc6cm3r1m2p",
+     "embedUrl": "https://www.mp4upload.com/embed-6lc6cm3r1m2p.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyWC2kOHw4PzR-D4f9UVVsIfmx9FMNH-dGrF5Dk_cZ80d5D2aK_RTUDks-BLOYtfzByayhuegyvasWu5xBg6YXW7zAeQ5bPgKxBxvth8IRssN5tmYBL_V0mAifve3aPudIJXX4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyWC2kOHw4PzR-D4f9UVVsIfmx9FMNH-dGrF5Dk_cZ80d5D2aK_RTUDks-BLOYtfzByayhuegyvasWu5xBg6YXW7zAeQ5bPgKxBxvth8IRssN5tmYBL_V0mAifve3aPudIJXX4",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  }
+ ]
 }

@@ -1,582 +1,558 @@
 {
-  "id": "world-is-dancing",
-  "title": "World Is Dancing",
-  "total": 13,
-  "episodes": [
+ "id": "world-is-dancing",
+ "title": "World Is Dancing",
+ "total": 13,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Mengapa Orang Menari?",
+   "duration": "24m",
+   "synopsis": "Di tengah era konflik, Oniyasha bergelut dengan pertanyaan yang tidak bisa dijawabnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/vxyheHoKAcJ3tAnhm16iUjt2GQv.jpg",
+   "url": "https://www.mp4upload.com/embed-8oooc0uppzpx.html",
+   "embedUrl": "https://www.mp4upload.com/embed-8oooc0uppzpx.html",
+   "servers": [
     {
-      "number": 1,
-      "title": "Mengapa Orang Menari?",
-      "duration": "24m",
-      "synopsis": "Di tengah era konflik, Oniyasha bergelut dengan pertanyaan yang tidak bisa dijawabnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/vxyheHoKAcJ3tAnhm16iUjt2GQv.jpg",
-      "url": "https://www.mp4upload.com/embed-8oooc0uppzpx.html",
-      "embedUrl": "https://www.mp4upload.com/embed-8oooc0uppzpx.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/3137-1782862773509.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/3137-1782862773509.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8oooc0uppzpx",
-          "embedUrl": "https://www.mp4upload.com/embed-8oooc0uppzpx.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wpsg8itxyrao",
-          "embedUrl": "https://www.mp4upload.com/embed-wpsg8itxyrao.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/xf5gycv8uyre",
-          "embedUrl": "https://www.mp4upload.com/embed-xf5gycv8uyre.html"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/3137-1782862773509.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/3137-1782862773509.mp4"
     },
     {
-      "number": 2,
-      "title": "Anda Memiliki Tubuh",
-      "duration": "24m",
-      "synopsis": "Terpesona oleh penampilan menghantui wanita itu, Oniyasha mencarinya dan meminta untuk menonton tariannya lagi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/m8gmDeDjN2BNPgNQ86LFla59wEr.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19a00459-4b09-4be3-bf97-61b9c5988e3e%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19a00459-4b09-4be3-bf97-61b9c5988e3e%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/19a00459-4b09-4be3-bf97-61b9c5988e3e/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19a00459-4b09-4be3-bf97-61b9c5988e3e%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/45h47cdg0msa",
-          "embedUrl": "https://www.mp4upload.com/embed-45h47cdg0msa.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ryqp812dvby6",
-          "embedUrl": "https://www.mp4upload.com/embed-ryqp812dvby6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/pa4cmk0pbip1",
-          "embedUrl": "https://www.mp4upload.com/embed-pa4cmk0pbip1.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8oooc0uppzpx",
+     "embedUrl": "https://www.mp4upload.com/embed-8oooc0uppzpx.html"
     },
     {
-      "number": 3,
-      "title": "Anda Memiliki Rasa \"Baik\" Anda Sendiri",
-      "duration": "24m",
-      "synopsis": "Rombongan Kanze mempunyai kesempatan sekali seumur hidup untuk tampil mewakili shogun, namun ini adalah kesempatan yang sangat membebani Oniyasha.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/xJh4sPi8XqvJv9TMEROGLA2UKpf.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8171194b-194c-442c-9ebb-565d16a5bf21%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8171194b-194c-442c-9ebb-565d16a5bf21%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/8171194b-194c-442c-9ebb-565d16a5bf21/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8171194b-194c-442c-9ebb-565d16a5bf21%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nsp0fwabrcyn",
-          "embedUrl": "https://www.mp4upload.com/embed-nsp0fwabrcyn.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/k7jv5s1s85s1",
-          "embedUrl": "https://www.mp4upload.com/embed-k7jv5s1s85s1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/cxusao6xrlrx",
-          "embedUrl": "https://www.mp4upload.com/embed-cxusao6xrlrx.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wpsg8itxyrao",
+     "embedUrl": "https://www.mp4upload.com/embed-wpsg8itxyrao.html"
     },
     {
-      "number": 4,
-      "title": "Skala Kemajuan yang Berbeda",
-      "duration": "24m",
-      "synopsis": "Saat Rombongan Kanze tampil di Imakumano, Oniyasha mendapatkan perspektif baru tentang ayahnya dan shogun.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/nAgHOUN7osxYIIsNk4JZLhDp0wU.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F89187cb3-317e-41e4-8ff8-6805c07895cd%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F89187cb3-317e-41e4-8ff8-6805c07895cd%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/89187cb3-317e-41e4-8ff8-6805c07895cd/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F89187cb3-317e-41e4-8ff8-6805c07895cd%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4hwaxga75x9s",
-          "embedUrl": "https://www.mp4upload.com/embed-4hwaxga75x9s.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1gzxcbyh5om2",
-          "embedUrl": "https://www.mp4upload.com/embed-1gzxcbyh5om2.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8ki8xkmxk7sf",
-          "embedUrl": "https://www.mp4upload.com/embed-8ki8xkmxk7sf.html"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "Denyutan Pemula",
-      "duration": "24m",
-      "synopsis": "Dua kelompok saingan mengadakan kompetisi, dan taruhannya sangat besar. Rombongan yang kalah harus kehilangan dukungan shogun dan membubarkan diri.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/FE7MGkWZVEGTNixrPi7Bw17onS.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6862647b-4a40-42fa-9540-e4df48135bbe%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6862647b-4a40-42fa-9540-e4df48135bbe%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6862647b-4a40-42fa-9540-e4df48135bbe/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6862647b-4a40-42fa-9540-e4df48135bbe%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/d9nmuup2axle",
-          "embedUrl": "https://www.mp4upload.com/embed-d9nmuup2axle.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/k3lk5ldv4uuj",
-          "embedUrl": "https://www.mp4upload.com/embed-k3lk5ldv4uuj.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/murwev0qmxbq",
-          "embedUrl": "https://www.mp4upload.com/embed-murwev0qmxbq.html"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Koneksi",
-      "duration": "24m",
-      "synopsis": "Oniyasha mendapat kesempatan kedua, tapi dia harus mendapatkan kembali kepercayaan dirinya sebelum menghadapi Zojiro lagi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/kxZoaXPnKGJcsmqfwNOx0k0Mxtf.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f2a8402-1d33-4480-98ba-d757e863ce9f%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f2a8402-1d33-4480-98ba-d757e863ce9f%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/3f2a8402-1d33-4480-98ba-d757e863ce9f/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f2a8402-1d33-4480-98ba-d757e863ce9f%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wyir1ui3gcc7",
-          "embedUrl": "https://www.mp4upload.com/embed-wyir1ui3gcc7.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2sqh08rjbx45",
-          "embedUrl": "https://www.mp4upload.com/embed-2sqh08rjbx45.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/anzf2pv8t5xr",
-          "embedUrl": "https://www.mp4upload.com/embed-anzf2pv8t5xr.html"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Di Antara",
-      "duration": "24m",
-      "synopsis": "Oniyasha dan Kogane kesulitan menerima nasib Toku.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/yxJGdpGGClGRqeZf3hF8L8iOpx7.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa3165b8f-8086-477a-9644-ddf8625dcee0%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa3165b8f-8086-477a-9644-ddf8625dcee0%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a3165b8f-8086-477a-9644-ddf8625dcee0/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa3165b8f-8086-477a-9644-ddf8625dcee0%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8gv7ag0jsay1",
-          "embedUrl": "https://www.mp4upload.com/embed-8gv7ag0jsay1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mx0mqe2kbblo",
-          "embedUrl": "https://www.mp4upload.com/embed-mx0mqe2kbblo.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/le9gohq4cvgv",
-          "embedUrl": "https://www.mp4upload.com/embed-le9gohq4cvgv.html"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Ke Sisi Lain Jembatan",
-      "duration": "24m",
-      "synopsis": "Penampilan Oniyasha yang memukau membuat Zojiro harus mengakui kekalahan. Namun persaingan terus berlanjut, dan kedua pemain terpaksa menghadapi keterbatasan mereka sendiri.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5LFOs94eR2PDzUzimx8Fqhw7vv3.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F63d44118-e72c-4ee6-8462-e78a5711d419%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F63d44118-e72c-4ee6-8462-e78a5711d419%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/63d44118-e72c-4ee6-8462-e78a5711d419/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F63d44118-e72c-4ee6-8462-e78a5711d419%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/58v9lxi4m2cp",
-          "embedUrl": "https://www.mp4upload.com/embed-58v9lxi4m2cp.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mixcw3v7bbxu",
-          "embedUrl": "https://www.mp4upload.com/embed-mixcw3v7bbxu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/buuuayepbgln",
-          "embedUrl": "https://www.mp4upload.com/embed-buuuayepbgln.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Perasaan yang Tersembunyi",
-      "duration": "24m",
-      "synopsis": "Oniyasha dan Zojiro telah memutuskan untuk berkolaborasi, namun bukan berarti semua orang senang dengan hal tersebut. Sementara itu, Chiharu bergelut dengan perasaan tidak mampu.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/2f26d36f-2e20-49e9-9113-8e39f657026f/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2f26d36f-2e20-49e9-9113-8e39f657026f%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2f26d36f-2e20-49e9-9113-8e39f657026f%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/2f26d36f-2e20-49e9-9113-8e39f657026f/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2f26d36f-2e20-49e9-9113-8e39f657026f%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/im3ufd83ufaa",
-          "embedUrl": "https://www.mp4upload.com/embed-im3ufd83ufaa.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ayw59pecdftp",
-          "embedUrl": "https://www.mp4upload.com/embed-ayw59pecdftp.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zkz8r8l71eja",
-          "embedUrl": "https://www.mp4upload.com/embed-zkz8r8l71eja.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "A World Overflowing",
-      "duration": "24m",
-      "synopsis": "Oniyasha and Zojiro take the stage for the final round, but the competition will end in a way no one predicted.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/2c15bc71-e4be-4f19-8478-64fa2d53a7b6/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2c15bc71-e4be-4f19-8478-64fa2d53a7b6%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2c15bc71-e4be-4f19-8478-64fa2d53a7b6%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/2c15bc71-e4be-4f19-8478-64fa2d53a7b6/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2c15bc71-e4be-4f19-8478-64fa2d53a7b6%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0rgpyf31pry4",
-          "embedUrl": "https://www.mp4upload.com/embed-0rgpyf31pry4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/iid4d6j2wtxe",
-          "embedUrl": "https://www.mp4upload.com/embed-iid4d6j2wtxe.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1m8tu56aaxps",
-          "embedUrl": "https://www.mp4upload.com/embed-1m8tu56aaxps.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Bulan Sebelum Penuh",
-      "duration": "24m",
-      "synopsis": "Bertahun-tahun kemudian, pemimpin Rombongan Hiyoshi, Inuo, menerima pesan yang menyuruhnya datang ke Sanjobomon.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/pvuSvPmtQFHlqtiT200ImhGjwPl.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F51b7bb5f-f766-4601-922a-b3e3b4151dd2%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F51b7bb5f-f766-4601-922a-b3e3b4151dd2%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/51b7bb5f-f766-4601-922a-b3e3b4151dd2/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F51b7bb5f-f766-4601-922a-b3e3b4151dd2%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/r5u1ltkwczea",
-          "embedUrl": "https://www.mp4upload.com/embed-r5u1ltkwczea.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qfiuejzt5dv2",
-          "embedUrl": "https://www.mp4upload.com/embed-qfiuejzt5dv2.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/cqbtcq43h1gp",
-          "embedUrl": "https://www.mp4upload.com/embed-cqbtcq43h1gp.html"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Merebut Kembali Niat",
-      "duration": "24m",
-      "synopsis": "Dibebani oleh perubahan tubuh, Oniyasha kembali ke teman lama dan desa yang pernah dia sebut sebagai rumahnya. Mungkin dia bisa menemukan tekad untuk maju ke sana.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/wQ5VnOIcjMXOVriohQ4wjr0GIki.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5819a305-d252-4969-8394-962c4b601366%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5819a305-d252-4969-8394-962c4b601366%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5819a305-d252-4969-8394-962c4b601366/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5819a305-d252-4969-8394-962c4b601366%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/x4c8rr3z1s8l",
-          "embedUrl": "https://www.mp4upload.com/embed-x4c8rr3z1s8l.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/byejprkt2baz",
-          "embedUrl": "https://www.mp4upload.com/embed-byejprkt2baz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/eqyvtyflamzh",
-          "embedUrl": "https://www.mp4upload.com/embed-eqyvtyflamzh.html"
-        }
-      ]
-    },
-    {
-      "number": 13,
-      "title": "Tidak",
-      "duration": "24m",
-      "synopsis": "Oniyasha tampil bersama Inuo di atas panggung.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/8TPLqge7tqfK7HUtNnpJTNoaV8t.jpg",
-      "url": "https://www.mp4upload.com/embed-x15l8mtef35k.html",
-      "embedUrl": "https://www.mp4upload.com/embed-x15l8mtef35k.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/nx3g4yoj1kj1",
-          "embedUrl": "https://playernontonku.my.id/e/nx3g4yoj1kj1"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/xk9hol179v79",
-          "embedUrl": "https://playernontonku.my.id/e/xk9hol179v79"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/lb763lt9hwir",
-          "embedUrl": "https://playernontonku.my.id/e/lb763lt9hwir"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/x15l8mtef35k",
-          "embedUrl": "https://www.mp4upload.com/embed-x15l8mtef35k.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/13u3ph9ere6x",
-          "embedUrl": "https://www.mp4upload.com/embed-13u3ph9ere6x.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2mrftcdzp2zj",
-          "embedUrl": "https://www.mp4upload.com/embed-2mrftcdzp2zj.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/xf5gycv8uyre",
+     "embedUrl": "https://www.mp4upload.com/embed-xf5gycv8uyre.html"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Anda Memiliki Tubuh",
+   "duration": "24m",
+   "synopsis": "Terpesona oleh penampilan menghantui wanita itu, Oniyasha mencarinya dan meminta untuk menonton tariannya lagi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/m8gmDeDjN2BNPgNQ86LFla59wEr.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19a00459-4b09-4be3-bf97-61b9c5988e3e%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19a00459-4b09-4be3-bf97-61b9c5988e3e%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/19a00459-4b09-4be3-bf97-61b9c5988e3e/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19a00459-4b09-4be3-bf97-61b9c5988e3e%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/45h47cdg0msa",
+     "embedUrl": "https://www.mp4upload.com/embed-45h47cdg0msa.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ryqp812dvby6",
+     "embedUrl": "https://www.mp4upload.com/embed-ryqp812dvby6.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/pa4cmk0pbip1",
+     "embedUrl": "https://www.mp4upload.com/embed-pa4cmk0pbip1.html"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Anda Memiliki Rasa \"Baik\" Anda Sendiri",
+   "duration": "24m",
+   "synopsis": "Rombongan Kanze mempunyai kesempatan sekali seumur hidup untuk tampil mewakili shogun, namun ini adalah kesempatan yang sangat membebani Oniyasha.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/xJh4sPi8XqvJv9TMEROGLA2UKpf.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8171194b-194c-442c-9ebb-565d16a5bf21%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8171194b-194c-442c-9ebb-565d16a5bf21%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/8171194b-194c-442c-9ebb-565d16a5bf21/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8171194b-194c-442c-9ebb-565d16a5bf21%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/nsp0fwabrcyn",
+     "embedUrl": "https://www.mp4upload.com/embed-nsp0fwabrcyn.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/k7jv5s1s85s1",
+     "embedUrl": "https://www.mp4upload.com/embed-k7jv5s1s85s1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/cxusao6xrlrx",
+     "embedUrl": "https://www.mp4upload.com/embed-cxusao6xrlrx.html"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Skala Kemajuan yang Berbeda",
+   "duration": "24m",
+   "synopsis": "Saat Rombongan Kanze tampil di Imakumano, Oniyasha mendapatkan perspektif baru tentang ayahnya dan shogun.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/nAgHOUN7osxYIIsNk4JZLhDp0wU.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F89187cb3-317e-41e4-8ff8-6805c07895cd%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F89187cb3-317e-41e4-8ff8-6805c07895cd%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/89187cb3-317e-41e4-8ff8-6805c07895cd/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F89187cb3-317e-41e4-8ff8-6805c07895cd%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4hwaxga75x9s",
+     "embedUrl": "https://www.mp4upload.com/embed-4hwaxga75x9s.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1gzxcbyh5om2",
+     "embedUrl": "https://www.mp4upload.com/embed-1gzxcbyh5om2.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8ki8xkmxk7sf",
+     "embedUrl": "https://www.mp4upload.com/embed-8ki8xkmxk7sf.html"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Denyutan Pemula",
+   "duration": "24m",
+   "synopsis": "Dua kelompok saingan mengadakan kompetisi, dan taruhannya sangat besar. Rombongan yang kalah harus kehilangan dukungan shogun dan membubarkan diri.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/FE7MGkWZVEGTNixrPi7Bw17onS.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6862647b-4a40-42fa-9540-e4df48135bbe%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6862647b-4a40-42fa-9540-e4df48135bbe%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6862647b-4a40-42fa-9540-e4df48135bbe/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6862647b-4a40-42fa-9540-e4df48135bbe%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/d9nmuup2axle",
+     "embedUrl": "https://www.mp4upload.com/embed-d9nmuup2axle.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/k3lk5ldv4uuj",
+     "embedUrl": "https://www.mp4upload.com/embed-k3lk5ldv4uuj.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/murwev0qmxbq",
+     "embedUrl": "https://www.mp4upload.com/embed-murwev0qmxbq.html"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Koneksi",
+   "duration": "24m",
+   "synopsis": "Oniyasha mendapat kesempatan kedua, tapi dia harus mendapatkan kembali kepercayaan dirinya sebelum menghadapi Zojiro lagi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/kxZoaXPnKGJcsmqfwNOx0k0Mxtf.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f2a8402-1d33-4480-98ba-d757e863ce9f%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f2a8402-1d33-4480-98ba-d757e863ce9f%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/3f2a8402-1d33-4480-98ba-d757e863ce9f/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f2a8402-1d33-4480-98ba-d757e863ce9f%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wyir1ui3gcc7",
+     "embedUrl": "https://www.mp4upload.com/embed-wyir1ui3gcc7.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2sqh08rjbx45",
+     "embedUrl": "https://www.mp4upload.com/embed-2sqh08rjbx45.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/anzf2pv8t5xr",
+     "embedUrl": "https://www.mp4upload.com/embed-anzf2pv8t5xr.html"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Di Antara",
+   "duration": "24m",
+   "synopsis": "Oniyasha dan Kogane kesulitan menerima nasib Toku.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/yxJGdpGGClGRqeZf3hF8L8iOpx7.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa3165b8f-8086-477a-9644-ddf8625dcee0%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa3165b8f-8086-477a-9644-ddf8625dcee0%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a3165b8f-8086-477a-9644-ddf8625dcee0/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa3165b8f-8086-477a-9644-ddf8625dcee0%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8gv7ag0jsay1",
+     "embedUrl": "https://www.mp4upload.com/embed-8gv7ag0jsay1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/mx0mqe2kbblo",
+     "embedUrl": "https://www.mp4upload.com/embed-mx0mqe2kbblo.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/le9gohq4cvgv",
+     "embedUrl": "https://www.mp4upload.com/embed-le9gohq4cvgv.html"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Ke Sisi Lain Jembatan",
+   "duration": "24m",
+   "synopsis": "Penampilan Oniyasha yang memukau membuat Zojiro harus mengakui kekalahan. Namun persaingan terus berlanjut, dan kedua pemain terpaksa menghadapi keterbatasan mereka sendiri.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5LFOs94eR2PDzUzimx8Fqhw7vv3.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F63d44118-e72c-4ee6-8462-e78a5711d419%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F63d44118-e72c-4ee6-8462-e78a5711d419%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/63d44118-e72c-4ee6-8462-e78a5711d419/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F63d44118-e72c-4ee6-8462-e78a5711d419%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/58v9lxi4m2cp",
+     "embedUrl": "https://www.mp4upload.com/embed-58v9lxi4m2cp.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/mixcw3v7bbxu",
+     "embedUrl": "https://www.mp4upload.com/embed-mixcw3v7bbxu.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/buuuayepbgln",
+     "embedUrl": "https://www.mp4upload.com/embed-buuuayepbgln.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Perasaan yang Tersembunyi",
+   "duration": "24m",
+   "synopsis": "Oniyasha dan Zojiro telah memutuskan untuk berkolaborasi, namun bukan berarti semua orang senang dengan hal tersebut. Sementara itu, Chiharu bergelut dengan perasaan tidak mampu.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/2f26d36f-2e20-49e9-9113-8e39f657026f/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2f26d36f-2e20-49e9-9113-8e39f657026f%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2f26d36f-2e20-49e9-9113-8e39f657026f%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/2f26d36f-2e20-49e9-9113-8e39f657026f/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2f26d36f-2e20-49e9-9113-8e39f657026f%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/im3ufd83ufaa",
+     "embedUrl": "https://www.mp4upload.com/embed-im3ufd83ufaa.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ayw59pecdftp",
+     "embedUrl": "https://www.mp4upload.com/embed-ayw59pecdftp.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zkz8r8l71eja",
+     "embedUrl": "https://www.mp4upload.com/embed-zkz8r8l71eja.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "A World Overflowing",
+   "duration": "24m",
+   "synopsis": "Oniyasha and Zojiro take the stage for the final round, but the competition will end in a way no one predicted.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/2c15bc71-e4be-4f19-8478-64fa2d53a7b6/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2c15bc71-e4be-4f19-8478-64fa2d53a7b6%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2c15bc71-e4be-4f19-8478-64fa2d53a7b6%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/2c15bc71-e4be-4f19-8478-64fa2d53a7b6/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2c15bc71-e4be-4f19-8478-64fa2d53a7b6%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0rgpyf31pry4",
+     "embedUrl": "https://www.mp4upload.com/embed-0rgpyf31pry4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/iid4d6j2wtxe",
+     "embedUrl": "https://www.mp4upload.com/embed-iid4d6j2wtxe.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1m8tu56aaxps",
+     "embedUrl": "https://www.mp4upload.com/embed-1m8tu56aaxps.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Bulan Sebelum Penuh",
+   "duration": "24m",
+   "synopsis": "Bertahun-tahun kemudian, pemimpin Rombongan Hiyoshi, Inuo, menerima pesan yang menyuruhnya datang ke Sanjobomon.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/pvuSvPmtQFHlqtiT200ImhGjwPl.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F51b7bb5f-f766-4601-922a-b3e3b4151dd2%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F51b7bb5f-f766-4601-922a-b3e3b4151dd2%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/51b7bb5f-f766-4601-922a-b3e3b4151dd2/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F51b7bb5f-f766-4601-922a-b3e3b4151dd2%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/r5u1ltkwczea",
+     "embedUrl": "https://www.mp4upload.com/embed-r5u1ltkwczea.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qfiuejzt5dv2",
+     "embedUrl": "https://www.mp4upload.com/embed-qfiuejzt5dv2.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/cqbtcq43h1gp",
+     "embedUrl": "https://www.mp4upload.com/embed-cqbtcq43h1gp.html"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Merebut Kembali Niat",
+   "duration": "24m",
+   "synopsis": "Dibebani oleh perubahan tubuh, Oniyasha kembali ke teman lama dan desa yang pernah dia sebut sebagai rumahnya. Mungkin dia bisa menemukan tekad untuk maju ke sana.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/wQ5VnOIcjMXOVriohQ4wjr0GIki.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5819a305-d252-4969-8394-962c4b601366%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5819a305-d252-4969-8394-962c4b601366%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5819a305-d252-4969-8394-962c4b601366/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5819a305-d252-4969-8394-962c4b601366%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/x4c8rr3z1s8l",
+     "embedUrl": "https://www.mp4upload.com/embed-x4c8rr3z1s8l.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/byejprkt2baz",
+     "embedUrl": "https://www.mp4upload.com/embed-byejprkt2baz.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/eqyvtyflamzh",
+     "embedUrl": "https://www.mp4upload.com/embed-eqyvtyflamzh.html"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Tidak",
+   "duration": "24m",
+   "synopsis": "Oniyasha tampil bersama Inuo di atas panggung.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/8TPLqge7tqfK7HUtNnpJTNoaV8t.jpg",
+   "url": "https://www.mp4upload.com/embed-x15l8mtef35k.html",
+   "embedUrl": "https://www.mp4upload.com/embed-x15l8mtef35k.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/x15l8mtef35k",
+     "embedUrl": "https://www.mp4upload.com/embed-x15l8mtef35k.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/13u3ph9ere6x",
+     "embedUrl": "https://www.mp4upload.com/embed-13u3ph9ere6x.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2mrftcdzp2zj",
+     "embedUrl": "https://www.mp4upload.com/embed-2mrftcdzp2zj.html"
+    }
+   ]
+  }
+ ]
 }

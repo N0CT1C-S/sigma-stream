@@ -1,459 +1,387 @@
 {
-  "id": "steel-ball-run-jojo-no-kimyou-na-bouken",
-  "title": "Steel Ball Run: JoJo no Kimyou na Bouken",
-  "total": 12,
-  "episodes": [
+ "id": "steel-ball-run-jojo-no-kimyou-na-bouken",
+ "title": "Steel Ball Run: JoJo no Kimyou na Bouken",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "LARI BOLA BAJA",
+   "duration": "49m",
+   "synopsis": "Setelah pertemuan yang menentukan dengan penjahat Gyro Zeppeli, mantan pembalap ajaib Johnny Joestar mengikuti Steel Ball Run, pacuan kuda pertama di seluruh Amerika.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/4ATJwDwspxLCYEZaRbCpIyxd7Wo.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5ee435d1-16d7-417e-b3a6-c3a867464813%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5ee435d1-16d7-417e-b3a6-c3a867464813%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "LARI BOLA BAJA",
-      "duration": "49m",
-      "synopsis": "Setelah pertemuan yang menentukan dengan penjahat Gyro Zeppeli, mantan pembalap ajaib Johnny Joestar mengikuti Steel Ball Run, pacuan kuda pertama di seluruh Amerika.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/4ATJwDwspxLCYEZaRbCpIyxd7Wo.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5ee435d1-16d7-417e-b3a6-c3a867464813%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5ee435d1-16d7-417e-b3a6-c3a867464813%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/19d8-1776142305658.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/19d8-1776142305658.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5ee435d1-16d7-417e-b3a6-c3a867464813/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5ee435d1-16d7-417e-b3a6-c3a867464813%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/tAoj0QAYz",
-          "embedUrl": "https://player.abyssplayer.com/tAoj0QAYz"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/sl8v7tu1peqb",
-          "embedUrl": "https://playernontonku.my.id/e/sl8v7tu1peqb"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/19d8-1776142305658.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/19d8-1776142305658.mp4"
     },
     {
-      "number": 2,
-      "title": "Permintaan Sheriff kepada Mountain Tim",
-      "duration": "25m",
-      "synopsis": "Setelah akhir TAHAP 1 yang mengejutkan, pembunuhan tidak normal pun terjadi. Koboi legendaris, Tim Mountain, turun tangan untuk menyelidiki saat TAHAP ke-2 yang menegangkan dimulai.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/nVjUqzoZXDGXajjged1ZhUpj1jr.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdde6c0fa-9889-437c-b599-803c729ea872%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdde6c0fa-9889-437c-b599-803c729ea872%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/dde6c0fa-9889-437c-b599-803c729ea872/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdde6c0fa-9889-437c-b599-803c729ea872%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/oTGIf1HK5",
-          "embedUrl": "https://player.abyssplayer.com/oTGIf1HK5"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/8vk7aahqps3l",
-          "embedUrl": "https://playernontonku.my.id/e/8vk7aahqps3l"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxNO9NIjAuZzuCz-iG6JSeE80nLDbU_v8J0MEa5UFFvgVNLxB1Bn9pNiaEkZxA8jcS3-tFo6dTugBCTZ8oUjZHFYWFlnWYFIzl02SkfbVa3LqbxLg0-BBjx1qbLZqhQ_Aa3wck",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxNO9NIjAuZzuCz-iG6JSeE80nLDbU_v8J0MEa5UFFvgVNLxB1Bn9pNiaEkZxA8jcS3-tFo6dTugBCTZ8oUjZHFYWFlnWYFIzl02SkfbVa3LqbxLg0-BBjx1qbLZqhQ_Aa3wck"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5ee435d1-16d7-417e-b3a6-c3a867464813/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5ee435d1-16d7-417e-b3a6-c3a867464813%2Fplaylist.m3u8"
     },
     {
-      "number": 3,
-      "title": "Penjahat Kelahiran Gurun",
-      "duration": "25m",
-      "synopsis": "Di perkemahan, Johnny melihat sekilas masa lalu Gyro. Kemudian Keluarga Boomboom menyerang dengan kekuatan dunia lain. Duo ini melarikan diri — atau begitulah menurut mereka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/mb2QqkvlxNJ1y3MEa98blJwIqKV.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F22d95446-b6c6-48c6-8235-5a5ec5919568%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F22d95446-b6c6-48c6-8235-5a5ec5919568%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/22d95446-b6c6-48c6-8235-5a5ec5919568/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F22d95446-b6c6-48c6-8235-5a5ec5919568%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/nMXwox1Qn",
-          "embedUrl": "https://player.abyssplayer.com/nMXwox1Qn"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/b1ro5jqqd54w",
-          "embedUrl": "https://playernontonku.my.id/e/b1ro5jqqd54w"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyjfo_YYS7cKDSLtPJYI6C42wgQIEeC_7hBS17WxF9xTs95nW42EuZXyGDcFflFNkdA9TReLptDVdjjcsVIdg6B3p8IRqzLoZpd3Lrw63QRk61ueDC4iG4coyCUVffRsShmsXk",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyjfo_YYS7cKDSLtPJYI6C42wgQIEeC_7hBS17WxF9xTs95nW42EuZXyGDcFflFNkdA9TReLptDVdjjcsVIdg6B3p8IRqzLoZpd3Lrw63QRk61ueDC4iG4coyCUVffRsShmsXk"
-        }
-      ]
-    },
-    {
-      "number": 4,
-      "title": "Telapak Tangan Setan",
-      "duration": "25m",
-      "synopsis": "Terperangkap dalam perangkap Boomboom, kekuatan magnetis mengancam untuk menghancurkan Johnny, Gyro, dan Mountain Tim. Mereka belajar tentang \"Stands\" dan tubuh Johnny bereaksi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qy1wfzBxL1HIplRlUXATSEKLErC.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feac8541a-86af-4c11-884a-cd14120363cf%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feac8541a-86af-4c11-884a-cd14120363cf%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/eac8541a-86af-4c11-884a-cd14120363cf/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feac8541a-86af-4c11-884a-cd14120363cf%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/bajFRilMw",
-          "embedUrl": "https://player.abyssplayer.com/bajFRilMw"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/e223decmjwah",
-          "embedUrl": "https://playernontonku.my.id/e/e223decmjwah"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxd0dQ_eKR0UEXTt86wOIOHKVIi-uydRf0M4oB1auQ690xcuv9-I3uCSYA7tx9KDl0QpaOADB3HiukcJhTHDV0k7f80QzpI0-8Ugu8DMU3mPiXyVan2l6CKZDZMgleSyl4AGxHC",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxd0dQ_eKR0UEXTt86wOIOHKVIi-uydRf0M4oB1auQ690xcuv9-I3uCSYA7tx9KDl0QpaOADB3HiukcJhTHDV0k7f80QzpI0-8Ugu8DMU3mPiXyVan2l6CKZDZMgleSyl4AGxHC"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "Teroris dari Negeri yang Jauh",
-      "duration": "25m",
-      "synopsis": "Di pos pemeriksaan, Oye — seorang pria yang mengetahui masa lalu Gyro — menghadapi keduanya. Kekuatannya untuk mengubah apa pun yang disentuhnya menjadi bom membuat mereka tidak punya tempat untuk lari.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/2RyXZdAgak77KuwwzERU1GEKnOU.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5fa9e4ad-2cc1-495d-96d3-6765fd4237aa%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5fa9e4ad-2cc1-495d-96d3-6765fd4237aa%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5fa9e4ad-2cc1-495d-96d3-6765fd4237aa/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5fa9e4ad-2cc1-495d-96d3-6765fd4237aa%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/okKQUmws8",
-          "embedUrl": "https://player.abyssplayer.com/okKQUmws8"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/3kyt1l3g66ob",
-          "embedUrl": "https://playernontonku.my.id/e/3kyt1l3g66ob"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Takdir Gyro Zeppeli",
-      "duration": "25m",
-      "synopsis": "Terluka dan lelah, keduanya menemukan Zombie Horse. Saat Gyro memperbaiki diri, kenangan muncul — mengungkapkan warisan keluarga yang penuh dengan tugas dan pengorbanan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/d6TCAa1j3gwGTonTujmR6VNdcP6.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5cc2aa14-ba83-4465-ade3-c1fdb0ab6eb9%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5cc2aa14-ba83-4465-ade3-c1fdb0ab6eb9%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5cc2aa14-ba83-4465-ade3-c1fdb0ab6eb9/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5cc2aa14-ba83-4465-ade3-c1fdb0ab6eb9%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/g3wq5mOBC",
-          "embedUrl": "https://player.abyssplayer.com/g3wq5mOBC"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/6w47lzvr6bdi",
-          "embedUrl": "https://playernontonku.my.id/e/6w47lzvr6bdi"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Gading (1)",
-      "duration": "25m",
-      "synopsis": "Dekat Monument Valley, Gyro menghilang ke udara. Sendirian dan diserang, Johnny curiga lengan mumi miliknya telah menjadikan mereka berdua sasaran.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/4kcluYTIvKiqHC4yy64IvPepTTP.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F76c615c6-6b09-4322-9d2a-6a551f604bfc%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F76c615c6-6b09-4322-9d2a-6a551f604bfc%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/76c615c6-6b09-4322-9d2a-6a551f604bfc/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F76c615c6-6b09-4322-9d2a-6a551f604bfc%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/UL6SaAACyL",
-          "embedUrl": "https://player.abyssplayer.com/UL6SaAACyL"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/cmflpkxvln3z",
-          "embedUrl": "https://playernontonku.my.id/e/cmflpkxvln3z"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy1YYnw0bkhTca4I4igP73eJXQs-VMULXqFbjJ94q1WegUO9l7HmOzKK6Xyy7a8WECTBaU2oS640hdk0DJU_jVZ5GRp3pI3AzAlO0IiC-R5eIv8w19LPmfHrgcrNjM2djknKZA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy1YYnw0bkhTca4I4igP73eJXQs-VMULXqFbjJ94q1WegUO9l7HmOzKK6Xyy7a8WECTBaU2oS640hdk0DJU_jVZ5GRp3pI3AzAlO0IiC-R5eIv8w19LPmfHrgcrNjM2djknKZA"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Gading (2)",
-      "duration": "25m",
-      "synopsis": "Johnny membangkitkan kekuatan baru dan mendapatkan wahyu mengejutkan tentang balapan. Menemukan harapan pada Mayat, dia melakukan serangan balik untuk menyelamatkan Gyro dan melindunginya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/vsfbUWytYJzg1aE439TnSWaommD.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc72073de-ad9a-4e03-b5d0-8a8fa0b6ca8f%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc72073de-ad9a-4e03-b5d0-8a8fa0b6ca8f%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/c72073de-ad9a-4e03-b5d0-8a8fa0b6ca8f/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc72073de-ad9a-4e03-b5d0-8a8fa0b6ca8f%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/Gn-GN6YmM",
-          "embedUrl": "https://player.abyssplayer.com/Gn-GN6YmM"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/ofgmbv9l24kp",
-          "embedUrl": "https://playernontonku.my.id/e/ofgmbv9l24kp"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzo_oEc5XkdS2z_I2WwVD0CvE-32h7k-cj8rN4ZAVDwkdcDYOeSWhv6kERT5edRiieb2LfSaxWi-Nf_Rsd6bi6SxjvsSHg8dE25w5eL8_4ujnpK8eHYzamjo_YJTAG_fJQei-8",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzo_oEc5XkdS2z_I2WwVD0CvE-32h7k-cj8rN4ZAVDwkdcDYOeSWhv6kERT5edRiieb2LfSaxWi-Nf_Rsd6bi6SxjvsSHg8dE25w5eL8_4ujnpK8eHYzamjo_YJTAG_fJQei-8"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Monster yang Menakutkan (1)",
-      "duration": "25m",
-      "synopsis": "Di Pegunungan Rocky, Johnny dan Gyro menemukan Diego terluka — dan perubahan aneh di tubuhnya. Saat mereka berlindung di sebuah desa, muncullah ancaman mengerikan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/dQ2JBAlfS3pPI9zoSrZ5O0ST4ly.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F73154bb6-2cb7-4878-a4f6-5595879e8cf6%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F73154bb6-2cb7-4878-a4f6-5595879e8cf6%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/73154bb6-2cb7-4878-a4f6-5595879e8cf6/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F73154bb6-2cb7-4878-a4f6-5595879e8cf6%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/mCySQqqDM",
-          "embedUrl": "https://player.abyssplayer.com/mCySQqqDM"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/1rlpeq8d4p56",
-          "embedUrl": "https://playernontonku.my.id/e/1rlpeq8d4p56"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Monster yang Menakutkan (2)",
-      "duration": "25m",
-      "synopsis": "Dikejar oleh binatang dinosaurus, Johnny dan Gyro mengungkap petunjuk untuk Bagian Mayat berikutnya. Sementara itu, masa lalu Diego yang keras dan ambisinya yang besar terungkap.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/k0TJjOP9r86YaYzAkHsvFB84Xp6.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F931fe24a-6a03-4cb7-9039-4825ef254a4d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F931fe24a-6a03-4cb7-9039-4825ef254a4d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/931fe24a-6a03-4cb7-9039-4825ef254a4d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F931fe24a-6a03-4cb7-9039-4825ef254a4d%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/rF3bZRHGr",
-          "embedUrl": "https://player.abyssplayer.com/rF3bZRHGr"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Monster yang Menakutkan (3)",
-      "duration": "25m",
-      "synopsis": "Di tengah pertempuran, Dr. Ferdinand mengungkapkan dirinya sebagai kekuatan sebenarnya di balik dinosaurus. Johnny dan Gyro mengklaim bagian mata Mayat — tetapi Diego merebut setengahnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/50EqXOoTRJiIpCc4vD5iSj6MDl0.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9f186d58-0da5-435d-aaf9-d423804fe8c5%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9f186d58-0da5-435d-aaf9-d423804fe8c5%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/9f186d58-0da5-435d-aaf9-d423804fe8c5/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9f186d58-0da5-435d-aaf9-d423804fe8c5%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/3IsARhPIk-",
-          "embedUrl": "https://player.abyssplayer.com/3IsARhPIk-"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw8SkTgYDKobo1JVQXoedbgwvFGXqkcM_S7e9VDuAPKCzldwDbl6S1WVXGv-Miga6uSjCwMU_dPsVSH0d1hq73Enh-3JeyjJjMvX3OwtmQcwX1empfyMLXNCkp75bxboFynk1Y",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw8SkTgYDKobo1JVQXoedbgwvFGXqkcM_S7e9VDuAPKCzldwDbl6S1WVXGv-Miga6uSjCwMU_dPsVSH0d1hq73Enh-3JeyjJjMvX3OwtmQcwX1empfyMLXNCkp75bxboFynk1Y"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Garis Finish Tahap Ketiga: Kota Cañon",
-      "duration": "25m",
-      "synopsis": "Dengan Cañon City unggul, TAHAP ke-3 mencapai klimaksnya. Gyro mengambil risiko menyeberangi danau meskipun ada peringatan dari Johnny. Diego mengikuti, dan panas yang dahsyat pun meletus.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/odzAaKyg54ParQOCWQGQQyidN5w.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fae53b001-3086-4572-8496-9ff3b9505a7c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fae53b001-3086-4572-8496-9ff3b9505a7c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/ae53b001-3086-4572-8496-9ff3b9505a7c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fae53b001-3086-4572-8496-9ff3b9505a7c%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/wmeLy8uaz",
-          "embedUrl": "https://player.abyssplayer.com/wmeLy8uaz"
-        }
-      ]
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/tAoj0QAYz",
+     "embedUrl": "https://player.abyssplayer.com/tAoj0QAYz"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Permintaan Sheriff kepada Mountain Tim",
+   "duration": "25m",
+   "synopsis": "Setelah akhir TAHAP 1 yang mengejutkan, pembunuhan tidak normal pun terjadi. Koboi legendaris, Tim Mountain, turun tangan untuk menyelidiki saat TAHAP ke-2 yang menegangkan dimulai.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/nVjUqzoZXDGXajjged1ZhUpj1jr.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdde6c0fa-9889-437c-b599-803c729ea872%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdde6c0fa-9889-437c-b599-803c729ea872%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/dde6c0fa-9889-437c-b599-803c729ea872/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdde6c0fa-9889-437c-b599-803c729ea872%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/oTGIf1HK5",
+     "embedUrl": "https://player.abyssplayer.com/oTGIf1HK5"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxNO9NIjAuZzuCz-iG6JSeE80nLDbU_v8J0MEa5UFFvgVNLxB1Bn9pNiaEkZxA8jcS3-tFo6dTugBCTZ8oUjZHFYWFlnWYFIzl02SkfbVa3LqbxLg0-BBjx1qbLZqhQ_Aa3wck",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxNO9NIjAuZzuCz-iG6JSeE80nLDbU_v8J0MEa5UFFvgVNLxB1Bn9pNiaEkZxA8jcS3-tFo6dTugBCTZ8oUjZHFYWFlnWYFIzl02SkfbVa3LqbxLg0-BBjx1qbLZqhQ_Aa3wck"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Penjahat Kelahiran Gurun",
+   "duration": "25m",
+   "synopsis": "Di perkemahan, Johnny melihat sekilas masa lalu Gyro. Kemudian Keluarga Boomboom menyerang dengan kekuatan dunia lain. Duo ini melarikan diri — atau begitulah menurut mereka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/mb2QqkvlxNJ1y3MEa98blJwIqKV.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F22d95446-b6c6-48c6-8235-5a5ec5919568%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F22d95446-b6c6-48c6-8235-5a5ec5919568%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/22d95446-b6c6-48c6-8235-5a5ec5919568/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F22d95446-b6c6-48c6-8235-5a5ec5919568%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/nMXwox1Qn",
+     "embedUrl": "https://player.abyssplayer.com/nMXwox1Qn"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyjfo_YYS7cKDSLtPJYI6C42wgQIEeC_7hBS17WxF9xTs95nW42EuZXyGDcFflFNkdA9TReLptDVdjjcsVIdg6B3p8IRqzLoZpd3Lrw63QRk61ueDC4iG4coyCUVffRsShmsXk",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyjfo_YYS7cKDSLtPJYI6C42wgQIEeC_7hBS17WxF9xTs95nW42EuZXyGDcFflFNkdA9TReLptDVdjjcsVIdg6B3p8IRqzLoZpd3Lrw63QRk61ueDC4iG4coyCUVffRsShmsXk"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Telapak Tangan Setan",
+   "duration": "25m",
+   "synopsis": "Terperangkap dalam perangkap Boomboom, kekuatan magnetis mengancam untuk menghancurkan Johnny, Gyro, dan Mountain Tim. Mereka belajar tentang \"Stands\" dan tubuh Johnny bereaksi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qy1wfzBxL1HIplRlUXATSEKLErC.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feac8541a-86af-4c11-884a-cd14120363cf%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feac8541a-86af-4c11-884a-cd14120363cf%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/eac8541a-86af-4c11-884a-cd14120363cf/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feac8541a-86af-4c11-884a-cd14120363cf%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/bajFRilMw",
+     "embedUrl": "https://player.abyssplayer.com/bajFRilMw"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxd0dQ_eKR0UEXTt86wOIOHKVIi-uydRf0M4oB1auQ690xcuv9-I3uCSYA7tx9KDl0QpaOADB3HiukcJhTHDV0k7f80QzpI0-8Ugu8DMU3mPiXyVan2l6CKZDZMgleSyl4AGxHC",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxd0dQ_eKR0UEXTt86wOIOHKVIi-uydRf0M4oB1auQ690xcuv9-I3uCSYA7tx9KDl0QpaOADB3HiukcJhTHDV0k7f80QzpI0-8Ugu8DMU3mPiXyVan2l6CKZDZMgleSyl4AGxHC"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Teroris dari Negeri yang Jauh",
+   "duration": "25m",
+   "synopsis": "Di pos pemeriksaan, Oye — seorang pria yang mengetahui masa lalu Gyro — menghadapi keduanya. Kekuatannya untuk mengubah apa pun yang disentuhnya menjadi bom membuat mereka tidak punya tempat untuk lari.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/2RyXZdAgak77KuwwzERU1GEKnOU.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5fa9e4ad-2cc1-495d-96d3-6765fd4237aa%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5fa9e4ad-2cc1-495d-96d3-6765fd4237aa%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5fa9e4ad-2cc1-495d-96d3-6765fd4237aa/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5fa9e4ad-2cc1-495d-96d3-6765fd4237aa%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/okKQUmws8",
+     "embedUrl": "https://player.abyssplayer.com/okKQUmws8"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Takdir Gyro Zeppeli",
+   "duration": "25m",
+   "synopsis": "Terluka dan lelah, keduanya menemukan Zombie Horse. Saat Gyro memperbaiki diri, kenangan muncul — mengungkapkan warisan keluarga yang penuh dengan tugas dan pengorbanan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/d6TCAa1j3gwGTonTujmR6VNdcP6.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5cc2aa14-ba83-4465-ade3-c1fdb0ab6eb9%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5cc2aa14-ba83-4465-ade3-c1fdb0ab6eb9%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5cc2aa14-ba83-4465-ade3-c1fdb0ab6eb9/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5cc2aa14-ba83-4465-ade3-c1fdb0ab6eb9%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/g3wq5mOBC",
+     "embedUrl": "https://player.abyssplayer.com/g3wq5mOBC"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Gading (1)",
+   "duration": "25m",
+   "synopsis": "Dekat Monument Valley, Gyro menghilang ke udara. Sendirian dan diserang, Johnny curiga lengan mumi miliknya telah menjadikan mereka berdua sasaran.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/4kcluYTIvKiqHC4yy64IvPepTTP.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F76c615c6-6b09-4322-9d2a-6a551f604bfc%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F76c615c6-6b09-4322-9d2a-6a551f604bfc%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/76c615c6-6b09-4322-9d2a-6a551f604bfc/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F76c615c6-6b09-4322-9d2a-6a551f604bfc%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/UL6SaAACyL",
+     "embedUrl": "https://player.abyssplayer.com/UL6SaAACyL"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy1YYnw0bkhTca4I4igP73eJXQs-VMULXqFbjJ94q1WegUO9l7HmOzKK6Xyy7a8WECTBaU2oS640hdk0DJU_jVZ5GRp3pI3AzAlO0IiC-R5eIv8w19LPmfHrgcrNjM2djknKZA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy1YYnw0bkhTca4I4igP73eJXQs-VMULXqFbjJ94q1WegUO9l7HmOzKK6Xyy7a8WECTBaU2oS640hdk0DJU_jVZ5GRp3pI3AzAlO0IiC-R5eIv8w19LPmfHrgcrNjM2djknKZA"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Gading (2)",
+   "duration": "25m",
+   "synopsis": "Johnny membangkitkan kekuatan baru dan mendapatkan wahyu mengejutkan tentang balapan. Menemukan harapan pada Mayat, dia melakukan serangan balik untuk menyelamatkan Gyro dan melindunginya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/vsfbUWytYJzg1aE439TnSWaommD.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc72073de-ad9a-4e03-b5d0-8a8fa0b6ca8f%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc72073de-ad9a-4e03-b5d0-8a8fa0b6ca8f%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/c72073de-ad9a-4e03-b5d0-8a8fa0b6ca8f/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc72073de-ad9a-4e03-b5d0-8a8fa0b6ca8f%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/Gn-GN6YmM",
+     "embedUrl": "https://player.abyssplayer.com/Gn-GN6YmM"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzo_oEc5XkdS2z_I2WwVD0CvE-32h7k-cj8rN4ZAVDwkdcDYOeSWhv6kERT5edRiieb2LfSaxWi-Nf_Rsd6bi6SxjvsSHg8dE25w5eL8_4ujnpK8eHYzamjo_YJTAG_fJQei-8",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzo_oEc5XkdS2z_I2WwVD0CvE-32h7k-cj8rN4ZAVDwkdcDYOeSWhv6kERT5edRiieb2LfSaxWi-Nf_Rsd6bi6SxjvsSHg8dE25w5eL8_4ujnpK8eHYzamjo_YJTAG_fJQei-8"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Monster yang Menakutkan (1)",
+   "duration": "25m",
+   "synopsis": "Di Pegunungan Rocky, Johnny dan Gyro menemukan Diego terluka — dan perubahan aneh di tubuhnya. Saat mereka berlindung di sebuah desa, muncullah ancaman mengerikan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/dQ2JBAlfS3pPI9zoSrZ5O0ST4ly.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F73154bb6-2cb7-4878-a4f6-5595879e8cf6%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F73154bb6-2cb7-4878-a4f6-5595879e8cf6%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/73154bb6-2cb7-4878-a4f6-5595879e8cf6/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F73154bb6-2cb7-4878-a4f6-5595879e8cf6%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/mCySQqqDM",
+     "embedUrl": "https://player.abyssplayer.com/mCySQqqDM"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Monster yang Menakutkan (2)",
+   "duration": "25m",
+   "synopsis": "Dikejar oleh binatang dinosaurus, Johnny dan Gyro mengungkap petunjuk untuk Bagian Mayat berikutnya. Sementara itu, masa lalu Diego yang keras dan ambisinya yang besar terungkap.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/k0TJjOP9r86YaYzAkHsvFB84Xp6.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F931fe24a-6a03-4cb7-9039-4825ef254a4d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F931fe24a-6a03-4cb7-9039-4825ef254a4d%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/931fe24a-6a03-4cb7-9039-4825ef254a4d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F931fe24a-6a03-4cb7-9039-4825ef254a4d%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/rF3bZRHGr",
+     "embedUrl": "https://player.abyssplayer.com/rF3bZRHGr"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Monster yang Menakutkan (3)",
+   "duration": "25m",
+   "synopsis": "Di tengah pertempuran, Dr. Ferdinand mengungkapkan dirinya sebagai kekuatan sebenarnya di balik dinosaurus. Johnny dan Gyro mengklaim bagian mata Mayat — tetapi Diego merebut setengahnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/50EqXOoTRJiIpCc4vD5iSj6MDl0.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9f186d58-0da5-435d-aaf9-d423804fe8c5%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9f186d58-0da5-435d-aaf9-d423804fe8c5%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/9f186d58-0da5-435d-aaf9-d423804fe8c5/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9f186d58-0da5-435d-aaf9-d423804fe8c5%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/3IsARhPIk-",
+     "embedUrl": "https://player.abyssplayer.com/3IsARhPIk-"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw8SkTgYDKobo1JVQXoedbgwvFGXqkcM_S7e9VDuAPKCzldwDbl6S1WVXGv-Miga6uSjCwMU_dPsVSH0d1hq73Enh-3JeyjJjMvX3OwtmQcwX1empfyMLXNCkp75bxboFynk1Y",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw8SkTgYDKobo1JVQXoedbgwvFGXqkcM_S7e9VDuAPKCzldwDbl6S1WVXGv-Miga6uSjCwMU_dPsVSH0d1hq73Enh-3JeyjJjMvX3OwtmQcwX1empfyMLXNCkp75bxboFynk1Y"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Garis Finish Tahap Ketiga: Kota Cañon",
+   "duration": "25m",
+   "synopsis": "Dengan Cañon City unggul, TAHAP ke-3 mencapai klimaksnya. Gyro mengambil risiko menyeberangi danau meskipun ada peringatan dari Johnny. Diego mengikuti, dan panas yang dahsyat pun meletus.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/odzAaKyg54ParQOCWQGQQyidN5w.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fae53b001-3086-4572-8496-9ff3b9505a7c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fae53b001-3086-4572-8496-9ff3b9505a7c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/ae53b001-3086-4572-8496-9ff3b9505a7c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fae53b001-3086-4572-8496-9ff3b9505a7c%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/wmeLy8uaz",
+     "embedUrl": "https://player.abyssplayer.com/wmeLy8uaz"
+    }
+   ]
+  }
+ ]
 }

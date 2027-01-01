@@ -1,611 +1,611 @@
 {
-  "id": "koko-wa-ore-ni-makasete-saki-ni-ike-to-itte-kara-10-nen-ga-tattara-densetsu-ni-natteita",
-  "title": "Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.",
-  "total": 12,
-  "episodes": [
+ "id": "koko-wa-ore-ni-makasete-saki-ni-ike-to-itte-kara-10-nen-ga-tattara-densetsu-ni-natteita",
+ "title": "Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Saat Aku Kembali ke Rumah, Aku Akan Menjadi Pahlawan",
+   "duration": "24m",
+   "synopsis": "Keberuntungan tetap ada untuk melawan Iblis sehingga teman-temannya dapat melarikan diri, namun pertempuran tersebut berlangsung lebih lama dari yang dia perkirakan!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/t3KOLerucKL5aOGcPY4bf19LHI7.jpg",
+   "url": "https://www.mp4upload.com/embed-ww68k0myubdg.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ww68k0myubdg.html",
+   "servers": [
     {
-      "number": 1.0,
-      "title": "Saat Aku Kembali ke Rumah, Aku Akan Menjadi Pahlawan",
-      "duration": "24m",
-      "synopsis": "Keberuntungan tetap ada untuk melawan Iblis sehingga teman-temannya dapat melarikan diri, namun pertempuran tersebut berlangsung lebih lama dari yang dia perkirakan!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/t3KOLerucKL5aOGcPY4bf19LHI7.jpg",
-      "url": "https://www.mp4upload.com/embed-ww68k0myubdg.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ww68k0myubdg.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/85ba-1783144313817.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/85ba-1783144313817.mp4",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/ww68k0myubdg",
-          "embedUrl": "https://www.mp4upload.com/embed-ww68k0myubdg.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/mhz6pz23ji3w",
-          "embedUrl": "https://www.mp4upload.com/embed-mhz6pz23ji3w.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/8k9ftidlqxpp",
-          "embedUrl": "https://www.mp4upload.com/embed-8k9ftidlqxpp.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyyuVp1t9KTPGaauIvl2CPee-3CNaFj9-HJ5JhF2p2cNJIpnAF7OTlzvOKejpbkshV97HPVNVxVbStBkIPBJNcPfh669T2jkYXidtKU3gwQoEB1XhemRZRTy73Y4dRivfBYxoS2",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyyuVp1t9KTPGaauIvl2CPee-3CNaFj9-HJ5JhF2p2cNJIpnAF7OTlzvOKejpbkshV97HPVNVxVbStBkIPBJNcPfh669T2jkYXidtKU3gwQoEB1XhemRZRTy73Y4dRivfBYxoS2",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/85ba-1783144313817.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/85ba-1783144313817.mp4",
+     "label": "720p HD",
+     "bitrate": ""
     },
     {
-      "number": 2.0,
-      "title": "Ada Musuh yang Tangguh Jauh di Dalam Sarang",
-      "duration": "24m",
-      "synopsis": "Lock dan Sia mengungkap plot vampir yang menunjukkan bahwa kerajaan itu tidak seaman dan damai seperti yang diyakini semua orang.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/fAYFkSXhP5QWADDvf25TFY8aGr6.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feeb51097-a6d4-41bc-be65-48ad77fc871a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feeb51097-a6d4-41bc-be65-48ad77fc871a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/eeb51097-a6d4-41bc-be65-48ad77fc871a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feeb51097-a6d4-41bc-be65-48ad77fc871a%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/jnawjml4qnyi",
-          "embedUrl": "https://www.mp4upload.com/embed-jnawjml4qnyi.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/s9kri1ezjgja",
-          "embedUrl": "https://www.mp4upload.com/embed-s9kri1ezjgja.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/jrspv9eo047i",
-          "embedUrl": "https://www.mp4upload.com/embed-jrspv9eo047i.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw9ZAu1wyH_Ge6wd2xXyg_IxHRnZbw_h_ZvZ89yOurrd5HaytqzKy2vyNIRq5bfV5Qmd_mQzf34o0X0z9GDCbT8hiqJ7si1YqHBuRZRXAmhZXeqtQhGYfcUL4kNLPsZ0vP8v5w",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw9ZAu1wyH_Ge6wd2xXyg_IxHRnZbw_h_ZvZ89yOurrd5HaytqzKy2vyNIRq5bfV5Qmd_mQzf34o0X0z9GDCbT8hiqJ7si1YqHBuRZRXAmhZXeqtQhGYfcUL4kNLPsZ0vP8v5w",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/ww68k0myubdg",
+     "embedUrl": "https://www.mp4upload.com/embed-ww68k0myubdg.html",
+     "bitrate": "",
+     "label": "1080p FHD"
     },
     {
-      "number": 3.0,
-      "title": "Dia Mencurigai Aku Kakak Bajingannya, dan Sekarang Kami Akan Melakukan Petualangan Pertamanya",
-      "duration": "24m",
-      "synopsis": "Lock menemani Celliss dalam petualangan pertamanya, di mana mereka bertemu dengan seorang anak laki-laki dengan teman yang tidak biasa.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5n3JPQY3vPcn75w5Ft8pvL8Tk4Z.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F97e116a5-9dc4-4813-8e1e-f36a6360faf9%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F97e116a5-9dc4-4813-8e1e-f36a6360faf9%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/97e116a5-9dc4-4813-8e1e-f36a6360faf9/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F97e116a5-9dc4-4813-8e1e-f36a6360faf9%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/vlk0sshsyvy8",
-          "embedUrl": "https://www.mp4upload.com/embed-vlk0sshsyvy8.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/gqpzrcslvqg7",
-          "embedUrl": "https://www.mp4upload.com/embed-gqpzrcslvqg7.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/pqkidhwofshs",
-          "embedUrl": "https://www.mp4upload.com/embed-pqkidhwofshs.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyjCHEm0RKhvArBDV3d3lOu8_b0U7xY_vwxnCRiGdaFBvw43ut0Gl9b1l1WTNWsDxWJp9_03l6qTNWyZbMjtoDG1UNtKeaMQG45V8n4fVrHGY_Wvy2V5iRuf9xCjbLe2m9lIiI",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyjCHEm0RKhvArBDV3d3lOu8_b0U7xY_vwxnCRiGdaFBvw43ut0Gl9b1l1WTNWsDxWJp9_03l6qTNWyZbMjtoDG1UNtKeaMQG45V8n4fVrHGY_Wvy2V5iRuf9xCjbLe2m9lIiI",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/mhz6pz23ji3w",
+     "embedUrl": "https://www.mp4upload.com/embed-mhz6pz23ji3w.html",
+     "bitrate": "",
+     "label": "720p HD"
     },
     {
-      "number": 4.0,
-      "title": "Setelah Sepuluh Tahun, Saya Bahkan Ada di Buku Bergambar",
-      "duration": "24m",
-      "synopsis": "Saat mereka mengetahui ada bangsawan tinggi vampir yang mengincar Gerberga, Lock dan teman-temannya mulai merencanakan serangan balik.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/lQBOH2wsPZBTjQcr8u496Ze2ac4.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F108c41c7-23fe-4cce-be08-5f8a55e3e69d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F108c41c7-23fe-4cce-be08-5f8a55e3e69d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/108c41c7-23fe-4cce-be08-5f8a55e3e69d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F108c41c7-23fe-4cce-be08-5f8a55e3e69d%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/3df3rqhd8o6q",
-          "embedUrl": "https://www.mp4upload.com/embed-3df3rqhd8o6q.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/3ydy8cwsciwv",
-          "embedUrl": "https://www.mp4upload.com/embed-3ydy8cwsciwv.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/i42jxcfnluwk",
-          "embedUrl": "https://www.mp4upload.com/embed-i42jxcfnluwk.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwawuwM_RSqHhKEuOXatPyxYk5SVvbyDs8rzo_-I5Ov1GBTNYiOlkg2XTBzVf6ET8zriTryfzb58Fud8m09FHnU6jlw-3_T1EBHgMHSbJvWUjGG8daVI-M2mOW-8s93Z9aOJ4We",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwawuwM_RSqHhKEuOXatPyxYk5SVvbyDs8rzo_-I5Ov1GBTNYiOlkg2XTBzVf6ET8zriTryfzb58Fud8m09FHnU6jlw-3_T1EBHgMHSbJvWUjGG8daVI-M2mOW-8s93Z9aOJ4We",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/8k9ftidlqxpp",
+     "embedUrl": "https://www.mp4upload.com/embed-8k9ftidlqxpp.html",
+     "bitrate": "",
+     "label": "480p SD"
     },
     {
-      "number": 5.0,
-      "title": "Setelah Sepuluh Tahun, Saya Disuruh Tersesat",
-      "duration": "24m",
-      "synopsis": "Setelah istana kerajaan diserang, Lock memutuskan sudah waktunya untuk melakukan perlawanan terhadap pemimpin tertinggi vampir.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/8PZXYIw057wmcWAc2Yiec1JVD5o.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8acf2f56-a723-49cb-9738-d80b50599d6c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8acf2f56-a723-49cb-9738-d80b50599d6c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/8acf2f56-a723-49cb-9738-d80b50599d6c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8acf2f56-a723-49cb-9738-d80b50599d6c%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/il43eyk2wd1k",
-          "embedUrl": "https://www.mp4upload.com/embed-il43eyk2wd1k.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/uuqjn2y4xpp6",
-          "embedUrl": "https://www.mp4upload.com/embed-uuqjn2y4xpp6.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/4pauhfj45ev9",
-          "embedUrl": "https://www.mp4upload.com/embed-4pauhfj45ev9.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyBf263wpx2A0PMbpktBUMX7dzpLaAhCIbGr1SXJAgIGuZnhm8qo3rta2aC1TL6X3nPn6I-YMnYedADAC5PqAc3N8-1u5LoPQJxWHYRccvIUHk65KTQkML_OkXCDZHdFFqP5o2a",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyBf263wpx2A0PMbpktBUMX7dzpLaAhCIbGr1SXJAgIGuZnhm8qo3rta2aC1TL6X3nPn6I-YMnYedADAC5PqAc3N8-1u5LoPQJxWHYRccvIUHk65KTQkML_OkXCDZHdFFqP5o2a",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 6.0,
-      "title": "Setelah Sepuluh Tahun, Saya Memulai Sebuah Keluarga",
-      "duration": "24m",
-      "synopsis": "Kehidupan Lock berubah secara tak terduga setelah pertarungan melawan pemimpin tertinggi vampir.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/gcrpiHQf8Tfuu371OttYs0PdSug.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F96088fa2-8be5-4687-9f1a-8ef49026e74a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F96088fa2-8be5-4687-9f1a-8ef49026e74a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/96088fa2-8be5-4687-9f1a-8ef49026e74a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F96088fa2-8be5-4687-9f1a-8ef49026e74a%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/8iqswf1n42ig",
-          "embedUrl": "https://www.mp4upload.com/embed-8iqswf1n42ig.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/1qp2otxhw5jp",
-          "embedUrl": "https://www.mp4upload.com/embed-1qp2otxhw5jp.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/oxw916wwa2if",
-          "embedUrl": "https://www.mp4upload.com/embed-oxw916wwa2if.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dz2jqc2PBdzzo2tf425mTBqRqLetV8_1s_rQNVVTZX_415ZNdHO0ool6qVH1PKOVZiHRhYLwwLeIhpbHgo_Smdq3WSKSdMdV3IRFKTOA29JkucdoXXETi9WhXxuTMvvEpjKQWJ7",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz2jqc2PBdzzo2tf425mTBqRqLetV8_1s_rQNVVTZX_415ZNdHO0ool6qVH1PKOVZiHRhYLwwLeIhpbHgo_Smdq3WSKSdMdV3IRFKTOA29JkucdoXXETi9WhXxuTMvvEpjKQWJ7",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 7.0,
-      "title": "Pelanggar dan Jalan Rahasia",
-      "duration": "24m",
-      "synopsis": "Rumah baru Lock terbukti penuh kejutan. Sementara itu, masalah mulai muncul di daerah kumuh.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/cGZN8nqhsIXUHnQbgaGiCB4pa9g.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03a93c93-544b-43c6-92e0-778fa2b0ba67%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03a93c93-544b-43c6-92e0-778fa2b0ba67%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/03a93c93-544b-43c6-92e0-778fa2b0ba67/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03a93c93-544b-43c6-92e0-778fa2b0ba67%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/82ogvp4g039g",
-          "embedUrl": "https://www.mp4upload.com/embed-82ogvp4g039g.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/x5389kxtc34n",
-          "embedUrl": "https://www.mp4upload.com/embed-x5389kxtc34n.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/uargawam5wn6",
-          "embedUrl": "https://www.mp4upload.com/embed-uargawam5wn6.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxXru7q1SaKAgN_WdeRVsNAvMlqzMAW8EzQygIsAaDAQ-Huyn-sC72g14dT7CMkUqWNfB3F1FteVhCJz70meII_045Ts_F5TUEx1q3-F15FEtyaHfi1K6Z5oIzYTze2mU0im0g",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxXru7q1SaKAgN_WdeRVsNAvMlqzMAW8EzQygIsAaDAQ-Huyn-sC72g14dT7CMkUqWNfB3F1FteVhCJz70meII_045Ts_F5TUEx1q3-F15FEtyaHfi1K6Z5oIzYTze2mU0im0g",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 8.0,
-      "title": "Pesta Selesai untuk Pertama Kalinya dalam 10 Tahun",
-      "duration": "24m",
-      "synopsis": "Lock pergi menemui Cavino tentang Milca, dan mengungkap konspirasi yang jauh lebih besar dari yang diperkirakan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/4WCna9quVOYlVcoGgw8o5zDAtzw.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2eaebc73-1b94-427b-81e1-e67db13de3bb%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2eaebc73-1b94-427b-81e1-e67db13de3bb%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/2eaebc73-1b94-427b-81e1-e67db13de3bb/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2eaebc73-1b94-427b-81e1-e67db13de3bb%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/ll4196gxjnsq",
-          "embedUrl": "https://www.mp4upload.com/embed-ll4196gxjnsq.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/9ypgviv8j0vp",
-          "embedUrl": "https://www.mp4upload.com/embed-9ypgviv8j0vp.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/420ve3mv7czv",
-          "embedUrl": "https://www.mp4upload.com/embed-420ve3mv7czv.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyiSxx8tUSyJ069L9z9gsTfhpWDs6OJiCN1QBKQ_b_HKAUU9qtODuWYIgPGfmQNoDrlpijq2VclWRRIxiXoWzznENBuxn6aZZqw1K6EdTfZ8_6VHGLL8kdnX2s1hogUwa1fLiSq",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyiSxx8tUSyJ069L9z9gsTfhpWDs6OJiCN1QBKQ_b_HKAUU9qtODuWYIgPGfmQNoDrlpijq2VclWRRIxiXoWzznENBuxn6aZZqw1K6EdTfZ8_6VHGLL8kdnX2s1hogUwa1fLiSq",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 9.0,
-      "title": "Binatang Mistis yang Mengintai di Kegelapan",
-      "duration": "24m",
-      "synopsis": "Lock dan kawan-kawan menyelidiki selokan ketika Ario dan Ginny membutuhkan waktu terlalu lama untuk kembali dari misi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/h8gmgWI10jn5YtywoeuQNnrA57h.jpg",
-      "url": "https://www.mp4upload.com/embed-n7nxtpiwgzlc.html",
-      "embedUrl": "https://www.mp4upload.com/embed-n7nxtpiwgzlc.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/kvu3l80mvql3",
-          "embedUrl": "https://www.mp4upload.com/embed-kvu3l80mvql3.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/boy6m7jr3b2v",
-          "embedUrl": "https://www.mp4upload.com/embed-boy6m7jr3b2v.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/n7nxtpiwgzlc",
-          "embedUrl": "https://www.mp4upload.com/embed-n7nxtpiwgzlc.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxwyIApbNrHHwFZqxRp1BpSg5cPE9BVwFNdu8rvYQVcVFHhFyvcTxDRS_eoZ5IcfnjPOgReRfMXRs82C-TZdqO-BUeLcIbfdHIh7S6s6APMJaBUUEDSGmZ10y40RHYSmqYdhaM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxwyIApbNrHHwFZqxRp1BpSg5cPE9BVwFNdu8rvYQVcVFHhFyvcTxDRS_eoZ5IcfnjPOgReRfMXRs82C-TZdqO-BUeLcIbfdHIh7S6s6APMJaBUUEDSGmZ10y40RHYSmqYdhaM",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 10.0,
-      "title": "Storming the Enemy Position",
-      "duration": "24m",
-      "synopsis": "Lock takes it personally when there's a vampire assault on his home. He and Eric launch a counterassault.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/x5oRWdXSBbLEME9K6j3QxwW3W2E.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa3d16e0f-60e0-465c-8de3-e1393e5e5a23%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa3d16e0f-60e0-465c-8de3-e1393e5e5a23%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a3d16e0f-60e0-465c-8de3-e1393e5e5a23/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa3d16e0f-60e0-465c-8de3-e1393e5e5a23%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/9jnlgwkzc02i",
-          "embedUrl": "https://www.mp4upload.com/embed-9jnlgwkzc02i.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/0r9gmsbak18b",
-          "embedUrl": "https://www.mp4upload.com/embed-0r9gmsbak18b.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/kw3vaz9c86qx",
-          "embedUrl": "https://www.mp4upload.com/embed-kw3vaz9c86qx.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwnAMVrgORM7JELYd9dmnIg_KN_C_gk37t84mY5YZHkpYop0_AhG3swyxZl8NZVnIzHMtmoFtTGZ41ausyObw-32erhUvd13y3PrFPFE36nL32GL1T2kKWU_CDv-M53IHLvQJg",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwnAMVrgORM7JELYd9dmnIg_KN_C_gk37t84mY5YZHkpYop0_AhG3swyxZl8NZVnIzHMtmoFtTGZ41ausyObw-32erhUvd13y3PrFPFE36nL32GL1T2kKWU_CDv-M53IHLvQJg",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 11.0,
-      "title": "Saya Berjuang Selama 10 Tahun, Jadi Saya Dapat Dengan Mudah Mengalahkan Iblis",
-      "duration": "24m",
-      "synopsis": "Lock pergi menyelamatkan Philly dari pemimpin tertinggi vampir, dan menemukan sesuatu yang lebih mengerikan sedang menunggu.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/1G39k5mUVwJ2DQebqJ5QDmlCdM4.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fffd828db-5962-4a9c-8511-075e21c75773%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fffd828db-5962-4a9c-8511-075e21c75773%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/ffd828db-5962-4a9c-8511-075e21c75773/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fffd828db-5962-4a9c-8511-075e21c75773%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/20qnwmaq7hoj",
-          "embedUrl": "https://www.mp4upload.com/embed-20qnwmaq7hoj.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/ksyf5zyg28rk",
-          "embedUrl": "https://www.mp4upload.com/embed-ksyf5zyg28rk.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/5g8nyf4khgsb",
-          "embedUrl": "https://www.mp4upload.com/embed-5g8nyf4khgsb.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwmzxxmv3DplJQ_f-mW49_ZBcJ84vNN2qUef6WNuv53G__br1ixE3k-ejAhXbdVzJlsB45l2B4g0XjpcQSTXkoAXPz-uCQATTnRuCBb9PMPWWtH6OgYXS7TML699_sjiaS_YRQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwmzxxmv3DplJQ_f-mW49_ZBcJ84vNN2qUef6WNuv53G__br1ixE3k-ejAhXbdVzJlsB45l2B4g0XjpcQSTXkoAXPz-uCQATTnRuCBb9PMPWWtH6OgYXS7TML699_sjiaS_YRQ",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 12.0,
-      "title": "Serahkan 10 Tahun Kedepan dan Selanjutnya kepada Saya Juga",
-      "duration": "24m",
-      "synopsis": "Lock berhadapan dengan salah satu dewa kegelapan, sementara teman-temannya melawan vampir dan membantu semampu mereka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/6UZpKnWVrWib6anpZCUX6I6HG7D.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe64aea41-c25e-497b-9288-d7d4d57c2211%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe64aea41-c25e-497b-9288-d7d4d57c2211%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/e64aea41-c25e-497b-9288-d7d4d57c2211/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe64aea41-c25e-497b-9288-d7d4d57c2211%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/eo8pazfnrrev",
-          "embedUrl": "https://www.mp4upload.com/embed-eo8pazfnrrev.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/8tknnv8nz4zl",
-          "embedUrl": "https://www.mp4upload.com/embed-8tknnv8nz4zl.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/vzv0h2yeh0o1",
-          "embedUrl": "https://www.mp4upload.com/embed-vzv0h2yeh0o1.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyM8gXcc26yoSAjfG-Sy-A8g3368ch7qK74BuAm7TB6S8RU1ipd1qfBw2ipMgcsVWJDYTjEa-18NvwOOPr2F0dNiQGCc5SLK9XXrwSFjrQuNeDj4ylAlZrFGmZz87GPOWNM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyM8gXcc26yoSAjfG-Sy-A8g3368ch7qK74BuAm7TB6S8RU1ipd1qfBw2ipMgcsVWJDYTjEa-18NvwOOPr2F0dNiQGCc5SLK9XXrwSFjrQuNeDj4ylAlZrFGmZz87GPOWNM",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyyuVp1t9KTPGaauIvl2CPee-3CNaFj9-HJ5JhF2p2cNJIpnAF7OTlzvOKejpbkshV97HPVNVxVbStBkIPBJNcPfh669T2jkYXidtKU3gwQoEB1XhemRZRTy73Y4dRivfBYxoS2",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyyuVp1t9KTPGaauIvl2CPee-3CNaFj9-HJ5JhF2p2cNJIpnAF7OTlzvOKejpbkshV97HPVNVxVbStBkIPBJNcPfh669T2jkYXidtKU3gwQoEB1XhemRZRTy73Y4dRivfBYxoS2",
+     "label": "720p HD",
+     "bitrate": ""
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Ada Musuh yang Tangguh Jauh di Dalam Sarang",
+   "duration": "24m",
+   "synopsis": "Lock dan Sia mengungkap plot vampir yang menunjukkan bahwa kerajaan itu tidak seaman dan damai seperti yang diyakini semua orang.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/fAYFkSXhP5QWADDvf25TFY8aGr6.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feeb51097-a6d4-41bc-be65-48ad77fc871a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feeb51097-a6d4-41bc-be65-48ad77fc871a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/eeb51097-a6d4-41bc-be65-48ad77fc871a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feeb51097-a6d4-41bc-be65-48ad77fc871a%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/jnawjml4qnyi",
+     "embedUrl": "https://www.mp4upload.com/embed-jnawjml4qnyi.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/s9kri1ezjgja",
+     "embedUrl": "https://www.mp4upload.com/embed-s9kri1ezjgja.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/jrspv9eo047i",
+     "embedUrl": "https://www.mp4upload.com/embed-jrspv9eo047i.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw9ZAu1wyH_Ge6wd2xXyg_IxHRnZbw_h_ZvZ89yOurrd5HaytqzKy2vyNIRq5bfV5Qmd_mQzf34o0X0z9GDCbT8hiqJ7si1YqHBuRZRXAmhZXeqtQhGYfcUL4kNLPsZ0vP8v5w",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw9ZAu1wyH_Ge6wd2xXyg_IxHRnZbw_h_ZvZ89yOurrd5HaytqzKy2vyNIRq5bfV5Qmd_mQzf34o0X0z9GDCbT8hiqJ7si1YqHBuRZRXAmhZXeqtQhGYfcUL4kNLPsZ0vP8v5w",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Dia Mencurigai Aku Kakak Bajingannya, dan Sekarang Kami Akan Melakukan Petualangan Pertamanya",
+   "duration": "24m",
+   "synopsis": "Lock menemani Celliss dalam petualangan pertamanya, di mana mereka bertemu dengan seorang anak laki-laki dengan teman yang tidak biasa.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5n3JPQY3vPcn75w5Ft8pvL8Tk4Z.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F97e116a5-9dc4-4813-8e1e-f36a6360faf9%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F97e116a5-9dc4-4813-8e1e-f36a6360faf9%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/97e116a5-9dc4-4813-8e1e-f36a6360faf9/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F97e116a5-9dc4-4813-8e1e-f36a6360faf9%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/vlk0sshsyvy8",
+     "embedUrl": "https://www.mp4upload.com/embed-vlk0sshsyvy8.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/gqpzrcslvqg7",
+     "embedUrl": "https://www.mp4upload.com/embed-gqpzrcslvqg7.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/pqkidhwofshs",
+     "embedUrl": "https://www.mp4upload.com/embed-pqkidhwofshs.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyjCHEm0RKhvArBDV3d3lOu8_b0U7xY_vwxnCRiGdaFBvw43ut0Gl9b1l1WTNWsDxWJp9_03l6qTNWyZbMjtoDG1UNtKeaMQG45V8n4fVrHGY_Wvy2V5iRuf9xCjbLe2m9lIiI",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyjCHEm0RKhvArBDV3d3lOu8_b0U7xY_vwxnCRiGdaFBvw43ut0Gl9b1l1WTNWsDxWJp9_03l6qTNWyZbMjtoDG1UNtKeaMQG45V8n4fVrHGY_Wvy2V5iRuf9xCjbLe2m9lIiI",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Setelah Sepuluh Tahun, Saya Bahkan Ada di Buku Bergambar",
+   "duration": "24m",
+   "synopsis": "Saat mereka mengetahui ada bangsawan tinggi vampir yang mengincar Gerberga, Lock dan teman-temannya mulai merencanakan serangan balik.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/lQBOH2wsPZBTjQcr8u496Ze2ac4.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F108c41c7-23fe-4cce-be08-5f8a55e3e69d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F108c41c7-23fe-4cce-be08-5f8a55e3e69d%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/108c41c7-23fe-4cce-be08-5f8a55e3e69d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F108c41c7-23fe-4cce-be08-5f8a55e3e69d%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/3df3rqhd8o6q",
+     "embedUrl": "https://www.mp4upload.com/embed-3df3rqhd8o6q.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/3ydy8cwsciwv",
+     "embedUrl": "https://www.mp4upload.com/embed-3ydy8cwsciwv.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/i42jxcfnluwk",
+     "embedUrl": "https://www.mp4upload.com/embed-i42jxcfnluwk.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwawuwM_RSqHhKEuOXatPyxYk5SVvbyDs8rzo_-I5Ov1GBTNYiOlkg2XTBzVf6ET8zriTryfzb58Fud8m09FHnU6jlw-3_T1EBHgMHSbJvWUjGG8daVI-M2mOW-8s93Z9aOJ4We",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwawuwM_RSqHhKEuOXatPyxYk5SVvbyDs8rzo_-I5Ov1GBTNYiOlkg2XTBzVf6ET8zriTryfzb58Fud8m09FHnU6jlw-3_T1EBHgMHSbJvWUjGG8daVI-M2mOW-8s93Z9aOJ4We",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Setelah Sepuluh Tahun, Saya Disuruh Tersesat",
+   "duration": "24m",
+   "synopsis": "Setelah istana kerajaan diserang, Lock memutuskan sudah waktunya untuk melakukan perlawanan terhadap pemimpin tertinggi vampir.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/8PZXYIw057wmcWAc2Yiec1JVD5o.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8acf2f56-a723-49cb-9738-d80b50599d6c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8acf2f56-a723-49cb-9738-d80b50599d6c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/8acf2f56-a723-49cb-9738-d80b50599d6c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8acf2f56-a723-49cb-9738-d80b50599d6c%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/il43eyk2wd1k",
+     "embedUrl": "https://www.mp4upload.com/embed-il43eyk2wd1k.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/uuqjn2y4xpp6",
+     "embedUrl": "https://www.mp4upload.com/embed-uuqjn2y4xpp6.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/4pauhfj45ev9",
+     "embedUrl": "https://www.mp4upload.com/embed-4pauhfj45ev9.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyBf263wpx2A0PMbpktBUMX7dzpLaAhCIbGr1SXJAgIGuZnhm8qo3rta2aC1TL6X3nPn6I-YMnYedADAC5PqAc3N8-1u5LoPQJxWHYRccvIUHk65KTQkML_OkXCDZHdFFqP5o2a",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyBf263wpx2A0PMbpktBUMX7dzpLaAhCIbGr1SXJAgIGuZnhm8qo3rta2aC1TL6X3nPn6I-YMnYedADAC5PqAc3N8-1u5LoPQJxWHYRccvIUHk65KTQkML_OkXCDZHdFFqP5o2a",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Setelah Sepuluh Tahun, Saya Memulai Sebuah Keluarga",
+   "duration": "24m",
+   "synopsis": "Kehidupan Lock berubah secara tak terduga setelah pertarungan melawan pemimpin tertinggi vampir.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/gcrpiHQf8Tfuu371OttYs0PdSug.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F96088fa2-8be5-4687-9f1a-8ef49026e74a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F96088fa2-8be5-4687-9f1a-8ef49026e74a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/96088fa2-8be5-4687-9f1a-8ef49026e74a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F96088fa2-8be5-4687-9f1a-8ef49026e74a%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/8iqswf1n42ig",
+     "embedUrl": "https://www.mp4upload.com/embed-8iqswf1n42ig.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/1qp2otxhw5jp",
+     "embedUrl": "https://www.mp4upload.com/embed-1qp2otxhw5jp.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/oxw916wwa2if",
+     "embedUrl": "https://www.mp4upload.com/embed-oxw916wwa2if.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dz2jqc2PBdzzo2tf425mTBqRqLetV8_1s_rQNVVTZX_415ZNdHO0ool6qVH1PKOVZiHRhYLwwLeIhpbHgo_Smdq3WSKSdMdV3IRFKTOA29JkucdoXXETi9WhXxuTMvvEpjKQWJ7",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz2jqc2PBdzzo2tf425mTBqRqLetV8_1s_rQNVVTZX_415ZNdHO0ool6qVH1PKOVZiHRhYLwwLeIhpbHgo_Smdq3WSKSdMdV3IRFKTOA29JkucdoXXETi9WhXxuTMvvEpjKQWJ7",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Pelanggar dan Jalan Rahasia",
+   "duration": "24m",
+   "synopsis": "Rumah baru Lock terbukti penuh kejutan. Sementara itu, masalah mulai muncul di daerah kumuh.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/cGZN8nqhsIXUHnQbgaGiCB4pa9g.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03a93c93-544b-43c6-92e0-778fa2b0ba67%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03a93c93-544b-43c6-92e0-778fa2b0ba67%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/03a93c93-544b-43c6-92e0-778fa2b0ba67/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03a93c93-544b-43c6-92e0-778fa2b0ba67%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/82ogvp4g039g",
+     "embedUrl": "https://www.mp4upload.com/embed-82ogvp4g039g.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/x5389kxtc34n",
+     "embedUrl": "https://www.mp4upload.com/embed-x5389kxtc34n.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/uargawam5wn6",
+     "embedUrl": "https://www.mp4upload.com/embed-uargawam5wn6.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxXru7q1SaKAgN_WdeRVsNAvMlqzMAW8EzQygIsAaDAQ-Huyn-sC72g14dT7CMkUqWNfB3F1FteVhCJz70meII_045Ts_F5TUEx1q3-F15FEtyaHfi1K6Z5oIzYTze2mU0im0g",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxXru7q1SaKAgN_WdeRVsNAvMlqzMAW8EzQygIsAaDAQ-Huyn-sC72g14dT7CMkUqWNfB3F1FteVhCJz70meII_045Ts_F5TUEx1q3-F15FEtyaHfi1K6Z5oIzYTze2mU0im0g",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Pesta Selesai untuk Pertama Kalinya dalam 10 Tahun",
+   "duration": "24m",
+   "synopsis": "Lock pergi menemui Cavino tentang Milca, dan mengungkap konspirasi yang jauh lebih besar dari yang diperkirakan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/4WCna9quVOYlVcoGgw8o5zDAtzw.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2eaebc73-1b94-427b-81e1-e67db13de3bb%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2eaebc73-1b94-427b-81e1-e67db13de3bb%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/2eaebc73-1b94-427b-81e1-e67db13de3bb/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2eaebc73-1b94-427b-81e1-e67db13de3bb%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/ll4196gxjnsq",
+     "embedUrl": "https://www.mp4upload.com/embed-ll4196gxjnsq.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/9ypgviv8j0vp",
+     "embedUrl": "https://www.mp4upload.com/embed-9ypgviv8j0vp.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/420ve3mv7czv",
+     "embedUrl": "https://www.mp4upload.com/embed-420ve3mv7czv.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyiSxx8tUSyJ069L9z9gsTfhpWDs6OJiCN1QBKQ_b_HKAUU9qtODuWYIgPGfmQNoDrlpijq2VclWRRIxiXoWzznENBuxn6aZZqw1K6EdTfZ8_6VHGLL8kdnX2s1hogUwa1fLiSq",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyiSxx8tUSyJ069L9z9gsTfhpWDs6OJiCN1QBKQ_b_HKAUU9qtODuWYIgPGfmQNoDrlpijq2VclWRRIxiXoWzznENBuxn6aZZqw1K6EdTfZ8_6VHGLL8kdnX2s1hogUwa1fLiSq",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Binatang Mistis yang Mengintai di Kegelapan",
+   "duration": "24m",
+   "synopsis": "Lock dan kawan-kawan menyelidiki selokan ketika Ario dan Ginny membutuhkan waktu terlalu lama untuk kembali dari misi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/h8gmgWI10jn5YtywoeuQNnrA57h.jpg",
+   "url": "https://www.mp4upload.com/embed-n7nxtpiwgzlc.html",
+   "embedUrl": "https://www.mp4upload.com/embed-n7nxtpiwgzlc.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/kvu3l80mvql3",
+     "embedUrl": "https://www.mp4upload.com/embed-kvu3l80mvql3.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/boy6m7jr3b2v",
+     "embedUrl": "https://www.mp4upload.com/embed-boy6m7jr3b2v.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/n7nxtpiwgzlc",
+     "embedUrl": "https://www.mp4upload.com/embed-n7nxtpiwgzlc.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxwyIApbNrHHwFZqxRp1BpSg5cPE9BVwFNdu8rvYQVcVFHhFyvcTxDRS_eoZ5IcfnjPOgReRfMXRs82C-TZdqO-BUeLcIbfdHIh7S6s6APMJaBUUEDSGmZ10y40RHYSmqYdhaM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxwyIApbNrHHwFZqxRp1BpSg5cPE9BVwFNdu8rvYQVcVFHhFyvcTxDRS_eoZ5IcfnjPOgReRfMXRs82C-TZdqO-BUeLcIbfdHIh7S6s6APMJaBUUEDSGmZ10y40RHYSmqYdhaM",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Storming the Enemy Position",
+   "duration": "24m",
+   "synopsis": "Lock takes it personally when there's a vampire assault on his home. He and Eric launch a counterassault.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/x5oRWdXSBbLEME9K6j3QxwW3W2E.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa3d16e0f-60e0-465c-8de3-e1393e5e5a23%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa3d16e0f-60e0-465c-8de3-e1393e5e5a23%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a3d16e0f-60e0-465c-8de3-e1393e5e5a23/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa3d16e0f-60e0-465c-8de3-e1393e5e5a23%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/9jnlgwkzc02i",
+     "embedUrl": "https://www.mp4upload.com/embed-9jnlgwkzc02i.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/0r9gmsbak18b",
+     "embedUrl": "https://www.mp4upload.com/embed-0r9gmsbak18b.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/kw3vaz9c86qx",
+     "embedUrl": "https://www.mp4upload.com/embed-kw3vaz9c86qx.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwnAMVrgORM7JELYd9dmnIg_KN_C_gk37t84mY5YZHkpYop0_AhG3swyxZl8NZVnIzHMtmoFtTGZ41ausyObw-32erhUvd13y3PrFPFE36nL32GL1T2kKWU_CDv-M53IHLvQJg",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwnAMVrgORM7JELYd9dmnIg_KN_C_gk37t84mY5YZHkpYop0_AhG3swyxZl8NZVnIzHMtmoFtTGZ41ausyObw-32erhUvd13y3PrFPFE36nL32GL1T2kKWU_CDv-M53IHLvQJg",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Saya Berjuang Selama 10 Tahun, Jadi Saya Dapat Dengan Mudah Mengalahkan Iblis",
+   "duration": "24m",
+   "synopsis": "Lock pergi menyelamatkan Philly dari pemimpin tertinggi vampir, dan menemukan sesuatu yang lebih mengerikan sedang menunggu.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/1G39k5mUVwJ2DQebqJ5QDmlCdM4.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fffd828db-5962-4a9c-8511-075e21c75773%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fffd828db-5962-4a9c-8511-075e21c75773%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/ffd828db-5962-4a9c-8511-075e21c75773/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fffd828db-5962-4a9c-8511-075e21c75773%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/20qnwmaq7hoj",
+     "embedUrl": "https://www.mp4upload.com/embed-20qnwmaq7hoj.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/ksyf5zyg28rk",
+     "embedUrl": "https://www.mp4upload.com/embed-ksyf5zyg28rk.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/5g8nyf4khgsb",
+     "embedUrl": "https://www.mp4upload.com/embed-5g8nyf4khgsb.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwmzxxmv3DplJQ_f-mW49_ZBcJ84vNN2qUef6WNuv53G__br1ixE3k-ejAhXbdVzJlsB45l2B4g0XjpcQSTXkoAXPz-uCQATTnRuCBb9PMPWWtH6OgYXS7TML699_sjiaS_YRQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwmzxxmv3DplJQ_f-mW49_ZBcJ84vNN2qUef6WNuv53G__br1ixE3k-ejAhXbdVzJlsB45l2B4g0XjpcQSTXkoAXPz-uCQATTnRuCBb9PMPWWtH6OgYXS7TML699_sjiaS_YRQ",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Serahkan 10 Tahun Kedepan dan Selanjutnya kepada Saya Juga",
+   "duration": "24m",
+   "synopsis": "Lock berhadapan dengan salah satu dewa kegelapan, sementara teman-temannya melawan vampir dan membantu semampu mereka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/6UZpKnWVrWib6anpZCUX6I6HG7D.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe64aea41-c25e-497b-9288-d7d4d57c2211%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe64aea41-c25e-497b-9288-d7d4d57c2211%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/e64aea41-c25e-497b-9288-d7d4d57c2211/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe64aea41-c25e-497b-9288-d7d4d57c2211%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/eo8pazfnrrev",
+     "embedUrl": "https://www.mp4upload.com/embed-eo8pazfnrrev.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/8tknnv8nz4zl",
+     "embedUrl": "https://www.mp4upload.com/embed-8tknnv8nz4zl.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/vzv0h2yeh0o1",
+     "embedUrl": "https://www.mp4upload.com/embed-vzv0h2yeh0o1.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyM8gXcc26yoSAjfG-Sy-A8g3368ch7qK74BuAm7TB6S8RU1ipd1qfBw2ipMgcsVWJDYTjEa-18NvwOOPr2F0dNiQGCc5SLK9XXrwSFjrQuNeDj4ylAlZrFGmZz87GPOWNM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyM8gXcc26yoSAjfG-Sy-A8g3368ch7qK74BuAm7TB6S8RU1ipd1qfBw2ipMgcsVWJDYTjEa-18NvwOOPr2F0dNiQGCc5SLK9XXrwSFjrQuNeDj4ylAlZrFGmZz87GPOWNM",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  }
+ ]
 }

@@ -4,7 +4,7 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1.0,
+      "number": 1,
       "title": "episode 1",
       "duration": "24m",
       "synopsis": "Suatu hari Mari terlambat ke sekolah dan bertemu dengan siswa baru yang juga terlambat bernama Tsunagu, yang merupakan seorang beastperson.",
@@ -31,7 +31,7 @@
       ]
     },
     {
-      "number": 2.0,
+      "number": 2,
       "title": "episode 2",
       "duration": "24m",
       "synopsis": "Mari dan Tsunagu menguji batasan hubungan mereka.",
@@ -39,6 +39,30 @@
       "url": "https://storage.animekita.org/ro/d5fe-1761426784456.mp4",
       "embedUrl": "https://storage.animekita.org/ro/d5fe-1761426784456.mp4",
       "servers": [
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/oL59stFa",
+          "embedUrl": "https://pixeldrain.com/api/file/oL59stFa"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/7YvpbMM2",
+          "embedUrl": "https://pixeldrain.com/api/file/7YvpbMM2"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/XfdbYqvL",
+          "embedUrl": "https://pixeldrain.com/api/file/XfdbYqvL"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
@@ -58,7 +82,7 @@
       ]
     },
     {
-      "number": 3.0,
+      "number": 3,
       "title": "episode 3",
       "duration": "24m",
       "synopsis": "Teman Mari, Ayano, mulai bertingkah aneh ketika Tsunagu mendapat peringkat teratas di kelas mereka secara akademis.",
@@ -66,6 +90,30 @@
       "url": "https://storage.animekita.org/ro/327b-1761682860465.mp4",
       "embedUrl": "https://storage.animekita.org/ro/327b-1761682860465.mp4",
       "servers": [
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/E4m9L2qT",
+          "embedUrl": "https://pixeldrain.com/api/file/E4m9L2qT"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/5qZTbJQb",
+          "embedUrl": "https://pixeldrain.com/api/file/5qZTbJQb"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/hpmXmWc6",
+          "embedUrl": "https://pixeldrain.com/api/file/hpmXmWc6"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
@@ -85,7 +133,7 @@
       ]
     },
     {
-      "number": 4.0,
+      "number": 4,
       "title": "episode 4",
       "duration": "24m",
       "synopsis": "Mari, Tsunagu, dan Yukihiro pergi bersama pada hari libur mereka.",
@@ -93,6 +141,30 @@
       "url": "https://storage.animekita.org/ro/3dad-1762293667173.mp4",
       "embedUrl": "https://storage.animekita.org/ro/3dad-1762293667173.mp4",
       "servers": [
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/VhH18WN5",
+          "embedUrl": "https://pixeldrain.com/api/file/VhH18WN5"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/apazN5WQ",
+          "embedUrl": "https://pixeldrain.com/api/file/apazN5WQ"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/448sLCBG",
+          "embedUrl": "https://pixeldrain.com/api/file/448sLCBG"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
@@ -112,7 +184,7 @@
       ]
     },
     {
-      "number": 5.0,
+      "number": 5,
       "title": "episode 5",
       "duration": "24m",
       "synopsis": "Mari, Tsunagu, dan Yukihiro bersiap untuk festival olahraga tahunan.",
@@ -120,6 +192,30 @@
       "url": "https://storage.animekita.org/ro/7025-1762893296831.mp4",
       "embedUrl": "https://storage.animekita.org/ro/7025-1762893296831.mp4",
       "servers": [
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/sqf3YjfJ",
+          "embedUrl": "https://pixeldrain.com/api/file/sqf3YjfJ"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/zsxUxA1F",
+          "embedUrl": "https://pixeldrain.com/api/file/zsxUxA1F"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/W3U2HJYV",
+          "embedUrl": "https://pixeldrain.com/api/file/W3U2HJYV"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
@@ -139,7 +235,7 @@
       ]
     },
     {
-      "number": 6.0,
+      "number": 6,
       "title": "episode 6",
       "duration": "24m",
       "synopsis": "Festival olahraga di sekolah selesai dan sesuatu yang mengejutkan terjadi pada Ochi.",
@@ -147,6 +243,30 @@
       "url": "https://storage.animekita.org/ro/7f5a-1763540174302.mp4",
       "embedUrl": "https://storage.animekita.org/ro/7f5a-1763540174302.mp4",
       "servers": [
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/x2ZJatpX",
+          "embedUrl": "https://pixeldrain.com/api/file/x2ZJatpX"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/Cxcw2UZJ",
+          "embedUrl": "https://pixeldrain.com/api/file/Cxcw2UZJ"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/z6Kz8TTn",
+          "embedUrl": "https://pixeldrain.com/api/file/z6Kz8TTn"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
@@ -166,7 +286,7 @@
       ]
     },
     {
-      "number": 7.0,
+      "number": 7,
       "title": "episode 7",
       "duration": "24m",
       "synopsis": "Mari dan Yukihiro menghabiskan waktu di pantai dan kemudian Mari pergi mengunjungi Tsunagu di balik tembok.",
@@ -174,6 +294,30 @@
       "url": "https://storage.animekita.org/ro/2d37-1764109858050.mp4",
       "embedUrl": "https://storage.animekita.org/ro/2d37-1764109858050.mp4",
       "servers": [
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/gv8X4dus",
+          "embedUrl": "https://pixeldrain.com/api/file/gv8X4dus"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/2NtFXYHZ",
+          "embedUrl": "https://pixeldrain.com/api/file/2NtFXYHZ"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/eaj5prD6",
+          "embedUrl": "https://pixeldrain.com/api/file/eaj5prD6"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
@@ -193,7 +337,7 @@
       ]
     },
     {
-      "number": 8.0,
+      "number": 8,
       "title": "episode 8",
       "duration": "24m",
       "synopsis": "Mari dan Tsunagu menghabiskan waktu bersama di kota beastfolk.",
@@ -201,6 +345,30 @@
       "url": "https://storage.animekita.org/ro/a6ce-1764738018537.mp4",
       "embedUrl": "https://storage.animekita.org/ro/a6ce-1764738018537.mp4",
       "servers": [
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/SBKBxdeB",
+          "embedUrl": "https://pixeldrain.com/api/file/SBKBxdeB"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/4z1wDhZa",
+          "embedUrl": "https://pixeldrain.com/api/file/4z1wDhZa"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/NbmyTpL1",
+          "embedUrl": "https://pixeldrain.com/api/file/NbmyTpL1"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
@@ -220,7 +388,7 @@
       ]
     },
     {
-      "number": 9.0,
+      "number": 9,
       "title": "episode 9",
       "duration": "24m",
       "synopsis": "Mari ragu apakah dia menarik dan seseorang dari koran sekolah ingin mewawancarai Tsunagu.",
@@ -247,7 +415,7 @@
       ]
     },
     {
-      "number": 10.0,
+      "number": 10,
       "title": "episode 10",
       "duration": "24m",
       "synopsis": "Festival sekolah dimulai dan Kisara datang berkunjung.",
@@ -255,6 +423,30 @@
       "url": "https://storage.animekita.org/ro/4351-1765934978427.mp4",
       "embedUrl": "https://storage.animekita.org/ro/4351-1765934978427.mp4",
       "servers": [
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/h43KskQV",
+          "embedUrl": "https://pixeldrain.com/api/file/h43KskQV"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/U6ZxHTgh",
+          "embedUrl": "https://pixeldrain.com/api/file/U6ZxHTgh"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/chUvkB9q",
+          "embedUrl": "https://pixeldrain.com/api/file/chUvkB9q"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
@@ -274,7 +466,7 @@
       ]
     },
     {
-      "number": 11.0,
+      "number": 11,
       "title": "episode 11",
       "duration": "24m",
       "synopsis": "Foto Tsunagu dan Mari dalam situasi yang membahayakan bocor ke sekolah.",
@@ -282,6 +474,30 @@
       "url": "https://storage.animekita.org/ro/1947-1766532398602.mp4",
       "embedUrl": "https://storage.animekita.org/ro/1947-1766532398602.mp4",
       "servers": [
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/Zs8SYqzC",
+          "embedUrl": "https://pixeldrain.com/api/file/Zs8SYqzC"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/J36njKi9",
+          "embedUrl": "https://pixeldrain.com/api/file/J36njKi9"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/jqaXVQwg",
+          "embedUrl": "https://pixeldrain.com/api/file/jqaXVQwg"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
@@ -301,7 +517,7 @@
       ]
     },
     {
-      "number": 12.0,
+      "number": 12,
       "title": "episode 12",
       "duration": "24m",
       "synopsis": "Akankah Tsunagu dapat kembali ke sekolah tanpa konsekuensi apa pun?",
@@ -309,6 +525,30 @@
       "url": "https://storage.animekita.org/ro/1435-1767127831502.mp4",
       "embedUrl": "https://storage.animekita.org/ro/1435-1767127831502.mp4",
       "servers": [
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/3oxjMDtq",
+          "embedUrl": "https://pixeldrain.com/api/file/3oxjMDtq"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/bXPTD4b9",
+          "embedUrl": "https://pixeldrain.com/api/file/bXPTD4b9"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/akcb6Ehh",
+          "embedUrl": "https://pixeldrain.com/api/file/akcb6Ehh"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",

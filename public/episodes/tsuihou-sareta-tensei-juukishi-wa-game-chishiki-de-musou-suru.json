@@ -1,1293 +1,1261 @@
 {
-  "id": "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru",
-  "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
-  "total": 26,
-  "episodes": [
+ "id": "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru",
+ "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+ "total": 26,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Saya Elimas sang Ksatria Berat",
+   "duration": "24m",
+   "synopsis": "Elymas Edvaughn tidak diakui oleh ayahnya karena menjadi Ksatria Berat.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/t3UzqD6baWwEkcDw7rz8HML4k1W.jpg",
+   "url": "https://www.mp4upload.com/embed-4regy4cr68i2.html",
+   "embedUrl": "https://www.mp4upload.com/embed-4regy4cr68i2.html",
+   "servers": [
     {
-      "number": 1.0,
-      "title": "Saya Elimas sang Ksatria Berat",
-      "duration": "24m",
-      "synopsis": "Elymas Edvaughn tidak diakui oleh ayahnya karena menjadi Ksatria Berat.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/t3UzqD6baWwEkcDw7rz8HML4k1W.jpg",
-      "url": "https://www.mp4upload.com/embed-4regy4cr68i2.html",
-      "embedUrl": "https://www.mp4upload.com/embed-4regy4cr68i2.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/vhgu9eazr9kf",
-          "embedUrl": "https://www.mp4upload.com/embed-vhgu9eazr9kf.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/4regy4cr68i2",
-          "embedUrl": "https://www.mp4upload.com/embed-4regy4cr68i2.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxnYuNJhuEJ352PkINrL9B7J0VIWKa4R4zplhyvzZOv2iLZgGnBkdCIVJJmcMYb5g5PGOb5sbj6uaLFoApFu1truVe6gsf1YjNDSiHAYrA3-tVTDavPdaEjXuzcfuLgInqeihr9",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxnYuNJhuEJ352PkINrL9B7J0VIWKa4R4zplhyvzZOv2iLZgGnBkdCIVJJmcMYb5g5PGOb5sbj6uaLFoApFu1truVe6gsf1YjNDSiHAYrA3-tVTDavPdaEjXuzcfuLgInqeihr9",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/vhgu9eazr9kf",
+     "embedUrl": "https://www.mp4upload.com/embed-vhgu9eazr9kf.html",
+     "bitrate": "",
+     "label": "720p HD"
     },
     {
-      "number": 2.0,
-      "title": "Binatang Buas Berkaki Delapan yang Mengancam",
-      "duration": "24m",
-      "synopsis": "Elymas menggunakan akal dan pengetahuan permainannya untuk mengalahkan monster yang jauh lebih kuat.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/mibYdWH4QAmdGn17hOChtOE7GsI.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e1aebdb-7199-4abe-b81a-a25de23826af%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e1aebdb-7199-4abe-b81a-a25de23826af%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/7e1aebdb-7199-4abe-b81a-a25de23826af/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e1aebdb-7199-4abe-b81a-a25de23826af%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/eui8ry2j7b00",
-          "embedUrl": "https://www.mp4upload.com/embed-eui8ry2j7b00.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/oiudogrstiuv",
-          "embedUrl": "https://www.mp4upload.com/embed-oiudogrstiuv.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzWlSfO2F2YVKE4El-y40cDuHcZ17N0Be0i98yXJ6DVaY6eo1wHPPqelj-lk_lrbwHKyaC5IxDzDa9mhotnPll9oK_BFVc-XtbpzQYGFYHO68YO7BZ8ExVZmw1hDHFa9Qnmo04",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzWlSfO2F2YVKE4El-y40cDuHcZ17N0Be0i98yXJ6DVaY6eo1wHPPqelj-lk_lrbwHKyaC5IxDzDa9mhotnPll9oK_BFVc-XtbpzQYGFYHO68YO7BZ8ExVZmw1hDHFa9Qnmo04",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/4regy4cr68i2",
+     "embedUrl": "https://www.mp4upload.com/embed-4regy4cr68i2.html",
+     "label": "480p SD",
+     "bitrate": ""
     },
     {
-      "number": 3.0,
-      "title": "Pencarian Serangan",
-      "duration": "24m",
-      "synopsis": "Elymas mendapati dirinya dikelilingi oleh para pemula yang penakut dan seorang veteran arogan dalam Raid Quest pertamanya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/2y0dlWJPTGXWAb3lazoiRqeflku.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F04b9b642-1e07-4ebd-b349-1ce55b753c3b%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F04b9b642-1e07-4ebd-b349-1ce55b753c3b%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/04b9b642-1e07-4ebd-b349-1ce55b753c3b/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F04b9b642-1e07-4ebd-b349-1ce55b753c3b%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/k48fknxy7kh7",
-          "embedUrl": "https://www.mp4upload.com/embed-k48fknxy7kh7.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/s26ee2sqf5k5",
-          "embedUrl": "https://www.mp4upload.com/embed-s26ee2sqf5k5.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/8el3l2r23bie",
-          "embedUrl": "https://www.mp4upload.com/embed-8el3l2r23bie.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxnyThUnw_HbFx1QepSrk91ZYKJoKnns5wPwHbcOqupO4Pg6cGQ4Texk58dw4XOGNZXzQsRaiT1W8Yj9QUgGU0zQyRvxtUyA-PjAMCapOBoWvdVrbqbg95pVnBONByiQWkOEIQf",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxnyThUnw_HbFx1QepSrk91ZYKJoKnns5wPwHbcOqupO4Pg6cGQ4Texk58dw4XOGNZXzQsRaiT1W8Yj9QUgGU0zQyRvxtUyA-PjAMCapOBoWvdVrbqbg95pVnBONByiQWkOEIQf",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 4.0,
-      "title": "Evolusi Eksistensi",
-      "duration": "24m",
-      "synopsis": "Dengan lumpuhnya Gowtan, Elymas harus bertahan melawan Mad Headder sampai dia bisa kembali bertarung.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/2BupnkZATb4FeEIDpSK5AFWUaMR.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F97fd7d97-2aea-4d6b-9b5d-747c155969d7%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F97fd7d97-2aea-4d6b-9b5d-747c155969d7%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/97fd7d97-2aea-4d6b-9b5d-747c155969d7/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F97fd7d97-2aea-4d6b-9b5d-747c155969d7%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/kgesa6xtymyi",
-          "embedUrl": "https://www.mp4upload.com/embed-kgesa6xtymyi.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/xx3imzyqaly0",
-          "embedUrl": "https://www.mp4upload.com/embed-xx3imzyqaly0.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxDixJQ1ic_-X5SbfXU0HHvQ_8QSrhmwK8CaDf1EBm6Q7o-WJKPCDTpOz14pPKlIFkPckj7oHbpL6XtYPeQdiR2Pr2R3kmueUkQSbruEMVhBzQZvFI7pQODCqNkQojngBXC0RKJ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxDixJQ1ic_-X5SbfXU0HHvQ_8QSrhmwK8CaDf1EBm6Q7o-WJKPCDTpOz14pPKlIFkPckj7oHbpL6XtYPeQdiR2Pr2R3kmueUkQSbruEMVhBzQZvFI7pQODCqNkQojngBXC0RKJ",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 5.0,
-      "title": "Taring Kegilaan yang Membara",
-      "duration": "24m",
-      "synopsis": "Elymas pergi berbelanja buku keterampilan hanya untuk mengetahui bahwa harganya sangat mahal.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/zwqiGXuZZEMpEtJNYJKQIyw0tAw.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b0fe21d-5194-4917-99b7-f4f4b79d04fd%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b0fe21d-5194-4917-99b7-f4f4b79d04fd%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6b0fe21d-5194-4917-99b7-f4f4b79d04fd/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b0fe21d-5194-4917-99b7-f4f4b79d04fd%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/lm51bm9411fc",
-          "embedUrl": "https://www.mp4upload.com/embed-lm51bm9411fc.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/z8yl5yrwp1d6",
-          "embedUrl": "https://www.mp4upload.com/embed-z8yl5yrwp1d6.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/oy8tmkl4mr9y",
-          "embedUrl": "https://www.mp4upload.com/embed-oy8tmkl4mr9y.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwdfoSZF3l8YcnW6dIjoiSAffMZrSOedDSW1J3a4fySgGyQswiqiR7Pt-T11HTfL3fVoNOK2o48RoNLor5RlwnjyD-_tEuUhyCo62XyD4GNF1NkhkS9Se5VxvrmUfvgwN0XIA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwdfoSZF3l8YcnW6dIjoiSAffMZrSOedDSW1J3a4fySgGyQswiqiR7Pt-T11HTfL3fVoNOK2o48RoNLor5RlwnjyD-_tEuUhyCo62XyD4GNF1NkhkS9Se5VxvrmUfvgwN0XIA",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 6.0,
-      "title": "Ruche si Pierrot",
-      "duration": "24m",
-      "synopsis": "Elymas memohon pada Ruche untuk bergabung dengan partynya agar dia bisa menggunakan keahliannya untuk menemukan item yang dia butuhkan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/95NZXAYb2pDKrZmWMTsyVBeOXXK.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4bf503bb-ff8a-41fd-80b9-7e2811e6dce9%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4bf503bb-ff8a-41fd-80b9-7e2811e6dce9%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4bf503bb-ff8a-41fd-80b9-7e2811e6dce9/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4bf503bb-ff8a-41fd-80b9-7e2811e6dce9%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/gsoiv37zmj4o",
-          "embedUrl": "https://www.mp4upload.com/embed-gsoiv37zmj4o.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/iw8inivytfg5",
-          "embedUrl": "https://www.mp4upload.com/embed-iw8inivytfg5.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/ohgu2nkyj6gq",
-          "embedUrl": "https://www.mp4upload.com/embed-ohgu2nkyj6gq.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxtAU1hF-0Ss1JP_5pTPYfht_yNFNhuZ6RnI2ulKmTd1-d4ASGjMEjU_lAvwUJCP8TZXn-YLWVs20u1rOe229SDpqbbf0z7lCM4KdQWh6AB28Qwg54koTMiRC7dp9UeUbTWfg",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxtAU1hF-0Ss1JP_5pTPYfht_yNFNhuZ6RnI2ulKmTd1-d4ASGjMEjU_lAvwUJCP8TZXn-YLWVs20u1rOe229SDpqbbf0z7lCM4KdQWh6AB28Qwg54koTMiRC7dp9UeUbTWfg",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 7.0,
-      "title": "Pertanian Raana Emas",
-      "duration": "24m",
-      "synopsis": "Elymas menggunakan pengetahuan permainannya untuk mengeksploitasi kelemahan Golden Raana yang sulit ditangkap.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/9kviyiXte0KkL7WNFaGqRY7GjLX.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F582c74cc-76ce-4ef5-a507-d331c492a6f8%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F582c74cc-76ce-4ef5-a507-d331c492a6f8%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/582c74cc-76ce-4ef5-a507-d331c492a6f8/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F582c74cc-76ce-4ef5-a507-d331c492a6f8%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/k8dwwkhrqnzh",
-          "embedUrl": "https://www.mp4upload.com/embed-k8dwwkhrqnzh.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/5qmoj0etylf1",
-          "embedUrl": "https://www.mp4upload.com/embed-5qmoj0etylf1.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyc6Y46GrNjjHvSnObejXHV6uMAkX4Ji0a3dGgAzivWdY7EN4LNpKgN8FdnEMxaAQ2CshaH7R1neU-bX4AUD203mo2HDbfalBRzRrwR1S60-BUzL1nHGMMvH13w3xoPVoB80JuU",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyc6Y46GrNjjHvSnObejXHV6uMAkX4Ji0a3dGgAzivWdY7EN4LNpKgN8FdnEMxaAQ2CshaH7R1neU-bX4AUD203mo2HDbfalBRzRrwR1S60-BUzL1nHGMMvH13w3xoPVoB80JuU",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 8.0,
-      "title": "Pengembaraan",
-      "duration": "24m",
-      "synopsis": "Perayaan Elymas dan Ruche diinterupsi oleh bos penjara bawah tanah yang berkeliaran.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/gKqQE0ww8K1Y9lmSefjKRgCpGDX.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29f22cfd-175b-484e-bc7c-7ef8cea35f50%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29f22cfd-175b-484e-bc7c-7ef8cea35f50%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/29f22cfd-175b-484e-bc7c-7ef8cea35f50/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29f22cfd-175b-484e-bc7c-7ef8cea35f50%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/qmo5kxywo7r6",
-          "embedUrl": "https://www.mp4upload.com/embed-qmo5kxywo7r6.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/1ix72e331gnl",
-          "embedUrl": "https://www.mp4upload.com/embed-1ix72e331gnl.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/37uaxmvvst3n",
-          "embedUrl": "https://www.mp4upload.com/embed-37uaxmvvst3n.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzdPKDxKg93bqKfWdTesdT1uTjgD96iyB39G9S7sqxBXt-lxj9hhYHIqXbrJ1qQ2qlV_o3BwFGz-EybKDq-wq9lfFy4gc1-yVfKSfDqXerqIja0F1mLZRkOChaZUjbwe-tGfkLL",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzdPKDxKg93bqKfWdTesdT1uTjgD96iyB39G9S7sqxBXt-lxj9hhYHIqXbrJ1qQ2qlV_o3BwFGz-EybKDq-wq9lfFy4gc1-yVfKSfDqXerqIja0F1mLZRkOChaZUjbwe-tGfkLL",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 9.0,
-      "title": "Raja Mimpi",
-      "duration": "24m",
-      "synopsis": "Ruche kembali untuk menyelamatkan Elymas dari situasi putus asa, dan mereka membuat pertaruhan terakhir untuk mengalahkan Dreamlord.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qq2cc5cOhWBMGdUcbJgE8D2BX0o.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F59d4baac-d83c-4a8f-a6bf-1e2d6b34a237%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F59d4baac-d83c-4a8f-a6bf-1e2d6b34a237%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/59d4baac-d83c-4a8f-a6bf-1e2d6b34a237/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F59d4baac-d83c-4a8f-a6bf-1e2d6b34a237%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/rvd0ae0ligfh",
-          "embedUrl": "https://www.mp4upload.com/embed-rvd0ae0ligfh.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/njradz52mkq3",
-          "embedUrl": "https://www.mp4upload.com/embed-njradz52mkq3.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxPGNqYB-xFnz9urFIM1jf0AeVjzM14okMW4WKE9DMk1KvUcDkdkTciBo8hiic-BRySIDcum_TeqlNoG92Sb6ehrOW0YUb_z5BZ1DMLFEb5ZLeHajIyn-coBNir92wdPp9UXWs",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxPGNqYB-xFnz9urFIM1jf0AeVjzM14okMW4WKE9DMk1KvUcDkdkTciBo8hiic-BRySIDcum_TeqlNoG92Sb6ehrOW0YUb_z5BZ1DMLFEb5ZLeHajIyn-coBNir92wdPp9UXWs",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 10.0,
-      "title": "Perundingan",
-      "duration": "24m",
-      "synopsis": "Elymas dan Ruche merayakan pembayaran dan promosi mereka dan kembali ke toko teduh untuk membeli Buku Keterampilan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/eMDDVMpIb5MhNG2bbfqoxOZkMgG.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa8c76f1a-41ef-44cf-bb2f-ca31d9c858fa%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa8c76f1a-41ef-44cf-bb2f-ca31d9c858fa%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a8c76f1a-41ef-44cf-bb2f-ca31d9c858fa/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa8c76f1a-41ef-44cf-bb2f-ca31d9c858fa%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/d6rns3u6ysu2",
-          "embedUrl": "https://www.mp4upload.com/embed-d6rns3u6ysu2.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/s73q0hr03rm0",
-          "embedUrl": "https://www.mp4upload.com/embed-s73q0hr03rm0.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/045qihvc81ih",
-          "embedUrl": "https://www.mp4upload.com/embed-045qihvc81ih.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy_0CItc5nVnBI_9otqGOu1Dml1b7T-UK27d71Qgfw_Ho1qBZ_-Bsux0FGH-zHyxq5lI4_L0mhrCDxoYl7NUm2GTozQ0wBrHiA8knfgLfIfVhwcJc__5j4N-ReimngISO1ctBM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy_0CItc5nVnBI_9otqGOu1Dml1b7T-UK27d71Qgfw_Ho1qBZ_-Bsux0FGH-zHyxq5lI4_L0mhrCDxoYl7NUm2GTozQ0wBrHiA8knfgLfIfVhwcJc__5j4N-ReimngISO1ctBM",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 11.0,
-      "title": "Masa Lalu yang Tak Terelakkan",
-      "duration": "24m",
-      "synopsis": "Ayah Elymas mendengar kesuksesannya dan mengunjungi guild bersama Malice, yang memiliki keterikatan yang tidak wajar dengannya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/8SApfPGTBto5Isiaxv2bEbHqLOZ.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F009eb42b-4289-4acb-a4a3-e5e95fca5d58%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F009eb42b-4289-4acb-a4a3-e5e95fca5d58%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/009eb42b-4289-4acb-a4a3-e5e95fca5d58/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F009eb42b-4289-4acb-a4a3-e5e95fca5d58%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/hnstij6fr41d",
-          "embedUrl": "https://www.mp4upload.com/embed-hnstij6fr41d.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/bl0rpxoiy5gx",
-          "embedUrl": "https://www.mp4upload.com/embed-bl0rpxoiy5gx.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/p9akd6jktkso",
-          "embedUrl": "https://www.mp4upload.com/embed-p9akd6jktkso.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw7Fv06jX4BNHR0muZvNhosKxXGsJx7sOzBfqznORkHTFJp0_NNgwRgruIDAHZJQzdyVe0ZGzqanSBlDTTASXXdiBs89rFOLUvT8_8vPd_ELkONvYqA7BBlzucgkX58ZqMFXw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw7Fv06jX4BNHR0muZvNhosKxXGsJx7sOzBfqznORkHTFJp0_NNgwRgruIDAHZJQzdyVe0ZGzqanSBlDTTASXXdiBs89rFOLUvT8_8vPd_ELkONvYqA7BBlzucgkX58ZqMFXw",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 12.0,
-      "title": "Kebencian pada Sang Ahli Pedang",
-      "duration": "24m",
-      "synopsis": "Elymas mengaktifkan kekuatan sebenarnya dari Heavy Knight untuk bangkit kembali melawan Malice.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/r7wrLFD3GMtc3UYYGbaPyrNGNLG.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb4f68b0c-53d8-4878-abe8-bac9131741bf%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb4f68b0c-53d8-4878-abe8-bac9131741bf%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/b4f68b0c-53d8-4878-abe8-bac9131741bf/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb4f68b0c-53d8-4878-abe8-bac9131741bf%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/yn4rcfyyx381",
-          "embedUrl": "https://www.mp4upload.com/embed-yn4rcfyyx381.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/43abky07d7bw",
-          "embedUrl": "https://www.mp4upload.com/embed-43abky07d7bw.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxndKmq9hh5WdzXAsgRiHhFEExzkCFf89DQq82xT5JoRpFF0yllkWETtbRw6YoAAuUN4LLIqyftVxBQfdICXKDZt8i2Xt1Y-XTAn2jQftVAZ7DjGd_EktTbfDGACikD16zKvQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxndKmq9hh5WdzXAsgRiHhFEExzkCFf89DQq82xT5JoRpFF0yllkWETtbRw6YoAAuUN4LLIqyftVxBQfdICXKDZt8i2Xt1Y-XTAn2jQftVAZ7DjGd_EktTbfDGACikD16zKvQ",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 13.0,
-      "title": "Lacoryna, Kota Petualang",
-      "duration": "24m",
-      "synopsis": "Setelah mengalahkan Malice dan mengucapkan selamat tinggal kepada ayahnya, Elymas mengunjungi Lacoryna, tanah suci para petualang.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/7JMkQTaoAD0Z5vRRxQp6cFvJ0J9.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F02dedbc0-c8c9-4994-9a59-321c29192098%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F02dedbc0-c8c9-4994-9a59-321c29192098%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/02dedbc0-c8c9-4994-9a59-321c29192098/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F02dedbc0-c8c9-4994-9a59-321c29192098%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/jiafpgo5dil7",
-          "embedUrl": "https://www.mp4upload.com/embed-jiafpgo5dil7.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/4v0g9hj34imn",
-          "embedUrl": "https://www.mp4upload.com/embed-4v0g9hj34imn.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/xe5m5dn3fmd8",
-          "embedUrl": "https://www.mp4upload.com/embed-xe5m5dn3fmd8.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxp2rrxfXBqzwbGuMKqef4dNRFqSGlzJB-mhg21LhaZIeUu7xEM8KGshIbG9E0yCh2kM5e3PuQQ5zHa4BY7N3GyxdYUnsz4fLRIAYXEer1s_PcsYB2VB7I1ZmD7zKv9f7cnU1Y",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxp2rrxfXBqzwbGuMKqef4dNRFqSGlzJB-mhg21LhaZIeUu7xEM8KGshIbG9E0yCh2kM5e3PuQQ5zHa4BY7N3GyxdYUnsz4fLRIAYXEer1s_PcsYB2VB7I1ZmD7zKv9f7cnU1Y",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 14.0,
-      "title": "Raksasa Mithril",
-      "duration": "24m",
-      "synopsis": "Elymas dan Ruche menghadapi musuh yang sangat kuat dengan harapan mendapatkan material yang kuat.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/kbFu6Nn7j7e5L3dCRYt0PxQErGv.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F311ace56-8d04-437a-bfda-7b26623042eb%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F311ace56-8d04-437a-bfda-7b26623042eb%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/311ace56-8d04-437a-bfda-7b26623042eb/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F311ace56-8d04-437a-bfda-7b26623042eb%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/gnk4re78hvmu",
-          "embedUrl": "https://www.mp4upload.com/embed-gnk4re78hvmu.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/0q9ak358hxwv",
-          "embedUrl": "https://www.mp4upload.com/embed-0q9ak358hxwv.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyD6nxrbLY73quTQI6rtAipETOb3P_FVgwMAJcLBXmRDwWw0_vQx4Lms2X4XaPyMfakF-EZrhC-Al20u3Ym-EoeEceO37zVmpMIOEdse7SpPUZ8kAeOr8Lgjn4NO2TooU8XEnLW",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyD6nxrbLY73quTQI6rtAipETOb3P_FVgwMAJcLBXmRDwWw0_vQx4Lms2X4XaPyMfakF-EZrhC-Al20u3Ym-EoeEceO37zVmpMIOEdse7SpPUZ8kAeOr8Lgjn4NO2TooU8XEnLW",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 15.0,
-      "title": "Penguasa Mimpi dari Lubang Mimpi",
-      "duration": "24m",
-      "synopsis": "Dengan keterampilan baru yang mereka peroleh saat naik level, Elymas dan Ruche memutuskan untuk menghadapi Rock Centipede.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qUn01Nh4lhi3Ew7dvGXq7B3qwVj.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F27ed52e3-b470-4f9d-959d-94cf95414fef%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F27ed52e3-b470-4f9d-959d-94cf95414fef%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/27ed52e3-b470-4f9d-959d-94cf95414fef/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F27ed52e3-b470-4f9d-959d-94cf95414fef%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/4i59sc244hgj",
-          "embedUrl": "https://www.mp4upload.com/embed-4i59sc244hgj.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/542rm74ky85d",
-          "embedUrl": "https://www.mp4upload.com/embed-542rm74ky85d.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/sgv5onzmgukx",
-          "embedUrl": "https://www.mp4upload.com/embed-sgv5onzmgukx.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyfUBUQ1585bRlePveir53JgjTeNQv2xTiOKpysOE700qCxJcGphbDYDvha6800TVvSnd_HHFtOfzIyMvetjCOia3YOwswt2zscfGHIT-dHEgkByeWn51HpCwYiIYQdjqFQtZkO",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyfUBUQ1585bRlePveir53JgjTeNQv2xTiOKpysOE700qCxJcGphbDYDvha6800TVvSnd_HHFtOfzIyMvetjCOia3YOwswt2zscfGHIT-dHEgkByeWn51HpCwYiIYQdjqFQtZkO",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 16.0,
-      "title": "Tidak Ada Pertahanan yang Terhindar",
-      "duration": "24m",
-      "synopsis": "Keberadaan Kelabang Batu Berevolusi menjadi Amude Kematian, menjebak Elymas dan Ruche dalam situasi putus asa.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/lvgZ0gOjXItvE4I0UUIw77PWiBi.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff1958183-ee78-4a61-bf5e-f618c23f7942%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff1958183-ee78-4a61-bf5e-f618c23f7942%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/f1958183-ee78-4a61-bf5e-f618c23f7942/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff1958183-ee78-4a61-bf5e-f618c23f7942%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/Z0_txvFhM",
-          "embedUrl": "https://player.abyssplayer.com/Z0_txvFhM",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "url": "https://playernontonku.my.id/e/dzmorltrlrbe",
-          "embedUrl": "https://playernontonku.my.id/e/dzmorltrlrbe",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/0b882zb073vp",
-          "embedUrl": "https://www.mp4upload.com/embed-0b882zb073vp.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/1sivg6cm6kzs",
-          "embedUrl": "https://www.mp4upload.com/embed-1sivg6cm6kzs.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyxEICt4YtBULhfANFyUFZgcBYS1ZyvgLh9tv6vP9BOYzmX8JkvVjpOp4ba6MIuARSCZUIymmjFKg8wgtpG0XIuyoNisWNTHDHFkbtn2QAye_b1mA13dhle1DRcgjlPkFuC8zA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyxEICt4YtBULhfANFyUFZgcBYS1ZyvgLh9tv6vP9BOYzmX8JkvVjpOp4ba6MIuARSCZUIymmjFKg8wgtpG0XIuyoNisWNTHDHFkbtn2QAye_b1mA13dhle1DRcgjlPkFuC8zA",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 17.0,
-      "title": "Ketua Persekutuan Hailenn",
-      "duration": "24m",
-      "synopsis": "Elymas merasa resah dengan Evolusi Keberadaan Raja Mimpi, jadi dia meminta untuk bertemu dengan ketua guild.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/4ZRJ4vzEM84QF4BY6p0tHFeQLmp.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F48017258-d44a-43d0-ae25-b671da06ba41%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F48017258-d44a-43d0-ae25-b671da06ba41%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/48017258-d44a-43d0-ae25-b671da06ba41/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F48017258-d44a-43d0-ae25-b671da06ba41%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/y6mRHZDt-",
-          "embedUrl": "https://player.abyssplayer.com/y6mRHZDt-",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "url": "https://playernontonku.my.id/e/zyq29eo13fae",
-          "embedUrl": "https://playernontonku.my.id/e/zyq29eo13fae",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/ev20bim7fijh",
-          "embedUrl": "https://www.mp4upload.com/embed-ev20bim7fijh.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/av41qikkci03",
-          "embedUrl": "https://www.mp4upload.com/embed-av41qikkci03.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/akg964jqxhve",
-          "embedUrl": "https://www.mp4upload.com/embed-akg964jqxhve.html",
-          "bitrate": "",
-          "label": "480p SD"
-        }
-      ]
-    },
-    {
-      "number": 18.0,
-      "title": "Pandai Besi Veruga",
-      "duration": "24m",
-      "synopsis": "Untuk memproses mitos yang mereka peroleh, Elymas dan Ruche mengunjungi pandai besi terampil.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/4u58kUcxeT4mDWNryWBwcKYKNKw.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F96e9e486-d1f2-47d9-ae5e-b798286abbd1%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F96e9e486-d1f2-47d9-ae5e-b798286abbd1%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/96e9e486-d1f2-47d9-ae5e-b798286abbd1/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F96e9e486-d1f2-47d9-ae5e-b798286abbd1%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/x6UZ8MMO_",
-          "embedUrl": "https://player.abyssplayer.com/x6UZ8MMO_",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "url": "https://playernontonku.my.id/e/kbqo13ajyefk",
-          "embedUrl": "https://playernontonku.my.id/e/kbqo13ajyefk",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/x12cb2ts5vi2",
-          "embedUrl": "https://www.mp4upload.com/embed-x12cb2ts5vi2.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/eo2qb2oe97v9",
-          "embedUrl": "https://www.mp4upload.com/embed-eo2qb2oe97v9.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/c71qctnqyzzr",
-          "embedUrl": "https://www.mp4upload.com/embed-c71qctnqyzzr.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy7julbBYdaPsoAURN833lQYVrEcJVqeo0HuTjTzUiyAQwbi9XR-MhXvwWez67UJ_Q8P1oqC4yHkE6qcddf7uPpjLr_Lpq5hhhMUFdxfBYWrgqQU8iougOGdxdwFZm2KSRVqFZ7",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy7julbBYdaPsoAURN833lQYVrEcJVqeo0HuTjTzUiyAQwbi9XR-MhXvwWez67UJ_Q8P1oqC4yHkE6qcddf7uPpjLr_Lpq5hhhMUFdxfBYWrgqQU8iougOGdxdwFZm2KSRVqFZ7",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 19.0,
-      "title": "Permaisuri Klan Pemancing",
-      "duration": "24m",
-      "synopsis": "Elymas ditantang mengikuti kontes memancing oleh pemimpin klan pemancing Fang Naga Laut.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/laeTCgKUSR2UYC2S1eGjuStmYA0.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F54b0dd2f-3598-4f2c-b8b6-cd5e29256f35%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F54b0dd2f-3598-4f2c-b8b6-cd5e29256f35%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/54b0dd2f-3598-4f2c-b8b6-cd5e29256f35/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F54b0dd2f-3598-4f2c-b8b6-cd5e29256f35%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/VhW7-HTJv",
-          "embedUrl": "https://player.abyssplayer.com/VhW7-HTJv",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "url": "https://playernontonku.my.id/e/8whkhnmp4and",
-          "embedUrl": "https://playernontonku.my.id/e/8whkhnmp4and",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/1wxfcc8lsivw",
-          "embedUrl": "https://www.mp4upload.com/embed-1wxfcc8lsivw.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/iec2sblxtl31",
-          "embedUrl": "https://www.mp4upload.com/embed-iec2sblxtl31.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/y0zrvk76iltr",
-          "embedUrl": "https://www.mp4upload.com/embed-y0zrvk76iltr.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwx-Y-bI8LC4byn0U7-HpLyfypEuzd-qa4Wo4oRTx2s6XRbBKEmYPcMU13Xulvoe2GrZ55pUSFS-hjk2MoDzu7Q4Fj4QZjdxPHQrx1v8DqKPQKglWCb6M6pHsMx_RPLzddQBcg",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwx-Y-bI8LC4byn0U7-HpLyfypEuzd-qa4Wo4oRTx2s6XRbBKEmYPcMU13Xulvoe2GrZ55pUSFS-hjk2MoDzu7Q4Fj4QZjdxPHQrx1v8DqKPQKglWCb6M6pHsMx_RPLzddQBcg",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 20.0,
-      "title": "Pendekar Pedang Ajaib Hilde",
-      "duration": "24m",
-      "synopsis": "Elymas dan Ruche kembali untuk mengambil pedang mereka dan menemukan bahwa ada orang lain yang mencoba membelinya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/cEHg0Nsw0168AN0QxVTUBG3Zzvw.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b896e62-1055-41bf-b2d5-c167e97d4fe7%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b896e62-1055-41bf-b2d5-c167e97d4fe7%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6b896e62-1055-41bf-b2d5-c167e97d4fe7/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b896e62-1055-41bf-b2d5-c167e97d4fe7%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/vWUSwuyab",
-          "embedUrl": "https://player.abyssplayer.com/vWUSwuyab",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/h9mlz7us7wg7",
-          "embedUrl": "https://www.mp4upload.com/embed-h9mlz7us7wg7.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/8ly28zzaudfz",
-          "embedUrl": "https://www.mp4upload.com/embed-8ly28zzaudfz.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/nudqlomp1xnl",
-          "embedUrl": "https://www.mp4upload.com/embed-nudqlomp1xnl.html",
-          "label": "480p SD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 21.0,
-      "title": "Pedang Api Menghitam",
-      "duration": "24m",
-      "synopsis": "Carlos, yang sedang menyelidiki bencana monster di area tersebut, mengundang Elymas dan Ruche dalam Raid Quest.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/c1YweJZcvXqRLoBPVPiBCit2vf4.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f7a256d-72ee-4283-963c-b78a9ff6468c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f7a256d-72ee-4283-963c-b78a9ff6468c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/3f7a256d-72ee-4283-963c-b78a9ff6468c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f7a256d-72ee-4283-963c-b78a9ff6468c%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/8oCQeOfSg",
-          "embedUrl": "https://player.abyssplayer.com/8oCQeOfSg",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/35vs85hpmj12",
-          "embedUrl": "https://www.mp4upload.com/embed-35vs85hpmj12.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/h4nps6ezq88z",
-          "embedUrl": "https://www.mp4upload.com/embed-h4nps6ezq88z.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/gqpjy0m2hpn0",
-          "embedUrl": "https://www.mp4upload.com/embed-gqpjy0m2hpn0.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy4qYFFi481OAwTp2ZmRUO2Xltw4YQ6E4YbKlgnEdnULv4dIT4wsnXyOIwnEDloPEHvv6QoBM80bnjRUMNmLNabqLGF5OkyOKjY31psoGra1V0RDanUUkyvRebl5WWNX-oNZl0",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy4qYFFi481OAwTp2ZmRUO2Xltw4YQ6E4YbKlgnEdnULv4dIT4wsnXyOIwnEDloPEHvv6QoBM80bnjRUMNmLNabqLGF5OkyOKjY31psoGra1V0RDanUUkyvRebl5WWNX-oNZl0",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 22.0,
-      "title": "Hunter Kelt dan Pendeta Maebel",
-      "duration": "24m",
-      "synopsis": "Elymas dan Ruche bekerja sama dengan anggota baru, namun konflik kecil menyebabkan ketegangan di dalam partai.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/hlCHzQ2HI42tm6wn4hxXS2QEUlw.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7b9c4e18-23a5-4823-85c4-7f85782e8595%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7b9c4e18-23a5-4823-85c4-7f85782e8595%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/7b9c4e18-23a5-4823-85c4-7f85782e8595/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7b9c4e18-23a5-4823-85c4-7f85782e8595%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/5uoB3oXQ8X",
-          "embedUrl": "https://player.abyssplayer.com/5uoB3oXQ8X",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/geenhmcw4qyd",
-          "embedUrl": "https://www.mp4upload.com/embed-geenhmcw4qyd.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/xj6gnwq817in",
-          "embedUrl": "https://www.mp4upload.com/embed-xj6gnwq817in.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/kt796ylwoadr",
-          "embedUrl": "https://www.mp4upload.com/embed-kt796ylwoadr.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxQeTDmkr6Xh5KcS5YBTSedLyLApRyg5L5h_HqxUq0KHB4iFcLHHicfwWXbDJSdOEf1C6pPBMXOIq98SHJMduR1UpSh32e6c67paJQmHDi0LcQRamcCoCCndiRUjOdoj0VlM0E8",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxQeTDmkr6Xh5KcS5YBTSedLyLApRyg5L5h_HqxUq0KHB4iFcLHHicfwWXbDJSdOEf1C6pPBMXOIq98SHJMduR1UpSh32e6c67paJQmHDi0LcQRamcCoCCndiRUjOdoj0VlM0E8",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 23.0,
-      "title": "Dewa Kematian Bertangan Tiga",
-      "duration": "24m",
-      "synopsis": "Kelompok tersebut salah membaca peta dan menemui jalan buntu, di mana mereka diserang oleh monster yang kuat.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/c6MOP5gwJRo16CP5EG2QTmNHWYt.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3c02f1dc-0c8c-45b4-b921-e3e72b96ea9d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3c02f1dc-0c8c-45b4-b921-e3e72b96ea9d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/3c02f1dc-0c8c-45b4-b921-e3e72b96ea9d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3c02f1dc-0c8c-45b4-b921-e3e72b96ea9d%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/kCmarVj5-",
-          "embedUrl": "https://player.abyssplayer.com/kCmarVj5-",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/in6221d5lff5",
-          "embedUrl": "https://www.mp4upload.com/embed-in6221d5lff5.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/tt5hpkksarar",
-          "embedUrl": "https://www.mp4upload.com/embed-tt5hpkksarar.html",
-          "label": "480p SD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 24.0,
-      "title": "Kristal Tujuan Jahat",
-      "duration": "24m",
-      "synopsis": "Elymas menggunakan Dragonrage Deathgaze untuk menghancurkan Patchworque, dan Kelt mempertaruhkan dirinya untuk menyelamatkan Ruche.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/4cOnoJdJJXSf1SvYOHKenkcJr0h.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F32d9f546-b873-401e-b740-ecf401c8769e%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F32d9f546-b873-401e-b740-ecf401c8769e%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/32d9f546-b873-401e-b740-ecf401c8769e/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F32d9f546-b873-401e-b740-ecf401c8769e%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/cz3kj8a0jin8",
-          "embedUrl": "https://www.mp4upload.com/embed-cz3kj8a0jin8.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/93ap5opgi98q",
-          "embedUrl": "https://www.mp4upload.com/embed-93ap5opgi98q.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/r2exvdmqx1c8",
-          "embedUrl": "https://www.mp4upload.com/embed-r2exvdmqx1c8.html",
-          "label": "480p SD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 25.0,
-      "title": "Mimpi buruk",
-      "duration": "24m",
-      "synopsis": "Saat Dreamlord mendekat, anggota partai berbagi statistik mereka satu sama lain untuk memaksimalkan kekuatan mereka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/zqoZh7vj3vvn95pS0Ddsp8Blhib.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F704f932e-36de-43e6-9ea5-a7ed5a0e38fe%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F704f932e-36de-43e6-9ea5-a7ed5a0e38fe%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/704f932e-36de-43e6-9ea5-a7ed5a0e38fe/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F704f932e-36de-43e6-9ea5-a7ed5a0e38fe%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/vwd8tcikj07i",
-          "embedUrl": "https://www.mp4upload.com/embed-vwd8tcikj07i.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/z2feozwdy58f",
-          "embedUrl": "https://www.mp4upload.com/embed-z2feozwdy58f.html",
-          "label": "480p SD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 26.0,
-      "title": "26 Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru Episode 26 Subtitle Indonesia Sub December 24, 2026",
-      "duration": "24m",
-      "synopsis": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru — 26 Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru Episode 26 Subtitle Indonesia Sub December 24, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180136-gtMTCRlOD4OE.jpg",
-      "url": "https://www.mp4upload.com/embed-oqjvqt10jew4.html",
-      "embedUrl": "https://www.mp4upload.com/embed-oqjvqt10jew4.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/oqjvqt10jew4",
-          "embedUrl": "https://www.mp4upload.com/embed-oqjvqt10jew4.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/cf75r8r5q2m2",
-          "embedUrl": "https://www.mp4upload.com/embed-cf75r8r5q2m2.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/aikw5m8xvdz7",
-          "embedUrl": "https://www.mp4upload.com/embed-aikw5m8xvdz7.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxvJys9u0OOA42RStBgL9GBDc_pN6fwt6p4SWz-FDve0H-AGCFYV0Lm9ep_x-1ZjfdQIno08ufEXzXs-kRsvhRVNYXpdk4EjFEyTKI8rFn_rRoNAkWwvJbiFEF_h-O62vJemb0",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxvJys9u0OOA42RStBgL9GBDc_pN6fwt6p4SWz-FDve0H-AGCFYV0Lm9ep_x-1ZjfdQIno08ufEXzXs-kRsvhRVNYXpdk4EjFEyTKI8rFn_rRoNAkWwvJbiFEF_h-O62vJemb0",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxnYuNJhuEJ352PkINrL9B7J0VIWKa4R4zplhyvzZOv2iLZgGnBkdCIVJJmcMYb5g5PGOb5sbj6uaLFoApFu1truVe6gsf1YjNDSiHAYrA3-tVTDavPdaEjXuzcfuLgInqeihr9",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxnYuNJhuEJ352PkINrL9B7J0VIWKa4R4zplhyvzZOv2iLZgGnBkdCIVJJmcMYb5g5PGOb5sbj6uaLFoApFu1truVe6gsf1YjNDSiHAYrA3-tVTDavPdaEjXuzcfuLgInqeihr9",
+     "bitrate": "",
+     "label": "720p HD"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Binatang Buas Berkaki Delapan yang Mengancam",
+   "duration": "24m",
+   "synopsis": "Elymas menggunakan akal dan pengetahuan permainannya untuk mengalahkan monster yang jauh lebih kuat.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/mibYdWH4QAmdGn17hOChtOE7GsI.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e1aebdb-7199-4abe-b81a-a25de23826af%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e1aebdb-7199-4abe-b81a-a25de23826af%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/7e1aebdb-7199-4abe-b81a-a25de23826af/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e1aebdb-7199-4abe-b81a-a25de23826af%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/eui8ry2j7b00",
+     "embedUrl": "https://www.mp4upload.com/embed-eui8ry2j7b00.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/oiudogrstiuv",
+     "embedUrl": "https://www.mp4upload.com/embed-oiudogrstiuv.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzWlSfO2F2YVKE4El-y40cDuHcZ17N0Be0i98yXJ6DVaY6eo1wHPPqelj-lk_lrbwHKyaC5IxDzDa9mhotnPll9oK_BFVc-XtbpzQYGFYHO68YO7BZ8ExVZmw1hDHFa9Qnmo04",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzWlSfO2F2YVKE4El-y40cDuHcZ17N0Be0i98yXJ6DVaY6eo1wHPPqelj-lk_lrbwHKyaC5IxDzDa9mhotnPll9oK_BFVc-XtbpzQYGFYHO68YO7BZ8ExVZmw1hDHFa9Qnmo04",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Pencarian Serangan",
+   "duration": "24m",
+   "synopsis": "Elymas mendapati dirinya dikelilingi oleh para pemula yang penakut dan seorang veteran arogan dalam Raid Quest pertamanya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/2y0dlWJPTGXWAb3lazoiRqeflku.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F04b9b642-1e07-4ebd-b349-1ce55b753c3b%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F04b9b642-1e07-4ebd-b349-1ce55b753c3b%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/04b9b642-1e07-4ebd-b349-1ce55b753c3b/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F04b9b642-1e07-4ebd-b349-1ce55b753c3b%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/k48fknxy7kh7",
+     "embedUrl": "https://www.mp4upload.com/embed-k48fknxy7kh7.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/s26ee2sqf5k5",
+     "embedUrl": "https://www.mp4upload.com/embed-s26ee2sqf5k5.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/8el3l2r23bie",
+     "embedUrl": "https://www.mp4upload.com/embed-8el3l2r23bie.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxnyThUnw_HbFx1QepSrk91ZYKJoKnns5wPwHbcOqupO4Pg6cGQ4Texk58dw4XOGNZXzQsRaiT1W8Yj9QUgGU0zQyRvxtUyA-PjAMCapOBoWvdVrbqbg95pVnBONByiQWkOEIQf",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxnyThUnw_HbFx1QepSrk91ZYKJoKnns5wPwHbcOqupO4Pg6cGQ4Texk58dw4XOGNZXzQsRaiT1W8Yj9QUgGU0zQyRvxtUyA-PjAMCapOBoWvdVrbqbg95pVnBONByiQWkOEIQf",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Evolusi Eksistensi",
+   "duration": "24m",
+   "synopsis": "Dengan lumpuhnya Gowtan, Elymas harus bertahan melawan Mad Headder sampai dia bisa kembali bertarung.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/2BupnkZATb4FeEIDpSK5AFWUaMR.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F97fd7d97-2aea-4d6b-9b5d-747c155969d7%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F97fd7d97-2aea-4d6b-9b5d-747c155969d7%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/97fd7d97-2aea-4d6b-9b5d-747c155969d7/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F97fd7d97-2aea-4d6b-9b5d-747c155969d7%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/kgesa6xtymyi",
+     "embedUrl": "https://www.mp4upload.com/embed-kgesa6xtymyi.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/xx3imzyqaly0",
+     "embedUrl": "https://www.mp4upload.com/embed-xx3imzyqaly0.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxDixJQ1ic_-X5SbfXU0HHvQ_8QSrhmwK8CaDf1EBm6Q7o-WJKPCDTpOz14pPKlIFkPckj7oHbpL6XtYPeQdiR2Pr2R3kmueUkQSbruEMVhBzQZvFI7pQODCqNkQojngBXC0RKJ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxDixJQ1ic_-X5SbfXU0HHvQ_8QSrhmwK8CaDf1EBm6Q7o-WJKPCDTpOz14pPKlIFkPckj7oHbpL6XtYPeQdiR2Pr2R3kmueUkQSbruEMVhBzQZvFI7pQODCqNkQojngBXC0RKJ",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Taring Kegilaan yang Membara",
+   "duration": "24m",
+   "synopsis": "Elymas pergi berbelanja buku keterampilan hanya untuk mengetahui bahwa harganya sangat mahal.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/zwqiGXuZZEMpEtJNYJKQIyw0tAw.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b0fe21d-5194-4917-99b7-f4f4b79d04fd%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b0fe21d-5194-4917-99b7-f4f4b79d04fd%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6b0fe21d-5194-4917-99b7-f4f4b79d04fd/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b0fe21d-5194-4917-99b7-f4f4b79d04fd%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/lm51bm9411fc",
+     "embedUrl": "https://www.mp4upload.com/embed-lm51bm9411fc.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/z8yl5yrwp1d6",
+     "embedUrl": "https://www.mp4upload.com/embed-z8yl5yrwp1d6.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/oy8tmkl4mr9y",
+     "embedUrl": "https://www.mp4upload.com/embed-oy8tmkl4mr9y.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwdfoSZF3l8YcnW6dIjoiSAffMZrSOedDSW1J3a4fySgGyQswiqiR7Pt-T11HTfL3fVoNOK2o48RoNLor5RlwnjyD-_tEuUhyCo62XyD4GNF1NkhkS9Se5VxvrmUfvgwN0XIA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwdfoSZF3l8YcnW6dIjoiSAffMZrSOedDSW1J3a4fySgGyQswiqiR7Pt-T11HTfL3fVoNOK2o48RoNLor5RlwnjyD-_tEuUhyCo62XyD4GNF1NkhkS9Se5VxvrmUfvgwN0XIA",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Ruche si Pierrot",
+   "duration": "24m",
+   "synopsis": "Elymas memohon pada Ruche untuk bergabung dengan partynya agar dia bisa menggunakan keahliannya untuk menemukan item yang dia butuhkan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/95NZXAYb2pDKrZmWMTsyVBeOXXK.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4bf503bb-ff8a-41fd-80b9-7e2811e6dce9%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4bf503bb-ff8a-41fd-80b9-7e2811e6dce9%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4bf503bb-ff8a-41fd-80b9-7e2811e6dce9/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4bf503bb-ff8a-41fd-80b9-7e2811e6dce9%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/gsoiv37zmj4o",
+     "embedUrl": "https://www.mp4upload.com/embed-gsoiv37zmj4o.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/iw8inivytfg5",
+     "embedUrl": "https://www.mp4upload.com/embed-iw8inivytfg5.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/ohgu2nkyj6gq",
+     "embedUrl": "https://www.mp4upload.com/embed-ohgu2nkyj6gq.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxtAU1hF-0Ss1JP_5pTPYfht_yNFNhuZ6RnI2ulKmTd1-d4ASGjMEjU_lAvwUJCP8TZXn-YLWVs20u1rOe229SDpqbbf0z7lCM4KdQWh6AB28Qwg54koTMiRC7dp9UeUbTWfg",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxtAU1hF-0Ss1JP_5pTPYfht_yNFNhuZ6RnI2ulKmTd1-d4ASGjMEjU_lAvwUJCP8TZXn-YLWVs20u1rOe229SDpqbbf0z7lCM4KdQWh6AB28Qwg54koTMiRC7dp9UeUbTWfg",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Pertanian Raana Emas",
+   "duration": "24m",
+   "synopsis": "Elymas menggunakan pengetahuan permainannya untuk mengeksploitasi kelemahan Golden Raana yang sulit ditangkap.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/9kviyiXte0KkL7WNFaGqRY7GjLX.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F582c74cc-76ce-4ef5-a507-d331c492a6f8%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F582c74cc-76ce-4ef5-a507-d331c492a6f8%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/582c74cc-76ce-4ef5-a507-d331c492a6f8/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F582c74cc-76ce-4ef5-a507-d331c492a6f8%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/k8dwwkhrqnzh",
+     "embedUrl": "https://www.mp4upload.com/embed-k8dwwkhrqnzh.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/5qmoj0etylf1",
+     "embedUrl": "https://www.mp4upload.com/embed-5qmoj0etylf1.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyc6Y46GrNjjHvSnObejXHV6uMAkX4Ji0a3dGgAzivWdY7EN4LNpKgN8FdnEMxaAQ2CshaH7R1neU-bX4AUD203mo2HDbfalBRzRrwR1S60-BUzL1nHGMMvH13w3xoPVoB80JuU",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyc6Y46GrNjjHvSnObejXHV6uMAkX4Ji0a3dGgAzivWdY7EN4LNpKgN8FdnEMxaAQ2CshaH7R1neU-bX4AUD203mo2HDbfalBRzRrwR1S60-BUzL1nHGMMvH13w3xoPVoB80JuU",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Pengembaraan",
+   "duration": "24m",
+   "synopsis": "Perayaan Elymas dan Ruche diinterupsi oleh bos penjara bawah tanah yang berkeliaran.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/gKqQE0ww8K1Y9lmSefjKRgCpGDX.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29f22cfd-175b-484e-bc7c-7ef8cea35f50%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29f22cfd-175b-484e-bc7c-7ef8cea35f50%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/29f22cfd-175b-484e-bc7c-7ef8cea35f50/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29f22cfd-175b-484e-bc7c-7ef8cea35f50%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/qmo5kxywo7r6",
+     "embedUrl": "https://www.mp4upload.com/embed-qmo5kxywo7r6.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/1ix72e331gnl",
+     "embedUrl": "https://www.mp4upload.com/embed-1ix72e331gnl.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/37uaxmvvst3n",
+     "embedUrl": "https://www.mp4upload.com/embed-37uaxmvvst3n.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzdPKDxKg93bqKfWdTesdT1uTjgD96iyB39G9S7sqxBXt-lxj9hhYHIqXbrJ1qQ2qlV_o3BwFGz-EybKDq-wq9lfFy4gc1-yVfKSfDqXerqIja0F1mLZRkOChaZUjbwe-tGfkLL",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzdPKDxKg93bqKfWdTesdT1uTjgD96iyB39G9S7sqxBXt-lxj9hhYHIqXbrJ1qQ2qlV_o3BwFGz-EybKDq-wq9lfFy4gc1-yVfKSfDqXerqIja0F1mLZRkOChaZUjbwe-tGfkLL",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Raja Mimpi",
+   "duration": "24m",
+   "synopsis": "Ruche kembali untuk menyelamatkan Elymas dari situasi putus asa, dan mereka membuat pertaruhan terakhir untuk mengalahkan Dreamlord.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qq2cc5cOhWBMGdUcbJgE8D2BX0o.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F59d4baac-d83c-4a8f-a6bf-1e2d6b34a237%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F59d4baac-d83c-4a8f-a6bf-1e2d6b34a237%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/59d4baac-d83c-4a8f-a6bf-1e2d6b34a237/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F59d4baac-d83c-4a8f-a6bf-1e2d6b34a237%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/rvd0ae0ligfh",
+     "embedUrl": "https://www.mp4upload.com/embed-rvd0ae0ligfh.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/njradz52mkq3",
+     "embedUrl": "https://www.mp4upload.com/embed-njradz52mkq3.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxPGNqYB-xFnz9urFIM1jf0AeVjzM14okMW4WKE9DMk1KvUcDkdkTciBo8hiic-BRySIDcum_TeqlNoG92Sb6ehrOW0YUb_z5BZ1DMLFEb5ZLeHajIyn-coBNir92wdPp9UXWs",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxPGNqYB-xFnz9urFIM1jf0AeVjzM14okMW4WKE9DMk1KvUcDkdkTciBo8hiic-BRySIDcum_TeqlNoG92Sb6ehrOW0YUb_z5BZ1DMLFEb5ZLeHajIyn-coBNir92wdPp9UXWs",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Perundingan",
+   "duration": "24m",
+   "synopsis": "Elymas dan Ruche merayakan pembayaran dan promosi mereka dan kembali ke toko teduh untuk membeli Buku Keterampilan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/eMDDVMpIb5MhNG2bbfqoxOZkMgG.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa8c76f1a-41ef-44cf-bb2f-ca31d9c858fa%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa8c76f1a-41ef-44cf-bb2f-ca31d9c858fa%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a8c76f1a-41ef-44cf-bb2f-ca31d9c858fa/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa8c76f1a-41ef-44cf-bb2f-ca31d9c858fa%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/d6rns3u6ysu2",
+     "embedUrl": "https://www.mp4upload.com/embed-d6rns3u6ysu2.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/s73q0hr03rm0",
+     "embedUrl": "https://www.mp4upload.com/embed-s73q0hr03rm0.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/045qihvc81ih",
+     "embedUrl": "https://www.mp4upload.com/embed-045qihvc81ih.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy_0CItc5nVnBI_9otqGOu1Dml1b7T-UK27d71Qgfw_Ho1qBZ_-Bsux0FGH-zHyxq5lI4_L0mhrCDxoYl7NUm2GTozQ0wBrHiA8knfgLfIfVhwcJc__5j4N-ReimngISO1ctBM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy_0CItc5nVnBI_9otqGOu1Dml1b7T-UK27d71Qgfw_Ho1qBZ_-Bsux0FGH-zHyxq5lI4_L0mhrCDxoYl7NUm2GTozQ0wBrHiA8knfgLfIfVhwcJc__5j4N-ReimngISO1ctBM",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Masa Lalu yang Tak Terelakkan",
+   "duration": "24m",
+   "synopsis": "Ayah Elymas mendengar kesuksesannya dan mengunjungi guild bersama Malice, yang memiliki keterikatan yang tidak wajar dengannya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/8SApfPGTBto5Isiaxv2bEbHqLOZ.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F009eb42b-4289-4acb-a4a3-e5e95fca5d58%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F009eb42b-4289-4acb-a4a3-e5e95fca5d58%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/009eb42b-4289-4acb-a4a3-e5e95fca5d58/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F009eb42b-4289-4acb-a4a3-e5e95fca5d58%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/hnstij6fr41d",
+     "embedUrl": "https://www.mp4upload.com/embed-hnstij6fr41d.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/bl0rpxoiy5gx",
+     "embedUrl": "https://www.mp4upload.com/embed-bl0rpxoiy5gx.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/p9akd6jktkso",
+     "embedUrl": "https://www.mp4upload.com/embed-p9akd6jktkso.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw7Fv06jX4BNHR0muZvNhosKxXGsJx7sOzBfqznORkHTFJp0_NNgwRgruIDAHZJQzdyVe0ZGzqanSBlDTTASXXdiBs89rFOLUvT8_8vPd_ELkONvYqA7BBlzucgkX58ZqMFXw",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw7Fv06jX4BNHR0muZvNhosKxXGsJx7sOzBfqznORkHTFJp0_NNgwRgruIDAHZJQzdyVe0ZGzqanSBlDTTASXXdiBs89rFOLUvT8_8vPd_ELkONvYqA7BBlzucgkX58ZqMFXw",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Kebencian pada Sang Ahli Pedang",
+   "duration": "24m",
+   "synopsis": "Elymas mengaktifkan kekuatan sebenarnya dari Heavy Knight untuk bangkit kembali melawan Malice.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/r7wrLFD3GMtc3UYYGbaPyrNGNLG.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb4f68b0c-53d8-4878-abe8-bac9131741bf%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb4f68b0c-53d8-4878-abe8-bac9131741bf%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/b4f68b0c-53d8-4878-abe8-bac9131741bf/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb4f68b0c-53d8-4878-abe8-bac9131741bf%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/yn4rcfyyx381",
+     "embedUrl": "https://www.mp4upload.com/embed-yn4rcfyyx381.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/43abky07d7bw",
+     "embedUrl": "https://www.mp4upload.com/embed-43abky07d7bw.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxndKmq9hh5WdzXAsgRiHhFEExzkCFf89DQq82xT5JoRpFF0yllkWETtbRw6YoAAuUN4LLIqyftVxBQfdICXKDZt8i2Xt1Y-XTAn2jQftVAZ7DjGd_EktTbfDGACikD16zKvQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxndKmq9hh5WdzXAsgRiHhFEExzkCFf89DQq82xT5JoRpFF0yllkWETtbRw6YoAAuUN4LLIqyftVxBQfdICXKDZt8i2Xt1Y-XTAn2jQftVAZ7DjGd_EktTbfDGACikD16zKvQ",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Lacoryna, Kota Petualang",
+   "duration": "24m",
+   "synopsis": "Setelah mengalahkan Malice dan mengucapkan selamat tinggal kepada ayahnya, Elymas mengunjungi Lacoryna, tanah suci para petualang.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/7JMkQTaoAD0Z5vRRxQp6cFvJ0J9.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F02dedbc0-c8c9-4994-9a59-321c29192098%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F02dedbc0-c8c9-4994-9a59-321c29192098%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/02dedbc0-c8c9-4994-9a59-321c29192098/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F02dedbc0-c8c9-4994-9a59-321c29192098%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/jiafpgo5dil7",
+     "embedUrl": "https://www.mp4upload.com/embed-jiafpgo5dil7.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/4v0g9hj34imn",
+     "embedUrl": "https://www.mp4upload.com/embed-4v0g9hj34imn.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/xe5m5dn3fmd8",
+     "embedUrl": "https://www.mp4upload.com/embed-xe5m5dn3fmd8.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxp2rrxfXBqzwbGuMKqef4dNRFqSGlzJB-mhg21LhaZIeUu7xEM8KGshIbG9E0yCh2kM5e3PuQQ5zHa4BY7N3GyxdYUnsz4fLRIAYXEer1s_PcsYB2VB7I1ZmD7zKv9f7cnU1Y",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxp2rrxfXBqzwbGuMKqef4dNRFqSGlzJB-mhg21LhaZIeUu7xEM8KGshIbG9E0yCh2kM5e3PuQQ5zHa4BY7N3GyxdYUnsz4fLRIAYXEer1s_PcsYB2VB7I1ZmD7zKv9f7cnU1Y",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Raksasa Mithril",
+   "duration": "24m",
+   "synopsis": "Elymas dan Ruche menghadapi musuh yang sangat kuat dengan harapan mendapatkan material yang kuat.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/kbFu6Nn7j7e5L3dCRYt0PxQErGv.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F311ace56-8d04-437a-bfda-7b26623042eb%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F311ace56-8d04-437a-bfda-7b26623042eb%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/311ace56-8d04-437a-bfda-7b26623042eb/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F311ace56-8d04-437a-bfda-7b26623042eb%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/gnk4re78hvmu",
+     "embedUrl": "https://www.mp4upload.com/embed-gnk4re78hvmu.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/0q9ak358hxwv",
+     "embedUrl": "https://www.mp4upload.com/embed-0q9ak358hxwv.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyD6nxrbLY73quTQI6rtAipETOb3P_FVgwMAJcLBXmRDwWw0_vQx4Lms2X4XaPyMfakF-EZrhC-Al20u3Ym-EoeEceO37zVmpMIOEdse7SpPUZ8kAeOr8Lgjn4NO2TooU8XEnLW",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyD6nxrbLY73quTQI6rtAipETOb3P_FVgwMAJcLBXmRDwWw0_vQx4Lms2X4XaPyMfakF-EZrhC-Al20u3Ym-EoeEceO37zVmpMIOEdse7SpPUZ8kAeOr8Lgjn4NO2TooU8XEnLW",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Penguasa Mimpi dari Lubang Mimpi",
+   "duration": "24m",
+   "synopsis": "Dengan keterampilan baru yang mereka peroleh saat naik level, Elymas dan Ruche memutuskan untuk menghadapi Rock Centipede.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qUn01Nh4lhi3Ew7dvGXq7B3qwVj.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F27ed52e3-b470-4f9d-959d-94cf95414fef%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F27ed52e3-b470-4f9d-959d-94cf95414fef%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/27ed52e3-b470-4f9d-959d-94cf95414fef/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F27ed52e3-b470-4f9d-959d-94cf95414fef%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/4i59sc244hgj",
+     "embedUrl": "https://www.mp4upload.com/embed-4i59sc244hgj.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/542rm74ky85d",
+     "embedUrl": "https://www.mp4upload.com/embed-542rm74ky85d.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/sgv5onzmgukx",
+     "embedUrl": "https://www.mp4upload.com/embed-sgv5onzmgukx.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyfUBUQ1585bRlePveir53JgjTeNQv2xTiOKpysOE700qCxJcGphbDYDvha6800TVvSnd_HHFtOfzIyMvetjCOia3YOwswt2zscfGHIT-dHEgkByeWn51HpCwYiIYQdjqFQtZkO",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyfUBUQ1585bRlePveir53JgjTeNQv2xTiOKpysOE700qCxJcGphbDYDvha6800TVvSnd_HHFtOfzIyMvetjCOia3YOwswt2zscfGHIT-dHEgkByeWn51HpCwYiIYQdjqFQtZkO",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Tidak Ada Pertahanan yang Terhindar",
+   "duration": "24m",
+   "synopsis": "Keberadaan Kelabang Batu Berevolusi menjadi Amude Kematian, menjebak Elymas dan Ruche dalam situasi putus asa.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/lvgZ0gOjXItvE4I0UUIw77PWiBi.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff1958183-ee78-4a61-bf5e-f618c23f7942%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff1958183-ee78-4a61-bf5e-f618c23f7942%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/f1958183-ee78-4a61-bf5e-f618c23f7942/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff1958183-ee78-4a61-bf5e-f618c23f7942%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/Z0_txvFhM",
+     "embedUrl": "https://player.abyssplayer.com/Z0_txvFhM",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/0b882zb073vp",
+     "embedUrl": "https://www.mp4upload.com/embed-0b882zb073vp.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/1sivg6cm6kzs",
+     "embedUrl": "https://www.mp4upload.com/embed-1sivg6cm6kzs.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyxEICt4YtBULhfANFyUFZgcBYS1ZyvgLh9tv6vP9BOYzmX8JkvVjpOp4ba6MIuARSCZUIymmjFKg8wgtpG0XIuyoNisWNTHDHFkbtn2QAye_b1mA13dhle1DRcgjlPkFuC8zA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyxEICt4YtBULhfANFyUFZgcBYS1ZyvgLh9tv6vP9BOYzmX8JkvVjpOp4ba6MIuARSCZUIymmjFKg8wgtpG0XIuyoNisWNTHDHFkbtn2QAye_b1mA13dhle1DRcgjlPkFuC8zA",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Ketua Persekutuan Hailenn",
+   "duration": "24m",
+   "synopsis": "Elymas merasa resah dengan Evolusi Keberadaan Raja Mimpi, jadi dia meminta untuk bertemu dengan ketua guild.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/4ZRJ4vzEM84QF4BY6p0tHFeQLmp.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F48017258-d44a-43d0-ae25-b671da06ba41%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F48017258-d44a-43d0-ae25-b671da06ba41%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/48017258-d44a-43d0-ae25-b671da06ba41/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F48017258-d44a-43d0-ae25-b671da06ba41%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/y6mRHZDt-",
+     "embedUrl": "https://player.abyssplayer.com/y6mRHZDt-",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/ev20bim7fijh",
+     "embedUrl": "https://www.mp4upload.com/embed-ev20bim7fijh.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/av41qikkci03",
+     "embedUrl": "https://www.mp4upload.com/embed-av41qikkci03.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/akg964jqxhve",
+     "embedUrl": "https://www.mp4upload.com/embed-akg964jqxhve.html",
+     "bitrate": "",
+     "label": "480p SD"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Pandai Besi Veruga",
+   "duration": "24m",
+   "synopsis": "Untuk memproses mitos yang mereka peroleh, Elymas dan Ruche mengunjungi pandai besi terampil.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/4u58kUcxeT4mDWNryWBwcKYKNKw.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F96e9e486-d1f2-47d9-ae5e-b798286abbd1%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F96e9e486-d1f2-47d9-ae5e-b798286abbd1%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/96e9e486-d1f2-47d9-ae5e-b798286abbd1/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F96e9e486-d1f2-47d9-ae5e-b798286abbd1%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/x6UZ8MMO_",
+     "embedUrl": "https://player.abyssplayer.com/x6UZ8MMO_",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/x12cb2ts5vi2",
+     "embedUrl": "https://www.mp4upload.com/embed-x12cb2ts5vi2.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/eo2qb2oe97v9",
+     "embedUrl": "https://www.mp4upload.com/embed-eo2qb2oe97v9.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/c71qctnqyzzr",
+     "embedUrl": "https://www.mp4upload.com/embed-c71qctnqyzzr.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy7julbBYdaPsoAURN833lQYVrEcJVqeo0HuTjTzUiyAQwbi9XR-MhXvwWez67UJ_Q8P1oqC4yHkE6qcddf7uPpjLr_Lpq5hhhMUFdxfBYWrgqQU8iougOGdxdwFZm2KSRVqFZ7",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy7julbBYdaPsoAURN833lQYVrEcJVqeo0HuTjTzUiyAQwbi9XR-MhXvwWez67UJ_Q8P1oqC4yHkE6qcddf7uPpjLr_Lpq5hhhMUFdxfBYWrgqQU8iougOGdxdwFZm2KSRVqFZ7",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Permaisuri Klan Pemancing",
+   "duration": "24m",
+   "synopsis": "Elymas ditantang mengikuti kontes memancing oleh pemimpin klan pemancing Fang Naga Laut.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/laeTCgKUSR2UYC2S1eGjuStmYA0.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F54b0dd2f-3598-4f2c-b8b6-cd5e29256f35%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F54b0dd2f-3598-4f2c-b8b6-cd5e29256f35%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/54b0dd2f-3598-4f2c-b8b6-cd5e29256f35/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F54b0dd2f-3598-4f2c-b8b6-cd5e29256f35%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/VhW7-HTJv",
+     "embedUrl": "https://player.abyssplayer.com/VhW7-HTJv",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/1wxfcc8lsivw",
+     "embedUrl": "https://www.mp4upload.com/embed-1wxfcc8lsivw.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/iec2sblxtl31",
+     "embedUrl": "https://www.mp4upload.com/embed-iec2sblxtl31.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/y0zrvk76iltr",
+     "embedUrl": "https://www.mp4upload.com/embed-y0zrvk76iltr.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwx-Y-bI8LC4byn0U7-HpLyfypEuzd-qa4Wo4oRTx2s6XRbBKEmYPcMU13Xulvoe2GrZ55pUSFS-hjk2MoDzu7Q4Fj4QZjdxPHQrx1v8DqKPQKglWCb6M6pHsMx_RPLzddQBcg",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwx-Y-bI8LC4byn0U7-HpLyfypEuzd-qa4Wo4oRTx2s6XRbBKEmYPcMU13Xulvoe2GrZ55pUSFS-hjk2MoDzu7Q4Fj4QZjdxPHQrx1v8DqKPQKglWCb6M6pHsMx_RPLzddQBcg",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "Pendekar Pedang Ajaib Hilde",
+   "duration": "24m",
+   "synopsis": "Elymas dan Ruche kembali untuk mengambil pedang mereka dan menemukan bahwa ada orang lain yang mencoba membelinya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/cEHg0Nsw0168AN0QxVTUBG3Zzvw.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b896e62-1055-41bf-b2d5-c167e97d4fe7%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b896e62-1055-41bf-b2d5-c167e97d4fe7%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6b896e62-1055-41bf-b2d5-c167e97d4fe7/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b896e62-1055-41bf-b2d5-c167e97d4fe7%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/vWUSwuyab",
+     "embedUrl": "https://player.abyssplayer.com/vWUSwuyab",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/h9mlz7us7wg7",
+     "embedUrl": "https://www.mp4upload.com/embed-h9mlz7us7wg7.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/8ly28zzaudfz",
+     "embedUrl": "https://www.mp4upload.com/embed-8ly28zzaudfz.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/nudqlomp1xnl",
+     "embedUrl": "https://www.mp4upload.com/embed-nudqlomp1xnl.html",
+     "label": "480p SD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "title": "Pedang Api Menghitam",
+   "duration": "24m",
+   "synopsis": "Carlos, yang sedang menyelidiki bencana monster di area tersebut, mengundang Elymas dan Ruche dalam Raid Quest.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/c1YweJZcvXqRLoBPVPiBCit2vf4.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f7a256d-72ee-4283-963c-b78a9ff6468c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f7a256d-72ee-4283-963c-b78a9ff6468c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/3f7a256d-72ee-4283-963c-b78a9ff6468c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f7a256d-72ee-4283-963c-b78a9ff6468c%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/8oCQeOfSg",
+     "embedUrl": "https://player.abyssplayer.com/8oCQeOfSg",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/35vs85hpmj12",
+     "embedUrl": "https://www.mp4upload.com/embed-35vs85hpmj12.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/h4nps6ezq88z",
+     "embedUrl": "https://www.mp4upload.com/embed-h4nps6ezq88z.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/gqpjy0m2hpn0",
+     "embedUrl": "https://www.mp4upload.com/embed-gqpjy0m2hpn0.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy4qYFFi481OAwTp2ZmRUO2Xltw4YQ6E4YbKlgnEdnULv4dIT4wsnXyOIwnEDloPEHvv6QoBM80bnjRUMNmLNabqLGF5OkyOKjY31psoGra1V0RDanUUkyvRebl5WWNX-oNZl0",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy4qYFFi481OAwTp2ZmRUO2Xltw4YQ6E4YbKlgnEdnULv4dIT4wsnXyOIwnEDloPEHvv6QoBM80bnjRUMNmLNabqLGF5OkyOKjY31psoGra1V0RDanUUkyvRebl5WWNX-oNZl0",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "title": "Hunter Kelt dan Pendeta Maebel",
+   "duration": "24m",
+   "synopsis": "Elymas dan Ruche bekerja sama dengan anggota baru, namun konflik kecil menyebabkan ketegangan di dalam partai.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/hlCHzQ2HI42tm6wn4hxXS2QEUlw.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7b9c4e18-23a5-4823-85c4-7f85782e8595%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7b9c4e18-23a5-4823-85c4-7f85782e8595%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/7b9c4e18-23a5-4823-85c4-7f85782e8595/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7b9c4e18-23a5-4823-85c4-7f85782e8595%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/5uoB3oXQ8X",
+     "embedUrl": "https://player.abyssplayer.com/5uoB3oXQ8X",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/geenhmcw4qyd",
+     "embedUrl": "https://www.mp4upload.com/embed-geenhmcw4qyd.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/xj6gnwq817in",
+     "embedUrl": "https://www.mp4upload.com/embed-xj6gnwq817in.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/kt796ylwoadr",
+     "embedUrl": "https://www.mp4upload.com/embed-kt796ylwoadr.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxQeTDmkr6Xh5KcS5YBTSedLyLApRyg5L5h_HqxUq0KHB4iFcLHHicfwWXbDJSdOEf1C6pPBMXOIq98SHJMduR1UpSh32e6c67paJQmHDi0LcQRamcCoCCndiRUjOdoj0VlM0E8",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxQeTDmkr6Xh5KcS5YBTSedLyLApRyg5L5h_HqxUq0KHB4iFcLHHicfwWXbDJSdOEf1C6pPBMXOIq98SHJMduR1UpSh32e6c67paJQmHDi0LcQRamcCoCCndiRUjOdoj0VlM0E8",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "title": "Dewa Kematian Bertangan Tiga",
+   "duration": "24m",
+   "synopsis": "Kelompok tersebut salah membaca peta dan menemui jalan buntu, di mana mereka diserang oleh monster yang kuat.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/c6MOP5gwJRo16CP5EG2QTmNHWYt.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3c02f1dc-0c8c-45b4-b921-e3e72b96ea9d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3c02f1dc-0c8c-45b4-b921-e3e72b96ea9d%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/3c02f1dc-0c8c-45b4-b921-e3e72b96ea9d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3c02f1dc-0c8c-45b4-b921-e3e72b96ea9d%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/kCmarVj5-",
+     "embedUrl": "https://player.abyssplayer.com/kCmarVj5-",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/in6221d5lff5",
+     "embedUrl": "https://www.mp4upload.com/embed-in6221d5lff5.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/tt5hpkksarar",
+     "embedUrl": "https://www.mp4upload.com/embed-tt5hpkksarar.html",
+     "label": "480p SD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "title": "Kristal Tujuan Jahat",
+   "duration": "24m",
+   "synopsis": "Elymas menggunakan Dragonrage Deathgaze untuk menghancurkan Patchworque, dan Kelt mempertaruhkan dirinya untuk menyelamatkan Ruche.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/4cOnoJdJJXSf1SvYOHKenkcJr0h.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F32d9f546-b873-401e-b740-ecf401c8769e%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F32d9f546-b873-401e-b740-ecf401c8769e%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/32d9f546-b873-401e-b740-ecf401c8769e/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F32d9f546-b873-401e-b740-ecf401c8769e%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/cz3kj8a0jin8",
+     "embedUrl": "https://www.mp4upload.com/embed-cz3kj8a0jin8.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/93ap5opgi98q",
+     "embedUrl": "https://www.mp4upload.com/embed-93ap5opgi98q.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/r2exvdmqx1c8",
+     "embedUrl": "https://www.mp4upload.com/embed-r2exvdmqx1c8.html",
+     "label": "480p SD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "title": "Mimpi buruk",
+   "duration": "24m",
+   "synopsis": "Saat Dreamlord mendekat, anggota partai berbagi statistik mereka satu sama lain untuk memaksimalkan kekuatan mereka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/zqoZh7vj3vvn95pS0Ddsp8Blhib.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F704f932e-36de-43e6-9ea5-a7ed5a0e38fe%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F704f932e-36de-43e6-9ea5-a7ed5a0e38fe%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/704f932e-36de-43e6-9ea5-a7ed5a0e38fe/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F704f932e-36de-43e6-9ea5-a7ed5a0e38fe%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/vwd8tcikj07i",
+     "embedUrl": "https://www.mp4upload.com/embed-vwd8tcikj07i.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/z2feozwdy58f",
+     "embedUrl": "https://www.mp4upload.com/embed-z2feozwdy58f.html",
+     "label": "480p SD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "title": "26 Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru Episode 26 Subtitle Indonesia Sub December 24, 2026",
+   "duration": "24m",
+   "synopsis": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru — 26 Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru Episode 26 Subtitle Indonesia Sub December 24, 2026",
+   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180136-gtMTCRlOD4OE.jpg",
+   "url": "https://www.mp4upload.com/embed-oqjvqt10jew4.html",
+   "embedUrl": "https://www.mp4upload.com/embed-oqjvqt10jew4.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/oqjvqt10jew4",
+     "embedUrl": "https://www.mp4upload.com/embed-oqjvqt10jew4.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/cf75r8r5q2m2",
+     "embedUrl": "https://www.mp4upload.com/embed-cf75r8r5q2m2.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/aikw5m8xvdz7",
+     "embedUrl": "https://www.mp4upload.com/embed-aikw5m8xvdz7.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxvJys9u0OOA42RStBgL9GBDc_pN6fwt6p4SWz-FDve0H-AGCFYV0Lm9ep_x-1ZjfdQIno08ufEXzXs-kRsvhRVNYXpdk4EjFEyTKI8rFn_rRoNAkWwvJbiFEF_h-O62vJemb0",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxvJys9u0OOA42RStBgL9GBDc_pN6fwt6p4SWz-FDve0H-AGCFYV0Lm9ep_x-1ZjfdQIno08ufEXzXs-kRsvhRVNYXpdk4EjFEyTKI8rFn_rRoNAkWwvJbiFEF_h-O62vJemb0",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  }
+ ]
 }

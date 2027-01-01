@@ -4,14 +4,46 @@
   "total": 12,
   "episodes": [
     {
-      "number": 1.0,
+      "number": 1,
       "title": "Sensei Menakutkan yang Menyeramkan",
       "duration": "24m",
       "synopsis": "Abikura menantikan tahun ajaran yang biasa-biasa saja dan tidak rumit. Sayangnya, guru barunya sama sekali tidak.",
       "thumbnail": "https://image.tmdb.org/t/p/original/5Iu2IDpmPxIsyiYbsP01vzfR1Z6.jpg",
-      "url": "https://storage.animekita.org/ro/bcd0-1775919628293.mp4",
-      "embedUrl": "https://storage.animekita.org/ro/bcd0-1775919628293.mp4",
+      "url": "https://pixeldrain.com/api/file/jYzpAbxp",
+      "embedUrl": "https://pixeldrain.com/api/file/jYzpAbxp",
       "servers": [
+        {
+          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/jYzpAbxp",
+          "embedUrl": "https://pixeldrain.com/api/file/jYzpAbxp"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/zwe4RKFh",
+          "embedUrl": "https://pixeldrain.com/api/file/zwe4RKFh"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/mygcymMw",
+          "embedUrl": "https://pixeldrain.com/api/file/mygcymMw"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/PUZepoyG",
+          "embedUrl": "https://pixeldrain.com/api/file/PUZepoyG"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
@@ -31,7 +63,7 @@
       ]
     },
     {
-      "number": 2.0,
+      "number": 2,
       "title": "Lemah dan Lemah Sepulang Sekolah",
       "duration": "24m",
       "synopsis": "Menjernihkan kesalahpahaman lebih mudah diucapkan daripada dilakukan.",
@@ -58,14 +90,46 @@
       ]
     },
     {
-      "number": 3.0,
+      "number": 3,
       "title": "Berkomunikasi Dengan Sentuhan",
       "duration": "24m",
       "synopsis": "Bagaimana Akihito bisa meyakinkan siswa yang membolos untuk datang ke sekolah?",
       "thumbnail": "https://image.tmdb.org/t/p/original/ofOjptEnH2dvLeTMRq2oQUCCIE0.jpg",
-      "url": "https://storage.animekita.org/ro/252e-1777132330331.mp4",
-      "embedUrl": "https://storage.animekita.org/ro/252e-1777132330331.mp4",
+      "url": "https://pixeldrain.com/api/file/iw9QmUBs",
+      "embedUrl": "https://pixeldrain.com/api/file/iw9QmUBs",
       "servers": [
+        {
+          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/iw9QmUBs",
+          "embedUrl": "https://pixeldrain.com/api/file/iw9QmUBs"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/KXJMG2Po",
+          "embedUrl": "https://pixeldrain.com/api/file/KXJMG2Po"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/WjF4yRS5",
+          "embedUrl": "https://pixeldrain.com/api/file/WjF4yRS5"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/1o6AvSGN",
+          "embedUrl": "https://pixeldrain.com/api/file/1o6AvSGN"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
@@ -85,7 +149,7 @@
       ]
     },
     {
-      "number": 4.0,
+      "number": 4,
       "title": "Perkemahan Sekolah yang Lemah dan Lemah",
       "duration": "24m",
       "synopsis": "Tentunya akan ada banyak kesempatan bagi Hiyori untuk menjadi lebih dekat dengan murid-muridnya selama perjalanan berkemah sekolah. Apa yang salah?",
@@ -112,14 +176,46 @@
       ]
     },
     {
-      "number": 5.0,
+      "number": 5,
       "title": "Kencan yang Lemah dan Lemah",
       "duration": "24m",
       "synopsis": "Tidak ada hal buruk yang akan terjadi setelah pakaian renang dipakai, bukan?",
       "thumbnail": "https://image.tmdb.org/t/p/original/fOgEZ82DSl1fNkXzi4iwjhj3CTi.jpg",
-      "url": "https://storage.animekita.org/ro/bdc9-1778341185650.mp4",
-      "embedUrl": "https://storage.animekita.org/ro/bdc9-1778341185650.mp4",
+      "url": "https://pixeldrain.com/api/file/ADXWqE8p",
+      "embedUrl": "https://pixeldrain.com/api/file/ADXWqE8p",
       "servers": [
+        {
+          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/ADXWqE8p",
+          "embedUrl": "https://pixeldrain.com/api/file/ADXWqE8p"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/sYfVgErb",
+          "embedUrl": "https://pixeldrain.com/api/file/sYfVgErb"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/c9giatZA",
+          "embedUrl": "https://pixeldrain.com/api/file/c9giatZA"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/hUXbHZZN",
+          "embedUrl": "https://pixeldrain.com/api/file/hUXbHZZN"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
@@ -139,7 +235,7 @@
       ]
     },
     {
-      "number": 6.0,
+      "number": 6,
       "title": "Pemerasan yang Lemah dan Lemah",
       "duration": "24m",
       "synopsis": "Pemerasan adalah kata yang jelek. Kuguri lebih suka menganggapnya sebagai mendirikan dan menjalankan Klub Fotografi.",
@@ -166,14 +262,46 @@
       ]
     },
     {
-      "number": 7.0,
+      "number": 7,
       "title": "Kamp Pelatihan Fotografi yang Lemah dan Lemah (1)",
       "duration": "24m",
       "synopsis": "Klub Fotografi mempunyai misi untuk mengambil foto musim panas terbaik yang pernah ada!",
       "thumbnail": "https://image.tmdb.org/t/p/original/hN0wXV6X8QWdRaP6fuwPq8MJuAG.jpg",
-      "url": "https://storage.animekita.org/ro/9fdf-1779547408351.mp4",
-      "embedUrl": "https://storage.animekita.org/ro/9fdf-1779547408351.mp4",
+      "url": "https://pixeldrain.com/api/file/UAJEjrsi",
+      "embedUrl": "https://pixeldrain.com/api/file/UAJEjrsi",
       "servers": [
+        {
+          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/UAJEjrsi",
+          "embedUrl": "https://pixeldrain.com/api/file/UAJEjrsi"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/FqKFcmaN",
+          "embedUrl": "https://pixeldrain.com/api/file/FqKFcmaN"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/F4gpEprj",
+          "embedUrl": "https://pixeldrain.com/api/file/F4gpEprj"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/TWaPWNJq",
+          "embedUrl": "https://pixeldrain.com/api/file/TWaPWNJq"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
@@ -193,14 +321,46 @@
       ]
     },
     {
-      "number": 8.0,
+      "number": 8,
       "title": "Kamp Pelatihan Fotografi yang Lemah dan Lemah (2)",
       "duration": "24m",
       "synopsis": "Mizuki dan Akihito menjalin hubungan dari hati ke hati. Belakangan Hiyori berurusan dengan sengatan matahari.",
       "thumbnail": "https://image.tmdb.org/t/p/original/kITe6BSdPmvegBjae8uBTKgP53x.jpg",
-      "url": "https://storage.animekita.org/ro/2188-1780194371749.mp4",
-      "embedUrl": "https://storage.animekita.org/ro/2188-1780194371749.mp4",
+      "url": "https://pixeldrain.com/api/file/vuRxqNEw",
+      "embedUrl": "https://pixeldrain.com/api/file/vuRxqNEw",
       "servers": [
+        {
+          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/vuRxqNEw",
+          "embedUrl": "https://pixeldrain.com/api/file/vuRxqNEw"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/GmFTdLfE",
+          "embedUrl": "https://pixeldrain.com/api/file/GmFTdLfE"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/HtGmXh9b",
+          "embedUrl": "https://pixeldrain.com/api/file/HtGmXh9b"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/kLSCyuqK",
+          "embedUrl": "https://pixeldrain.com/api/file/kLSCyuqK"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
@@ -220,14 +380,46 @@
       ]
     },
     {
-      "number": 9.0,
+      "number": 9,
       "title": "Pertunjukan Kembang Api yang Lemah dan Lemah",
       "duration": "24m",
       "synopsis": "Hiyori mengakui sesuatu yang membuat Akihito mempertanyakan perasaannya yang sebenarnya terhadapnya.",
       "thumbnail": "https://image.tmdb.org/t/p/original/jrvA3iSP6xnVemqJ01Tl9CbFk2w.jpg",
-      "url": "https://storage.animekita.org/ro/8ea0-1780761731586.mp4",
-      "embedUrl": "https://storage.animekita.org/ro/8ea0-1780761731586.mp4",
+      "url": "https://pixeldrain.com/api/file/qzE5YkMu",
+      "embedUrl": "https://pixeldrain.com/api/file/qzE5YkMu",
       "servers": [
+        {
+          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/qzE5YkMu",
+          "embedUrl": "https://pixeldrain.com/api/file/qzE5YkMu"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/iLyAP6AV",
+          "embedUrl": "https://pixeldrain.com/api/file/iLyAP6AV"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/3issM3aA",
+          "embedUrl": "https://pixeldrain.com/api/file/3issM3aA"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/91oug2v9",
+          "embedUrl": "https://pixeldrain.com/api/file/91oug2v9"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
@@ -247,7 +439,7 @@
       ]
     },
     {
-      "number": 10.0,
+      "number": 10,
       "title": "\"Musim Panas Terbaik\" yang Lemah dan Lemah",
       "duration": "24m",
       "synopsis": "Musim panas terbaik bukanlah tentang satu momen. Ini tentang menghabiskan waktu bersama.",
@@ -266,14 +458,46 @@
       ]
     },
     {
-      "number": 11.0,
+      "number": 11,
       "title": "Perasaan Kuat dan Kokoh",
       "duration": "24m",
       "synopsis": "Saat cedera Akihito menjadi tontonan, Mizuki bergulat dengan perasaannya.",
       "thumbnail": "https://image.tmdb.org/t/p/original/5XCTPXXErYfYNfaCRksr1CBr7Ki.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dw5wR3lXITIVROLcVES85SXlzzLtlwfY9dfsFvXrLo4sD3bxeYeWgAloD8I3UQN08Aup8a5NSQlHONWDiZaurziX2vCGUkMbEABLvUSSN-gweobQ7DuuPBnZ5xC0fzHHEyNheU",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw5wR3lXITIVROLcVES85SXlzzLtlwfY9dfsFvXrLo4sD3bxeYeWgAloD8I3UQN08Aup8a5NSQlHONWDiZaurziX2vCGUkMbEABLvUSSN-gweobQ7DuuPBnZ5xC0fzHHEyNheU",
+      "url": "https://pixeldrain.com/api/file/1NkMb1b7",
+      "embedUrl": "https://pixeldrain.com/api/file/1NkMb1b7",
       "servers": [
+        {
+          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/1NkMb1b7",
+          "embedUrl": "https://pixeldrain.com/api/file/1NkMb1b7"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/i2Piqf7m",
+          "embedUrl": "https://pixeldrain.com/api/file/i2Piqf7m"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/3WRL6HC4",
+          "embedUrl": "https://pixeldrain.com/api/file/3WRL6HC4"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/HSB1MeN8",
+          "embedUrl": "https://pixeldrain.com/api/file/HSB1MeN8"
+        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
@@ -285,21 +509,45 @@
       ]
     },
     {
-      "number": 12.0,
+      "number": 12,
       "title": "Turnamen Lompat Tali yang Lemah dan Lemah",
       "duration": "24m",
       "synopsis": "Hiyori terikat dan bertekad untuk membantu murid-muridnya memenangkan kontes lompat tali hari olahraga. Sayangnya baginya, mempertahankannya terbukti lebih sulit dari yang diharapkan.",
       "thumbnail": "https://image.tmdb.org/t/p/original/nhVAZ2nrUjJsODFWQ81PEDI3MNa.jpg",
-      "url": "https://assets.animekita.org/drive/Otakudesu.io_YWSS--11_720p.mp4?download",
-      "embedUrl": "https://assets.animekita.org/drive/Otakudesu.io_YWSS--11_720p.mp4?download",
+      "url": "https://pixeldrain.com/api/file/gpbVstjc",
+      "embedUrl": "https://pixeldrain.com/api/file/gpbVstjc",
       "servers": [
         {
-          "serverName": "[NontonAnime] assets.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://assets.animekita.org/drive/Otakudesu.io_YWSS--11_720p.mp4?download",
-          "embedUrl": "https://assets.animekita.org/drive/Otakudesu.io_YWSS--11_720p.mp4?download",
+          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
           "bitrate": "",
-          "label": "720p HD"
+          "url": "https://pixeldrain.com/api/file/gpbVstjc",
+          "embedUrl": "https://pixeldrain.com/api/file/gpbVstjc"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/wKeqngfu",
+          "embedUrl": "https://pixeldrain.com/api/file/wKeqngfu"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/bGUFyCKM",
+          "embedUrl": "https://pixeldrain.com/api/file/bGUFyCKM"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/GBruZS5i",
+          "embedUrl": "https://pixeldrain.com/api/file/GBruZS5i"
         },
         {
           "serverName": "[Samehadaku] Server 1 720p",

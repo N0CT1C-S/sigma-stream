@@ -309,20 +309,72 @@ function resolveEmbedUrl(rawUrl?: string): string | null {
     return `https://drive.google.com/file/d/${openIdMatch[1]}/preview`;
   }
 
+  if (url.startsWith('/api/proxy') || url.startsWith('/api/')) return null;
+
   const isDirectMedia = /\.(mp4|webm|ogg|mkv|m3u8)(\?|#|$)/i.test(url);
   if (isDirectMedia) return null;
+  if (/pixeldrain\.com\/api\/file\//i.test(url)) return null;
+  if (/mp4upload\.com/i.test(url)) return null;
 
-  if (
-    url.includes('blogger.com/video.g') ||
-    url.includes('/preview') ||
-    url.includes('/embed') ||
-    !/^https?:\/\//i.test(url)
-  ) {
-    if (/^https?:\/\//i.test(url)) {
-      return url;
-    }
+  // Every other absolute HTML URL is treated as an embeddable page (iframe).
+  if (/^https?:\/\//i.test(url)) {
+    return url;
   }
   return null;
+}
+
+function isDirectStreamUrl(url?: string): boolean {
+  const u = (url || '').trim();
+  return (
+    /^\/api\/proxy\?/i.test(u) ||
+    /pixeldrain\.com\/api\/file\//i.test(u) ||
+    /\.(mp4|webm|ogg|mkv|m3u8)(\?|#|$)/i.test(u)
+  );
+}
+
+function sourceQualityRank(quality?: string): number {
+  if (quality === '1080p FHD') return 3;
+  if (quality === '720p HD') return 2;
+  if (quality === '480p SD') return 1;
+  return 0;
+}
+
+function sourcePlayabilityScore(source: StreamSource): number {
+  const url = `${source.url || ''} ${source.embedUrl || ''}`.toLowerCase();
+  if (/mp4upload\.com/.test(url)) return 3;
+  if (/\.m3u8|b-cdn\.net|\/api\/proxy/.test(url)) return 5;
+  if (/\.(mp4|webm|ogg|mkv)(\?|#|$)|pixeldrain\.com\/api\/file\//.test(url)) return 5;
+  if (/blogger\.com|mega\.nz|abyssplayer|filedon|videonode|youtube|terabox|drive\.google/.test(url)) return 4;
+  return 2;
+}
+
+function rankSourceIndices(
+  sources: StreamSource[],
+  requestedQuality?: StreamQuality
+): number[] {
+  const enabled = sources
+    .map((srv, idx) => ({ srv, idx }))
+    .filter(({ srv }) => !srv.disabled);
+
+  const score = ({ srv }: { srv: StreamSource }) =>
+    sourceQualityRank(srv.quality) * 100 +
+    sourcePlayabilityScore(srv) * 10 +
+    (srv.isOfficial ? 5 : 0);
+
+  const requestedRank = requestedQuality ? sourceQualityRank(requestedQuality) : 0;
+  const ordered = [...enabled].sort((a, b) => score(b) - score(a));
+
+  if (requestedRank > 0) {
+    const exact = ordered.filter(
+      ({ srv }) => sourceQualityRank(srv.quality) === requestedRank
+    );
+    if (exact.length > 0) return [...exact, ...ordered.filter((x) => !exact.includes(x))].map((x) => x.idx);
+    const lower = ordered.filter(
+      ({ srv }) => sourceQualityRank(srv.quality) < requestedRank
+    );
+    if (lower.length > 0) return [...lower, ...ordered.filter((x) => !lower.includes(x))].map((x) => x.idx);
+  }
+  return ordered.map((x) => x.idx);
 }
 
 async function fetchExternalJson<T>(jsonPath: string): Promise<T | null> {
@@ -477,7 +529,10 @@ function mergeCatalogEntries(
     } else {
       const isSameMal = baseItem.malId > 0 && seenMalIds.has(baseItem.malId);
       const isSameTitle = seenTitleKeys.has(normalizeKey(baseItem.title));
-      if (!isSameMal && !isSameTitle) {
+      const hasPlayableSource = baseItem.seasons.some((season) =>
+        season.episodes.some((ep) => (ep.sources || []).length > 0)
+      );
+      if (!isSameMal && !isSameTitle && hasPlayableSource) {
         mergedMap.set(baseItem.id, baseItem);
       }
     }
@@ -2281,6 +2336,21 @@ function CinemaVideoPlayer({
   );
 }
 
+function parseReleaseYear(item: MediaItem): number {
+  const raw = String(item.year || "").match(/\b(19|20)\d{2}\b/);
+  return raw ? Number(raw[0]) : 2000;
+}
+
+function getRecommendationScore(item: MediaItem, views: number): number {
+  const year = parseReleaseYear(item);
+  const age = Math.max(0, new Date().getFullYear() - year);
+  const freshnessScore = Math.max(0, 100 - age * 18);
+  const ratingScore = (Number.parseFloat(item.rating) || 0) * 6;
+  const viewScore = Math.min(views * 2, 40);
+  const statusBonus = /ongoing|airing/i.test(String(item.status || "")) ? 25 : 0;
+  return freshnessScore + ratingScore + viewScore + statusBonus;
+}
+
 export default function App() {
   const [catalog, setCatalog] = useState<MediaItem[]>(INITIAL_CATALOG);
   const [viewCounts, setViewCounts] = useState<Record<string, number>>({});
@@ -2418,27 +2488,6 @@ export default function App() {
         ? mergeCatalogEntries(externalCatalog, INITIAL_CATALOG)
         : INITIAL_CATALOG;
 
-      const legacyJsonSources: Array<{ mediaId: string; jsonPath: string }> = [
-        { mediaId: 'black-clover', jsonPath: '/black-clover.json' },
-        { mediaId: 'solo-leveling', jsonPath: '/solo-leveling.json' },
-        { mediaId: 'jujutsu-kaisen', jsonPath: '/jujutsu-kaisen.json' },
-      ];
-      const fetchedEntries = await Promise.all(
-        legacyJsonSources.map(async (src) => ({
-          mediaId: src.mediaId,
-          data: await fetchExternalJson<ExternalEpisodeJsonFile>(src.jsonPath),
-        }))
-      );
-      for (const entry of fetchedEntries) {
-        if (entry.data) {
-          currentCatalog = mergeExternalEpisodesIntoMedia(
-            currentCatalog,
-            entry.mediaId,
-            entry.data
-          );
-        }
-      }
-
       if (active) {
         setCatalog(currentCatalog);
         window.setTimeout(() => {
@@ -2574,7 +2623,7 @@ export default function App() {
     media: MediaItem,
     seasonIndex = 0,
     episodeIndex = 0,
-    requestedQuality: StreamQuality = '720p HD',
+    requestedQuality: StreamQuality = '1080p FHD',
     resumeAtSec = 0
   ) => {
     fetch(`/api/views/${encodeURIComponent(media.id)}`, { method: "POST" })
@@ -2594,35 +2643,21 @@ export default function App() {
     const safeEpIdx = Math.min(episodeIndex, Math.max(0, season.episodes.length - 1));
     const episode = season.episodes[safeEpIdx];
 
-    const has1080 = episode.sources.some((s) => s.quality === '1080p FHD' && !s.disabled);
-    const has720 = episode.sources.some((s) => s.quality === '720p HD' && !s.disabled);
-
-    let effectiveQuality: StreamQuality = requestedQuality;
-    if (requestedQuality === '1080p FHD' && !has1080) {
-      effectiveQuality = has720 ? '720p HD' : episode.sources[0]?.quality || '720p HD';
-    }
-
-    const officialSrvIdx = episode.sources.findIndex(
-      (s) => s.isOfficial && !s.disabled
-    );
-    const initialSrvIdx =
-      officialSrvIdx >= 0
-        ? officialSrvIdx
-        : episode.sources.findIndex((s) => s.quality === effectiveQuality && !s.disabled);
+    const rankedIndices = rankSourceIndices(episode.sources, requestedQuality);
+    const initialSrvIdx = rankedIndices[0] ?? 0;
+    const initialSource = episode.sources[initialSrvIdx];
+    const effectiveQuality: StreamQuality = initialSource?.quality || requestedQuality;
 
     setDetailMediaId(null);
     setHistoryOpen(false);
     setQualityWarning(null);
     setServerSourceFilter('ALL');
-    setSelectedServerIdx(initialSrvIdx >= 0 ? initialSrvIdx : 0);
+    setSelectedServerIdx(initialSrvIdx);
     setPlayerState({
       mediaId: resolvedMedia.id,
       seasonIndex: safeSeasonIdx,
       episodeIndex: safeEpIdx,
-      quality:
-        officialSrvIdx >= 0
-          ? episode.sources[officialSrvIdx].quality
-          : effectiveQuality,
+      quality: effectiveQuality,
       resumeAtSec,
     });
 
@@ -2687,9 +2722,10 @@ export default function App() {
     }
 
     setQualityWarning(null);
-    const matchingIdx = activeEpisode.sources.findIndex(
-      (s) => s.quality === nextQuality && !s.disabled
-    );
+    const matchingIdx =
+      rankSourceIndices(activeEpisode.sources, nextQuality).find(
+        (idx) => activeEpisode.sources[idx]?.quality === nextQuality
+      ) ?? -1;
     if (matchingIdx >= 0) {
       setSelectedServerIdx(matchingIdx);
     }
@@ -2786,9 +2822,9 @@ export default function App() {
       Boolean(url && (url.includes("/banner/") || url.includes("bannerImage")));
 
     const byPopularity = [...catalog].sort((a, b) => {
-      const vA = viewCounts[a.id] || 0;
-      const vB = viewCounts[b.id] || 0;
-      if (vB !== vA) return vB - vA;
+      const scoreA = getRecommendationScore(a, viewCounts[a.id] || 0);
+      const scoreB = getRecommendationScore(b, viewCounts[b.id] || 0);
+      if (scoreB !== scoreA) return scoreB - scoreA;
       if (a.type !== b.type) return a.type === "Series" ? -1 : 1;
       return 0;
     });
@@ -3002,13 +3038,9 @@ export default function App() {
   const top10Items = useMemo(() => {
     return [...filteredCatalog]
       .sort((a, b) => {
-        const vA = viewCounts[a.id] || 0;
-        const vB = viewCounts[b.id] || 0;
-        if (vB !== vA) return vB - vA;
-        const rankA = typeof a.rank === "number" ? a.rank : 999;
-        const rankB = typeof b.rank === "number" ? b.rank : 999;
-        if (rankA !== rankB) return rankA - rankB;
-        return Number.parseFloat(b.rating) - Number.parseFloat(a.rating);
+        const scoreA = getRecommendationScore(a, viewCounts[a.id] || 0);
+        const scoreB = getRecommendationScore(b, viewCounts[b.id] || 0);
+        return scoreB - scoreA;
       })
       .slice(0, 10);
   }, [filteredCatalog, viewCounts]);
@@ -3022,7 +3054,11 @@ export default function App() {
     () =>
       [...filteredCatalog]
         .filter((i) => Number.parseFloat(i.rating) >= 8.8)
-        .sort((a, b) => Number.parseFloat(b.rating) - Number.parseFloat(a.rating)),
+        .sort((a, b) => {
+          const yearDiff = parseReleaseYear(b) - parseReleaseYear(a);
+          if (yearDiff !== 0) return yearDiff;
+          return Number.parseFloat(b.rating) - Number.parseFloat(a.rating);
+        }),
     [filteredCatalog]
   );
 
@@ -3090,33 +3126,42 @@ export default function App() {
 
   const rawEmbedUrl = useMemo(() => {
     if (!activeSource) return null;
-    const cand = activeSource.embedUrl || "";
-    if (cand && (cand.startsWith("/api/proxy") || /\.m3u8(\?|#|$)/i.test(cand))) {
+    const embedCand = (activeSource.embedUrl || "").trim();
+    const rawUrl = (activeSource.url || "").trim();
+    if (
+      embedCand &&
+      !embedCand.startsWith("/api/proxy") &&
+      !/mp4upload\.com/i.test(embedCand) &&
+      !isDirectStreamUrl(embedCand)
+    ) {
+      const resolvedEmbed = resolveEmbedUrl(embedCand);
+      if (resolvedEmbed) return resolvedEmbed;
+    }
+    if (!rawUrl || rawUrl.startsWith("/api/proxy") || /mp4upload\.com/i.test(rawUrl)) {
       return null;
     }
-    if (cand) {
-      return resolveEmbedUrl(cand) || cand;
-    }
-    return resolveEmbedUrl(activeSource.url);
+    if (isDirectStreamUrl(rawUrl)) return null;
+    return resolveEmbedUrl(rawUrl);
   }, [activeSource]);
 
   const extractTargetUrl = useMemo(() => {
     if (!activeSource) return null;
-    if (rawEmbedUrl && /(mp4upload|blogger)\.com/i.test(rawEmbedUrl)) {
-      return rawEmbedUrl;
-    }
-    const rawUrl = (activeSource.url || "").trim();
-    if (/mp4upload\.com/i.test(rawUrl)) {
-      if (rawUrl.startsWith("/api/proxy?url=")) {
+    const unwrapProxy = (value: string) => {
+      const trimmed = value.trim();
+      if (trimmed.startsWith("/api/proxy?url=")) {
         try {
-          const decoded = decodeURIComponent(rawUrl.slice("/api/proxy?url=".length).split("&")[0]);
-          if (/mp4upload\.com/i.test(decoded)) return decoded;
-        } catch {}
+          return decodeURIComponent(trimmed.slice("/api/proxy?url=".length).split("&")[0]);
+        } catch {
+          return trimmed;
+        }
       }
-      return rawUrl;
-    }
-    return null;
-  }, [activeSource, rawEmbedUrl]);
+      return trimmed;
+    };
+    const candidates = [activeSource.embedUrl || "", activeSource.url || ""]
+      .map(unwrapProxy)
+      .filter(Boolean);
+    return candidates.find((u) => /mp4upload\.com/i.test(u)) || null;
+  }, [activeSource]);
 
   const isMp4UploadSource = useMemo(
     () => Boolean(extractTargetUrl && /mp4upload\.com/i.test(extractTargetUrl)),
@@ -3126,22 +3171,11 @@ export default function App() {
   const pickFallbackServerIndex = useMemo(() => {
     return (excludeIndices: number[]): number | null => {
       if (!activeEpisode?.sources?.length) return null;
-      const candidates = activeEpisode.sources
-        .map((srv, idx) => ({ srv, idx }))
-        .filter(({ srv, idx }) => !srv.disabled && !excludeIndices.includes(idx));
-      if (candidates.length === 0) return null;
-      const bcdn = candidates.find(({ srv }) =>
-        /b-cdn\.net/i.test(`${srv.url || ""} ${srv.embedUrl || ""} ${srv.serverName || ""}`)
-      );
-      if (bcdn) return bcdn.idx;
-      const nonMp4Upload = candidates.find(
-        ({ srv }) =>
-          !/mp4upload\.com/i.test(`${srv.url || ""} ${srv.embedUrl || ""} ${srv.serverName || ""}`)
-      );
-      if (nonMp4Upload) return nonMp4Upload.idx;
-      return candidates[0].idx;
+      const ranked = rankSourceIndices(activeEpisode.sources, playerState?.quality);
+      const nextIdx = ranked.find((idx) => !excludeIndices.includes(idx));
+      return nextIdx ?? null;
     };
-  }, [activeEpisode]);
+  }, [activeEpisode, playerState?.quality]);
 
   const triggerServerFallback = (currentIdx: number) => {
     const nextFailed = failedServerIndices.includes(currentIdx)
@@ -3197,27 +3231,30 @@ export default function App() {
 
   const resolvedStreamCandidates = useMemo(() => {
     if (extractedUrl) return [extractedUrl];
-    if (extracting) return [];
-    if (!activeSource?.url) return [];
-    const trimmed = activeSource.url.trim();
-    if (trimmed.startsWith("/api/proxy")) {
-      return [trimmed];
+    if (extracting || rawEmbedUrl) return [];
+    const embedCand = (activeSource?.embedUrl || "").trim();
+    const urlCand = (activeSource?.url || "").trim();
+    const initialCandidate =
+      embedCand.startsWith("/api/proxy") ||
+      isDirectStreamUrl(embedCand)
+        ? embedCand
+        : urlCand;
+    if (!initialCandidate) return [];
+    if (initialCandidate.startsWith("/api/proxy")) return [initialCandidate];
+    if (!/^https?:\/\//i.test(initialCandidate)) return [];
+    if (/\.m3u8(\?|#|$)/i.test(initialCandidate)) {
+      return [`/api/proxy?url=${encodeURIComponent(initialCandidate)}`];
     }
-    if (!/^https?:\/\//i.test(trimmed)) return [];
-    if (resolveEmbedUrl(trimmed)) return [];
-    if (/\.m3u8(\?|#|$)/i.test(trimmed)) {
-      return [`/api/proxy?url=${encodeURIComponent(trimmed)}`];
-    }
-    return [trimmed];
-  }, [activeSource, extractedUrl, extracting]);
+    if (isDirectStreamUrl(initialCandidate)) return [initialCandidate];
+    return [];
+  }, [activeSource, extractedUrl, extracting, rawEmbedUrl]);
 
   const availableQualityButtons = useMemo<StreamQuality[]>(() => {
     if (!activeEpisode) return [];
     const activeSources = activeEpisode.sources.filter((s) => !s.disabled);
-    const uniqueEmbeds = new Set(activeSources.map((s) => (s.embedUrl || s.url || "").trim()).filter(Boolean));
-    if (uniqueEmbeds.size <= 1) return [];
     const order: StreamQuality[] = ['1080p FHD', '720p HD', '480p SD'];
-    return order.filter((q) => activeSources.some((s) => s.quality === q));
+    const qualities = order.filter((q) => activeSources.some((s) => s.quality === q));
+    return qualities.length > 1 ? qualities : [];
   }, [activeEpisode]);
 
   const detailOfficialLinks =
@@ -3681,7 +3718,7 @@ export default function App() {
                 </p>
                 <div className="flex flex-wrap items-center gap-3 pt-1">
                   <button
-                    onClick={() => startPlayback(activeHero, 0, 0, '720p HD')}
+                    onClick={() => startPlayback(activeHero, 0, 0, '1080p FHD')}
                     className="flex items-center gap-2.5 px-6 sm:px-8 py-3 rounded-md bg-white hover:bg-zinc-200 text-black font-bold text-sm sm:text-base transition-all duration-200 shadow-[0_8px_30px_rgba(255,255,255,0.22)] active:scale-95 cursor-pointer"
                   >
                     <Play className="w-5 h-5 fill-black" />
@@ -3898,7 +3935,7 @@ export default function App() {
                   items={myListItems}
                   myListIds={myListIds}
                   onToggleMyList={toggleMyList}
-                  onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
+                  onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
                   onOpenDetail={(item) => {
                     setDetailMediaId(item.id);
                     setSelectedDetailSeasonIdx(0);
@@ -3947,7 +3984,7 @@ export default function App() {
                     items={elitisItems}
                     myListIds={myListIds}
                     onToggleMyList={toggleMyList}
-                    onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
+                    onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
                     onOpenDetail={(item) => {
                       setDetailMediaId(item.id);
                       setSelectedDetailSeasonIdx(0);
@@ -3977,7 +4014,7 @@ export default function App() {
                   items={sigmaSeriesItems}
                   myListIds={myListIds}
                   onToggleMyList={toggleMyList}
-                  onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
+                  onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
                   onOpenDetail={(item) => {
                     setDetailMediaId(item.id);
                     setSelectedDetailSeasonIdx(0);
@@ -4007,7 +4044,7 @@ export default function App() {
                     items={animeItems}
                     myListIds={myListIds}
                     onToggleMyList={toggleMyList}
-                    onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
+                    onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
                     onOpenDetail={(item) => {
                       setDetailMediaId(item.id);
                       setSelectedDetailSeasonIdx(0);
@@ -4018,7 +4055,7 @@ export default function App() {
                     items={darkFantasyItems}
                     myListIds={myListIds}
                     onToggleMyList={toggleMyList}
-                    onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
+                    onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
                     onOpenDetail={(item) => {
                       setDetailMediaId(item.id);
                       setSelectedDetailSeasonIdx(0);
@@ -4047,7 +4084,7 @@ export default function App() {
                   items={movieItems}
                   myListIds={myListIds}
                   onToggleMyList={toggleMyList}
-                  onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
+                  onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
                   onOpenDetail={(item) => {
                     setDetailMediaId(item.id);
                     setSelectedDetailSeasonIdx(0);
@@ -4062,7 +4099,7 @@ export default function App() {
                   items={top10Items}
                   myListIds={myListIds}
                   onToggleMyList={toggleMyList}
-                  onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
+                  onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
                   onOpenDetail={(item) => {
                     setDetailMediaId(item.id);
                     setSelectedDetailSeasonIdx(0);
@@ -4074,7 +4111,7 @@ export default function App() {
                   items={filteredCatalog}
                   myListIds={myListIds}
                   onToggleMyList={toggleMyList}
-                  onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
+                  onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
                   onOpenDetail={(item) => {
                     setDetailMediaId(item.id);
                     setSelectedDetailSeasonIdx(0);
@@ -4086,7 +4123,7 @@ export default function App() {
                   items={sigmaSeriesItems.filter((i) => i.type === 'Series')}
                   myListIds={myListIds}
                   onToggleMyList={toggleMyList}
-                  onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
+                  onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
                   onOpenDetail={(item) => {
                     setDetailMediaId(item.id);
                     setSelectedDetailSeasonIdx(0);
@@ -4098,7 +4135,7 @@ export default function App() {
                   items={sigmaSeriesItems.filter((i) => i.type === 'Movie')}
                   myListIds={myListIds}
                   onToggleMyList={toggleMyList}
-                  onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
+                  onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
                   onOpenDetail={(item) => {
                     setDetailMediaId(item.id);
                     setSelectedDetailSeasonIdx(0);
@@ -4110,7 +4147,7 @@ export default function App() {
                   items={darkFantasyItems}
                   myListIds={myListIds}
                   onToggleMyList={toggleMyList}
-                  onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
+                  onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
                   onOpenDetail={(item) => {
                     setDetailMediaId(item.id);
                     setSelectedDetailSeasonIdx(0);
@@ -4121,7 +4158,7 @@ export default function App() {
                   items={sciFiThrillerItems}
                   myListIds={myListIds}
                   onToggleMyList={toggleMyList}
-                  onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
+                  onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
                   onOpenDetail={(item) => {
                     setDetailMediaId(item.id);
                     setSelectedDetailSeasonIdx(0);
@@ -4133,7 +4170,7 @@ export default function App() {
                     items={myListItems}
                     myListIds={myListIds}
                     onToggleMyList={toggleMyList}
-                    onPlay={(item) => startPlayback(item, 0, 0, '720p HD')}
+                    onPlay={(item) => startPlayback(item, 0, 0, '1080p FHD')}
                     onOpenDetail={(item) => {
                       setDetailMediaId(item.id);
                       setSelectedDetailSeasonIdx(0);
@@ -4299,7 +4336,7 @@ export default function App() {
                 <div className="flex flex-wrap items-center gap-3 pt-1">
                   <button
                     onClick={() =>
-                      startPlayback(detailItem, selectedDetailSeasonIdx, 0, '720p HD')
+                      startPlayback(detailItem, selectedDetailSeasonIdx, 0, '1080p FHD')
                     }
                     className="flex items-center gap-2 px-6 py-2.5 rounded-md bg-white hover:bg-zinc-200 text-black font-bold text-sm transition cursor-pointer"
                   >
@@ -4737,48 +4774,104 @@ export default function App() {
                         )}
                       </div>
 
-                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 max-h-44 overflow-y-auto no-scrollbar">
-                        {indexedSources.map(({ srv, originalIdx }) => {
-                          const isCurrentServer = originalIdx === selectedServerIdx;
-                          const cleanLabel = (srv.serverName || srv.label)
-                            .replace(/^\[(NontonAnime|Anoboy|Otakudesu|Samehadaku)\]\s*/i, '')
-                            .replace(/\s+(1080p FHD|720p HD|480p SD)$/i, '');
-                          const shortQuality = (srv.quality || srv.label || '').split(' ')[0];
-                          return (
-                            <button
-                              key={srv.id || `${srv.serverName || srv.label}-${originalIdx}`}
-                              onClick={() => {
-                                setSelectedServerIdx(originalIdx);
-                                setQualityWarning(null);
-                                setPlayerState((prev) =>
-                                  prev ? { ...prev, quality: srv.quality } : prev
-                                );
-                              }}
-                              className={`inline-flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
-                                isCurrentServer
-                                  ? 'bg-white text-black border-white shadow-sm'
-                                  : srv.isOfficial
-                                  ? 'bg-emerald-500/15 text-emerald-300 border-emerald-400/40 hover:bg-emerald-500/25'
-                                  : 'bg-white/[0.06] text-zinc-300 border-white/10 hover:bg-white/15 hover:text-white'
-                              }`}
-                            >
-                              <span className="truncate">{cleanLabel}</span>
-                              {shortQuality && (
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 max-h-52 overflow-y-auto no-scrollbar pr-0.5">
+                        {[...indexedSources]
+                          .sort((a, b) => {
+                            const qDiff =
+                              sourceQualityRank(b.srv.quality) -
+                              sourceQualityRank(a.srv.quality);
+                            if (qDiff !== 0) return qDiff;
+                            return (a.srv.serverName || a.srv.label || '').localeCompare(
+                              b.srv.serverName || b.srv.label || ''
+                            );
+                          })
+                          .map(({ srv, originalIdx }) => {
+                            const isCurrentServer = originalIdx === selectedServerIdx;
+                            const fullName = srv.serverName || srv.label || 'Server';
+                            const brandMatch = fullName.match(/^\[([^\]]+)\]\s*/);
+                            const brandLabel = brandMatch
+                              ? brandMatch[1]
+                              : srv.isOfficial
+                              ? 'Resmi'
+                              : 'Server';
+                            const cleanLabel =
+                              fullName
+                                .replace(/^\[[^\]]+\]\s*/, '')
+                                .replace(/\s+(1080p FHD|720p HD|480p SD)$/i, '')
+                                .trim() || brandLabel;
+                            const shortQuality = (srv.quality || srv.label || '').split(' ')[0];
+                            const sourceHost = (() => {
+                              try {
+                                return new URL(srv.url || srv.embedUrl || '').hostname.replace(/^www\./, '');
+                              } catch {
+                                return '';
+                              }
+                            })();
+                            return (
+                              <button
+                                key={srv.id || `${fullName}-${originalIdx}`}
+                                title={fullName}
+                                onClick={() => {
+                                  setSelectedServerIdx(originalIdx);
+                                  setQualityWarning(null);
+                                  setPlayerState((prev) =>
+                                    prev ? { ...prev, quality: srv.quality } : prev
+                                  );
+                                }}
+                                className={`group flex items-center gap-2.5 px-3 py-2.5 rounded-xl border text-left transition cursor-pointer ${
+                                  isCurrentServer
+                                    ? 'bg-white text-black border-white shadow-[0_6px_24px_rgba(255,255,255,0.12)]'
+                                    : srv.isOfficial
+                                    ? 'bg-emerald-500/10 text-emerald-200 border-emerald-400/30 hover:bg-emerald-500/20'
+                                    : 'bg-white/[0.04] text-zinc-200 border-white/10 hover:bg-white/[0.09] hover:border-white/20'
+                                }`}
+                              >
                                 <span
-                                  className={`px-1.5 py-0.5 rounded text-[10px] font-black flex-none ${
+                                  className={`flex-none w-7 h-7 rounded-lg flex items-center justify-center ${
                                     isCurrentServer
-                                      ? 'bg-black/15 text-black'
-                                      : 'bg-white/10 text-zinc-200'
+                                      ? 'bg-black/10 text-black'
+                                      : 'bg-white/10 text-zinc-200 group-hover:bg-white/15'
                                   }`}
                                 >
-                                  {shortQuality}
+                                  {isCurrentServer ? (
+                                    <Check className="w-3.5 h-3.5" />
+                                  ) : srv.isOfficial ? (
+                                    <ShieldCheck className="w-3.5 h-3.5" />
+                                  ) : (
+                                    <Server className="w-3.5 h-3.5" />
+                                  )}
                                 </span>
-                              )}
-                              {srv.isOfficial && <ShieldCheck className="w-3.5 h-3.5" />}
-                              <span>{cleanLabel}</span>
-                            </button>
-                          );
-                        })}
+                                <span className="min-w-0 flex-1">
+                                  <span className="flex items-center gap-1.5 min-w-0">
+                                    <span className="truncate text-xs font-bold">{cleanLabel}</span>
+                                    {shortQuality && (
+                                      <span
+                                        className={`flex-none px-1.5 py-0.5 rounded-md text-[10px] font-black tracking-wide ${
+                                          isCurrentServer
+                                            ? 'bg-black/10 text-black'
+                                            : srv.quality === '1080p FHD'
+                                            ? 'bg-emerald-500/15 text-emerald-300'
+                                            : srv.quality === '720p HD'
+                                            ? 'bg-sky-500/15 text-sky-300'
+                                            : 'bg-white/10 text-zinc-300'
+                                        }`}
+                                      >
+                                        {shortQuality}
+                                      </span>
+                                    )}
+                                  </span>
+                                  <span
+                                    className={`block truncate text-[10px] font-medium ${
+                                      isCurrentServer ? 'text-black/55' : 'text-zinc-500'
+                                    }`}
+                                  >
+                                    {brandLabel}
+                                    {sourceHost ? ` • ${sourceHost}` : ''}
+                                  </span>
+                                </span>
+                              </button>
+                            );
+                          })}
                       </div>
 
                       {playerOfficialLinks.length > 0 && (

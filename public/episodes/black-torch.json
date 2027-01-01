@@ -1,659 +1,659 @@
 {
-  "id": "black-torch",
-  "title": "Black Torch",
-  "total": 12,
-  "episodes": [
+ "id": "black-torch",
+ "title": "Black Torch",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Masa Depan Ada di Tangan Kita",
+   "duration": "24m",
+   "synopsis": "Saat pembisik hewan dan ninja SMA, Jiro, menemukan kucing yang terluka, kekuatan supernatural pun muncul.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/mtlDuXNptLIb0oQdZtI0fqGHxiO.jpg",
+   "url": "https://www.mp4upload.com/embed-7y6dgsmhgc2n.html",
+   "embedUrl": "https://www.mp4upload.com/embed-7y6dgsmhgc2n.html",
+   "servers": [
     {
-      "number": 1.0,
-      "title": "Masa Depan Ada di Tangan Kita",
-      "duration": "24m",
-      "synopsis": "Saat pembisik hewan dan ninja SMA, Jiro, menemukan kucing yang terluka, kekuatan supernatural pun muncul.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/mtlDuXNptLIb0oQdZtI0fqGHxiO.jpg",
-      "url": "https://www.mp4upload.com/embed-7y6dgsmhgc2n.html",
-      "embedUrl": "https://www.mp4upload.com/embed-7y6dgsmhgc2n.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/video/2026/07/episode-154089-06bf9d13b41d06ff.mp4",
-          "embedUrl": "https://storage.animekita.org/video/2026/07/episode-154089-06bf9d13b41d06ff.mp4",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/7y6dgsmhgc2n",
-          "embedUrl": "https://www.mp4upload.com/embed-7y6dgsmhgc2n.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/htrvr92lyxfo",
-          "embedUrl": "https://www.mp4upload.com/embed-htrvr92lyxfo.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/e2kv7zma6sk9",
-          "embedUrl": "https://www.mp4upload.com/embed-e2kv7zma6sk9.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyNgOkaghP2JpaAiQ6GjQ5FbpKGHdiJFmbtFnMYn85knQNblVFte23AFbiTqNMwjuC2NLqi5wNUrD_cJYewPcRDB5C0YY-ql1ZoegfyJ2ycigQpdEPlZqjFPF-KMOfCONddhvQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyNgOkaghP2JpaAiQ6GjQ5FbpKGHdiJFmbtFnMYn85knQNblVFte23AFbiTqNMwjuC2NLqi5wNUrD_cJYewPcRDB5C0YY-ql1ZoegfyJ2ycigQpdEPlZqjFPF-KMOfCONddhvQ",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzC8G0S0spRoQMOpte3SmP8E9_O8CK-5fyFKV8h9ndeRw6oFV_IFdYLWmDkkpBDCmPlTzK3SJVUeF7j37CE4E6tmJau0UrueD_uYBm855sKz-RQB2_ScHOJZpZV59msi3nSbqM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzC8G0S0spRoQMOpte3SmP8E9_O8CK-5fyFKV8h9ndeRw6oFV_IFdYLWmDkkpBDCmPlTzK3SJVUeF7j37CE4E6tmJau0UrueD_uYBm855sKz-RQB2_ScHOJZpZV59msi3nSbqM",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/video/2026/07/episode-154089-06bf9d13b41d06ff.mp4",
+     "embedUrl": "https://storage.animekita.org/video/2026/07/episode-154089-06bf9d13b41d06ff.mp4",
+     "label": "720p HD",
+     "bitrate": ""
     },
     {
-      "number": 2.0,
-      "title": "Episode 2",
-      "duration": "24m",
-      "synopsis": "Jiro terbangun di rumah sakit hanya untuk mengetahui bahwa dia sekarang berada di bawah pengawasan Biro Spionase.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/tozBPIkomDmttin0zxbhapeKjoI.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8f48b6ca-e3f2-43af-80be-9cd971741df4%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8f48b6ca-e3f2-43af-80be-9cd971741df4%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/8f48b6ca-e3f2-43af-80be-9cd971741df4/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8f48b6ca-e3f2-43af-80be-9cd971741df4%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/gqw6dptmovu9",
-          "embedUrl": "https://www.mp4upload.com/embed-gqw6dptmovu9.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/fs9z0lduaaln",
-          "embedUrl": "https://www.mp4upload.com/embed-fs9z0lduaaln.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/bvlhvfz4ks3s",
-          "embedUrl": "https://www.mp4upload.com/embed-bvlhvfz4ks3s.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzi8CfroKb4E3ljHDwGfoynLAlLFH1yNxMqiKLqtHaqHRXT8shg0K1-IStl_wXG9VjxeS8owTYgohSjwBjBynURc_4mHrobRZdcZJgBhIIqukBZHIr-yPaZQq1hLquvFgGE9bou",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzi8CfroKb4E3ljHDwGfoynLAlLFH1yNxMqiKLqtHaqHRXT8shg0K1-IStl_wXG9VjxeS8owTYgohSjwBjBynURc_4mHrobRZdcZJgBhIIqukBZHIr-yPaZQq1hLquvFgGE9bou",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxHcIVtZ9miu2rWQnZjqGJXR6jJGWtgo6obdg3I2Twpe_RiFvM1JFXDAWylhe4NE_-usmFmKevw6EpNObZ6cNiNuwSPSEfLGgCaUegc_Bq92vqIi8WAmjHlAOwlcBXy2Igw4_A",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxHcIVtZ9miu2rWQnZjqGJXR6jJGWtgo6obdg3I2Twpe_RiFvM1JFXDAWylhe4NE_-usmFmKevw6EpNObZ6cNiNuwSPSEfLGgCaUegc_Bq92vqIi8WAmjHlAOwlcBXy2Igw4_A",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/7y6dgsmhgc2n",
+     "embedUrl": "https://www.mp4upload.com/embed-7y6dgsmhgc2n.html",
+     "label": "1080p FHD",
+     "bitrate": ""
     },
     {
-      "number": 3.0,
-      "title": "SIAPA NAMA SAYA?",
-      "duration": "24m",
-      "synopsis": "Jiro diborgol di dalam van, dan ketegangan bisa diredakan dengan katana berkat pengawalan Jiro, Ichika.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/noelV8o6ce1hD4D1B3j4pqjYYMk.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8d33154e-cfd0-46a2-acba-3307f22844aa%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8d33154e-cfd0-46a2-acba-3307f22844aa%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/8d33154e-cfd0-46a2-acba-3307f22844aa/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8d33154e-cfd0-46a2-acba-3307f22844aa%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/tv0sjocudvff",
-          "embedUrl": "https://www.mp4upload.com/embed-tv0sjocudvff.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/gc7cu7qbc3gh",
-          "embedUrl": "https://www.mp4upload.com/embed-gc7cu7qbc3gh.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/4guhhrpad5az",
-          "embedUrl": "https://www.mp4upload.com/embed-4guhhrpad5az.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxdBHNLTHi0J8pWSrFa8Nm9aiVekE3T4Jt0quAQ7AhX3O5E5pA6zIjHcucrU8CC-BkqhiATCebB2gx9hSrS2ACkw68h0uj9cLMBBot_OUbX9PIq6hZ1WfmmDp5mUztJtdKnigU",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxdBHNLTHi0J8pWSrFa8Nm9aiVekE3T4Jt0quAQ7AhX3O5E5pA6zIjHcucrU8CC-BkqhiATCebB2gx9hSrS2ACkw68h0uj9cLMBBot_OUbX9PIq6hZ1WfmmDp5mUztJtdKnigU",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxNLatR2LhNp3UlZeiQ1MYwBeByxZwts5c6lSWTmgNuf8KFusH9PdKlKFDlx0Mnf7bklZ885ozX-9OEslhIRZ8fYs2cUb9-mEET2zmQokWpODtJ_3PqTQQvmP79Vs68DM7hNYM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxNLatR2LhNp3UlZeiQ1MYwBeByxZwts5c6lSWTmgNuf8KFusH9PdKlKFDlx0Mnf7bklZ885ozX-9OEslhIRZ8fYs2cUb9-mEET2zmQokWpODtJ_3PqTQQvmP79Vs68DM7hNYM",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/htrvr92lyxfo",
+     "embedUrl": "https://www.mp4upload.com/embed-htrvr92lyxfo.html",
+     "label": "720p HD",
+     "bitrate": ""
     },
     {
-      "number": 4.0,
-      "title": "Dua Tidak Cukup",
-      "duration": "24m",
-      "synopsis": "Jiro diadu melawan rekrutan terbaru, Reiji, dan setiap tinju penantang memiliki kisah tersendiri.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ib4rN6DP5AI2hXpnJAHnHwl3aO4.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d96f30a-6faf-444b-b82f-1a8c8a1405e8%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d96f30a-6faf-444b-b82f-1a8c8a1405e8%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/9d96f30a-6faf-444b-b82f-1a8c8a1405e8/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d96f30a-6faf-444b-b82f-1a8c8a1405e8%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/x3e00fea5ddk",
-          "embedUrl": "https://www.mp4upload.com/embed-x3e00fea5ddk.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/w1wbmvfbuafp",
-          "embedUrl": "https://www.mp4upload.com/embed-w1wbmvfbuafp.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/7lcspfoy0q7k",
-          "embedUrl": "https://www.mp4upload.com/embed-7lcspfoy0q7k.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyjN_HzE1eX-RBn0jIeS8O4u5uK1YZFpW6PBbXZ6_FNCcVlXAkKi7uYiHMm0tw9pM86hDIKRiQa832b_Aj_kS91LS_MSjbgoPFgSncaXXfEo88KhcOaCulv2pedm1n-FMhzd2fw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyjN_HzE1eX-RBn0jIeS8O4u5uK1YZFpW6PBbXZ6_FNCcVlXAkKi7uYiHMm0tw9pM86hDIKRiQa832b_Aj_kS91LS_MSjbgoPFgSncaXXfEo88KhcOaCulv2pedm1n-FMhzd2fw",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dz1-nLTU16yjqmf_z3smUrAZ_YTxvq1aFrNjHBeDDdR2eRyus23obETmmyphD6becRjmkysr2g413LAAf5kWMV0Pw8g7tadIvMGgQjFtFTfpdHgsn3LilehJTWk4yxlh3edtkE",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz1-nLTU16yjqmf_z3smUrAZ_YTxvq1aFrNjHBeDDdR2eRyus23obETmmyphD6becRjmkysr2g413LAAf5kWMV0Pw8g7tadIvMGgQjFtFTfpdHgsn3LilehJTWk4yxlh3edtkE",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/e2kv7zma6sk9",
+     "embedUrl": "https://www.mp4upload.com/embed-e2kv7zma6sk9.html",
+     "label": "480p SD",
+     "bitrate": ""
     },
     {
-      "number": 5.0,
-      "title": "Gunz muda",
-      "duration": "24m",
-      "synopsis": "Di ruang bawah tanah, sebuah menara monolit megah menjulang di atas Jiro dan Reiji-- bekas penjara Rago.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/8N7CHwRGxu8KDmG3PSWCmSEmQjV.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F26db2e81-16e9-4006-adf6-ff36404f1417%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F26db2e81-16e9-4006-adf6-ff36404f1417%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/26db2e81-16e9-4006-adf6-ff36404f1417/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F26db2e81-16e9-4006-adf6-ff36404f1417%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/xdoucw3qz3bz",
-          "embedUrl": "https://www.mp4upload.com/embed-xdoucw3qz3bz.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/lrccwopx8ohd",
-          "embedUrl": "https://www.mp4upload.com/embed-lrccwopx8ohd.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/3x0tktywa4n9",
-          "embedUrl": "https://www.mp4upload.com/embed-3x0tktywa4n9.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxiYnGN42KF_MbhxzJ-7D46IWrWVI4pKH4vXgkIbJdUS8CrAGpRrHAq0un2AIV4iu7uinXVgeujXrokU1C5wfRLeGCfGx8_nRD7DkwI6yDCb4DZ0u-wJW7sHev8eXrxFulvoWc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxiYnGN42KF_MbhxzJ-7D46IWrWVI4pKH4vXgkIbJdUS8CrAGpRrHAq0un2AIV4iu7uinXVgeujXrokU1C5wfRLeGCfGx8_nRD7DkwI6yDCb4DZ0u-wJW7sHev8eXrxFulvoWc",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzRjlbPrxRDrNt_RM8xpdFpNmRcqjDqkYTsRm2wSlw8fXKZNBLELzfvEp8u-ufFAeI26mjce8kpwvSkxbzmYhPJdoUazxRbmJW9nZs62Sldlcwf3GUYDE-EFIQ5vDfuxTriuDoZ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzRjlbPrxRDrNt_RM8xpdFpNmRcqjDqkYTsRm2wSlw8fXKZNBLELzfvEp8u-ufFAeI26mjce8kpwvSkxbzmYhPJdoUazxRbmJW9nZs62Sldlcwf3GUYDE-EFIQ5vDfuxTriuDoZ",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyNgOkaghP2JpaAiQ6GjQ5FbpKGHdiJFmbtFnMYn85knQNblVFte23AFbiTqNMwjuC2NLqi5wNUrD_cJYewPcRDB5C0YY-ql1ZoegfyJ2ycigQpdEPlZqjFPF-KMOfCONddhvQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyNgOkaghP2JpaAiQ6GjQ5FbpKGHdiJFmbtFnMYn85knQNblVFte23AFbiTqNMwjuC2NLqi5wNUrD_cJYewPcRDB5C0YY-ql1ZoegfyJ2ycigQpdEPlZqjFPF-KMOfCONddhvQ",
+     "label": "720p HD",
+     "bitrate": ""
     },
     {
-      "number": 6.0,
-      "title": "Muncul",
-      "duration": "24m",
-      "synopsis": "Jiro, Ichika, dan Reiji telah diberikan percobaan baru, kali ini dari mononoke Fuyo yang “ramah”.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/yVxqhICVEU4ztKNntVhZvJx7z1H.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F31145298-2594-4e2b-85e6-403170fdc140%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F31145298-2594-4e2b-85e6-403170fdc140%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/31145298-2594-4e2b-85e6-403170fdc140/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F31145298-2594-4e2b-85e6-403170fdc140%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/sfgh7juisg8f",
-          "embedUrl": "https://www.mp4upload.com/embed-sfgh7juisg8f.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/52yzctiynoem",
-          "embedUrl": "https://www.mp4upload.com/embed-52yzctiynoem.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/4kf7u0lytdrn",
-          "embedUrl": "https://www.mp4upload.com/embed-4kf7u0lytdrn.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyJg1Vlz3nY7TTTGwvKb_qySeu4OD-pwl2UNWtAY-aXhGU0ILBxLB-MhdKnhKtckO0skYa9VsYj8B4t50WHfGdaCAKWgj9SWyCsCU627Husv9sBPhNbd8U_VRJnaB3iWXaQWF8",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyJg1Vlz3nY7TTTGwvKb_qySeu4OD-pwl2UNWtAY-aXhGU0ILBxLB-MhdKnhKtckO0skYa9VsYj8B4t50WHfGdaCAKWgj9SWyCsCU627Husv9sBPhNbd8U_VRJnaB3iWXaQWF8",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzzVSpbym_bulvUN-2SxkjGoB88ZbZjL_pnnCGme4ZPNknN6i5gtx3JFleqPe9NZNfn28sbBhVrAWnfZV0DiGC-bPJ6_4wcV9fvBDQ5Y6ltL97KOhIYKu1yFIpChlrIg7zI2A",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzzVSpbym_bulvUN-2SxkjGoB88ZbZjL_pnnCGme4ZPNknN6i5gtx3JFleqPe9NZNfn28sbBhVrAWnfZV0DiGC-bPJ6_4wcV9fvBDQ5Y6ltL97KOhIYKu1yFIpChlrIg7zI2A",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 7.0,
-      "title": "3 PADA TIGA",
-      "duration": "24m",
-      "synopsis": "Mononoke baru saja melakukan pembunuhan massal, tapi ini lebih dari sekedar makan daging manusia sepuasnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/v5iYrBms75S6oYdKfPUTOoyArx7.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc52ae23f-baed-422a-8c7a-52dc44f65994%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc52ae23f-baed-422a-8c7a-52dc44f65994%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/c52ae23f-baed-422a-8c7a-52dc44f65994/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc52ae23f-baed-422a-8c7a-52dc44f65994%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/mcvnq7z32uap",
-          "embedUrl": "https://www.mp4upload.com/embed-mcvnq7z32uap.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/twg282jzgvww",
-          "embedUrl": "https://www.mp4upload.com/embed-twg282jzgvww.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/lkddpoq4hbzp",
-          "embedUrl": "https://www.mp4upload.com/embed-lkddpoq4hbzp.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyTKOZGDaiopTimaMVhoJ7hQMhqPtSHiXfhCcSrTczgoTmMFoCw_0uUWPtn0DKzfNwSIybgWWcr3KJ4JbBoAJENAi7OmjJHIfdAdMtCM2rG5trZG5AzxhdB8azhf5tBzsMcd73L",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyTKOZGDaiopTimaMVhoJ7hQMhqPtSHiXfhCcSrTczgoTmMFoCw_0uUWPtn0DKzfNwSIybgWWcr3KJ4JbBoAJENAi7OmjJHIfdAdMtCM2rG5trZG5AzxhdB8azhf5tBzsMcd73L",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 8.0,
-      "title": "Tidak diunggulkan",
-      "duration": "24m",
-      "synopsis": "Duel yang berhadapan dengan Reiji adalah saudaranya sendiri dan kekacauan batin Shinji akhirnya akan meletus.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qBm8UkREhTjjU92yTWnSHKpp3AB.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9f558dc2-6344-4c92-920a-6e0dcca5c640%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9f558dc2-6344-4c92-920a-6e0dcca5c640%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/9f558dc2-6344-4c92-920a-6e0dcca5c640/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9f558dc2-6344-4c92-920a-6e0dcca5c640%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/ojrwf4cqa56e",
-          "embedUrl": "https://www.mp4upload.com/embed-ojrwf4cqa56e.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/v3yymx3s9owt",
-          "embedUrl": "https://www.mp4upload.com/embed-v3yymx3s9owt.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/nau54kmsrsnd",
-          "embedUrl": "https://www.mp4upload.com/embed-nau54kmsrsnd.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwngb_PTCDQERF5NQzom4SuWi-qyUV0GemldCcs7z1pmyz1mFFxtxnEV1sYrcafJ8xZiiodFhNmV_5E2ewtyRB4MlVc5agTAyKczvfCFBDiTN71D_xXAYQVyF62QPAZ26moagsc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwngb_PTCDQERF5NQzom4SuWi-qyUV0GemldCcs7z1pmyz1mFFxtxnEV1sYrcafJ8xZiiodFhNmV_5E2ewtyRB4MlVc5agTAyKczvfCFBDiTN71D_xXAYQVyF62QPAZ26moagsc",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 9.0,
-      "title": "SATU",
-      "duration": "24m",
-      "synopsis": "Akhirnya Jiro sadar, di gudang yang luas, di balik tatapan dingin Kusumi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/uJzpTjpRat858KREeOb6bsaghtS.jpg",
-      "url": "https://www.mp4upload.com/embed-1ann8w1yo41b.html",
-      "embedUrl": "https://www.mp4upload.com/embed-1ann8w1yo41b.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/v36whruejh8u",
-          "embedUrl": "https://www.mp4upload.com/embed-v36whruejh8u.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/hksjzo1mlkg2",
-          "embedUrl": "https://www.mp4upload.com/embed-hksjzo1mlkg2.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/1ann8w1yo41b",
-          "embedUrl": "https://www.mp4upload.com/embed-1ann8w1yo41b.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyjdbNhrwcHPmNLe7a9yCyOGRr_aWoWCTsqgYnMuXKewKzvV8dh7KV753Ige9vQ_Dt9GsdrbIwkp6tUWeX7JumRJGwpbgA8XGTjKVW6aWxAvafUjsJp67UIrj8TL1VndzSQtcE",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyjdbNhrwcHPmNLe7a9yCyOGRr_aWoWCTsqgYnMuXKewKzvV8dh7KV753Ige9vQ_Dt9GsdrbIwkp6tUWeX7JumRJGwpbgA8XGTjKVW6aWxAvafUjsJp67UIrj8TL1VndzSQtcE",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 10.0,
-      "title": "Keterampilan Mematikan",
-      "duration": "24m",
-      "synopsis": "Jiro memasuki hutan mononoke hanya untuk bertemu dengan mononoke baru dan aneh berbentuk ular putih.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/3aX0H50OGsxcIQyBB2V5nHrqel2.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49d632dc-8934-44a2-a588-418b51b72830%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49d632dc-8934-44a2-a588-418b51b72830%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/49d632dc-8934-44a2-a588-418b51b72830/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49d632dc-8934-44a2-a588-418b51b72830%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/r3m7u6hnvaws",
-          "embedUrl": "https://www.mp4upload.com/embed-r3m7u6hnvaws.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/n1ej5ym2xq15",
-          "embedUrl": "https://www.mp4upload.com/embed-n1ej5ym2xq15.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/8qdoop38zdwi",
-          "embedUrl": "https://www.mp4upload.com/embed-8qdoop38zdwi.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxyYWBk9AT8WZBPH5AFOBSNbgqVWW-lNr0RhJrcjf4uetu8-sO64B3_39RmS7G-0hKY3SFpds8v6kYJajmaQJpCCpVadrU23RszBGQy0GzUqbCY8nCn-TPVkySPhO3HtfURkRY",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxyYWBk9AT8WZBPH5AFOBSNbgqVWW-lNr0RhJrcjf4uetu8-sO64B3_39RmS7G-0hKY3SFpds8v6kYJajmaQJpCCpVadrU23RszBGQy0GzUqbCY8nCn-TPVkySPhO3HtfURkRY",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 11.0,
-      "title": "Hitam atau Putih",
-      "duration": "24m",
-      "synopsis": "Ambisi gelap Amagi terungkap, tapi Jiro bertekad menyelamatkan Rago dan menyelesaikan masalah!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/eBIqr1MFK7mgRcFWH3cwcgxhN3E.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2900be6d-9d8c-4dd0-a867-ea5118fcb6c9%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2900be6d-9d8c-4dd0-a867-ea5118fcb6c9%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/2900be6d-9d8c-4dd0-a867-ea5118fcb6c9/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2900be6d-9d8c-4dd0-a867-ea5118fcb6c9%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/7abkpfabhnsw",
-          "embedUrl": "https://www.mp4upload.com/embed-7abkpfabhnsw.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/0l2yajx2d48g",
-          "embedUrl": "https://www.mp4upload.com/embed-0l2yajx2d48g.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/g4u5p75467ju",
-          "embedUrl": "https://www.mp4upload.com/embed-g4u5p75467ju.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwib6oKt1wVGzYQnG5HJ9zdyAM_aRxzpQSFzkwK0jhrscL6teg-z7BxEv35ZmFnISBkc4oOpx7Dm2D1KpeAthsGKZf4pWp7LqSVzI-nI3PJfiGHib6eHq5dRxXNhHULClhRhGG0",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwib6oKt1wVGzYQnG5HJ9zdyAM_aRxzpQSFzkwK0jhrscL6teg-z7BxEv35ZmFnISBkc4oOpx7Dm2D1KpeAthsGKZf4pWp7LqSVzI-nI3PJfiGHib6eHq5dRxXNhHULClhRhGG0",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 12.0,
-      "title": "SEKALI LAGI",
-      "duration": "24m",
-      "synopsis": "Amagi yang berkekuatan super berdiri di depan Jiro sementara, dalam balutan medan kekuatan Rago, Jiro yang menantang menunggu.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/kPwBH6Km9ORiS0d8DE5KAq5Vq2C.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F033c5402-48ba-4e13-8b66-7e4bfee6c796%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F033c5402-48ba-4e13-8b66-7e4bfee6c796%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/033c5402-48ba-4e13-8b66-7e4bfee6c796/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F033c5402-48ba-4e13-8b66-7e4bfee6c796%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/f5et5q6oqfwp",
-          "embedUrl": "https://www.mp4upload.com/embed-f5et5q6oqfwp.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/9agv2482e3kf",
-          "embedUrl": "https://www.mp4upload.com/embed-9agv2482e3kf.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/rcj84h48nhdc",
-          "embedUrl": "https://www.mp4upload.com/embed-rcj84h48nhdc.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzhw4UpedXKEJO3v2VHlDAbR6tFnm00ZYtDu0vmKZni35ukXhOI8qUKoxrmNsC0bnHXB4hylBDffOAupTKI1Dx5B8FyGio5fd8hRCpsLb8cdy97nlJKniTEIvyn8LqEbSFuTI4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzhw4UpedXKEJO3v2VHlDAbR6tFnm00ZYtDu0vmKZni35ukXhOI8qUKoxrmNsC0bnHXB4hylBDffOAupTKI1Dx5B8FyGio5fd8hRCpsLb8cdy97nlJKniTEIvyn8LqEbSFuTI4",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzC8G0S0spRoQMOpte3SmP8E9_O8CK-5fyFKV8h9ndeRw6oFV_IFdYLWmDkkpBDCmPlTzK3SJVUeF7j37CE4E6tmJau0UrueD_uYBm855sKz-RQB2_ScHOJZpZV59msi3nSbqM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzC8G0S0spRoQMOpte3SmP8E9_O8CK-5fyFKV8h9ndeRw6oFV_IFdYLWmDkkpBDCmPlTzK3SJVUeF7j37CE4E6tmJau0UrueD_uYBm855sKz-RQB2_ScHOJZpZV59msi3nSbqM",
+     "label": "720p HD",
+     "bitrate": ""
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Episode 2",
+   "duration": "24m",
+   "synopsis": "Jiro terbangun di rumah sakit hanya untuk mengetahui bahwa dia sekarang berada di bawah pengawasan Biro Spionase.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/tozBPIkomDmttin0zxbhapeKjoI.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8f48b6ca-e3f2-43af-80be-9cd971741df4%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8f48b6ca-e3f2-43af-80be-9cd971741df4%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/8f48b6ca-e3f2-43af-80be-9cd971741df4/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8f48b6ca-e3f2-43af-80be-9cd971741df4%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/gqw6dptmovu9",
+     "embedUrl": "https://www.mp4upload.com/embed-gqw6dptmovu9.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/fs9z0lduaaln",
+     "embedUrl": "https://www.mp4upload.com/embed-fs9z0lduaaln.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/bvlhvfz4ks3s",
+     "embedUrl": "https://www.mp4upload.com/embed-bvlhvfz4ks3s.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzi8CfroKb4E3ljHDwGfoynLAlLFH1yNxMqiKLqtHaqHRXT8shg0K1-IStl_wXG9VjxeS8owTYgohSjwBjBynURc_4mHrobRZdcZJgBhIIqukBZHIr-yPaZQq1hLquvFgGE9bou",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzi8CfroKb4E3ljHDwGfoynLAlLFH1yNxMqiKLqtHaqHRXT8shg0K1-IStl_wXG9VjxeS8owTYgohSjwBjBynURc_4mHrobRZdcZJgBhIIqukBZHIr-yPaZQq1hLquvFgGE9bou",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxHcIVtZ9miu2rWQnZjqGJXR6jJGWtgo6obdg3I2Twpe_RiFvM1JFXDAWylhe4NE_-usmFmKevw6EpNObZ6cNiNuwSPSEfLGgCaUegc_Bq92vqIi8WAmjHlAOwlcBXy2Igw4_A",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxHcIVtZ9miu2rWQnZjqGJXR6jJGWtgo6obdg3I2Twpe_RiFvM1JFXDAWylhe4NE_-usmFmKevw6EpNObZ6cNiNuwSPSEfLGgCaUegc_Bq92vqIi8WAmjHlAOwlcBXy2Igw4_A",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "SIAPA NAMA SAYA?",
+   "duration": "24m",
+   "synopsis": "Jiro diborgol di dalam van, dan ketegangan bisa diredakan dengan katana berkat pengawalan Jiro, Ichika.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/noelV8o6ce1hD4D1B3j4pqjYYMk.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8d33154e-cfd0-46a2-acba-3307f22844aa%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8d33154e-cfd0-46a2-acba-3307f22844aa%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/8d33154e-cfd0-46a2-acba-3307f22844aa/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8d33154e-cfd0-46a2-acba-3307f22844aa%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/tv0sjocudvff",
+     "embedUrl": "https://www.mp4upload.com/embed-tv0sjocudvff.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/gc7cu7qbc3gh",
+     "embedUrl": "https://www.mp4upload.com/embed-gc7cu7qbc3gh.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/4guhhrpad5az",
+     "embedUrl": "https://www.mp4upload.com/embed-4guhhrpad5az.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxdBHNLTHi0J8pWSrFa8Nm9aiVekE3T4Jt0quAQ7AhX3O5E5pA6zIjHcucrU8CC-BkqhiATCebB2gx9hSrS2ACkw68h0uj9cLMBBot_OUbX9PIq6hZ1WfmmDp5mUztJtdKnigU",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxdBHNLTHi0J8pWSrFa8Nm9aiVekE3T4Jt0quAQ7AhX3O5E5pA6zIjHcucrU8CC-BkqhiATCebB2gx9hSrS2ACkw68h0uj9cLMBBot_OUbX9PIq6hZ1WfmmDp5mUztJtdKnigU",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxNLatR2LhNp3UlZeiQ1MYwBeByxZwts5c6lSWTmgNuf8KFusH9PdKlKFDlx0Mnf7bklZ885ozX-9OEslhIRZ8fYs2cUb9-mEET2zmQokWpODtJ_3PqTQQvmP79Vs68DM7hNYM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxNLatR2LhNp3UlZeiQ1MYwBeByxZwts5c6lSWTmgNuf8KFusH9PdKlKFDlx0Mnf7bklZ885ozX-9OEslhIRZ8fYs2cUb9-mEET2zmQokWpODtJ_3PqTQQvmP79Vs68DM7hNYM",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Dua Tidak Cukup",
+   "duration": "24m",
+   "synopsis": "Jiro diadu melawan rekrutan terbaru, Reiji, dan setiap tinju penantang memiliki kisah tersendiri.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ib4rN6DP5AI2hXpnJAHnHwl3aO4.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d96f30a-6faf-444b-b82f-1a8c8a1405e8%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d96f30a-6faf-444b-b82f-1a8c8a1405e8%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/9d96f30a-6faf-444b-b82f-1a8c8a1405e8/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d96f30a-6faf-444b-b82f-1a8c8a1405e8%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/x3e00fea5ddk",
+     "embedUrl": "https://www.mp4upload.com/embed-x3e00fea5ddk.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/w1wbmvfbuafp",
+     "embedUrl": "https://www.mp4upload.com/embed-w1wbmvfbuafp.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/7lcspfoy0q7k",
+     "embedUrl": "https://www.mp4upload.com/embed-7lcspfoy0q7k.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyjN_HzE1eX-RBn0jIeS8O4u5uK1YZFpW6PBbXZ6_FNCcVlXAkKi7uYiHMm0tw9pM86hDIKRiQa832b_Aj_kS91LS_MSjbgoPFgSncaXXfEo88KhcOaCulv2pedm1n-FMhzd2fw",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyjN_HzE1eX-RBn0jIeS8O4u5uK1YZFpW6PBbXZ6_FNCcVlXAkKi7uYiHMm0tw9pM86hDIKRiQa832b_Aj_kS91LS_MSjbgoPFgSncaXXfEo88KhcOaCulv2pedm1n-FMhzd2fw",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dz1-nLTU16yjqmf_z3smUrAZ_YTxvq1aFrNjHBeDDdR2eRyus23obETmmyphD6becRjmkysr2g413LAAf5kWMV0Pw8g7tadIvMGgQjFtFTfpdHgsn3LilehJTWk4yxlh3edtkE",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz1-nLTU16yjqmf_z3smUrAZ_YTxvq1aFrNjHBeDDdR2eRyus23obETmmyphD6becRjmkysr2g413LAAf5kWMV0Pw8g7tadIvMGgQjFtFTfpdHgsn3LilehJTWk4yxlh3edtkE",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Gunz muda",
+   "duration": "24m",
+   "synopsis": "Di ruang bawah tanah, sebuah menara monolit megah menjulang di atas Jiro dan Reiji-- bekas penjara Rago.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/8N7CHwRGxu8KDmG3PSWCmSEmQjV.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F26db2e81-16e9-4006-adf6-ff36404f1417%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F26db2e81-16e9-4006-adf6-ff36404f1417%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/26db2e81-16e9-4006-adf6-ff36404f1417/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F26db2e81-16e9-4006-adf6-ff36404f1417%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/xdoucw3qz3bz",
+     "embedUrl": "https://www.mp4upload.com/embed-xdoucw3qz3bz.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/lrccwopx8ohd",
+     "embedUrl": "https://www.mp4upload.com/embed-lrccwopx8ohd.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/3x0tktywa4n9",
+     "embedUrl": "https://www.mp4upload.com/embed-3x0tktywa4n9.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxiYnGN42KF_MbhxzJ-7D46IWrWVI4pKH4vXgkIbJdUS8CrAGpRrHAq0un2AIV4iu7uinXVgeujXrokU1C5wfRLeGCfGx8_nRD7DkwI6yDCb4DZ0u-wJW7sHev8eXrxFulvoWc",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxiYnGN42KF_MbhxzJ-7D46IWrWVI4pKH4vXgkIbJdUS8CrAGpRrHAq0un2AIV4iu7uinXVgeujXrokU1C5wfRLeGCfGx8_nRD7DkwI6yDCb4DZ0u-wJW7sHev8eXrxFulvoWc",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzRjlbPrxRDrNt_RM8xpdFpNmRcqjDqkYTsRm2wSlw8fXKZNBLELzfvEp8u-ufFAeI26mjce8kpwvSkxbzmYhPJdoUazxRbmJW9nZs62Sldlcwf3GUYDE-EFIQ5vDfuxTriuDoZ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzRjlbPrxRDrNt_RM8xpdFpNmRcqjDqkYTsRm2wSlw8fXKZNBLELzfvEp8u-ufFAeI26mjce8kpwvSkxbzmYhPJdoUazxRbmJW9nZs62Sldlcwf3GUYDE-EFIQ5vDfuxTriuDoZ",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Muncul",
+   "duration": "24m",
+   "synopsis": "Jiro, Ichika, dan Reiji telah diberikan percobaan baru, kali ini dari mononoke Fuyo yang “ramah”.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/yVxqhICVEU4ztKNntVhZvJx7z1H.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F31145298-2594-4e2b-85e6-403170fdc140%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F31145298-2594-4e2b-85e6-403170fdc140%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/31145298-2594-4e2b-85e6-403170fdc140/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F31145298-2594-4e2b-85e6-403170fdc140%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/sfgh7juisg8f",
+     "embedUrl": "https://www.mp4upload.com/embed-sfgh7juisg8f.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/52yzctiynoem",
+     "embedUrl": "https://www.mp4upload.com/embed-52yzctiynoem.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/4kf7u0lytdrn",
+     "embedUrl": "https://www.mp4upload.com/embed-4kf7u0lytdrn.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyJg1Vlz3nY7TTTGwvKb_qySeu4OD-pwl2UNWtAY-aXhGU0ILBxLB-MhdKnhKtckO0skYa9VsYj8B4t50WHfGdaCAKWgj9SWyCsCU627Husv9sBPhNbd8U_VRJnaB3iWXaQWF8",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyJg1Vlz3nY7TTTGwvKb_qySeu4OD-pwl2UNWtAY-aXhGU0ILBxLB-MhdKnhKtckO0skYa9VsYj8B4t50WHfGdaCAKWgj9SWyCsCU627Husv9sBPhNbd8U_VRJnaB3iWXaQWF8",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzzVSpbym_bulvUN-2SxkjGoB88ZbZjL_pnnCGme4ZPNknN6i5gtx3JFleqPe9NZNfn28sbBhVrAWnfZV0DiGC-bPJ6_4wcV9fvBDQ5Y6ltL97KOhIYKu1yFIpChlrIg7zI2A",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzzVSpbym_bulvUN-2SxkjGoB88ZbZjL_pnnCGme4ZPNknN6i5gtx3JFleqPe9NZNfn28sbBhVrAWnfZV0DiGC-bPJ6_4wcV9fvBDQ5Y6ltL97KOhIYKu1yFIpChlrIg7zI2A",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "3 PADA TIGA",
+   "duration": "24m",
+   "synopsis": "Mononoke baru saja melakukan pembunuhan massal, tapi ini lebih dari sekedar makan daging manusia sepuasnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/v5iYrBms75S6oYdKfPUTOoyArx7.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc52ae23f-baed-422a-8c7a-52dc44f65994%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc52ae23f-baed-422a-8c7a-52dc44f65994%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/c52ae23f-baed-422a-8c7a-52dc44f65994/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc52ae23f-baed-422a-8c7a-52dc44f65994%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/mcvnq7z32uap",
+     "embedUrl": "https://www.mp4upload.com/embed-mcvnq7z32uap.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/twg282jzgvww",
+     "embedUrl": "https://www.mp4upload.com/embed-twg282jzgvww.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/lkddpoq4hbzp",
+     "embedUrl": "https://www.mp4upload.com/embed-lkddpoq4hbzp.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyTKOZGDaiopTimaMVhoJ7hQMhqPtSHiXfhCcSrTczgoTmMFoCw_0uUWPtn0DKzfNwSIybgWWcr3KJ4JbBoAJENAi7OmjJHIfdAdMtCM2rG5trZG5AzxhdB8azhf5tBzsMcd73L",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyTKOZGDaiopTimaMVhoJ7hQMhqPtSHiXfhCcSrTczgoTmMFoCw_0uUWPtn0DKzfNwSIybgWWcr3KJ4JbBoAJENAi7OmjJHIfdAdMtCM2rG5trZG5AzxhdB8azhf5tBzsMcd73L",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Tidak diunggulkan",
+   "duration": "24m",
+   "synopsis": "Duel yang berhadapan dengan Reiji adalah saudaranya sendiri dan kekacauan batin Shinji akhirnya akan meletus.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qBm8UkREhTjjU92yTWnSHKpp3AB.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9f558dc2-6344-4c92-920a-6e0dcca5c640%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9f558dc2-6344-4c92-920a-6e0dcca5c640%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/9f558dc2-6344-4c92-920a-6e0dcca5c640/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9f558dc2-6344-4c92-920a-6e0dcca5c640%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/ojrwf4cqa56e",
+     "embedUrl": "https://www.mp4upload.com/embed-ojrwf4cqa56e.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/v3yymx3s9owt",
+     "embedUrl": "https://www.mp4upload.com/embed-v3yymx3s9owt.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/nau54kmsrsnd",
+     "embedUrl": "https://www.mp4upload.com/embed-nau54kmsrsnd.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwngb_PTCDQERF5NQzom4SuWi-qyUV0GemldCcs7z1pmyz1mFFxtxnEV1sYrcafJ8xZiiodFhNmV_5E2ewtyRB4MlVc5agTAyKczvfCFBDiTN71D_xXAYQVyF62QPAZ26moagsc",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwngb_PTCDQERF5NQzom4SuWi-qyUV0GemldCcs7z1pmyz1mFFxtxnEV1sYrcafJ8xZiiodFhNmV_5E2ewtyRB4MlVc5agTAyKczvfCFBDiTN71D_xXAYQVyF62QPAZ26moagsc",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "SATU",
+   "duration": "24m",
+   "synopsis": "Akhirnya Jiro sadar, di gudang yang luas, di balik tatapan dingin Kusumi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/uJzpTjpRat858KREeOb6bsaghtS.jpg",
+   "url": "https://www.mp4upload.com/embed-1ann8w1yo41b.html",
+   "embedUrl": "https://www.mp4upload.com/embed-1ann8w1yo41b.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/v36whruejh8u",
+     "embedUrl": "https://www.mp4upload.com/embed-v36whruejh8u.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/hksjzo1mlkg2",
+     "embedUrl": "https://www.mp4upload.com/embed-hksjzo1mlkg2.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/1ann8w1yo41b",
+     "embedUrl": "https://www.mp4upload.com/embed-1ann8w1yo41b.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyjdbNhrwcHPmNLe7a9yCyOGRr_aWoWCTsqgYnMuXKewKzvV8dh7KV753Ige9vQ_Dt9GsdrbIwkp6tUWeX7JumRJGwpbgA8XGTjKVW6aWxAvafUjsJp67UIrj8TL1VndzSQtcE",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyjdbNhrwcHPmNLe7a9yCyOGRr_aWoWCTsqgYnMuXKewKzvV8dh7KV753Ige9vQ_Dt9GsdrbIwkp6tUWeX7JumRJGwpbgA8XGTjKVW6aWxAvafUjsJp67UIrj8TL1VndzSQtcE",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Keterampilan Mematikan",
+   "duration": "24m",
+   "synopsis": "Jiro memasuki hutan mononoke hanya untuk bertemu dengan mononoke baru dan aneh berbentuk ular putih.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/3aX0H50OGsxcIQyBB2V5nHrqel2.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49d632dc-8934-44a2-a588-418b51b72830%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49d632dc-8934-44a2-a588-418b51b72830%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/49d632dc-8934-44a2-a588-418b51b72830/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49d632dc-8934-44a2-a588-418b51b72830%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/r3m7u6hnvaws",
+     "embedUrl": "https://www.mp4upload.com/embed-r3m7u6hnvaws.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/n1ej5ym2xq15",
+     "embedUrl": "https://www.mp4upload.com/embed-n1ej5ym2xq15.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/8qdoop38zdwi",
+     "embedUrl": "https://www.mp4upload.com/embed-8qdoop38zdwi.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxyYWBk9AT8WZBPH5AFOBSNbgqVWW-lNr0RhJrcjf4uetu8-sO64B3_39RmS7G-0hKY3SFpds8v6kYJajmaQJpCCpVadrU23RszBGQy0GzUqbCY8nCn-TPVkySPhO3HtfURkRY",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxyYWBk9AT8WZBPH5AFOBSNbgqVWW-lNr0RhJrcjf4uetu8-sO64B3_39RmS7G-0hKY3SFpds8v6kYJajmaQJpCCpVadrU23RszBGQy0GzUqbCY8nCn-TPVkySPhO3HtfURkRY",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Hitam atau Putih",
+   "duration": "24m",
+   "synopsis": "Ambisi gelap Amagi terungkap, tapi Jiro bertekad menyelamatkan Rago dan menyelesaikan masalah!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/eBIqr1MFK7mgRcFWH3cwcgxhN3E.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2900be6d-9d8c-4dd0-a867-ea5118fcb6c9%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2900be6d-9d8c-4dd0-a867-ea5118fcb6c9%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/2900be6d-9d8c-4dd0-a867-ea5118fcb6c9/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2900be6d-9d8c-4dd0-a867-ea5118fcb6c9%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/7abkpfabhnsw",
+     "embedUrl": "https://www.mp4upload.com/embed-7abkpfabhnsw.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/0l2yajx2d48g",
+     "embedUrl": "https://www.mp4upload.com/embed-0l2yajx2d48g.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/g4u5p75467ju",
+     "embedUrl": "https://www.mp4upload.com/embed-g4u5p75467ju.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwib6oKt1wVGzYQnG5HJ9zdyAM_aRxzpQSFzkwK0jhrscL6teg-z7BxEv35ZmFnISBkc4oOpx7Dm2D1KpeAthsGKZf4pWp7LqSVzI-nI3PJfiGHib6eHq5dRxXNhHULClhRhGG0",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwib6oKt1wVGzYQnG5HJ9zdyAM_aRxzpQSFzkwK0jhrscL6teg-z7BxEv35ZmFnISBkc4oOpx7Dm2D1KpeAthsGKZf4pWp7LqSVzI-nI3PJfiGHib6eHq5dRxXNhHULClhRhGG0",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "SEKALI LAGI",
+   "duration": "24m",
+   "synopsis": "Amagi yang berkekuatan super berdiri di depan Jiro sementara, dalam balutan medan kekuatan Rago, Jiro yang menantang menunggu.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/kPwBH6Km9ORiS0d8DE5KAq5Vq2C.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F033c5402-48ba-4e13-8b66-7e4bfee6c796%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F033c5402-48ba-4e13-8b66-7e4bfee6c796%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/033c5402-48ba-4e13-8b66-7e4bfee6c796/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F033c5402-48ba-4e13-8b66-7e4bfee6c796%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/f5et5q6oqfwp",
+     "embedUrl": "https://www.mp4upload.com/embed-f5et5q6oqfwp.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/9agv2482e3kf",
+     "embedUrl": "https://www.mp4upload.com/embed-9agv2482e3kf.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/rcj84h48nhdc",
+     "embedUrl": "https://www.mp4upload.com/embed-rcj84h48nhdc.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzhw4UpedXKEJO3v2VHlDAbR6tFnm00ZYtDu0vmKZni35ukXhOI8qUKoxrmNsC0bnHXB4hylBDffOAupTKI1Dx5B8FyGio5fd8hRCpsLb8cdy97nlJKniTEIvyn8LqEbSFuTI4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzhw4UpedXKEJO3v2VHlDAbR6tFnm00ZYtDu0vmKZni35ukXhOI8qUKoxrmNsC0bnHXB4hylBDffOAupTKI1Dx5B8FyGio5fd8hRCpsLb8cdy97nlJKniTEIvyn8LqEbSFuTI4",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  }
+ ]
 }

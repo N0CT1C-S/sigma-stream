@@ -1,643 +1,547 @@
 {
-  "id": "odayaka-kizoku-no-kyuuka-no-susume",
-  "title": "Odayaka Kizoku no Kyuuka no Susume.",
-  "total": 12,
-  "episodes": [
+ "id": "odayaka-kizoku-no-kyuuka-no-susume",
+ "title": "Odayaka Kizoku no Kyuuka no Susume.",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Rekomendasi Liburan",
+   "duration": "24m",
+   "synopsis": "Dalam sekejap mata, seorang kanselir muda terkenal bernama Lizel mendapati dirinya dipindahkan ke dunia lain.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/a2od5JfglMVC8BlQdL5qhSSUxSL.jpg",
+   "url": "https://www.mp4upload.com/embed-phtkj1sychqv.html",
+   "embedUrl": "https://www.mp4upload.com/embed-phtkj1sychqv.html",
+   "servers": [
     {
-      "number": 1,
-      "title": "Rekomendasi Liburan",
-      "duration": "24m",
-      "synopsis": "Dalam sekejap mata, seorang kanselir muda terkenal bernama Lizel mendapati dirinya dipindahkan ke dunia lain.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/a2od5JfglMVC8BlQdL5qhSSUxSL.jpg",
-      "url": "https://www.mp4upload.com/embed-phtkj1sychqv.html",
-      "embedUrl": "https://www.mp4upload.com/embed-phtkj1sychqv.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/ddda-1767808035096.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/ddda-1767808035096.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/e62e-1767808064704.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/e62e-1767808064704.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/phtkj1sychqv",
-          "embedUrl": "https://www.mp4upload.com/embed-phtkj1sychqv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/pjki8wlrnuxv",
-          "embedUrl": "https://www.mp4upload.com/embed-pjki8wlrnuxv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/f6yq4sv12xdy",
-          "embedUrl": "https://www.mp4upload.com/embed-f6yq4sv12xdy.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxWqkaQoyqjzxk9AzhLv3ZB_nw2eQw4KqPmO1Ovb9oEKuZKQOXLCpDKq1ycNhWCMF2gGPI_B8WY9L0GVev0WYP75MqnzzLpbJbe8IALL0ts4Gzn9XSxfi-35DbHQECONPS9vO6_",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxWqkaQoyqjzxk9AzhLv3ZB_nw2eQw4KqPmO1Ovb9oEKuZKQOXLCpDKq1ycNhWCMF2gGPI_B8WY9L0GVev0WYP75MqnzzLpbJbe8IALL0ts4Gzn9XSxfi-35DbHQECONPS9vO6_"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/ddda-1767808035096.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/ddda-1767808035096.mp4"
     },
     {
-      "number": 2,
-      "title": "Debut Seorang Petualang",
-      "duration": "24m",
-      "synopsis": "Lizel memulai misi pertamanya dengan Gil dan akhirnya bertemu banyak orang.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/fvqXmRDDJEDOTgveJGKdFUQULii.jpg",
-      "url": "https://www.mp4upload.com/embed-ke3tl4ho321z.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ke3tl4ho321z.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/8532-1768410510650.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/8532-1768410510650.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/8ee3-1768410558604.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/8ee3-1768410558604.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ke3tl4ho321z",
-          "embedUrl": "https://www.mp4upload.com/embed-ke3tl4ho321z.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ik8kw275a1xn",
-          "embedUrl": "https://www.mp4upload.com/embed-ik8kw275a1xn.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/c9h2l04b6oib",
-          "embedUrl": "https://www.mp4upload.com/embed-c9h2l04b6oib.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxTxCg1qrdCBV5qpHUL6cALBl91cqN1vrThejr5FZtfjsG07HIiCzSv-DCTW24d8m-8Q_Vvi7-oqm2XlHnhBxqp8-znj__BGituG0JbH_U9iH-y1LhSCRwtxRNDZgCek6TToXw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxTxCg1qrdCBV5qpHUL6cALBl91cqN1vrThejr5FZtfjsG07HIiCzSv-DCTW24d8m-8Q_Vvi7-oqm2XlHnhBxqp8-znj__BGituG0JbH_U9iH-y1LhSCRwtxRNDZgCek6TToXw"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/e62e-1767808064704.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/e62e-1767808064704.mp4"
     },
     {
-      "number": 3,
-      "title": "Surat Dari Ray",
-      "duration": "24m",
-      "synopsis": "Dengan bantuan Gil, Lizel dengan mudah menyelesaikan pekerjaan untuk guild, yang menarik perhatian seorang kolektor.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/nZhCoimg4w3nqmSAo7VU9j0y8yD.jpg",
-      "url": "https://www.mp4upload.com/embed-1jf19zxyuzj6.html",
-      "embedUrl": "https://www.mp4upload.com/embed-1jf19zxyuzj6.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/cde4-1769049553785.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/cde4-1769049553785.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/4b66-1769049685689.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/4b66-1769049685689.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1jf19zxyuzj6",
-          "embedUrl": "https://www.mp4upload.com/embed-1jf19zxyuzj6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zq5yhdqy9p7k",
-          "embedUrl": "https://www.mp4upload.com/embed-zq5yhdqy9p7k.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/u20ysy4dic8c",
-          "embedUrl": "https://www.mp4upload.com/embed-u20ysy4dic8c.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzWPf1QbGltZm-KGXB0Myfm8O18hSwXpahqMPftLIt1ZTq0jloEy5Rh7pj4HOaAJGPxWxrWCqpgiy-a4KR3N3KlHDkZg4qGG-J7eB8iLy_jirhnuMUbq0P4zeYjZYIczSNI32w",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzWPf1QbGltZm-KGXB0Myfm8O18hSwXpahqMPftLIt1ZTq0jloEy5Rh7pj4HOaAJGPxWxrWCqpgiy-a4KR3N3KlHDkZg4qGG-J7eB8iLy_jirhnuMUbq0P4zeYjZYIczSNI32w"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/phtkj1sychqv",
+     "embedUrl": "https://www.mp4upload.com/embed-phtkj1sychqv.html"
     },
     {
-      "number": 4,
-      "title": "Sesampainya di Marcade",
-      "duration": "24m",
-      "synopsis": "Judge memasak makanan mewah di jalan, sementara Lizel dan Gil bergantian berjaga.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/oBgZhq5lhKyjoXdc1Z2PMYaV4D5.jpg",
-      "url": "https://www.mp4upload.com/embed-ztfrm5vhc5lh.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ztfrm5vhc5lh.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/19be-1769673281469.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/19be-1769673281469.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ztfrm5vhc5lh",
-          "embedUrl": "https://www.mp4upload.com/embed-ztfrm5vhc5lh.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qvdi69yi93wq",
-          "embedUrl": "https://www.mp4upload.com/embed-qvdi69yi93wq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fxpkw5kzmsf8",
-          "embedUrl": "https://www.mp4upload.com/embed-fxpkw5kzmsf8.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwHE-wGaYWQECmNLoHjqLkr3QFmoUh37Eat7GBCk8hUavQSuLqtvVHt-QIbnel5U7eqHHiyqUySGwMuGSKTb7zCO2JSXbrYQMPPUfmdCsSJ6eOVu_m_YMgYW-p4-nzro8fU7vWp",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwHE-wGaYWQECmNLoHjqLkr3QFmoUh37Eat7GBCk8hUavQSuLqtvVHt-QIbnel5U7eqHHiyqUySGwMuGSKTb7zCO2JSXbrYQMPPUfmdCsSJ6eOVu_m_YMgYW-p4-nzro8fU7vWp"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/pjki8wlrnuxv",
+     "embedUrl": "https://www.mp4upload.com/embed-pjki8wlrnuxv.html"
     },
     {
-      "number": 5,
-      "title": "Setara",
-      "duration": "24m",
-      "synopsis": "Lizel dan Gil memenangkan barang berharga di lelang.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/GImHlt9BzGAQpUz7FyQ7TlBSN7.jpg",
-      "url": "https://www.mp4upload.com/embed-sq7nc4i68enw.html",
-      "embedUrl": "https://www.mp4upload.com/embed-sq7nc4i68enw.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/2d0d-1770275019973.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/2d0d-1770275019973.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sq7nc4i68enw",
-          "embedUrl": "https://www.mp4upload.com/embed-sq7nc4i68enw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/b9j0z7gtkbu7",
-          "embedUrl": "https://www.mp4upload.com/embed-b9j0z7gtkbu7.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9vk52zv04hqv",
-          "embedUrl": "https://www.mp4upload.com/embed-9vk52zv04hqv.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy5MfbrC2ttkp6QxKeSQmi0zXfHBfz7occCgku-CJQXg-h6SJpbMxgqpyrlkpNbjRunWUiV1M9vXJpOxlwfi16_-FItv8itC2Df_SVMDhFm8gk3X3eXZWxmwRUCvYOQoQ1bpac",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy5MfbrC2ttkp6QxKeSQmi0zXfHBfz7occCgku-CJQXg-h6SJpbMxgqpyrlkpNbjRunWUiV1M9vXJpOxlwfi16_-FItv8itC2Df_SVMDhFm8gk3X3eXZWxmwRUCvYOQoQ1bpac"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Kakek Hakim",
-      "duration": "24m",
-      "synopsis": "Lizel dan Gil melaporkan penemuan mereka di labirin kepada guild dan makan siang bersama kakek Judge.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ghuBzHfbZGbpbp1AHl7HQM4ouSm.jpg",
-      "url": "https://www.mp4upload.com/embed-ra5poef3jhf8.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ra5poef3jhf8.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/a41c-1770879709311.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/a41c-1770879709311.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ra5poef3jhf8",
-          "embedUrl": "https://www.mp4upload.com/embed-ra5poef3jhf8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/w65piqku3tdb",
-          "embedUrl": "https://www.mp4upload.com/embed-w65piqku3tdb.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gawqf3m35w4r",
-          "embedUrl": "https://www.mp4upload.com/embed-gawqf3m35w4r.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxXUNz19SOaUQL3_uHAjVK3BIaAwZWcj6M60srqFZ2xp6dU50Q010MRujDUzJ9IOsJZnmlkowwghE7bq-0TV9b2lt8o0DCe6Vp7YxLvKbKD2dWeogOHyOP5YUz6IJMuslNRP2M",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxXUNz19SOaUQL3_uHAjVK3BIaAwZWcj6M60srqFZ2xp6dU50Q010MRujDUzJ9IOsJZnmlkowwghE7bq-0TV9b2lt8o0DCe6Vp7YxLvKbKD2dWeogOHyOP5YUz6IJMuslNRP2M"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Malam Promosi",
-      "duration": "24m",
-      "synopsis": "Diangkut ke dunia lain, Lizel yang mulia dan riang memperlakukannya seperti liburan dan bekerja sama dengan Gil yang berpangkat tinggi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/pmGa2QKZDTwtgXAmWMfkGSIbyQY.jpg",
-      "url": "https://www.mp4upload.com/embed-n1a1rijj7ek9.html",
-      "embedUrl": "https://www.mp4upload.com/embed-n1a1rijj7ek9.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/b9b2-1771437568656.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/b9b2-1771437568656.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n1a1rijj7ek9",
-          "embedUrl": "https://www.mp4upload.com/embed-n1a1rijj7ek9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/997qggorwe2h",
-          "embedUrl": "https://www.mp4upload.com/embed-997qggorwe2h.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9m3cuwc2k5ai",
-          "embedUrl": "https://www.mp4upload.com/embed-9m3cuwc2k5ai.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyPe39ZHq21_8XAFfURFIT7kLVQDWamspWPkpfmqGAf3YvEK6XUqvkNzFw5KF2LxtozlJCee91Hm6I-aMqttWWve-KiHcXH6ai8ERbZs3TU61Q6UVC_YfN8OpdypzngAUiH2VU2",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyPe39ZHq21_8XAFfURFIT7kLVQDWamspWPkpfmqGAf3YvEK6XUqvkNzFw5KF2LxtozlJCee91Hm6I-aMqttWWve-KiHcXH6ai8ERbZs3TU61Q6UVC_YfN8OpdypzngAUiH2VU2"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Serangan Tengah Hari",
-      "duration": "24m",
-      "synopsis": "Lizel menjadi sukarelawan untuk menggantikan pemain yang cedera dalam sebuah drama.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5sNWSqk1C6sEO6wAeoqCUavuSQD.jpg",
-      "url": "https://www.mp4upload.com/embed-y76qzxewk9wu.html",
-      "embedUrl": "https://www.mp4upload.com/embed-y76qzxewk9wu.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/ca9b-1772040263865.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/ca9b-1772040263865.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/y76qzxewk9wu",
-          "embedUrl": "https://www.mp4upload.com/embed-y76qzxewk9wu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rzrvt1yej391",
-          "embedUrl": "https://www.mp4upload.com/embed-rzrvt1yej391.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/c9cbrq8i9ulx",
-          "embedUrl": "https://www.mp4upload.com/embed-c9cbrq8i9ulx.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxlvN7lByuwG8Bb9qoCBIHwM5FGuhfqgr_SAI3xwG3cxCrBunmrvvOJHfevUB2ePMiwE80eHZxTHJMy1FQwkpNAxOxcjD-Xo9VRkpZe3qQjG6uB5VzoQm-RNRTrJwcJ6LhaNQhF",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxlvN7lByuwG8Bb9qoCBIHwM5FGuhfqgr_SAI3xwG3cxCrBunmrvvOJHfevUB2ePMiwE80eHZxTHJMy1FQwkpNAxOxcjD-Xo9VRkpZe3qQjG6uB5VzoQm-RNRTrJwcJ6LhaNQhF"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Masalah Hakim",
-      "duration": "24m",
-      "synopsis": "Meski ditakuti oleh Lizel sehari sebelumnya, Eleven kembali meminta untuk bergabung dengan pesta petualangannya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/z3QTxtxjAohbAXWVtlOnz1PFguE.jpg",
-      "url": "https://www.mp4upload.com/embed-4oy4rvlwjyjn.html",
-      "embedUrl": "https://www.mp4upload.com/embed-4oy4rvlwjyjn.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/3532-1772648184103.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/3532-1772648184103.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4oy4rvlwjyjn",
-          "embedUrl": "https://www.mp4upload.com/embed-4oy4rvlwjyjn.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/24cgsgmk1eu9",
-          "embedUrl": "https://www.mp4upload.com/embed-24cgsgmk1eu9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/91bj5gxat78i",
-          "embedUrl": "https://www.mp4upload.com/embed-91bj5gxat78i.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyhCUvJGWHa1EascRakcopJVHFzu1XZNOwOc-W2Xwh8og4Q1o4q_JBHVA65r2ufgkaC8Xau6FvYb1SZbna9kwkaWyASbkTJezapRFfRYbCQX2zWnYqPKKj1Mbiv3SyXAuCYI5c",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyhCUvJGWHa1EascRakcopJVHFzu1XZNOwOc-W2Xwh8og4Q1o4q_JBHVA65r2ufgkaC8Xau6FvYb1SZbna9kwkaWyASbkTJezapRFfRYbCQX2zWnYqPKKj1Mbiv3SyXAuCYI5c"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Permintaan Sebelas",
-      "duration": "24m",
-      "synopsis": "Lizel dan rekan-rekannya menyelidiki pencurian barang-barang labirin yang dilakukan oleh anggota staf serikat pedagang.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/jCRq0CwWcGlnjq43p0yGGPXyhj9.jpg",
-      "url": "https://www.mp4upload.com/embed-y2bmgxjp92sq.html",
-      "embedUrl": "https://www.mp4upload.com/embed-y2bmgxjp92sq.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/eb5b-1773256460711.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/eb5b-1773256460711.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/y2bmgxjp92sq",
-          "embedUrl": "https://www.mp4upload.com/embed-y2bmgxjp92sq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ojcwcp9fm6rz",
-          "embedUrl": "https://www.mp4upload.com/embed-ojcwcp9fm6rz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/iwfmxpdggnqu",
-          "embedUrl": "https://www.mp4upload.com/embed-iwfmxpdggnqu.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxeZa7XNqQwyoNVy4a17FM9VMO48QnWyF7_XBAOjr7igczUh06bGU6GfTKfS4xZci6fka_JR9qY5MR2J7N8kvhF3UTEhFfszv-7ah9f2ZU1C47_xyeM8Yjo_0MmLhvWeLbS_uYi",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxeZa7XNqQwyoNVy4a17FM9VMO48QnWyF7_XBAOjr7igczUh06bGU6GfTKfS4xZci6fka_JR9qY5MR2J7N8kvhF3UTEhFfszv-7ah9f2ZU1C47_xyeM8Yjo_0MmLhvWeLbS_uYi"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Selamat datang di Pesta",
-      "duration": "24m",
-      "synopsis": "Odayaka Kizoku no Kyuuka no Susume. — Odayaka Kizoku no Kyuuka no Susume. Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://image.tmdb.org/t/p/original/hNttVAgu1r3mO5drw0kG1qiLtas.jpg",
-      "url": "https://www.mp4upload.com/embed-twu7arlukvh8.html",
-      "embedUrl": "https://www.mp4upload.com/embed-twu7arlukvh8.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/09fe-1773863018116.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/09fe-1773863018116.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/twu7arlukvh8",
-          "embedUrl": "https://www.mp4upload.com/embed-twu7arlukvh8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/usylt8py3gsv",
-          "embedUrl": "https://www.mp4upload.com/embed-usylt8py3gsv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3wdqxxzrc0qg",
-          "embedUrl": "https://www.mp4upload.com/embed-3wdqxxzrc0qg.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dycr42wWvtwe5o-uNNhspwuwW1N2pwJWcjnNSPTiDtcdJLVUThqUHVYdaco5yhebOYUH2VkPW5cB_dd6BJzAVZ97HB6eGHzgFifU3gdvLQcGxatjSFHZDRncpfp0DBJYRFNg_fA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dycr42wWvtwe5o-uNNhspwuwW1N2pwJWcjnNSPTiDtcdJLVUThqUHVYdaco5yhebOYUH2VkPW5cB_dd6BJzAVZ97HB6eGHzgFifU3gdvLQcGxatjSFHZDRncpfp0DBJYRFNg_fA"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "episode 12",
-      "duration": "24m",
-      "synopsis": "Odayaka Kizoku no Kyuuka no Susume. — Odayaka Kizoku no Kyuuka no Susume. Episode 12 (End) Subtitle Indonesia",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5Ae6QueUIb8SdTj1fypHkEH3EbR.jpg",
-      "url": "https://www.mp4upload.com/embed-8antnitug8dc.html",
-      "embedUrl": "https://www.mp4upload.com/embed-8antnitug8dc.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/715e-1774467007137.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/715e-1774467007137.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8antnitug8dc",
-          "embedUrl": "https://www.mp4upload.com/embed-8antnitug8dc.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/u10soxq9p5ce",
-          "embedUrl": "https://www.mp4upload.com/embed-u10soxq9p5ce.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/di98a8ut13dm",
-          "embedUrl": "https://www.mp4upload.com/embed-di98a8ut13dm.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dz6GBeOhdUZNGemPG3_P1dTuCBI35KP0fub5fpO39iQS8e8nW9Fgz_qZcfGKNTBZgFNfxuMOcEhgXXQK3xDJAbJzK23OfDbxs8zz9Y_6js4qJlEi0fiDEl1vKnMyXZ2ICz2nPRG&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz6GBeOhdUZNGemPG3_P1dTuCBI35KP0fub5fpO39iQS8e8nW9Fgz_qZcfGKNTBZgFNfxuMOcEhgXXQK3xDJAbJzK23OfDbxs8zz9Y_6js4qJlEi0fiDEl1vKnMyXZ2ICz2nPRG&origin="
-        }
-      ]
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxWqkaQoyqjzxk9AzhLv3ZB_nw2eQw4KqPmO1Ovb9oEKuZKQOXLCpDKq1ycNhWCMF2gGPI_B8WY9L0GVev0WYP75MqnzzLpbJbe8IALL0ts4Gzn9XSxfi-35DbHQECONPS9vO6_",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxWqkaQoyqjzxk9AzhLv3ZB_nw2eQw4KqPmO1Ovb9oEKuZKQOXLCpDKq1ycNhWCMF2gGPI_B8WY9L0GVev0WYP75MqnzzLpbJbe8IALL0ts4Gzn9XSxfi-35DbHQECONPS9vO6_"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Debut Seorang Petualang",
+   "duration": "24m",
+   "synopsis": "Lizel memulai misi pertamanya dengan Gil dan akhirnya bertemu banyak orang.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/fvqXmRDDJEDOTgveJGKdFUQULii.jpg",
+   "url": "https://www.mp4upload.com/embed-ke3tl4ho321z.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ke3tl4ho321z.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/8532-1768410510650.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/8532-1768410510650.mp4"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/8ee3-1768410558604.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/8ee3-1768410558604.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ke3tl4ho321z",
+     "embedUrl": "https://www.mp4upload.com/embed-ke3tl4ho321z.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ik8kw275a1xn",
+     "embedUrl": "https://www.mp4upload.com/embed-ik8kw275a1xn.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxTxCg1qrdCBV5qpHUL6cALBl91cqN1vrThejr5FZtfjsG07HIiCzSv-DCTW24d8m-8Q_Vvi7-oqm2XlHnhBxqp8-znj__BGituG0JbH_U9iH-y1LhSCRwtxRNDZgCek6TToXw",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxTxCg1qrdCBV5qpHUL6cALBl91cqN1vrThejr5FZtfjsG07HIiCzSv-DCTW24d8m-8Q_Vvi7-oqm2XlHnhBxqp8-znj__BGituG0JbH_U9iH-y1LhSCRwtxRNDZgCek6TToXw"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Surat Dari Ray",
+   "duration": "24m",
+   "synopsis": "Dengan bantuan Gil, Lizel dengan mudah menyelesaikan pekerjaan untuk guild, yang menarik perhatian seorang kolektor.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/nZhCoimg4w3nqmSAo7VU9j0y8yD.jpg",
+   "url": "https://www.mp4upload.com/embed-1jf19zxyuzj6.html",
+   "embedUrl": "https://www.mp4upload.com/embed-1jf19zxyuzj6.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/cde4-1769049553785.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/cde4-1769049553785.mp4"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/4b66-1769049685689.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/4b66-1769049685689.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1jf19zxyuzj6",
+     "embedUrl": "https://www.mp4upload.com/embed-1jf19zxyuzj6.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zq5yhdqy9p7k",
+     "embedUrl": "https://www.mp4upload.com/embed-zq5yhdqy9p7k.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzWPf1QbGltZm-KGXB0Myfm8O18hSwXpahqMPftLIt1ZTq0jloEy5Rh7pj4HOaAJGPxWxrWCqpgiy-a4KR3N3KlHDkZg4qGG-J7eB8iLy_jirhnuMUbq0P4zeYjZYIczSNI32w",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzWPf1QbGltZm-KGXB0Myfm8O18hSwXpahqMPftLIt1ZTq0jloEy5Rh7pj4HOaAJGPxWxrWCqpgiy-a4KR3N3KlHDkZg4qGG-J7eB8iLy_jirhnuMUbq0P4zeYjZYIczSNI32w"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Sesampainya di Marcade",
+   "duration": "24m",
+   "synopsis": "Judge memasak makanan mewah di jalan, sementara Lizel dan Gil bergantian berjaga.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/oBgZhq5lhKyjoXdc1Z2PMYaV4D5.jpg",
+   "url": "https://www.mp4upload.com/embed-ztfrm5vhc5lh.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ztfrm5vhc5lh.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/19be-1769673281469.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/19be-1769673281469.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ztfrm5vhc5lh",
+     "embedUrl": "https://www.mp4upload.com/embed-ztfrm5vhc5lh.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qvdi69yi93wq",
+     "embedUrl": "https://www.mp4upload.com/embed-qvdi69yi93wq.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwHE-wGaYWQECmNLoHjqLkr3QFmoUh37Eat7GBCk8hUavQSuLqtvVHt-QIbnel5U7eqHHiyqUySGwMuGSKTb7zCO2JSXbrYQMPPUfmdCsSJ6eOVu_m_YMgYW-p4-nzro8fU7vWp",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwHE-wGaYWQECmNLoHjqLkr3QFmoUh37Eat7GBCk8hUavQSuLqtvVHt-QIbnel5U7eqHHiyqUySGwMuGSKTb7zCO2JSXbrYQMPPUfmdCsSJ6eOVu_m_YMgYW-p4-nzro8fU7vWp"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Setara",
+   "duration": "24m",
+   "synopsis": "Lizel dan Gil memenangkan barang berharga di lelang.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/GImHlt9BzGAQpUz7FyQ7TlBSN7.jpg",
+   "url": "https://www.mp4upload.com/embed-sq7nc4i68enw.html",
+   "embedUrl": "https://www.mp4upload.com/embed-sq7nc4i68enw.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/2d0d-1770275019973.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/2d0d-1770275019973.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/sq7nc4i68enw",
+     "embedUrl": "https://www.mp4upload.com/embed-sq7nc4i68enw.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/b9j0z7gtkbu7",
+     "embedUrl": "https://www.mp4upload.com/embed-b9j0z7gtkbu7.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy5MfbrC2ttkp6QxKeSQmi0zXfHBfz7occCgku-CJQXg-h6SJpbMxgqpyrlkpNbjRunWUiV1M9vXJpOxlwfi16_-FItv8itC2Df_SVMDhFm8gk3X3eXZWxmwRUCvYOQoQ1bpac",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy5MfbrC2ttkp6QxKeSQmi0zXfHBfz7occCgku-CJQXg-h6SJpbMxgqpyrlkpNbjRunWUiV1M9vXJpOxlwfi16_-FItv8itC2Df_SVMDhFm8gk3X3eXZWxmwRUCvYOQoQ1bpac"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Kakek Hakim",
+   "duration": "24m",
+   "synopsis": "Lizel dan Gil melaporkan penemuan mereka di labirin kepada guild dan makan siang bersama kakek Judge.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ghuBzHfbZGbpbp1AHl7HQM4ouSm.jpg",
+   "url": "https://www.mp4upload.com/embed-ra5poef3jhf8.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ra5poef3jhf8.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/a41c-1770879709311.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/a41c-1770879709311.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ra5poef3jhf8",
+     "embedUrl": "https://www.mp4upload.com/embed-ra5poef3jhf8.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/w65piqku3tdb",
+     "embedUrl": "https://www.mp4upload.com/embed-w65piqku3tdb.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxXUNz19SOaUQL3_uHAjVK3BIaAwZWcj6M60srqFZ2xp6dU50Q010MRujDUzJ9IOsJZnmlkowwghE7bq-0TV9b2lt8o0DCe6Vp7YxLvKbKD2dWeogOHyOP5YUz6IJMuslNRP2M",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxXUNz19SOaUQL3_uHAjVK3BIaAwZWcj6M60srqFZ2xp6dU50Q010MRujDUzJ9IOsJZnmlkowwghE7bq-0TV9b2lt8o0DCe6Vp7YxLvKbKD2dWeogOHyOP5YUz6IJMuslNRP2M"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Malam Promosi",
+   "duration": "24m",
+   "synopsis": "Diangkut ke dunia lain, Lizel yang mulia dan riang memperlakukannya seperti liburan dan bekerja sama dengan Gil yang berpangkat tinggi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/pmGa2QKZDTwtgXAmWMfkGSIbyQY.jpg",
+   "url": "https://www.mp4upload.com/embed-n1a1rijj7ek9.html",
+   "embedUrl": "https://www.mp4upload.com/embed-n1a1rijj7ek9.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/b9b2-1771437568656.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/b9b2-1771437568656.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n1a1rijj7ek9",
+     "embedUrl": "https://www.mp4upload.com/embed-n1a1rijj7ek9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/997qggorwe2h",
+     "embedUrl": "https://www.mp4upload.com/embed-997qggorwe2h.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyPe39ZHq21_8XAFfURFIT7kLVQDWamspWPkpfmqGAf3YvEK6XUqvkNzFw5KF2LxtozlJCee91Hm6I-aMqttWWve-KiHcXH6ai8ERbZs3TU61Q6UVC_YfN8OpdypzngAUiH2VU2",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyPe39ZHq21_8XAFfURFIT7kLVQDWamspWPkpfmqGAf3YvEK6XUqvkNzFw5KF2LxtozlJCee91Hm6I-aMqttWWve-KiHcXH6ai8ERbZs3TU61Q6UVC_YfN8OpdypzngAUiH2VU2"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Serangan Tengah Hari",
+   "duration": "24m",
+   "synopsis": "Lizel menjadi sukarelawan untuk menggantikan pemain yang cedera dalam sebuah drama.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5sNWSqk1C6sEO6wAeoqCUavuSQD.jpg",
+   "url": "https://www.mp4upload.com/embed-y76qzxewk9wu.html",
+   "embedUrl": "https://www.mp4upload.com/embed-y76qzxewk9wu.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/ca9b-1772040263865.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/ca9b-1772040263865.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/y76qzxewk9wu",
+     "embedUrl": "https://www.mp4upload.com/embed-y76qzxewk9wu.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rzrvt1yej391",
+     "embedUrl": "https://www.mp4upload.com/embed-rzrvt1yej391.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxlvN7lByuwG8Bb9qoCBIHwM5FGuhfqgr_SAI3xwG3cxCrBunmrvvOJHfevUB2ePMiwE80eHZxTHJMy1FQwkpNAxOxcjD-Xo9VRkpZe3qQjG6uB5VzoQm-RNRTrJwcJ6LhaNQhF",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxlvN7lByuwG8Bb9qoCBIHwM5FGuhfqgr_SAI3xwG3cxCrBunmrvvOJHfevUB2ePMiwE80eHZxTHJMy1FQwkpNAxOxcjD-Xo9VRkpZe3qQjG6uB5VzoQm-RNRTrJwcJ6LhaNQhF"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Masalah Hakim",
+   "duration": "24m",
+   "synopsis": "Meski ditakuti oleh Lizel sehari sebelumnya, Eleven kembali meminta untuk bergabung dengan pesta petualangannya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/z3QTxtxjAohbAXWVtlOnz1PFguE.jpg",
+   "url": "https://www.mp4upload.com/embed-4oy4rvlwjyjn.html",
+   "embedUrl": "https://www.mp4upload.com/embed-4oy4rvlwjyjn.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/3532-1772648184103.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/3532-1772648184103.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4oy4rvlwjyjn",
+     "embedUrl": "https://www.mp4upload.com/embed-4oy4rvlwjyjn.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/24cgsgmk1eu9",
+     "embedUrl": "https://www.mp4upload.com/embed-24cgsgmk1eu9.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyhCUvJGWHa1EascRakcopJVHFzu1XZNOwOc-W2Xwh8og4Q1o4q_JBHVA65r2ufgkaC8Xau6FvYb1SZbna9kwkaWyASbkTJezapRFfRYbCQX2zWnYqPKKj1Mbiv3SyXAuCYI5c",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyhCUvJGWHa1EascRakcopJVHFzu1XZNOwOc-W2Xwh8og4Q1o4q_JBHVA65r2ufgkaC8Xau6FvYb1SZbna9kwkaWyASbkTJezapRFfRYbCQX2zWnYqPKKj1Mbiv3SyXAuCYI5c"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Permintaan Sebelas",
+   "duration": "24m",
+   "synopsis": "Lizel dan rekan-rekannya menyelidiki pencurian barang-barang labirin yang dilakukan oleh anggota staf serikat pedagang.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/jCRq0CwWcGlnjq43p0yGGPXyhj9.jpg",
+   "url": "https://www.mp4upload.com/embed-y2bmgxjp92sq.html",
+   "embedUrl": "https://www.mp4upload.com/embed-y2bmgxjp92sq.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/eb5b-1773256460711.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/eb5b-1773256460711.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/y2bmgxjp92sq",
+     "embedUrl": "https://www.mp4upload.com/embed-y2bmgxjp92sq.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ojcwcp9fm6rz",
+     "embedUrl": "https://www.mp4upload.com/embed-ojcwcp9fm6rz.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxeZa7XNqQwyoNVy4a17FM9VMO48QnWyF7_XBAOjr7igczUh06bGU6GfTKfS4xZci6fka_JR9qY5MR2J7N8kvhF3UTEhFfszv-7ah9f2ZU1C47_xyeM8Yjo_0MmLhvWeLbS_uYi",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxeZa7XNqQwyoNVy4a17FM9VMO48QnWyF7_XBAOjr7igczUh06bGU6GfTKfS4xZci6fka_JR9qY5MR2J7N8kvhF3UTEhFfszv-7ah9f2ZU1C47_xyeM8Yjo_0MmLhvWeLbS_uYi"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Selamat datang di Pesta",
+   "duration": "24m",
+   "synopsis": "Odayaka Kizoku no Kyuuka no Susume. — Odayaka Kizoku no Kyuuka no Susume. Episode 11 Subtitle Indonesia",
+   "thumbnail": "https://image.tmdb.org/t/p/original/hNttVAgu1r3mO5drw0kG1qiLtas.jpg",
+   "url": "https://www.mp4upload.com/embed-twu7arlukvh8.html",
+   "embedUrl": "https://www.mp4upload.com/embed-twu7arlukvh8.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/09fe-1773863018116.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/09fe-1773863018116.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/twu7arlukvh8",
+     "embedUrl": "https://www.mp4upload.com/embed-twu7arlukvh8.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/usylt8py3gsv",
+     "embedUrl": "https://www.mp4upload.com/embed-usylt8py3gsv.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dycr42wWvtwe5o-uNNhspwuwW1N2pwJWcjnNSPTiDtcdJLVUThqUHVYdaco5yhebOYUH2VkPW5cB_dd6BJzAVZ97HB6eGHzgFifU3gdvLQcGxatjSFHZDRncpfp0DBJYRFNg_fA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dycr42wWvtwe5o-uNNhspwuwW1N2pwJWcjnNSPTiDtcdJLVUThqUHVYdaco5yhebOYUH2VkPW5cB_dd6BJzAVZ97HB6eGHzgFifU3gdvLQcGxatjSFHZDRncpfp0DBJYRFNg_fA"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "episode 12",
+   "duration": "24m",
+   "synopsis": "Odayaka Kizoku no Kyuuka no Susume. — Odayaka Kizoku no Kyuuka no Susume. Episode 12 (End) Subtitle Indonesia",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5Ae6QueUIb8SdTj1fypHkEH3EbR.jpg",
+   "url": "https://www.mp4upload.com/embed-8antnitug8dc.html",
+   "embedUrl": "https://www.mp4upload.com/embed-8antnitug8dc.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/715e-1774467007137.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/715e-1774467007137.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8antnitug8dc",
+     "embedUrl": "https://www.mp4upload.com/embed-8antnitug8dc.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/u10soxq9p5ce",
+     "embedUrl": "https://www.mp4upload.com/embed-u10soxq9p5ce.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dz6GBeOhdUZNGemPG3_P1dTuCBI35KP0fub5fpO39iQS8e8nW9Fgz_qZcfGKNTBZgFNfxuMOcEhgXXQK3xDJAbJzK23OfDbxs8zz9Y_6js4qJlEi0fiDEl1vKnMyXZ2ICz2nPRG&origin=",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz6GBeOhdUZNGemPG3_P1dTuCBI35KP0fub5fpO39iQS8e8nW9Fgz_qZcfGKNTBZgFNfxuMOcEhgXXQK3xDJAbJzK23OfDbxs8zz9Y_6js4qJlEi0fiDEl1vKnMyXZ2ICz2nPRG&origin="
+    }
+   ]
+  }
+ ]
 }

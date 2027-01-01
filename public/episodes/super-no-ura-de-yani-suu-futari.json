@@ -1,619 +1,619 @@
 {
-  "id": "super-no-ura-de-yani-suu-futari",
-  "title": "Super no Ura de Yani Suu Futari",
-  "total": 12,
-  "episodes": [
+ "id": "super-no-ura-de-yani-suu-futari",
+ "title": "Super no Ura de Yani Suu Futari",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Merokok di Belakang Supermarket bersama Anda",
+   "duration": "24m",
+   "synopsis": "Sasaki punya rokok dan tidak punya tempat untuk merokok—sampai orang asing yang tertindik memanggilnya di malam hari.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/hHRNLjIHloVdPWoZZlaVClMFXF.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0beb0749-e08f-46d1-aea9-6fc649ccb77b%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0beb0749-e08f-46d1-aea9-6fc649ccb77b%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Merokok di Belakang Supermarket bersama Anda",
-      "duration": "24m",
-      "synopsis": "Sasaki punya rokok dan tidak punya tempat untuk merokok—sampai orang asing yang tertindik memanggilnya di malam hari.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/hHRNLjIHloVdPWoZZlaVClMFXF.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0beb0749-e08f-46d1-aea9-6fc649ccb77b%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0beb0749-e08f-46d1-aea9-6fc649ccb77b%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/0beb0749-e08f-46d1-aea9-6fc649ccb77b/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0beb0749-e08f-46d1-aea9-6fc649ccb77b%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wzsaheq1yxdx",
-          "embedUrl": "https://www.mp4upload.com/embed-wzsaheq1yxdx.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bh9bdtln31iz",
-          "embedUrl": "https://www.mp4upload.com/embed-bh9bdtln31iz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/z453pdtgpret",
-          "embedUrl": "https://www.mp4upload.com/embed-z453pdtgpret.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy29NLoNvf7k4WyV8i-OQzqJKQ0zkL3fhK-3OuZAVsrgn2AtWLoWWuovMhKtDyTibpjO7yDLYPp_cXTfbKqiUiI4NK6LYmoxWblwyxesiRdtpydPpqDN66dFvnMi7vv1OvxGKw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy29NLoNvf7k4WyV8i-OQzqJKQ0zkL3fhK-3OuZAVsrgn2AtWLoWWuovMhKtDyTibpjO7yDLYPp_cXTfbKqiUiI4NK6LYmoxWblwyxesiRdtpydPpqDN66dFvnMi7vv1OvxGKw"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/0beb0749-e08f-46d1-aea9-6fc649ccb77b/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0beb0749-e08f-46d1-aea9-6fc649ccb77b%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Bersorak di Belakang Supermarket bersama Anda",
-      "duration": "24m",
-      "synopsis": "Di sela-sela rokok, Tayama dan Sasaki berbagi masalah yang mereka hadapi di tempat kerja.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/xhY1NW2WkkUhGcIW8HQUyHZK8WK.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa57fe3da-e4b4-433a-b51c-0a5117627b07%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa57fe3da-e4b4-433a-b51c-0a5117627b07%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a57fe3da-e4b4-433a-b51c-0a5117627b07/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa57fe3da-e4b4-433a-b51c-0a5117627b07%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lms1jtw8ib2c",
-          "embedUrl": "https://www.mp4upload.com/embed-lms1jtw8ib2c.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/yw0yq6y1idmz",
-          "embedUrl": "https://www.mp4upload.com/embed-yw0yq6y1idmz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1t2qohbuy9zo",
-          "embedUrl": "https://www.mp4upload.com/embed-1t2qohbuy9zo.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy6lu3gw2R7G3oVChu-AsBopDu5opSnCrbsXnovRyoyzK4dhzJpQearohCUCw7ltVcaP8S79ceFqnXUy8oOe0XNTOEBAzDf4dxzUSP-SCQTvAVJH-JZkmfbSWKJPHm7xZBkdhGN",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy6lu3gw2R7G3oVChu-AsBopDu5opSnCrbsXnovRyoyzK4dhzJpQearohCUCw7ltVcaP8S79ceFqnXUy8oOe0XNTOEBAzDf4dxzUSP-SCQTvAVJH-JZkmfbSWKJPHm7xZBkdhGN"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wzsaheq1yxdx",
+     "embedUrl": "https://www.mp4upload.com/embed-wzsaheq1yxdx.html"
     },
     {
-      "number": 3,
-      "title": "Merokok di Belakang Supermarket bersama Anda dan Banyak Lagi",
-      "duration": "24m",
-      "synopsis": "Di sela-sela rokok, Tayama memberi Sasaki hadiah, dan Sasaki memutuskan untuk membalas budi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/n2TU3XiAIFt9RpuUfM92LhwMcM1.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F97d57e81-772d-419a-b6fd-c9f7625bc05d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F97d57e81-772d-419a-b6fd-c9f7625bc05d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/97d57e81-772d-419a-b6fd-c9f7625bc05d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F97d57e81-772d-419a-b6fd-c9f7625bc05d%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tl9lxooez90q",
-          "embedUrl": "https://www.mp4upload.com/embed-tl9lxooez90q.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5erxu7y5zz1a",
-          "embedUrl": "https://www.mp4upload.com/embed-5erxu7y5zz1a.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/oz15fg5102mo",
-          "embedUrl": "https://www.mp4upload.com/embed-oz15fg5102mo.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dymwSPClxtPoN3M7GxYta2S6ZaxHP900D-GWopISYeUXZfX44RNkoQFjHHr5Eh58kQ8FOhBpBH2Kw2K2hmmNZrpfXDaWpPzxlaguLss9NkMbTcpXJkj_GySCF5M2BwSFa061VPy",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dymwSPClxtPoN3M7GxYta2S6ZaxHP900D-GWopISYeUXZfX44RNkoQFjHHr5Eh58kQ8FOhBpBH2Kw2K2hmmNZrpfXDaWpPzxlaguLss9NkMbTcpXJkj_GySCF5M2BwSFa061VPy"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bh9bdtln31iz",
+     "embedUrl": "https://www.mp4upload.com/embed-bh9bdtln31iz.html"
     },
     {
-      "number": 4,
-      "title": "Belajar di Balik Supermarket bersama Anda",
-      "duration": "24m",
-      "synopsis": "Di sela-sela rokok, Sasaki belajar menggunakan ponsel pintar dan mengenal Tayama lebih baik.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/pYiCcfKOXdMJSWil37uwiFVFqiN.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5dc4ad5f-24d4-439d-b141-01d82e76891e%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5dc4ad5f-24d4-439d-b141-01d82e76891e%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5dc4ad5f-24d4-439d-b141-01d82e76891e/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5dc4ad5f-24d4-439d-b141-01d82e76891e%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/g45i8bm35km4",
-          "embedUrl": "https://www.mp4upload.com/embed-g45i8bm35km4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/g9q17k2kiz7j",
-          "embedUrl": "https://www.mp4upload.com/embed-g9q17k2kiz7j.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wcuq36jinjit",
-          "embedUrl": "https://www.mp4upload.com/embed-wcuq36jinjit.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzjIfS_D-PgODkBiPDIJkZGedsvRnGarrduiO-xNSnDRQFkCXj95M_SkTITLgMd7MzMugK557cVI1cttDenNoXenYYrmjewusi-TpjBL0NwwO-JDmPMsmt3jVWdtwoWLKJTDw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzjIfS_D-PgODkBiPDIJkZGedsvRnGarrduiO-xNSnDRQFkCXj95M_SkTITLgMd7MzMugK557cVI1cttDenNoXenYYrmjewusi-TpjBL0NwwO-JDmPMsmt3jVWdtwoWLKJTDw"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/z453pdtgpret",
+     "embedUrl": "https://www.mp4upload.com/embed-z453pdtgpret.html"
     },
     {
-      "number": 5,
-      "title": "Bergantung di Belakang Supermarket bersama Anda",
-      "duration": "24m",
-      "synopsis": "Sasaki yang malang harus menjalani 15 hari yang melelahkan di tempat kerja dan hampir tidak bisa bertemu Tayama.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/kaV4j0B2UJAEQ0ZRwcmBVykAyi7.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00406ac9-0f9e-4ffa-97c1-3c42d3ae2a68%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00406ac9-0f9e-4ffa-97c1-3c42d3ae2a68%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/00406ac9-0f9e-4ffa-97c1-3c42d3ae2a68/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00406ac9-0f9e-4ffa-97c1-3c42d3ae2a68%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1mc1b51h7dil",
-          "embedUrl": "https://www.mp4upload.com/embed-1mc1b51h7dil.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ge8y08tr6nrf",
-          "embedUrl": "https://www.mp4upload.com/embed-ge8y08tr6nrf.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6j3ackvlcafh",
-          "embedUrl": "https://www.mp4upload.com/embed-6j3ackvlcafh.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dz5DjI_HxbFvuNu1KD7XfkZRZWvoG02zZrH_U5YupnIt6rttNkLWasQQkXM6-g8_TK3OskcarvRBEvf4ArM78smisogZtGC7tVl6Um73eJkfc0nvkU7EJhQRzeou7LuMsoaq0Et",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz5DjI_HxbFvuNu1KD7XfkZRZWvoG02zZrH_U5YupnIt6rttNkLWasQQkXM6-g8_TK3OskcarvRBEvf4ArM78smisogZtGC7tVl6Um73eJkfc0nvkU7EJhQRzeou7LuMsoaq0Et"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Aroma Berlama-lama di Belakang Supermarket bersama Anda",
-      "duration": "24m",
-      "synopsis": "Antara rokok dan rokok, Sasaki menjalani pemeriksaan kesehatan dan prihatin dengan hasilnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/pzOy0vgtBsaFfitSkscO8E74RLH.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F570a66e1-6412-4986-8283-891a350b1651%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F570a66e1-6412-4986-8283-891a350b1651%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/570a66e1-6412-4986-8283-891a350b1651/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F570a66e1-6412-4986-8283-891a350b1651%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/kq4hbb6qaott",
-          "embedUrl": "https://www.mp4upload.com/embed-kq4hbb6qaott.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0qwofafsao31",
-          "embedUrl": "https://www.mp4upload.com/embed-0qwofafsao31.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/084kh9wtirti",
-          "embedUrl": "https://www.mp4upload.com/embed-084kh9wtirti.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzekO75k3exEhIXkr-dJeG8QH4FMvfCWtsA_NysQdnH_zB9vRRulxH1DZs45omO_-lThTk0lfZ8JyQk9-jgJlG7YZuKoDU3DQl90hu5rhhOmbhWrppK5X3zmaQ-NdNTuKKm_Nc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzekO75k3exEhIXkr-dJeG8QH4FMvfCWtsA_NysQdnH_zB9vRRulxH1DZs45omO_-lThTk0lfZ8JyQk9-jgJlG7YZuKoDU3DQl90hu5rhhOmbhWrppK5X3zmaQ-NdNTuKKm_Nc"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Akhir Musim Panas di Balik Supermarket bersama Anda",
-      "duration": "24m",
-      "synopsis": "Gotou memberitahu Yamada untuk mengikuti ujian saat musim panas berakhir beserta kejahatan yang terkait dengannya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qyUoITFGvIoGS01La2AULeJsuwE.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F42aab968-b724-4731-8ae0-4dab5bf2d4c0%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F42aab968-b724-4731-8ae0-4dab5bf2d4c0%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/42aab968-b724-4731-8ae0-4dab5bf2d4c0/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F42aab968-b724-4731-8ae0-4dab5bf2d4c0%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/aay4i2vjrsn9",
-          "embedUrl": "https://www.mp4upload.com/embed-aay4i2vjrsn9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/g3k2l6i0x18c",
-          "embedUrl": "https://www.mp4upload.com/embed-g3k2l6i0x18c.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6ca5nba49o5j",
-          "embedUrl": "https://www.mp4upload.com/embed-6ca5nba49o5j.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw-mY49x21vKhRx9wZaedOv-E6KYzuWEvv5LQbX6_f-73wde6fd2hrKUdiOYrzy9hM2-MAIODov1bSWhFe9JY9wT3iPlg2nQD-OKQxOAB8rCmbG_b1uOKmcfsXkiWmdSX0KxrUK",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw-mY49x21vKhRx9wZaedOv-E6KYzuWEvv5LQbX6_f-73wde6fd2hrKUdiOYrzy9hM2-MAIODov1bSWhFe9JY9wT3iPlg2nQD-OKQxOAB8rCmbG_b1uOKmcfsXkiWmdSX0KxrUK"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Mencari di Balik Supermarket bersama Anda",
-      "duration": "24m",
-      "synopsis": "Tayama telah kehilangan sesuatu yang disayanginya, dan itu harus ditemukan secara rahasia!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/7CvmZqDYsoDXA6A5dEc8Gi1JOsI.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6158fb5f-0031-4253-8023-392e03068b5a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6158fb5f-0031-4253-8023-392e03068b5a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6158fb5f-0031-4253-8023-392e03068b5a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6158fb5f-0031-4253-8023-392e03068b5a%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/c11ihvetvqka",
-          "embedUrl": "https://www.mp4upload.com/embed-c11ihvetvqka.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vi2dbc7x01di",
-          "embedUrl": "https://www.mp4upload.com/embed-vi2dbc7x01di.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2kjmghzs4xev",
-          "embedUrl": "https://www.mp4upload.com/embed-2kjmghzs4xev.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx34TLQw67Njddojd_TAmNPXdIU0hFHPDXxnZ5fuz034f_QdDhtAMTQVdl0hhUYw-wBdq-5NVnMIWE6-N-rjPaaoqHvyfOxjCZ1TTlOIAyYU4XxdUMh-KCMCKigMUalJqUCu-U",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx34TLQw67Njddojd_TAmNPXdIU0hFHPDXxnZ5fuz034f_QdDhtAMTQVdl0hhUYw-wBdq-5NVnMIWE6-N-rjPaaoqHvyfOxjCZ1TTlOIAyYU4XxdUMh-KCMCKigMUalJqUCu-U"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Asking Behind the Supermarket Alone",
-      "duration": "24m",
-      "synopsis": "The supermarket employees discover a whole new fact about Sasaki. How will Tayama take it?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/8myenZItvzPyO0M37bW2FpYFYfQ.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0967b5f3-adb4-4093-9730-33e30d90693d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0967b5f3-adb4-4093-9730-33e30d90693d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/0967b5f3-adb4-4093-9730-33e30d90693d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0967b5f3-adb4-4093-9730-33e30d90693d%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/l22bbaxurowc",
-          "embedUrl": "https://www.mp4upload.com/embed-l22bbaxurowc.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/69pwn3idw0yd",
-          "embedUrl": "https://www.mp4upload.com/embed-69pwn3idw0yd.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ef0cw5nocs6z",
-          "embedUrl": "https://www.mp4upload.com/embed-ef0cw5nocs6z.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx2-IekAT38QH90mmpSl7MlPedoVBplcaDWVEGQ6B0a_ZY1VLdYqQOJnxThrjc1Srs9wjVI-2ixKh-rpTOVOBuDqcXfMETNU9FjY7xtdfoZp7_rUJXtpFqMB3oFPt5bczpudEs",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx2-IekAT38QH90mmpSl7MlPedoVBplcaDWVEGQ6B0a_ZY1VLdYqQOJnxThrjc1Srs9wjVI-2ixKh-rpTOVOBuDqcXfMETNU9FjY7xtdfoZp7_rUJXtpFqMB3oFPt5bczpudEs"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Bersinar di Balik Supermarket bersama Anda",
-      "duration": "24m",
-      "synopsis": "Saat Natal tiba, Sasaki bertemu dengan wajah asing di area merokok.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/xwCikPeKzYc4CwNPVT7rdHHebCl.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6a8bcd7b-cccb-49d5-a5d7-55893a1e7b69%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6a8bcd7b-cccb-49d5-a5d7-55893a1e7b69%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6a8bcd7b-cccb-49d5-a5d7-55893a1e7b69/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6a8bcd7b-cccb-49d5-a5d7-55893a1e7b69%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/k8mvdwl4eqr1",
-          "embedUrl": "https://www.mp4upload.com/embed-k8mvdwl4eqr1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/30ollhujkf3y",
-          "embedUrl": "https://www.mp4upload.com/embed-30ollhujkf3y.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tya32df6oujd",
-          "embedUrl": "https://www.mp4upload.com/embed-tya32df6oujd.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyebwn4A_YweTHsSWyQiKAyuX_Vkr12HgyalrbQcXfSVfqJBB4x2XEYf9S6pkWSj-cUHTJ2iAz9f0gSwxIwMKmT8fcM5Gh7QrGZuEi5zOejtCnzZWoC6iYDO02TMMuts7HhWXw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyebwn4A_YweTHsSWyQiKAyuX_Vkr12HgyalrbQcXfSVfqJBB4x2XEYf9S6pkWSj-cUHTJ2iAz9f0gSwxIwMKmT8fcM5Gh7QrGZuEi5zOejtCnzZWoC6iYDO02TMMuts7HhWXw"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Halo Dari Belakang Supermarket",
-      "duration": "24m",
-      "synopsis": "Gotou menginginkan bantuan akhir tahun dari Sasaki, dan itu melibatkan telepon.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/jzpJ517PeoTBGBT94Y7FkYXYOGf.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8e25b451-6966-40b2-ba4d-f726e8116feb%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8e25b451-6966-40b2-ba4d-f726e8116feb%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/8e25b451-6966-40b2-ba4d-f726e8116feb/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8e25b451-6966-40b2-ba4d-f726e8116feb%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8axf3zt601gi",
-          "embedUrl": "https://www.mp4upload.com/embed-8axf3zt601gi.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ma2eaiswrx0p",
-          "embedUrl": "https://www.mp4upload.com/embed-ma2eaiswrx0p.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vfnvy7r3hijw",
-          "embedUrl": "https://www.mp4upload.com/embed-vfnvy7r3hijw.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxgcikwq5ibQnTy2cmhYjofaXlslI2-_EWx-kN2gVIbp9EhuTw30nN3KceAITieZcIJRvBQfBdasGZN3oM77W0zEFxED11YuzMa9DJa18O9Bj3PFiiPM_b3D-RdQ2NIoFHNB8Q",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxgcikwq5ibQnTy2cmhYjofaXlslI2-_EWx-kN2gVIbp9EhuTw30nN3KceAITieZcIJRvBQfBdasGZN3oM77W0zEFxED11YuzMa9DJa18O9Bj3PFiiPM_b3D-RdQ2NIoFHNB8Q"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Menjaganya Tetap Berjalan di Belakang Supermarket bersama Anda",
-      "duration": "24m",
-      "synopsis": "Sasaki menerima pesan dari seorang kenalan lama, pesan yang belum siap diterimanya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/45eV0UoKoGucWHfTPtGBGxy4trg.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4375b60e-49bd-4bd7-b955-ccd56d5e97b1%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4375b60e-49bd-4bd7-b955-ccd56d5e97b1%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4375b60e-49bd-4bd7-b955-ccd56d5e97b1/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4375b60e-49bd-4bd7-b955-ccd56d5e97b1%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/h3cikwqcuztl",
-          "embedUrl": "https://www.mp4upload.com/embed-h3cikwqcuztl.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/y4m97o57rrih",
-          "embedUrl": "https://www.mp4upload.com/embed-y4m97o57rrih.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7or18iwzfhur",
-          "embedUrl": "https://www.mp4upload.com/embed-7or18iwzfhur.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw4Nf4ZuN7kbBweat7_sKuvVG9XuN7v9BxNmu4eWHAA_XIq3zRUjoBa6X4Ikw5zhSSRYda34ocY-eJpuh7a3vVWMXEcveaW1jew3kAMtFFXZyuzwR9_pTKRB6uH0m6uVSg7IYPP",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw4Nf4ZuN7kbBweat7_sKuvVG9XuN7v9BxNmu4eWHAA_XIq3zRUjoBa6X4Ikw5zhSSRYda34ocY-eJpuh7a3vVWMXEcveaW1jew3kAMtFFXZyuzwR9_pTKRB6uH0m6uVSg7IYPP"
-        }
-      ]
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy29NLoNvf7k4WyV8i-OQzqJKQ0zkL3fhK-3OuZAVsrgn2AtWLoWWuovMhKtDyTibpjO7yDLYPp_cXTfbKqiUiI4NK6LYmoxWblwyxesiRdtpydPpqDN66dFvnMi7vv1OvxGKw",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy29NLoNvf7k4WyV8i-OQzqJKQ0zkL3fhK-3OuZAVsrgn2AtWLoWWuovMhKtDyTibpjO7yDLYPp_cXTfbKqiUiI4NK6LYmoxWblwyxesiRdtpydPpqDN66dFvnMi7vv1OvxGKw"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Bersorak di Belakang Supermarket bersama Anda",
+   "duration": "24m",
+   "synopsis": "Di sela-sela rokok, Tayama dan Sasaki berbagi masalah yang mereka hadapi di tempat kerja.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/xhY1NW2WkkUhGcIW8HQUyHZK8WK.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa57fe3da-e4b4-433a-b51c-0a5117627b07%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa57fe3da-e4b4-433a-b51c-0a5117627b07%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a57fe3da-e4b4-433a-b51c-0a5117627b07/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa57fe3da-e4b4-433a-b51c-0a5117627b07%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/lms1jtw8ib2c",
+     "embedUrl": "https://www.mp4upload.com/embed-lms1jtw8ib2c.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/yw0yq6y1idmz",
+     "embedUrl": "https://www.mp4upload.com/embed-yw0yq6y1idmz.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1t2qohbuy9zo",
+     "embedUrl": "https://www.mp4upload.com/embed-1t2qohbuy9zo.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy6lu3gw2R7G3oVChu-AsBopDu5opSnCrbsXnovRyoyzK4dhzJpQearohCUCw7ltVcaP8S79ceFqnXUy8oOe0XNTOEBAzDf4dxzUSP-SCQTvAVJH-JZkmfbSWKJPHm7xZBkdhGN",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy6lu3gw2R7G3oVChu-AsBopDu5opSnCrbsXnovRyoyzK4dhzJpQearohCUCw7ltVcaP8S79ceFqnXUy8oOe0XNTOEBAzDf4dxzUSP-SCQTvAVJH-JZkmfbSWKJPHm7xZBkdhGN"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Merokok di Belakang Supermarket bersama Anda dan Banyak Lagi",
+   "duration": "24m",
+   "synopsis": "Di sela-sela rokok, Tayama memberi Sasaki hadiah, dan Sasaki memutuskan untuk membalas budi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/n2TU3XiAIFt9RpuUfM92LhwMcM1.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F97d57e81-772d-419a-b6fd-c9f7625bc05d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F97d57e81-772d-419a-b6fd-c9f7625bc05d%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/97d57e81-772d-419a-b6fd-c9f7625bc05d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F97d57e81-772d-419a-b6fd-c9f7625bc05d%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/tl9lxooez90q",
+     "embedUrl": "https://www.mp4upload.com/embed-tl9lxooez90q.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5erxu7y5zz1a",
+     "embedUrl": "https://www.mp4upload.com/embed-5erxu7y5zz1a.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/oz15fg5102mo",
+     "embedUrl": "https://www.mp4upload.com/embed-oz15fg5102mo.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dymwSPClxtPoN3M7GxYta2S6ZaxHP900D-GWopISYeUXZfX44RNkoQFjHHr5Eh58kQ8FOhBpBH2Kw2K2hmmNZrpfXDaWpPzxlaguLss9NkMbTcpXJkj_GySCF5M2BwSFa061VPy",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dymwSPClxtPoN3M7GxYta2S6ZaxHP900D-GWopISYeUXZfX44RNkoQFjHHr5Eh58kQ8FOhBpBH2Kw2K2hmmNZrpfXDaWpPzxlaguLss9NkMbTcpXJkj_GySCF5M2BwSFa061VPy"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Belajar di Balik Supermarket bersama Anda",
+   "duration": "24m",
+   "synopsis": "Di sela-sela rokok, Sasaki belajar menggunakan ponsel pintar dan mengenal Tayama lebih baik.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/pYiCcfKOXdMJSWil37uwiFVFqiN.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5dc4ad5f-24d4-439d-b141-01d82e76891e%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5dc4ad5f-24d4-439d-b141-01d82e76891e%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5dc4ad5f-24d4-439d-b141-01d82e76891e/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5dc4ad5f-24d4-439d-b141-01d82e76891e%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/g45i8bm35km4",
+     "embedUrl": "https://www.mp4upload.com/embed-g45i8bm35km4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/g9q17k2kiz7j",
+     "embedUrl": "https://www.mp4upload.com/embed-g9q17k2kiz7j.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wcuq36jinjit",
+     "embedUrl": "https://www.mp4upload.com/embed-wcuq36jinjit.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzjIfS_D-PgODkBiPDIJkZGedsvRnGarrduiO-xNSnDRQFkCXj95M_SkTITLgMd7MzMugK557cVI1cttDenNoXenYYrmjewusi-TpjBL0NwwO-JDmPMsmt3jVWdtwoWLKJTDw",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzjIfS_D-PgODkBiPDIJkZGedsvRnGarrduiO-xNSnDRQFkCXj95M_SkTITLgMd7MzMugK557cVI1cttDenNoXenYYrmjewusi-TpjBL0NwwO-JDmPMsmt3jVWdtwoWLKJTDw"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Bergantung di Belakang Supermarket bersama Anda",
+   "duration": "24m",
+   "synopsis": "Sasaki yang malang harus menjalani 15 hari yang melelahkan di tempat kerja dan hampir tidak bisa bertemu Tayama.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/kaV4j0B2UJAEQ0ZRwcmBVykAyi7.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00406ac9-0f9e-4ffa-97c1-3c42d3ae2a68%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00406ac9-0f9e-4ffa-97c1-3c42d3ae2a68%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/00406ac9-0f9e-4ffa-97c1-3c42d3ae2a68/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00406ac9-0f9e-4ffa-97c1-3c42d3ae2a68%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1mc1b51h7dil",
+     "embedUrl": "https://www.mp4upload.com/embed-1mc1b51h7dil.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ge8y08tr6nrf",
+     "embedUrl": "https://www.mp4upload.com/embed-ge8y08tr6nrf.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/6j3ackvlcafh",
+     "embedUrl": "https://www.mp4upload.com/embed-6j3ackvlcafh.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dz5DjI_HxbFvuNu1KD7XfkZRZWvoG02zZrH_U5YupnIt6rttNkLWasQQkXM6-g8_TK3OskcarvRBEvf4ArM78smisogZtGC7tVl6Um73eJkfc0nvkU7EJhQRzeou7LuMsoaq0Et",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz5DjI_HxbFvuNu1KD7XfkZRZWvoG02zZrH_U5YupnIt6rttNkLWasQQkXM6-g8_TK3OskcarvRBEvf4ArM78smisogZtGC7tVl6Um73eJkfc0nvkU7EJhQRzeou7LuMsoaq0Et"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Aroma Berlama-lama di Belakang Supermarket bersama Anda",
+   "duration": "24m",
+   "synopsis": "Antara rokok dan rokok, Sasaki menjalani pemeriksaan kesehatan dan prihatin dengan hasilnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/pzOy0vgtBsaFfitSkscO8E74RLH.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F570a66e1-6412-4986-8283-891a350b1651%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F570a66e1-6412-4986-8283-891a350b1651%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/570a66e1-6412-4986-8283-891a350b1651/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F570a66e1-6412-4986-8283-891a350b1651%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/kq4hbb6qaott",
+     "embedUrl": "https://www.mp4upload.com/embed-kq4hbb6qaott.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0qwofafsao31",
+     "embedUrl": "https://www.mp4upload.com/embed-0qwofafsao31.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/084kh9wtirti",
+     "embedUrl": "https://www.mp4upload.com/embed-084kh9wtirti.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzekO75k3exEhIXkr-dJeG8QH4FMvfCWtsA_NysQdnH_zB9vRRulxH1DZs45omO_-lThTk0lfZ8JyQk9-jgJlG7YZuKoDU3DQl90hu5rhhOmbhWrppK5X3zmaQ-NdNTuKKm_Nc",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzekO75k3exEhIXkr-dJeG8QH4FMvfCWtsA_NysQdnH_zB9vRRulxH1DZs45omO_-lThTk0lfZ8JyQk9-jgJlG7YZuKoDU3DQl90hu5rhhOmbhWrppK5X3zmaQ-NdNTuKKm_Nc"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Akhir Musim Panas di Balik Supermarket bersama Anda",
+   "duration": "24m",
+   "synopsis": "Gotou memberitahu Yamada untuk mengikuti ujian saat musim panas berakhir beserta kejahatan yang terkait dengannya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qyUoITFGvIoGS01La2AULeJsuwE.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F42aab968-b724-4731-8ae0-4dab5bf2d4c0%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F42aab968-b724-4731-8ae0-4dab5bf2d4c0%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/42aab968-b724-4731-8ae0-4dab5bf2d4c0/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F42aab968-b724-4731-8ae0-4dab5bf2d4c0%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/aay4i2vjrsn9",
+     "embedUrl": "https://www.mp4upload.com/embed-aay4i2vjrsn9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/g3k2l6i0x18c",
+     "embedUrl": "https://www.mp4upload.com/embed-g3k2l6i0x18c.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/6ca5nba49o5j",
+     "embedUrl": "https://www.mp4upload.com/embed-6ca5nba49o5j.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw-mY49x21vKhRx9wZaedOv-E6KYzuWEvv5LQbX6_f-73wde6fd2hrKUdiOYrzy9hM2-MAIODov1bSWhFe9JY9wT3iPlg2nQD-OKQxOAB8rCmbG_b1uOKmcfsXkiWmdSX0KxrUK",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw-mY49x21vKhRx9wZaedOv-E6KYzuWEvv5LQbX6_f-73wde6fd2hrKUdiOYrzy9hM2-MAIODov1bSWhFe9JY9wT3iPlg2nQD-OKQxOAB8rCmbG_b1uOKmcfsXkiWmdSX0KxrUK"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Mencari di Balik Supermarket bersama Anda",
+   "duration": "24m",
+   "synopsis": "Tayama telah kehilangan sesuatu yang disayanginya, dan itu harus ditemukan secara rahasia!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/7CvmZqDYsoDXA6A5dEc8Gi1JOsI.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6158fb5f-0031-4253-8023-392e03068b5a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6158fb5f-0031-4253-8023-392e03068b5a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6158fb5f-0031-4253-8023-392e03068b5a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6158fb5f-0031-4253-8023-392e03068b5a%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/c11ihvetvqka",
+     "embedUrl": "https://www.mp4upload.com/embed-c11ihvetvqka.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vi2dbc7x01di",
+     "embedUrl": "https://www.mp4upload.com/embed-vi2dbc7x01di.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2kjmghzs4xev",
+     "embedUrl": "https://www.mp4upload.com/embed-2kjmghzs4xev.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx34TLQw67Njddojd_TAmNPXdIU0hFHPDXxnZ5fuz034f_QdDhtAMTQVdl0hhUYw-wBdq-5NVnMIWE6-N-rjPaaoqHvyfOxjCZ1TTlOIAyYU4XxdUMh-KCMCKigMUalJqUCu-U",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx34TLQw67Njddojd_TAmNPXdIU0hFHPDXxnZ5fuz034f_QdDhtAMTQVdl0hhUYw-wBdq-5NVnMIWE6-N-rjPaaoqHvyfOxjCZ1TTlOIAyYU4XxdUMh-KCMCKigMUalJqUCu-U"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Asking Behind the Supermarket Alone",
+   "duration": "24m",
+   "synopsis": "The supermarket employees discover a whole new fact about Sasaki. How will Tayama take it?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/8myenZItvzPyO0M37bW2FpYFYfQ.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0967b5f3-adb4-4093-9730-33e30d90693d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0967b5f3-adb4-4093-9730-33e30d90693d%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/0967b5f3-adb4-4093-9730-33e30d90693d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0967b5f3-adb4-4093-9730-33e30d90693d%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/l22bbaxurowc",
+     "embedUrl": "https://www.mp4upload.com/embed-l22bbaxurowc.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/69pwn3idw0yd",
+     "embedUrl": "https://www.mp4upload.com/embed-69pwn3idw0yd.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ef0cw5nocs6z",
+     "embedUrl": "https://www.mp4upload.com/embed-ef0cw5nocs6z.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx2-IekAT38QH90mmpSl7MlPedoVBplcaDWVEGQ6B0a_ZY1VLdYqQOJnxThrjc1Srs9wjVI-2ixKh-rpTOVOBuDqcXfMETNU9FjY7xtdfoZp7_rUJXtpFqMB3oFPt5bczpudEs",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx2-IekAT38QH90mmpSl7MlPedoVBplcaDWVEGQ6B0a_ZY1VLdYqQOJnxThrjc1Srs9wjVI-2ixKh-rpTOVOBuDqcXfMETNU9FjY7xtdfoZp7_rUJXtpFqMB3oFPt5bczpudEs"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Bersinar di Balik Supermarket bersama Anda",
+   "duration": "24m",
+   "synopsis": "Saat Natal tiba, Sasaki bertemu dengan wajah asing di area merokok.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/xwCikPeKzYc4CwNPVT7rdHHebCl.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6a8bcd7b-cccb-49d5-a5d7-55893a1e7b69%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6a8bcd7b-cccb-49d5-a5d7-55893a1e7b69%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6a8bcd7b-cccb-49d5-a5d7-55893a1e7b69/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6a8bcd7b-cccb-49d5-a5d7-55893a1e7b69%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/k8mvdwl4eqr1",
+     "embedUrl": "https://www.mp4upload.com/embed-k8mvdwl4eqr1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/30ollhujkf3y",
+     "embedUrl": "https://www.mp4upload.com/embed-30ollhujkf3y.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/tya32df6oujd",
+     "embedUrl": "https://www.mp4upload.com/embed-tya32df6oujd.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyebwn4A_YweTHsSWyQiKAyuX_Vkr12HgyalrbQcXfSVfqJBB4x2XEYf9S6pkWSj-cUHTJ2iAz9f0gSwxIwMKmT8fcM5Gh7QrGZuEi5zOejtCnzZWoC6iYDO02TMMuts7HhWXw",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyebwn4A_YweTHsSWyQiKAyuX_Vkr12HgyalrbQcXfSVfqJBB4x2XEYf9S6pkWSj-cUHTJ2iAz9f0gSwxIwMKmT8fcM5Gh7QrGZuEi5zOejtCnzZWoC6iYDO02TMMuts7HhWXw"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Halo Dari Belakang Supermarket",
+   "duration": "24m",
+   "synopsis": "Gotou menginginkan bantuan akhir tahun dari Sasaki, dan itu melibatkan telepon.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/jzpJ517PeoTBGBT94Y7FkYXYOGf.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8e25b451-6966-40b2-ba4d-f726e8116feb%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8e25b451-6966-40b2-ba4d-f726e8116feb%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/8e25b451-6966-40b2-ba4d-f726e8116feb/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8e25b451-6966-40b2-ba4d-f726e8116feb%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8axf3zt601gi",
+     "embedUrl": "https://www.mp4upload.com/embed-8axf3zt601gi.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ma2eaiswrx0p",
+     "embedUrl": "https://www.mp4upload.com/embed-ma2eaiswrx0p.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vfnvy7r3hijw",
+     "embedUrl": "https://www.mp4upload.com/embed-vfnvy7r3hijw.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxgcikwq5ibQnTy2cmhYjofaXlslI2-_EWx-kN2gVIbp9EhuTw30nN3KceAITieZcIJRvBQfBdasGZN3oM77W0zEFxED11YuzMa9DJa18O9Bj3PFiiPM_b3D-RdQ2NIoFHNB8Q",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxgcikwq5ibQnTy2cmhYjofaXlslI2-_EWx-kN2gVIbp9EhuTw30nN3KceAITieZcIJRvBQfBdasGZN3oM77W0zEFxED11YuzMa9DJa18O9Bj3PFiiPM_b3D-RdQ2NIoFHNB8Q"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Menjaganya Tetap Berjalan di Belakang Supermarket bersama Anda",
+   "duration": "24m",
+   "synopsis": "Sasaki menerima pesan dari seorang kenalan lama, pesan yang belum siap diterimanya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/45eV0UoKoGucWHfTPtGBGxy4trg.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4375b60e-49bd-4bd7-b955-ccd56d5e97b1%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4375b60e-49bd-4bd7-b955-ccd56d5e97b1%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4375b60e-49bd-4bd7-b955-ccd56d5e97b1/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4375b60e-49bd-4bd7-b955-ccd56d5e97b1%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/h3cikwqcuztl",
+     "embedUrl": "https://www.mp4upload.com/embed-h3cikwqcuztl.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/y4m97o57rrih",
+     "embedUrl": "https://www.mp4upload.com/embed-y4m97o57rrih.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7or18iwzfhur",
+     "embedUrl": "https://www.mp4upload.com/embed-7or18iwzfhur.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw4Nf4ZuN7kbBweat7_sKuvVG9XuN7v9BxNmu4eWHAA_XIq3zRUjoBa6X4Ikw5zhSSRYda34ocY-eJpuh7a3vVWMXEcveaW1jew3kAMtFFXZyuzwR9_pTKRB6uH0m6uVSg7IYPP",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw4Nf4ZuN7kbBweat7_sKuvVG9XuN7v9BxNmu4eWHAA_XIq3zRUjoBa6X4Ikw5zhSSRYda34ocY-eJpuh7a3vVWMXEcveaW1jew3kAMtFFXZyuzwR9_pTKRB6uH0m6uVSg7IYPP"
+    }
+   ]
+  }
+ ]
 }

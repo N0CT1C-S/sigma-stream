@@ -1,1231 +1,1159 @@
 {
-  "id": "gachiakuta",
-  "title": "Gachiakuta",
-  "total": 24,
-  "episodes": [
+ "id": "gachiakuta",
+ "title": "Gachiakuta",
+ "total": 24,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Bola",
+   "duration": "24m",
+   "synopsis": "Rudo, orang buangan yang ditindas, menemukan kelonggaran dalam memanfaatkan kembali sampah, hingga sebuah tragedi mengerikan mengubah hidupnya selamanya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/gUg7D9CpjpCHUue0OAHVemG55Rs.jpg",
+   "url": "https://www.mp4upload.com/embed-nldov4z27kbr.html",
+   "embedUrl": "https://www.mp4upload.com/embed-nldov4z27kbr.html",
+   "servers": [
     {
-      "number": 1,
-      "title": "Bola",
-      "duration": "24m",
-      "synopsis": "Rudo, orang buangan yang ditindas, menemukan kelonggaran dalam memanfaatkan kembali sampah, hingga sebuah tragedi mengerikan mengubah hidupnya selamanya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/gUg7D9CpjpCHUue0OAHVemG55Rs.jpg",
-      "url": "https://www.mp4upload.com/embed-nldov4z27kbr.html",
-      "embedUrl": "https://www.mp4upload.com/embed-nldov4z27kbr.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/c98b-1761525539253.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/c98b-1761525539253.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nldov4z27kbr",
-          "embedUrl": "https://www.mp4upload.com/embed-nldov4z27kbr.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1ukv2dnrphwa",
-          "embedUrl": "https://www.mp4upload.com/embed-1ukv2dnrphwa.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vxrkr5mw0wa1",
-          "embedUrl": "https://www.mp4upload.com/embed-vxrkr5mw0wa1.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx6JI4KHnolXAXMt4i0-06DkvMZ5EYgx5WDG8tlQKlI_iri3NncUwIBVTx6m_aAV6_otTogtpwDONYQy0ku2c2ZodQpv7nReKsdX-uLfEs-xGgIg_kU_awhP6RiAxWlwrVaZBC0",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx6JI4KHnolXAXMt4i0-06DkvMZ5EYgx5WDG8tlQKlI_iri3NncUwIBVTx6m_aAV6_otTogtpwDONYQy0ku2c2ZodQpv7nReKsdX-uLfEs-xGgIg_kU_awhP6RiAxWlwrVaZBC0"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/c98b-1761525539253.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/c98b-1761525539253.mp4"
     },
     {
-      "number": 2,
-      "title": "Yang Dihuni",
-      "duration": "24m",
-      "synopsis": "Dilemparkan ke dalam Lubang, Rudo diselamatkan oleh Enjin misterius yang mungkin tidak memikirkan kepentingan terbaiknya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/bx5BDggucxheJqYfmMYzNRU3zfx.jpg",
-      "url": "https://www.mp4upload.com/embed-vzdkc53zhvzz.html",
-      "embedUrl": "https://www.mp4upload.com/embed-vzdkc53zhvzz.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/2949-1761525505687.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/2949-1761525505687.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vzdkc53zhvzz",
-          "embedUrl": "https://www.mp4upload.com/embed-vzdkc53zhvzz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9dnu39fy5duh",
-          "embedUrl": "https://www.mp4upload.com/embed-9dnu39fy5duh.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/cpqzdxwsu08s",
-          "embedUrl": "https://www.mp4upload.com/embed-cpqzdxwsu08s.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzcN6q2Qe8nGcJHg8Lwl4183AMJPeyYaMWhys5CTINEERTJyr1YZnaffrZxti1iJKGNPI4SUxf-PnSeb7gH6WD-PFpne-3O26YFSTFPMrue8uY2WpB9m28nX6TcYagirBDKQ3th",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzcN6q2Qe8nGcJHg8Lwl4183AMJPeyYaMWhys5CTINEERTJyr1YZnaffrZxti1iJKGNPI4SUxf-PnSeb7gH6WD-PFpne-3O26YFSTFPMrue8uY2WpB9m28nX6TcYagirBDKQ3th"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/nldov4z27kbr",
+     "embedUrl": "https://www.mp4upload.com/embed-nldov4z27kbr.html"
     },
     {
-      "number": 3,
-      "title": "Tanah",
-      "duration": "24m",
-      "synopsis": "Enjin adalah Pemberi, makhluk yang dapat memberi kehidupan pada sesuatu dan mengeluarkan kekuatannya. Ludo, yang juga telah menyadari kekuatannya sebagai Pemberi, dibina oleh Enjin untuk bergabung dengan organisasi bernama Pembersih, yang berperang melawan Binatang Berbintik yang lahir dari sampah. Ludo menerima tawaran tersebut untuk mencari cara kembali ke Dunia Surgawi tempat dia tinggal sampai sekarang, namun tiba-tiba dia bertengkar dengan pelatihnya, Zanca.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/bmWMdGBlTLKOwbX7d5EQiOZBtFX.jpg",
-      "url": "https://www.mp4upload.com/embed-ha623rpsai9g.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ha623rpsai9g.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/c8cc-1761525483359.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/c8cc-1761525483359.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ha623rpsai9g",
-          "embedUrl": "https://www.mp4upload.com/embed-ha623rpsai9g.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/cg3lig9avcga",
-          "embedUrl": "https://www.mp4upload.com/embed-cg3lig9avcga.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lyvdmfhao8zc",
-          "embedUrl": "https://www.mp4upload.com/embed-lyvdmfhao8zc.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyG62oQekvFaFhyL5bwt9MIUODUr5VI6qhZFHFOCA5bDYBLiH9vdqBSFWoOY9sFiDe8qqEAMNuuIgfo5M3tmfCDMB4wdtViOL6FFY_8yuX0JtPUPZAaj0BW3WT6X0YZfNkNAm8h",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyG62oQekvFaFhyL5bwt9MIUODUr5VI6qhZFHFOCA5bDYBLiH9vdqBSFWoOY9sFiDe8qqEAMNuuIgfo5M3tmfCDMB4wdtViOL6FFY_8yuX0JtPUPZAaj0BW3WT6X0YZfNkNAm8h"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1ukv2dnrphwa",
+     "embedUrl": "https://www.mp4upload.com/embed-1ukv2dnrphwa.html"
     },
     {
-      "number": 4,
-      "title": "Markas Besar yang Lebih Bersih",
-      "duration": "24m",
-      "synopsis": "Setelah diperkenalkan ke Cleaner HQ, Rudo mengikuti Riyo dalam pekerjaannya untuk mempelajari bisnis tersebut.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/7Y3O7q3mOt9f4FSChUIFyAZyRGa.jpg",
-      "url": "https://www.mp4upload.com/embed-zmdrx3jlqjce.html",
-      "embedUrl": "https://www.mp4upload.com/embed-zmdrx3jlqjce.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/bf8f-1761525462676.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/bf8f-1761525462676.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zmdrx3jlqjce",
-          "embedUrl": "https://www.mp4upload.com/embed-zmdrx3jlqjce.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hlo88776pj6e",
-          "embedUrl": "https://www.mp4upload.com/embed-hlo88776pj6e.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/am2fveb9s7h8",
-          "embedUrl": "https://www.mp4upload.com/embed-am2fveb9s7h8.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyu4R2Wy5i7m55cZ9-FiCOA-txq27FIQBm9rShBpXC3BE-wuGpwXO9p0ML13McacVVi4YRHvWsk4fdvL1hMdfB87_wdHHu8Xcd3trXgSHS96mSV2A2IDdqeIAuQePnqwx8WfDM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyu4R2Wy5i7m55cZ9-FiCOA-txq27FIQBm9rShBpXC3BE-wuGpwXO9p0ML13McacVVi4YRHvWsk4fdvL1hMdfB87_wdHHu8Xcd3trXgSHS96mSV2A2IDdqeIAuQePnqwx8WfDM"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vxrkr5mw0wa1",
+     "embedUrl": "https://www.mp4upload.com/embed-vxrkr5mw0wa1.html"
     },
     {
-      "number": 5,
-      "title": "perampok",
-      "duration": "24m",
-      "synopsis": "Para Pembersih menjalankan tugas untuk menyelamatkan Sphereite lain yang selamat dari kejatuhan. Rudo ikut serta untuk mempelajari lebih lanjut.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ztEDVMzddKRUQtvExgKaOVd8pHw.jpg",
-      "url": "https://www.mp4upload.com/embed-s3tm7xivcrm1.html",
-      "embedUrl": "https://www.mp4upload.com/embed-s3tm7xivcrm1.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/341a-1761525391617.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/341a-1761525391617.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/s3tm7xivcrm1",
-          "embedUrl": "https://www.mp4upload.com/embed-s3tm7xivcrm1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4ybl3f5ae9hm",
-          "embedUrl": "https://www.mp4upload.com/embed-4ybl3f5ae9hm.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lv098njw84lh",
-          "embedUrl": "https://www.mp4upload.com/embed-lv098njw84lh.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwaADGlKeTnCxccI-zy9NnrdRvowsR_NU2QyrlVudiRyFHPdMLIvUr-L3N0hNiWaF0W5VSwjPxDKCUDE-lulz1Cdwk7llfSAmsDcrm3WclhQxPxa1NBtpi6Mfn8kEst-Lk39wJS",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwaADGlKeTnCxccI-zy9NnrdRvowsR_NU2QyrlVudiRyFHPdMLIvUr-L3N0hNiWaF0W5VSwjPxDKCUDE-lulz1Cdwk7llfSAmsDcrm3WclhQxPxa1NBtpi6Mfn8kEst-Lk39wJS"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Satu Pukulan Bagus!!",
-      "duration": "24m",
-      "synopsis": "Ketika pekerjaannya menjadi sangat tidak beres, Rudo mendapati dirinya berhadapan dengan Raider tanpa ampun bernama Jabber.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/eWgtva5EavsnGIf3fRZD6Lxj7ge.jpg",
-      "url": "https://www.mp4upload.com/embed-sskqvhyxs95q.html",
-      "embedUrl": "https://www.mp4upload.com/embed-sskqvhyxs95q.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/a238-1761525372406.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/a238-1761525372406.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sskqvhyxs95q",
-          "embedUrl": "https://www.mp4upload.com/embed-sskqvhyxs95q.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/torqdat05zl1",
-          "embedUrl": "https://www.mp4upload.com/embed-torqdat05zl1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fdqb1jknn93a",
-          "embedUrl": "https://www.mp4upload.com/embed-fdqb1jknn93a.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzaxB4A9MRX-v7H6QgA79FZuo6MCPZLyOvh5QzjF4EIV9LdL2g539chLKnbzi0wtGAth5CxKO3fh-yasyqd8UxeI5XaNbteEkPxxsNNui1GiIT1pKxhcKAnbXi7AWoazyV_2cU",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzaxB4A9MRX-v7H6QgA79FZuo6MCPZLyOvh5QzjF4EIV9LdL2g539chLKnbzi0wtGAth5CxKO3fh-yasyqd8UxeI5XaNbteEkPxxsNNui1GiIT1pKxhcKAnbXi7AWoazyV_2cU"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Skor yang Harus Diselesaikan",
-      "duration": "24m",
-      "synopsis": "Jabber menerapkan strategi baru untuk menembus pertahanan Rudo, dan sekutu lainnya ikut bergabung.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ne5S6caYYa5hr3yuZR9ZkmPQ9qn.jpg",
-      "url": "https://www.mp4upload.com/embed-0tc95u1oyp0j.html",
-      "embedUrl": "https://www.mp4upload.com/embed-0tc95u1oyp0j.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/d2e4-1761525349167.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/d2e4-1761525349167.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0tc95u1oyp0j",
-          "embedUrl": "https://www.mp4upload.com/embed-0tc95u1oyp0j.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7444uwatq22o",
-          "embedUrl": "https://www.mp4upload.com/embed-7444uwatq22o.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ktd5pvdwhike",
-          "embedUrl": "https://www.mp4upload.com/embed-ktd5pvdwhike.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzU0NEuCAVlGXlYBp4ljKkB1nkjk6BoLOl7Sgjm-zYZAMRM2GICuLrLnEwzF6kKWFxYQ4MOl79Pe4tQOXIzh-rsxKrIMUeQJBP75N1NjTT6s-mopynqYHWcPttwQ6Z1hqwncVq_",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzU0NEuCAVlGXlYBp4ljKkB1nkjk6BoLOl7Sgjm-zYZAMRM2GICuLrLnEwzF6kKWFxYQ4MOl79Pe4tQOXIzh-rsxKrIMUeQJBP75N1NjTT6s-mopynqYHWcPttwQ6Z1hqwncVq_"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Bergerak Maju",
-      "duration": "24m",
-      "synopsis": "Rudo menghadapi dampak emosional dari pertarungan Jabber dan mendapat petunjuk baru untuk kembali ke Sphere.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/3caLcoFAgTPEA4QDMxJWUFIFR6g.jpg",
-      "url": "https://www.mp4upload.com/embed-d2ahtma2y13g.html",
-      "embedUrl": "https://www.mp4upload.com/embed-d2ahtma2y13g.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/b78e-1761525326574.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/b78e-1761525326574.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/d2ahtma2y13g",
-          "embedUrl": "https://www.mp4upload.com/embed-d2ahtma2y13g.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/c2naclkjk476",
-          "embedUrl": "https://www.mp4upload.com/embed-c2naclkjk476.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/q0meg9ouhpcw",
-          "embedUrl": "https://www.mp4upload.com/embed-q0meg9ouhpcw.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwpHAFhfQ7ZNA6uSHksnLh6tHBN2HsWebtXpt6Ty3y9SSfvoLKNWVHAfsI3I3PeIFqCmo0ziGB5ZhFYQwHZq8eCiEvXEs6HquXnVOdqT83RieayR3ArZO1HtkG1aDjHXiXObmI",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpHAFhfQ7ZNA6uSHksnLh6tHBN2HsWebtXpt6Ty3y9SSfvoLKNWVHAfsI3I3PeIFqCmo0ziGB5ZhFYQwHZq8eCiEvXEs6HquXnVOdqT83RieayR3ArZO1HtkG1aDjHXiXObmI"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Kota Grafiti",
-      "duration": "24m",
-      "synopsis": "Untuk mendapatkan \"mantra\" untuk misi berikutnya, para Pembersih pergi ke Kota Canvas, tempat mereka menemukan penemuan tragis.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qJ4aOklpW9t9HLltLo8y3HthOZL.jpg",
-      "url": "https://www.mp4upload.com/embed-agibod2djw9c.html",
-      "embedUrl": "https://www.mp4upload.com/embed-agibod2djw9c.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/14a5-1761525296718.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/14a5-1761525296718.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/agibod2djw9c",
-          "embedUrl": "https://www.mp4upload.com/embed-agibod2djw9c.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/euu3q4ipth6o",
-          "embedUrl": "https://www.mp4upload.com/embed-euu3q4ipth6o.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nlk17a02dc4j",
-          "embedUrl": "https://www.mp4upload.com/embed-nlk17a02dc4j.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxZPOKVw-T187aLOHo-nOGzlld1izIVPGhhJ7K0wDVwjt9kbQ5KmWtWZoTj4U_9IonK_hzt_e8znctYVj_73UmoErwHnuLB4eSjGRWIM_7LTxrTlTdmnjgyFMIVcNznKkbO0Yg",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxZPOKVw-T187aLOHo-nOGzlld1izIVPGhhJ7K0wDVwjt9kbQ5KmWtWZoTj4U_9IonK_hzt_e8znctYVj_73UmoErwHnuLB4eSjGRWIM_7LTxrTlTdmnjgyFMIVcNznKkbO0Yg"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Penta: Gurun Tanah Tak Bertuan",
-      "duration": "24m",
-      "synopsis": "Setelah perlengkapan mereka selesai, para kru menuju ke No Man's Land, Penta, untuk mendapatkan petunjuk tentang Sphere.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/e2iniIW4GZOfpzsYm3Gs9V3rrTa.jpg",
-      "url": "https://www.mp4upload.com/embed-fuzap7eqwa4n.html",
-      "embedUrl": "https://www.mp4upload.com/embed-fuzap7eqwa4n.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/daea-1761525278041.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/daea-1761525278041.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fuzap7eqwa4n",
-          "embedUrl": "https://www.mp4upload.com/embed-fuzap7eqwa4n.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/craod5x9qi3h",
-          "embedUrl": "https://www.mp4upload.com/embed-craod5x9qi3h.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/27jvlxby07qq",
-          "embedUrl": "https://www.mp4upload.com/embed-27jvlxby07qq.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx13JH8kM5RnQTKgIRo0H31z3RZCu5GneXPAvfhRN52rA4vFkxJLAHlOrNjobkTMS3I-yy_kb_5R8lD1McU3gNKK0Y4GVohacWAgzmZoFo5dJpJKWkp24FaNy8ipL3z8uKCTQhx",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx13JH8kM5RnQTKgIRo0H31z3RZCu5GneXPAvfhRN52rA4vFkxJLAHlOrNjobkTMS3I-yy_kb_5R8lD1McU3gNKK0Y4GVohacWAgzmZoFo5dJpJKWkp24FaNy8ipL3z8uKCTQhx"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Keramahan Amo",
-      "duration": "24m",
-      "synopsis": "Seorang wanita misterius yang tinggal di No Man's Land menantang kru dari sudut yang tidak terduga.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/a8FkL2y74TlH8T7FroXRVPn2O9a.jpg",
-      "url": "https://www.mp4upload.com/embed-gyrd3itx7z2u.html",
-      "embedUrl": "https://www.mp4upload.com/embed-gyrd3itx7z2u.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/665b-1761525259087.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/665b-1761525259087.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gyrd3itx7z2u",
-          "embedUrl": "https://www.mp4upload.com/embed-gyrd3itx7z2u.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/us3oxpea7uz6",
-          "embedUrl": "https://www.mp4upload.com/embed-us3oxpea7uz6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tlk54um8ic1w",
-          "embedUrl": "https://www.mp4upload.com/embed-tlk54um8ic1w.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwhHSDhFJsPffPEQCfRzzuv9wB8mHSBB-m0CoBpSmSyLuIWDfo2pyEOTcFejz8eme3V_Ram9NJqPj0hORZGXGU8Vwp5fAuN3RdyTLsiyMtIL547F9iCrs0WTMCSfAwGHu9vH61t",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwhHSDhFJsPffPEQCfRzzuv9wB8mHSBB-m0CoBpSmSyLuIWDfo2pyEOTcFejz8eme3V_Ram9NJqPj0hORZGXGU8Vwp5fAuN3RdyTLsiyMtIL547F9iCrs0WTMCSfAwGHu9vH61t"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Sesuatu Seperti Kutukan",
-      "duration": "24m",
-      "synopsis": "Tamsy dan Zanka berjuang menyelamatkan sekutu mereka yang ditawan. Setelah kejadian itu, Rudo mendapat reaksi yang tidak terduga.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/iM9y3lJYQXifyvu9NPZIXW1qKGk.jpg",
-      "url": "https://www.mp4upload.com/embed-8uub21mhcvn2.html",
-      "embedUrl": "https://www.mp4upload.com/embed-8uub21mhcvn2.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/cd5f-1761525240901.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/cd5f-1761525240901.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8uub21mhcvn2",
-          "embedUrl": "https://www.mp4upload.com/embed-8uub21mhcvn2.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/t5hx1rcxtc9x",
-          "embedUrl": "https://www.mp4upload.com/embed-t5hx1rcxtc9x.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zefitt6i45g3",
-          "embedUrl": "https://www.mp4upload.com/embed-zefitt6i45g3.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy9QBz-Xwy3hLWEDuShrugmIkC9W86oH1grWM65lSh1JzX_x6zXSudFgQo-h3zeGzXqsSLTi6WuAP9Q26sDS4oseDbYgtfuKcfCLDBBNV7YN9IflxZuGbd5i2KLsDJ2xVU2nNo",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy9QBz-Xwy3hLWEDuShrugmIkC9W86oH1grWM65lSh1JzX_x6zXSudFgQo-h3zeGzXqsSLTi6WuAP9Q26sDS4oseDbYgtfuKcfCLDBBNV7YN9IflxZuGbd5i2KLsDJ2xVU2nNo"
-        }
-      ]
-    },
-    {
-      "number": 13,
-      "title": "Tatapan Kosong",
-      "duration": "24m",
-      "synopsis": "Amo bercerita tentang bagaimana dia datang ke menara dan tentang \"malaikat\" yang datang mengunjunginya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/bf1akAaPwfA8X5s2rVBwXj6Fl4I.jpg",
-      "url": "https://www.mp4upload.com/embed-3in6hjvqu2sh.html",
-      "embedUrl": "https://www.mp4upload.com/embed-3in6hjvqu2sh.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/10ba-1761525226407.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/10ba-1761525226407.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3in6hjvqu2sh",
-          "embedUrl": "https://www.mp4upload.com/embed-3in6hjvqu2sh.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/kff9dy5rz9z8",
-          "embedUrl": "https://www.mp4upload.com/embed-kff9dy5rz9z8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6ol8tv8j7m3t",
-          "embedUrl": "https://www.mp4upload.com/embed-6ol8tv8j7m3t.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw74N_H5dmR8XOUrDaCKt1YqnajfaCsC-e5uaYmZjuxpqwArU5DKB4r5Q7JISYet2LrPBZmQhrRfF88xO-PyaL0ExwHmNAyCZD0Bsf3HIPL7WG3UVoGzmAgnBTm-J8gIBUB_TDi",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw74N_H5dmR8XOUrDaCKt1YqnajfaCsC-e5uaYmZjuxpqwArU5DKB4r5Q7JISYet2LrPBZmQhrRfF88xO-PyaL0ExwHmNAyCZD0Bsf3HIPL7WG3UVoGzmAgnBTm-J8gIBUB_TDi"
-        }
-      ]
-    },
-    {
-      "number": 14,
-      "title": "Badai Sebelum Badai",
-      "duration": "24m",
-      "synopsis": "Setelah kembali dari Penta No Man's Land, Rudo dan para Pembersih menghadapi serangkaian ancaman baru.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/efY8OZLlkjYZTXap0CQzXlUkVyH.jpg",
-      "url": "https://www.mp4upload.com/embed-zwkdcnuhcyl1.html",
-      "embedUrl": "https://www.mp4upload.com/embed-zwkdcnuhcyl1.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/d44f-1761525210491.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/d44f-1761525210491.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zwkdcnuhcyl1",
-          "embedUrl": "https://www.mp4upload.com/embed-zwkdcnuhcyl1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jranlzg5y5e4",
-          "embedUrl": "https://www.mp4upload.com/embed-jranlzg5y5e4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wil4j1tyyk57",
-          "embedUrl": "https://www.mp4upload.com/embed-wil4j1tyyk57.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzYflFJzpWNT2632Om1xCCtLt6K2F68AtfAjiEE1zTqB9GvYJjNYuVXy8dzSYgKHMujlj180g8qxeyLE9IhAhkWDtLqFsRmFb6LQcpO7GCIprUymzfKvD5jRr41sZwpqhhUBp36",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzYflFJzpWNT2632Om1xCCtLt6K2F68AtfAjiEE1zTqB9GvYJjNYuVXy8dzSYgKHMujlj180g8qxeyLE9IhAhkWDtLqFsRmFb6LQcpO7GCIprUymzfKvD5jRr41sZwpqhhUBp36"
-        }
-      ]
-    },
-    {
-      "number": 15,
-      "title": "Bentrokan!",
-      "duration": "24m",
-      "synopsis": "Dibawa oleh Raiders ke lingkungan yang tidak diketahui, para Pembersih berjuang untuk hidup mereka, dan Zodyl mengajukan tawaran kepada Rudo.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/1Qzvoq3MddBP6GigTKgHxp4l3pS.jpg",
-      "url": "https://www.mp4upload.com/embed-qts00sf7iffi.html",
-      "embedUrl": "https://www.mp4upload.com/embed-qts00sf7iffi.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/8d1f-1761525068974.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/8d1f-1761525068974.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qts00sf7iffi",
-          "embedUrl": "https://www.mp4upload.com/embed-qts00sf7iffi.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qd9m4jrwhefn",
-          "embedUrl": "https://www.mp4upload.com/embed-qd9m4jrwhefn.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/r9fwjfladx0e",
-          "embedUrl": "https://www.mp4upload.com/embed-r9fwjfladx0e.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxb1-Nomlpc63GtXcurV3CvlE_byOqMLA0yEZu4Y2d4XHS60l5Zp-Lcodrid3TAtCkMUaWhmXwnQL3bCkxpk-TpxyKFZ3M5d169w4DZ7FF3K08O4wIaknXlKSegiopqNRZe0aA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxb1-Nomlpc63GtXcurV3CvlE_byOqMLA0yEZu4Y2d4XHS60l5Zp-Lcodrid3TAtCkMUaWhmXwnQL3bCkxpk-TpxyKFZ3M5d169w4DZ7FF3K08O4wIaknXlKSegiopqNRZe0aA"
-        }
-      ]
-    },
-    {
-      "number": 16,
-      "title": "Berbakat dan Tidak",
-      "duration": "24m",
-      "synopsis": "Bundus menginterogasi para Santa sementara Zanka kesulitan mengimbangi Jabber yang bertenaga.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/tKw1vSpYAYgQGPjzLFUj2R8QBXp.jpg",
-      "url": "https://www.mp4upload.com/embed-jkd3xoismjfq.html",
-      "embedUrl": "https://www.mp4upload.com/embed-jkd3xoismjfq.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/cc34-1761524972700.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/cc34-1761524972700.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jkd3xoismjfq",
-          "embedUrl": "https://www.mp4upload.com/embed-jkd3xoismjfq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1fghd2t5k4m9",
-          "embedUrl": "https://www.mp4upload.com/embed-1fghd2t5k4m9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3btoa61iqv6k",
-          "embedUrl": "https://www.mp4upload.com/embed-3btoa61iqv6k.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy0vVwuPvMh1wHYC5lxv49vSsthXymo70VfT6A8wE9ZLf3PXPC7A85xisroqJSZ8KIOym-HizE-UYdIw0sMi_F62U6fR8J1Fa8Yh_3KiMS4HSmtK3VDZhFE3Z2jWpzjy6qIbWwk",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy0vVwuPvMh1wHYC5lxv49vSsthXymo70VfT6A8wE9ZLf3PXPC7A85xisroqJSZ8KIOym-HizE-UYdIw0sMi_F62U6fR8J1Fa8Yh_3KiMS4HSmtK3VDZhFE3Z2jWpzjy6qIbWwk"
-        }
-      ]
-    },
-    {
-      "number": 17,
-      "title": "Kenangan yang Biasa-Biasa Saja",
-      "duration": "24m",
-      "synopsis": "Zanka merenungkan titik balik di masa lalunya yang membawanya ke posisinya saat ini.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/bgZMvarva22hUXqCF5tG2JmB0KK.jpg",
-      "url": "https://www.mp4upload.com/embed-ry6r1d1vcxzs.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ry6r1d1vcxzs.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/2d9a-1763203622120.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/2d9a-1763203622120.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ry6r1d1vcxzs",
-          "embedUrl": "https://www.mp4upload.com/embed-ry6r1d1vcxzs.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8d1ehi7mlgaw",
-          "embedUrl": "https://www.mp4upload.com/embed-8d1ehi7mlgaw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ulcsp7zunny0",
-          "embedUrl": "https://www.mp4upload.com/embed-ulcsp7zunny0.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw_5WIqLwOyiKVdVzt7F3q382azxOpiXpPKIXPkOqQiNNUyokaS66GIy75feuvIHSj7F5LGd9Pmty1J4SqQAZG-DeprRS_jsbHPTRqxSLWSFp1GG1KMUi0cD68VuklWQcdnz0rS",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw_5WIqLwOyiKVdVzt7F3q382azxOpiXpPKIXPkOqQiNNUyokaS66GIy75feuvIHSj7F5LGd9Pmty1J4SqQAZG-DeprRS_jsbHPTRqxSLWSFp1GG1KMUi0cD68VuklWQcdnz0rS"
-        }
-      ]
-    },
-    {
-      "number": 18,
-      "title": "Oh Zap, Tas Jinjing Sah",
-      "duration": "24m",
-      "synopsis": "Saat konflik Raiders-Cleaners terus berlanjut, pertarungan antara Riyo dan Noerde semakin memanas.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/o4Ikkls2J1Kc52AU3tj0DcP09Q7.jpg",
-      "url": "https://www.mp4upload.com/embed-0ymaa2k8zvjq.html",
-      "embedUrl": "https://www.mp4upload.com/embed-0ymaa2k8zvjq.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/3dee-1763020155613.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/3dee-1763020155613.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0ymaa2k8zvjq",
-          "embedUrl": "https://www.mp4upload.com/embed-0ymaa2k8zvjq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2jbgbpbku9fv",
-          "embedUrl": "https://www.mp4upload.com/embed-2jbgbpbku9fv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n0okoondbo68",
-          "embedUrl": "https://www.mp4upload.com/embed-n0okoondbo68.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyWnl9_XPsaZg0soKnlNo4k07ftZWs-VUWlJutV46qufOVpIaSZrzUV7ZIMzCK562HCy6-Sk-zgEKIbNJhM3blR3WHqsPer7ShrZy1qvcatTUtdLm_59KYK7b0VEU2-7Vg1SYbK",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyWnl9_XPsaZg0soKnlNo4k07ftZWs-VUWlJutV46qufOVpIaSZrzUV7ZIMzCK562HCy6-Sk-zgEKIbNJhM3blR3WHqsPer7ShrZy1qvcatTUtdLm_59KYK7b0VEU2-7Vg1SYbK"
-        }
-      ]
-    },
-    {
-      "number": 19,
-      "title": "Seri Penjaga",
-      "duration": "24m",
-      "synopsis": "Zodyl mengungkapkan rencananya untuk mencapai Sphere, dan Pembersih lainnya bereaksi terhadap keadaan mereka saat ini.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/bHM5XVcofXakYQxAqj8wcK1ng1P.jpg",
-      "url": "https://www.mp4upload.com/embed-qvhoxi1pt2q4.html",
-      "embedUrl": "https://www.mp4upload.com/embed-qvhoxi1pt2q4.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/7634-1765822820962.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/7634-1765822820962.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qvhoxi1pt2q4",
-          "embedUrl": "https://www.mp4upload.com/embed-qvhoxi1pt2q4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tan8gcb9u5rq",
-          "embedUrl": "https://www.mp4upload.com/embed-tan8gcb9u5rq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ima7bfzzk1vm",
-          "embedUrl": "https://www.mp4upload.com/embed-ima7bfzzk1vm.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwpU83yqzILvxrNU5wE-n-yTZaOy1mLhAS18gIHXQW3wWSaYTSEsAgePGFZCUo3t9SgTRET2ga5mmw-xOduYu3QjYm7giMmMxbwl5O2emu_mRcxyFl_8q-JVM7ZWOMHNvs-__E7",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpU83yqzILvxrNU5wE-n-yTZaOy1mLhAS18gIHXQW3wWSaYTSEsAgePGFZCUo3t9SgTRET2ga5mmw-xOduYu3QjYm7giMmMxbwl5O2emu_mRcxyFl_8q-JVM7ZWOMHNvs-__E7"
-        }
-      ]
-    },
-    {
-      "number": 20,
-      "title": "Bendera",
-      "duration": "24m",
-      "synopsis": "Saat pertempuran mencapai klimaks, Enjin berusaha menyatukan timnya, dan Zodyl menyampaikan permohonan terakhirnya kepada Rudo.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/yg7Czklh7ZMyMy15IGvj2tS5J7R.jpg",
-      "url": "https://www.mp4upload.com/embed-silll43nnx7w.html",
-      "embedUrl": "https://www.mp4upload.com/embed-silll43nnx7w.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/d6d3-1765822772788.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/d6d3-1765822772788.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/silll43nnx7w",
-          "embedUrl": "https://www.mp4upload.com/embed-silll43nnx7w.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/93c9jik46rnl",
-          "embedUrl": "https://www.mp4upload.com/embed-93c9jik46rnl.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/xm2nuucufqpe",
-          "embedUrl": "https://www.mp4upload.com/embed-xm2nuucufqpe.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwY4QSMpVwZ10JncVBZFSvA6PuBJqExVCquMHUc3ACnl9t_0_3BrYdD-Le7OlRCIxA3uY0SXhSuZ5yCSM4LoHoGPDWsOVvwEBLS_seNJTkNEM8PIqs2a7Uq3I089b8U3dLw1XM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwY4QSMpVwZ10JncVBZFSvA6PuBJqExVCquMHUc3ACnl9t_0_3BrYdD-Le7OlRCIxA3uY0SXhSuZ5yCSM4LoHoGPDWsOVvwEBLS_seNJTkNEM8PIqs2a7Uq3I089b8U3dLw1XM"
-        }
-      ]
-    },
-    {
-      "number": 21,
-      "title": "Berlomba Melawan Waktu",
-      "duration": "24m",
-      "synopsis": "Diasingkan dari rumahnya, Rudo berusaha membalas dendam pada mereka yang bertanggung jawab. Tapi pertama-tama, dia harus bertahan hidup di gurun pasir.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/c1t00n7NQBuYhAgUCzhtEoucELt.jpg",
-      "url": "https://www.mp4upload.com/embed-4qvmf8f9a6qr.html",
-      "embedUrl": "https://www.mp4upload.com/embed-4qvmf8f9a6qr.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/90de-1765822732689.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/90de-1765822732689.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4qvmf8f9a6qr",
-          "embedUrl": "https://www.mp4upload.com/embed-4qvmf8f9a6qr.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gi6asisgmxdp",
-          "embedUrl": "https://www.mp4upload.com/embed-gi6asisgmxdp.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sozh4htkidrp",
-          "embedUrl": "https://www.mp4upload.com/embed-sozh4htkidrp.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwLlQKDH2DO50_xaweiZm_iKaQ8_e86zzqQn2FmIppGM819x3uN64kYnBznBfbYZMykogi4xp1ahxGmLwdjdKWZLGFwC-HWXOKmpRq9WufK81MydxI7panqUmrUeYNGLLu7KNDe",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwLlQKDH2DO50_xaweiZm_iKaQ8_e86zzqQn2FmIppGM819x3uN64kYnBznBfbYZMykogi4xp1ahxGmLwdjdKWZLGFwC-HWXOKmpRq9WufK81MydxI7panqUmrUeYNGLLu7KNDe"
-        }
-      ]
-    },
-    {
-      "number": 22,
-      "title": "Kekuatan Perlindungan",
-      "duration": "24m",
-      "synopsis": "Noerde melakukan segala yang dia bisa untuk mencegah kru pembersih melarikan diri sebelum mereka melintasi perbatasan dengan alat sembarangan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/2In8eyBswA8ZqgGYxNcTqXserAr.jpg",
-      "url": "https://www.mp4upload.com/embed-bvfs228a8ib1.html",
-      "embedUrl": "https://www.mp4upload.com/embed-bvfs228a8ib1.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/1ca1-1765822689209.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/1ca1-1765822689209.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bvfs228a8ib1",
-          "embedUrl": "https://www.mp4upload.com/embed-bvfs228a8ib1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ak84bxukxlqf",
-          "embedUrl": "https://www.mp4upload.com/embed-ak84bxukxlqf.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/p0shhlin3mfe",
-          "embedUrl": "https://www.mp4upload.com/embed-p0shhlin3mfe.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwpK_HGx0gEVwf0tgf03QA_2X2NjB8Y_s8-f97kigpU1jCEwtsBof3BVgYs69qqChd4W3dldqWYrxxg5YEJcwqzwAk9KEMImxkJfCpo2-2Q8BZ1Qtb4-vif4RHKOHNDn6U-cOK1",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpK_HGx0gEVwf0tgf03QA_2X2NjB8Y_s8-f97kigpU1jCEwtsBof3BVgYs69qqChd4W3dldqWYrxxg5YEJcwqzwAk9KEMImxkJfCpo2-2Q8BZ1Qtb4-vif4RHKOHNDn6U-cOK1"
-        }
-      ]
-    },
-    {
-      "number": 23,
-      "title": "Pria Yang Akan Menjadi Lebih Kuat",
-      "duration": "23m",
-      "synopsis": "Saat para Pembersih mengambil tindakan setelah pertempuran, Zanka yang sedang dalam masa pemulihan menerima kabar mengejutkan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/tfk85anbQEgvBsR068Q2AbrVdvN.jpg",
-      "url": "https://www.mp4upload.com/embed-vbpxmdk8tb6j.html",
-      "embedUrl": "https://www.mp4upload.com/embed-vbpxmdk8tb6j.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/b6c0-1776403379440.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/b6c0-1776403379440.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vbpxmdk8tb6j",
-          "embedUrl": "https://www.mp4upload.com/embed-vbpxmdk8tb6j.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2o27cv99o3ah",
-          "embedUrl": "https://www.mp4upload.com/embed-2o27cv99o3ah.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/01ex7sfcdq78",
-          "embedUrl": "https://www.mp4upload.com/embed-01ex7sfcdq78.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzILSFyrpdiuNavSxcdH9sMlUmlAYzeNSTOfDe50_7s9As_Bs76uM87mS3H-WBIrSEC-wYDO_veRT8Y3X3uOK3OyhnuKc9iDhQ1FTEjIKqr2Ctxa7LFHPcHd1Ms3OcY0Ot3JQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzILSFyrpdiuNavSxcdH9sMlUmlAYzeNSTOfDe50_7s9As_Bs76uM87mS3H-WBIrSEC-wYDO_veRT8Y3X3uOK3OyhnuKc9iDhQ1FTEjIKqr2Ctxa7LFHPcHd1Ms3OcY0Ot3JQ"
-        }
-      ]
-    },
-    {
-      "number": 24,
-      "title": "Karyawisata",
-      "duration": "23m",
-      "synopsis": "Rudo dan anak Pembersih lainnya melakukan perjalanan ke Kota Kanvas sementara Corvus menjamu beberapa tamu yang tidak diinginkan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/eEtcfbX2hATG14Qv29DmpIBF8PT.jpg",
-      "url": "https://www.mp4upload.com/embed-ufth8w28chm1.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ufth8w28chm1.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/8e41-1776403506309.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/8e41-1776403506309.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ufth8w28chm1",
-          "embedUrl": "https://www.mp4upload.com/embed-ufth8w28chm1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1dnfjat99vr7",
-          "embedUrl": "https://www.mp4upload.com/embed-1dnfjat99vr7.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qr44e08j35jn",
-          "embedUrl": "https://www.mp4upload.com/embed-qr44e08j35jn.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyJFoyBvCUvYUD2b2leEuY7_gjtfHKYvo81fi5DHexM0vM_xPHIrKOcRJKg5LwsxIg9CgPSrQ9YuUDLqGT8RSBcDR5IvhP84mh2732C8X1iydCu1A2ff167NHiD-eqY9b5mOy5c",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyJFoyBvCUvYUD2b2leEuY7_gjtfHKYvo81fi5DHexM0vM_xPHIrKOcRJKg5LwsxIg9CgPSrQ9YuUDLqGT8RSBcDR5IvhP84mh2732C8X1iydCu1A2ff167NHiD-eqY9b5mOy5c"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx6JI4KHnolXAXMt4i0-06DkvMZ5EYgx5WDG8tlQKlI_iri3NncUwIBVTx6m_aAV6_otTogtpwDONYQy0ku2c2ZodQpv7nReKsdX-uLfEs-xGgIg_kU_awhP6RiAxWlwrVaZBC0",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx6JI4KHnolXAXMt4i0-06DkvMZ5EYgx5WDG8tlQKlI_iri3NncUwIBVTx6m_aAV6_otTogtpwDONYQy0ku2c2ZodQpv7nReKsdX-uLfEs-xGgIg_kU_awhP6RiAxWlwrVaZBC0"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Yang Dihuni",
+   "duration": "24m",
+   "synopsis": "Dilemparkan ke dalam Lubang, Rudo diselamatkan oleh Enjin misterius yang mungkin tidak memikirkan kepentingan terbaiknya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/bx5BDggucxheJqYfmMYzNRU3zfx.jpg",
+   "url": "https://www.mp4upload.com/embed-vzdkc53zhvzz.html",
+   "embedUrl": "https://www.mp4upload.com/embed-vzdkc53zhvzz.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/2949-1761525505687.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/2949-1761525505687.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vzdkc53zhvzz",
+     "embedUrl": "https://www.mp4upload.com/embed-vzdkc53zhvzz.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9dnu39fy5duh",
+     "embedUrl": "https://www.mp4upload.com/embed-9dnu39fy5duh.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/cpqzdxwsu08s",
+     "embedUrl": "https://www.mp4upload.com/embed-cpqzdxwsu08s.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzcN6q2Qe8nGcJHg8Lwl4183AMJPeyYaMWhys5CTINEERTJyr1YZnaffrZxti1iJKGNPI4SUxf-PnSeb7gH6WD-PFpne-3O26YFSTFPMrue8uY2WpB9m28nX6TcYagirBDKQ3th",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzcN6q2Qe8nGcJHg8Lwl4183AMJPeyYaMWhys5CTINEERTJyr1YZnaffrZxti1iJKGNPI4SUxf-PnSeb7gH6WD-PFpne-3O26YFSTFPMrue8uY2WpB9m28nX6TcYagirBDKQ3th"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Tanah",
+   "duration": "24m",
+   "synopsis": "Enjin adalah Pemberi, makhluk yang dapat memberi kehidupan pada sesuatu dan mengeluarkan kekuatannya. Ludo, yang juga telah menyadari kekuatannya sebagai Pemberi, dibina oleh Enjin untuk bergabung dengan organisasi bernama Pembersih, yang berperang melawan Binatang Berbintik yang lahir dari sampah. Ludo menerima tawaran tersebut untuk mencari cara kembali ke Dunia Surgawi tempat dia tinggal sampai sekarang, namun tiba-tiba dia bertengkar dengan pelatihnya, Zanca.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/bmWMdGBlTLKOwbX7d5EQiOZBtFX.jpg",
+   "url": "https://www.mp4upload.com/embed-ha623rpsai9g.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ha623rpsai9g.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/c8cc-1761525483359.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/c8cc-1761525483359.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ha623rpsai9g",
+     "embedUrl": "https://www.mp4upload.com/embed-ha623rpsai9g.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/cg3lig9avcga",
+     "embedUrl": "https://www.mp4upload.com/embed-cg3lig9avcga.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyG62oQekvFaFhyL5bwt9MIUODUr5VI6qhZFHFOCA5bDYBLiH9vdqBSFWoOY9sFiDe8qqEAMNuuIgfo5M3tmfCDMB4wdtViOL6FFY_8yuX0JtPUPZAaj0BW3WT6X0YZfNkNAm8h",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyG62oQekvFaFhyL5bwt9MIUODUr5VI6qhZFHFOCA5bDYBLiH9vdqBSFWoOY9sFiDe8qqEAMNuuIgfo5M3tmfCDMB4wdtViOL6FFY_8yuX0JtPUPZAaj0BW3WT6X0YZfNkNAm8h"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Markas Besar yang Lebih Bersih",
+   "duration": "24m",
+   "synopsis": "Setelah diperkenalkan ke Cleaner HQ, Rudo mengikuti Riyo dalam pekerjaannya untuk mempelajari bisnis tersebut.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/7Y3O7q3mOt9f4FSChUIFyAZyRGa.jpg",
+   "url": "https://www.mp4upload.com/embed-zmdrx3jlqjce.html",
+   "embedUrl": "https://www.mp4upload.com/embed-zmdrx3jlqjce.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/bf8f-1761525462676.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/bf8f-1761525462676.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zmdrx3jlqjce",
+     "embedUrl": "https://www.mp4upload.com/embed-zmdrx3jlqjce.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hlo88776pj6e",
+     "embedUrl": "https://www.mp4upload.com/embed-hlo88776pj6e.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyu4R2Wy5i7m55cZ9-FiCOA-txq27FIQBm9rShBpXC3BE-wuGpwXO9p0ML13McacVVi4YRHvWsk4fdvL1hMdfB87_wdHHu8Xcd3trXgSHS96mSV2A2IDdqeIAuQePnqwx8WfDM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyu4R2Wy5i7m55cZ9-FiCOA-txq27FIQBm9rShBpXC3BE-wuGpwXO9p0ML13McacVVi4YRHvWsk4fdvL1hMdfB87_wdHHu8Xcd3trXgSHS96mSV2A2IDdqeIAuQePnqwx8WfDM"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "perampok",
+   "duration": "24m",
+   "synopsis": "Para Pembersih menjalankan tugas untuk menyelamatkan Sphereite lain yang selamat dari kejatuhan. Rudo ikut serta untuk mempelajari lebih lanjut.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ztEDVMzddKRUQtvExgKaOVd8pHw.jpg",
+   "url": "https://www.mp4upload.com/embed-s3tm7xivcrm1.html",
+   "embedUrl": "https://www.mp4upload.com/embed-s3tm7xivcrm1.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/341a-1761525391617.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/341a-1761525391617.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/s3tm7xivcrm1",
+     "embedUrl": "https://www.mp4upload.com/embed-s3tm7xivcrm1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4ybl3f5ae9hm",
+     "embedUrl": "https://www.mp4upload.com/embed-4ybl3f5ae9hm.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwaADGlKeTnCxccI-zy9NnrdRvowsR_NU2QyrlVudiRyFHPdMLIvUr-L3N0hNiWaF0W5VSwjPxDKCUDE-lulz1Cdwk7llfSAmsDcrm3WclhQxPxa1NBtpi6Mfn8kEst-Lk39wJS",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwaADGlKeTnCxccI-zy9NnrdRvowsR_NU2QyrlVudiRyFHPdMLIvUr-L3N0hNiWaF0W5VSwjPxDKCUDE-lulz1Cdwk7llfSAmsDcrm3WclhQxPxa1NBtpi6Mfn8kEst-Lk39wJS"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Satu Pukulan Bagus!!",
+   "duration": "24m",
+   "synopsis": "Ketika pekerjaannya menjadi sangat tidak beres, Rudo mendapati dirinya berhadapan dengan Raider tanpa ampun bernama Jabber.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/eWgtva5EavsnGIf3fRZD6Lxj7ge.jpg",
+   "url": "https://www.mp4upload.com/embed-sskqvhyxs95q.html",
+   "embedUrl": "https://www.mp4upload.com/embed-sskqvhyxs95q.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/a238-1761525372406.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/a238-1761525372406.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/sskqvhyxs95q",
+     "embedUrl": "https://www.mp4upload.com/embed-sskqvhyxs95q.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/torqdat05zl1",
+     "embedUrl": "https://www.mp4upload.com/embed-torqdat05zl1.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzaxB4A9MRX-v7H6QgA79FZuo6MCPZLyOvh5QzjF4EIV9LdL2g539chLKnbzi0wtGAth5CxKO3fh-yasyqd8UxeI5XaNbteEkPxxsNNui1GiIT1pKxhcKAnbXi7AWoazyV_2cU",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzaxB4A9MRX-v7H6QgA79FZuo6MCPZLyOvh5QzjF4EIV9LdL2g539chLKnbzi0wtGAth5CxKO3fh-yasyqd8UxeI5XaNbteEkPxxsNNui1GiIT1pKxhcKAnbXi7AWoazyV_2cU"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Skor yang Harus Diselesaikan",
+   "duration": "24m",
+   "synopsis": "Jabber menerapkan strategi baru untuk menembus pertahanan Rudo, dan sekutu lainnya ikut bergabung.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ne5S6caYYa5hr3yuZR9ZkmPQ9qn.jpg",
+   "url": "https://www.mp4upload.com/embed-0tc95u1oyp0j.html",
+   "embedUrl": "https://www.mp4upload.com/embed-0tc95u1oyp0j.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/d2e4-1761525349167.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/d2e4-1761525349167.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0tc95u1oyp0j",
+     "embedUrl": "https://www.mp4upload.com/embed-0tc95u1oyp0j.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7444uwatq22o",
+     "embedUrl": "https://www.mp4upload.com/embed-7444uwatq22o.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzU0NEuCAVlGXlYBp4ljKkB1nkjk6BoLOl7Sgjm-zYZAMRM2GICuLrLnEwzF6kKWFxYQ4MOl79Pe4tQOXIzh-rsxKrIMUeQJBP75N1NjTT6s-mopynqYHWcPttwQ6Z1hqwncVq_",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzU0NEuCAVlGXlYBp4ljKkB1nkjk6BoLOl7Sgjm-zYZAMRM2GICuLrLnEwzF6kKWFxYQ4MOl79Pe4tQOXIzh-rsxKrIMUeQJBP75N1NjTT6s-mopynqYHWcPttwQ6Z1hqwncVq_"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Bergerak Maju",
+   "duration": "24m",
+   "synopsis": "Rudo menghadapi dampak emosional dari pertarungan Jabber dan mendapat petunjuk baru untuk kembali ke Sphere.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/3caLcoFAgTPEA4QDMxJWUFIFR6g.jpg",
+   "url": "https://www.mp4upload.com/embed-d2ahtma2y13g.html",
+   "embedUrl": "https://www.mp4upload.com/embed-d2ahtma2y13g.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/b78e-1761525326574.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/b78e-1761525326574.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/d2ahtma2y13g",
+     "embedUrl": "https://www.mp4upload.com/embed-d2ahtma2y13g.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/c2naclkjk476",
+     "embedUrl": "https://www.mp4upload.com/embed-c2naclkjk476.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwpHAFhfQ7ZNA6uSHksnLh6tHBN2HsWebtXpt6Ty3y9SSfvoLKNWVHAfsI3I3PeIFqCmo0ziGB5ZhFYQwHZq8eCiEvXEs6HquXnVOdqT83RieayR3ArZO1HtkG1aDjHXiXObmI",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpHAFhfQ7ZNA6uSHksnLh6tHBN2HsWebtXpt6Ty3y9SSfvoLKNWVHAfsI3I3PeIFqCmo0ziGB5ZhFYQwHZq8eCiEvXEs6HquXnVOdqT83RieayR3ArZO1HtkG1aDjHXiXObmI"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Kota Grafiti",
+   "duration": "24m",
+   "synopsis": "Untuk mendapatkan \"mantra\" untuk misi berikutnya, para Pembersih pergi ke Kota Canvas, tempat mereka menemukan penemuan tragis.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qJ4aOklpW9t9HLltLo8y3HthOZL.jpg",
+   "url": "https://www.mp4upload.com/embed-agibod2djw9c.html",
+   "embedUrl": "https://www.mp4upload.com/embed-agibod2djw9c.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/14a5-1761525296718.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/14a5-1761525296718.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/agibod2djw9c",
+     "embedUrl": "https://www.mp4upload.com/embed-agibod2djw9c.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/euu3q4ipth6o",
+     "embedUrl": "https://www.mp4upload.com/embed-euu3q4ipth6o.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxZPOKVw-T187aLOHo-nOGzlld1izIVPGhhJ7K0wDVwjt9kbQ5KmWtWZoTj4U_9IonK_hzt_e8znctYVj_73UmoErwHnuLB4eSjGRWIM_7LTxrTlTdmnjgyFMIVcNznKkbO0Yg",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxZPOKVw-T187aLOHo-nOGzlld1izIVPGhhJ7K0wDVwjt9kbQ5KmWtWZoTj4U_9IonK_hzt_e8znctYVj_73UmoErwHnuLB4eSjGRWIM_7LTxrTlTdmnjgyFMIVcNznKkbO0Yg"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Penta: Gurun Tanah Tak Bertuan",
+   "duration": "24m",
+   "synopsis": "Setelah perlengkapan mereka selesai, para kru menuju ke No Man's Land, Penta, untuk mendapatkan petunjuk tentang Sphere.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/e2iniIW4GZOfpzsYm3Gs9V3rrTa.jpg",
+   "url": "https://www.mp4upload.com/embed-fuzap7eqwa4n.html",
+   "embedUrl": "https://www.mp4upload.com/embed-fuzap7eqwa4n.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/daea-1761525278041.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/daea-1761525278041.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fuzap7eqwa4n",
+     "embedUrl": "https://www.mp4upload.com/embed-fuzap7eqwa4n.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/craod5x9qi3h",
+     "embedUrl": "https://www.mp4upload.com/embed-craod5x9qi3h.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx13JH8kM5RnQTKgIRo0H31z3RZCu5GneXPAvfhRN52rA4vFkxJLAHlOrNjobkTMS3I-yy_kb_5R8lD1McU3gNKK0Y4GVohacWAgzmZoFo5dJpJKWkp24FaNy8ipL3z8uKCTQhx",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx13JH8kM5RnQTKgIRo0H31z3RZCu5GneXPAvfhRN52rA4vFkxJLAHlOrNjobkTMS3I-yy_kb_5R8lD1McU3gNKK0Y4GVohacWAgzmZoFo5dJpJKWkp24FaNy8ipL3z8uKCTQhx"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Keramahan Amo",
+   "duration": "24m",
+   "synopsis": "Seorang wanita misterius yang tinggal di No Man's Land menantang kru dari sudut yang tidak terduga.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/a8FkL2y74TlH8T7FroXRVPn2O9a.jpg",
+   "url": "https://www.mp4upload.com/embed-gyrd3itx7z2u.html",
+   "embedUrl": "https://www.mp4upload.com/embed-gyrd3itx7z2u.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/665b-1761525259087.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/665b-1761525259087.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gyrd3itx7z2u",
+     "embedUrl": "https://www.mp4upload.com/embed-gyrd3itx7z2u.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/us3oxpea7uz6",
+     "embedUrl": "https://www.mp4upload.com/embed-us3oxpea7uz6.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwhHSDhFJsPffPEQCfRzzuv9wB8mHSBB-m0CoBpSmSyLuIWDfo2pyEOTcFejz8eme3V_Ram9NJqPj0hORZGXGU8Vwp5fAuN3RdyTLsiyMtIL547F9iCrs0WTMCSfAwGHu9vH61t",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwhHSDhFJsPffPEQCfRzzuv9wB8mHSBB-m0CoBpSmSyLuIWDfo2pyEOTcFejz8eme3V_Ram9NJqPj0hORZGXGU8Vwp5fAuN3RdyTLsiyMtIL547F9iCrs0WTMCSfAwGHu9vH61t"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Sesuatu Seperti Kutukan",
+   "duration": "24m",
+   "synopsis": "Tamsy dan Zanka berjuang menyelamatkan sekutu mereka yang ditawan. Setelah kejadian itu, Rudo mendapat reaksi yang tidak terduga.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/iM9y3lJYQXifyvu9NPZIXW1qKGk.jpg",
+   "url": "https://www.mp4upload.com/embed-8uub21mhcvn2.html",
+   "embedUrl": "https://www.mp4upload.com/embed-8uub21mhcvn2.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/cd5f-1761525240901.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/cd5f-1761525240901.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8uub21mhcvn2",
+     "embedUrl": "https://www.mp4upload.com/embed-8uub21mhcvn2.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/t5hx1rcxtc9x",
+     "embedUrl": "https://www.mp4upload.com/embed-t5hx1rcxtc9x.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zefitt6i45g3",
+     "embedUrl": "https://www.mp4upload.com/embed-zefitt6i45g3.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy9QBz-Xwy3hLWEDuShrugmIkC9W86oH1grWM65lSh1JzX_x6zXSudFgQo-h3zeGzXqsSLTi6WuAP9Q26sDS4oseDbYgtfuKcfCLDBBNV7YN9IflxZuGbd5i2KLsDJ2xVU2nNo",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy9QBz-Xwy3hLWEDuShrugmIkC9W86oH1grWM65lSh1JzX_x6zXSudFgQo-h3zeGzXqsSLTi6WuAP9Q26sDS4oseDbYgtfuKcfCLDBBNV7YN9IflxZuGbd5i2KLsDJ2xVU2nNo"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Tatapan Kosong",
+   "duration": "24m",
+   "synopsis": "Amo bercerita tentang bagaimana dia datang ke menara dan tentang \"malaikat\" yang datang mengunjunginya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/bf1akAaPwfA8X5s2rVBwXj6Fl4I.jpg",
+   "url": "https://www.mp4upload.com/embed-3in6hjvqu2sh.html",
+   "embedUrl": "https://www.mp4upload.com/embed-3in6hjvqu2sh.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/10ba-1761525226407.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/10ba-1761525226407.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3in6hjvqu2sh",
+     "embedUrl": "https://www.mp4upload.com/embed-3in6hjvqu2sh.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/kff9dy5rz9z8",
+     "embedUrl": "https://www.mp4upload.com/embed-kff9dy5rz9z8.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/6ol8tv8j7m3t",
+     "embedUrl": "https://www.mp4upload.com/embed-6ol8tv8j7m3t.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw74N_H5dmR8XOUrDaCKt1YqnajfaCsC-e5uaYmZjuxpqwArU5DKB4r5Q7JISYet2LrPBZmQhrRfF88xO-PyaL0ExwHmNAyCZD0Bsf3HIPL7WG3UVoGzmAgnBTm-J8gIBUB_TDi",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw74N_H5dmR8XOUrDaCKt1YqnajfaCsC-e5uaYmZjuxpqwArU5DKB4r5Q7JISYet2LrPBZmQhrRfF88xO-PyaL0ExwHmNAyCZD0Bsf3HIPL7WG3UVoGzmAgnBTm-J8gIBUB_TDi"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Badai Sebelum Badai",
+   "duration": "24m",
+   "synopsis": "Setelah kembali dari Penta No Man's Land, Rudo dan para Pembersih menghadapi serangkaian ancaman baru.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/efY8OZLlkjYZTXap0CQzXlUkVyH.jpg",
+   "url": "https://www.mp4upload.com/embed-zwkdcnuhcyl1.html",
+   "embedUrl": "https://www.mp4upload.com/embed-zwkdcnuhcyl1.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/d44f-1761525210491.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/d44f-1761525210491.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zwkdcnuhcyl1",
+     "embedUrl": "https://www.mp4upload.com/embed-zwkdcnuhcyl1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/jranlzg5y5e4",
+     "embedUrl": "https://www.mp4upload.com/embed-jranlzg5y5e4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wil4j1tyyk57",
+     "embedUrl": "https://www.mp4upload.com/embed-wil4j1tyyk57.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzYflFJzpWNT2632Om1xCCtLt6K2F68AtfAjiEE1zTqB9GvYJjNYuVXy8dzSYgKHMujlj180g8qxeyLE9IhAhkWDtLqFsRmFb6LQcpO7GCIprUymzfKvD5jRr41sZwpqhhUBp36",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzYflFJzpWNT2632Om1xCCtLt6K2F68AtfAjiEE1zTqB9GvYJjNYuVXy8dzSYgKHMujlj180g8qxeyLE9IhAhkWDtLqFsRmFb6LQcpO7GCIprUymzfKvD5jRr41sZwpqhhUBp36"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Bentrokan!",
+   "duration": "24m",
+   "synopsis": "Dibawa oleh Raiders ke lingkungan yang tidak diketahui, para Pembersih berjuang untuk hidup mereka, dan Zodyl mengajukan tawaran kepada Rudo.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/1Qzvoq3MddBP6GigTKgHxp4l3pS.jpg",
+   "url": "https://www.mp4upload.com/embed-qts00sf7iffi.html",
+   "embedUrl": "https://www.mp4upload.com/embed-qts00sf7iffi.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/8d1f-1761525068974.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/8d1f-1761525068974.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qts00sf7iffi",
+     "embedUrl": "https://www.mp4upload.com/embed-qts00sf7iffi.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qd9m4jrwhefn",
+     "embedUrl": "https://www.mp4upload.com/embed-qd9m4jrwhefn.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/r9fwjfladx0e",
+     "embedUrl": "https://www.mp4upload.com/embed-r9fwjfladx0e.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxb1-Nomlpc63GtXcurV3CvlE_byOqMLA0yEZu4Y2d4XHS60l5Zp-Lcodrid3TAtCkMUaWhmXwnQL3bCkxpk-TpxyKFZ3M5d169w4DZ7FF3K08O4wIaknXlKSegiopqNRZe0aA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxb1-Nomlpc63GtXcurV3CvlE_byOqMLA0yEZu4Y2d4XHS60l5Zp-Lcodrid3TAtCkMUaWhmXwnQL3bCkxpk-TpxyKFZ3M5d169w4DZ7FF3K08O4wIaknXlKSegiopqNRZe0aA"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Berbakat dan Tidak",
+   "duration": "24m",
+   "synopsis": "Bundus menginterogasi para Santa sementara Zanka kesulitan mengimbangi Jabber yang bertenaga.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/tKw1vSpYAYgQGPjzLFUj2R8QBXp.jpg",
+   "url": "https://www.mp4upload.com/embed-jkd3xoismjfq.html",
+   "embedUrl": "https://www.mp4upload.com/embed-jkd3xoismjfq.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/cc34-1761524972700.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/cc34-1761524972700.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/jkd3xoismjfq",
+     "embedUrl": "https://www.mp4upload.com/embed-jkd3xoismjfq.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1fghd2t5k4m9",
+     "embedUrl": "https://www.mp4upload.com/embed-1fghd2t5k4m9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3btoa61iqv6k",
+     "embedUrl": "https://www.mp4upload.com/embed-3btoa61iqv6k.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy0vVwuPvMh1wHYC5lxv49vSsthXymo70VfT6A8wE9ZLf3PXPC7A85xisroqJSZ8KIOym-HizE-UYdIw0sMi_F62U6fR8J1Fa8Yh_3KiMS4HSmtK3VDZhFE3Z2jWpzjy6qIbWwk",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy0vVwuPvMh1wHYC5lxv49vSsthXymo70VfT6A8wE9ZLf3PXPC7A85xisroqJSZ8KIOym-HizE-UYdIw0sMi_F62U6fR8J1Fa8Yh_3KiMS4HSmtK3VDZhFE3Z2jWpzjy6qIbWwk"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Kenangan yang Biasa-Biasa Saja",
+   "duration": "24m",
+   "synopsis": "Zanka merenungkan titik balik di masa lalunya yang membawanya ke posisinya saat ini.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/bgZMvarva22hUXqCF5tG2JmB0KK.jpg",
+   "url": "https://www.mp4upload.com/embed-ry6r1d1vcxzs.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ry6r1d1vcxzs.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/2d9a-1763203622120.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/2d9a-1763203622120.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ry6r1d1vcxzs",
+     "embedUrl": "https://www.mp4upload.com/embed-ry6r1d1vcxzs.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8d1ehi7mlgaw",
+     "embedUrl": "https://www.mp4upload.com/embed-8d1ehi7mlgaw.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ulcsp7zunny0",
+     "embedUrl": "https://www.mp4upload.com/embed-ulcsp7zunny0.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw_5WIqLwOyiKVdVzt7F3q382azxOpiXpPKIXPkOqQiNNUyokaS66GIy75feuvIHSj7F5LGd9Pmty1J4SqQAZG-DeprRS_jsbHPTRqxSLWSFp1GG1KMUi0cD68VuklWQcdnz0rS",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw_5WIqLwOyiKVdVzt7F3q382azxOpiXpPKIXPkOqQiNNUyokaS66GIy75feuvIHSj7F5LGd9Pmty1J4SqQAZG-DeprRS_jsbHPTRqxSLWSFp1GG1KMUi0cD68VuklWQcdnz0rS"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Oh Zap, Tas Jinjing Sah",
+   "duration": "24m",
+   "synopsis": "Saat konflik Raiders-Cleaners terus berlanjut, pertarungan antara Riyo dan Noerde semakin memanas.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/o4Ikkls2J1Kc52AU3tj0DcP09Q7.jpg",
+   "url": "https://www.mp4upload.com/embed-0ymaa2k8zvjq.html",
+   "embedUrl": "https://www.mp4upload.com/embed-0ymaa2k8zvjq.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/3dee-1763020155613.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/3dee-1763020155613.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0ymaa2k8zvjq",
+     "embedUrl": "https://www.mp4upload.com/embed-0ymaa2k8zvjq.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2jbgbpbku9fv",
+     "embedUrl": "https://www.mp4upload.com/embed-2jbgbpbku9fv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n0okoondbo68",
+     "embedUrl": "https://www.mp4upload.com/embed-n0okoondbo68.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyWnl9_XPsaZg0soKnlNo4k07ftZWs-VUWlJutV46qufOVpIaSZrzUV7ZIMzCK562HCy6-Sk-zgEKIbNJhM3blR3WHqsPer7ShrZy1qvcatTUtdLm_59KYK7b0VEU2-7Vg1SYbK",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyWnl9_XPsaZg0soKnlNo4k07ftZWs-VUWlJutV46qufOVpIaSZrzUV7ZIMzCK562HCy6-Sk-zgEKIbNJhM3blR3WHqsPer7ShrZy1qvcatTUtdLm_59KYK7b0VEU2-7Vg1SYbK"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Seri Penjaga",
+   "duration": "24m",
+   "synopsis": "Zodyl mengungkapkan rencananya untuk mencapai Sphere, dan Pembersih lainnya bereaksi terhadap keadaan mereka saat ini.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/bHM5XVcofXakYQxAqj8wcK1ng1P.jpg",
+   "url": "https://www.mp4upload.com/embed-qvhoxi1pt2q4.html",
+   "embedUrl": "https://www.mp4upload.com/embed-qvhoxi1pt2q4.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/7634-1765822820962.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/7634-1765822820962.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qvhoxi1pt2q4",
+     "embedUrl": "https://www.mp4upload.com/embed-qvhoxi1pt2q4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/tan8gcb9u5rq",
+     "embedUrl": "https://www.mp4upload.com/embed-tan8gcb9u5rq.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ima7bfzzk1vm",
+     "embedUrl": "https://www.mp4upload.com/embed-ima7bfzzk1vm.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwpU83yqzILvxrNU5wE-n-yTZaOy1mLhAS18gIHXQW3wWSaYTSEsAgePGFZCUo3t9SgTRET2ga5mmw-xOduYu3QjYm7giMmMxbwl5O2emu_mRcxyFl_8q-JVM7ZWOMHNvs-__E7",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpU83yqzILvxrNU5wE-n-yTZaOy1mLhAS18gIHXQW3wWSaYTSEsAgePGFZCUo3t9SgTRET2ga5mmw-xOduYu3QjYm7giMmMxbwl5O2emu_mRcxyFl_8q-JVM7ZWOMHNvs-__E7"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "Bendera",
+   "duration": "24m",
+   "synopsis": "Saat pertempuran mencapai klimaks, Enjin berusaha menyatukan timnya, dan Zodyl menyampaikan permohonan terakhirnya kepada Rudo.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/yg7Czklh7ZMyMy15IGvj2tS5J7R.jpg",
+   "url": "https://www.mp4upload.com/embed-silll43nnx7w.html",
+   "embedUrl": "https://www.mp4upload.com/embed-silll43nnx7w.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/d6d3-1765822772788.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/d6d3-1765822772788.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/silll43nnx7w",
+     "embedUrl": "https://www.mp4upload.com/embed-silll43nnx7w.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/93c9jik46rnl",
+     "embedUrl": "https://www.mp4upload.com/embed-93c9jik46rnl.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/xm2nuucufqpe",
+     "embedUrl": "https://www.mp4upload.com/embed-xm2nuucufqpe.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwY4QSMpVwZ10JncVBZFSvA6PuBJqExVCquMHUc3ACnl9t_0_3BrYdD-Le7OlRCIxA3uY0SXhSuZ5yCSM4LoHoGPDWsOVvwEBLS_seNJTkNEM8PIqs2a7Uq3I089b8U3dLw1XM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwY4QSMpVwZ10JncVBZFSvA6PuBJqExVCquMHUc3ACnl9t_0_3BrYdD-Le7OlRCIxA3uY0SXhSuZ5yCSM4LoHoGPDWsOVvwEBLS_seNJTkNEM8PIqs2a7Uq3I089b8U3dLw1XM"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "title": "Berlomba Melawan Waktu",
+   "duration": "24m",
+   "synopsis": "Diasingkan dari rumahnya, Rudo berusaha membalas dendam pada mereka yang bertanggung jawab. Tapi pertama-tama, dia harus bertahan hidup di gurun pasir.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/c1t00n7NQBuYhAgUCzhtEoucELt.jpg",
+   "url": "https://www.mp4upload.com/embed-4qvmf8f9a6qr.html",
+   "embedUrl": "https://www.mp4upload.com/embed-4qvmf8f9a6qr.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/90de-1765822732689.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/90de-1765822732689.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4qvmf8f9a6qr",
+     "embedUrl": "https://www.mp4upload.com/embed-4qvmf8f9a6qr.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gi6asisgmxdp",
+     "embedUrl": "https://www.mp4upload.com/embed-gi6asisgmxdp.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/sozh4htkidrp",
+     "embedUrl": "https://www.mp4upload.com/embed-sozh4htkidrp.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwLlQKDH2DO50_xaweiZm_iKaQ8_e86zzqQn2FmIppGM819x3uN64kYnBznBfbYZMykogi4xp1ahxGmLwdjdKWZLGFwC-HWXOKmpRq9WufK81MydxI7panqUmrUeYNGLLu7KNDe",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwLlQKDH2DO50_xaweiZm_iKaQ8_e86zzqQn2FmIppGM819x3uN64kYnBznBfbYZMykogi4xp1ahxGmLwdjdKWZLGFwC-HWXOKmpRq9WufK81MydxI7panqUmrUeYNGLLu7KNDe"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "title": "Kekuatan Perlindungan",
+   "duration": "24m",
+   "synopsis": "Noerde melakukan segala yang dia bisa untuk mencegah kru pembersih melarikan diri sebelum mereka melintasi perbatasan dengan alat sembarangan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/2In8eyBswA8ZqgGYxNcTqXserAr.jpg",
+   "url": "https://www.mp4upload.com/embed-bvfs228a8ib1.html",
+   "embedUrl": "https://www.mp4upload.com/embed-bvfs228a8ib1.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/1ca1-1765822689209.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/1ca1-1765822689209.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bvfs228a8ib1",
+     "embedUrl": "https://www.mp4upload.com/embed-bvfs228a8ib1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ak84bxukxlqf",
+     "embedUrl": "https://www.mp4upload.com/embed-ak84bxukxlqf.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/p0shhlin3mfe",
+     "embedUrl": "https://www.mp4upload.com/embed-p0shhlin3mfe.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwpK_HGx0gEVwf0tgf03QA_2X2NjB8Y_s8-f97kigpU1jCEwtsBof3BVgYs69qqChd4W3dldqWYrxxg5YEJcwqzwAk9KEMImxkJfCpo2-2Q8BZ1Qtb4-vif4RHKOHNDn6U-cOK1",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpK_HGx0gEVwf0tgf03QA_2X2NjB8Y_s8-f97kigpU1jCEwtsBof3BVgYs69qqChd4W3dldqWYrxxg5YEJcwqzwAk9KEMImxkJfCpo2-2Q8BZ1Qtb4-vif4RHKOHNDn6U-cOK1"
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "title": "Pria Yang Akan Menjadi Lebih Kuat",
+   "duration": "23m",
+   "synopsis": "Saat para Pembersih mengambil tindakan setelah pertempuran, Zanka yang sedang dalam masa pemulihan menerima kabar mengejutkan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/tfk85anbQEgvBsR068Q2AbrVdvN.jpg",
+   "url": "https://www.mp4upload.com/embed-vbpxmdk8tb6j.html",
+   "embedUrl": "https://www.mp4upload.com/embed-vbpxmdk8tb6j.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/b6c0-1776403379440.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/b6c0-1776403379440.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vbpxmdk8tb6j",
+     "embedUrl": "https://www.mp4upload.com/embed-vbpxmdk8tb6j.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2o27cv99o3ah",
+     "embedUrl": "https://www.mp4upload.com/embed-2o27cv99o3ah.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/01ex7sfcdq78",
+     "embedUrl": "https://www.mp4upload.com/embed-01ex7sfcdq78.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzILSFyrpdiuNavSxcdH9sMlUmlAYzeNSTOfDe50_7s9As_Bs76uM87mS3H-WBIrSEC-wYDO_veRT8Y3X3uOK3OyhnuKc9iDhQ1FTEjIKqr2Ctxa7LFHPcHd1Ms3OcY0Ot3JQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzILSFyrpdiuNavSxcdH9sMlUmlAYzeNSTOfDe50_7s9As_Bs76uM87mS3H-WBIrSEC-wYDO_veRT8Y3X3uOK3OyhnuKc9iDhQ1FTEjIKqr2Ctxa7LFHPcHd1Ms3OcY0Ot3JQ"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "title": "Karyawisata",
+   "duration": "23m",
+   "synopsis": "Rudo dan anak Pembersih lainnya melakukan perjalanan ke Kota Kanvas sementara Corvus menjamu beberapa tamu yang tidak diinginkan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/eEtcfbX2hATG14Qv29DmpIBF8PT.jpg",
+   "url": "https://www.mp4upload.com/embed-ufth8w28chm1.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ufth8w28chm1.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/8e41-1776403506309.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/8e41-1776403506309.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ufth8w28chm1",
+     "embedUrl": "https://www.mp4upload.com/embed-ufth8w28chm1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1dnfjat99vr7",
+     "embedUrl": "https://www.mp4upload.com/embed-1dnfjat99vr7.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qr44e08j35jn",
+     "embedUrl": "https://www.mp4upload.com/embed-qr44e08j35jn.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyJFoyBvCUvYUD2b2leEuY7_gjtfHKYvo81fi5DHexM0vM_xPHIrKOcRJKg5LwsxIg9CgPSrQ9YuUDLqGT8RSBcDR5IvhP84mh2732C8X1iydCu1A2ff167NHiD-eqY9b5mOy5c",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyJFoyBvCUvYUD2b2leEuY7_gjtfHKYvo81fi5DHexM0vM_xPHIrKOcRJKg5LwsxIg9CgPSrQ9YuUDLqGT8RSBcDR5IvhP84mh2732C8X1iydCu1A2ff167NHiD-eqY9b5mOy5c"
+    }
+   ]
+  }
+ ]
 }

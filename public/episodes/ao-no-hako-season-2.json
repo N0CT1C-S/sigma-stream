@@ -1,611 +1,611 @@
 {
-  "id": "ao-no-hako-season-2",
-  "title": "Ao no Hako Season 2",
-  "total": 12,
-  "episodes": [
+ "id": "ao-no-hako-season-2",
+ "title": "Ao no Hako Season 2",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Episode 1",
+   "duration": "24m",
+   "synopsis": "Ao no Hako Season 2 — Episode 1.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/eb1d09c4-804f-4db7-b85a-7a8ea4ed402d/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feb1d09c4-804f-4db7-b85a-7a8ea4ed402d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feb1d09c4-804f-4db7-b85a-7a8ea4ed402d%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Episode 1",
-      "duration": "24m",
-      "synopsis": "Ao no Hako Season 2 — Episode 1.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/eb1d09c4-804f-4db7-b85a-7a8ea4ed402d/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feb1d09c4-804f-4db7-b85a-7a8ea4ed402d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feb1d09c4-804f-4db7-b85a-7a8ea4ed402d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/eb1d09c4-804f-4db7-b85a-7a8ea4ed402d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feb1d09c4-804f-4db7-b85a-7a8ea4ed402d%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/iorfrigdtwzx",
-          "embedUrl": "https://www.mp4upload.com/embed-iorfrigdtwzx.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ie7be52bgqcw",
-          "embedUrl": "https://www.mp4upload.com/embed-ie7be52bgqcw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/16hs0xym2znl",
-          "embedUrl": "https://www.mp4upload.com/embed-16hs0xym2znl.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzRZljXW0Pry9e8vmf-q0yXt9biz5krBqya-zIoBFZmUfFKBBXDm7QruoPqxvIR_-tniLEFozWKBHI1xwezK55g1-sl-ILgoWr1pKlOq7HBTIfbPiRaueDHUYJfJ3R2RkGgYcw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzRZljXW0Pry9e8vmf-q0yXt9biz5krBqya-zIoBFZmUfFKBBXDm7QruoPqxvIR_-tniLEFozWKBHI1xwezK55g1-sl-ILgoWr1pKlOq7HBTIfbPiRaueDHUYJfJ3R2RkGgYcw"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/eb1d09c4-804f-4db7-b85a-7a8ea4ed402d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feb1d09c4-804f-4db7-b85a-7a8ea4ed402d%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Episode 2",
-      "duration": "24m",
-      "synopsis": "Ao no Hako Season 2 — Episode 2.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/554f6f71-2cc7-4640-80da-1eba190499f9/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F554f6f71-2cc7-4640-80da-1eba190499f9%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F554f6f71-2cc7-4640-80da-1eba190499f9%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/554f6f71-2cc7-4640-80da-1eba190499f9/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F554f6f71-2cc7-4640-80da-1eba190499f9%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fyqeybogaoiv",
-          "embedUrl": "https://www.mp4upload.com/embed-fyqeybogaoiv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sss9zriguaj9",
-          "embedUrl": "https://www.mp4upload.com/embed-sss9zriguaj9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/smi7hpcklim8",
-          "embedUrl": "https://www.mp4upload.com/embed-smi7hpcklim8.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwOIbLcSCr-A2vzLH7QSyEJRNvs7vdTCZwFPRx7RkMUPHqCAMDwRf2tBcPpgOoa6hgDrz-ZLycXScaHdnS4wnbPHrtQ7Hw-q8BhnjotNXujQe0f_Lhz4r_ObUadquP1QRBTUMQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwOIbLcSCr-A2vzLH7QSyEJRNvs7vdTCZwFPRx7RkMUPHqCAMDwRf2tBcPpgOoa6hgDrz-ZLycXScaHdnS4wnbPHrtQ7Hw-q8BhnjotNXujQe0f_Lhz4r_ObUadquP1QRBTUMQ"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/iorfrigdtwzx",
+     "embedUrl": "https://www.mp4upload.com/embed-iorfrigdtwzx.html"
     },
     {
-      "number": 3,
-      "title": "Episode 3",
-      "duration": "24m",
-      "synopsis": "Ao no Hako Season 2 — Episode 3.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/1491b923-b892-48d7-96fa-7d2ff839b995/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1491b923-b892-48d7-96fa-7d2ff839b995%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1491b923-b892-48d7-96fa-7d2ff839b995%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/1491b923-b892-48d7-96fa-7d2ff839b995/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1491b923-b892-48d7-96fa-7d2ff839b995%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/w8z11coq4tj0",
-          "embedUrl": "https://www.mp4upload.com/embed-w8z11coq4tj0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/m4xnykm6nr65",
-          "embedUrl": "https://www.mp4upload.com/embed-m4xnykm6nr65.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3sqlfsbk7is9",
-          "embedUrl": "https://www.mp4upload.com/embed-3sqlfsbk7is9.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzt9B4LDyQlMJpNF75bGGXTpQii3ECiU-sBzsKUwGD124bEZruMDtApYeY80d6E1RUoDou2URXFFWlEpOyynfUVpAiGUexufoZh6A8xe1_QN69HIk3vI5XKhd16IPVdFe4iDw4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzt9B4LDyQlMJpNF75bGGXTpQii3ECiU-sBzsKUwGD124bEZruMDtApYeY80d6E1RUoDou2URXFFWlEpOyynfUVpAiGUexufoZh6A8xe1_QN69HIk3vI5XKhd16IPVdFe4iDw4"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ie7be52bgqcw",
+     "embedUrl": "https://www.mp4upload.com/embed-ie7be52bgqcw.html"
     },
     {
-      "number": 4,
-      "title": "Episode 4",
-      "duration": "24m",
-      "synopsis": "Ao no Hako Season 2 — Episode 4.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/4b2387de-8939-4ec2-a855-ee24622ce86b/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4b2387de-8939-4ec2-a855-ee24622ce86b%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4b2387de-8939-4ec2-a855-ee24622ce86b%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4b2387de-8939-4ec2-a855-ee24622ce86b/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4b2387de-8939-4ec2-a855-ee24622ce86b%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/Rs0hMJL-1",
-          "embedUrl": "https://player.abyssplayer.com/Rs0hMJL-1"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/i5xrynbahyvx",
-          "embedUrl": "https://www.mp4upload.com/embed-i5xrynbahyvx.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0txahg1z7k12",
-          "embedUrl": "https://www.mp4upload.com/embed-0txahg1z7k12.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wxyjo6wdtcov",
-          "embedUrl": "https://www.mp4upload.com/embed-wxyjo6wdtcov.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwS07oGiMkF-bG2l6x0ZmYfJuAhwFA529bbB3nEoEDanY5-gMk9AbSRhViPyiQaZs-FlL7_RhnXgNwZ67NXyF27ykFowLYahCnZYiWbsYC_6rAWOSYMPhYBE5iNM3CIs68xDXk",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwS07oGiMkF-bG2l6x0ZmYfJuAhwFA529bbB3nEoEDanY5-gMk9AbSRhViPyiQaZs-FlL7_RhnXgNwZ67NXyF27ykFowLYahCnZYiWbsYC_6rAWOSYMPhYBE5iNM3CIs68xDXk"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/16hs0xym2znl",
+     "embedUrl": "https://www.mp4upload.com/embed-16hs0xym2znl.html"
     },
     {
-      "number": 5,
-      "title": "Episode 5",
-      "duration": "24m",
-      "synopsis": "Ao no Hako Season 2 — Episode 5.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/50a2ca42-c9fb-48f2-b41d-5e0858b2abce/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50a2ca42-c9fb-48f2-b41d-5e0858b2abce%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50a2ca42-c9fb-48f2-b41d-5e0858b2abce%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/50a2ca42-c9fb-48f2-b41d-5e0858b2abce/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50a2ca42-c9fb-48f2-b41d-5e0858b2abce%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/xPP1VqtbP",
-          "embedUrl": "https://player.abyssplayer.com/xPP1VqtbP"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zbbssjrpsv58",
-          "embedUrl": "https://www.mp4upload.com/embed-zbbssjrpsv58.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/z4pder4pnmhx",
-          "embedUrl": "https://www.mp4upload.com/embed-z4pder4pnmhx.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3m3213nnh3z0",
-          "embedUrl": "https://www.mp4upload.com/embed-3m3213nnh3z0.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyf3niwFjh1NYWtQtG8q-v229fjvCL55Rq9O8YPW7_ZFVKOmD1ResVxyCM7MxaRype2TSt7pafEtI-xpb5NBBd2-9berht_gAZGRMPPuUlWnyZHGJO7F5lP4Fa6q4VnqAcY1ek",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyf3niwFjh1NYWtQtG8q-v229fjvCL55Rq9O8YPW7_ZFVKOmD1ResVxyCM7MxaRype2TSt7pafEtI-xpb5NBBd2-9berht_gAZGRMPPuUlWnyZHGJO7F5lP4Fa6q4VnqAcY1ek"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Episode 6",
-      "duration": "24m",
-      "synopsis": "Ao no Hako Season 2 — Episode 6.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/6aa51d07-7dba-4313-bbc4-09b3259d277b/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6aa51d07-7dba-4313-bbc4-09b3259d277b%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6aa51d07-7dba-4313-bbc4-09b3259d277b%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6aa51d07-7dba-4313-bbc4-09b3259d277b/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6aa51d07-7dba-4313-bbc4-09b3259d277b%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/2_emV1K-z",
-          "embedUrl": "https://player.abyssplayer.com/2_emV1K-z"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/cvw0jhymsakq",
-          "embedUrl": "https://www.mp4upload.com/embed-cvw0jhymsakq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3m7ydvzyw7sl",
-          "embedUrl": "https://www.mp4upload.com/embed-3m7ydvzyw7sl.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/cj2abenfqmua",
-          "embedUrl": "https://www.mp4upload.com/embed-cj2abenfqmua.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwejbnqKNxZClikWbI1qXbDxPbkE4GTyaCnluXz8Mtcu9lVrQjNt3nP3WkC7comn3kFj-jh16AaobLyYZBvuJqlTA4_nHuAZ_kjM3SQ1kOkqxpsc2oIqwZ6Gps9DYCD6uDSCic",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwejbnqKNxZClikWbI1qXbDxPbkE4GTyaCnluXz8Mtcu9lVrQjNt3nP3WkC7comn3kFj-jh16AaobLyYZBvuJqlTA4_nHuAZ_kjM3SQ1kOkqxpsc2oIqwZ6Gps9DYCD6uDSCic"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Episode 7",
-      "duration": "24m",
-      "synopsis": "Ao no Hako Season 2 — Episode 7.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/eae0185a-3ded-43f6-a0e1-ec3779746a28/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feae0185a-3ded-43f6-a0e1-ec3779746a28%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feae0185a-3ded-43f6-a0e1-ec3779746a28%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/eae0185a-3ded-43f6-a0e1-ec3779746a28/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feae0185a-3ded-43f6-a0e1-ec3779746a28%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/w5sl1207cwjb",
-          "embedUrl": "https://www.mp4upload.com/embed-w5sl1207cwjb.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dwkepae0vrvm",
-          "embedUrl": "https://www.mp4upload.com/embed-dwkepae0vrvm.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/10wmhkshqo8p",
-          "embedUrl": "https://www.mp4upload.com/embed-10wmhkshqo8p.html"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Episode 8",
-      "duration": "24m",
-      "synopsis": "Ao no Hako Season 2 — Episode 8.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/2731958b-efa6-4d04-9e80-7af7b0be8ade/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2731958b-efa6-4d04-9e80-7af7b0be8ade%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2731958b-efa6-4d04-9e80-7af7b0be8ade%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/2731958b-efa6-4d04-9e80-7af7b0be8ade/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2731958b-efa6-4d04-9e80-7af7b0be8ade%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bwt2qvnd0yoh",
-          "embedUrl": "https://www.mp4upload.com/embed-bwt2qvnd0yoh.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/so7oapt9u7pf",
-          "embedUrl": "https://www.mp4upload.com/embed-so7oapt9u7pf.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/pzcue0btgzqo",
-          "embedUrl": "https://www.mp4upload.com/embed-pzcue0btgzqo.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxFGtEslXtB75To6WEIgJzkHPcIWtf98H_ADDieaDMuSsXXa6hDSNjTmINWu-VO9Y9DfHmGzOYUB94Ns625Gv4ei2SC2Am3yuRbEMRBLnJtQCuz97D6ZW2mRkoJWSYZdmzAL_I",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxFGtEslXtB75To6WEIgJzkHPcIWtf98H_ADDieaDMuSsXXa6hDSNjTmINWu-VO9Y9DfHmGzOYUB94Ns625Gv4ei2SC2Am3yuRbEMRBLnJtQCuz97D6ZW2mRkoJWSYZdmzAL_I"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Episode 9",
-      "duration": "24m",
-      "synopsis": "Ao no Hako Season 2 — Episode 9.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/19cacd60-0a6d-4ada-ac07-7b2385b55066/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19cacd60-0a6d-4ada-ac07-7b2385b55066%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19cacd60-0a6d-4ada-ac07-7b2385b55066%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/19cacd60-0a6d-4ada-ac07-7b2385b55066/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19cacd60-0a6d-4ada-ac07-7b2385b55066%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/u0bxiqgccl6v",
-          "embedUrl": "https://www.mp4upload.com/embed-u0bxiqgccl6v.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mcszzth59po3",
-          "embedUrl": "https://www.mp4upload.com/embed-mcszzth59po3.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9oji71d4ubsm",
-          "embedUrl": "https://www.mp4upload.com/embed-9oji71d4ubsm.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Episode 10",
-      "duration": "24m",
-      "synopsis": "Ao no Hako Season 2 — Episode 10.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/ed1cdc77-afab-4630-b191-b3bfccdff632/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fed1cdc77-afab-4630-b191-b3bfccdff632%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fed1cdc77-afab-4630-b191-b3bfccdff632%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/ed1cdc77-afab-4630-b191-b3bfccdff632/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fed1cdc77-afab-4630-b191-b3bfccdff632%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lhud86hsvfsk",
-          "embedUrl": "https://www.mp4upload.com/embed-lhud86hsvfsk.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/d5d9qenx01gx",
-          "embedUrl": "https://www.mp4upload.com/embed-d5d9qenx01gx.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hhe6wpdqth62",
-          "embedUrl": "https://www.mp4upload.com/embed-hhe6wpdqth62.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Episode 11",
-      "duration": "24m",
-      "synopsis": "Ao no Hako Season 2 — 11 Ao no Hako Season 2 Episode 11 Subtitle Indonesia Sub December 20, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/9adf2029-835b-4014-9085-094f01077111/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9adf2029-835b-4014-9085-094f01077111%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9adf2029-835b-4014-9085-094f01077111%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/9adf2029-835b-4014-9085-094f01077111/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9adf2029-835b-4014-9085-094f01077111%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/y324hhorznxk",
-          "embedUrl": "https://www.mp4upload.com/embed-y324hhorznxk.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4srji5czs4k5",
-          "embedUrl": "https://www.mp4upload.com/embed-4srji5czs4k5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/l9zngvzp88ix",
-          "embedUrl": "https://www.mp4upload.com/embed-l9zngvzp88ix.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxdDRV-rtyxhGgHILTXu2SXxqQTK3_RcEcdn3GdN2drqb0iLoYK6GrE6oOUC0jiD00h0u6WVSovpSDu8w7G-nVrCRQy5zdEUYZtnYKUk6WS36LpY9TaXhJAY6bUX3vNcU-bznM8",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxdDRV-rtyxhGgHILTXu2SXxqQTK3_RcEcdn3GdN2drqb0iLoYK6GrE6oOUC0jiD00h0u6WVSovpSDu8w7G-nVrCRQy5zdEUYZtnYKUk6WS36LpY9TaXhJAY6bUX3vNcU-bznM8"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "12 Ao no Hako Season 2 Episode 12 Subtitle Indonesia Sub December 27, 2026",
-      "duration": "24m",
-      "synopsis": "Ao no Hako Season 2 — 12 Ao no Hako Season 2 Episode 12 Subtitle Indonesia Sub December 27, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
-      "url": "https://www.mp4upload.com/embed-e4qzv7nxb7g5.html",
-      "embedUrl": "https://www.mp4upload.com/embed-e4qzv7nxb7g5.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/e4qzv7nxb7g5",
-          "embedUrl": "https://www.mp4upload.com/embed-e4qzv7nxb7g5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/j0chth2tdnje",
-          "embedUrl": "https://www.mp4upload.com/embed-j0chth2tdnje.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zvfrwk2d0llt",
-          "embedUrl": "https://www.mp4upload.com/embed-zvfrwk2d0llt.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzcqFxNUcQNnuAzkeguim_OHkF7oM4yIayLgjYqssmw3-K81XcyxhTlOeB3lPEVHGo8ZFy1OJl8kSVoyYvLNhvBPIytfxmEUQ4F5E_W6myVOQYuxHt8b03YN_ufuwod64--GtYb",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzcqFxNUcQNnuAzkeguim_OHkF7oM4yIayLgjYqssmw3-K81XcyxhTlOeB3lPEVHGo8ZFy1OJl8kSVoyYvLNhvBPIytfxmEUQ4F5E_W6myVOQYuxHt8b03YN_ufuwod64--GtYb"
-        }
-      ]
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzRZljXW0Pry9e8vmf-q0yXt9biz5krBqya-zIoBFZmUfFKBBXDm7QruoPqxvIR_-tniLEFozWKBHI1xwezK55g1-sl-ILgoWr1pKlOq7HBTIfbPiRaueDHUYJfJ3R2RkGgYcw",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzRZljXW0Pry9e8vmf-q0yXt9biz5krBqya-zIoBFZmUfFKBBXDm7QruoPqxvIR_-tniLEFozWKBHI1xwezK55g1-sl-ILgoWr1pKlOq7HBTIfbPiRaueDHUYJfJ3R2RkGgYcw"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Episode 2",
+   "duration": "24m",
+   "synopsis": "Ao no Hako Season 2 — Episode 2.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/554f6f71-2cc7-4640-80da-1eba190499f9/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F554f6f71-2cc7-4640-80da-1eba190499f9%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F554f6f71-2cc7-4640-80da-1eba190499f9%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/554f6f71-2cc7-4640-80da-1eba190499f9/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F554f6f71-2cc7-4640-80da-1eba190499f9%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fyqeybogaoiv",
+     "embedUrl": "https://www.mp4upload.com/embed-fyqeybogaoiv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/sss9zriguaj9",
+     "embedUrl": "https://www.mp4upload.com/embed-sss9zriguaj9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/smi7hpcklim8",
+     "embedUrl": "https://www.mp4upload.com/embed-smi7hpcklim8.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwOIbLcSCr-A2vzLH7QSyEJRNvs7vdTCZwFPRx7RkMUPHqCAMDwRf2tBcPpgOoa6hgDrz-ZLycXScaHdnS4wnbPHrtQ7Hw-q8BhnjotNXujQe0f_Lhz4r_ObUadquP1QRBTUMQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwOIbLcSCr-A2vzLH7QSyEJRNvs7vdTCZwFPRx7RkMUPHqCAMDwRf2tBcPpgOoa6hgDrz-ZLycXScaHdnS4wnbPHrtQ7Hw-q8BhnjotNXujQe0f_Lhz4r_ObUadquP1QRBTUMQ"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Episode 3",
+   "duration": "24m",
+   "synopsis": "Ao no Hako Season 2 — Episode 3.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/1491b923-b892-48d7-96fa-7d2ff839b995/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1491b923-b892-48d7-96fa-7d2ff839b995%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1491b923-b892-48d7-96fa-7d2ff839b995%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/1491b923-b892-48d7-96fa-7d2ff839b995/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1491b923-b892-48d7-96fa-7d2ff839b995%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/w8z11coq4tj0",
+     "embedUrl": "https://www.mp4upload.com/embed-w8z11coq4tj0.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/m4xnykm6nr65",
+     "embedUrl": "https://www.mp4upload.com/embed-m4xnykm6nr65.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3sqlfsbk7is9",
+     "embedUrl": "https://www.mp4upload.com/embed-3sqlfsbk7is9.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzt9B4LDyQlMJpNF75bGGXTpQii3ECiU-sBzsKUwGD124bEZruMDtApYeY80d6E1RUoDou2URXFFWlEpOyynfUVpAiGUexufoZh6A8xe1_QN69HIk3vI5XKhd16IPVdFe4iDw4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzt9B4LDyQlMJpNF75bGGXTpQii3ECiU-sBzsKUwGD124bEZruMDtApYeY80d6E1RUoDou2URXFFWlEpOyynfUVpAiGUexufoZh6A8xe1_QN69HIk3vI5XKhd16IPVdFe4iDw4"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Episode 4",
+   "duration": "24m",
+   "synopsis": "Ao no Hako Season 2 — Episode 4.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/4b2387de-8939-4ec2-a855-ee24622ce86b/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4b2387de-8939-4ec2-a855-ee24622ce86b%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4b2387de-8939-4ec2-a855-ee24622ce86b%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4b2387de-8939-4ec2-a855-ee24622ce86b/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4b2387de-8939-4ec2-a855-ee24622ce86b%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/Rs0hMJL-1",
+     "embedUrl": "https://player.abyssplayer.com/Rs0hMJL-1"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/i5xrynbahyvx",
+     "embedUrl": "https://www.mp4upload.com/embed-i5xrynbahyvx.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0txahg1z7k12",
+     "embedUrl": "https://www.mp4upload.com/embed-0txahg1z7k12.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wxyjo6wdtcov",
+     "embedUrl": "https://www.mp4upload.com/embed-wxyjo6wdtcov.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwS07oGiMkF-bG2l6x0ZmYfJuAhwFA529bbB3nEoEDanY5-gMk9AbSRhViPyiQaZs-FlL7_RhnXgNwZ67NXyF27ykFowLYahCnZYiWbsYC_6rAWOSYMPhYBE5iNM3CIs68xDXk",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwS07oGiMkF-bG2l6x0ZmYfJuAhwFA529bbB3nEoEDanY5-gMk9AbSRhViPyiQaZs-FlL7_RhnXgNwZ67NXyF27ykFowLYahCnZYiWbsYC_6rAWOSYMPhYBE5iNM3CIs68xDXk"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Episode 5",
+   "duration": "24m",
+   "synopsis": "Ao no Hako Season 2 — Episode 5.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/50a2ca42-c9fb-48f2-b41d-5e0858b2abce/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50a2ca42-c9fb-48f2-b41d-5e0858b2abce%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50a2ca42-c9fb-48f2-b41d-5e0858b2abce%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/50a2ca42-c9fb-48f2-b41d-5e0858b2abce/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50a2ca42-c9fb-48f2-b41d-5e0858b2abce%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/xPP1VqtbP",
+     "embedUrl": "https://player.abyssplayer.com/xPP1VqtbP"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zbbssjrpsv58",
+     "embedUrl": "https://www.mp4upload.com/embed-zbbssjrpsv58.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/z4pder4pnmhx",
+     "embedUrl": "https://www.mp4upload.com/embed-z4pder4pnmhx.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3m3213nnh3z0",
+     "embedUrl": "https://www.mp4upload.com/embed-3m3213nnh3z0.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyf3niwFjh1NYWtQtG8q-v229fjvCL55Rq9O8YPW7_ZFVKOmD1ResVxyCM7MxaRype2TSt7pafEtI-xpb5NBBd2-9berht_gAZGRMPPuUlWnyZHGJO7F5lP4Fa6q4VnqAcY1ek",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyf3niwFjh1NYWtQtG8q-v229fjvCL55Rq9O8YPW7_ZFVKOmD1ResVxyCM7MxaRype2TSt7pafEtI-xpb5NBBd2-9berht_gAZGRMPPuUlWnyZHGJO7F5lP4Fa6q4VnqAcY1ek"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Episode 6",
+   "duration": "24m",
+   "synopsis": "Ao no Hako Season 2 — Episode 6.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/6aa51d07-7dba-4313-bbc4-09b3259d277b/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6aa51d07-7dba-4313-bbc4-09b3259d277b%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6aa51d07-7dba-4313-bbc4-09b3259d277b%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6aa51d07-7dba-4313-bbc4-09b3259d277b/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6aa51d07-7dba-4313-bbc4-09b3259d277b%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/2_emV1K-z",
+     "embedUrl": "https://player.abyssplayer.com/2_emV1K-z"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/cvw0jhymsakq",
+     "embedUrl": "https://www.mp4upload.com/embed-cvw0jhymsakq.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3m7ydvzyw7sl",
+     "embedUrl": "https://www.mp4upload.com/embed-3m7ydvzyw7sl.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/cj2abenfqmua",
+     "embedUrl": "https://www.mp4upload.com/embed-cj2abenfqmua.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwejbnqKNxZClikWbI1qXbDxPbkE4GTyaCnluXz8Mtcu9lVrQjNt3nP3WkC7comn3kFj-jh16AaobLyYZBvuJqlTA4_nHuAZ_kjM3SQ1kOkqxpsc2oIqwZ6Gps9DYCD6uDSCic",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwejbnqKNxZClikWbI1qXbDxPbkE4GTyaCnluXz8Mtcu9lVrQjNt3nP3WkC7comn3kFj-jh16AaobLyYZBvuJqlTA4_nHuAZ_kjM3SQ1kOkqxpsc2oIqwZ6Gps9DYCD6uDSCic"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Episode 7",
+   "duration": "24m",
+   "synopsis": "Ao no Hako Season 2 — Episode 7.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/eae0185a-3ded-43f6-a0e1-ec3779746a28/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feae0185a-3ded-43f6-a0e1-ec3779746a28%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feae0185a-3ded-43f6-a0e1-ec3779746a28%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/eae0185a-3ded-43f6-a0e1-ec3779746a28/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feae0185a-3ded-43f6-a0e1-ec3779746a28%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/w5sl1207cwjb",
+     "embedUrl": "https://www.mp4upload.com/embed-w5sl1207cwjb.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/dwkepae0vrvm",
+     "embedUrl": "https://www.mp4upload.com/embed-dwkepae0vrvm.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/10wmhkshqo8p",
+     "embedUrl": "https://www.mp4upload.com/embed-10wmhkshqo8p.html"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Episode 8",
+   "duration": "24m",
+   "synopsis": "Ao no Hako Season 2 — Episode 8.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/2731958b-efa6-4d04-9e80-7af7b0be8ade/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2731958b-efa6-4d04-9e80-7af7b0be8ade%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2731958b-efa6-4d04-9e80-7af7b0be8ade%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/2731958b-efa6-4d04-9e80-7af7b0be8ade/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2731958b-efa6-4d04-9e80-7af7b0be8ade%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bwt2qvnd0yoh",
+     "embedUrl": "https://www.mp4upload.com/embed-bwt2qvnd0yoh.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/so7oapt9u7pf",
+     "embedUrl": "https://www.mp4upload.com/embed-so7oapt9u7pf.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/pzcue0btgzqo",
+     "embedUrl": "https://www.mp4upload.com/embed-pzcue0btgzqo.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxFGtEslXtB75To6WEIgJzkHPcIWtf98H_ADDieaDMuSsXXa6hDSNjTmINWu-VO9Y9DfHmGzOYUB94Ns625Gv4ei2SC2Am3yuRbEMRBLnJtQCuz97D6ZW2mRkoJWSYZdmzAL_I",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxFGtEslXtB75To6WEIgJzkHPcIWtf98H_ADDieaDMuSsXXa6hDSNjTmINWu-VO9Y9DfHmGzOYUB94Ns625Gv4ei2SC2Am3yuRbEMRBLnJtQCuz97D6ZW2mRkoJWSYZdmzAL_I"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Episode 9",
+   "duration": "24m",
+   "synopsis": "Ao no Hako Season 2 — Episode 9.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/19cacd60-0a6d-4ada-ac07-7b2385b55066/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19cacd60-0a6d-4ada-ac07-7b2385b55066%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19cacd60-0a6d-4ada-ac07-7b2385b55066%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/19cacd60-0a6d-4ada-ac07-7b2385b55066/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19cacd60-0a6d-4ada-ac07-7b2385b55066%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/u0bxiqgccl6v",
+     "embedUrl": "https://www.mp4upload.com/embed-u0bxiqgccl6v.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/mcszzth59po3",
+     "embedUrl": "https://www.mp4upload.com/embed-mcszzth59po3.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9oji71d4ubsm",
+     "embedUrl": "https://www.mp4upload.com/embed-9oji71d4ubsm.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Episode 10",
+   "duration": "24m",
+   "synopsis": "Ao no Hako Season 2 — Episode 10.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/ed1cdc77-afab-4630-b191-b3bfccdff632/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fed1cdc77-afab-4630-b191-b3bfccdff632%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fed1cdc77-afab-4630-b191-b3bfccdff632%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/ed1cdc77-afab-4630-b191-b3bfccdff632/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fed1cdc77-afab-4630-b191-b3bfccdff632%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/lhud86hsvfsk",
+     "embedUrl": "https://www.mp4upload.com/embed-lhud86hsvfsk.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/d5d9qenx01gx",
+     "embedUrl": "https://www.mp4upload.com/embed-d5d9qenx01gx.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hhe6wpdqth62",
+     "embedUrl": "https://www.mp4upload.com/embed-hhe6wpdqth62.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Episode 11",
+   "duration": "24m",
+   "synopsis": "Ao no Hako Season 2 — 11 Ao no Hako Season 2 Episode 11 Subtitle Indonesia Sub December 20, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/9adf2029-835b-4014-9085-094f01077111/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9adf2029-835b-4014-9085-094f01077111%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9adf2029-835b-4014-9085-094f01077111%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/9adf2029-835b-4014-9085-094f01077111/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9adf2029-835b-4014-9085-094f01077111%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/y324hhorznxk",
+     "embedUrl": "https://www.mp4upload.com/embed-y324hhorznxk.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4srji5czs4k5",
+     "embedUrl": "https://www.mp4upload.com/embed-4srji5czs4k5.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/l9zngvzp88ix",
+     "embedUrl": "https://www.mp4upload.com/embed-l9zngvzp88ix.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxdDRV-rtyxhGgHILTXu2SXxqQTK3_RcEcdn3GdN2drqb0iLoYK6GrE6oOUC0jiD00h0u6WVSovpSDu8w7G-nVrCRQy5zdEUYZtnYKUk6WS36LpY9TaXhJAY6bUX3vNcU-bznM8",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxdDRV-rtyxhGgHILTXu2SXxqQTK3_RcEcdn3GdN2drqb0iLoYK6GrE6oOUC0jiD00h0u6WVSovpSDu8w7G-nVrCRQy5zdEUYZtnYKUk6WS36LpY9TaXhJAY6bUX3vNcU-bznM8"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "12 Ao no Hako Season 2 Episode 12 Subtitle Indonesia Sub December 27, 2026",
+   "duration": "24m",
+   "synopsis": "Ao no Hako Season 2 — 12 Ao no Hako Season 2 Episode 12 Subtitle Indonesia Sub December 27, 2026",
+   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
+   "url": "https://www.mp4upload.com/embed-e4qzv7nxb7g5.html",
+   "embedUrl": "https://www.mp4upload.com/embed-e4qzv7nxb7g5.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/e4qzv7nxb7g5",
+     "embedUrl": "https://www.mp4upload.com/embed-e4qzv7nxb7g5.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/j0chth2tdnje",
+     "embedUrl": "https://www.mp4upload.com/embed-j0chth2tdnje.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zvfrwk2d0llt",
+     "embedUrl": "https://www.mp4upload.com/embed-zvfrwk2d0llt.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzcqFxNUcQNnuAzkeguim_OHkF7oM4yIayLgjYqssmw3-K81XcyxhTlOeB3lPEVHGo8ZFy1OJl8kSVoyYvLNhvBPIytfxmEUQ4F5E_W6myVOQYuxHt8b03YN_ufuwod64--GtYb",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzcqFxNUcQNnuAzkeguim_OHkF7oM4yIayLgjYqssmw3-K81XcyxhTlOeB3lPEVHGo8ZFy1OJl8kSVoyYvLNhvBPIytfxmEUQ4F5E_W6myVOQYuxHt8b03YN_ufuwod64--GtYb"
+    }
+   ]
+  }
+ ]
 }

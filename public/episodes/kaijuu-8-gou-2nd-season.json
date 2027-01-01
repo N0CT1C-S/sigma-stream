@@ -1,630 +1,552 @@
 {
-  "id": "kaijuu-8-gou-2nd-season",
-  "title": "Kaijuu 8-gou 2nd Season",
-  "total": 13,
-  "episodes": [
+ "id": "kaijuu-8-gou-2nd-season",
+ "title": "Kaijuu 8-gou 2nd Season",
+ "total": 11,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Senjata Kaiju",
+   "duration": "24m",
+   "synopsis": "Kafka menjalankan misi dengan pasukan barunya dan menghadapi Kaiju No. 9 sekali lagi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/intVAZUUabVubbeRdO3o9zBQQLt.jpg",
+   "url": "https://www.mp4upload.com/embed-a1j902c8bcaj.html",
+   "embedUrl": "https://www.mp4upload.com/embed-a1j902c8bcaj.html",
+   "servers": [
     {
-      "number": 0,
-      "title": "Episode 0",
-      "duration": "24m",
-      "synopsis": "Kaijuu 8-gou 2nd Season — Episode 0.",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/579/1449233.jpg",
-      "url": "https://www.mp4upload.com/embed-bu8qqijiem5i.html",
-      "embedUrl": "https://www.mp4upload.com/embed-bu8qqijiem5i.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bu8qqijiem5i",
-          "embedUrl": "https://www.mp4upload.com/embed-bu8qqijiem5i.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/kkcq5nw13151",
-          "embedUrl": "https://www.mp4upload.com/embed-kkcq5nw13151.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ghvjx0by7nvz",
-          "embedUrl": "https://www.mp4upload.com/embed-ghvjx0by7nvz.html"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/dea9-1752461167531.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/dea9-1752461167531.mp4"
     },
     {
-      "number": 1,
-      "title": "Senjata Kaiju",
-      "duration": "24m",
-      "synopsis": "Kafka menjalankan misi dengan pasukan barunya dan menghadapi Kaiju No. 9 sekali lagi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/intVAZUUabVubbeRdO3o9zBQQLt.jpg",
-      "url": "https://www.mp4upload.com/embed-a1j902c8bcaj.html",
-      "embedUrl": "https://www.mp4upload.com/embed-a1j902c8bcaj.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/dea9-1752461167531.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/dea9-1752461167531.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/a1j902c8bcaj",
-          "embedUrl": "https://www.mp4upload.com/embed-a1j902c8bcaj.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/u2cgc0lbvg0w",
-          "embedUrl": "https://www.mp4upload.com/embed-u2cgc0lbvg0w.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/f8r9mdqa7j6n",
-          "embedUrl": "https://www.mp4upload.com/embed-f8r9mdqa7j6n.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwjrtNhePtptoMCLJsKRxcq0mrNrnMZr7TEXUDPrDB731-1XOE9ULiPR3-KNgGJPuPUJ27TxS3zISwBjtrX8FaXNcoD6jgKTvFqDXk59T__i7A1lmPxBlOJK5jNS3jzqvu2fYam",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwjrtNhePtptoMCLJsKRxcq0mrNrnMZr7TEXUDPrDB731-1XOE9ULiPR3-KNgGJPuPUJ27TxS3zISwBjtrX8FaXNcoD6jgKTvFqDXk59T__i7A1lmPxBlOJK5jNS3jzqvu2fYam"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/a1j902c8bcaj",
+     "embedUrl": "https://www.mp4upload.com/embed-a1j902c8bcaj.html"
     },
     {
-      "number": 2,
-      "title": "Uji Coba Generasi Berikutnya",
-      "duration": "24m",
-      "synopsis": "Sebuah tantangan dimulai bagi generasi Angkatan Pertahanan berikutnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5ZXhULMqvQHp7kVAH2tL6Oni6pM.jpg",
-      "url": "https://www.mp4upload.com/embed-46khix2fo4s9.html",
-      "embedUrl": "https://www.mp4upload.com/embed-46khix2fo4s9.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/b499-1752939043127.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/b499-1752939043127.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/46khix2fo4s9",
-          "embedUrl": "https://www.mp4upload.com/embed-46khix2fo4s9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wmhuhru8l1u1",
-          "embedUrl": "https://www.mp4upload.com/embed-wmhuhru8l1u1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hibmpmtx1580",
-          "embedUrl": "https://www.mp4upload.com/embed-hibmpmtx1580.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzwkVXzwD6GnM3xqkPviq6ftkd24UoRtuzYehFHWTzgLFCvVcTcXQxfVcI7-MCX5e_3VBgHwYVNh-v7PJnsgwhCGtEjDGqAJ9gasfQEEJtgIb6v3wAzdNjEgCwNatU4B8xkxIY0",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzwkVXzwD6GnM3xqkPviq6ftkd24UoRtuzYehFHWTzgLFCvVcTcXQxfVcI7-MCX5e_3VBgHwYVNh-v7PJnsgwhCGtEjDGqAJ9gasfQEEJtgIb6v3wAzdNjEgCwNatU4B8xkxIY0"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/u2cgc0lbvg0w",
+     "embedUrl": "https://www.mp4upload.com/embed-u2cgc0lbvg0w.html"
     },
     {
-      "number": 3,
-      "title": "Divisi Terkuat",
-      "duration": "24m",
-      "synopsis": "Kaiju No. 9 muncul untuk ketiga kalinya, terbelah menjadi dua dan mengalahkan Angkatan Pertahanan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/C5mc4rl8nkcU8cOYkpAgc8hKTy.jpg",
-      "url": "https://www.mp4upload.com/embed-bc05iwh2s7f7.html",
-      "embedUrl": "https://www.mp4upload.com/embed-bc05iwh2s7f7.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/e61c-1753590636290.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/e61c-1753590636290.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] mega.nz 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://mega.nz/embed/16Bi3aiB#AJyJZ3tImEzQLLM2XjZ0-wQgxloHpaWxmSvdCGLHuOQ",
-          "embedUrl": "https://mega.nz/embed/16Bi3aiB#AJyJZ3tImEzQLLM2XjZ0-wQgxloHpaWxmSvdCGLHuOQ"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bc05iwh2s7f7",
-          "embedUrl": "https://www.mp4upload.com/embed-bc05iwh2s7f7.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bj0ftb4i2t8g",
-          "embedUrl": "https://www.mp4upload.com/embed-bj0ftb4i2t8g.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/45qqz68zmub2",
-          "embedUrl": "https://www.mp4upload.com/embed-45qqz68zmub2.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwYs5bqGNFazWke5PiM5cV6ClPx6ZZWgfNnlpV3CIvtykVJt-9d3qiBi4ucpdHoySZKfrJfsZ1fNG2wgmn13p26-UOidEmQkqqts6PUzSTFMSm4wMWAibNRDJ7Cwe2JDg-nLbs",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwYs5bqGNFazWke5PiM5cV6ClPx6ZZWgfNnlpV3CIvtykVJt-9d3qiBi4ucpdHoySZKfrJfsZ1fNG2wgmn13p26-UOidEmQkqqts6PUzSTFMSm4wMWAibNRDJ7Cwe2JDg-nLbs"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/f8r9mdqa7j6n",
+     "embedUrl": "https://www.mp4upload.com/embed-f8r9mdqa7j6n.html"
     },
     {
-      "number": 4,
-      "title": "Pria bernama Isao Shinomiya",
-      "duration": "24m",
-      "synopsis": "Kaiju No. 9 mengungkapkan rencananya yang sebenarnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/tl5IqC62k7VsW878Si2nZctDCe4.jpg",
-      "url": "https://www.mp4upload.com/embed-2u4qtdzzpk06.html",
-      "embedUrl": "https://www.mp4upload.com/embed-2u4qtdzzpk06.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/19e1-1754246895042.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/19e1-1754246895042.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2u4qtdzzpk06",
-          "embedUrl": "https://www.mp4upload.com/embed-2u4qtdzzpk06.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nttsle62bqpv",
-          "embedUrl": "https://www.mp4upload.com/embed-nttsle62bqpv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vaja5kckyw1b",
-          "embedUrl": "https://www.mp4upload.com/embed-vaja5kckyw1b.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzgyNjPUZjDVz1pn7r9LKP30G4kIxUw-nADUdlQ60j7gldEGMU0ZjH5CEq1N3cm2s_HHxsQ_ZlXZpqgG0qmMX5QRbHXnpthHGUhoCGBZ84Efuf8SHZebplhT1dk6ZJIfR3rVIM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzgyNjPUZjDVz1pn7r9LKP30G4kIxUw-nADUdlQ60j7gldEGMU0ZjH5CEq1N3cm2s_HHxsQ_ZlXZpqgG0qmMX5QRbHXnpthHGUhoCGBZ84Efuf8SHZebplhT1dk6ZJIfR3rVIM"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "Saya Ingin Menjadi Kuat",
-      "duration": "24m",
-      "synopsis": "Tekad Narumi dan Kikoru diperbarui. Kafka terpaksa menghadapi konsekuensi atas kekuatannya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ftbkHVunIr0FnwCdW8qbw3CBM4B.jpg",
-      "url": "https://www.mp4upload.com/embed-cmjrew5c0k51.html",
-      "embedUrl": "https://www.mp4upload.com/embed-cmjrew5c0k51.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/1be0-1754754561246.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/1be0-1754754561246.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/cmjrew5c0k51",
-          "embedUrl": "https://www.mp4upload.com/embed-cmjrew5c0k51.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/216oe4kauq3j",
-          "embedUrl": "https://www.mp4upload.com/embed-216oe4kauq3j.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/axnut2vqmv9a",
-          "embedUrl": "https://www.mp4upload.com/embed-axnut2vqmv9a.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxIv8lsKACz09BwXcVy-7xspGIAoQ_rGJuHDWdVnxate9MfZc3TBReUAm_iRuvlVz_Ec7ehoTB151A27iyA9xndeIZVnjqdIbhXd8X3wfjTBkEOomQbn9mkcKm193rpkTJi78Vi",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxIv8lsKACz09BwXcVy-7xspGIAoQ_rGJuHDWdVnxate9MfZc3TBReUAm_iRuvlVz_Ec7ehoTB151A27iyA9xndeIZVnjqdIbhXd8X3wfjTBkEOomQbn9mkcKm193rpkTJi78Vi"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Pengguna yang Kompatibel",
-      "duration": "24m",
-      "synopsis": "Reno Ichikawa telah dipilih untuk menggunakan kekuatan Numbers Weapon 6, yang paling kuat dari semuanya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/kMUolUiIbRzW7g4GmDtacdCE5Oe.jpg",
-      "url": "https://www.mp4upload.com/embed-sxkmnvamg6yd.html",
-      "embedUrl": "https://www.mp4upload.com/embed-sxkmnvamg6yd.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/83ea-1755358636560.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/83ea-1755358636560.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sxkmnvamg6yd",
-          "embedUrl": "https://www.mp4upload.com/embed-sxkmnvamg6yd.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rl9xrat09m62",
-          "embedUrl": "https://www.mp4upload.com/embed-rl9xrat09m62.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/axe543bz39lo",
-          "embedUrl": "https://www.mp4upload.com/embed-axe543bz39lo.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwM3h-v3tal89WgBo3izlI6Vf0zq7QVFP_gAkfa_lSa6PlqWg6SpOPtPrN1nlqKyvsv_LImLFRwwjNoxdfSiyK9P_HAPtLb9N7ryJTaxo9wqNHTFMvihL0F34ukjrB-FF032Zgh",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwM3h-v3tal89WgBo3izlI6Vf0zq7QVFP_gAkfa_lSa6PlqWg6SpOPtPrN1nlqKyvsv_LImLFRwwjNoxdfSiyK9P_HAPtLb9N7ryJTaxo9wqNHTFMvihL0F34ukjrB-FF032Zgh"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Dinding",
-      "duration": "24m",
-      "synopsis": "Kepercayaan Iharu dan Reno satu sama lain menjadi senjata ampuh yang menuntun mereka dalam pertarungan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/dHpWGagaNfnUEtJ9QCNMmGZUf4m.jpg",
-      "url": "https://www.mp4upload.com/embed-mhnv5kq2j0v3.html",
-      "embedUrl": "https://www.mp4upload.com/embed-mhnv5kq2j0v3.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/5da6-1755963906166.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/5da6-1755963906166.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mhnv5kq2j0v3",
-          "embedUrl": "https://www.mp4upload.com/embed-mhnv5kq2j0v3.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gorizn2ezbez",
-          "embedUrl": "https://www.mp4upload.com/embed-gorizn2ezbez.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n75zc1m3f5lo",
-          "embedUrl": "https://www.mp4upload.com/embed-n75zc1m3f5lo.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dygF5LKnCi0PfM8gHS84TuMlfFDunNpPQ31ufuo0fJnaCj3A9TJSZ-CckYIs0Ucv1PlTW4B7ASjXpfWiIRD5S170Vnv9dUCgyHbUDe-Pw6w_N1MtgwdR0JeogNA0cVCm8vNOhtl",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dygF5LKnCi0PfM8gHS84TuMlfFDunNpPQ31ufuo0fJnaCj3A9TJSZ-CckYIs0Ucv1PlTW4B7ASjXpfWiIRD5S170Vnv9dUCgyHbUDe-Pw6w_N1MtgwdR0JeogNA0cVCm8vNOhtl"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Takdir",
-      "duration": "24m",
-      "synopsis": "Kafka belajar bertarung tanpa harus bergantung pada kekuatan Kaiju No.8.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/sLFazZdwaBm3qJdgXyvVbfXXpl8.jpg",
-      "url": "https://www.mp4upload.com/embed-zh7sy3e8zwx8.html",
-      "embedUrl": "https://www.mp4upload.com/embed-zh7sy3e8zwx8.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/6921-1756568867916.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/6921-1756568867916.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zh7sy3e8zwx8",
-          "embedUrl": "https://www.mp4upload.com/embed-zh7sy3e8zwx8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vssqrm7auhcy",
-          "embedUrl": "https://www.mp4upload.com/embed-vssqrm7auhcy.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/asvi0bk15rnu",
-          "embedUrl": "https://www.mp4upload.com/embed-asvi0bk15rnu.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyt32t52pICTriwY2L9ZhIIEyGWu9pxWmXNygSTFDW1-XQ898zTxxjH-PxtnVHkoBLc_6zNpqtv01yhpGhSehccVtU5H9-wnjb6bB2oy9Zr8DYnHzgtrbowPlVspP_gcLzexh4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyt32t52pICTriwY2L9ZhIIEyGWu9pxWmXNygSTFDW1-XQ898zTxxjH-PxtnVHkoBLc_6zNpqtv01yhpGhSehccVtU5H9-wnjb6bB2oy9Zr8DYnHzgtrbowPlVspP_gcLzexh4"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Pertanda",
-      "duration": "24m",
-      "synopsis": "Segerombolan Kaiju muncul di seluruh Tokyo secara bersamaan!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/2mOFhR5uYAdS6RG0EZPKMXN6qpR.jpg",
-      "url": "https://www.mp4upload.com/embed-9szx6sqmzyr0.html",
-      "embedUrl": "https://www.mp4upload.com/embed-9szx6sqmzyr0.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/dbff-1757172914244.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/dbff-1757172914244.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9szx6sqmzyr0",
-          "embedUrl": "https://www.mp4upload.com/embed-9szx6sqmzyr0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/v7f3rab7o13f",
-          "embedUrl": "https://www.mp4upload.com/embed-v7f3rab7o13f.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/yin1q0rbzu5x",
-          "embedUrl": "https://www.mp4upload.com/embed-yin1q0rbzu5x.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy6w0J67UA0Aekl_aRlN9uLqzHo2g-u7vIt-56QWH47aOXB2KTT8e5UaVlk4PiHOisolk7U4d_jOk_ssCnM4MkSbr7wUWowskS5S1Emd_V0qLZmQ9OXWnJF7-T1KQyyq4KWQ1U",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy6w0J67UA0Aekl_aRlN9uLqzHo2g-u7vIt-56QWH47aOXB2KTT8e5UaVlk4PiHOisolk7U4d_jOk_ssCnM4MkSbr7wUWowskS5S1Emd_V0qLZmQ9OXWnJF7-T1KQyyq4KWQ1U"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "bencana alam",
-      "duration": "24m",
-      "synopsis": "Pertarungan dengan Kaiju No. 9 dimulai dengan sungguh-sungguh.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/6EQverjf8op1zbbeTLPBgT3P02R.jpg",
-      "url": "https://www.mp4upload.com/embed-syzncpup33l5.html",
-      "embedUrl": "https://www.mp4upload.com/embed-syzncpup33l5.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/26cf-1757778608731.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/26cf-1757778608731.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/syzncpup33l5",
-          "embedUrl": "https://www.mp4upload.com/embed-syzncpup33l5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/604f384ziu0l",
-          "embedUrl": "https://www.mp4upload.com/embed-604f384ziu0l.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/p1nypom55vyu",
-          "embedUrl": "https://www.mp4upload.com/embed-p1nypom55vyu.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwTNnYB-OXJ208NOTS-HCcFPcML7VJkYhBboFsRyk879u3N00Pb0ekVVa8P2T6PlUxpyb1SClPxB3NILXsMhmjoOonEbxR8F1acK81d1b-ouZ9A88lkPS4TxaoXZj_t9mCExBU",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwTNnYB-OXJ208NOTS-HCcFPcML7VJkYhBboFsRyk879u3N00Pb0ekVVa8P2T6PlUxpyb1SClPxB3NILXsMhmjoOonEbxR8F1acK81d1b-ouZ9A88lkPS4TxaoXZj_t9mCExBU"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Gelombang Kedua",
-      "duration": "24m",
-      "synopsis": "Pasukan Pertahanan menderita kerusakan parah akibat kekuatan 9.0 Kaiju yang muncul di ibu kota.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/tHoeKeFW5jnnK5AzTIsZVetT28E.jpg",
-      "url": "https://www.mp4upload.com/embed-zqi5334kqmop.html",
-      "embedUrl": "https://www.mp4upload.com/embed-zqi5334kqmop.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/d5f9-1758384102092.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/d5f9-1758384102092.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zqi5334kqmop",
-          "embedUrl": "https://www.mp4upload.com/embed-zqi5334kqmop.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8cxxaca7i3la",
-          "embedUrl": "https://www.mp4upload.com/embed-8cxxaca7i3la.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/a1t4v49y8co4",
-          "embedUrl": "https://www.mp4upload.com/embed-a1t4v49y8co4.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxahlY8_y5E_9wGO7182bbfS8A9f3c1oGu_W8bzIHmWlIUytzpRCTRIqCvX5eTuIVDBfzpZvLoXJRq8WMhniNgNzYWZ-dNx74y3byvWeJfGF9q0XcGLIBTcf1p_ACo_jDshYVCf",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxahlY8_y5E_9wGO7182bbfS8A9f3c1oGu_W8bzIHmWlIUytzpRCTRIqCvX5eTuIVDBfzpZvLoXJRq8WMhniNgNzYWZ-dNx74y3byvWeJfGF9q0XcGLIBTcf1p_ACo_jDshYVCf"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Episode 12",
-      "duration": "24m",
-      "synopsis": "Kaijuu 8-gou 2nd Season — Episode 12.",
-      "thumbnail": "",
-      "url": "https://storage.animekita.org/ro/4811-1759019152272.mp4",
-      "embedUrl": "https://storage.animekita.org/ro/4811-1759019152272.mp4",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/4811-1759019152272.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/4811-1759019152272.mp4"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwjrtNhePtptoMCLJsKRxcq0mrNrnMZr7TEXUDPrDB731-1XOE9ULiPR3-KNgGJPuPUJ27TxS3zISwBjtrX8FaXNcoD6jgKTvFqDXk59T__i7A1lmPxBlOJK5jNS3jzqvu2fYam",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwjrtNhePtptoMCLJsKRxcq0mrNrnMZr7TEXUDPrDB731-1XOE9ULiPR3-KNgGJPuPUJ27TxS3zISwBjtrX8FaXNcoD6jgKTvFqDXk59T__i7A1lmPxBlOJK5jNS3jzqvu2fYam"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Uji Coba Generasi Berikutnya",
+   "duration": "24m",
+   "synopsis": "Sebuah tantangan dimulai bagi generasi Angkatan Pertahanan berikutnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5ZXhULMqvQHp7kVAH2tL6Oni6pM.jpg",
+   "url": "https://www.mp4upload.com/embed-46khix2fo4s9.html",
+   "embedUrl": "https://www.mp4upload.com/embed-46khix2fo4s9.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/b499-1752939043127.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/b499-1752939043127.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/46khix2fo4s9",
+     "embedUrl": "https://www.mp4upload.com/embed-46khix2fo4s9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wmhuhru8l1u1",
+     "embedUrl": "https://www.mp4upload.com/embed-wmhuhru8l1u1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hibmpmtx1580",
+     "embedUrl": "https://www.mp4upload.com/embed-hibmpmtx1580.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzwkVXzwD6GnM3xqkPviq6ftkd24UoRtuzYehFHWTzgLFCvVcTcXQxfVcI7-MCX5e_3VBgHwYVNh-v7PJnsgwhCGtEjDGqAJ9gasfQEEJtgIb6v3wAzdNjEgCwNatU4B8xkxIY0",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzwkVXzwD6GnM3xqkPviq6ftkd24UoRtuzYehFHWTzgLFCvVcTcXQxfVcI7-MCX5e_3VBgHwYVNh-v7PJnsgwhCGtEjDGqAJ9gasfQEEJtgIb6v3wAzdNjEgCwNatU4B8xkxIY0"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Divisi Terkuat",
+   "duration": "24m",
+   "synopsis": "Kaiju No. 9 muncul untuk ketiga kalinya, terbelah menjadi dua dan mengalahkan Angkatan Pertahanan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/C5mc4rl8nkcU8cOYkpAgc8hKTy.jpg",
+   "url": "https://www.mp4upload.com/embed-bc05iwh2s7f7.html",
+   "embedUrl": "https://www.mp4upload.com/embed-bc05iwh2s7f7.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/e61c-1753590636290.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/e61c-1753590636290.mp4"
+    },
+    {
+     "serverName": "[NontonAnime] mega.nz 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://mega.nz/embed/16Bi3aiB#AJyJZ3tImEzQLLM2XjZ0-wQgxloHpaWxmSvdCGLHuOQ",
+     "embedUrl": "https://mega.nz/embed/16Bi3aiB#AJyJZ3tImEzQLLM2XjZ0-wQgxloHpaWxmSvdCGLHuOQ"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bc05iwh2s7f7",
+     "embedUrl": "https://www.mp4upload.com/embed-bc05iwh2s7f7.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bj0ftb4i2t8g",
+     "embedUrl": "https://www.mp4upload.com/embed-bj0ftb4i2t8g.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/45qqz68zmub2",
+     "embedUrl": "https://www.mp4upload.com/embed-45qqz68zmub2.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwYs5bqGNFazWke5PiM5cV6ClPx6ZZWgfNnlpV3CIvtykVJt-9d3qiBi4ucpdHoySZKfrJfsZ1fNG2wgmn13p26-UOidEmQkqqts6PUzSTFMSm4wMWAibNRDJ7Cwe2JDg-nLbs",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwYs5bqGNFazWke5PiM5cV6ClPx6ZZWgfNnlpV3CIvtykVJt-9d3qiBi4ucpdHoySZKfrJfsZ1fNG2wgmn13p26-UOidEmQkqqts6PUzSTFMSm4wMWAibNRDJ7Cwe2JDg-nLbs"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Pria bernama Isao Shinomiya",
+   "duration": "24m",
+   "synopsis": "Kaiju No. 9 mengungkapkan rencananya yang sebenarnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/tl5IqC62k7VsW878Si2nZctDCe4.jpg",
+   "url": "https://www.mp4upload.com/embed-2u4qtdzzpk06.html",
+   "embedUrl": "https://www.mp4upload.com/embed-2u4qtdzzpk06.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/19e1-1754246895042.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/19e1-1754246895042.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2u4qtdzzpk06",
+     "embedUrl": "https://www.mp4upload.com/embed-2u4qtdzzpk06.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/nttsle62bqpv",
+     "embedUrl": "https://www.mp4upload.com/embed-nttsle62bqpv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vaja5kckyw1b",
+     "embedUrl": "https://www.mp4upload.com/embed-vaja5kckyw1b.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzgyNjPUZjDVz1pn7r9LKP30G4kIxUw-nADUdlQ60j7gldEGMU0ZjH5CEq1N3cm2s_HHxsQ_ZlXZpqgG0qmMX5QRbHXnpthHGUhoCGBZ84Efuf8SHZebplhT1dk6ZJIfR3rVIM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzgyNjPUZjDVz1pn7r9LKP30G4kIxUw-nADUdlQ60j7gldEGMU0ZjH5CEq1N3cm2s_HHxsQ_ZlXZpqgG0qmMX5QRbHXnpthHGUhoCGBZ84Efuf8SHZebplhT1dk6ZJIfR3rVIM"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Saya Ingin Menjadi Kuat",
+   "duration": "24m",
+   "synopsis": "Tekad Narumi dan Kikoru diperbarui. Kafka terpaksa menghadapi konsekuensi atas kekuatannya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ftbkHVunIr0FnwCdW8qbw3CBM4B.jpg",
+   "url": "https://www.mp4upload.com/embed-cmjrew5c0k51.html",
+   "embedUrl": "https://www.mp4upload.com/embed-cmjrew5c0k51.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/1be0-1754754561246.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/1be0-1754754561246.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/cmjrew5c0k51",
+     "embedUrl": "https://www.mp4upload.com/embed-cmjrew5c0k51.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/216oe4kauq3j",
+     "embedUrl": "https://www.mp4upload.com/embed-216oe4kauq3j.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/axnut2vqmv9a",
+     "embedUrl": "https://www.mp4upload.com/embed-axnut2vqmv9a.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxIv8lsKACz09BwXcVy-7xspGIAoQ_rGJuHDWdVnxate9MfZc3TBReUAm_iRuvlVz_Ec7ehoTB151A27iyA9xndeIZVnjqdIbhXd8X3wfjTBkEOomQbn9mkcKm193rpkTJi78Vi",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxIv8lsKACz09BwXcVy-7xspGIAoQ_rGJuHDWdVnxate9MfZc3TBReUAm_iRuvlVz_Ec7ehoTB151A27iyA9xndeIZVnjqdIbhXd8X3wfjTBkEOomQbn9mkcKm193rpkTJi78Vi"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Pengguna yang Kompatibel",
+   "duration": "24m",
+   "synopsis": "Reno Ichikawa telah dipilih untuk menggunakan kekuatan Numbers Weapon 6, yang paling kuat dari semuanya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/kMUolUiIbRzW7g4GmDtacdCE5Oe.jpg",
+   "url": "https://www.mp4upload.com/embed-sxkmnvamg6yd.html",
+   "embedUrl": "https://www.mp4upload.com/embed-sxkmnvamg6yd.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/83ea-1755358636560.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/83ea-1755358636560.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/sxkmnvamg6yd",
+     "embedUrl": "https://www.mp4upload.com/embed-sxkmnvamg6yd.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rl9xrat09m62",
+     "embedUrl": "https://www.mp4upload.com/embed-rl9xrat09m62.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/axe543bz39lo",
+     "embedUrl": "https://www.mp4upload.com/embed-axe543bz39lo.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwM3h-v3tal89WgBo3izlI6Vf0zq7QVFP_gAkfa_lSa6PlqWg6SpOPtPrN1nlqKyvsv_LImLFRwwjNoxdfSiyK9P_HAPtLb9N7ryJTaxo9wqNHTFMvihL0F34ukjrB-FF032Zgh",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwM3h-v3tal89WgBo3izlI6Vf0zq7QVFP_gAkfa_lSa6PlqWg6SpOPtPrN1nlqKyvsv_LImLFRwwjNoxdfSiyK9P_HAPtLb9N7ryJTaxo9wqNHTFMvihL0F34ukjrB-FF032Zgh"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Dinding",
+   "duration": "24m",
+   "synopsis": "Kepercayaan Iharu dan Reno satu sama lain menjadi senjata ampuh yang menuntun mereka dalam pertarungan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/dHpWGagaNfnUEtJ9QCNMmGZUf4m.jpg",
+   "url": "https://www.mp4upload.com/embed-mhnv5kq2j0v3.html",
+   "embedUrl": "https://www.mp4upload.com/embed-mhnv5kq2j0v3.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/5da6-1755963906166.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/5da6-1755963906166.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/mhnv5kq2j0v3",
+     "embedUrl": "https://www.mp4upload.com/embed-mhnv5kq2j0v3.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n75zc1m3f5lo",
+     "embedUrl": "https://www.mp4upload.com/embed-n75zc1m3f5lo.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dygF5LKnCi0PfM8gHS84TuMlfFDunNpPQ31ufuo0fJnaCj3A9TJSZ-CckYIs0Ucv1PlTW4B7ASjXpfWiIRD5S170Vnv9dUCgyHbUDe-Pw6w_N1MtgwdR0JeogNA0cVCm8vNOhtl",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dygF5LKnCi0PfM8gHS84TuMlfFDunNpPQ31ufuo0fJnaCj3A9TJSZ-CckYIs0Ucv1PlTW4B7ASjXpfWiIRD5S170Vnv9dUCgyHbUDe-Pw6w_N1MtgwdR0JeogNA0cVCm8vNOhtl"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Takdir",
+   "duration": "24m",
+   "synopsis": "Kafka belajar bertarung tanpa harus bergantung pada kekuatan Kaiju No.8.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/sLFazZdwaBm3qJdgXyvVbfXXpl8.jpg",
+   "url": "https://www.mp4upload.com/embed-zh7sy3e8zwx8.html",
+   "embedUrl": "https://www.mp4upload.com/embed-zh7sy3e8zwx8.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/6921-1756568867916.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/6921-1756568867916.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zh7sy3e8zwx8",
+     "embedUrl": "https://www.mp4upload.com/embed-zh7sy3e8zwx8.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vssqrm7auhcy",
+     "embedUrl": "https://www.mp4upload.com/embed-vssqrm7auhcy.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/asvi0bk15rnu",
+     "embedUrl": "https://www.mp4upload.com/embed-asvi0bk15rnu.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyt32t52pICTriwY2L9ZhIIEyGWu9pxWmXNygSTFDW1-XQ898zTxxjH-PxtnVHkoBLc_6zNpqtv01yhpGhSehccVtU5H9-wnjb6bB2oy9Zr8DYnHzgtrbowPlVspP_gcLzexh4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyt32t52pICTriwY2L9ZhIIEyGWu9pxWmXNygSTFDW1-XQ898zTxxjH-PxtnVHkoBLc_6zNpqtv01yhpGhSehccVtU5H9-wnjb6bB2oy9Zr8DYnHzgtrbowPlVspP_gcLzexh4"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Pertanda",
+   "duration": "24m",
+   "synopsis": "Segerombolan Kaiju muncul di seluruh Tokyo secara bersamaan!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/2mOFhR5uYAdS6RG0EZPKMXN6qpR.jpg",
+   "url": "https://www.mp4upload.com/embed-9szx6sqmzyr0.html",
+   "embedUrl": "https://www.mp4upload.com/embed-9szx6sqmzyr0.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/dbff-1757172914244.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/dbff-1757172914244.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9szx6sqmzyr0",
+     "embedUrl": "https://www.mp4upload.com/embed-9szx6sqmzyr0.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/yin1q0rbzu5x",
+     "embedUrl": "https://www.mp4upload.com/embed-yin1q0rbzu5x.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy6w0J67UA0Aekl_aRlN9uLqzHo2g-u7vIt-56QWH47aOXB2KTT8e5UaVlk4PiHOisolk7U4d_jOk_ssCnM4MkSbr7wUWowskS5S1Emd_V0qLZmQ9OXWnJF7-T1KQyyq4KWQ1U",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy6w0J67UA0Aekl_aRlN9uLqzHo2g-u7vIt-56QWH47aOXB2KTT8e5UaVlk4PiHOisolk7U4d_jOk_ssCnM4MkSbr7wUWowskS5S1Emd_V0qLZmQ9OXWnJF7-T1KQyyq4KWQ1U"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "bencana alam",
+   "duration": "24m",
+   "synopsis": "Pertarungan dengan Kaiju No. 9 dimulai dengan sungguh-sungguh.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/6EQverjf8op1zbbeTLPBgT3P02R.jpg",
+   "url": "https://www.mp4upload.com/embed-syzncpup33l5.html",
+   "embedUrl": "https://www.mp4upload.com/embed-syzncpup33l5.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/26cf-1757778608731.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/26cf-1757778608731.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/syzncpup33l5",
+     "embedUrl": "https://www.mp4upload.com/embed-syzncpup33l5.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/p1nypom55vyu",
+     "embedUrl": "https://www.mp4upload.com/embed-p1nypom55vyu.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwTNnYB-OXJ208NOTS-HCcFPcML7VJkYhBboFsRyk879u3N00Pb0ekVVa8P2T6PlUxpyb1SClPxB3NILXsMhmjoOonEbxR8F1acK81d1b-ouZ9A88lkPS4TxaoXZj_t9mCExBU",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwTNnYB-OXJ208NOTS-HCcFPcML7VJkYhBboFsRyk879u3N00Pb0ekVVa8P2T6PlUxpyb1SClPxB3NILXsMhmjoOonEbxR8F1acK81d1b-ouZ9A88lkPS4TxaoXZj_t9mCExBU"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Gelombang Kedua",
+   "duration": "24m",
+   "synopsis": "Pasukan Pertahanan menderita kerusakan parah akibat kekuatan 9.0 Kaiju yang muncul di ibu kota.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/tHoeKeFW5jnnK5AzTIsZVetT28E.jpg",
+   "url": "https://www.mp4upload.com/embed-zqi5334kqmop.html",
+   "embedUrl": "https://www.mp4upload.com/embed-zqi5334kqmop.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/d5f9-1758384102092.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/d5f9-1758384102092.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zqi5334kqmop",
+     "embedUrl": "https://www.mp4upload.com/embed-zqi5334kqmop.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8cxxaca7i3la",
+     "embedUrl": "https://www.mp4upload.com/embed-8cxxaca7i3la.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/a1t4v49y8co4",
+     "embedUrl": "https://www.mp4upload.com/embed-a1t4v49y8co4.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxahlY8_y5E_9wGO7182bbfS8A9f3c1oGu_W8bzIHmWlIUytzpRCTRIqCvX5eTuIVDBfzpZvLoXJRq8WMhniNgNzYWZ-dNx74y3byvWeJfGF9q0XcGLIBTcf1p_ACo_jDshYVCf",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxahlY8_y5E_9wGO7182bbfS8A9f3c1oGu_W8bzIHmWlIUytzpRCTRIqCvX5eTuIVDBfzpZvLoXJRq8WMhniNgNzYWZ-dNx74y3byvWeJfGF9q0XcGLIBTcf1p_ACo_jDshYVCf"
+    }
+   ]
+  }
+ ]
 }

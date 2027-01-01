@@ -1,686 +1,686 @@
 {
-  "id": "fate-strange-fake",
-  "title": "Fate/strange Fake",
-  "total": 13,
-  "episodes": [
+ "id": "fate-strange-fake",
+ "title": "Fate/strange Fake",
+ "total": 13,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Insiden Roh Pahlawan",
+   "duration": "24m",
+   "synopsis": "Fate/strange Fake — Fate/strange Fake Episode 1 Subtitle Indonesia",
+   "thumbnail": "https://image.tmdb.org/t/p/original/150192l.jpg",
+   "url": "https://www.mp4upload.com/embed-qvmm288rrudx.html",
+   "embedUrl": "https://www.mp4upload.com/embed-qvmm288rrudx.html",
+   "servers": [
     {
-      "number": 1,
-      "title": "Insiden Roh Pahlawan",
-      "duration": "24m",
-      "synopsis": "Fate/strange Fake — Fate/strange Fake Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://image.tmdb.org/t/p/original/150192l.jpg",
-      "url": "https://www.mp4upload.com/embed-qvmm288rrudx.html",
-      "embedUrl": "https://www.mp4upload.com/embed-qvmm288rrudx.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/e4ae-1737644816195.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/e4ae-1737644816195.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/a85b-1737644882615.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/a85b-1737644882615.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qvmm288rrudx",
-          "embedUrl": "https://www.mp4upload.com/embed-qvmm288rrudx.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/xdt2oqirqzdd",
-          "embedUrl": "https://www.mp4upload.com/embed-xdt2oqirqzdd.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fuohxmbi25da",
-          "embedUrl": "https://www.mp4upload.com/embed-fuohxmbi25da.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyPbQvA6A5qleLx_2gWZbw0o7zpyjeNyfyUNljlJkQmS7IGNHssgQgxrAW4mSD3Wc6SFEGXO2mUBdHZ4-hbn5_KUo-Axm6XfB4QYp8bWCyeGAThLo-NJpT2Ma4FvU8HLIbq-wq5",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyPbQvA6A5qleLx_2gWZbw0o7zpyjeNyfyUNljlJkQmS7IGNHssgQgxrAW4mSD3Wc6SFEGXO2mUBdHZ4-hbn5_KUo-Axm6XfB4QYp8bWCyeGAThLo-NJpT2Ma4FvU8HLIbq-wq5"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/e4ae-1737644816195.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/e4ae-1737644816195.mp4"
     },
     {
-      "number": 2,
-      "title": "Ansambel VS Kepura-puraan",
-      "duration": "24m",
-      "synopsis": "Menyusul keributan di gedung opera, Sabre dan Ayaka ditahan oleh Departemen Kepolisian Snowfield.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/mqKrf8LPBSqKXbjqI7krb6deBLi.jpg",
-      "url": "https://www.mp4upload.com/embed-t6ite974bepr.html",
-      "embedUrl": "https://www.mp4upload.com/embed-t6ite974bepr.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/64de-1768068790208.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/64de-1768068790208.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/abf3-1768068820415.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/abf3-1768068820415.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/t6ite974bepr",
-          "embedUrl": "https://www.mp4upload.com/embed-t6ite974bepr.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bwr0q9xpebyw",
-          "embedUrl": "https://www.mp4upload.com/embed-bwr0q9xpebyw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/yegglt4irlyw",
-          "embedUrl": "https://www.mp4upload.com/embed-yegglt4irlyw.html"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/a85b-1737644882615.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/a85b-1737644882615.mp4"
     },
     {
-      "number": 3,
-      "title": "Pertempuran Tanpa Pahlawan",
-      "duration": "24m",
-      "synopsis": "Clan Calatin berada dalam kesulitan setelah campur tangan Master Assassin, Jester Karture.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/2SuzQP7f6PpIsq3pbZpjvjrWdwS.jpg",
-      "url": "https://www.mp4upload.com/embed-6dm6m932prdm.html",
-      "embedUrl": "https://www.mp4upload.com/embed-6dm6m932prdm.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/de8b-1768672154658.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/de8b-1768672154658.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/dbc1-1768672339128.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/dbc1-1768672339128.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6dm6m932prdm",
-          "embedUrl": "https://www.mp4upload.com/embed-6dm6m932prdm.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vke0tcvp6j7q",
-          "embedUrl": "https://www.mp4upload.com/embed-vke0tcvp6j7q.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hwkgexov575s",
-          "embedUrl": "https://www.mp4upload.com/embed-hwkgexov575s.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyuN8JWwcrpMpYWHzp70mUeu2cOP3iIwYecAPZJaU9zGB9CXYAtVYXPskTzb7EHXpl_nVF-o-shIEoFwqluOjNlktZQ-t-tv_tHkn83RHb7qHQe46bv0fBMDg3C7x9ydeSTJb4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyuN8JWwcrpMpYWHzp70mUeu2cOP3iIwYecAPZJaU9zGB9CXYAtVYXPskTzb7EHXpl_nVF-o-shIEoFwqluOjNlktZQ-t-tv_tHkn83RHb7qHQe46bv0fBMDg3C7x9ydeSTJb4"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qvmm288rrudx",
+     "embedUrl": "https://www.mp4upload.com/embed-qvmm288rrudx.html"
     },
     {
-      "number": 4,
-      "title": "Kanon Para Demigod",
-      "duration": "24m",
-      "synopsis": "Matahari telah terbit, menutup tirai pada malam pertempuran di kantor polisi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/kYSFLwQr0uXdOjm6mzmwPooiNbK.jpg",
-      "url": "https://www.mp4upload.com/embed-n3bg6lkypesa.html",
-      "embedUrl": "https://www.mp4upload.com/embed-n3bg6lkypesa.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/8ab2-1769279671999.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/8ab2-1769279671999.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n3bg6lkypesa",
-          "embedUrl": "https://www.mp4upload.com/embed-n3bg6lkypesa.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/kfwe316ac8gb",
-          "embedUrl": "https://www.mp4upload.com/embed-kfwe316ac8gb.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7g6wsdtnmzmh",
-          "embedUrl": "https://www.mp4upload.com/embed-7g6wsdtnmzmh.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx0xOFMn5HOXimgq4LfERjdFZmBH4HAotkKICR4QTmcGJlzp8p4Qk-ygl3E_3TbZFjKbRG_3akq7keSg5iN7S7jjz7sn6EpU-Fx1or-s2K-fwqpjkartjsAWGPtcVzUoKWBXD8P",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx0xOFMn5HOXimgq4LfERjdFZmBH4HAotkKICR4QTmcGJlzp8p4Qk-ygl3E_3TbZFjKbRG_3akq7keSg5iN7S7jjz7sn6EpU-Fx1or-s2K-fwqpjkartjsAWGPtcVzUoKWBXD8P"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/xdt2oqirqzdd",
+     "embedUrl": "https://www.mp4upload.com/embed-xdt2oqirqzdd.html"
     },
     {
-      "number": 5,
-      "title": "Perjamuan Bintang",
-      "duration": "24m",
-      "synopsis": "Sesaat sebelum pertempuran di ngarai, di sebuah rumah besar yang terletak di rawa, seorang tentara bayaran mencoba memanggil seorang Hamba.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/zz0bWwX6uSYE6cMwaTeHLYly7qK.jpg",
-      "url": "https://www.mp4upload.com/embed-76wc878wf3a8.html",
-      "embedUrl": "https://www.mp4upload.com/embed-76wc878wf3a8.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/27b0-1769882508670.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/27b0-1769882508670.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/76wc878wf3a8",
-          "embedUrl": "https://www.mp4upload.com/embed-76wc878wf3a8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/f229mzyvu4ul",
-          "embedUrl": "https://www.mp4upload.com/embed-f229mzyvu4ul.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ib8rvqd0vqv0",
-          "embedUrl": "https://www.mp4upload.com/embed-ib8rvqd0vqv0.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dz4vO5qbG7wmyl-aOATm4BmSuELlViNZ4bjydJg1IHoHas50QJnEs9w1abAwClLDQJmPXIc0kEcjd-pDclaI_nTpkcdFqHTC6qDCpp6EY_JLv2IRDUdcabu-uhTbnoVzni3kdU",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz4vO5qbG7wmyl-aOATm4BmSuELlViNZ4bjydJg1IHoHas50QJnEs9w1abAwClLDQJmPXIc0kEcjd-pDclaI_nTpkcdFqHTC6qDCpp6EY_JLv2IRDUdcabu-uhTbnoVzni3kdU"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fuohxmbi25da",
+     "embedUrl": "https://www.mp4upload.com/embed-fuohxmbi25da.html"
     },
     {
-      "number": 6,
-      "title": "Rock 'n' Roll Raja Pengembara",
-      "duration": "24m",
-      "synopsis": "After leaving the detention center, Saber and Ayaka wander through Snowfield in search of allies. Before long, the two entered a forest made home by Lancer, the Servant who recently engaged in a spectacular battle against Archer. Challenged to prove his prowess and determine whether they would make suitable allies, Saber unleashes his Noble Phantasm as Lionheart. (Gagal menerjemahkan)",
-      "thumbnail": "https://image.tmdb.org/t/p/original/lyaCEVv7xpBZNLUkvbP45HXZYPZ.jpg",
-      "url": "https://www.mp4upload.com/embed-bbk4uwer2fgm.html",
-      "embedUrl": "https://www.mp4upload.com/embed-bbk4uwer2fgm.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/c02c-1770488129038.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/c02c-1770488129038.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bbk4uwer2fgm",
-          "embedUrl": "https://www.mp4upload.com/embed-bbk4uwer2fgm.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3jjoaocdn5n9",
-          "embedUrl": "https://www.mp4upload.com/embed-3jjoaocdn5n9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/u6whh859ae9z",
-          "embedUrl": "https://www.mp4upload.com/embed-u6whh859ae9z.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzfgsUBtYsLIaWUMH50WVPuEb8dJ5NzlBpHj-Fj7wQuz6ncgHJAqZnqOxMMaqkbqujS1KaNeFBPMSjhD4kOGaZVeDpDp_tYmABwouhSaAXY8VqPsDddE8IaOvDLTzjgxf-0Sgqq",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzfgsUBtYsLIaWUMH50WVPuEb8dJ5NzlBpHj-Fj7wQuz6ncgHJAqZnqOxMMaqkbqujS1KaNeFBPMSjhD4kOGaZVeDpDp_tYmABwouhSaAXY8VqPsDddE8IaOvDLTzjgxf-0Sgqq"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Kembali dari Twilight, Tuhan Telah Datang",
-      "duration": "24m",
-      "synopsis": "Sebelum pertarungan antara Saber dan Lancer, Halri Vorzak, seorang gadis yang sangat membenci dunia sihir, memanggil Hambanya sendiri. Namun, yang menjawab panggilannya adalah Roh Pahlawan yang benar-benar tidak terkendali dan menyimpang. Saat cakarnya merobek perutnya, nyawanya mulai berkurang hingga seorang homunculus mengulurkan tangan untuk menggenggam tangannya yang sekarat.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/xaV4bsOc8wKBTuaDkI7WorT8yzX.jpg",
-      "url": "https://www.mp4upload.com/embed-qvbv4vagefq0.html",
-      "embedUrl": "https://www.mp4upload.com/embed-qvbv4vagefq0.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/357b-1770659688536.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/357b-1770659688536.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qvbv4vagefq0",
-          "embedUrl": "https://www.mp4upload.com/embed-qvbv4vagefq0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wmrfiv5zyy75",
-          "embedUrl": "https://www.mp4upload.com/embed-wmrfiv5zyy75.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1ct9bq5pupra",
-          "embedUrl": "https://www.mp4upload.com/embed-1ct9bq5pupra.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzWfkyb8uAeF0V6v7A_shZnhf0k2csxrPKmVol1kBl2P4AetpoWDcGjwiPijtbzc2gMj3o90sjcZvYc1qWGbOmgvzEYSaBNadh0CMNZBpBzcPNYzIE_YJS2fMBGtiCMYpRqcdE",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzWfkyb8uAeF0V6v7A_shZnhf0k2csxrPKmVol1kBl2P4AetpoWDcGjwiPijtbzc2gMj3o90sjcZvYc1qWGbOmgvzEYSaBNadh0CMNZBpBzcPNYzIE_YJS2fMBGtiCMYpRqcdE"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Di Belakang Panggung Komedi Kelas Tiga",
-      "duration": "24m",
-      "synopsis": "Untuk memperbaiki Noble Phantasm mereka yang rusak, beberapa anggota Clan Calatin dikirim ke bengkel sihir Caster. Setelah petugas polisi John Wingard kehilangan lengan kanannya di pertempuran sebelumnya, Caster mempertanyakan apakah dia masih bertekad untuk mengambil bagian dalam Perang Cawan Suci. Sementara itu, Flat dan Berserker berusaha menyusup ke kantor polisi setelah merasakan energi magis yang tidak menyenangkan menyelimuti kota.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/tZeExfrBo0kiuVO4pkI92SOJ6TN.jpg",
-      "url": "https://www.mp4upload.com/embed-67amv9og48qw.html",
-      "embedUrl": "https://www.mp4upload.com/embed-67amv9og48qw.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/b2a6-1771698627313.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/b2a6-1771698627313.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/67amv9og48qw",
-          "embedUrl": "https://www.mp4upload.com/embed-67amv9og48qw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ligbg2lak3mg",
-          "embedUrl": "https://www.mp4upload.com/embed-ligbg2lak3mg.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/oar6p1bl35n2",
-          "embedUrl": "https://www.mp4upload.com/embed-oar6p1bl35n2.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dywpCQoaah9ovDqE7qOIBN5REja7tMStnHWTco8JXqsyKTgIfSTotXEHOLg5CD_Onaam2QY5TSgRLql8Cmy_NHvzWFYbm5FowtX8xsJ9wAPzbGY-Rx3OREU5MMR5jCd5j_tUcA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dywpCQoaah9ovDqE7qOIBN5REja7tMStnHWTco8JXqsyKTgIfSTotXEHOLg5CD_Onaam2QY5TSgRLql8Cmy_NHvzWFYbm5FowtX8xsJ9wAPzbGY-Rx3OREU5MMR5jCd5j_tUcA"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Mimpi Buruk Datang Saat Fajar London",
-      "duration": "24m",
-      "synopsis": "Clan Calatin telah tiba di depan pintu masuk rumah sakit dengan harapan dapat melaksanakan misi penyelamatan Tsubaki. Namun, sebelum mereka muncul Alcides, bersama anjing raksasanya. Kepolisian dan Berserker menghadapi Alcides, yang berniat membunuh Tsubaki setelah mengidentifikasinya sebagai musuh dalam Perang Cawan Suci ini, dan satu demi satu para Servant mulai berkumpul, seolah-olah terseret ke dalam kekacauan. Dan...",
-      "thumbnail": "https://image.tmdb.org/t/p/original/jbIDsSFNBFFTlw91sxJfhGskSME.jpg",
-      "url": "https://www.mp4upload.com/embed-fc7xc4w4zsj7.html",
-      "embedUrl": "https://www.mp4upload.com/embed-fc7xc4w4zsj7.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/8a3c-1772301882541.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/8a3c-1772301882541.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fc7xc4w4zsj7",
-          "embedUrl": "https://www.mp4upload.com/embed-fc7xc4w4zsj7.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4j8r5bk2z5oy",
-          "embedUrl": "https://www.mp4upload.com/embed-4j8r5bk2z5oy.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wi3xovch62tx",
-          "embedUrl": "https://www.mp4upload.com/embed-wi3xovch62tx.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzvcufFPkibazjFNFCYmtrcV5XJwJtgC69VsvCWFNd8T1sB36Vrdaw7AJjT0e4gkI45BtVZpqcW1WfcO5VeMhfWL7UO3Qz795LCa6bbDREmPmP2NZxlmTKPGz6wnsVTmRzV0-Dx",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzvcufFPkibazjFNFCYmtrcV5XJwJtgC69VsvCWFNd8T1sB36Vrdaw7AJjT0e4gkI45BtVZpqcW1WfcO5VeMhfWL7UO3Qz795LCa6bbDREmPmP2NZxlmTKPGz6wnsVTmRzV0-Dx"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Emas dan Singa",
-      "duration": "24m",
-      "synopsis": "True Archer, setelah mengalahkan Berserker, berdiri di hadapan kepolisian dengan sikap mengancam, seolah-olah melambangkan keputusasaan itu sendiri. Sementara itu, Saber, yang berhadapan dengan Archer, berlari melintasi medan perang, menggunakan kecepatan dan Noble Phantasm-nya yang cepat untuk menangkis Raja Pahlawan. Hansa, yang menyaksikan rentetan Noble Phantasm Saber yang tampaknya tiada henti, memandang ke arah Ayaka, yang memasok energi magis yang menjadi bahan bakar mereka, dan mengajukan pertanyaan padanya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5ggdEvxGzbuGDSjj9JLdTJM2dvu.jpg",
-      "url": "https://www.mp4upload.com/embed-e91bdg3y0em1.html",
-      "embedUrl": "https://www.mp4upload.com/embed-e91bdg3y0em1.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/7b0a-1772907470927.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/7b0a-1772907470927.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/e91bdg3y0em1",
-          "embedUrl": "https://www.mp4upload.com/embed-e91bdg3y0em1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/970xli9djbn7",
-          "embedUrl": "https://www.mp4upload.com/embed-970xli9djbn7.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fab04ej3cpwx",
-          "embedUrl": "https://www.mp4upload.com/embed-fab04ej3cpwx.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxLLilm53EV6epFaBEapyBQv3iPiHG1sef_9wLYHxyp-TBDCRpy3ptGohG91Wzm9DWS9uLBSZ2K63F1P1gXO2fLUxdU9U6CQmymP0l080LtM-tZz9MHH4GZKsMT55DTmCSIyPwD",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxLLilm53EV6epFaBEapyBQv3iPiHG1sef_9wLYHxyp-TBDCRpy3ptGohG91Wzm9DWS9uLBSZ2K63F1P1gXO2fLUxdU9U6CQmymP0l080LtM-tZz9MHH4GZKsMT55DTmCSIyPwD"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Ksatria Pucat",
-      "duration": "24m",
-      "synopsis": "Banyak dari mereka yang terlibat dalam pertempuran terakhir terbangun dalam situasi yang aneh, seolah-olah tidak terjadi apa-apa.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/wj8QwPG7Oy0AHQPEYpJhs9BOIts.jpg",
-      "url": "https://www.mp4upload.com/embed-oepnwc8gg3dq.html",
-      "embedUrl": "https://www.mp4upload.com/embed-oepnwc8gg3dq.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/3f68-1773512008495.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/3f68-1773512008495.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/oepnwc8gg3dq",
-          "embedUrl": "https://www.mp4upload.com/embed-oepnwc8gg3dq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0x26p5suvz1k",
-          "embedUrl": "https://www.mp4upload.com/embed-0x26p5suvz1k.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/j263tdtw4csd",
-          "embedUrl": "https://www.mp4upload.com/embed-j263tdtw4csd.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwsen0TRQoa4_aB9tCN1FqnC_zOiHyl6Xg18yEn0y0hj8rCg2GQU6ePg0s2UPnZ3yllHMOLlPHhFMoTEHKkQGIitHsJ8w9DMEMtabNA3C6HMNv4XDUHzxeM8w9SweeFNR1fVQI&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwsen0TRQoa4_aB9tCN1FqnC_zOiHyl6Xg18yEn0y0hj8rCg2GQU6ePg0s2UPnZ3yllHMOLlPHhFMoTEHKkQGIitHsJ8w9DMEMtabNA3C6HMNv4XDUHzxeM8w9SweeFNR1fVQI&origin="
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Di Ujung Tali",
-      "duration": "24m",
-      "synopsis": "Cerberus berdiri di hadapan Saber dan Ayaka di dalam dunia mimpi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/uR4JSvk8CmOBXUTIm4RFy5IMb1g.jpg",
-      "url": "https://www.mp4upload.com/embed-xdj7k1ub92og.html",
-      "embedUrl": "https://www.mp4upload.com/embed-xdj7k1ub92og.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/b0c5-1774115880588.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/b0c5-1774115880588.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/xdj7k1ub92og",
-          "embedUrl": "https://www.mp4upload.com/embed-xdj7k1ub92og.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8smhzikyd74o",
-          "embedUrl": "https://www.mp4upload.com/embed-8smhzikyd74o.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3livr8s48ylb",
-          "embedUrl": "https://www.mp4upload.com/embed-3livr8s48ylb.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dynRznTWqht_pY_gyU3bWX0uR56_oiiruMUaEyPncS9HNK_HWaQH44L2PKDRWbTvvDQHzWLyOEEDLNsbr3qkPmhXjnUumgWMzRSONoBZFr0E5lR4Ut4KHOzlh7YNq45OjMw55nq",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dynRznTWqht_pY_gyU3bWX0uR56_oiiruMUaEyPncS9HNK_HWaQH44L2PKDRWbTvvDQHzWLyOEEDLNsbr3qkPmhXjnUumgWMzRSONoBZFr0E5lR4Ut4KHOzlh7YNq45OjMw55nq"
-        }
-      ]
-    },
-    {
-      "number": 13,
-      "title": "Ilusi Ini Menjadi Kenyataan",
-      "duration": "26m",
-      "synopsis": "Francesca dan yang lainnya turun ke alam mimpi yang penuh kekacauan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/pgcbhafWTNCjQox6UUqCpc0CQOD.jpg",
-      "url": "https://www.mp4upload.com/embed-omi4uyaashqz.html",
-      "embedUrl": "https://www.mp4upload.com/embed-omi4uyaashqz.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/147e-1774721074334.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/147e-1774721074334.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/omi4uyaashqz",
-          "embedUrl": "https://www.mp4upload.com/embed-omi4uyaashqz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/xzjt9p9xi2dt",
-          "embedUrl": "https://www.mp4upload.com/embed-xzjt9p9xi2dt.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9uqblxrkl642",
-          "embedUrl": "https://www.mp4upload.com/embed-9uqblxrkl642.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyO0Ini0XD9RFiyqj_agiUKkq9GzKAyPN3X_VDqtUoTWQdOIJKOknUfCOr6QXPUGyasROXSCNLK83MA0zxzqd8aejn6izvOfeVlEdmTS4U9h5CXchu7vqsWfjsT580ivjA50E4V",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyO0Ini0XD9RFiyqj_agiUKkq9GzKAyPN3X_VDqtUoTWQdOIJKOknUfCOr6QXPUGyasROXSCNLK83MA0zxzqd8aejn6izvOfeVlEdmTS4U9h5CXchu7vqsWfjsT580ivjA50E4V"
-        }
-      ]
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyPbQvA6A5qleLx_2gWZbw0o7zpyjeNyfyUNljlJkQmS7IGNHssgQgxrAW4mSD3Wc6SFEGXO2mUBdHZ4-hbn5_KUo-Axm6XfB4QYp8bWCyeGAThLo-NJpT2Ma4FvU8HLIbq-wq5",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyPbQvA6A5qleLx_2gWZbw0o7zpyjeNyfyUNljlJkQmS7IGNHssgQgxrAW4mSD3Wc6SFEGXO2mUBdHZ4-hbn5_KUo-Axm6XfB4QYp8bWCyeGAThLo-NJpT2Ma4FvU8HLIbq-wq5"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Ansambel VS Kepura-puraan",
+   "duration": "24m",
+   "synopsis": "Menyusul keributan di gedung opera, Sabre dan Ayaka ditahan oleh Departemen Kepolisian Snowfield.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/mqKrf8LPBSqKXbjqI7krb6deBLi.jpg",
+   "url": "https://www.mp4upload.com/embed-t6ite974bepr.html",
+   "embedUrl": "https://www.mp4upload.com/embed-t6ite974bepr.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/64de-1768068790208.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/64de-1768068790208.mp4"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/abf3-1768068820415.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/abf3-1768068820415.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/t6ite974bepr",
+     "embedUrl": "https://www.mp4upload.com/embed-t6ite974bepr.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bwr0q9xpebyw",
+     "embedUrl": "https://www.mp4upload.com/embed-bwr0q9xpebyw.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/yegglt4irlyw",
+     "embedUrl": "https://www.mp4upload.com/embed-yegglt4irlyw.html"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Pertempuran Tanpa Pahlawan",
+   "duration": "24m",
+   "synopsis": "Clan Calatin berada dalam kesulitan setelah campur tangan Master Assassin, Jester Karture.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/2SuzQP7f6PpIsq3pbZpjvjrWdwS.jpg",
+   "url": "https://www.mp4upload.com/embed-6dm6m932prdm.html",
+   "embedUrl": "https://www.mp4upload.com/embed-6dm6m932prdm.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/de8b-1768672154658.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/de8b-1768672154658.mp4"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/dbc1-1768672339128.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/dbc1-1768672339128.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/6dm6m932prdm",
+     "embedUrl": "https://www.mp4upload.com/embed-6dm6m932prdm.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vke0tcvp6j7q",
+     "embedUrl": "https://www.mp4upload.com/embed-vke0tcvp6j7q.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hwkgexov575s",
+     "embedUrl": "https://www.mp4upload.com/embed-hwkgexov575s.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyuN8JWwcrpMpYWHzp70mUeu2cOP3iIwYecAPZJaU9zGB9CXYAtVYXPskTzb7EHXpl_nVF-o-shIEoFwqluOjNlktZQ-t-tv_tHkn83RHb7qHQe46bv0fBMDg3C7x9ydeSTJb4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyuN8JWwcrpMpYWHzp70mUeu2cOP3iIwYecAPZJaU9zGB9CXYAtVYXPskTzb7EHXpl_nVF-o-shIEoFwqluOjNlktZQ-t-tv_tHkn83RHb7qHQe46bv0fBMDg3C7x9ydeSTJb4"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Kanon Para Demigod",
+   "duration": "24m",
+   "synopsis": "Matahari telah terbit, menutup tirai pada malam pertempuran di kantor polisi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/kYSFLwQr0uXdOjm6mzmwPooiNbK.jpg",
+   "url": "https://www.mp4upload.com/embed-n3bg6lkypesa.html",
+   "embedUrl": "https://www.mp4upload.com/embed-n3bg6lkypesa.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/8ab2-1769279671999.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/8ab2-1769279671999.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n3bg6lkypesa",
+     "embedUrl": "https://www.mp4upload.com/embed-n3bg6lkypesa.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/kfwe316ac8gb",
+     "embedUrl": "https://www.mp4upload.com/embed-kfwe316ac8gb.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7g6wsdtnmzmh",
+     "embedUrl": "https://www.mp4upload.com/embed-7g6wsdtnmzmh.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx0xOFMn5HOXimgq4LfERjdFZmBH4HAotkKICR4QTmcGJlzp8p4Qk-ygl3E_3TbZFjKbRG_3akq7keSg5iN7S7jjz7sn6EpU-Fx1or-s2K-fwqpjkartjsAWGPtcVzUoKWBXD8P",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx0xOFMn5HOXimgq4LfERjdFZmBH4HAotkKICR4QTmcGJlzp8p4Qk-ygl3E_3TbZFjKbRG_3akq7keSg5iN7S7jjz7sn6EpU-Fx1or-s2K-fwqpjkartjsAWGPtcVzUoKWBXD8P"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Perjamuan Bintang",
+   "duration": "24m",
+   "synopsis": "Sesaat sebelum pertempuran di ngarai, di sebuah rumah besar yang terletak di rawa, seorang tentara bayaran mencoba memanggil seorang Hamba.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/zz0bWwX6uSYE6cMwaTeHLYly7qK.jpg",
+   "url": "https://www.mp4upload.com/embed-76wc878wf3a8.html",
+   "embedUrl": "https://www.mp4upload.com/embed-76wc878wf3a8.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/27b0-1769882508670.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/27b0-1769882508670.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/76wc878wf3a8",
+     "embedUrl": "https://www.mp4upload.com/embed-76wc878wf3a8.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/f229mzyvu4ul",
+     "embedUrl": "https://www.mp4upload.com/embed-f229mzyvu4ul.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ib8rvqd0vqv0",
+     "embedUrl": "https://www.mp4upload.com/embed-ib8rvqd0vqv0.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dz4vO5qbG7wmyl-aOATm4BmSuELlViNZ4bjydJg1IHoHas50QJnEs9w1abAwClLDQJmPXIc0kEcjd-pDclaI_nTpkcdFqHTC6qDCpp6EY_JLv2IRDUdcabu-uhTbnoVzni3kdU",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz4vO5qbG7wmyl-aOATm4BmSuELlViNZ4bjydJg1IHoHas50QJnEs9w1abAwClLDQJmPXIc0kEcjd-pDclaI_nTpkcdFqHTC6qDCpp6EY_JLv2IRDUdcabu-uhTbnoVzni3kdU"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Rock 'n' Roll Raja Pengembara",
+   "duration": "24m",
+   "synopsis": "After leaving the detention center, Saber and Ayaka wander through Snowfield in search of allies. Before long, the two entered a forest made home by Lancer, the Servant who recently engaged in a spectacular battle against Archer. Challenged to prove his prowess and determine whether they would make suitable allies, Saber unleashes his Noble Phantasm as Lionheart. (Gagal menerjemahkan)",
+   "thumbnail": "https://image.tmdb.org/t/p/original/lyaCEVv7xpBZNLUkvbP45HXZYPZ.jpg",
+   "url": "https://www.mp4upload.com/embed-bbk4uwer2fgm.html",
+   "embedUrl": "https://www.mp4upload.com/embed-bbk4uwer2fgm.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/c02c-1770488129038.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/c02c-1770488129038.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bbk4uwer2fgm",
+     "embedUrl": "https://www.mp4upload.com/embed-bbk4uwer2fgm.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3jjoaocdn5n9",
+     "embedUrl": "https://www.mp4upload.com/embed-3jjoaocdn5n9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/u6whh859ae9z",
+     "embedUrl": "https://www.mp4upload.com/embed-u6whh859ae9z.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzfgsUBtYsLIaWUMH50WVPuEb8dJ5NzlBpHj-Fj7wQuz6ncgHJAqZnqOxMMaqkbqujS1KaNeFBPMSjhD4kOGaZVeDpDp_tYmABwouhSaAXY8VqPsDddE8IaOvDLTzjgxf-0Sgqq",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzfgsUBtYsLIaWUMH50WVPuEb8dJ5NzlBpHj-Fj7wQuz6ncgHJAqZnqOxMMaqkbqujS1KaNeFBPMSjhD4kOGaZVeDpDp_tYmABwouhSaAXY8VqPsDddE8IaOvDLTzjgxf-0Sgqq"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Kembali dari Twilight, Tuhan Telah Datang",
+   "duration": "24m",
+   "synopsis": "Sebelum pertarungan antara Saber dan Lancer, Halri Vorzak, seorang gadis yang sangat membenci dunia sihir, memanggil Hambanya sendiri. Namun, yang menjawab panggilannya adalah Roh Pahlawan yang benar-benar tidak terkendali dan menyimpang. Saat cakarnya merobek perutnya, nyawanya mulai berkurang hingga seorang homunculus mengulurkan tangan untuk menggenggam tangannya yang sekarat.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/xaV4bsOc8wKBTuaDkI7WorT8yzX.jpg",
+   "url": "https://www.mp4upload.com/embed-qvbv4vagefq0.html",
+   "embedUrl": "https://www.mp4upload.com/embed-qvbv4vagefq0.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/357b-1770659688536.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/357b-1770659688536.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qvbv4vagefq0",
+     "embedUrl": "https://www.mp4upload.com/embed-qvbv4vagefq0.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wmrfiv5zyy75",
+     "embedUrl": "https://www.mp4upload.com/embed-wmrfiv5zyy75.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1ct9bq5pupra",
+     "embedUrl": "https://www.mp4upload.com/embed-1ct9bq5pupra.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzWfkyb8uAeF0V6v7A_shZnhf0k2csxrPKmVol1kBl2P4AetpoWDcGjwiPijtbzc2gMj3o90sjcZvYc1qWGbOmgvzEYSaBNadh0CMNZBpBzcPNYzIE_YJS2fMBGtiCMYpRqcdE",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzWfkyb8uAeF0V6v7A_shZnhf0k2csxrPKmVol1kBl2P4AetpoWDcGjwiPijtbzc2gMj3o90sjcZvYc1qWGbOmgvzEYSaBNadh0CMNZBpBzcPNYzIE_YJS2fMBGtiCMYpRqcdE"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Di Belakang Panggung Komedi Kelas Tiga",
+   "duration": "24m",
+   "synopsis": "Untuk memperbaiki Noble Phantasm mereka yang rusak, beberapa anggota Clan Calatin dikirim ke bengkel sihir Caster. Setelah petugas polisi John Wingard kehilangan lengan kanannya di pertempuran sebelumnya, Caster mempertanyakan apakah dia masih bertekad untuk mengambil bagian dalam Perang Cawan Suci. Sementara itu, Flat dan Berserker berusaha menyusup ke kantor polisi setelah merasakan energi magis yang tidak menyenangkan menyelimuti kota.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/tZeExfrBo0kiuVO4pkI92SOJ6TN.jpg",
+   "url": "https://www.mp4upload.com/embed-67amv9og48qw.html",
+   "embedUrl": "https://www.mp4upload.com/embed-67amv9og48qw.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/b2a6-1771698627313.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/b2a6-1771698627313.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/67amv9og48qw",
+     "embedUrl": "https://www.mp4upload.com/embed-67amv9og48qw.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ligbg2lak3mg",
+     "embedUrl": "https://www.mp4upload.com/embed-ligbg2lak3mg.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/oar6p1bl35n2",
+     "embedUrl": "https://www.mp4upload.com/embed-oar6p1bl35n2.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dywpCQoaah9ovDqE7qOIBN5REja7tMStnHWTco8JXqsyKTgIfSTotXEHOLg5CD_Onaam2QY5TSgRLql8Cmy_NHvzWFYbm5FowtX8xsJ9wAPzbGY-Rx3OREU5MMR5jCd5j_tUcA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dywpCQoaah9ovDqE7qOIBN5REja7tMStnHWTco8JXqsyKTgIfSTotXEHOLg5CD_Onaam2QY5TSgRLql8Cmy_NHvzWFYbm5FowtX8xsJ9wAPzbGY-Rx3OREU5MMR5jCd5j_tUcA"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Mimpi Buruk Datang Saat Fajar London",
+   "duration": "24m",
+   "synopsis": "Clan Calatin telah tiba di depan pintu masuk rumah sakit dengan harapan dapat melaksanakan misi penyelamatan Tsubaki. Namun, sebelum mereka muncul Alcides, bersama anjing raksasanya. Kepolisian dan Berserker menghadapi Alcides, yang berniat membunuh Tsubaki setelah mengidentifikasinya sebagai musuh dalam Perang Cawan Suci ini, dan satu demi satu para Servant mulai berkumpul, seolah-olah terseret ke dalam kekacauan. Dan...",
+   "thumbnail": "https://image.tmdb.org/t/p/original/jbIDsSFNBFFTlw91sxJfhGskSME.jpg",
+   "url": "https://www.mp4upload.com/embed-fc7xc4w4zsj7.html",
+   "embedUrl": "https://www.mp4upload.com/embed-fc7xc4w4zsj7.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/8a3c-1772301882541.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/8a3c-1772301882541.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fc7xc4w4zsj7",
+     "embedUrl": "https://www.mp4upload.com/embed-fc7xc4w4zsj7.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4j8r5bk2z5oy",
+     "embedUrl": "https://www.mp4upload.com/embed-4j8r5bk2z5oy.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wi3xovch62tx",
+     "embedUrl": "https://www.mp4upload.com/embed-wi3xovch62tx.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzvcufFPkibazjFNFCYmtrcV5XJwJtgC69VsvCWFNd8T1sB36Vrdaw7AJjT0e4gkI45BtVZpqcW1WfcO5VeMhfWL7UO3Qz795LCa6bbDREmPmP2NZxlmTKPGz6wnsVTmRzV0-Dx",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzvcufFPkibazjFNFCYmtrcV5XJwJtgC69VsvCWFNd8T1sB36Vrdaw7AJjT0e4gkI45BtVZpqcW1WfcO5VeMhfWL7UO3Qz795LCa6bbDREmPmP2NZxlmTKPGz6wnsVTmRzV0-Dx"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Emas dan Singa",
+   "duration": "24m",
+   "synopsis": "True Archer, setelah mengalahkan Berserker, berdiri di hadapan kepolisian dengan sikap mengancam, seolah-olah melambangkan keputusasaan itu sendiri. Sementara itu, Saber, yang berhadapan dengan Archer, berlari melintasi medan perang, menggunakan kecepatan dan Noble Phantasm-nya yang cepat untuk menangkis Raja Pahlawan. Hansa, yang menyaksikan rentetan Noble Phantasm Saber yang tampaknya tiada henti, memandang ke arah Ayaka, yang memasok energi magis yang menjadi bahan bakar mereka, dan mengajukan pertanyaan padanya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5ggdEvxGzbuGDSjj9JLdTJM2dvu.jpg",
+   "url": "https://www.mp4upload.com/embed-e91bdg3y0em1.html",
+   "embedUrl": "https://www.mp4upload.com/embed-e91bdg3y0em1.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/7b0a-1772907470927.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/7b0a-1772907470927.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/e91bdg3y0em1",
+     "embedUrl": "https://www.mp4upload.com/embed-e91bdg3y0em1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/970xli9djbn7",
+     "embedUrl": "https://www.mp4upload.com/embed-970xli9djbn7.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fab04ej3cpwx",
+     "embedUrl": "https://www.mp4upload.com/embed-fab04ej3cpwx.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxLLilm53EV6epFaBEapyBQv3iPiHG1sef_9wLYHxyp-TBDCRpy3ptGohG91Wzm9DWS9uLBSZ2K63F1P1gXO2fLUxdU9U6CQmymP0l080LtM-tZz9MHH4GZKsMT55DTmCSIyPwD",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxLLilm53EV6epFaBEapyBQv3iPiHG1sef_9wLYHxyp-TBDCRpy3ptGohG91Wzm9DWS9uLBSZ2K63F1P1gXO2fLUxdU9U6CQmymP0l080LtM-tZz9MHH4GZKsMT55DTmCSIyPwD"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Ksatria Pucat",
+   "duration": "24m",
+   "synopsis": "Banyak dari mereka yang terlibat dalam pertempuran terakhir terbangun dalam situasi yang aneh, seolah-olah tidak terjadi apa-apa.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/wj8QwPG7Oy0AHQPEYpJhs9BOIts.jpg",
+   "url": "https://www.mp4upload.com/embed-oepnwc8gg3dq.html",
+   "embedUrl": "https://www.mp4upload.com/embed-oepnwc8gg3dq.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/3f68-1773512008495.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/3f68-1773512008495.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/oepnwc8gg3dq",
+     "embedUrl": "https://www.mp4upload.com/embed-oepnwc8gg3dq.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0x26p5suvz1k",
+     "embedUrl": "https://www.mp4upload.com/embed-0x26p5suvz1k.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/j263tdtw4csd",
+     "embedUrl": "https://www.mp4upload.com/embed-j263tdtw4csd.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwsen0TRQoa4_aB9tCN1FqnC_zOiHyl6Xg18yEn0y0hj8rCg2GQU6ePg0s2UPnZ3yllHMOLlPHhFMoTEHKkQGIitHsJ8w9DMEMtabNA3C6HMNv4XDUHzxeM8w9SweeFNR1fVQI&origin=",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwsen0TRQoa4_aB9tCN1FqnC_zOiHyl6Xg18yEn0y0hj8rCg2GQU6ePg0s2UPnZ3yllHMOLlPHhFMoTEHKkQGIitHsJ8w9DMEMtabNA3C6HMNv4XDUHzxeM8w9SweeFNR1fVQI&origin="
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Di Ujung Tali",
+   "duration": "24m",
+   "synopsis": "Cerberus berdiri di hadapan Saber dan Ayaka di dalam dunia mimpi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/uR4JSvk8CmOBXUTIm4RFy5IMb1g.jpg",
+   "url": "https://www.mp4upload.com/embed-xdj7k1ub92og.html",
+   "embedUrl": "https://www.mp4upload.com/embed-xdj7k1ub92og.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/b0c5-1774115880588.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/b0c5-1774115880588.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/xdj7k1ub92og",
+     "embedUrl": "https://www.mp4upload.com/embed-xdj7k1ub92og.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8smhzikyd74o",
+     "embedUrl": "https://www.mp4upload.com/embed-8smhzikyd74o.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3livr8s48ylb",
+     "embedUrl": "https://www.mp4upload.com/embed-3livr8s48ylb.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dynRznTWqht_pY_gyU3bWX0uR56_oiiruMUaEyPncS9HNK_HWaQH44L2PKDRWbTvvDQHzWLyOEEDLNsbr3qkPmhXjnUumgWMzRSONoBZFr0E5lR4Ut4KHOzlh7YNq45OjMw55nq",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dynRznTWqht_pY_gyU3bWX0uR56_oiiruMUaEyPncS9HNK_HWaQH44L2PKDRWbTvvDQHzWLyOEEDLNsbr3qkPmhXjnUumgWMzRSONoBZFr0E5lR4Ut4KHOzlh7YNq45OjMw55nq"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Ilusi Ini Menjadi Kenyataan",
+   "duration": "26m",
+   "synopsis": "Francesca dan yang lainnya turun ke alam mimpi yang penuh kekacauan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/pgcbhafWTNCjQox6UUqCpc0CQOD.jpg",
+   "url": "https://www.mp4upload.com/embed-omi4uyaashqz.html",
+   "embedUrl": "https://www.mp4upload.com/embed-omi4uyaashqz.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/147e-1774721074334.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/147e-1774721074334.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/omi4uyaashqz",
+     "embedUrl": "https://www.mp4upload.com/embed-omi4uyaashqz.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/xzjt9p9xi2dt",
+     "embedUrl": "https://www.mp4upload.com/embed-xzjt9p9xi2dt.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9uqblxrkl642",
+     "embedUrl": "https://www.mp4upload.com/embed-9uqblxrkl642.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyO0Ini0XD9RFiyqj_agiUKkq9GzKAyPN3X_VDqtUoTWQdOIJKOknUfCOr6QXPUGyasROXSCNLK83MA0zxzqd8aejn6izvOfeVlEdmTS4U9h5CXchu7vqsWfjsT580ivjA50E4V",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyO0Ini0XD9RFiyqj_agiUKkq9GzKAyPN3X_VDqtUoTWQdOIJKOknUfCOr6QXPUGyasROXSCNLK83MA0zxzqd8aejn6izvOfeVlEdmTS4U9h5CXchu7vqsWfjsT580ivjA50E4V"
+    }
+   ]
+  }
+ ]
 }

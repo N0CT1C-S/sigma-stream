@@ -1,558 +1,454 @@
 {
-  "id": "golden-kamuy-saishuushou",
-  "title": "Golden Kamuy: Saishuushou",
-  "total": 13,
-  "episodes": [
+ "id": "golden-kamuy-saishuushou",
+ "title": "Golden Kamuy: Saishuushou",
+ "total": 13,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Kota Reuni",
+   "duration": "24m",
+   "synopsis": "Berbagai kelompok bertabrakan di Sapporo saat seorang peniru Jack the Ripper berkeliaran.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/j2JWtRPJtohPWzQPpyoCFTJpOUo.jpg",
+   "url": "https://www.mp4upload.com/embed-ktpk3xwzk38h.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ktpk3xwzk38h.html",
+   "servers": [
     {
-      "number": 1,
-      "title": "Kota Reuni",
-      "duration": "24m",
-      "synopsis": "Berbagai kelompok bertabrakan di Sapporo saat seorang peniru Jack the Ripper berkeliaran.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/j2JWtRPJtohPWzQPpyoCFTJpOUo.jpg",
-      "url": "https://www.mp4upload.com/embed-ktpk3xwzk38h.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ktpk3xwzk38h.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/5b3e-1767634340474.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/5b3e-1767634340474.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ktpk3xwzk38h",
-          "embedUrl": "https://www.mp4upload.com/embed-ktpk3xwzk38h.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1lcvuim5dfkn",
-          "embedUrl": "https://www.mp4upload.com/embed-1lcvuim5dfkn.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0a52vk8fdpth",
-          "embedUrl": "https://www.mp4upload.com/embed-0a52vk8fdpth.html"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/5b3e-1767634340474.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/5b3e-1767634340474.mp4"
     },
     {
-      "number": 2,
-      "title": "Kirimkan Kembang Apinya!",
-      "duration": "24m",
-      "synopsis": "Pertempuran kacau di pabrik Bir Sapporo dimulai.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/6eMfXkLrMsQCGjw59k0awpms92L.jpg",
-      "url": "https://www.mp4upload.com/embed-q7o15zjfnmy0.html",
-      "embedUrl": "https://www.mp4upload.com/embed-q7o15zjfnmy0.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/2105-1768251271275.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/2105-1768251271275.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/q7o15zjfnmy0",
-          "embedUrl": "https://www.mp4upload.com/embed-q7o15zjfnmy0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ty50tvc0k5h0",
-          "embedUrl": "https://www.mp4upload.com/embed-ty50tvc0k5h0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6hvm7pia6roa",
-          "embedUrl": "https://www.mp4upload.com/embed-6hvm7pia6roa.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ktpk3xwzk38h",
+     "embedUrl": "https://www.mp4upload.com/embed-ktpk3xwzk38h.html"
     },
     {
-      "number": 3,
-      "title": "Nomor Satu Tokushirou-san",
-      "duration": "24m",
-      "synopsis": "Golden Kamuy: Saishuushou — 3 Golden Kamuy: Saishuushou Episode 3 Subtitle Indonesia Sub November 5, 2026",
-      "thumbnail": "https://image.tmdb.org/t/p/original/wKUlixABvphJsIIinS7jhwbcSdS.jpg",
-      "url": "https://www.mp4upload.com/embed-8e03nkofynro.html",
-      "embedUrl": "https://www.mp4upload.com/embed-8e03nkofynro.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/79eb-1768880330119.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/79eb-1768880330119.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8e03nkofynro",
-          "embedUrl": "https://www.mp4upload.com/embed-8e03nkofynro.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9amywikn4xz9",
-          "embedUrl": "https://www.mp4upload.com/embed-9amywikn4xz9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/v4bct6j2r7f9",
-          "embedUrl": "https://www.mp4upload.com/embed-v4bct6j2r7f9.html"
-        }
-      ]
-    },
-    {
-      "number": 4,
-      "title": "Menjadikan Tanah Air",
-      "duration": "24m",
-      "synopsis": "Botaro punya ide sendiri tentang apa yang harus dilakukan dengan emas tersebut.",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1793855177-8522-154763.jpg?resize=247,350",
-      "url": "https://www.mp4upload.com/embed-ghplrini8zwz.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ghplrini8zwz.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/a738-1770052911538.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/a738-1770052911538.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ghplrini8zwz",
-          "embedUrl": "https://www.mp4upload.com/embed-ghplrini8zwz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/t4zss3vud81q",
-          "embedUrl": "https://www.mp4upload.com/embed-t4zss3vud81q.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n0b13r9rhhyp",
-          "embedUrl": "https://www.mp4upload.com/embed-n0b13r9rhhyp.html"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "Tulang Kelingking",
-      "duration": "24m",
-      "synopsis": "Asirpa ditangkap oleh Lt. Tsurumi, dan mengetahui kebenaran tentang emas tersebut.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/wXzXs391YA15lh4dEDTUBvDXY34.jpg",
-      "url": "https://www.mp4upload.com/embed-f9dfcsk5r37n.html",
-      "embedUrl": "https://www.mp4upload.com/embed-f9dfcsk5r37n.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/7112-1770053008548.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/7112-1770053008548.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/f9dfcsk5r37n",
-          "embedUrl": "https://www.mp4upload.com/embed-f9dfcsk5r37n.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/y7nzoktjgqtu",
-          "embedUrl": "https://www.mp4upload.com/embed-y7nzoktjgqtu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/xc5793w2g6fj",
-          "embedUrl": "https://www.mp4upload.com/embed-xc5793w2g6fj.html"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Penyebab Segalanya",
-      "duration": "24m",
-      "synopsis": "Asirpa mengetahui masa lalu kelam ayahnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/AmGPLNZfzQ5ErOHwepvY31JRFZ3.jpg",
-      "url": "https://www.mp4upload.com/embed-v17rlr6uhxd6.html",
-      "embedUrl": "https://www.mp4upload.com/embed-v17rlr6uhxd6.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/3ff9-1770660187640.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/3ff9-1770660187640.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/v17rlr6uhxd6",
-          "embedUrl": "https://www.mp4upload.com/embed-v17rlr6uhxd6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dfg1irv3b1xu",
-          "embedUrl": "https://www.mp4upload.com/embed-dfg1irv3b1xu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/e8nid0xistbc",
-          "embedUrl": "https://www.mp4upload.com/embed-e8nid0xistbc.html"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "kuda nil",
-      "duration": "24m",
-      "synopsis": "Upaya terakhir untuk memecahkan kode dimulai.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/mFM9uinJR6gdDEGdgvMVJtZcJaR.jpg",
-      "url": "https://www.mp4upload.com/embed-1784kgvg2zyc.html",
-      "embedUrl": "https://www.mp4upload.com/embed-1784kgvg2zyc.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/0b75-1771261507521.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/0b75-1771261507521.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1784kgvg2zyc",
-          "embedUrl": "https://www.mp4upload.com/embed-1784kgvg2zyc.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ywq081oobj4y",
-          "embedUrl": "https://www.mp4upload.com/embed-ywq081oobj4y.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/uobvz90aim32",
-          "embedUrl": "https://www.mp4upload.com/embed-uobvz90aim32.html"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Kisah Cinta Tokyo",
-      "duration": "24m",
-      "synopsis": "Bertahun-tahun yang lalu, Sugimoto direkrut untuk operasi tertentu di Tokyo...",
-      "thumbnail": "https://image.tmdb.org/t/p/original/rePCgJBZw7jS9JKAVOnTZAS8bN8.jpg",
-      "url": "https://www.mp4upload.com/embed-9ac08jxhc3lp.html",
-      "embedUrl": "https://www.mp4upload.com/embed-9ac08jxhc3lp.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9ac08jxhc3lp",
-          "embedUrl": "https://www.mp4upload.com/embed-9ac08jxhc3lp.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jkva6jfedxbm",
-          "embedUrl": "https://www.mp4upload.com/embed-jkva6jfedxbm.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/x6mhudtvpa5f",
-          "embedUrl": "https://www.mp4upload.com/embed-x6mhudtvpa5f.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Memulai Senjata Tekad",
-      "duration": "24m",
-      "synopsis": "Lokasi emas itu akhirnya terungkap.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/3phddlEh7oTTYdXYoRjXbmY7Fxf.jpg",
-      "url": "https://www.mp4upload.com/embed-jyjitvb44obx.html",
-      "embedUrl": "https://www.mp4upload.com/embed-jyjitvb44obx.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/b2a2-1772471631321.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/b2a2-1772471631321.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jyjitvb44obx",
-          "embedUrl": "https://www.mp4upload.com/embed-jyjitvb44obx.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/49ia3xc17kqe",
-          "embedUrl": "https://www.mp4upload.com/embed-49ia3xc17kqe.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/eatiqd52e2fq",
-          "embedUrl": "https://www.mp4upload.com/embed-eatiqd52e2fq.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Kamuy kami",
-      "duration": "24m",
-      "synopsis": "Pencarian terakhir untuk emas dimulai di Goryoukaku saat Divisi 7 mendekat.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5y126ONsv4T776z6ZqgECumyJdN.jpg",
-      "url": "https://www.mp4upload.com/embed-6s02g82ykpeb.html",
-      "embedUrl": "https://www.mp4upload.com/embed-6s02g82ykpeb.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/2fc2-1773083690085.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/2fc2-1773083690085.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6s02g82ykpeb",
-          "embedUrl": "https://www.mp4upload.com/embed-6s02g82ykpeb.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tn63vvr16tcy",
-          "embedUrl": "https://www.mp4upload.com/embed-tn63vvr16tcy.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/x828q7j0lv9j",
-          "embedUrl": "https://www.mp4upload.com/embed-x828q7j0lv9j.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Pertempuran Goryoukaku",
-      "duration": "24m",
-      "synopsis": "Serangan Letnan Tsurumi terhadap Goryoukaku dimulai dengan kekuatan penuh.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/b1vTNWcbf2nDy5ufJGYxwYka6Dm.jpg",
-      "url": "https://www.mp4upload.com/embed-226naigrpt29.html",
-      "embedUrl": "https://www.mp4upload.com/embed-226naigrpt29.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/dad3-1773714724595.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/dad3-1773714724595.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/226naigrpt29",
-          "embedUrl": "https://www.mp4upload.com/embed-226naigrpt29.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/l1fob9foxn87",
-          "embedUrl": "https://www.mp4upload.com/embed-l1fob9foxn87.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zlfjf3sohso9",
-          "embedUrl": "https://www.mp4upload.com/embed-zlfjf3sohso9.html"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Bushido",
-      "duration": "24m",
-      "synopsis": "Pasukan Tsurumi berhasil memasuki Goryoukaku, dan Asirpa harus memutuskan untuk tetap tinggal atau melarikan diri.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/uPCPuNxsIBDL5p8x6srRTuWTRBI.jpg",
-      "url": "https://www.mp4upload.com/embed-2jb6lhumster.html",
-      "embedUrl": "https://www.mp4upload.com/embed-2jb6lhumster.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/61e6-1774284872508.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/61e6-1774284872508.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2jb6lhumster",
-          "embedUrl": "https://www.mp4upload.com/embed-2jb6lhumster.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/i5c7dlx5rn93",
-          "embedUrl": "https://www.mp4upload.com/embed-i5c7dlx5rn93.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/h3vubyd6kswf",
-          "embedUrl": "https://www.mp4upload.com/embed-h3vubyd6kswf.html"
-        }
-      ]
-    },
-    {
-      "number": 13,
-      "title": "Putri Wilk",
-      "duration": "24m",
-      "synopsis": "Sugimoto dan Asirpa melarikan diri dari Goryoukaku dan naik kereta terdekat.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ycUgCZ3I2O8xurX69rZmRdrd6JJ.jpg",
-      "url": "https://www.mp4upload.com/embed-s5l3gutsr3gk.html",
-      "embedUrl": "https://www.mp4upload.com/embed-s5l3gutsr3gk.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/0afd-1774889940321.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/0afd-1774889940321.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/s5l3gutsr3gk",
-          "embedUrl": "https://www.mp4upload.com/embed-s5l3gutsr3gk.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5wk7mfebf1h7",
-          "embedUrl": "https://www.mp4upload.com/embed-5wk7mfebf1h7.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/q7azjawoteew",
-          "embedUrl": "https://www.mp4upload.com/embed-q7azjawoteew.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1lcvuim5dfkn",
+     "embedUrl": "https://www.mp4upload.com/embed-1lcvuim5dfkn.html"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Kirimkan Kembang Apinya!",
+   "duration": "24m",
+   "synopsis": "Pertempuran kacau di pabrik Bir Sapporo dimulai.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/6eMfXkLrMsQCGjw59k0awpms92L.jpg",
+   "url": "https://www.mp4upload.com/embed-q7o15zjfnmy0.html",
+   "embedUrl": "https://www.mp4upload.com/embed-q7o15zjfnmy0.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/2105-1768251271275.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/2105-1768251271275.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/q7o15zjfnmy0",
+     "embedUrl": "https://www.mp4upload.com/embed-q7o15zjfnmy0.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ty50tvc0k5h0",
+     "embedUrl": "https://www.mp4upload.com/embed-ty50tvc0k5h0.html"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Nomor Satu Tokushirou-san",
+   "duration": "24m",
+   "synopsis": "Golden Kamuy: Saishuushou — 3 Golden Kamuy: Saishuushou Episode 3 Subtitle Indonesia Sub November 5, 2026",
+   "thumbnail": "https://image.tmdb.org/t/p/original/wKUlixABvphJsIIinS7jhwbcSdS.jpg",
+   "url": "https://www.mp4upload.com/embed-8e03nkofynro.html",
+   "embedUrl": "https://www.mp4upload.com/embed-8e03nkofynro.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/79eb-1768880330119.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/79eb-1768880330119.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8e03nkofynro",
+     "embedUrl": "https://www.mp4upload.com/embed-8e03nkofynro.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9amywikn4xz9",
+     "embedUrl": "https://www.mp4upload.com/embed-9amywikn4xz9.html"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Menjadikan Tanah Air",
+   "duration": "24m",
+   "synopsis": "Botaro punya ide sendiri tentang apa yang harus dilakukan dengan emas tersebut.",
+   "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1793855177-8522-154763.jpg?resize=247,350",
+   "url": "https://www.mp4upload.com/embed-ghplrini8zwz.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ghplrini8zwz.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/a738-1770052911538.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/a738-1770052911538.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ghplrini8zwz",
+     "embedUrl": "https://www.mp4upload.com/embed-ghplrini8zwz.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/t4zss3vud81q",
+     "embedUrl": "https://www.mp4upload.com/embed-t4zss3vud81q.html"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Tulang Kelingking",
+   "duration": "24m",
+   "synopsis": "Asirpa ditangkap oleh Lt. Tsurumi, dan mengetahui kebenaran tentang emas tersebut.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/wXzXs391YA15lh4dEDTUBvDXY34.jpg",
+   "url": "https://www.mp4upload.com/embed-f9dfcsk5r37n.html",
+   "embedUrl": "https://www.mp4upload.com/embed-f9dfcsk5r37n.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/7112-1770053008548.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/7112-1770053008548.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/f9dfcsk5r37n",
+     "embedUrl": "https://www.mp4upload.com/embed-f9dfcsk5r37n.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/y7nzoktjgqtu",
+     "embedUrl": "https://www.mp4upload.com/embed-y7nzoktjgqtu.html"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Penyebab Segalanya",
+   "duration": "24m",
+   "synopsis": "Asirpa mengetahui masa lalu kelam ayahnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/AmGPLNZfzQ5ErOHwepvY31JRFZ3.jpg",
+   "url": "https://www.mp4upload.com/embed-v17rlr6uhxd6.html",
+   "embedUrl": "https://www.mp4upload.com/embed-v17rlr6uhxd6.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/3ff9-1770660187640.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/3ff9-1770660187640.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/v17rlr6uhxd6",
+     "embedUrl": "https://www.mp4upload.com/embed-v17rlr6uhxd6.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/dfg1irv3b1xu",
+     "embedUrl": "https://www.mp4upload.com/embed-dfg1irv3b1xu.html"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "kuda nil",
+   "duration": "24m",
+   "synopsis": "Upaya terakhir untuk memecahkan kode dimulai.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/mFM9uinJR6gdDEGdgvMVJtZcJaR.jpg",
+   "url": "https://www.mp4upload.com/embed-1784kgvg2zyc.html",
+   "embedUrl": "https://www.mp4upload.com/embed-1784kgvg2zyc.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/0b75-1771261507521.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/0b75-1771261507521.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1784kgvg2zyc",
+     "embedUrl": "https://www.mp4upload.com/embed-1784kgvg2zyc.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ywq081oobj4y",
+     "embedUrl": "https://www.mp4upload.com/embed-ywq081oobj4y.html"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Kisah Cinta Tokyo",
+   "duration": "24m",
+   "synopsis": "Bertahun-tahun yang lalu, Sugimoto direkrut untuk operasi tertentu di Tokyo...",
+   "thumbnail": "https://image.tmdb.org/t/p/original/rePCgJBZw7jS9JKAVOnTZAS8bN8.jpg",
+   "url": "https://www.mp4upload.com/embed-9ac08jxhc3lp.html",
+   "embedUrl": "https://www.mp4upload.com/embed-9ac08jxhc3lp.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9ac08jxhc3lp",
+     "embedUrl": "https://www.mp4upload.com/embed-9ac08jxhc3lp.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/jkva6jfedxbm",
+     "embedUrl": "https://www.mp4upload.com/embed-jkva6jfedxbm.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Memulai Senjata Tekad",
+   "duration": "24m",
+   "synopsis": "Lokasi emas itu akhirnya terungkap.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/3phddlEh7oTTYdXYoRjXbmY7Fxf.jpg",
+   "url": "https://www.mp4upload.com/embed-jyjitvb44obx.html",
+   "embedUrl": "https://www.mp4upload.com/embed-jyjitvb44obx.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/b2a2-1772471631321.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/b2a2-1772471631321.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/jyjitvb44obx",
+     "embedUrl": "https://www.mp4upload.com/embed-jyjitvb44obx.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/49ia3xc17kqe",
+     "embedUrl": "https://www.mp4upload.com/embed-49ia3xc17kqe.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Kamuy kami",
+   "duration": "24m",
+   "synopsis": "Pencarian terakhir untuk emas dimulai di Goryoukaku saat Divisi 7 mendekat.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5y126ONsv4T776z6ZqgECumyJdN.jpg",
+   "url": "https://www.mp4upload.com/embed-6s02g82ykpeb.html",
+   "embedUrl": "https://www.mp4upload.com/embed-6s02g82ykpeb.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/2fc2-1773083690085.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/2fc2-1773083690085.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/6s02g82ykpeb",
+     "embedUrl": "https://www.mp4upload.com/embed-6s02g82ykpeb.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/tn63vvr16tcy",
+     "embedUrl": "https://www.mp4upload.com/embed-tn63vvr16tcy.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Pertempuran Goryoukaku",
+   "duration": "24m",
+   "synopsis": "Serangan Letnan Tsurumi terhadap Goryoukaku dimulai dengan kekuatan penuh.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/b1vTNWcbf2nDy5ufJGYxwYka6Dm.jpg",
+   "url": "https://www.mp4upload.com/embed-226naigrpt29.html",
+   "embedUrl": "https://www.mp4upload.com/embed-226naigrpt29.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/dad3-1773714724595.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/dad3-1773714724595.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/226naigrpt29",
+     "embedUrl": "https://www.mp4upload.com/embed-226naigrpt29.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/l1fob9foxn87",
+     "embedUrl": "https://www.mp4upload.com/embed-l1fob9foxn87.html"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Bushido",
+   "duration": "24m",
+   "synopsis": "Pasukan Tsurumi berhasil memasuki Goryoukaku, dan Asirpa harus memutuskan untuk tetap tinggal atau melarikan diri.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/uPCPuNxsIBDL5p8x6srRTuWTRBI.jpg",
+   "url": "https://www.mp4upload.com/embed-2jb6lhumster.html",
+   "embedUrl": "https://www.mp4upload.com/embed-2jb6lhumster.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/61e6-1774284872508.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/61e6-1774284872508.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2jb6lhumster",
+     "embedUrl": "https://www.mp4upload.com/embed-2jb6lhumster.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/i5c7dlx5rn93",
+     "embedUrl": "https://www.mp4upload.com/embed-i5c7dlx5rn93.html"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Putri Wilk",
+   "duration": "24m",
+   "synopsis": "Sugimoto dan Asirpa melarikan diri dari Goryoukaku dan naik kereta terdekat.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ycUgCZ3I2O8xurX69rZmRdrd6JJ.jpg",
+   "url": "https://www.mp4upload.com/embed-s5l3gutsr3gk.html",
+   "embedUrl": "https://www.mp4upload.com/embed-s5l3gutsr3gk.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/0afd-1774889940321.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/0afd-1774889940321.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/s5l3gutsr3gk",
+     "embedUrl": "https://www.mp4upload.com/embed-s5l3gutsr3gk.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5wk7mfebf1h7",
+     "embedUrl": "https://www.mp4upload.com/embed-5wk7mfebf1h7.html"
+    }
+   ]
+  }
+ ]
 }

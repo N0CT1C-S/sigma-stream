@@ -1,619 +1,619 @@
 {
-  "id": "shuiro-no-kamen",
-  "title": "Shuiro no Kamen",
-  "total": 12,
-  "episodes": [
+ "id": "shuiro-no-kamen",
+ "title": "Shuiro no Kamen",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Peru si Pembuat Topeng",
+   "duration": "24m",
+   "synopsis": "Meskipun spanduk dan balon merayakan pesta topeng tersebut, kesuraman menyelimuti masyarakat Lisblanc.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/aGBkGxXW3v0HgSLJZmTJfTO9W3w.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9dbb8265-e893-4aa8-930c-c883fb5b0352%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9dbb8265-e893-4aa8-930c-c883fb5b0352%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Peru si Pembuat Topeng",
-      "duration": "24m",
-      "synopsis": "Meskipun spanduk dan balon merayakan pesta topeng tersebut, kesuraman menyelimuti masyarakat Lisblanc.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/aGBkGxXW3v0HgSLJZmTJfTO9W3w.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9dbb8265-e893-4aa8-930c-c883fb5b0352%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9dbb8265-e893-4aa8-930c-c883fb5b0352%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/9dbb8265-e893-4aa8-930c-c883fb5b0352/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9dbb8265-e893-4aa8-930c-c883fb5b0352%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/dT1kuDu9M",
-          "embedUrl": "https://player.abyssplayer.com/dT1kuDu9M"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2c333ui820rs",
-          "embedUrl": "https://www.mp4upload.com/embed-2c333ui820rs.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0x4kak8m0mrl",
-          "embedUrl": "https://www.mp4upload.com/embed-0x4kak8m0mrl.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ex42ox1n8pqh",
-          "embedUrl": "https://www.mp4upload.com/embed-ex42ox1n8pqh.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzytXKxlqKv2aSxqMrpOYDbAHX3G2vuLaBzaFeDeAHupQ4ca9bOzPiTl-FdRpIkcchMdK_t7TRP1b7SGljmMt3rEi3jXDcQP0VsEPf59DTxqTLpB441wltmndoshq77W3_THPE",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzytXKxlqKv2aSxqMrpOYDbAHX3G2vuLaBzaFeDeAHupQ4ca9bOzPiTl-FdRpIkcchMdK_t7TRP1b7SGljmMt3rEi3jXDcQP0VsEPf59DTxqTLpB441wltmndoshq77W3_THPE"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/9dbb8265-e893-4aa8-930c-c883fb5b0352/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9dbb8265-e893-4aa8-930c-c883fb5b0352%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Topeng Dewa Perang",
-      "duration": "24m",
-      "synopsis": "Peru mati-matian membela diri melawan kekuatan mengerikan dari Dewa Topeng Perang.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/2BxMEDURktftKxxpoCpHZrzg67P.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6ed4a4a6-8590-4dbb-8c0e-3300e9a2b119%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6ed4a4a6-8590-4dbb-8c0e-3300e9a2b119%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6ed4a4a6-8590-4dbb-8c0e-3300e9a2b119/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6ed4a4a6-8590-4dbb-8c0e-3300e9a2b119%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/esqSgv3hHO",
-          "embedUrl": "https://player.abyssplayer.com/esqSgv3hHO"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vhlswkaubnks",
-          "embedUrl": "https://www.mp4upload.com/embed-vhlswkaubnks.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/crcw51lqz4ws",
-          "embedUrl": "https://www.mp4upload.com/embed-crcw51lqz4ws.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3qg6ogznzalm",
-          "embedUrl": "https://www.mp4upload.com/embed-3qg6ogznzalm.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxwHJzn9XdOo6NIcI-SSCHVbFdh_0AEIsldGqcVF0Mqr_RDM093HsIMjvXRc3yNxPgWNbtDgK5Y40Z11VPc5j1ODDnxl2b17rLYSCpv_7xUcQ8h_eb28nDmqWg-Uke0fdexyT4-",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxwHJzn9XdOo6NIcI-SSCHVbFdh_0AEIsldGqcVF0Mqr_RDM093HsIMjvXRc3yNxPgWNbtDgK5Y40Z11VPc5j1ODDnxl2b17rLYSCpv_7xUcQ8h_eb28nDmqWg-Uke0fdexyT4-"
-        }
-      ]
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/dT1kuDu9M",
+     "embedUrl": "https://player.abyssplayer.com/dT1kuDu9M"
     },
     {
-      "number": 3,
-      "title": "Topeng Asap",
-      "duration": "24m",
-      "synopsis": "Peru dan Sona bertemu dengan seorang pria perokok berat yang aneh di kota Cornwall.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/eXuwoHKc5idHAsGtUQOotpLAdve.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7c338ffd-55de-40db-812a-4b92c33f099f%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7c338ffd-55de-40db-812a-4b92c33f099f%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/7c338ffd-55de-40db-812a-4b92c33f099f/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7c338ffd-55de-40db-812a-4b92c33f099f%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/OOtsgArDX",
-          "embedUrl": "https://player.abyssplayer.com/OOtsgArDX"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dcauy63rzyl6",
-          "embedUrl": "https://www.mp4upload.com/embed-dcauy63rzyl6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ek56id5ri4h1",
-          "embedUrl": "https://www.mp4upload.com/embed-ek56id5ri4h1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qbu0amtn6053",
-          "embedUrl": "https://www.mp4upload.com/embed-qbu0amtn6053.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2c333ui820rs",
+     "embedUrl": "https://www.mp4upload.com/embed-2c333ui820rs.html"
     },
     {
-      "number": 4,
-      "title": "Kebenaran dan Kebohongan",
-      "duration": "24m",
-      "synopsis": "Peru dan rekan-rekannya mengunjungi Museum Strega, tempat beberapa orang dikabarkan hilang.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/oKvn2tpV1KWwbAeXOwjKD9Dsd3u.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb56d305-c80b-4cf6-81c1-2cde1e83ded5%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb56d305-c80b-4cf6-81c1-2cde1e83ded5%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/fb56d305-c80b-4cf6-81c1-2cde1e83ded5/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb56d305-c80b-4cf6-81c1-2cde1e83ded5%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/hB0eJOAlC",
-          "embedUrl": "https://player.abyssplayer.com/hB0eJOAlC"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jisthlz6ar4q",
-          "embedUrl": "https://www.mp4upload.com/embed-jisthlz6ar4q.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/281wh1k0dqkl",
-          "embedUrl": "https://www.mp4upload.com/embed-281wh1k0dqkl.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/azxwrd5kmlmj",
-          "embedUrl": "https://www.mp4upload.com/embed-azxwrd5kmlmj.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0x4kak8m0mrl",
+     "embedUrl": "https://www.mp4upload.com/embed-0x4kak8m0mrl.html"
     },
     {
-      "number": 5,
-      "title": "Topeng Telepati",
-      "duration": "24m",
-      "synopsis": "Peru dan teman-temannya menyusun rencana untuk membebaskan Tina.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/xnArGy1LR68mPPLqTCcfdDoeNSK.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6139c762-8e57-423b-a304-52c871dd35b9%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6139c762-8e57-423b-a304-52c871dd35b9%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6139c762-8e57-423b-a304-52c871dd35b9/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6139c762-8e57-423b-a304-52c871dd35b9%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/r1vo06evv",
-          "embedUrl": "https://player.abyssplayer.com/r1vo06evv"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ewc8g5qn158r",
-          "embedUrl": "https://www.mp4upload.com/embed-ewc8g5qn158r.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1nszbu9u7ct5",
-          "embedUrl": "https://www.mp4upload.com/embed-1nszbu9u7ct5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/w7uipe9pjlqd",
-          "embedUrl": "https://www.mp4upload.com/embed-w7uipe9pjlqd.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dz3IVmf8iXeue4HTIwRJUaEpJLIS5jbiKbYqvjnM-cQp66WFMmjOOvTBxb7OKObGYZ3lxlmBPrGh7w0gFBuWRXRKAVS6gQ3ztazhualzsDJvN6a3OMSfYaPju1auv-xct30Z3o",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz3IVmf8iXeue4HTIwRJUaEpJLIS5jbiKbYqvjnM-cQp66WFMmjOOvTBxb7OKObGYZ3lxlmBPrGh7w0gFBuWRXRKAVS6gQ3ztazhualzsDJvN6a3OMSfYaPju1auv-xct30Z3o"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ex42ox1n8pqh",
+     "embedUrl": "https://www.mp4upload.com/embed-ex42ox1n8pqh.html"
     },
     {
-      "number": 6,
-      "title": "Bayangan Tetesan Salju",
-      "duration": "24m",
-      "synopsis": "Peru kembali ke kampung halamannya tepat pada saat festival merayakan ulang tahun Gaston.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ofOy02z4YGwU7xQnPKzwSuS5iv.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4455c1e9-6272-400b-8360-5c31132a0d27%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4455c1e9-6272-400b-8360-5c31132a0d27%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4455c1e9-6272-400b-8360-5c31132a0d27/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4455c1e9-6272-400b-8360-5c31132a0d27%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/e3Z37amL-",
-          "embedUrl": "https://player.abyssplayer.com/e3Z37amL-"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fg07o73r5twj",
-          "embedUrl": "https://www.mp4upload.com/embed-fg07o73r5twj.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ra2wf2vmocdj",
-          "embedUrl": "https://www.mp4upload.com/embed-ra2wf2vmocdj.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/z24448evva62",
-          "embedUrl": "https://www.mp4upload.com/embed-z24448evva62.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwCZR4KtvYxgcH3mrXTDFXMl5M0Gw35PxeprsALoG9ag6T94JoeiU_k-4YlJJRWOLptkMSRRY01hQ_j_gWY1fGjSw6cT_bMGA_nq4Ianb33nE7-DIK8FT2wYhjm8ggN198uuMzM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwCZR4KtvYxgcH3mrXTDFXMl5M0Gw35PxeprsALoG9ag6T94JoeiU_k-4YlJJRWOLptkMSRRY01hQ_j_gWY1fGjSw6cT_bMGA_nq4Ianb33nE7-DIK8FT2wYhjm8ggN198uuMzM"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Topeng Necromancy",
-      "duration": "24m",
-      "synopsis": "Peru bertemu dengan seorang pria aneh berpakaian hitam dalam mimpinya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/gFVYtaEKdPEtLecffEkQKQmBvrV.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2e62d4fd-90ac-481f-af0a-8155629b8319%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2e62d4fd-90ac-481f-af0a-8155629b8319%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/2e62d4fd-90ac-481f-af0a-8155629b8319/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2e62d4fd-90ac-481f-af0a-8155629b8319%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6wndpujb6bm9",
-          "embedUrl": "https://www.mp4upload.com/embed-6wndpujb6bm9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ffjensniz78f",
-          "embedUrl": "https://www.mp4upload.com/embed-ffjensniz78f.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7mm552skbmsn",
-          "embedUrl": "https://www.mp4upload.com/embed-7mm552skbmsn.html"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Ruang Antara Hidup dan Mati",
-      "duration": "24m",
-      "synopsis": "Peru dan teman-temannya mengetahui peristiwa menyedihkan yang membawanya bergabung dengan pemuja berjubah hitam.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/kdR3mOmf8cintqILJWwBvpYQ5YT.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd482306c-4539-4660-9ee4-47520296de8a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd482306c-4539-4660-9ee4-47520296de8a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/d482306c-4539-4660-9ee4-47520296de8a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd482306c-4539-4660-9ee4-47520296de8a%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tvde9rxu5olp",
-          "embedUrl": "https://www.mp4upload.com/embed-tvde9rxu5olp.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zghpn888cab0",
-          "embedUrl": "https://www.mp4upload.com/embed-zghpn888cab0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hlw6oi9i1irq",
-          "embedUrl": "https://www.mp4upload.com/embed-hlw6oi9i1irq.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxYZsSmxCYw3RIf4BoVyQJdhUrAEKLtTv13LME-KZp3gCmdw7B8AYfmXAufDKnrzBZQ8I1P2_mvGqkRibTCMZHFqA5KzTZA4BDfD5RDv6sZlwCK3Zwja1QLAUzWIWzfEF4LgKdk",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxYZsSmxCYw3RIf4BoVyQJdhUrAEKLtTv13LME-KZp3gCmdw7B8AYfmXAufDKnrzBZQ8I1P2_mvGqkRibTCMZHFqA5KzTZA4BDfD5RDv6sZlwCK3Zwja1QLAUzWIWzfEF4LgKdk"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Episode 9",
-      "duration": "24m",
-      "synopsis": "Peru dan Sona menyelinap ke tempat persembunyian sekte tersebut, dan Peru marah saat melihat Mok terluka dan tidak sadarkan diri.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/v1VTLPTd8D1GxN1ewq21eGe4JGs.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9cd82eb7-00de-4007-b2d4-d91a98cbb1a4%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9cd82eb7-00de-4007-b2d4-d91a98cbb1a4%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/9cd82eb7-00de-4007-b2d4-d91a98cbb1a4/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9cd82eb7-00de-4007-b2d4-d91a98cbb1a4%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wgl7qao0xgwa",
-          "embedUrl": "https://www.mp4upload.com/embed-wgl7qao0xgwa.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5kzzifka9xsl",
-          "embedUrl": "https://www.mp4upload.com/embed-5kzzifka9xsl.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/k8lwwiwekj4x",
-          "embedUrl": "https://www.mp4upload.com/embed-k8lwwiwekj4x.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Maha Kuasa dan Jahat",
-      "duration": "24m",
-      "synopsis": "Mahakarya Gaston saling berhadapan dalam pertarungan sengit.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/6n1zBTMwKIiM35tJKxpCh5T5vFj.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0faa0f3d-ef47-46ae-afa9-ed01cc1ed4eb%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0faa0f3d-ef47-46ae-afa9-ed01cc1ed4eb%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/0faa0f3d-ef47-46ae-afa9-ed01cc1ed4eb/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0faa0f3d-ef47-46ae-afa9-ed01cc1ed4eb%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/w6jsvbdzwgt4",
-          "embedUrl": "https://www.mp4upload.com/embed-w6jsvbdzwgt4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/28aevm3g5p1o",
-          "embedUrl": "https://www.mp4upload.com/embed-28aevm3g5p1o.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/f50tz7q91qrd",
-          "embedUrl": "https://www.mp4upload.com/embed-f50tz7q91qrd.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Rekonsiliasi",
-      "duration": "24m",
-      "synopsis": "Setelah pertempuran yang melelahkan, Peru tertidur lelap dan bertemu dengan Sang Guru, yang memakai Topeng Mimpi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/1d8QfJpGs8wDrdCy3UVJwfImdux.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19b62d03-d3b9-4915-b307-8d7beee928ac%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19b62d03-d3b9-4915-b307-8d7beee928ac%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/19b62d03-d3b9-4915-b307-8d7beee928ac/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19b62d03-d3b9-4915-b307-8d7beee928ac%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zr99a2fgpb42",
-          "embedUrl": "https://www.mp4upload.com/embed-zr99a2fgpb42.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4dridpq5x66f",
-          "embedUrl": "https://www.mp4upload.com/embed-4dridpq5x66f.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/907ekwcz0k95",
-          "embedUrl": "https://www.mp4upload.com/embed-907ekwcz0k95.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzHsnAuqHLItbixZoRytKK-nq_3bIme8em73UuD1_JIcV3C7djBu7QLkBgidRZRJwgURdLpJvd53y6UMvhPdFQnU7Dct3-wsRUeh6gRfm95ou6ScPl3xoJAOCUdGm8jjJKHlB0f",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzHsnAuqHLItbixZoRytKK-nq_3bIme8em73UuD1_JIcV3C7djBu7QLkBgidRZRJwgURdLpJvd53y6UMvhPdFQnU7Dct3-wsRUeh6gRfm95ou6ScPl3xoJAOCUdGm8jjJKHlB0f"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "12 Shuiro no Kamen Episode 12 Subtitle Indonesia Sub December 26, 2026",
-      "duration": "24m",
-      "synopsis": "Shuiro no Kamen — 12 Shuiro no Kamen Episode 12 Subtitle Indonesia Sub December 26, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195571-fvj7u5GI7BRT.jpg",
-      "url": "https://www.mp4upload.com/embed-y09ycncx5l80.html",
-      "embedUrl": "https://www.mp4upload.com/embed-y09ycncx5l80.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/y09ycncx5l80",
-          "embedUrl": "https://www.mp4upload.com/embed-y09ycncx5l80.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/p9cq5tz43z4r",
-          "embedUrl": "https://www.mp4upload.com/embed-p9cq5tz43z4r.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/iazidggnhsrn",
-          "embedUrl": "https://www.mp4upload.com/embed-iazidggnhsrn.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxPX9tnezWc97Q18qRVVgzn2-3BGq-k7mUVRUIPhSIuTe-rpUiXCFKOIV-A7l93-2pVr_YhO8RpAV8U0YyfeZZZY0fRCFVPZ8Op5JGANlbqA1kymS4CvIECUETEF_T2SaZyvD4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxPX9tnezWc97Q18qRVVgzn2-3BGq-k7mUVRUIPhSIuTe-rpUiXCFKOIV-A7l93-2pVr_YhO8RpAV8U0YyfeZZZY0fRCFVPZ8Op5JGANlbqA1kymS4CvIECUETEF_T2SaZyvD4"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzytXKxlqKv2aSxqMrpOYDbAHX3G2vuLaBzaFeDeAHupQ4ca9bOzPiTl-FdRpIkcchMdK_t7TRP1b7SGljmMt3rEi3jXDcQP0VsEPf59DTxqTLpB441wltmndoshq77W3_THPE",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzytXKxlqKv2aSxqMrpOYDbAHX3G2vuLaBzaFeDeAHupQ4ca9bOzPiTl-FdRpIkcchMdK_t7TRP1b7SGljmMt3rEi3jXDcQP0VsEPf59DTxqTLpB441wltmndoshq77W3_THPE"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Topeng Dewa Perang",
+   "duration": "24m",
+   "synopsis": "Peru mati-matian membela diri melawan kekuatan mengerikan dari Dewa Topeng Perang.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/2BxMEDURktftKxxpoCpHZrzg67P.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6ed4a4a6-8590-4dbb-8c0e-3300e9a2b119%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6ed4a4a6-8590-4dbb-8c0e-3300e9a2b119%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6ed4a4a6-8590-4dbb-8c0e-3300e9a2b119/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6ed4a4a6-8590-4dbb-8c0e-3300e9a2b119%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/esqSgv3hHO",
+     "embedUrl": "https://player.abyssplayer.com/esqSgv3hHO"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vhlswkaubnks",
+     "embedUrl": "https://www.mp4upload.com/embed-vhlswkaubnks.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/crcw51lqz4ws",
+     "embedUrl": "https://www.mp4upload.com/embed-crcw51lqz4ws.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3qg6ogznzalm",
+     "embedUrl": "https://www.mp4upload.com/embed-3qg6ogznzalm.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxwHJzn9XdOo6NIcI-SSCHVbFdh_0AEIsldGqcVF0Mqr_RDM093HsIMjvXRc3yNxPgWNbtDgK5Y40Z11VPc5j1ODDnxl2b17rLYSCpv_7xUcQ8h_eb28nDmqWg-Uke0fdexyT4-",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxwHJzn9XdOo6NIcI-SSCHVbFdh_0AEIsldGqcVF0Mqr_RDM093HsIMjvXRc3yNxPgWNbtDgK5Y40Z11VPc5j1ODDnxl2b17rLYSCpv_7xUcQ8h_eb28nDmqWg-Uke0fdexyT4-"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Topeng Asap",
+   "duration": "24m",
+   "synopsis": "Peru dan Sona bertemu dengan seorang pria perokok berat yang aneh di kota Cornwall.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/eXuwoHKc5idHAsGtUQOotpLAdve.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7c338ffd-55de-40db-812a-4b92c33f099f%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7c338ffd-55de-40db-812a-4b92c33f099f%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/7c338ffd-55de-40db-812a-4b92c33f099f/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7c338ffd-55de-40db-812a-4b92c33f099f%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/OOtsgArDX",
+     "embedUrl": "https://player.abyssplayer.com/OOtsgArDX"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/dcauy63rzyl6",
+     "embedUrl": "https://www.mp4upload.com/embed-dcauy63rzyl6.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ek56id5ri4h1",
+     "embedUrl": "https://www.mp4upload.com/embed-ek56id5ri4h1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qbu0amtn6053",
+     "embedUrl": "https://www.mp4upload.com/embed-qbu0amtn6053.html"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Kebenaran dan Kebohongan",
+   "duration": "24m",
+   "synopsis": "Peru dan rekan-rekannya mengunjungi Museum Strega, tempat beberapa orang dikabarkan hilang.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/oKvn2tpV1KWwbAeXOwjKD9Dsd3u.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb56d305-c80b-4cf6-81c1-2cde1e83ded5%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb56d305-c80b-4cf6-81c1-2cde1e83ded5%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/fb56d305-c80b-4cf6-81c1-2cde1e83ded5/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb56d305-c80b-4cf6-81c1-2cde1e83ded5%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/hB0eJOAlC",
+     "embedUrl": "https://player.abyssplayer.com/hB0eJOAlC"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/jisthlz6ar4q",
+     "embedUrl": "https://www.mp4upload.com/embed-jisthlz6ar4q.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/281wh1k0dqkl",
+     "embedUrl": "https://www.mp4upload.com/embed-281wh1k0dqkl.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/azxwrd5kmlmj",
+     "embedUrl": "https://www.mp4upload.com/embed-azxwrd5kmlmj.html"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Topeng Telepati",
+   "duration": "24m",
+   "synopsis": "Peru dan teman-temannya menyusun rencana untuk membebaskan Tina.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/xnArGy1LR68mPPLqTCcfdDoeNSK.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6139c762-8e57-423b-a304-52c871dd35b9%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6139c762-8e57-423b-a304-52c871dd35b9%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6139c762-8e57-423b-a304-52c871dd35b9/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6139c762-8e57-423b-a304-52c871dd35b9%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/r1vo06evv",
+     "embedUrl": "https://player.abyssplayer.com/r1vo06evv"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ewc8g5qn158r",
+     "embedUrl": "https://www.mp4upload.com/embed-ewc8g5qn158r.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1nszbu9u7ct5",
+     "embedUrl": "https://www.mp4upload.com/embed-1nszbu9u7ct5.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/w7uipe9pjlqd",
+     "embedUrl": "https://www.mp4upload.com/embed-w7uipe9pjlqd.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dz3IVmf8iXeue4HTIwRJUaEpJLIS5jbiKbYqvjnM-cQp66WFMmjOOvTBxb7OKObGYZ3lxlmBPrGh7w0gFBuWRXRKAVS6gQ3ztazhualzsDJvN6a3OMSfYaPju1auv-xct30Z3o",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz3IVmf8iXeue4HTIwRJUaEpJLIS5jbiKbYqvjnM-cQp66WFMmjOOvTBxb7OKObGYZ3lxlmBPrGh7w0gFBuWRXRKAVS6gQ3ztazhualzsDJvN6a3OMSfYaPju1auv-xct30Z3o"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Bayangan Tetesan Salju",
+   "duration": "24m",
+   "synopsis": "Peru kembali ke kampung halamannya tepat pada saat festival merayakan ulang tahun Gaston.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ofOy02z4YGwU7xQnPKzwSuS5iv.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4455c1e9-6272-400b-8360-5c31132a0d27%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4455c1e9-6272-400b-8360-5c31132a0d27%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4455c1e9-6272-400b-8360-5c31132a0d27/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4455c1e9-6272-400b-8360-5c31132a0d27%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/e3Z37amL-",
+     "embedUrl": "https://player.abyssplayer.com/e3Z37amL-"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fg07o73r5twj",
+     "embedUrl": "https://www.mp4upload.com/embed-fg07o73r5twj.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ra2wf2vmocdj",
+     "embedUrl": "https://www.mp4upload.com/embed-ra2wf2vmocdj.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/z24448evva62",
+     "embedUrl": "https://www.mp4upload.com/embed-z24448evva62.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwCZR4KtvYxgcH3mrXTDFXMl5M0Gw35PxeprsALoG9ag6T94JoeiU_k-4YlJJRWOLptkMSRRY01hQ_j_gWY1fGjSw6cT_bMGA_nq4Ianb33nE7-DIK8FT2wYhjm8ggN198uuMzM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwCZR4KtvYxgcH3mrXTDFXMl5M0Gw35PxeprsALoG9ag6T94JoeiU_k-4YlJJRWOLptkMSRRY01hQ_j_gWY1fGjSw6cT_bMGA_nq4Ianb33nE7-DIK8FT2wYhjm8ggN198uuMzM"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Topeng Necromancy",
+   "duration": "24m",
+   "synopsis": "Peru bertemu dengan seorang pria aneh berpakaian hitam dalam mimpinya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/gFVYtaEKdPEtLecffEkQKQmBvrV.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2e62d4fd-90ac-481f-af0a-8155629b8319%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2e62d4fd-90ac-481f-af0a-8155629b8319%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/2e62d4fd-90ac-481f-af0a-8155629b8319/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2e62d4fd-90ac-481f-af0a-8155629b8319%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/6wndpujb6bm9",
+     "embedUrl": "https://www.mp4upload.com/embed-6wndpujb6bm9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ffjensniz78f",
+     "embedUrl": "https://www.mp4upload.com/embed-ffjensniz78f.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7mm552skbmsn",
+     "embedUrl": "https://www.mp4upload.com/embed-7mm552skbmsn.html"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Ruang Antara Hidup dan Mati",
+   "duration": "24m",
+   "synopsis": "Peru dan teman-temannya mengetahui peristiwa menyedihkan yang membawanya bergabung dengan pemuja berjubah hitam.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/kdR3mOmf8cintqILJWwBvpYQ5YT.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd482306c-4539-4660-9ee4-47520296de8a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd482306c-4539-4660-9ee4-47520296de8a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/d482306c-4539-4660-9ee4-47520296de8a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd482306c-4539-4660-9ee4-47520296de8a%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/tvde9rxu5olp",
+     "embedUrl": "https://www.mp4upload.com/embed-tvde9rxu5olp.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zghpn888cab0",
+     "embedUrl": "https://www.mp4upload.com/embed-zghpn888cab0.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hlw6oi9i1irq",
+     "embedUrl": "https://www.mp4upload.com/embed-hlw6oi9i1irq.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxYZsSmxCYw3RIf4BoVyQJdhUrAEKLtTv13LME-KZp3gCmdw7B8AYfmXAufDKnrzBZQ8I1P2_mvGqkRibTCMZHFqA5KzTZA4BDfD5RDv6sZlwCK3Zwja1QLAUzWIWzfEF4LgKdk",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxYZsSmxCYw3RIf4BoVyQJdhUrAEKLtTv13LME-KZp3gCmdw7B8AYfmXAufDKnrzBZQ8I1P2_mvGqkRibTCMZHFqA5KzTZA4BDfD5RDv6sZlwCK3Zwja1QLAUzWIWzfEF4LgKdk"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Episode 9",
+   "duration": "24m",
+   "synopsis": "Peru dan Sona menyelinap ke tempat persembunyian sekte tersebut, dan Peru marah saat melihat Mok terluka dan tidak sadarkan diri.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/v1VTLPTd8D1GxN1ewq21eGe4JGs.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9cd82eb7-00de-4007-b2d4-d91a98cbb1a4%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9cd82eb7-00de-4007-b2d4-d91a98cbb1a4%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/9cd82eb7-00de-4007-b2d4-d91a98cbb1a4/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9cd82eb7-00de-4007-b2d4-d91a98cbb1a4%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wgl7qao0xgwa",
+     "embedUrl": "https://www.mp4upload.com/embed-wgl7qao0xgwa.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5kzzifka9xsl",
+     "embedUrl": "https://www.mp4upload.com/embed-5kzzifka9xsl.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/k8lwwiwekj4x",
+     "embedUrl": "https://www.mp4upload.com/embed-k8lwwiwekj4x.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Maha Kuasa dan Jahat",
+   "duration": "24m",
+   "synopsis": "Mahakarya Gaston saling berhadapan dalam pertarungan sengit.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/6n1zBTMwKIiM35tJKxpCh5T5vFj.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0faa0f3d-ef47-46ae-afa9-ed01cc1ed4eb%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0faa0f3d-ef47-46ae-afa9-ed01cc1ed4eb%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/0faa0f3d-ef47-46ae-afa9-ed01cc1ed4eb/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0faa0f3d-ef47-46ae-afa9-ed01cc1ed4eb%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/w6jsvbdzwgt4",
+     "embedUrl": "https://www.mp4upload.com/embed-w6jsvbdzwgt4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/28aevm3g5p1o",
+     "embedUrl": "https://www.mp4upload.com/embed-28aevm3g5p1o.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/f50tz7q91qrd",
+     "embedUrl": "https://www.mp4upload.com/embed-f50tz7q91qrd.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Rekonsiliasi",
+   "duration": "24m",
+   "synopsis": "Setelah pertempuran yang melelahkan, Peru tertidur lelap dan bertemu dengan Sang Guru, yang memakai Topeng Mimpi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/1d8QfJpGs8wDrdCy3UVJwfImdux.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19b62d03-d3b9-4915-b307-8d7beee928ac%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19b62d03-d3b9-4915-b307-8d7beee928ac%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/19b62d03-d3b9-4915-b307-8d7beee928ac/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19b62d03-d3b9-4915-b307-8d7beee928ac%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zr99a2fgpb42",
+     "embedUrl": "https://www.mp4upload.com/embed-zr99a2fgpb42.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4dridpq5x66f",
+     "embedUrl": "https://www.mp4upload.com/embed-4dridpq5x66f.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/907ekwcz0k95",
+     "embedUrl": "https://www.mp4upload.com/embed-907ekwcz0k95.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzHsnAuqHLItbixZoRytKK-nq_3bIme8em73UuD1_JIcV3C7djBu7QLkBgidRZRJwgURdLpJvd53y6UMvhPdFQnU7Dct3-wsRUeh6gRfm95ou6ScPl3xoJAOCUdGm8jjJKHlB0f",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzHsnAuqHLItbixZoRytKK-nq_3bIme8em73UuD1_JIcV3C7djBu7QLkBgidRZRJwgURdLpJvd53y6UMvhPdFQnU7Dct3-wsRUeh6gRfm95ou6ScPl3xoJAOCUdGm8jjJKHlB0f"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "12 Shuiro no Kamen Episode 12 Subtitle Indonesia Sub December 26, 2026",
+   "duration": "24m",
+   "synopsis": "Shuiro no Kamen — 12 Shuiro no Kamen Episode 12 Subtitle Indonesia Sub December 26, 2026",
+   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195571-fvj7u5GI7BRT.jpg",
+   "url": "https://www.mp4upload.com/embed-y09ycncx5l80.html",
+   "embedUrl": "https://www.mp4upload.com/embed-y09ycncx5l80.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/y09ycncx5l80",
+     "embedUrl": "https://www.mp4upload.com/embed-y09ycncx5l80.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/p9cq5tz43z4r",
+     "embedUrl": "https://www.mp4upload.com/embed-p9cq5tz43z4r.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/iazidggnhsrn",
+     "embedUrl": "https://www.mp4upload.com/embed-iazidggnhsrn.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxPX9tnezWc97Q18qRVVgzn2-3BGq-k7mUVRUIPhSIuTe-rpUiXCFKOIV-A7l93-2pVr_YhO8RpAV8U0YyfeZZZY0fRCFVPZ8Op5JGANlbqA1kymS4CvIECUETEF_T2SaZyvD4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxPX9tnezWc97Q18qRVVgzn2-3BGq-k7mUVRUIPhSIuTe-rpUiXCFKOIV-A7l93-2pVr_YhO8RpAV8U0YyfeZZZY0fRCFVPZ8Op5JGANlbqA1kymS4CvIECUETEF_T2SaZyvD4"
+    }
+   ]
+  }
+ ]
 }

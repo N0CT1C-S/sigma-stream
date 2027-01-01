@@ -1,635 +1,619 @@
 {
-  "id": "saikyou-degarashi-ouji-no-anyaku-teii-arasoi",
-  "title": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi",
-  "total": 12,
-  "episodes": [
+ "id": "saikyou-degarashi-ouji-no-anyaku-teii-arasoi",
+ "title": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Episode 1",
+   "duration": "24m",
+   "synopsis": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi — Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 1 Subtitle Indonesia",
+   "thumbnail": "https://image.tmdb.org/t/p/original/rAeXjfL8dbKXpmzBg78s1GDQCY8.jpg",
+   "url": "https://www.mp4upload.com/embed-3je6wd2ktztq.html",
+   "embedUrl": "https://www.mp4upload.com/embed-3je6wd2ktztq.html",
+   "servers": [
     {
-      "number": 1,
-      "title": "Episode 1",
-      "duration": "24m",
-      "synopsis": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi — Saikyou Degarashi Ouji no Anyaku Teii Arasoi Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://image.tmdb.org/t/p/original/rAeXjfL8dbKXpmzBg78s1GDQCY8.jpg",
-      "url": "https://www.mp4upload.com/embed-3je6wd2ktztq.html",
-      "embedUrl": "https://www.mp4upload.com/embed-3je6wd2ktztq.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/video/2026/07/episode-154109-ddb290ce2b5bcf25.mp4",
-          "embedUrl": "https://storage.animekita.org/video/2026/07/episode-154109-ddb290ce2b5bcf25.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3je6wd2ktztq",
-          "embedUrl": "https://www.mp4upload.com/embed-3je6wd2ktztq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4mmf1hdaab7v",
-          "embedUrl": "https://www.mp4upload.com/embed-4mmf1hdaab7v.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n6tydw29j27o",
-          "embedUrl": "https://www.mp4upload.com/embed-n6tydw29j27o.html"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyKPTZWlEl1m-jXbtuycUGPhGMN0EpK9F-lxgkIqbeS0HlhorLfEGUWS76Mp2-sfzKhD0nvUGm_UBDYmr2gLm7whSLxK7fW1dbq2eUmRgcEPxF62uzX7RTOF0D9nBM4KF9Q5pCX",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyKPTZWlEl1m-jXbtuycUGPhGMN0EpK9F-lxgkIqbeS0HlhorLfEGUWS76Mp2-sfzKhD0nvUGm_UBDYmr2gLm7whSLxK7fW1dbq2eUmRgcEPxF62uzX7RTOF0D9nBM4KF9Q5pCX"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/video/2026/07/episode-154109-ddb290ce2b5bcf25.mp4",
+     "embedUrl": "https://storage.animekita.org/video/2026/07/episode-154109-ddb290ce2b5bcf25.mp4"
     },
     {
-      "number": 2,
-      "title": "Kencan di Ibukota?",
-      "duration": "24m",
-      "synopsis": "Kembali ke ibu kota, Pangeran Arnold terus membantu saudaranya, kini dengan Finne di sisinya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/Amg6Y0oxNCnCKb9amE1zDxELOMc.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F53233a96-61d0-4040-a946-c58cf55ca6cb%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F53233a96-61d0-4040-a946-c58cf55ca6cb%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/53233a96-61d0-4040-a946-c58cf55ca6cb/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F53233a96-61d0-4040-a946-c58cf55ca6cb%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4a4jy3ar5t9q",
-          "embedUrl": "https://www.mp4upload.com/embed-4a4jy3ar5t9q.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/u88uqi6wkml2",
-          "embedUrl": "https://www.mp4upload.com/embed-u88uqi6wkml2.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3q1n7cgltg97",
-          "embedUrl": "https://www.mp4upload.com/embed-3q1n7cgltg97.html"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxBFN_vn_WVCvJWEmcyk1MTYGS9Xu-QRCePvBPv9RO5fctFrFGXf5u8jlaKmUZT1fpF7d8an8rigC1PJ7jrsupzhePhBKwZ4DLde2JwcFE56KyDHgGjnR_Q16oYd6tf5jOkYjqc&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxBFN_vn_WVCvJWEmcyk1MTYGS9Xu-QRCePvBPv9RO5fctFrFGXf5u8jlaKmUZT1fpF7d8an8rigC1PJ7jrsupzhePhBKwZ4DLde2JwcFE56KyDHgGjnR_Q16oYd6tf5jOkYjqc&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3je6wd2ktztq",
+     "embedUrl": "https://www.mp4upload.com/embed-3je6wd2ktztq.html"
     },
     {
-      "number": 3,
-      "title": "Serangan Elna",
-      "duration": "24m",
-      "synopsis": "Kaisar telah memutuskan untuk mengadakan kompetisi antar pangeran.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/9AX2AIPnZiJNEdvSn9uCf3dWyIM.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb414fcbd-d806-48ca-99d5-ab5e83e86ffc%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb414fcbd-d806-48ca-99d5-ab5e83e86ffc%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/b414fcbd-d806-48ca-99d5-ab5e83e86ffc/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb414fcbd-d806-48ca-99d5-ab5e83e86ffc%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lvzy73fhgovs",
-          "embedUrl": "https://www.mp4upload.com/embed-lvzy73fhgovs.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/xkllj6xat6ix",
-          "embedUrl": "https://www.mp4upload.com/embed-xkllj6xat6ix.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gtpan8l4ztmf",
-          "embedUrl": "https://www.mp4upload.com/embed-gtpan8l4ztmf.html"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwonIl6z1KXsCq_bkaNsOUD2jN_Yk6_0IF0E8gRS7o9f1zKIql9NlcfKpJrf903KstipyB2xhvx6GLnNp5lXcNA3zyLOij5sfyQLLwtUiQlu88UXryo-8s7v4-YrCEBte3GDFo&origin=odgoingthree.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwonIl6z1KXsCq_bkaNsOUD2jN_Yk6_0IF0E8gRS7o9f1zKIql9NlcfKpJrf903KstipyB2xhvx6GLnNp5lXcNA3zyLOij5sfyQLLwtUiQlu88UXryo-8s7v4-YrCEBte3GDFo&origin=odgoingthree.blogspot.com"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4mmf1hdaab7v",
+     "embedUrl": "https://www.mp4upload.com/embed-4mmf1hdaab7v.html"
     },
     {
-      "number": 4,
-      "title": "Di Kota, Malam Sebelum Festival Perburuan Ksatria",
-      "duration": "24m",
-      "synopsis": "Ini sehari sebelum Festival Perburuan Ksatria dan pencuri dilaporkan berkeliaran.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/sPkMGo6YJjo2hBpDYzoMoVKgo8Z.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F48bf1c13-c7d3-4cfe-9826-156ab87799b3%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F48bf1c13-c7d3-4cfe-9826-156ab87799b3%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/48bf1c13-c7d3-4cfe-9826-156ab87799b3/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F48bf1c13-c7d3-4cfe-9826-156ab87799b3%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/d0b77zxq59ys",
-          "embedUrl": "https://www.mp4upload.com/embed-d0b77zxq59ys.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ux3btwohxs0j",
-          "embedUrl": "https://www.mp4upload.com/embed-ux3btwohxs0j.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sms10h0hielh",
-          "embedUrl": "https://www.mp4upload.com/embed-sms10h0hielh.html"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzzTWCsBJq6Wh3fsNTeMJ_9LJEUVkLDRzoHByN8X00-Hwhle9Bh7PbcMmTVLzFtum8hwrHsR21mcTv972xUQLXSvNLMhGoDzavsecPRGC2JsBg-eh0xFi47Dl2_nNCL09M9wpfK&origin=odgoingthree.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzzTWCsBJq6Wh3fsNTeMJ_9LJEUVkLDRzoHByN8X00-Hwhle9Bh7PbcMmTVLzFtum8hwrHsR21mcTv972xUQLXSvNLMhGoDzavsecPRGC2JsBg-eh0xFi47Dl2_nNCL09M9wpfK&origin=odgoingthree.blogspot.com"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n6tydw29j27o",
+     "embedUrl": "https://www.mp4upload.com/embed-n6tydw29j27o.html"
     },
     {
-      "number": 5,
-      "title": "Festival Perburuan Ksatria (1)",
-      "duration": "24m",
-      "synopsis": "Festival dimulai, dan Elna tidak berniat memberi kelonggaran pada Arnold.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5Nm9pG1U41qWXB8ZgLvOaRsuqm4.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F039e9525-749e-42fb-ad93-6bb09ab82341%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F039e9525-749e-42fb-ad93-6bb09ab82341%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/039e9525-749e-42fb-ad93-6bb09ab82341/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F039e9525-749e-42fb-ad93-6bb09ab82341%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rnjfrux4tehu",
-          "embedUrl": "https://www.mp4upload.com/embed-rnjfrux4tehu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/z4i5ghtwlmms",
-          "embedUrl": "https://www.mp4upload.com/embed-z4i5ghtwlmms.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rg4t88ww6d5p",
-          "embedUrl": "https://www.mp4upload.com/embed-rg4t88ww6d5p.html"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyQJ6asMYLEn-8gUJal5v21W7KHCVrU8cukZwEkg20l6kfr-RM74UORaxA8S7d96oLa8pO1Gmo_9tBmvkPlAo97KA8jIdepyXuw3uhevLLhGb2auxIB8qC-aXFDNyulIL_nhKo",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyQJ6asMYLEn-8gUJal5v21W7KHCVrU8cukZwEkg20l6kfr-RM74UORaxA8S7d96oLa8pO1Gmo_9tBmvkPlAo97KA8jIdepyXuw3uhevLLhGb2auxIB8qC-aXFDNyulIL_nhKo"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Festival Perburuan Ksatria (2)",
-      "duration": "24m",
-      "synopsis": "Arnold dan Elna menghadapi vampir, Dean dan Sam.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/rubIa1ppnyWjN9Xy90Krt0IzHmU.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa909cee5-b6bf-4bf8-88ea-dcc49ab37ebf%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa909cee5-b6bf-4bf8-88ea-dcc49ab37ebf%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a909cee5-b6bf-4bf8-88ea-dcc49ab37ebf/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa909cee5-b6bf-4bf8-88ea-dcc49ab37ebf%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zudy0eapz8gp",
-          "embedUrl": "https://www.mp4upload.com/embed-zudy0eapz8gp.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9q6mfx371ifx",
-          "embedUrl": "https://www.mp4upload.com/embed-9q6mfx371ifx.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/h3dht6fxgb3q",
-          "embedUrl": "https://www.mp4upload.com/embed-h3dht6fxgb3q.html"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwZzIJjuVpIBayvTFlMsN9w3kk60WSdXW0qx1JW6m5wdUhBMZUfZTvIyeNY1CGhYdJRdfw-Jq3TvlxtPTockHIHhZ0KjJB-8hm_SyGvrIV3JWi7Q649fdTdTjawf7bVAiJGBNg",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwZzIJjuVpIBayvTFlMsN9w3kk60WSdXW0qx1JW6m5wdUhBMZUfZTvIyeNY1CGhYdJRdfw-Jq3TvlxtPTockHIHhZ0KjJB-8hm_SyGvrIV3JWi7Q649fdTdTjawf7bVAiJGBNg"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Aktivitas dan Keterlibatan Tersembunyi",
-      "duration": "24m",
-      "synopsis": "Arnold mencoba mencari seseorang untuk melindungi Finne saat dia tidak ada.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5lBGgdNelxKPhQEqlH1nP0sKCv1.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8ef36e09-6b7f-4e1a-bb5e-16bf068b04db%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8ef36e09-6b7f-4e1a-bb5e-16bf068b04db%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/8ef36e09-6b7f-4e1a-bb5e-16bf068b04db/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8ef36e09-6b7f-4e1a-bb5e-16bf068b04db%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nehxs3a4r292",
-          "embedUrl": "https://www.mp4upload.com/embed-nehxs3a4r292.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/40nszmj4yi5l",
-          "embedUrl": "https://www.mp4upload.com/embed-40nszmj4yi5l.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n6uvbmsad6fc",
-          "embedUrl": "https://www.mp4upload.com/embed-n6uvbmsad6fc.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxHzTxQXXGAAmG3hf2V5abpuFIQ2cNmI6QmBrbvA7Vc-wBrD1ols9QqURe3DqQwXel4ErOTMJAH3jOmTEXalnQHZfbGBgiexdxx1KKm2xGJgLcJDIlOGrYfnj0zjhMFaxbiz75Q",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxHzTxQXXGAAmG3hf2V5abpuFIQ2cNmI6QmBrbvA7Vc-wBrD1ols9QqURe3DqQwXel4ErOTMJAH3jOmTEXalnQHZfbGBgiexdxx1KKm2xGJgLcJDIlOGrYfnj0zjhMFaxbiz75Q"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Berlindung dari Hujan",
-      "duration": "24m",
-      "synopsis": "Arnold mengajak Elna berkencan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/zKFYShwyovKq5vEbt6dmtVAVgVq.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe8056134-29cc-43cc-a0ed-b25a3ccf6081%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe8056134-29cc-43cc-a0ed-b25a3ccf6081%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/e8056134-29cc-43cc-a0ed-b25a3ccf6081/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe8056134-29cc-43cc-a0ed-b25a3ccf6081%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/t5ifloyw15h7",
-          "embedUrl": "https://www.mp4upload.com/embed-t5ifloyw15h7.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/arz5ixmdp5xi",
-          "embedUrl": "https://www.mp4upload.com/embed-arz5ixmdp5xi.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7llu8ioi4s28",
-          "embedUrl": "https://www.mp4upload.com/embed-7llu8ioi4s28.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw1miKMQvd4SqySr9i64LDiooupYMgnzo1KmjsAM8HdqFOjMyjyAa8sUYvHoqbWKXh3ZpC2a5Ti30MdXARD7fnENQtHLNVKyAUxauQrMj2ihatbozaAFX_FF9Bc_6IMlluk-Mc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw1miKMQvd4SqySr9i64LDiooupYMgnzo1KmjsAM8HdqFOjMyjyAa8sUYvHoqbWKXh3ZpC2a5Ti30MdXARD7fnENQtHLNVKyAUxauQrMj2ihatbozaAFX_FF9Bc_6IMlluk-Mc"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Bertukar Tempat, dan Perjuangan Arnold",
-      "duration": "24m",
-      "synopsis": "Dengan kapal mereka terpisah, Arnold terpaksa berpura-pura menjadi Leonard.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/fC8Gxq91DWo6jZtKMjayThVY9Fc.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c0797e9-f476-4b9e-8499-84ff20b40040%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c0797e9-f476-4b9e-8499-84ff20b40040%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/8c0797e9-f476-4b9e-8499-84ff20b40040/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c0797e9-f476-4b9e-8499-84ff20b40040%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ftbhukcj6ppy",
-          "embedUrl": "https://www.mp4upload.com/embed-ftbhukcj6ppy.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9sioey1qphlv",
-          "embedUrl": "https://www.mp4upload.com/embed-9sioey1qphlv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zoh2bcwx97xx",
-          "embedUrl": "https://www.mp4upload.com/embed-zoh2bcwx97xx.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyd5343bp-cFgXNmhN8Y-CDP3I_MikTyPIVpYL2LluieFQp6GqQNIDtfs5SnuqnobXIGzYEE6xgrSg23gfmz8T1EpXw_jlZiuBeraXXuD_C92lcU6W_YAmuygNFRcfNCL11QQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyd5343bp-cFgXNmhN8Y-CDP3I_MikTyPIVpYL2LluieFQp6GqQNIDtfs5SnuqnobXIGzYEE6xgrSg23gfmz8T1EpXw_jlZiuBeraXXuD_C92lcU6W_YAmuygNFRcfNCL11QQ"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Each of Their Roles",
-      "duration": "24m",
-      "synopsis": "Arnold comes up with a plan to take down a dragon.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/uGVsIY4dwPKyS0NrmSarEZgBGxd.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcdae34cb-9f56-4c18-b0b5-996c7b61cace%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcdae34cb-9f56-4c18-b0b5-996c7b61cace%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/cdae34cb-9f56-4c18-b0b5-996c7b61cace/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcdae34cb-9f56-4c18-b0b5-996c7b61cace%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/y2tu9b45pph2",
-          "embedUrl": "https://www.mp4upload.com/embed-y2tu9b45pph2.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rlwxonkl5l95",
-          "embedUrl": "https://www.mp4upload.com/embed-rlwxonkl5l95.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1gseg9jkqrev",
-          "embedUrl": "https://www.mp4upload.com/embed-1gseg9jkqrev.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzfRpzKeIZJb-vRpcJJHE87crtaPF4N0TmNDim95ppyKm2OMuzgH-6Rwo2nL6WAeEpII963fGX87R1s48Fjg5h5BMcInLBGbEWn0aSJWzoESQjxe3JKr4BQsxxzKfQ49YllEZc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzfRpzKeIZJb-vRpcJJHE87crtaPF4N0TmNDim95ppyKm2OMuzgH-6Rwo2nL6WAeEpII963fGX87R1s48Fjg5h5BMcInLBGbEWn0aSJWzoESQjxe3JKr4BQsxxzKfQ49YllEZc"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Leviatano Mengaum",
-      "duration": "24m",
-      "synopsis": "Arnold kembali ke ibu kota untuk mendapatkan izin menggunakan pedang suci Elna.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/mI8NTskJXywGHNgcI5Gl7NGcGlR.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6d061d2-14c5-47a9-bd93-0d986926f5a2%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6d061d2-14c5-47a9-bd93-0d986926f5a2%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/f6d061d2-14c5-47a9-bd93-0d986926f5a2/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6d061d2-14c5-47a9-bd93-0d986926f5a2%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gmn1qgwjfnhu",
-          "embedUrl": "https://www.mp4upload.com/embed-gmn1qgwjfnhu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9yc7kgdydx2l",
-          "embedUrl": "https://www.mp4upload.com/embed-9yc7kgdydx2l.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/e09pkgupjapo",
-          "embedUrl": "https://www.mp4upload.com/embed-e09pkgupjapo.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyqezKbPVMYVFN8UCg0KN4Wr2doyhy9SPLXcOnpUDx3L6Yp8bJzVnW075Wb3Pbi-T5XKqtZYlgEl9MsOer9fCOTD_6dyGEDKK5HRvaLGriURzOYlUqxVv2DNXlBgmfFknIkogY",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyqezKbPVMYVFN8UCg0KN4Wr2doyhy9SPLXcOnpUDx3L6Yp8bJzVnW075Wb3Pbi-T5XKqtZYlgEl9MsOer9fCOTD_6dyGEDKK5HRvaLGriURzOYlUqxVv2DNXlBgmfFknIkogY"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Pertempuran Terakhir! Raksasa",
-      "duration": "24m",
-      "synopsis": "Elna dan Silver melawan naga laut Leviatano.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/gVt27cuIoNtD5YgxokQkJyYpFAd.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa0f890ba-803c-4ff3-b197-9205446f6757%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa0f890ba-803c-4ff3-b197-9205446f6757%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a0f890ba-803c-4ff3-b197-9205446f6757/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa0f890ba-803c-4ff3-b197-9205446f6757%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/kcu1cwwgsqo9",
-          "embedUrl": "https://playernontonku.my.id/e/kcu1cwwgsqo9"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/h6zvc1kctf0c",
-          "embedUrl": "https://playernontonku.my.id/e/h6zvc1kctf0c"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ocsl50psprgx",
-          "embedUrl": "https://www.mp4upload.com/embed-ocsl50psprgx.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/r7as2pva3gt0",
-          "embedUrl": "https://www.mp4upload.com/embed-r7as2pva3gt0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/uei5hs3jeteu",
-          "embedUrl": "https://www.mp4upload.com/embed-uei5hs3jeteu.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwpC5Jb5TfLxlBqgfqx3vlT95f9uVx68vgFHrFZPfJ5OIXN7HasF450K3ljiVylSLmsr0flDiS4o93_zFfFK0FEQYUvwDYjawMgFPDHRPtUrfjBAkb-yvjF71pvdEy2EvCU1_U",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpC5Jb5TfLxlBqgfqx3vlT95f9uVx68vgFHrFZPfJ5OIXN7HasF450K3ljiVylSLmsr0flDiS4o93_zFfFK0FEQYUvwDYjawMgFPDHRPtUrfjBAkb-yvjF71pvdEy2EvCU1_U"
-        }
-      ]
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyKPTZWlEl1m-jXbtuycUGPhGMN0EpK9F-lxgkIqbeS0HlhorLfEGUWS76Mp2-sfzKhD0nvUGm_UBDYmr2gLm7whSLxK7fW1dbq2eUmRgcEPxF62uzX7RTOF0D9nBM4KF9Q5pCX",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyKPTZWlEl1m-jXbtuycUGPhGMN0EpK9F-lxgkIqbeS0HlhorLfEGUWS76Mp2-sfzKhD0nvUGm_UBDYmr2gLm7whSLxK7fW1dbq2eUmRgcEPxF62uzX7RTOF0D9nBM4KF9Q5pCX"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Kencan di Ibukota?",
+   "duration": "24m",
+   "synopsis": "Kembali ke ibu kota, Pangeran Arnold terus membantu saudaranya, kini dengan Finne di sisinya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/Amg6Y0oxNCnCKb9amE1zDxELOMc.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F53233a96-61d0-4040-a946-c58cf55ca6cb%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F53233a96-61d0-4040-a946-c58cf55ca6cb%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/53233a96-61d0-4040-a946-c58cf55ca6cb/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F53233a96-61d0-4040-a946-c58cf55ca6cb%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4a4jy3ar5t9q",
+     "embedUrl": "https://www.mp4upload.com/embed-4a4jy3ar5t9q.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/u88uqi6wkml2",
+     "embedUrl": "https://www.mp4upload.com/embed-u88uqi6wkml2.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3q1n7cgltg97",
+     "embedUrl": "https://www.mp4upload.com/embed-3q1n7cgltg97.html"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxBFN_vn_WVCvJWEmcyk1MTYGS9Xu-QRCePvBPv9RO5fctFrFGXf5u8jlaKmUZT1fpF7d8an8rigC1PJ7jrsupzhePhBKwZ4DLde2JwcFE56KyDHgGjnR_Q16oYd6tf5jOkYjqc&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxBFN_vn_WVCvJWEmcyk1MTYGS9Xu-QRCePvBPv9RO5fctFrFGXf5u8jlaKmUZT1fpF7d8an8rigC1PJ7jrsupzhePhBKwZ4DLde2JwcFE56KyDHgGjnR_Q16oYd6tf5jOkYjqc&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Serangan Elna",
+   "duration": "24m",
+   "synopsis": "Kaisar telah memutuskan untuk mengadakan kompetisi antar pangeran.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/9AX2AIPnZiJNEdvSn9uCf3dWyIM.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb414fcbd-d806-48ca-99d5-ab5e83e86ffc%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb414fcbd-d806-48ca-99d5-ab5e83e86ffc%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/b414fcbd-d806-48ca-99d5-ab5e83e86ffc/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb414fcbd-d806-48ca-99d5-ab5e83e86ffc%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/lvzy73fhgovs",
+     "embedUrl": "https://www.mp4upload.com/embed-lvzy73fhgovs.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/xkllj6xat6ix",
+     "embedUrl": "https://www.mp4upload.com/embed-xkllj6xat6ix.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gtpan8l4ztmf",
+     "embedUrl": "https://www.mp4upload.com/embed-gtpan8l4ztmf.html"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwonIl6z1KXsCq_bkaNsOUD2jN_Yk6_0IF0E8gRS7o9f1zKIql9NlcfKpJrf903KstipyB2xhvx6GLnNp5lXcNA3zyLOij5sfyQLLwtUiQlu88UXryo-8s7v4-YrCEBte3GDFo&origin=odgoingthree.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwonIl6z1KXsCq_bkaNsOUD2jN_Yk6_0IF0E8gRS7o9f1zKIql9NlcfKpJrf903KstipyB2xhvx6GLnNp5lXcNA3zyLOij5sfyQLLwtUiQlu88UXryo-8s7v4-YrCEBte3GDFo&origin=odgoingthree.blogspot.com"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Di Kota, Malam Sebelum Festival Perburuan Ksatria",
+   "duration": "24m",
+   "synopsis": "Ini sehari sebelum Festival Perburuan Ksatria dan pencuri dilaporkan berkeliaran.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/sPkMGo6YJjo2hBpDYzoMoVKgo8Z.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F48bf1c13-c7d3-4cfe-9826-156ab87799b3%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F48bf1c13-c7d3-4cfe-9826-156ab87799b3%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/48bf1c13-c7d3-4cfe-9826-156ab87799b3/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F48bf1c13-c7d3-4cfe-9826-156ab87799b3%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/d0b77zxq59ys",
+     "embedUrl": "https://www.mp4upload.com/embed-d0b77zxq59ys.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ux3btwohxs0j",
+     "embedUrl": "https://www.mp4upload.com/embed-ux3btwohxs0j.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/sms10h0hielh",
+     "embedUrl": "https://www.mp4upload.com/embed-sms10h0hielh.html"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzzTWCsBJq6Wh3fsNTeMJ_9LJEUVkLDRzoHByN8X00-Hwhle9Bh7PbcMmTVLzFtum8hwrHsR21mcTv972xUQLXSvNLMhGoDzavsecPRGC2JsBg-eh0xFi47Dl2_nNCL09M9wpfK&origin=odgoingthree.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzzTWCsBJq6Wh3fsNTeMJ_9LJEUVkLDRzoHByN8X00-Hwhle9Bh7PbcMmTVLzFtum8hwrHsR21mcTv972xUQLXSvNLMhGoDzavsecPRGC2JsBg-eh0xFi47Dl2_nNCL09M9wpfK&origin=odgoingthree.blogspot.com"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Festival Perburuan Ksatria (1)",
+   "duration": "24m",
+   "synopsis": "Festival dimulai, dan Elna tidak berniat memberi kelonggaran pada Arnold.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5Nm9pG1U41qWXB8ZgLvOaRsuqm4.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F039e9525-749e-42fb-ad93-6bb09ab82341%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F039e9525-749e-42fb-ad93-6bb09ab82341%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/039e9525-749e-42fb-ad93-6bb09ab82341/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F039e9525-749e-42fb-ad93-6bb09ab82341%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rnjfrux4tehu",
+     "embedUrl": "https://www.mp4upload.com/embed-rnjfrux4tehu.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/z4i5ghtwlmms",
+     "embedUrl": "https://www.mp4upload.com/embed-z4i5ghtwlmms.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rg4t88ww6d5p",
+     "embedUrl": "https://www.mp4upload.com/embed-rg4t88ww6d5p.html"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyQJ6asMYLEn-8gUJal5v21W7KHCVrU8cukZwEkg20l6kfr-RM74UORaxA8S7d96oLa8pO1Gmo_9tBmvkPlAo97KA8jIdepyXuw3uhevLLhGb2auxIB8qC-aXFDNyulIL_nhKo",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyQJ6asMYLEn-8gUJal5v21W7KHCVrU8cukZwEkg20l6kfr-RM74UORaxA8S7d96oLa8pO1Gmo_9tBmvkPlAo97KA8jIdepyXuw3uhevLLhGb2auxIB8qC-aXFDNyulIL_nhKo"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Festival Perburuan Ksatria (2)",
+   "duration": "24m",
+   "synopsis": "Arnold dan Elna menghadapi vampir, Dean dan Sam.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/rubIa1ppnyWjN9Xy90Krt0IzHmU.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa909cee5-b6bf-4bf8-88ea-dcc49ab37ebf%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa909cee5-b6bf-4bf8-88ea-dcc49ab37ebf%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a909cee5-b6bf-4bf8-88ea-dcc49ab37ebf/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa909cee5-b6bf-4bf8-88ea-dcc49ab37ebf%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zudy0eapz8gp",
+     "embedUrl": "https://www.mp4upload.com/embed-zudy0eapz8gp.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9q6mfx371ifx",
+     "embedUrl": "https://www.mp4upload.com/embed-9q6mfx371ifx.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/h3dht6fxgb3q",
+     "embedUrl": "https://www.mp4upload.com/embed-h3dht6fxgb3q.html"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwZzIJjuVpIBayvTFlMsN9w3kk60WSdXW0qx1JW6m5wdUhBMZUfZTvIyeNY1CGhYdJRdfw-Jq3TvlxtPTockHIHhZ0KjJB-8hm_SyGvrIV3JWi7Q649fdTdTjawf7bVAiJGBNg",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwZzIJjuVpIBayvTFlMsN9w3kk60WSdXW0qx1JW6m5wdUhBMZUfZTvIyeNY1CGhYdJRdfw-Jq3TvlxtPTockHIHhZ0KjJB-8hm_SyGvrIV3JWi7Q649fdTdTjawf7bVAiJGBNg"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Aktivitas dan Keterlibatan Tersembunyi",
+   "duration": "24m",
+   "synopsis": "Arnold mencoba mencari seseorang untuk melindungi Finne saat dia tidak ada.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5lBGgdNelxKPhQEqlH1nP0sKCv1.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8ef36e09-6b7f-4e1a-bb5e-16bf068b04db%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8ef36e09-6b7f-4e1a-bb5e-16bf068b04db%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/8ef36e09-6b7f-4e1a-bb5e-16bf068b04db/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8ef36e09-6b7f-4e1a-bb5e-16bf068b04db%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/nehxs3a4r292",
+     "embedUrl": "https://www.mp4upload.com/embed-nehxs3a4r292.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/40nszmj4yi5l",
+     "embedUrl": "https://www.mp4upload.com/embed-40nszmj4yi5l.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n6uvbmsad6fc",
+     "embedUrl": "https://www.mp4upload.com/embed-n6uvbmsad6fc.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxHzTxQXXGAAmG3hf2V5abpuFIQ2cNmI6QmBrbvA7Vc-wBrD1ols9QqURe3DqQwXel4ErOTMJAH3jOmTEXalnQHZfbGBgiexdxx1KKm2xGJgLcJDIlOGrYfnj0zjhMFaxbiz75Q",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxHzTxQXXGAAmG3hf2V5abpuFIQ2cNmI6QmBrbvA7Vc-wBrD1ols9QqURe3DqQwXel4ErOTMJAH3jOmTEXalnQHZfbGBgiexdxx1KKm2xGJgLcJDIlOGrYfnj0zjhMFaxbiz75Q"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Berlindung dari Hujan",
+   "duration": "24m",
+   "synopsis": "Arnold mengajak Elna berkencan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/zKFYShwyovKq5vEbt6dmtVAVgVq.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe8056134-29cc-43cc-a0ed-b25a3ccf6081%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe8056134-29cc-43cc-a0ed-b25a3ccf6081%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/e8056134-29cc-43cc-a0ed-b25a3ccf6081/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe8056134-29cc-43cc-a0ed-b25a3ccf6081%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/t5ifloyw15h7",
+     "embedUrl": "https://www.mp4upload.com/embed-t5ifloyw15h7.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/arz5ixmdp5xi",
+     "embedUrl": "https://www.mp4upload.com/embed-arz5ixmdp5xi.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7llu8ioi4s28",
+     "embedUrl": "https://www.mp4upload.com/embed-7llu8ioi4s28.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw1miKMQvd4SqySr9i64LDiooupYMgnzo1KmjsAM8HdqFOjMyjyAa8sUYvHoqbWKXh3ZpC2a5Ti30MdXARD7fnENQtHLNVKyAUxauQrMj2ihatbozaAFX_FF9Bc_6IMlluk-Mc",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw1miKMQvd4SqySr9i64LDiooupYMgnzo1KmjsAM8HdqFOjMyjyAa8sUYvHoqbWKXh3ZpC2a5Ti30MdXARD7fnENQtHLNVKyAUxauQrMj2ihatbozaAFX_FF9Bc_6IMlluk-Mc"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Bertukar Tempat, dan Perjuangan Arnold",
+   "duration": "24m",
+   "synopsis": "Dengan kapal mereka terpisah, Arnold terpaksa berpura-pura menjadi Leonard.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/fC8Gxq91DWo6jZtKMjayThVY9Fc.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c0797e9-f476-4b9e-8499-84ff20b40040%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c0797e9-f476-4b9e-8499-84ff20b40040%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/8c0797e9-f476-4b9e-8499-84ff20b40040/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c0797e9-f476-4b9e-8499-84ff20b40040%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ftbhukcj6ppy",
+     "embedUrl": "https://www.mp4upload.com/embed-ftbhukcj6ppy.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9sioey1qphlv",
+     "embedUrl": "https://www.mp4upload.com/embed-9sioey1qphlv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zoh2bcwx97xx",
+     "embedUrl": "https://www.mp4upload.com/embed-zoh2bcwx97xx.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyd5343bp-cFgXNmhN8Y-CDP3I_MikTyPIVpYL2LluieFQp6GqQNIDtfs5SnuqnobXIGzYEE6xgrSg23gfmz8T1EpXw_jlZiuBeraXXuD_C92lcU6W_YAmuygNFRcfNCL11QQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyd5343bp-cFgXNmhN8Y-CDP3I_MikTyPIVpYL2LluieFQp6GqQNIDtfs5SnuqnobXIGzYEE6xgrSg23gfmz8T1EpXw_jlZiuBeraXXuD_C92lcU6W_YAmuygNFRcfNCL11QQ"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Each of Their Roles",
+   "duration": "24m",
+   "synopsis": "Arnold comes up with a plan to take down a dragon.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/uGVsIY4dwPKyS0NrmSarEZgBGxd.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcdae34cb-9f56-4c18-b0b5-996c7b61cace%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcdae34cb-9f56-4c18-b0b5-996c7b61cace%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/cdae34cb-9f56-4c18-b0b5-996c7b61cace/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcdae34cb-9f56-4c18-b0b5-996c7b61cace%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/y2tu9b45pph2",
+     "embedUrl": "https://www.mp4upload.com/embed-y2tu9b45pph2.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rlwxonkl5l95",
+     "embedUrl": "https://www.mp4upload.com/embed-rlwxonkl5l95.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1gseg9jkqrev",
+     "embedUrl": "https://www.mp4upload.com/embed-1gseg9jkqrev.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzfRpzKeIZJb-vRpcJJHE87crtaPF4N0TmNDim95ppyKm2OMuzgH-6Rwo2nL6WAeEpII963fGX87R1s48Fjg5h5BMcInLBGbEWn0aSJWzoESQjxe3JKr4BQsxxzKfQ49YllEZc",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzfRpzKeIZJb-vRpcJJHE87crtaPF4N0TmNDim95ppyKm2OMuzgH-6Rwo2nL6WAeEpII963fGX87R1s48Fjg5h5BMcInLBGbEWn0aSJWzoESQjxe3JKr4BQsxxzKfQ49YllEZc"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Leviatano Mengaum",
+   "duration": "24m",
+   "synopsis": "Arnold kembali ke ibu kota untuk mendapatkan izin menggunakan pedang suci Elna.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/mI8NTskJXywGHNgcI5Gl7NGcGlR.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6d061d2-14c5-47a9-bd93-0d986926f5a2%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6d061d2-14c5-47a9-bd93-0d986926f5a2%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/f6d061d2-14c5-47a9-bd93-0d986926f5a2/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6d061d2-14c5-47a9-bd93-0d986926f5a2%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gmn1qgwjfnhu",
+     "embedUrl": "https://www.mp4upload.com/embed-gmn1qgwjfnhu.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9yc7kgdydx2l",
+     "embedUrl": "https://www.mp4upload.com/embed-9yc7kgdydx2l.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/e09pkgupjapo",
+     "embedUrl": "https://www.mp4upload.com/embed-e09pkgupjapo.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyqezKbPVMYVFN8UCg0KN4Wr2doyhy9SPLXcOnpUDx3L6Yp8bJzVnW075Wb3Pbi-T5XKqtZYlgEl9MsOer9fCOTD_6dyGEDKK5HRvaLGriURzOYlUqxVv2DNXlBgmfFknIkogY",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyqezKbPVMYVFN8UCg0KN4Wr2doyhy9SPLXcOnpUDx3L6Yp8bJzVnW075Wb3Pbi-T5XKqtZYlgEl9MsOer9fCOTD_6dyGEDKK5HRvaLGriURzOYlUqxVv2DNXlBgmfFknIkogY"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Pertempuran Terakhir! Raksasa",
+   "duration": "24m",
+   "synopsis": "Elna dan Silver melawan naga laut Leviatano.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/gVt27cuIoNtD5YgxokQkJyYpFAd.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa0f890ba-803c-4ff3-b197-9205446f6757%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa0f890ba-803c-4ff3-b197-9205446f6757%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a0f890ba-803c-4ff3-b197-9205446f6757/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa0f890ba-803c-4ff3-b197-9205446f6757%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ocsl50psprgx",
+     "embedUrl": "https://www.mp4upload.com/embed-ocsl50psprgx.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/r7as2pva3gt0",
+     "embedUrl": "https://www.mp4upload.com/embed-r7as2pva3gt0.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/uei5hs3jeteu",
+     "embedUrl": "https://www.mp4upload.com/embed-uei5hs3jeteu.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwpC5Jb5TfLxlBqgfqx3vlT95f9uVx68vgFHrFZPfJ5OIXN7HasF450K3ljiVylSLmsr0flDiS4o93_zFfFK0FEQYUvwDYjawMgFPDHRPtUrfjBAkb-yvjF71pvdEy2EvCU1_U",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpC5Jb5TfLxlBqgfqx3vlT95f9uVx68vgFHrFZPfJ5OIXN7HasF450K3ljiVylSLmsr0flDiS4o93_zFfFK0FEQYUvwDYjawMgFPDHRPtUrfjBAkb-yvjF71pvdEy2EvCU1_U"
+    }
+   ]
+  }
+ ]
 }

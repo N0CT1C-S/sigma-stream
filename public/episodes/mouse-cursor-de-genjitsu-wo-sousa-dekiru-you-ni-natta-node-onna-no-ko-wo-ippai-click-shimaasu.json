@@ -1,258 +1,173 @@
 {
-  "id": "mouse-cursor-de-genjitsu-wo-sousa-dekiru-you-ni-natta-node-onna-no-ko-wo-ippai-click-shimaasu",
-  "title": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",
-  "total": 13,
-  "episodes": [
+ "id": "mouse-cursor-de-genjitsu-wo-sousa-dekiru-you-ni-natta-node-onna-no-ko-wo-ippai-click-shimaasu",
+ "title": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",
+ "total": 8,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Episode 1",
+   "duration": "24m",
+   "synopsis": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu — 1 Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu Episode 1 Subtitle Indonesia Sub November 9, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/18e704b3-5584-48f6-9990-98fb79e21371/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F18e704b3-5584-48f6-9990-98fb79e21371%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F18e704b3-5584-48f6-9990-98fb79e21371%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1.0,
-      "title": "Episode 1",
-      "duration": "24m",
-      "synopsis": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu — 1 Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu Episode 1 Subtitle Indonesia Sub November 9, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/18e704b3-5584-48f6-9990-98fb79e21371/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F18e704b3-5584-48f6-9990-98fb79e21371%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F18e704b3-5584-48f6-9990-98fb79e21371%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/18e704b3-5584-48f6-9990-98fb79e21371/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F18e704b3-5584-48f6-9990-98fb79e21371%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxvM5tms3oRGoIeTP1zADmzb2208vaQHxV6X9DDfLIM6wqsS3cnsXAOkYUSfvx5sDG8mzo8E11jGygUmBtIqBs8PFQ50F4XPFoOFJN300Cr-IjCiYf0ubANbB1P8rlyUNtu70rs&",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxvM5tms3oRGoIeTP1zADmzb2208vaQHxV6X9DDfLIM6wqsS3cnsXAOkYUSfvx5sDG8mzo8E11jGygUmBtIqBs8PFQ50F4XPFoOFJN300Cr-IjCiYf0ubANbB1P8rlyUNtu70rs&"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/18e704b3-5584-48f6-9990-98fb79e21371/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F18e704b3-5584-48f6-9990-98fb79e21371%2Fplaylist.m3u8"
     },
     {
-      "number": 2.0,
-      "title": "Kesalahan: Titik Klik Tidak Memadai",
-      "duration": "7m",
-      "synopsis": "Akibat terus-menerus mengklik Mone di ruang perawat, hal yang tidak terpikirkan terjadi dengan \"The Real Deal\" muncul di menu klik kanan! Takumi secara naluriah mengkliknya, tapi yang muncul selanjutnya adalah pesan kesalahan aneh yang berbunyi, \"Titik klik tidak mencukupi.\" Mimpinya tentang \"The Real Deal\" berakhir dengan kegagalan… Selain itu, tiba-tiba muncul kemungkinan bahwa Kaoru, seorang gadis misterius di kelasnya, mungkin telah menyaksikan semuanya! Didorong oleh rasa cemas, Takumi membuntuti Kaoru—tapi apa yang menantinya adalah kejadian tak terduga?!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/pUAWKtW6JJPd9oRuGMMXGHxSkgY.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabff9943-eaa2-45cb-9116-d4bdfd9b1b22%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabff9943-eaa2-45cb-9116-d4bdfd9b1b22%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/abff9943-eaa2-45cb-9116-d4bdfd9b1b22/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabff9943-eaa2-45cb-9116-d4bdfd9b1b22%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzA5YJ2HTnXWdr0nz04OmZXsZ0xsj-Gfatca5EPlrMBkGuhu_zxxSVu0hJOwXTt5IPOT1AcfLu3hF_fEW9TiZWOSWpUiIa1-soHj1ayeuoh71lASJlSJx_JmasFKUgqTUkq0sKr",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzA5YJ2HTnXWdr0nz04OmZXsZ0xsj-Gfatca5EPlrMBkGuhu_zxxSVu0hJOwXTt5IPOT1AcfLu3hF_fEW9TiZWOSWpUiIa1-soHj1ayeuoh71lASJlSJx_JmasFKUgqTUkq0sKr"
-        }
-      ]
-    },
-    {
-      "number": 3.0,
-      "title": "Potong dan Tempel",
-      "duration": "7m",
-      "synopsis": "Fitur 'Real Deal' akhirnya aktif! Didorong oleh Kaoru, yang menjadi lebih agresif dari sebelumnya, Takumi mendapati dirinya tenggelam dalam kenikmatan. Keesokan harinya, dihadapkan pada sikap Mone yang suka memerintah, Takumi melancarkan serangan klik lagi! Tapi dasinya menghalangi, mencegah dia memindahkan kursor ke dalam pakaiannya. Takumi memilih 'Potong' untuk dasinya dari menu klik kanan, tapi… Dipanggil oleh Depdiknas yang mencurigakan, Takumi akhirnya mengobati lukanya secara kebetulan. Namun, dia terkejut!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ouVggZTL12k59URVRVP3tf3lgPE.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F380e9d00-23c8-4e2a-b55c-50250af3ce98%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F380e9d00-23c8-4e2a-b55c-50250af3ce98%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/380e9d00-23c8-4e2a-b55c-50250af3ce98/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F380e9d00-23c8-4e2a-b55c-50250af3ce98%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxrB2h3-3hdyDHVirelPZTroNqMvm27wZ0sonIjU8EYvyI4A31Ev0ORv2c9E6r2DY8ZvHiL7_J-nDD3ghp_AtzfIeELYcmhnLN7fL2p28zKbANSHKvucszJHqYn-xaIWDdqgcc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxrB2h3-3hdyDHVirelPZTroNqMvm27wZ0sonIjU8EYvyI4A31Ev0ORv2c9E6r2DY8ZvHiL7_J-nDD3ghp_AtzfIeELYcmhnLN7fL2p28zKbANSHKvucszJHqYn-xaIWDdqgcc"
-        }
-      ]
-    },
-    {
-      "number": 4.0,
-      "title": "Buka kunci Dabble *** Brush",
-      "duration": "7m",
-      "synopsis": "Takumi, yang telah meninggalkan dasi Mone 'Potong', dengan panik mengklik 'Tempel' untuk mengamankannya. Namun, melakukan hal itu pada Mone di kelas bersama semua orang di sekitarnya menyebabkan serangkaian kesalahpahaman dan kekacauan! Saat itu, Mirei, presiden klub seni, muncul untuk menyelamatkannya dari kesulitan itu—dia datang untuk menyeret Takumi pergi karena melewatkan aktivitas klub. Takumi berakhir sendirian dengan Mirei di ruang seni, mengerjakan lukisan, tapi… Tunggu, tidak mungkin… Dia juga bisa melihat panahnya?!!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/tpBYcoQHjRWYIOGYnzigwvt5beV.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb42a94d8-bcf5-4681-9801-ac873febe4f3%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb42a94d8-bcf5-4681-9801-ac873febe4f3%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/b42a94d8-bcf5-4681-9801-ac873febe4f3/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb42a94d8-bcf5-4681-9801-ac873febe4f3%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzWelVz137R-F390KPJcwkfdSf1BvWABznkhaOjNd4zbfoLCA__K6qwDFCbNMPU9cFj4Y9dDj37fY7fUuO-yA9iantXY6drON22dF7FPZL9KYHNZrDgy4WshtvJpcMv117E3wdJ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzWelVz137R-F390KPJcwkfdSf1BvWABznkhaOjNd4zbfoLCA__K6qwDFCbNMPU9cFj4Y9dDj37fY7fUuO-yA9iantXY6drON22dF7FPZL9KYHNZrDgy4WshtvJpcMv117E3wdJ"
-        }
-      ]
-    },
-    {
-      "number": 5.0,
-      "title": "episode 5",
-      "duration": "7m",
-      "synopsis": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu — 5 Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu Episode 5 Subtitle Indonesia Sub November 9, 2026",
-      "thumbnail": "https://image.tmdb.org/t/p/original/149ByPM8jmJSvP6OX3WkWza6Wp3.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5e4730f6-1fb3-4215-938a-d5ca81dec9f7%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5e4730f6-1fb3-4215-938a-d5ca81dec9f7%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5e4730f6-1fb3-4215-938a-d5ca81dec9f7/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5e4730f6-1fb3-4215-938a-d5ca81dec9f7%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzb1VR0k7qzUsMQYIG9y0dbOyGeRKYtX5y-H1a8zah9G9Ehs9tAyltkaFZkbW8CfTPYv8kV2uml3Vr28zxIhacGJ4ZA2s2pAk1JeKrRT0wgFgWatd-JxmZHdDnf4emUv-4cMQw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzb1VR0k7qzUsMQYIG9y0dbOyGeRKYtX5y-H1a8zah9G9Ehs9tAyltkaFZkbW8CfTPYv8kV2uml3Vr28zxIhacGJ4ZA2s2pAk1JeKrRT0wgFgWatd-JxmZHdDnf4emUv-4cMQw"
-        }
-      ]
-    },
-    {
-      "number": 6.0,
-      "title": "6 Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu Episode 6 Subtitle Indonesia Sub November 9, 2026",
-      "duration": "24m",
-      "synopsis": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu — 6 Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu Episode 6 Subtitle Indonesia Sub November 9, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205023-6740-159767.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dytDT4S9pN8LCus27VyeZY7GTV2gpq6mFQrYyS8m4A9MO_fNbNYAt0MgvXrgZwjNuOSJEwYKPnadAuln7wbL-xzNJtljK2uFIVXJ5nEMj86c9OqDDATEHziSbcFN3-6bghbPR4",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dytDT4S9pN8LCus27VyeZY7GTV2gpq6mFQrYyS8m4A9MO_fNbNYAt0MgvXrgZwjNuOSJEwYKPnadAuln7wbL-xzNJtljK2uFIVXJ5nEMj86c9OqDDATEHziSbcFN3-6bghbPR4",
-      "servers": [
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dytDT4S9pN8LCus27VyeZY7GTV2gpq6mFQrYyS8m4A9MO_fNbNYAt0MgvXrgZwjNuOSJEwYKPnadAuln7wbL-xzNJtljK2uFIVXJ5nEMj86c9OqDDATEHziSbcFN3-6bghbPR4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dytDT4S9pN8LCus27VyeZY7GTV2gpq6mFQrYyS8m4A9MO_fNbNYAt0MgvXrgZwjNuOSJEwYKPnadAuln7wbL-xzNJtljK2uFIVXJ5nEMj86c9OqDDATEHziSbcFN3-6bghbPR4"
-        }
-      ]
-    },
-    {
-      "number": 7.0,
-      "title": "7 Black Clover 2nd Season Episode 7 Subtitle Indonesia Sub November 14, 2026",
-      "duration": "24m",
-      "synopsis": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu — 7 Black Clover 2nd Season Episode 7 Subtitle Indonesia Sub November 14, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205023-6740-159767.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dxZEpUoD1jvJIZq4QS2mfbhbDJyF-3jdHZGwWONTCxwxYzY2TfzgC8S_VZAOOAabRtUdtXosRHwKlhM9zaPNfgsXYXwxPrdaYeoQkgcFHc_KFDbySfP7ESmKvF9Fh1RMvjfxrQ",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxZEpUoD1jvJIZq4QS2mfbhbDJyF-3jdHZGwWONTCxwxYzY2TfzgC8S_VZAOOAabRtUdtXosRHwKlhM9zaPNfgsXYXwxPrdaYeoQkgcFHc_KFDbySfP7ESmKvF9Fh1RMvjfxrQ",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxZEpUoD1jvJIZq4QS2mfbhbDJyF-3jdHZGwWONTCxwxYzY2TfzgC8S_VZAOOAabRtUdtXosRHwKlhM9zaPNfgsXYXwxPrdaYeoQkgcFHc_KFDbySfP7ESmKvF9Fh1RMvjfxrQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxZEpUoD1jvJIZq4QS2mfbhbDJyF-3jdHZGwWONTCxwxYzY2TfzgC8S_VZAOOAabRtUdtXosRHwKlhM9zaPNfgsXYXwxPrdaYeoQkgcFHc_KFDbySfP7ESmKvF9Fh1RMvjfxrQ"
-        }
-      ]
-    },
-    {
-      "number": 8.0,
-      "title": "8 Black Clover 2nd Season Episode 8 Subtitle Indonesia Sub November 21, 2026",
-      "duration": "24m",
-      "synopsis": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu — 8 Black Clover 2nd Season Episode 8 Subtitle Indonesia Sub November 21, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205023-6740-159767.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwofImDHQMgB4bk7InWW-tbYShSuOucTXjLgz3oCnbsuiaEJCmJ2Il8IBW1MV4deYcu9kMFT0B8e84vtYW-oDmn6jqCn8EDHAZOrE3yp5ZUPxdi0n7Cff8gCiO9ZxPnchOaxYg",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwofImDHQMgB4bk7InWW-tbYShSuOucTXjLgz3oCnbsuiaEJCmJ2Il8IBW1MV4deYcu9kMFT0B8e84vtYW-oDmn6jqCn8EDHAZOrE3yp5ZUPxdi0n7Cff8gCiO9ZxPnchOaxYg",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwofImDHQMgB4bk7InWW-tbYShSuOucTXjLgz3oCnbsuiaEJCmJ2Il8IBW1MV4deYcu9kMFT0B8e84vtYW-oDmn6jqCn8EDHAZOrE3yp5ZUPxdi0n7Cff8gCiO9ZxPnchOaxYg",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwofImDHQMgB4bk7InWW-tbYShSuOucTXjLgz3oCnbsuiaEJCmJ2Il8IBW1MV4deYcu9kMFT0B8e84vtYW-oDmn6jqCn8EDHAZOrE3yp5ZUPxdi0n7Cff8gCiO9ZxPnchOaxYg"
-        }
-      ]
-    },
-    {
-      "number": 9.0,
-      "title": "9 Black Clover 2nd Season Episode 9 Subtitle Indonesia Sub November 22, 2026",
-      "duration": "24m",
-      "synopsis": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu — 9 Black Clover 2nd Season Episode 9 Subtitle Indonesia Sub November 22, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205023-6740-159767.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dyd20305vBs7bhd-m2651P9ReCZOx8mGpDxroHTPLH3PZBsx1WsbxD1DZ1sQiyMnx7IKCZLqYJYDGjnbMjDTCtlEb3vLc3G5yXDwsnY7GjrIkPza0dIM-HoqjOQAw_-dW_v-54",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyd20305vBs7bhd-m2651P9ReCZOx8mGpDxroHTPLH3PZBsx1WsbxD1DZ1sQiyMnx7IKCZLqYJYDGjnbMjDTCtlEb3vLc3G5yXDwsnY7GjrIkPza0dIM-HoqjOQAw_-dW_v-54",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyd20305vBs7bhd-m2651P9ReCZOx8mGpDxroHTPLH3PZBsx1WsbxD1DZ1sQiyMnx7IKCZLqYJYDGjnbMjDTCtlEb3vLc3G5yXDwsnY7GjrIkPza0dIM-HoqjOQAw_-dW_v-54",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyd20305vBs7bhd-m2651P9ReCZOx8mGpDxroHTPLH3PZBsx1WsbxD1DZ1sQiyMnx7IKCZLqYJYDGjnbMjDTCtlEb3vLc3G5yXDwsnY7GjrIkPza0dIM-HoqjOQAw_-dW_v-54"
-        }
-      ]
-    },
-    {
-      "number": 10.0,
-      "title": "10 Black Clover 2nd Season Episode 10 Subtitle Indonesia Sub December 5, 2026",
-      "duration": "24m",
-      "synopsis": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu — 10 Black Clover 2nd Season Episode 10 Subtitle Indonesia Sub December 5, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205023-6740-159767.jpg?resize=247,350",
-      "url": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH",
-      "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH",
-          "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH"
-        }
-      ]
-    },
-    {
-      "number": 11.0,
-      "title": "11 Black Clover 2nd Season Episode 11 Subtitle Indonesia Sub December 12, 2026",
-      "duration": "24m",
-      "synopsis": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu — 11 Black Clover 2nd Season Episode 11 Subtitle Indonesia Sub December 12, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205023-6740-159767.jpg?resize=247,350",
-      "url": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH",
-      "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH",
-          "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH"
-        }
-      ]
-    },
-    {
-      "number": 12.0,
-      "title": "12 Black Clover 2nd Season Episode 12 Subtitle Indonesia Sub December 19, 2026",
-      "duration": "24m",
-      "synopsis": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu — 12 Black Clover 2nd Season Episode 12 Subtitle Indonesia Sub December 19, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205023-6740-159767.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF"
-        }
-      ]
-    },
-    {
-      "number": 13.0,
-      "title": "13 Black Clover 2nd Season Episode 13 Subtitle Indonesia Sub December 26, 2026",
-      "duration": "24m",
-      "synopsis": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu — 13 Black Clover 2nd Season Episode 13 Subtitle Indonesia Sub December 26, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205023-6740-159767.jpg?resize=247,350",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxvM5tms3oRGoIeTP1zADmzb2208vaQHxV6X9DDfLIM6wqsS3cnsXAOkYUSfvx5sDG8mzo8E11jGygUmBtIqBs8PFQ50F4XPFoOFJN300Cr-IjCiYf0ubANbB1P8rlyUNtu70rs&",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxvM5tms3oRGoIeTP1zADmzb2208vaQHxV6X9DDfLIM6wqsS3cnsXAOkYUSfvx5sDG8mzo8E11jGygUmBtIqBs8PFQ50F4XPFoOFJN300Cr-IjCiYf0ubANbB1P8rlyUNtu70rs&"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Kesalahan: Titik Klik Tidak Memadai",
+   "duration": "7m",
+   "synopsis": "Akibat terus-menerus mengklik Mone di ruang perawat, hal yang tidak terpikirkan terjadi dengan \"The Real Deal\" muncul di menu klik kanan! Takumi secara naluriah mengkliknya, tapi yang muncul selanjutnya adalah pesan kesalahan aneh yang berbunyi, \"Titik klik tidak mencukupi.\" Mimpinya tentang \"The Real Deal\" berakhir dengan kegagalan… Selain itu, tiba-tiba muncul kemungkinan bahwa Kaoru, seorang gadis misterius di kelasnya, mungkin telah menyaksikan semuanya! Didorong oleh rasa cemas, Takumi membuntuti Kaoru—tapi apa yang menantinya adalah kejadian tak terduga?!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/pUAWKtW6JJPd9oRuGMMXGHxSkgY.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabff9943-eaa2-45cb-9116-d4bdfd9b1b22%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabff9943-eaa2-45cb-9116-d4bdfd9b1b22%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/abff9943-eaa2-45cb-9116-d4bdfd9b1b22/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabff9943-eaa2-45cb-9116-d4bdfd9b1b22%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzA5YJ2HTnXWdr0nz04OmZXsZ0xsj-Gfatca5EPlrMBkGuhu_zxxSVu0hJOwXTt5IPOT1AcfLu3hF_fEW9TiZWOSWpUiIa1-soHj1ayeuoh71lASJlSJx_JmasFKUgqTUkq0sKr",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzA5YJ2HTnXWdr0nz04OmZXsZ0xsj-Gfatca5EPlrMBkGuhu_zxxSVu0hJOwXTt5IPOT1AcfLu3hF_fEW9TiZWOSWpUiIa1-soHj1ayeuoh71lASJlSJx_JmasFKUgqTUkq0sKr"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Potong dan Tempel",
+   "duration": "7m",
+   "synopsis": "Fitur 'Real Deal' akhirnya aktif! Didorong oleh Kaoru, yang menjadi lebih agresif dari sebelumnya, Takumi mendapati dirinya tenggelam dalam kenikmatan. Keesokan harinya, dihadapkan pada sikap Mone yang suka memerintah, Takumi melancarkan serangan klik lagi! Tapi dasinya menghalangi, mencegah dia memindahkan kursor ke dalam pakaiannya. Takumi memilih 'Potong' untuk dasinya dari menu klik kanan, tapi… Dipanggil oleh Depdiknas yang mencurigakan, Takumi akhirnya mengobati lukanya secara kebetulan. Namun, dia terkejut!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ouVggZTL12k59URVRVP3tf3lgPE.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F380e9d00-23c8-4e2a-b55c-50250af3ce98%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F380e9d00-23c8-4e2a-b55c-50250af3ce98%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/380e9d00-23c8-4e2a-b55c-50250af3ce98/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F380e9d00-23c8-4e2a-b55c-50250af3ce98%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxrB2h3-3hdyDHVirelPZTroNqMvm27wZ0sonIjU8EYvyI4A31Ev0ORv2c9E6r2DY8ZvHiL7_J-nDD3ghp_AtzfIeELYcmhnLN7fL2p28zKbANSHKvucszJHqYn-xaIWDdqgcc",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxrB2h3-3hdyDHVirelPZTroNqMvm27wZ0sonIjU8EYvyI4A31Ev0ORv2c9E6r2DY8ZvHiL7_J-nDD3ghp_AtzfIeELYcmhnLN7fL2p28zKbANSHKvucszJHqYn-xaIWDdqgcc"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Buka kunci Dabble *** Brush",
+   "duration": "7m",
+   "synopsis": "Takumi, yang telah meninggalkan dasi Mone 'Potong', dengan panik mengklik 'Tempel' untuk mengamankannya. Namun, melakukan hal itu pada Mone di kelas bersama semua orang di sekitarnya menyebabkan serangkaian kesalahpahaman dan kekacauan! Saat itu, Mirei, presiden klub seni, muncul untuk menyelamatkannya dari kesulitan itu—dia datang untuk menyeret Takumi pergi karena melewatkan aktivitas klub. Takumi berakhir sendirian dengan Mirei di ruang seni, mengerjakan lukisan, tapi… Tunggu, tidak mungkin… Dia juga bisa melihat panahnya?!!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/tpBYcoQHjRWYIOGYnzigwvt5beV.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb42a94d8-bcf5-4681-9801-ac873febe4f3%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb42a94d8-bcf5-4681-9801-ac873febe4f3%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/b42a94d8-bcf5-4681-9801-ac873febe4f3/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb42a94d8-bcf5-4681-9801-ac873febe4f3%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzWelVz137R-F390KPJcwkfdSf1BvWABznkhaOjNd4zbfoLCA__K6qwDFCbNMPU9cFj4Y9dDj37fY7fUuO-yA9iantXY6drON22dF7FPZL9KYHNZrDgy4WshtvJpcMv117E3wdJ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzWelVz137R-F390KPJcwkfdSf1BvWABznkhaOjNd4zbfoLCA__K6qwDFCbNMPU9cFj4Y9dDj37fY7fUuO-yA9iantXY6drON22dF7FPZL9KYHNZrDgy4WshtvJpcMv117E3wdJ"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "episode 5",
+   "duration": "7m",
+   "synopsis": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu — 5 Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu Episode 5 Subtitle Indonesia Sub November 9, 2026",
+   "thumbnail": "https://image.tmdb.org/t/p/original/149ByPM8jmJSvP6OX3WkWza6Wp3.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5e4730f6-1fb3-4215-938a-d5ca81dec9f7%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5e4730f6-1fb3-4215-938a-d5ca81dec9f7%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5e4730f6-1fb3-4215-938a-d5ca81dec9f7/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5e4730f6-1fb3-4215-938a-d5ca81dec9f7%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzb1VR0k7qzUsMQYIG9y0dbOyGeRKYtX5y-H1a8zah9G9Ehs9tAyltkaFZkbW8CfTPYv8kV2uml3Vr28zxIhacGJ4ZA2s2pAk1JeKrRT0wgFgWatd-JxmZHdDnf4emUv-4cMQw",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzb1VR0k7qzUsMQYIG9y0dbOyGeRKYtX5y-H1a8zah9G9Ehs9tAyltkaFZkbW8CfTPYv8kV2uml3Vr28zxIhacGJ4ZA2s2pAk1JeKrRT0wgFgWatd-JxmZHdDnf4emUv-4cMQw"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "6 Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu Episode 6 Subtitle Indonesia Sub November 9, 2026",
+   "duration": "24m",
+   "synopsis": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu — 6 Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu Episode 6 Subtitle Indonesia Sub November 9, 2026",
+   "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205023-6740-159767.jpg?resize=247,350",
+   "url": "https://www.blogger.com/video.g?token=AD6v5dytDT4S9pN8LCus27VyeZY7GTV2gpq6mFQrYyS8m4A9MO_fNbNYAt0MgvXrgZwjNuOSJEwYKPnadAuln7wbL-xzNJtljK2uFIVXJ5nEMj86c9OqDDATEHziSbcFN3-6bghbPR4",
+   "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dytDT4S9pN8LCus27VyeZY7GTV2gpq6mFQrYyS8m4A9MO_fNbNYAt0MgvXrgZwjNuOSJEwYKPnadAuln7wbL-xzNJtljK2uFIVXJ5nEMj86c9OqDDATEHziSbcFN3-6bghbPR4",
+   "servers": [
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dytDT4S9pN8LCus27VyeZY7GTV2gpq6mFQrYyS8m4A9MO_fNbNYAt0MgvXrgZwjNuOSJEwYKPnadAuln7wbL-xzNJtljK2uFIVXJ5nEMj86c9OqDDATEHziSbcFN3-6bghbPR4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dytDT4S9pN8LCus27VyeZY7GTV2gpq6mFQrYyS8m4A9MO_fNbNYAt0MgvXrgZwjNuOSJEwYKPnadAuln7wbL-xzNJtljK2uFIVXJ5nEMj86c9OqDDATEHziSbcFN3-6bghbPR4"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "7 Black Clover 2nd Season Episode 7 Subtitle Indonesia Sub November 14, 2026",
+   "duration": "24m",
+   "synopsis": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu — 7 Black Clover 2nd Season Episode 7 Subtitle Indonesia Sub November 14, 2026",
+   "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205023-6740-159767.jpg?resize=247,350",
+   "url": "https://www.blogger.com/video.g?token=AD6v5dxZEpUoD1jvJIZq4QS2mfbhbDJyF-3jdHZGwWONTCxwxYzY2TfzgC8S_VZAOOAabRtUdtXosRHwKlhM9zaPNfgsXYXwxPrdaYeoQkgcFHc_KFDbySfP7ESmKvF9Fh1RMvjfxrQ",
+   "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxZEpUoD1jvJIZq4QS2mfbhbDJyF-3jdHZGwWONTCxwxYzY2TfzgC8S_VZAOOAabRtUdtXosRHwKlhM9zaPNfgsXYXwxPrdaYeoQkgcFHc_KFDbySfP7ESmKvF9Fh1RMvjfxrQ",
+   "servers": [
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxZEpUoD1jvJIZq4QS2mfbhbDJyF-3jdHZGwWONTCxwxYzY2TfzgC8S_VZAOOAabRtUdtXosRHwKlhM9zaPNfgsXYXwxPrdaYeoQkgcFHc_KFDbySfP7ESmKvF9Fh1RMvjfxrQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxZEpUoD1jvJIZq4QS2mfbhbDJyF-3jdHZGwWONTCxwxYzY2TfzgC8S_VZAOOAabRtUdtXosRHwKlhM9zaPNfgsXYXwxPrdaYeoQkgcFHc_KFDbySfP7ESmKvF9Fh1RMvjfxrQ"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "8 Black Clover 2nd Season Episode 8 Subtitle Indonesia Sub November 21, 2026",
+   "duration": "24m",
+   "synopsis": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu — 8 Black Clover 2nd Season Episode 8 Subtitle Indonesia Sub November 21, 2026",
+   "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1794205023-6740-159767.jpg?resize=247,350",
+   "url": "https://www.blogger.com/video.g?token=AD6v5dwofImDHQMgB4bk7InWW-tbYShSuOucTXjLgz3oCnbsuiaEJCmJ2Il8IBW1MV4deYcu9kMFT0B8e84vtYW-oDmn6jqCn8EDHAZOrE3yp5ZUPxdi0n7Cff8gCiO9ZxPnchOaxYg",
+   "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwofImDHQMgB4bk7InWW-tbYShSuOucTXjLgz3oCnbsuiaEJCmJ2Il8IBW1MV4deYcu9kMFT0B8e84vtYW-oDmn6jqCn8EDHAZOrE3yp5ZUPxdi0n7Cff8gCiO9ZxPnchOaxYg",
+   "servers": [
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwofImDHQMgB4bk7InWW-tbYShSuOucTXjLgz3oCnbsuiaEJCmJ2Il8IBW1MV4deYcu9kMFT0B8e84vtYW-oDmn6jqCn8EDHAZOrE3yp5ZUPxdi0n7Cff8gCiO9ZxPnchOaxYg",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwofImDHQMgB4bk7InWW-tbYShSuOucTXjLgz3oCnbsuiaEJCmJ2Il8IBW1MV4deYcu9kMFT0B8e84vtYW-oDmn6jqCn8EDHAZOrE3yp5ZUPxdi0n7Cff8gCiO9ZxPnchOaxYg"
+    }
+   ]
+  }
+ ]
 }

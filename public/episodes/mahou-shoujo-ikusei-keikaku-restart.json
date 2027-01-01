@@ -1,539 +1,539 @@
 {
-  "id": "mahou-shoujo-ikusei-keikaku-restart",
-  "title": "Mahou Shoujo Ikusei Keikaku: Restart",
-  "total": 12,
-  "episodes": [
+ "id": "mahou-shoujo-ikusei-keikaku-restart",
+ "title": "Mahou Shoujo Ikusei Keikaku: Restart",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Halo, Daisy",
+   "duration": "24m",
+   "synopsis": "Pechka adalah gadis penyihir sederhana yang sihirnya memungkinkan dia membuat makanan lezat, yang dia gunakan untuk menyiapkan makan siang untuk pria yang dia sukai. Kehidupan sehari-harinya yang sederhana berubah total ketika dia secara paksa diculik ke dalam dunia game yang tidak menyenangkan. Enam belas gadis penyihir telah berkumpul di sana bersama Pechka. Di ruang virtual buatan ini, tirai diam-diam muncul di atas mimpi buruk yang indah sekaligus kejam.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/9EcdUttHh3NgM6SyLioUkFLzqe8.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc19ec50c-bcc3-481d-9937-8e236e8fd2d0%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc19ec50c-bcc3-481d-9937-8e236e8fd2d0%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Halo, Daisy",
-      "duration": "24m",
-      "synopsis": "Pechka adalah gadis penyihir sederhana yang sihirnya memungkinkan dia membuat makanan lezat, yang dia gunakan untuk menyiapkan makan siang untuk pria yang dia sukai. Kehidupan sehari-harinya yang sederhana berubah total ketika dia secara paksa diculik ke dalam dunia game yang tidak menyenangkan. Enam belas gadis penyihir telah berkumpul di sana bersama Pechka. Di ruang virtual buatan ini, tirai diam-diam muncul di atas mimpi buruk yang indah sekaligus kejam.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/9EcdUttHh3NgM6SyLioUkFLzqe8.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc19ec50c-bcc3-481d-9937-8e236e8fd2d0%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc19ec50c-bcc3-481d-9937-8e236e8fd2d0%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/c19ec50c-bcc3-481d-9937-8e236e8fd2d0/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc19ec50c-bcc3-481d-9937-8e236e8fd2d0%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/uvcbsar6mhe0",
-          "embedUrl": "https://www.mp4upload.com/embed-uvcbsar6mhe0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rnchany3367i",
-          "embedUrl": "https://www.mp4upload.com/embed-rnchany3367i.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/b94r28x49dqv",
-          "embedUrl": "https://www.mp4upload.com/embed-b94r28x49dqv.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzvq9c73eczrRvX6QsnqLeavuUqCI5kMtyNXrCz-6SkQ28rgo9XgE2CT0JJkLAiYeBzQ7WBwZOY4qRRM9jvA9FuwD3SbPtdN8XLYsfS6Pci7NmIHgwhagCfCAphFCqyk84QQz4-",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzvq9c73eczrRvX6QsnqLeavuUqCI5kMtyNXrCz-6SkQ28rgo9XgE2CT0JJkLAiYeBzQ7WBwZOY4qRRM9jvA9FuwD3SbPtdN8XLYsfS6Pci7NmIHgwhagCfCAphFCqyk84QQz4-"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/c19ec50c-bcc3-481d-9937-8e236e8fd2d0/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc19ec50c-bcc3-481d-9937-8e236e8fd2d0%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Para Pemain",
-      "duration": "24m",
-      "synopsis": "Enam belas gadis penyihir telah berkumpul di dunia virtual yang luas. Peri elektronik Fal mengumumkan kompetisi tim dengan hadiah utama 10 miliar yen, di mana pemain harus mengumpulkan “Permen.” Saat Pechka panik karena kurangnya kemampuan bertarungnya, Clantail memimpin dalam mendistribusikan kembali Candy. Namun bisakah hal ini menjadi benih ketidakpercayaan di antara kelompok tersebut?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/3B63XoQX5erx8vX8q6v4Pp83cYf.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4659210d-9c1e-4dcd-966d-c293279d3c1b%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4659210d-9c1e-4dcd-966d-c293279d3c1b%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4659210d-9c1e-4dcd-966d-c293279d3c1b/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4659210d-9c1e-4dcd-966d-c293279d3c1b%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/u72vnqgbqc09",
-          "embedUrl": "https://www.mp4upload.com/embed-u72vnqgbqc09.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gi9iaf2jlqps",
-          "embedUrl": "https://www.mp4upload.com/embed-gi9iaf2jlqps.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/o507eo10xnfj",
-          "embedUrl": "https://www.mp4upload.com/embed-o507eo10xnfj.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/uvcbsar6mhe0",
+     "embedUrl": "https://www.mp4upload.com/embed-uvcbsar6mhe0.html"
     },
     {
-      "number": 3,
-      "title": "Makanan Lezat Membuat Semua Orang Bahagia",
-      "duration": "24m",
-      "synopsis": "Pechka dan Nako mulai menjelajahi padang rumput, melewati jebakan dan membuka peti harta karun berisi Permen dalam jumlah besar. Kelegaan mereka tidak berlangsung lama ketika sistem transportasi paksa yang misterius aktif, menyeret setiap pemain ke dalam alun-alun! Sementara itu, Akane melanjutkan gerakan solonya yang meresahkan. Dalam sekejap, permainan mulai mengarah ke bencana.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/8zThHTUg1ntwjKQQ4Yle2wRYjn7.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa832d757-1d63-41ee-9ec3-d1495a9dd098%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa832d757-1d63-41ee-9ec3-d1495a9dd098%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a832d757-1d63-41ee-9ec3-d1495a9dd098/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa832d757-1d63-41ee-9ec3-d1495a9dd098%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/uqzxvxhkh89l",
-          "embedUrl": "https://www.mp4upload.com/embed-uqzxvxhkh89l.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/xs4vy1qgv5qv",
-          "embedUrl": "https://www.mp4upload.com/embed-xs4vy1qgv5qv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/i94ookjr1yy1",
-          "embedUrl": "https://www.mp4upload.com/embed-i94ookjr1yy1.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rnchany3367i",
+     "embedUrl": "https://www.mp4upload.com/embed-rnchany3367i.html"
     },
     {
-      "number": 4,
-      "title": "Detektif dan Pembunuhan",
-      "duration": "24m",
-      "synopsis": "Daisy, yang seharusnya baru saja tersingkir dari permainan, tiba-tiba mati secara misterius di dunia nyata. Ketika detektif Detec Bell melontarkan tuduhan yang mengejutkan, Fal membenarkan kebenaran yang kejam dan menyatakan bahwa menyelesaikan permainan adalah satu-satunya jalan untuk bertahan hidup! Kemudian tubuh Masked Wonder yang dimutilasi ditemukan, dan pencarian pelaku pencurian barang langka dimulai.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/umjBR6wyhpXB9w4zxKNU0YTHpML.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F78899f14-3632-4a5f-93b4-59b5a1888dc9%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F78899f14-3632-4a5f-93b4-59b5a1888dc9%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/78899f14-3632-4a5f-93b4-59b5a1888dc9/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F78899f14-3632-4a5f-93b4-59b5a1888dc9%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/o3nzex9q16qv",
-          "embedUrl": "https://www.mp4upload.com/embed-o3nzex9q16qv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/v207rzd28vt4",
-          "embedUrl": "https://www.mp4upload.com/embed-v207rzd28vt4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4tdi6lxmnktz",
-          "embedUrl": "https://www.mp4upload.com/embed-4tdi6lxmnktz.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/b94r28x49dqv",
+     "embedUrl": "https://www.mp4upload.com/embed-b94r28x49dqv.html"
     },
     {
-      "number": 5,
-      "title": "Permen Misterius",
-      "duration": "24m",
-      "synopsis": "Robot raksasa dan Cherna raksasa berbenturan secara spektakuler di gurun demi sebuah item! Pechka dan yang lainnya maju ke area bawah tanah baru, “Gua Batu Kapur”, mengalahkan monster di sepanjang jalan. Namun sebelum mereka logout, Fal mengumumkan aturan baru yang kejam. Dengan kematian hanya 15 menit lagi, perlombaan putus asa melawan waktu untuk bertahan hidup dimulai!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/3TAoOh0Q98snduOmWOVpfk9QIKo.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F28b6d553-8883-4866-b683-bdcc9f5a5dc6%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F28b6d553-8883-4866-b683-bdcc9f5a5dc6%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/28b6d553-8883-4866-b683-bdcc9f5a5dc6/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F28b6d553-8883-4866-b683-bdcc9f5a5dc6%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fv10sp54gno3",
-          "embedUrl": "https://www.mp4upload.com/embed-fv10sp54gno3.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hab71ympunw3",
-          "embedUrl": "https://www.mp4upload.com/embed-hab71ympunw3.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ruur52tghyg1",
-          "embedUrl": "https://www.mp4upload.com/embed-ruur52tghyg1.html"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Naga Raksasa dan Gadis Cina",
-      "duration": "24m",
-      "synopsis": "Meskipun bergantung pada serangkaian aturan yang putus asa, gadis-gadis itu memaksakan diri untuk tersenyum dan masuk lebih dalam ke dalam gua yang gelap. Sepanjang jalan, Pechka dengan panik menyalin “pesan misterius” yang diukir di dinding batu yang mungkin menyimpan kunci untuk menyelesaikan permainan. Lalu ancaman terbesar dan terkuat, Naga Besar, menghadang mereka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/q68oBCwTL6YRi2tIjvHwOdyCLxa.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5d08c4c1-08db-4ff6-a4d1-b82732ed61b6%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5d08c4c1-08db-4ff6-a4d1-b82732ed61b6%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5d08c4c1-08db-4ff6-a4d1-b82732ed61b6/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5d08c4c1-08db-4ff6-a4d1-b82732ed61b6%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/l7JsvnhYs",
-          "embedUrl": "https://player.abyssplayer.com/l7JsvnhYs"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/xdkx1bgiob6g",
-          "embedUrl": "https://www.mp4upload.com/embed-xdkx1bgiob6g.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2w3rs49w49uw",
-          "embedUrl": "https://www.mp4upload.com/embed-2w3rs49w49uw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/89kuef62u7a0",
-          "embedUrl": "https://www.mp4upload.com/embed-89kuef62u7a0.html"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Negatif dan Positif",
-      "duration": "24m",
-      "synopsis": "Putri Salju akhirnya muncul di hadapan dalang. Sementara itu, pertarungan sengit dengan Great Dragon menguji persatuan para gadis saat mereka berjuang untuk bertahan hidup. Namun dibalik harapan mereka yang sungguh-sungguh, papan permainan tersebut malah semakin terdistorsi dan menimbulkan korban lagi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/gt9vtIsB4Uj8yL4O6Kqsz21cy34.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6de2736f-9d3a-4baf-996b-284c09561d8b%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6de2736f-9d3a-4baf-996b-284c09561d8b%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6de2736f-9d3a-4baf-996b-284c09561d8b/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6de2736f-9d3a-4baf-996b-284c09561d8b%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/DYr23Hsfy",
-          "embedUrl": "https://player.abyssplayer.com/DYr23Hsfy"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/t8w3yx1eyees",
-          "embedUrl": "https://www.mp4upload.com/embed-t8w3yx1eyees.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5babtogbssv0",
-          "embedUrl": "https://www.mp4upload.com/embed-5babtogbssv0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/e7f73u25fy20",
-          "embedUrl": "https://www.mp4upload.com/embed-e7f73u25fy20.html"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Mimpi Lazuline",
-      "duration": "24m",
-      "synopsis": "Di distrik hiburan dunia nyata, Bell mengetahui identitas asli Lazuline. Diundang ke rumahnya, Bell belajar tentang kebiasaan khas yang tetap ada bahkan setelah transformasi dan rahasia silsilah nama yang diwarisi dari Lazuline asli. Namun di tengah percakapan tenang mereka, Bell tiba-tiba dikejutkan oleh kilas balik yang mengerikan! Apa kebenaran sebenarnya di balik tes berlumuran darah yang tersimpan dalam ingatannya?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5LZ4UYHb9ygk1VSrc4A5wfsEFMk.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdcaef740-030d-4e98-8e1e-195524deac75%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdcaef740-030d-4e98-8e1e-195524deac75%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/dcaef740-030d-4e98-8e1e-195524deac75/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdcaef740-030d-4e98-8e1e-195524deac75%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/PV5p1JVb0",
-          "embedUrl": "https://player.abyssplayer.com/PV5p1JVb0"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/opum3vlvepr4",
-          "embedUrl": "https://www.mp4upload.com/embed-opum3vlvepr4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n88apk793can",
-          "embedUrl": "https://www.mp4upload.com/embed-n88apk793can.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gnm2rxx3a1zq",
-          "embedUrl": "https://www.mp4upload.com/embed-gnm2rxx3a1zq.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "9 Mahou Shoujo Ikusei Keikaku: Restart Episode 9 Subtitle Indonesia Sub December 1, 2026",
-      "duration": "24m",
-      "synopsis": "Mahou Shoujo Ikusei Keikaku: Restart — 9 Mahou Shoujo Ikusei Keikaku: Restart Episode 9 Subtitle Indonesia Sub December 1, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376149-9386-160127.jpg?resize=247,350",
-      "url": "https://www.mp4upload.com/embed-l4x44rsjivvc.html",
-      "embedUrl": "https://www.mp4upload.com/embed-l4x44rsjivvc.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/l4x44rsjivvc",
-          "embedUrl": "https://www.mp4upload.com/embed-l4x44rsjivvc.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sj46rzdnobk0",
-          "embedUrl": "https://www.mp4upload.com/embed-sj46rzdnobk0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/obyv0fcfre7p",
-          "embedUrl": "https://www.mp4upload.com/embed-obyv0fcfre7p.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "New Episode Episode 10",
-      "duration": "24m",
-      "synopsis": "Mahou Shoujo Ikusei Keikaku: Restart — New Episode Episode 10",
-      "thumbnail": "https://a4.mp4upload.com/i/03204/nksn2av3k2ea.jpg",
-      "url": "https://www.mp4upload.com/embed-kvxkh7dphhvu.html",
-      "embedUrl": "https://www.mp4upload.com/embed-kvxkh7dphhvu.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/kvxkh7dphhvu",
-          "embedUrl": "https://www.mp4upload.com/embed-kvxkh7dphhvu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vgwgus0izicb",
-          "embedUrl": "https://www.mp4upload.com/embed-vgwgus0izicb.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1ogy30vnl1s5",
-          "embedUrl": "https://www.mp4upload.com/embed-1ogy30vnl1s5.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "11 Mahou Shoujo Ikusei Keikaku: Restart Episode 11 Subtitle Indonesia Sub December 14, 2026",
-      "duration": "24m",
-      "synopsis": "Mahou Shoujo Ikusei Keikaku: Restart — 11 Mahou Shoujo Ikusei Keikaku: Restart Episode 11 Subtitle Indonesia Sub December 14, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx160803-Rcr3IvhE7q9c.png",
-      "url": "https://www.mp4upload.com/embed-sft5rl1j789r.html",
-      "embedUrl": "https://www.mp4upload.com/embed-sft5rl1j789r.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sft5rl1j789r",
-          "embedUrl": "https://www.mp4upload.com/embed-sft5rl1j789r.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rqowunuolwhq",
-          "embedUrl": "https://www.mp4upload.com/embed-rqowunuolwhq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/w42yieshkfon",
-          "embedUrl": "https://www.mp4upload.com/embed-w42yieshkfon.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dygOTJag1fnaoJ3YWLv9UahuFcOiI3zFgNQvuTbFuF3m8w1vt4LOH2lCfGH_-SvjgBKiAtzoHtDOIevQE1EVfTvacS8oA33Q3GRyPaADEgNz_FTrm5X8jGRrT0bGOr2sT6NorM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dygOTJag1fnaoJ3YWLv9UahuFcOiI3zFgNQvuTbFuF3m8w1vt4LOH2lCfGH_-SvjgBKiAtzoHtDOIevQE1EVfTvacS8oA33Q3GRyPaADEgNz_FTrm5X8jGRrT0bGOr2sT6NorM"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "12 Mahou Shoujo Ikusei Keikaku: Restart Episode 12 Subtitle Indonesia Sub December 22, 2026",
-      "duration": "24m",
-      "synopsis": "Mahou Shoujo Ikusei Keikaku: Restart — 12 Mahou Shoujo Ikusei Keikaku: Restart Episode 12 Subtitle Indonesia Sub December 22, 2026",
-      "thumbnail": "https://a2.mp4upload.com/i/03204/80q2yjn1e85q.jpg",
-      "url": "https://www.mp4upload.com/embed-viqww0m1yq2a.html",
-      "embedUrl": "https://www.mp4upload.com/embed-viqww0m1yq2a.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/viqww0m1yq2a",
-          "embedUrl": "https://www.mp4upload.com/embed-viqww0m1yq2a.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zu72few802f8",
-          "embedUrl": "https://www.mp4upload.com/embed-zu72few802f8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/uxj9b0qa4ktc",
-          "embedUrl": "https://www.mp4upload.com/embed-uxj9b0qa4ktc.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwUiRso1Qwul32O9cPJSgk8UhwLrB4rWun4aYf079AZtvjPNAYcohLpZMxKtNFrB9KieksdzDoqg1Q3EaoRcmB9F48O9NcHWRmfEOb6a3w8xJAGADfg8uqaK7P4fFkn38udPHmA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwUiRso1Qwul32O9cPJSgk8UhwLrB4rWun4aYf079AZtvjPNAYcohLpZMxKtNFrB9KieksdzDoqg1Q3EaoRcmB9F48O9NcHWRmfEOb6a3w8xJAGADfg8uqaK7P4fFkn38udPHmA"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzvq9c73eczrRvX6QsnqLeavuUqCI5kMtyNXrCz-6SkQ28rgo9XgE2CT0JJkLAiYeBzQ7WBwZOY4qRRM9jvA9FuwD3SbPtdN8XLYsfS6Pci7NmIHgwhagCfCAphFCqyk84QQz4-",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzvq9c73eczrRvX6QsnqLeavuUqCI5kMtyNXrCz-6SkQ28rgo9XgE2CT0JJkLAiYeBzQ7WBwZOY4qRRM9jvA9FuwD3SbPtdN8XLYsfS6Pci7NmIHgwhagCfCAphFCqyk84QQz4-"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Para Pemain",
+   "duration": "24m",
+   "synopsis": "Enam belas gadis penyihir telah berkumpul di dunia virtual yang luas. Peri elektronik Fal mengumumkan kompetisi tim dengan hadiah utama 10 miliar yen, di mana pemain harus mengumpulkan “Permen.” Saat Pechka panik karena kurangnya kemampuan bertarungnya, Clantail memimpin dalam mendistribusikan kembali Candy. Namun bisakah hal ini menjadi benih ketidakpercayaan di antara kelompok tersebut?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/3B63XoQX5erx8vX8q6v4Pp83cYf.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4659210d-9c1e-4dcd-966d-c293279d3c1b%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4659210d-9c1e-4dcd-966d-c293279d3c1b%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4659210d-9c1e-4dcd-966d-c293279d3c1b/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4659210d-9c1e-4dcd-966d-c293279d3c1b%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/u72vnqgbqc09",
+     "embedUrl": "https://www.mp4upload.com/embed-u72vnqgbqc09.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gi9iaf2jlqps",
+     "embedUrl": "https://www.mp4upload.com/embed-gi9iaf2jlqps.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/o507eo10xnfj",
+     "embedUrl": "https://www.mp4upload.com/embed-o507eo10xnfj.html"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Makanan Lezat Membuat Semua Orang Bahagia",
+   "duration": "24m",
+   "synopsis": "Pechka dan Nako mulai menjelajahi padang rumput, melewati jebakan dan membuka peti harta karun berisi Permen dalam jumlah besar. Kelegaan mereka tidak berlangsung lama ketika sistem transportasi paksa yang misterius aktif, menyeret setiap pemain ke dalam alun-alun! Sementara itu, Akane melanjutkan gerakan solonya yang meresahkan. Dalam sekejap, permainan mulai mengarah ke bencana.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/8zThHTUg1ntwjKQQ4Yle2wRYjn7.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa832d757-1d63-41ee-9ec3-d1495a9dd098%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa832d757-1d63-41ee-9ec3-d1495a9dd098%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a832d757-1d63-41ee-9ec3-d1495a9dd098/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa832d757-1d63-41ee-9ec3-d1495a9dd098%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/uqzxvxhkh89l",
+     "embedUrl": "https://www.mp4upload.com/embed-uqzxvxhkh89l.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/xs4vy1qgv5qv",
+     "embedUrl": "https://www.mp4upload.com/embed-xs4vy1qgv5qv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/i94ookjr1yy1",
+     "embedUrl": "https://www.mp4upload.com/embed-i94ookjr1yy1.html"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Detektif dan Pembunuhan",
+   "duration": "24m",
+   "synopsis": "Daisy, yang seharusnya baru saja tersingkir dari permainan, tiba-tiba mati secara misterius di dunia nyata. Ketika detektif Detec Bell melontarkan tuduhan yang mengejutkan, Fal membenarkan kebenaran yang kejam dan menyatakan bahwa menyelesaikan permainan adalah satu-satunya jalan untuk bertahan hidup! Kemudian tubuh Masked Wonder yang dimutilasi ditemukan, dan pencarian pelaku pencurian barang langka dimulai.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/umjBR6wyhpXB9w4zxKNU0YTHpML.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F78899f14-3632-4a5f-93b4-59b5a1888dc9%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F78899f14-3632-4a5f-93b4-59b5a1888dc9%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/78899f14-3632-4a5f-93b4-59b5a1888dc9/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F78899f14-3632-4a5f-93b4-59b5a1888dc9%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/o3nzex9q16qv",
+     "embedUrl": "https://www.mp4upload.com/embed-o3nzex9q16qv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/v207rzd28vt4",
+     "embedUrl": "https://www.mp4upload.com/embed-v207rzd28vt4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4tdi6lxmnktz",
+     "embedUrl": "https://www.mp4upload.com/embed-4tdi6lxmnktz.html"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Permen Misterius",
+   "duration": "24m",
+   "synopsis": "Robot raksasa dan Cherna raksasa berbenturan secara spektakuler di gurun demi sebuah item! Pechka dan yang lainnya maju ke area bawah tanah baru, “Gua Batu Kapur”, mengalahkan monster di sepanjang jalan. Namun sebelum mereka logout, Fal mengumumkan aturan baru yang kejam. Dengan kematian hanya 15 menit lagi, perlombaan putus asa melawan waktu untuk bertahan hidup dimulai!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/3TAoOh0Q98snduOmWOVpfk9QIKo.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F28b6d553-8883-4866-b683-bdcc9f5a5dc6%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F28b6d553-8883-4866-b683-bdcc9f5a5dc6%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/28b6d553-8883-4866-b683-bdcc9f5a5dc6/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F28b6d553-8883-4866-b683-bdcc9f5a5dc6%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fv10sp54gno3",
+     "embedUrl": "https://www.mp4upload.com/embed-fv10sp54gno3.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hab71ympunw3",
+     "embedUrl": "https://www.mp4upload.com/embed-hab71ympunw3.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ruur52tghyg1",
+     "embedUrl": "https://www.mp4upload.com/embed-ruur52tghyg1.html"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Naga Raksasa dan Gadis Cina",
+   "duration": "24m",
+   "synopsis": "Meskipun bergantung pada serangkaian aturan yang putus asa, gadis-gadis itu memaksakan diri untuk tersenyum dan masuk lebih dalam ke dalam gua yang gelap. Sepanjang jalan, Pechka dengan panik menyalin “pesan misterius” yang diukir di dinding batu yang mungkin menyimpan kunci untuk menyelesaikan permainan. Lalu ancaman terbesar dan terkuat, Naga Besar, menghadang mereka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/q68oBCwTL6YRi2tIjvHwOdyCLxa.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5d08c4c1-08db-4ff6-a4d1-b82732ed61b6%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5d08c4c1-08db-4ff6-a4d1-b82732ed61b6%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5d08c4c1-08db-4ff6-a4d1-b82732ed61b6/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5d08c4c1-08db-4ff6-a4d1-b82732ed61b6%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/l7JsvnhYs",
+     "embedUrl": "https://player.abyssplayer.com/l7JsvnhYs"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/xdkx1bgiob6g",
+     "embedUrl": "https://www.mp4upload.com/embed-xdkx1bgiob6g.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2w3rs49w49uw",
+     "embedUrl": "https://www.mp4upload.com/embed-2w3rs49w49uw.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/89kuef62u7a0",
+     "embedUrl": "https://www.mp4upload.com/embed-89kuef62u7a0.html"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Negatif dan Positif",
+   "duration": "24m",
+   "synopsis": "Putri Salju akhirnya muncul di hadapan dalang. Sementara itu, pertarungan sengit dengan Great Dragon menguji persatuan para gadis saat mereka berjuang untuk bertahan hidup. Namun dibalik harapan mereka yang sungguh-sungguh, papan permainan tersebut malah semakin terdistorsi dan menimbulkan korban lagi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/gt9vtIsB4Uj8yL4O6Kqsz21cy34.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6de2736f-9d3a-4baf-996b-284c09561d8b%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6de2736f-9d3a-4baf-996b-284c09561d8b%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6de2736f-9d3a-4baf-996b-284c09561d8b/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6de2736f-9d3a-4baf-996b-284c09561d8b%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/DYr23Hsfy",
+     "embedUrl": "https://player.abyssplayer.com/DYr23Hsfy"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/t8w3yx1eyees",
+     "embedUrl": "https://www.mp4upload.com/embed-t8w3yx1eyees.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5babtogbssv0",
+     "embedUrl": "https://www.mp4upload.com/embed-5babtogbssv0.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/e7f73u25fy20",
+     "embedUrl": "https://www.mp4upload.com/embed-e7f73u25fy20.html"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Mimpi Lazuline",
+   "duration": "24m",
+   "synopsis": "Di distrik hiburan dunia nyata, Bell mengetahui identitas asli Lazuline. Diundang ke rumahnya, Bell belajar tentang kebiasaan khas yang tetap ada bahkan setelah transformasi dan rahasia silsilah nama yang diwarisi dari Lazuline asli. Namun di tengah percakapan tenang mereka, Bell tiba-tiba dikejutkan oleh kilas balik yang mengerikan! Apa kebenaran sebenarnya di balik tes berlumuran darah yang tersimpan dalam ingatannya?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5LZ4UYHb9ygk1VSrc4A5wfsEFMk.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdcaef740-030d-4e98-8e1e-195524deac75%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdcaef740-030d-4e98-8e1e-195524deac75%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/dcaef740-030d-4e98-8e1e-195524deac75/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdcaef740-030d-4e98-8e1e-195524deac75%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/PV5p1JVb0",
+     "embedUrl": "https://player.abyssplayer.com/PV5p1JVb0"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/opum3vlvepr4",
+     "embedUrl": "https://www.mp4upload.com/embed-opum3vlvepr4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n88apk793can",
+     "embedUrl": "https://www.mp4upload.com/embed-n88apk793can.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gnm2rxx3a1zq",
+     "embedUrl": "https://www.mp4upload.com/embed-gnm2rxx3a1zq.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "9 Mahou Shoujo Ikusei Keikaku: Restart Episode 9 Subtitle Indonesia Sub December 1, 2026",
+   "duration": "24m",
+   "synopsis": "Mahou Shoujo Ikusei Keikaku: Restart — 9 Mahou Shoujo Ikusei Keikaku: Restart Episode 9 Subtitle Indonesia Sub December 1, 2026",
+   "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376149-9386-160127.jpg?resize=247,350",
+   "url": "https://www.mp4upload.com/embed-l4x44rsjivvc.html",
+   "embedUrl": "https://www.mp4upload.com/embed-l4x44rsjivvc.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/l4x44rsjivvc",
+     "embedUrl": "https://www.mp4upload.com/embed-l4x44rsjivvc.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/sj46rzdnobk0",
+     "embedUrl": "https://www.mp4upload.com/embed-sj46rzdnobk0.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/obyv0fcfre7p",
+     "embedUrl": "https://www.mp4upload.com/embed-obyv0fcfre7p.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "New Episode Episode 10",
+   "duration": "24m",
+   "synopsis": "Mahou Shoujo Ikusei Keikaku: Restart — New Episode Episode 10",
+   "thumbnail": "https://a4.mp4upload.com/i/03204/nksn2av3k2ea.jpg",
+   "url": "https://www.mp4upload.com/embed-kvxkh7dphhvu.html",
+   "embedUrl": "https://www.mp4upload.com/embed-kvxkh7dphhvu.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/kvxkh7dphhvu",
+     "embedUrl": "https://www.mp4upload.com/embed-kvxkh7dphhvu.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vgwgus0izicb",
+     "embedUrl": "https://www.mp4upload.com/embed-vgwgus0izicb.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1ogy30vnl1s5",
+     "embedUrl": "https://www.mp4upload.com/embed-1ogy30vnl1s5.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "11 Mahou Shoujo Ikusei Keikaku: Restart Episode 11 Subtitle Indonesia Sub December 14, 2026",
+   "duration": "24m",
+   "synopsis": "Mahou Shoujo Ikusei Keikaku: Restart — 11 Mahou Shoujo Ikusei Keikaku: Restart Episode 11 Subtitle Indonesia Sub December 14, 2026",
+   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx160803-Rcr3IvhE7q9c.png",
+   "url": "https://www.mp4upload.com/embed-sft5rl1j789r.html",
+   "embedUrl": "https://www.mp4upload.com/embed-sft5rl1j789r.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/sft5rl1j789r",
+     "embedUrl": "https://www.mp4upload.com/embed-sft5rl1j789r.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rqowunuolwhq",
+     "embedUrl": "https://www.mp4upload.com/embed-rqowunuolwhq.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/w42yieshkfon",
+     "embedUrl": "https://www.mp4upload.com/embed-w42yieshkfon.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dygOTJag1fnaoJ3YWLv9UahuFcOiI3zFgNQvuTbFuF3m8w1vt4LOH2lCfGH_-SvjgBKiAtzoHtDOIevQE1EVfTvacS8oA33Q3GRyPaADEgNz_FTrm5X8jGRrT0bGOr2sT6NorM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dygOTJag1fnaoJ3YWLv9UahuFcOiI3zFgNQvuTbFuF3m8w1vt4LOH2lCfGH_-SvjgBKiAtzoHtDOIevQE1EVfTvacS8oA33Q3GRyPaADEgNz_FTrm5X8jGRrT0bGOr2sT6NorM"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "12 Mahou Shoujo Ikusei Keikaku: Restart Episode 12 Subtitle Indonesia Sub December 22, 2026",
+   "duration": "24m",
+   "synopsis": "Mahou Shoujo Ikusei Keikaku: Restart — 12 Mahou Shoujo Ikusei Keikaku: Restart Episode 12 Subtitle Indonesia Sub December 22, 2026",
+   "thumbnail": "https://a2.mp4upload.com/i/03204/80q2yjn1e85q.jpg",
+   "url": "https://www.mp4upload.com/embed-viqww0m1yq2a.html",
+   "embedUrl": "https://www.mp4upload.com/embed-viqww0m1yq2a.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/viqww0m1yq2a",
+     "embedUrl": "https://www.mp4upload.com/embed-viqww0m1yq2a.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zu72few802f8",
+     "embedUrl": "https://www.mp4upload.com/embed-zu72few802f8.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/uxj9b0qa4ktc",
+     "embedUrl": "https://www.mp4upload.com/embed-uxj9b0qa4ktc.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwUiRso1Qwul32O9cPJSgk8UhwLrB4rWun4aYf079AZtvjPNAYcohLpZMxKtNFrB9KieksdzDoqg1Q3EaoRcmB9F48O9NcHWRmfEOb6a3w8xJAGADfg8uqaK7P4fFkn38udPHmA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwUiRso1Qwul32O9cPJSgk8UhwLrB4rWun4aYf079AZtvjPNAYcohLpZMxKtNFrB9KieksdzDoqg1Q3EaoRcmB9F48O9NcHWRmfEOb6a3w8xJAGADfg8uqaK7P4fFkn38udPHmA"
+    }
+   ]
+  }
+ ]
 }

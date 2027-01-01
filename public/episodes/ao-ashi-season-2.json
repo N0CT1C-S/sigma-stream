@@ -1,619 +1,619 @@
 {
-  "id": "ao-ashi-season-2",
-  "title": "Ao Ashi Season 2",
-  "total": 12,
-  "episodes": [
+ "id": "ao-ashi-season-2",
+ "title": "Ao Ashi Season 2",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Episode 1",
+   "duration": "24m",
+   "synopsis": "Ao Ashi Season 2 — Episode 1.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/9d5db918-080a-4aea-91c4-86e3ba000f85/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d5db918-080a-4aea-91c4-86e3ba000f85%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d5db918-080a-4aea-91c4-86e3ba000f85%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Episode 1",
-      "duration": "24m",
-      "synopsis": "Ao Ashi Season 2 — Episode 1.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/9d5db918-080a-4aea-91c4-86e3ba000f85/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d5db918-080a-4aea-91c4-86e3ba000f85%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d5db918-080a-4aea-91c4-86e3ba000f85%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/9d5db918-080a-4aea-91c4-86e3ba000f85/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d5db918-080a-4aea-91c4-86e3ba000f85%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fuwoz29xfxz3",
-          "embedUrl": "https://www.mp4upload.com/embed-fuwoz29xfxz3.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/cwso1gkm9inv",
-          "embedUrl": "https://www.mp4upload.com/embed-cwso1gkm9inv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7q81euc293d4",
-          "embedUrl": "https://www.mp4upload.com/embed-7q81euc293d4.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxUD0Q_ALBeybgF0tMPVzP0wNJKwkC2TjPliY__KFXV984r-cjzbT2iSCVtq8Nm71_XS9O1mP-3-8SVd_C5EsK18tTXu8TB-SiTHtcZbbnq-5TbEFM9qKRXcSWozXhTNDcJ_DoN",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxUD0Q_ALBeybgF0tMPVzP0wNJKwkC2TjPliY__KFXV984r-cjzbT2iSCVtq8Nm71_XS9O1mP-3-8SVd_C5EsK18tTXu8TB-SiTHtcZbbnq-5TbEFM9qKRXcSWozXhTNDcJ_DoN"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/9d5db918-080a-4aea-91c4-86e3ba000f85/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d5db918-080a-4aea-91c4-86e3ba000f85%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Episode 2",
-      "duration": "24m",
-      "synopsis": "Ao Ashi Season 2 — Episode 2.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/a683a370-becc-4d95-949f-53a2c44d3627/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa683a370-becc-4d95-949f-53a2c44d3627%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa683a370-becc-4d95-949f-53a2c44d3627%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a683a370-becc-4d95-949f-53a2c44d3627/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa683a370-becc-4d95-949f-53a2c44d3627%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dzcy8mc01fvm",
-          "embedUrl": "https://www.mp4upload.com/embed-dzcy8mc01fvm.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6g9g2z1fa3nw",
-          "embedUrl": "https://www.mp4upload.com/embed-6g9g2z1fa3nw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mtfdeq42k7p0",
-          "embedUrl": "https://www.mp4upload.com/embed-mtfdeq42k7p0.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx2yrOnCRbj4__4otsIHM8xYKwLkWQ1s1u7N3BqW8oaLzhJYvy-rLGkPYAX1RdxmkZGv-0tvYSvcjxUtfgPMnuyILLlsSX8-lbN-D0SiFdEOc7S3E9dEXDQ8jVvipoHjKl13oar",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx2yrOnCRbj4__4otsIHM8xYKwLkWQ1s1u7N3BqW8oaLzhJYvy-rLGkPYAX1RdxmkZGv-0tvYSvcjxUtfgPMnuyILLlsSX8-lbN-D0SiFdEOc7S3E9dEXDQ8jVvipoHjKl13oar"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fuwoz29xfxz3",
+     "embedUrl": "https://www.mp4upload.com/embed-fuwoz29xfxz3.html"
     },
     {
-      "number": 3,
-      "title": "Episode 3",
-      "duration": "24m",
-      "synopsis": "Ao Ashi Season 2 — Episode 3.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/0b06b4cf-b422-49c8-a913-520503dbf00c/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0b06b4cf-b422-49c8-a913-520503dbf00c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0b06b4cf-b422-49c8-a913-520503dbf00c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/0b06b4cf-b422-49c8-a913-520503dbf00c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0b06b4cf-b422-49c8-a913-520503dbf00c%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mx29yccrs2tz",
-          "embedUrl": "https://www.mp4upload.com/embed-mx29yccrs2tz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nkg7bf17h1r6",
-          "embedUrl": "https://www.mp4upload.com/embed-nkg7bf17h1r6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ixouq1va8kwe",
-          "embedUrl": "https://www.mp4upload.com/embed-ixouq1va8kwe.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwRaDZIe77Kksl9AD6oPFqM_nCHRv2HXTarRFrfvDQ3UZU-P6rOJIHMwb8EhlpDugC2QVpH5kVuMg22y5o1UYTDP46ctLVf_4HH-kDax1DAtTRZ6P7p82hk9o4kihsherHbxg",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwRaDZIe77Kksl9AD6oPFqM_nCHRv2HXTarRFrfvDQ3UZU-P6rOJIHMwb8EhlpDugC2QVpH5kVuMg22y5o1UYTDP46ctLVf_4HH-kDax1DAtTRZ6P7p82hk9o4kihsherHbxg"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/cwso1gkm9inv",
+     "embedUrl": "https://www.mp4upload.com/embed-cwso1gkm9inv.html"
     },
     {
-      "number": 4,
-      "title": "Episode 4",
-      "duration": "24m",
-      "synopsis": "Ao Ashi Season 2 — Episode 4.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/b9c23bb1-3da2-44e8-9c2b-e3b3f4eab817/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb9c23bb1-3da2-44e8-9c2b-e3b3f4eab817%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb9c23bb1-3da2-44e8-9c2b-e3b3f4eab817%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/b9c23bb1-3da2-44e8-9c2b-e3b3f4eab817/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb9c23bb1-3da2-44e8-9c2b-e3b3f4eab817%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/axx8u07lr6ca",
-          "embedUrl": "https://www.mp4upload.com/embed-axx8u07lr6ca.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/q0df1xi7rhfa",
-          "embedUrl": "https://www.mp4upload.com/embed-q0df1xi7rhfa.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ftzh2px2qq6t",
-          "embedUrl": "https://www.mp4upload.com/embed-ftzh2px2qq6t.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwb1AV5kzRvP_D7fFo2Suf1VmDqhI3ka2cnShtEqudPAsz-MiuqY_MQNZlBNNEYVULqOvcYJ_pCJwrpI4k2uqhXAbuubMsp03NOJC2bifPBWwDRpre05Qyo4qOpAuAmThod5E4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwb1AV5kzRvP_D7fFo2Suf1VmDqhI3ka2cnShtEqudPAsz-MiuqY_MQNZlBNNEYVULqOvcYJ_pCJwrpI4k2uqhXAbuubMsp03NOJC2bifPBWwDRpre05Qyo4qOpAuAmThod5E4"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7q81euc293d4",
+     "embedUrl": "https://www.mp4upload.com/embed-7q81euc293d4.html"
     },
     {
-      "number": 5,
-      "title": "Episode 5",
-      "duration": "24m",
-      "synopsis": "Ao Ashi Season 2 — Episode 5.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/7a75d5fb-3f4b-423d-958e-3e261d2bcf54/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7a75d5fb-3f4b-423d-958e-3e261d2bcf54%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7a75d5fb-3f4b-423d-958e-3e261d2bcf54%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/7a75d5fb-3f4b-423d-958e-3e261d2bcf54/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7a75d5fb-3f4b-423d-958e-3e261d2bcf54%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2bv4afzh8fot",
-          "embedUrl": "https://www.mp4upload.com/embed-2bv4afzh8fot.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/kwhhlwbrjg9v",
-          "embedUrl": "https://www.mp4upload.com/embed-kwhhlwbrjg9v.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fvlb9odq7d28",
-          "embedUrl": "https://www.mp4upload.com/embed-fvlb9odq7d28.html"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Episode 6",
-      "duration": "24m",
-      "synopsis": "Ao Ashi Season 2 — Episode 6.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/db2d40c8-3f9e-4cb6-83bf-a91667be6280/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdb2d40c8-3f9e-4cb6-83bf-a91667be6280%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdb2d40c8-3f9e-4cb6-83bf-a91667be6280%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/db2d40c8-3f9e-4cb6-83bf-a91667be6280/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdb2d40c8-3f9e-4cb6-83bf-a91667be6280%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/IOHRg2TQb",
-          "embedUrl": "https://player.abyssplayer.com/IOHRg2TQb"
-        },
-        {
-          "serverName": "[NontonAnime] mega.nz 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://mega.nz/embed/O6BEHZDa#-DaZOOZx4Z5FGkPmhNJYAPNnLDsNoiJzP4HNTiLcKjc",
-          "embedUrl": "https://mega.nz/embed/O6BEHZDa#-DaZOOZx4Z5FGkPmhNJYAPNnLDsNoiJzP4HNTiLcKjc"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mec4mr1waxbi",
-          "embedUrl": "https://www.mp4upload.com/embed-mec4mr1waxbi.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rbq23kex4wvk",
-          "embedUrl": "https://www.mp4upload.com/embed-rbq23kex4wvk.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/g739k1mqs2gq",
-          "embedUrl": "https://www.mp4upload.com/embed-g739k1mqs2gq.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dztjUMR35_SL3m2So11Fl7-GIxvhp6BRjOII2YQ9HumkfQGvVUXx3kazzbPCvg4C8O9vAkfPe34tEPIwFDDG-5KiqhDHKeRtIycrtQOpyvUw5paFfhgsndIazrXcoiQevf8W_FO",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dztjUMR35_SL3m2So11Fl7-GIxvhp6BRjOII2YQ9HumkfQGvVUXx3kazzbPCvg4C8O9vAkfPe34tEPIwFDDG-5KiqhDHKeRtIycrtQOpyvUw5paFfhgsndIazrXcoiQevf8W_FO"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Episode 7",
-      "duration": "24m",
-      "synopsis": "Ao Ashi Season 2 — Episode 7.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/348f6962-0541-46c3-b5d6-873b1f34e649/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F348f6962-0541-46c3-b5d6-873b1f34e649%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F348f6962-0541-46c3-b5d6-873b1f34e649%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/348f6962-0541-46c3-b5d6-873b1f34e649/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F348f6962-0541-46c3-b5d6-873b1f34e649%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/AzTELpOpT",
-          "embedUrl": "https://player.abyssplayer.com/AzTELpOpT"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ofdrivqpu16d",
-          "embedUrl": "https://www.mp4upload.com/embed-ofdrivqpu16d.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jwww2ibm128i",
-          "embedUrl": "https://www.mp4upload.com/embed-jwww2ibm128i.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/r3ff75wj4xrq",
-          "embedUrl": "https://www.mp4upload.com/embed-r3ff75wj4xrq.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx8emvwK4aGvXD5865qJaSiR7Z9a8W5B-Q7Eot8we5txW23CGyq2OYptn4YkqWxISAHW1Vgwd_vsdVn82U040y-cGlIVzEm8x1uvFsp2v3ps4E5ZwjlMM175C-Bvz49lcMfnOtV",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx8emvwK4aGvXD5865qJaSiR7Z9a8W5B-Q7Eot8we5txW23CGyq2OYptn4YkqWxISAHW1Vgwd_vsdVn82U040y-cGlIVzEm8x1uvFsp2v3ps4E5ZwjlMM175C-Bvz49lcMfnOtV"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Episode 8",
-      "duration": "24m",
-      "synopsis": "Ao Ashi Season 2 — Episode 8.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/73a6b128-f4ae-4e94-8ef7-83dff817c81b/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F73a6b128-f4ae-4e94-8ef7-83dff817c81b%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F73a6b128-f4ae-4e94-8ef7-83dff817c81b%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/73a6b128-f4ae-4e94-8ef7-83dff817c81b/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F73a6b128-f4ae-4e94-8ef7-83dff817c81b%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/A0sAxThmf",
-          "embedUrl": "https://player.abyssplayer.com/A0sAxThmf"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/cztem3rem4mg",
-          "embedUrl": "https://www.mp4upload.com/embed-cztem3rem4mg.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bo4g8curj1rd",
-          "embedUrl": "https://www.mp4upload.com/embed-bo4g8curj1rd.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/z5dj8i6abmu1",
-          "embedUrl": "https://www.mp4upload.com/embed-z5dj8i6abmu1.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Episode 9",
-      "duration": "24m",
-      "synopsis": "Ao Ashi Season 2 — Episode 9.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/56a23856-edb7-4886-8a68-a1a12e48b6b7/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F56a23856-edb7-4886-8a68-a1a12e48b6b7%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F56a23856-edb7-4886-8a68-a1a12e48b6b7%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/56a23856-edb7-4886-8a68-a1a12e48b6b7/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F56a23856-edb7-4886-8a68-a1a12e48b6b7%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9njgoos8e0t6",
-          "embedUrl": "https://www.mp4upload.com/embed-9njgoos8e0t6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/72mkucnryoto",
-          "embedUrl": "https://www.mp4upload.com/embed-72mkucnryoto.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/urpbkv45i1fi",
-          "embedUrl": "https://www.mp4upload.com/embed-urpbkv45i1fi.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyYZYP0bssyk_Xqo5rN5KuDn5oP-v1MF9BeRzvzRLFiU_mFwd2TDPNwWCyWRvKpYI1pX_nxNkwFNlySDH4-NG1Cm5DV9ACTP9QDXOQr-lIiO8c6tldDCooBOzeycNBAM3cOsB0I",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyYZYP0bssyk_Xqo5rN5KuDn5oP-v1MF9BeRzvzRLFiU_mFwd2TDPNwWCyWRvKpYI1pX_nxNkwFNlySDH4-NG1Cm5DV9ACTP9QDXOQr-lIiO8c6tldDCooBOzeycNBAM3cOsB0I"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Episode 10",
-      "duration": "24m",
-      "synopsis": "Ao Ashi Season 2 — Episode 10.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/5548eae1-cdfc-4d88-9def-0e73577cc971/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5548eae1-cdfc-4d88-9def-0e73577cc971%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5548eae1-cdfc-4d88-9def-0e73577cc971%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5548eae1-cdfc-4d88-9def-0e73577cc971/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5548eae1-cdfc-4d88-9def-0e73577cc971%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qrbascyb2czd",
-          "embedUrl": "https://www.mp4upload.com/embed-qrbascyb2czd.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ocg09xgpe9hy",
-          "embedUrl": "https://www.mp4upload.com/embed-ocg09xgpe9hy.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/pxqjlody9vyu",
-          "embedUrl": "https://www.mp4upload.com/embed-pxqjlody9vyu.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Episode 11",
-      "duration": "24m",
-      "synopsis": "Ao Ashi Season 2 — Episode 11.",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/00caae65-fda8-446e-9641-d9f7782cc882/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00caae65-fda8-446e-9641-d9f7782cc882%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00caae65-fda8-446e-9641-d9f7782cc882%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/00caae65-fda8-446e-9641-d9f7782cc882/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00caae65-fda8-446e-9641-d9f7782cc882%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hrz5mq6os3sf",
-          "embedUrl": "https://www.mp4upload.com/embed-hrz5mq6os3sf.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qp9w8h3qg8d8",
-          "embedUrl": "https://www.mp4upload.com/embed-qp9w8h3qg8d8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0mti0j5vmigo",
-          "embedUrl": "https://www.mp4upload.com/embed-0mti0j5vmigo.html"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Episode 12",
-      "duration": "24m",
-      "synopsis": "Ao Ashi Season 2 — 12 Ao Ashi Season 2 Episode 12 Subtitle Indonesia Sub December 20, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/23aa3418-0688-44dd-8ef7-a7853d08b5a5/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F23aa3418-0688-44dd-8ef7-a7853d08b5a5%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F23aa3418-0688-44dd-8ef7-a7853d08b5a5%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/23aa3418-0688-44dd-8ef7-a7853d08b5a5/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F23aa3418-0688-44dd-8ef7-a7853d08b5a5%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hxgjz0qzz097",
-          "embedUrl": "https://www.mp4upload.com/embed-hxgjz0qzz097.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/si9a8fk86qpo",
-          "embedUrl": "https://www.mp4upload.com/embed-si9a8fk86qpo.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/h8oirrcbmg3k",
-          "embedUrl": "https://www.mp4upload.com/embed-h8oirrcbmg3k.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyCaZwLLCD_Mx65lxCn40_3w8Bje3XleUJoH-_BxhW962xZSh0uQajKdNRcXxWrpGzx_R8UBk1fFF0LqQWxhsNgNJiCKVA2mj2RLSIVazlEKa0AltPbJSJZDbD2hdAGIfpCVwl-",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyCaZwLLCD_Mx65lxCn40_3w8Bje3XleUJoH-_BxhW962xZSh0uQajKdNRcXxWrpGzx_R8UBk1fFF0LqQWxhsNgNJiCKVA2mj2RLSIVazlEKa0AltPbJSJZDbD2hdAGIfpCVwl-"
-        }
-      ]
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxUD0Q_ALBeybgF0tMPVzP0wNJKwkC2TjPliY__KFXV984r-cjzbT2iSCVtq8Nm71_XS9O1mP-3-8SVd_C5EsK18tTXu8TB-SiTHtcZbbnq-5TbEFM9qKRXcSWozXhTNDcJ_DoN",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxUD0Q_ALBeybgF0tMPVzP0wNJKwkC2TjPliY__KFXV984r-cjzbT2iSCVtq8Nm71_XS9O1mP-3-8SVd_C5EsK18tTXu8TB-SiTHtcZbbnq-5TbEFM9qKRXcSWozXhTNDcJ_DoN"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Episode 2",
+   "duration": "24m",
+   "synopsis": "Ao Ashi Season 2 — Episode 2.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/a683a370-becc-4d95-949f-53a2c44d3627/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa683a370-becc-4d95-949f-53a2c44d3627%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa683a370-becc-4d95-949f-53a2c44d3627%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a683a370-becc-4d95-949f-53a2c44d3627/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa683a370-becc-4d95-949f-53a2c44d3627%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/dzcy8mc01fvm",
+     "embedUrl": "https://www.mp4upload.com/embed-dzcy8mc01fvm.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/6g9g2z1fa3nw",
+     "embedUrl": "https://www.mp4upload.com/embed-6g9g2z1fa3nw.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/mtfdeq42k7p0",
+     "embedUrl": "https://www.mp4upload.com/embed-mtfdeq42k7p0.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx2yrOnCRbj4__4otsIHM8xYKwLkWQ1s1u7N3BqW8oaLzhJYvy-rLGkPYAX1RdxmkZGv-0tvYSvcjxUtfgPMnuyILLlsSX8-lbN-D0SiFdEOc7S3E9dEXDQ8jVvipoHjKl13oar",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx2yrOnCRbj4__4otsIHM8xYKwLkWQ1s1u7N3BqW8oaLzhJYvy-rLGkPYAX1RdxmkZGv-0tvYSvcjxUtfgPMnuyILLlsSX8-lbN-D0SiFdEOc7S3E9dEXDQ8jVvipoHjKl13oar"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Episode 3",
+   "duration": "24m",
+   "synopsis": "Ao Ashi Season 2 — Episode 3.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/0b06b4cf-b422-49c8-a913-520503dbf00c/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0b06b4cf-b422-49c8-a913-520503dbf00c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0b06b4cf-b422-49c8-a913-520503dbf00c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/0b06b4cf-b422-49c8-a913-520503dbf00c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0b06b4cf-b422-49c8-a913-520503dbf00c%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/mx29yccrs2tz",
+     "embedUrl": "https://www.mp4upload.com/embed-mx29yccrs2tz.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/nkg7bf17h1r6",
+     "embedUrl": "https://www.mp4upload.com/embed-nkg7bf17h1r6.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ixouq1va8kwe",
+     "embedUrl": "https://www.mp4upload.com/embed-ixouq1va8kwe.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwRaDZIe77Kksl9AD6oPFqM_nCHRv2HXTarRFrfvDQ3UZU-P6rOJIHMwb8EhlpDugC2QVpH5kVuMg22y5o1UYTDP46ctLVf_4HH-kDax1DAtTRZ6P7p82hk9o4kihsherHbxg",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwRaDZIe77Kksl9AD6oPFqM_nCHRv2HXTarRFrfvDQ3UZU-P6rOJIHMwb8EhlpDugC2QVpH5kVuMg22y5o1UYTDP46ctLVf_4HH-kDax1DAtTRZ6P7p82hk9o4kihsherHbxg"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Episode 4",
+   "duration": "24m",
+   "synopsis": "Ao Ashi Season 2 — Episode 4.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/b9c23bb1-3da2-44e8-9c2b-e3b3f4eab817/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb9c23bb1-3da2-44e8-9c2b-e3b3f4eab817%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb9c23bb1-3da2-44e8-9c2b-e3b3f4eab817%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/b9c23bb1-3da2-44e8-9c2b-e3b3f4eab817/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb9c23bb1-3da2-44e8-9c2b-e3b3f4eab817%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/axx8u07lr6ca",
+     "embedUrl": "https://www.mp4upload.com/embed-axx8u07lr6ca.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/q0df1xi7rhfa",
+     "embedUrl": "https://www.mp4upload.com/embed-q0df1xi7rhfa.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ftzh2px2qq6t",
+     "embedUrl": "https://www.mp4upload.com/embed-ftzh2px2qq6t.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwb1AV5kzRvP_D7fFo2Suf1VmDqhI3ka2cnShtEqudPAsz-MiuqY_MQNZlBNNEYVULqOvcYJ_pCJwrpI4k2uqhXAbuubMsp03NOJC2bifPBWwDRpre05Qyo4qOpAuAmThod5E4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwb1AV5kzRvP_D7fFo2Suf1VmDqhI3ka2cnShtEqudPAsz-MiuqY_MQNZlBNNEYVULqOvcYJ_pCJwrpI4k2uqhXAbuubMsp03NOJC2bifPBWwDRpre05Qyo4qOpAuAmThod5E4"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Episode 5",
+   "duration": "24m",
+   "synopsis": "Ao Ashi Season 2 — Episode 5.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/7a75d5fb-3f4b-423d-958e-3e261d2bcf54/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7a75d5fb-3f4b-423d-958e-3e261d2bcf54%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7a75d5fb-3f4b-423d-958e-3e261d2bcf54%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/7a75d5fb-3f4b-423d-958e-3e261d2bcf54/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7a75d5fb-3f4b-423d-958e-3e261d2bcf54%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2bv4afzh8fot",
+     "embedUrl": "https://www.mp4upload.com/embed-2bv4afzh8fot.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/kwhhlwbrjg9v",
+     "embedUrl": "https://www.mp4upload.com/embed-kwhhlwbrjg9v.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fvlb9odq7d28",
+     "embedUrl": "https://www.mp4upload.com/embed-fvlb9odq7d28.html"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Episode 6",
+   "duration": "24m",
+   "synopsis": "Ao Ashi Season 2 — Episode 6.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/db2d40c8-3f9e-4cb6-83bf-a91667be6280/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdb2d40c8-3f9e-4cb6-83bf-a91667be6280%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdb2d40c8-3f9e-4cb6-83bf-a91667be6280%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/db2d40c8-3f9e-4cb6-83bf-a91667be6280/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdb2d40c8-3f9e-4cb6-83bf-a91667be6280%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/IOHRg2TQb",
+     "embedUrl": "https://player.abyssplayer.com/IOHRg2TQb"
+    },
+    {
+     "serverName": "[NontonAnime] mega.nz 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://mega.nz/embed/O6BEHZDa#-DaZOOZx4Z5FGkPmhNJYAPNnLDsNoiJzP4HNTiLcKjc",
+     "embedUrl": "https://mega.nz/embed/O6BEHZDa#-DaZOOZx4Z5FGkPmhNJYAPNnLDsNoiJzP4HNTiLcKjc"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/mec4mr1waxbi",
+     "embedUrl": "https://www.mp4upload.com/embed-mec4mr1waxbi.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rbq23kex4wvk",
+     "embedUrl": "https://www.mp4upload.com/embed-rbq23kex4wvk.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/g739k1mqs2gq",
+     "embedUrl": "https://www.mp4upload.com/embed-g739k1mqs2gq.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dztjUMR35_SL3m2So11Fl7-GIxvhp6BRjOII2YQ9HumkfQGvVUXx3kazzbPCvg4C8O9vAkfPe34tEPIwFDDG-5KiqhDHKeRtIycrtQOpyvUw5paFfhgsndIazrXcoiQevf8W_FO",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dztjUMR35_SL3m2So11Fl7-GIxvhp6BRjOII2YQ9HumkfQGvVUXx3kazzbPCvg4C8O9vAkfPe34tEPIwFDDG-5KiqhDHKeRtIycrtQOpyvUw5paFfhgsndIazrXcoiQevf8W_FO"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Episode 7",
+   "duration": "24m",
+   "synopsis": "Ao Ashi Season 2 — Episode 7.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/348f6962-0541-46c3-b5d6-873b1f34e649/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F348f6962-0541-46c3-b5d6-873b1f34e649%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F348f6962-0541-46c3-b5d6-873b1f34e649%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/348f6962-0541-46c3-b5d6-873b1f34e649/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F348f6962-0541-46c3-b5d6-873b1f34e649%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/AzTELpOpT",
+     "embedUrl": "https://player.abyssplayer.com/AzTELpOpT"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ofdrivqpu16d",
+     "embedUrl": "https://www.mp4upload.com/embed-ofdrivqpu16d.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/jwww2ibm128i",
+     "embedUrl": "https://www.mp4upload.com/embed-jwww2ibm128i.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/r3ff75wj4xrq",
+     "embedUrl": "https://www.mp4upload.com/embed-r3ff75wj4xrq.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx8emvwK4aGvXD5865qJaSiR7Z9a8W5B-Q7Eot8we5txW23CGyq2OYptn4YkqWxISAHW1Vgwd_vsdVn82U040y-cGlIVzEm8x1uvFsp2v3ps4E5ZwjlMM175C-Bvz49lcMfnOtV",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx8emvwK4aGvXD5865qJaSiR7Z9a8W5B-Q7Eot8we5txW23CGyq2OYptn4YkqWxISAHW1Vgwd_vsdVn82U040y-cGlIVzEm8x1uvFsp2v3ps4E5ZwjlMM175C-Bvz49lcMfnOtV"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Episode 8",
+   "duration": "24m",
+   "synopsis": "Ao Ashi Season 2 — Episode 8.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/73a6b128-f4ae-4e94-8ef7-83dff817c81b/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F73a6b128-f4ae-4e94-8ef7-83dff817c81b%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F73a6b128-f4ae-4e94-8ef7-83dff817c81b%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/73a6b128-f4ae-4e94-8ef7-83dff817c81b/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F73a6b128-f4ae-4e94-8ef7-83dff817c81b%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/A0sAxThmf",
+     "embedUrl": "https://player.abyssplayer.com/A0sAxThmf"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/cztem3rem4mg",
+     "embedUrl": "https://www.mp4upload.com/embed-cztem3rem4mg.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bo4g8curj1rd",
+     "embedUrl": "https://www.mp4upload.com/embed-bo4g8curj1rd.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/z5dj8i6abmu1",
+     "embedUrl": "https://www.mp4upload.com/embed-z5dj8i6abmu1.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Episode 9",
+   "duration": "24m",
+   "synopsis": "Ao Ashi Season 2 — Episode 9.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/56a23856-edb7-4886-8a68-a1a12e48b6b7/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F56a23856-edb7-4886-8a68-a1a12e48b6b7%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F56a23856-edb7-4886-8a68-a1a12e48b6b7%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/56a23856-edb7-4886-8a68-a1a12e48b6b7/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F56a23856-edb7-4886-8a68-a1a12e48b6b7%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9njgoos8e0t6",
+     "embedUrl": "https://www.mp4upload.com/embed-9njgoos8e0t6.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/72mkucnryoto",
+     "embedUrl": "https://www.mp4upload.com/embed-72mkucnryoto.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/urpbkv45i1fi",
+     "embedUrl": "https://www.mp4upload.com/embed-urpbkv45i1fi.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyYZYP0bssyk_Xqo5rN5KuDn5oP-v1MF9BeRzvzRLFiU_mFwd2TDPNwWCyWRvKpYI1pX_nxNkwFNlySDH4-NG1Cm5DV9ACTP9QDXOQr-lIiO8c6tldDCooBOzeycNBAM3cOsB0I",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyYZYP0bssyk_Xqo5rN5KuDn5oP-v1MF9BeRzvzRLFiU_mFwd2TDPNwWCyWRvKpYI1pX_nxNkwFNlySDH4-NG1Cm5DV9ACTP9QDXOQr-lIiO8c6tldDCooBOzeycNBAM3cOsB0I"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Episode 10",
+   "duration": "24m",
+   "synopsis": "Ao Ashi Season 2 — Episode 10.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/5548eae1-cdfc-4d88-9def-0e73577cc971/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5548eae1-cdfc-4d88-9def-0e73577cc971%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5548eae1-cdfc-4d88-9def-0e73577cc971%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5548eae1-cdfc-4d88-9def-0e73577cc971/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5548eae1-cdfc-4d88-9def-0e73577cc971%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qrbascyb2czd",
+     "embedUrl": "https://www.mp4upload.com/embed-qrbascyb2czd.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ocg09xgpe9hy",
+     "embedUrl": "https://www.mp4upload.com/embed-ocg09xgpe9hy.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/pxqjlody9vyu",
+     "embedUrl": "https://www.mp4upload.com/embed-pxqjlody9vyu.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Episode 11",
+   "duration": "24m",
+   "synopsis": "Ao Ashi Season 2 — Episode 11.",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/00caae65-fda8-446e-9641-d9f7782cc882/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00caae65-fda8-446e-9641-d9f7782cc882%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00caae65-fda8-446e-9641-d9f7782cc882%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/00caae65-fda8-446e-9641-d9f7782cc882/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00caae65-fda8-446e-9641-d9f7782cc882%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hrz5mq6os3sf",
+     "embedUrl": "https://www.mp4upload.com/embed-hrz5mq6os3sf.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qp9w8h3qg8d8",
+     "embedUrl": "https://www.mp4upload.com/embed-qp9w8h3qg8d8.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0mti0j5vmigo",
+     "embedUrl": "https://www.mp4upload.com/embed-0mti0j5vmigo.html"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Episode 12",
+   "duration": "24m",
+   "synopsis": "Ao Ashi Season 2 — 12 Ao Ashi Season 2 Episode 12 Subtitle Indonesia Sub December 20, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/23aa3418-0688-44dd-8ef7-a7853d08b5a5/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F23aa3418-0688-44dd-8ef7-a7853d08b5a5%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F23aa3418-0688-44dd-8ef7-a7853d08b5a5%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/23aa3418-0688-44dd-8ef7-a7853d08b5a5/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F23aa3418-0688-44dd-8ef7-a7853d08b5a5%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hxgjz0qzz097",
+     "embedUrl": "https://www.mp4upload.com/embed-hxgjz0qzz097.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/si9a8fk86qpo",
+     "embedUrl": "https://www.mp4upload.com/embed-si9a8fk86qpo.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/h8oirrcbmg3k",
+     "embedUrl": "https://www.mp4upload.com/embed-h8oirrcbmg3k.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyCaZwLLCD_Mx65lxCn40_3w8Bje3XleUJoH-_BxhW962xZSh0uQajKdNRcXxWrpGzx_R8UBk1fFF0LqQWxhsNgNJiCKVA2mj2RLSIVazlEKa0AltPbJSJZDbD2hdAGIfpCVwl-",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyCaZwLLCD_Mx65lxCn40_3w8Bje3XleUJoH-_BxhW962xZSh0uQajKdNRcXxWrpGzx_R8UBk1fFF0LqQWxhsNgNJiCKVA2mj2RLSIVazlEKa0AltPbJSJZDbD2hdAGIfpCVwl-"
+    }
+   ]
+  }
+ ]
 }

@@ -1,454 +1,454 @@
 {
-  "id": "tensei-shita-daiseijo-wa-seijo-de-aru-koto-wo-hitakakusu",
-  "title": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
-  "total": 13,
-  "episodes": [
+ "id": "tensei-shita-daiseijo-wa-seijo-de-aru-koto-wo-hitakakusu",
+ "title": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+ "total": 13,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Orang Suci Agung Bangkit",
+   "duration": "24m",
+   "synopsis": "Saat mencoba menjadi seorang ksatria, Fia menemukan masa lalu yang harus dia sembunyikan bagaimanapun caranya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/bhaXvXAXuKRLYw5jPpWBkbq9plk.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F71402112-8c77-4446-a6df-3ef3707869f3%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F71402112-8c77-4446-a6df-3ef3707869f3%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Orang Suci Agung Bangkit",
-      "duration": "24m",
-      "synopsis": "Saat mencoba menjadi seorang ksatria, Fia menemukan masa lalu yang harus dia sembunyikan bagaimanapun caranya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/bhaXvXAXuKRLYw5jPpWBkbq9plk.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F71402112-8c77-4446-a6df-3ef3707869f3%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F71402112-8c77-4446-a6df-3ef3707869f3%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/71402112-8c77-4446-a6df-3ef3707869f3/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F71402112-8c77-4446-a6df-3ef3707869f3%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gmaxskw1k9dk",
-          "embedUrl": "https://www.mp4upload.com/embed-gmaxskw1k9dk.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy69coW-dTNXtkaBymahYAII1j9UJEbjCzSAh-khdg9oqty625jNCBbqRPHlNCU-4knWakTbzf9U2crUGFYwRmOSWhzbwrZBFkxsZEG2oB5em15JLeQpT0QPc4rscqGaW344vI",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy69coW-dTNXtkaBymahYAII1j9UJEbjCzSAh-khdg9oqty625jNCBbqRPHlNCU-4knWakTbzf9U2crUGFYwRmOSWhzbwrZBFkxsZEG2oB5em15JLeQpT0QPc4rscqGaW344vI"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/71402112-8c77-4446-a6df-3ef3707869f3/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F71402112-8c77-4446-a6df-3ef3707869f3%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Fia dan Brigade Ksatria",
-      "duration": "24m",
-      "synopsis": "Ujian masuk akan menguji kecerdikan Fia dan berujung pada pertemuan penting.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/6FEZygThdi0UAgOJsCxiIZWKuHl.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F88f19e29-ed71-455a-b6a7-d740331f0b04%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F88f19e29-ed71-455a-b6a7-d740331f0b04%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/88f19e29-ed71-455a-b6a7-d740331f0b04/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F88f19e29-ed71-455a-b6a7-d740331f0b04%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0p55yl26o12j",
-          "embedUrl": "https://www.mp4upload.com/embed-0p55yl26o12j.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyy67Pz_axyEg2WmxrD3ZFNXUzCxjI5l7dJ3vUd_DuJi8wHQwoeRK8U09u01DoZGSZzSfj7m2P_smS9Q0S1HpOnfQYi55J8pfTWMRNXpEQQC71VFv6beEx3FxMjBXm6uOd9fpA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyy67Pz_axyEg2WmxrD3ZFNXUzCxjI5l7dJ3vUd_DuJi8wHQwoeRK8U09u01DoZGSZzSfj7m2P_smS9Q0S1HpOnfQYi55J8pfTWMRNXpEQQC71VFv6beEx3FxMjBXm6uOd9fpA"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gmaxskw1k9dk",
+     "embedUrl": "https://www.mp4upload.com/embed-gmaxskw1k9dk.html"
     },
     {
-      "number": 3,
-      "title": "Keadaan Keberadaan Orang Suci",
-      "duration": "24m",
-      "synopsis": "Fia bergabung dengan Unit Keenam dalam perburuan monster.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/p1s6PduYdMArPftWlYVkjN2Z6TY.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbe3317f3-7895-43fd-8da4-f93ccff105b7%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbe3317f3-7895-43fd-8da4-f93ccff105b7%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/be3317f3-7895-43fd-8da4-f93ccff105b7/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbe3317f3-7895-43fd-8da4-f93ccff105b7%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/oryi2cm66rxf",
-          "embedUrl": "https://www.mp4upload.com/embed-oryi2cm66rxf.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxdY_K7Nxjjdfoc4tnqEzLG7GE4rTRJS6gXmtWIiuMFm1DKN73uJv9alR4DNpoJiDtA5fMOgf7HGOMi53IsmquPHaRWZ3-iKWU3LCaA_Cg8hVzc4j5NmWT3VExJ44sJwFRN_-Ti",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxdY_K7Nxjjdfoc4tnqEzLG7GE4rTRJS6gXmtWIiuMFm1DKN73uJv9alR4DNpoJiDtA5fMOgf7HGOMi53IsmquPHaRWZ3-iKWU3LCaA_Cg8hVzc4j5NmWT3VExJ44sJwFRN_-Ti"
-        }
-      ]
-    },
-    {
-      "number": 4,
-      "title": "Brigade Ksatria Penjinak Monster Keempat",
-      "duration": "24m",
-      "synopsis": "Fia ditugaskan ke Brigade Keempat untuk menawarkan bakatnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/tFBbWONPUVLPLCoG4bQ7KcXFpsv.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F111a9fc6-313e-4006-8cae-2be43f8a83e5%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F111a9fc6-313e-4006-8cae-2be43f8a83e5%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/111a9fc6-313e-4006-8cae-2be43f8a83e5/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F111a9fc6-313e-4006-8cae-2be43f8a83e5%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/RbH-GbrXq",
-          "embedUrl": "https://player.abyssplayer.com/RbH-GbrXq"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5qenbd7inxm3",
-          "embedUrl": "https://www.mp4upload.com/embed-5qenbd7inxm3.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dz9yJT6-oAVvoVZSHDEdei7_hFlAZQ-kJWX4L-Qw-HNVtegnnwTJf42kCnBRgrkAKFEzeDjyVl0rVFN1rWXYv8XbQV-RokwKAUCKvzhXuO_y5TJN2g7SbrHF_j49Byg3swzRHc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz9yJT6-oAVvoVZSHDEdei7_hFlAZQ-kJWX4L-Qw-HNVtegnnwTJf42kCnBRgrkAKFEzeDjyVl0rVFN1rWXYv8XbQV-RokwKAUCKvzhXuO_y5TJN2g7SbrHF_j49Byg3swzRHc"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "Monster Bencana",
-      "duration": "24m",
-      "synopsis": "Fia bertemu Charlotte, seorang suci yang membutuhkan sedikit dorongan untuk mencapai potensinya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/an713lUWXoZCMg3LMAX34yF07Az.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F923523e3-a0d1-49dd-b45f-04ad60f4faa3%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F923523e3-a0d1-49dd-b45f-04ad60f4faa3%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/923523e3-a0d1-49dd-b45f-04ad60f4faa3/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F923523e3-a0d1-49dd-b45f-04ad60f4faa3%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/Eme93grHU7",
-          "embedUrl": "https://player.abyssplayer.com/Eme93grHU7"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/806kbdz9gmj9",
-          "embedUrl": "https://www.mp4upload.com/embed-806kbdz9gmj9.html"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Rencana untuk Menangkap Raja Hitam",
-      "duration": "24m",
-      "synopsis": "Fia menghadiri pertemuan para kapten. Sementara itu, Zavilia sedang menyusun rencananya sendiri.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ge04YFTDskpJPe09sJ4ZisjKXhM.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe47d9f0c-1ca8-427f-adf0-074d723847f7%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe47d9f0c-1ca8-427f-adf0-074d723847f7%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/e47d9f0c-1ca8-427f-adf0-074d723847f7/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe47d9f0c-1ca8-427f-adf0-074d723847f7%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/OkcD4pxPrS",
-          "embedUrl": "https://player.abyssplayer.com/OkcD4pxPrS"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/714djmg6ai07",
-          "embedUrl": "https://www.mp4upload.com/embed-714djmg6ai07.html"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Mereka berbalik",
-      "duration": "24m",
-      "synopsis": "Fia dan para ksatria melawan beberapa monster tingkat tinggi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/7VMKM0uGzk29XThIgSYa0i5wmR0.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc2717f92-e0c6-4f4b-9475-8c53ab152261%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc2717f92-e0c6-4f4b-9475-8c53ab152261%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/c2717f92-e0c6-4f4b-9475-8c53ab152261/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc2717f92-e0c6-4f4b-9475-8c53ab152261%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/hQg4K8PUz",
-          "embedUrl": "https://player.abyssplayer.com/hQg4K8PUz"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qlindrt973qs",
-          "embedUrl": "https://www.mp4upload.com/embed-qlindrt973qs.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwSUo_SjrOHgjhp8EFW0C1oJ5BYgR1er5pIHkV-YcC9udASRdtWyXAsoMCYWrgvV1ziuEnCNbkSr9QS2bPZA7-Gpg8N1ldjwSXoDm8pU-GzLMlh_9oeuB0_FOTB_XWdCn9bGDU",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwSUo_SjrOHgjhp8EFW0C1oJ5BYgR1er5pIHkV-YcC9udASRdtWyXAsoMCYWrgvV1ziuEnCNbkSr9QS2bPZA7-Gpg8N1ldjwSXoDm8pU-GzLMlh_9oeuB0_FOTB_XWdCn9bGDU"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Temanku yang menggemaskan",
-      "duration": "24m",
-      "synopsis": "Zavilia pergi untuk menjadi raja umat naga.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/AbpLdvAQSW3XvgRuCaJ3QGiNOp4.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F399dac8c-4348-4f8e-a1fb-1b4e4b3d071e%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F399dac8c-4348-4f8e-a1fb-1b4e4b3d071e%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/399dac8c-4348-4f8e-a1fb-1b4e4b3d071e/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F399dac8c-4348-4f8e-a1fb-1b4e4b3d071e%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/br58txzg8rqt",
-          "embedUrl": "https://www.mp4upload.com/embed-br58txzg8rqt.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw6mykarg1V39q_MN17y20MmO5KZeMgkuiK2-IlJxJ-s1Gmi1DmZFehzYGvhqpxK2AKYaYysWbr_Ws_MADXbbuKLCQ0IsY3mfiITkPBxdiW9DYPLPr3d2yGcOnZi2FXj1NRtGc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw6mykarg1V39q_MN17y20MmO5KZeMgkuiK2-IlJxJ-s1Gmi1DmZFehzYGvhqpxK2AKYaYysWbr_Ws_MADXbbuKLCQ0IsY3mfiITkPBxdiW9DYPLPr3d2yGcOnZi2FXj1NRtGc"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Fia, ke Sutherland",
-      "duration": "24m",
-      "synopsis": "Fia pergi ke Sutherland untuk membantu. Cyril membutuhkan bantuannya untuk melakukan sesuatu yang hanya bisa dia lakukan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/tNRzj7OUeh3kf1Fy3DmwIeGtmTW.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F847094a3-66af-4216-9c36-5b28748fc3ed%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F847094a3-66af-4216-9c36-5b28748fc3ed%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/847094a3-66af-4216-9c36-5b28748fc3ed/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F847094a3-66af-4216-9c36-5b28748fc3ed%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/he5egsmoqh3i",
-          "embedUrl": "https://www.mp4upload.com/embed-he5egsmoqh3i.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Ratapan Sutherland",
-      "duration": "24m",
-      "synopsis": "Pada peringatan kematian orang tuanya, Cyril mengenang kembali masa kecilnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/lsb7shnFZ3uWhABKWtL73xDre5m.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5322d529-1373-4668-8df1-edc402859334%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5322d529-1373-4668-8df1-edc402859334%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5322d529-1373-4668-8df1-edc402859334/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5322d529-1373-4668-8df1-edc402859334%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/h2otrj2ozn3a",
-          "embedUrl": "https://www.mp4upload.com/embed-h2otrj2ozn3a.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "kanopi",
-      "duration": "24m",
-      "synopsis": "Rumor menyebar di pulau bahwa Fia adalah Orang Suci Agung.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/cQwtR2MX8YgFB16BZ4ZNWLaoXEn.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb0729b34-aca0-4f5f-83cd-76baeddc9de8%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb0729b34-aca0-4f5f-83cd-76baeddc9de8%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/b0729b34-aca0-4f5f-83cd-76baeddc9de8/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb0729b34-aca0-4f5f-83cd-76baeddc9de8%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nesupwi21ux7",
-          "embedUrl": "https://www.mp4upload.com/embed-nesupwi21ux7.html"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Fia Menjadikan Penduduk Pulau Terpencil sebagai Subjeknya",
-      "duration": "24m",
-      "synopsis": "Fia, dengan bantuan Saliera, mengobati warga yang terkena demam bintik kuning.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/pGUL9ZRUoV5M2zLba9Me9z6rboa.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6d6fbb79-6219-4654-8848-6d1dc3b931d1%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6d6fbb79-6219-4654-8848-6d1dc3b931d1%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6d6fbb79-6219-4654-8848-6d1dc3b931d1/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6d6fbb79-6219-4654-8848-6d1dc3b931d1%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qs6ja43j95jf",
-          "embedUrl": "https://www.mp4upload.com/embed-qs6ja43j95jf.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzC9Z6I7o5VUph16NZGeMt0iDM_lHUTSphol2lLdB3qWio-5N8P7PkbND1Jd4KwlFolPfrHLVNySpxcS9W6KBwzFi7gPN_MAHXS5SK2_V0Sn2ztqhiWetPSZj2i5WfT-7GQZFEE",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzC9Z6I7o5VUph16NZGeMt0iDM_lHUTSphol2lLdB3qWio-5N8P7PkbND1Jd4KwlFolPfrHLVNySpxcS9W6KBwzFi7gPN_MAHXS5SK2_V0Sn2ztqhiWetPSZj2i5WfT-7GQZFEE"
-        }
-      ]
-    },
-    {
-      "number": 13,
-      "title": "Orang Suci Fajar yang Agung",
-      "duration": "24m",
-      "synopsis": "Kecelakaan saat upacara tahunan membawa kembali kenangan masa lalu yang akan membentuk hari esok yang baru.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5tsRd2P7biVMwVVAuSLYeQBwLIL.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabcfdc14-f932-414b-936b-5e9d4e1896d1%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabcfdc14-f932-414b-936b-5e9d4e1896d1%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/abcfdc14-f932-414b-936b-5e9d4e1896d1/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabcfdc14-f932-414b-936b-5e9d4e1896d1%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/x3oftseizji7",
-          "embedUrl": "https://www.mp4upload.com/embed-x3oftseizji7.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw-iyC2sQUvaNqvvJnxUNvLNhv5A5NW-z3ZFHjeQlD4-pWAF2D-jEjXYtUMrxk0OJVItEX9jlnNOlb-vUvlJrRZ70NpxlP-cGXQ6U5J7aZH952ibCvEMSQFY99dXxrHHS1Seko",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw-iyC2sQUvaNqvvJnxUNvLNhv5A5NW-z3ZFHjeQlD4-pWAF2D-jEjXYtUMrxk0OJVItEX9jlnNOlb-vUvlJrRZ70NpxlP-cGXQ6U5J7aZH952ibCvEMSQFY99dXxrHHS1Seko"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy69coW-dTNXtkaBymahYAII1j9UJEbjCzSAh-khdg9oqty625jNCBbqRPHlNCU-4knWakTbzf9U2crUGFYwRmOSWhzbwrZBFkxsZEG2oB5em15JLeQpT0QPc4rscqGaW344vI",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy69coW-dTNXtkaBymahYAII1j9UJEbjCzSAh-khdg9oqty625jNCBbqRPHlNCU-4knWakTbzf9U2crUGFYwRmOSWhzbwrZBFkxsZEG2oB5em15JLeQpT0QPc4rscqGaW344vI"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Fia dan Brigade Ksatria",
+   "duration": "24m",
+   "synopsis": "Ujian masuk akan menguji kecerdikan Fia dan berujung pada pertemuan penting.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/6FEZygThdi0UAgOJsCxiIZWKuHl.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F88f19e29-ed71-455a-b6a7-d740331f0b04%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F88f19e29-ed71-455a-b6a7-d740331f0b04%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/88f19e29-ed71-455a-b6a7-d740331f0b04/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F88f19e29-ed71-455a-b6a7-d740331f0b04%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0p55yl26o12j",
+     "embedUrl": "https://www.mp4upload.com/embed-0p55yl26o12j.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyy67Pz_axyEg2WmxrD3ZFNXUzCxjI5l7dJ3vUd_DuJi8wHQwoeRK8U09u01DoZGSZzSfj7m2P_smS9Q0S1HpOnfQYi55J8pfTWMRNXpEQQC71VFv6beEx3FxMjBXm6uOd9fpA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyy67Pz_axyEg2WmxrD3ZFNXUzCxjI5l7dJ3vUd_DuJi8wHQwoeRK8U09u01DoZGSZzSfj7m2P_smS9Q0S1HpOnfQYi55J8pfTWMRNXpEQQC71VFv6beEx3FxMjBXm6uOd9fpA"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Keadaan Keberadaan Orang Suci",
+   "duration": "24m",
+   "synopsis": "Fia bergabung dengan Unit Keenam dalam perburuan monster.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/p1s6PduYdMArPftWlYVkjN2Z6TY.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbe3317f3-7895-43fd-8da4-f93ccff105b7%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbe3317f3-7895-43fd-8da4-f93ccff105b7%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/be3317f3-7895-43fd-8da4-f93ccff105b7/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbe3317f3-7895-43fd-8da4-f93ccff105b7%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/oryi2cm66rxf",
+     "embedUrl": "https://www.mp4upload.com/embed-oryi2cm66rxf.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxdY_K7Nxjjdfoc4tnqEzLG7GE4rTRJS6gXmtWIiuMFm1DKN73uJv9alR4DNpoJiDtA5fMOgf7HGOMi53IsmquPHaRWZ3-iKWU3LCaA_Cg8hVzc4j5NmWT3VExJ44sJwFRN_-Ti",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxdY_K7Nxjjdfoc4tnqEzLG7GE4rTRJS6gXmtWIiuMFm1DKN73uJv9alR4DNpoJiDtA5fMOgf7HGOMi53IsmquPHaRWZ3-iKWU3LCaA_Cg8hVzc4j5NmWT3VExJ44sJwFRN_-Ti"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Brigade Ksatria Penjinak Monster Keempat",
+   "duration": "24m",
+   "synopsis": "Fia ditugaskan ke Brigade Keempat untuk menawarkan bakatnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/tFBbWONPUVLPLCoG4bQ7KcXFpsv.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F111a9fc6-313e-4006-8cae-2be43f8a83e5%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F111a9fc6-313e-4006-8cae-2be43f8a83e5%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/111a9fc6-313e-4006-8cae-2be43f8a83e5/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F111a9fc6-313e-4006-8cae-2be43f8a83e5%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/RbH-GbrXq",
+     "embedUrl": "https://player.abyssplayer.com/RbH-GbrXq"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5qenbd7inxm3",
+     "embedUrl": "https://www.mp4upload.com/embed-5qenbd7inxm3.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dz9yJT6-oAVvoVZSHDEdei7_hFlAZQ-kJWX4L-Qw-HNVtegnnwTJf42kCnBRgrkAKFEzeDjyVl0rVFN1rWXYv8XbQV-RokwKAUCKvzhXuO_y5TJN2g7SbrHF_j49Byg3swzRHc",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz9yJT6-oAVvoVZSHDEdei7_hFlAZQ-kJWX4L-Qw-HNVtegnnwTJf42kCnBRgrkAKFEzeDjyVl0rVFN1rWXYv8XbQV-RokwKAUCKvzhXuO_y5TJN2g7SbrHF_j49Byg3swzRHc"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Monster Bencana",
+   "duration": "24m",
+   "synopsis": "Fia bertemu Charlotte, seorang suci yang membutuhkan sedikit dorongan untuk mencapai potensinya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/an713lUWXoZCMg3LMAX34yF07Az.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F923523e3-a0d1-49dd-b45f-04ad60f4faa3%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F923523e3-a0d1-49dd-b45f-04ad60f4faa3%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/923523e3-a0d1-49dd-b45f-04ad60f4faa3/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F923523e3-a0d1-49dd-b45f-04ad60f4faa3%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/Eme93grHU7",
+     "embedUrl": "https://player.abyssplayer.com/Eme93grHU7"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/806kbdz9gmj9",
+     "embedUrl": "https://www.mp4upload.com/embed-806kbdz9gmj9.html"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Rencana untuk Menangkap Raja Hitam",
+   "duration": "24m",
+   "synopsis": "Fia menghadiri pertemuan para kapten. Sementara itu, Zavilia sedang menyusun rencananya sendiri.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ge04YFTDskpJPe09sJ4ZisjKXhM.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe47d9f0c-1ca8-427f-adf0-074d723847f7%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe47d9f0c-1ca8-427f-adf0-074d723847f7%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/e47d9f0c-1ca8-427f-adf0-074d723847f7/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe47d9f0c-1ca8-427f-adf0-074d723847f7%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/OkcD4pxPrS",
+     "embedUrl": "https://player.abyssplayer.com/OkcD4pxPrS"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/714djmg6ai07",
+     "embedUrl": "https://www.mp4upload.com/embed-714djmg6ai07.html"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Mereka berbalik",
+   "duration": "24m",
+   "synopsis": "Fia dan para ksatria melawan beberapa monster tingkat tinggi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/7VMKM0uGzk29XThIgSYa0i5wmR0.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc2717f92-e0c6-4f4b-9475-8c53ab152261%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc2717f92-e0c6-4f4b-9475-8c53ab152261%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/c2717f92-e0c6-4f4b-9475-8c53ab152261/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc2717f92-e0c6-4f4b-9475-8c53ab152261%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/hQg4K8PUz",
+     "embedUrl": "https://player.abyssplayer.com/hQg4K8PUz"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qlindrt973qs",
+     "embedUrl": "https://www.mp4upload.com/embed-qlindrt973qs.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwSUo_SjrOHgjhp8EFW0C1oJ5BYgR1er5pIHkV-YcC9udASRdtWyXAsoMCYWrgvV1ziuEnCNbkSr9QS2bPZA7-Gpg8N1ldjwSXoDm8pU-GzLMlh_9oeuB0_FOTB_XWdCn9bGDU",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwSUo_SjrOHgjhp8EFW0C1oJ5BYgR1er5pIHkV-YcC9udASRdtWyXAsoMCYWrgvV1ziuEnCNbkSr9QS2bPZA7-Gpg8N1ldjwSXoDm8pU-GzLMlh_9oeuB0_FOTB_XWdCn9bGDU"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Temanku yang menggemaskan",
+   "duration": "24m",
+   "synopsis": "Zavilia pergi untuk menjadi raja umat naga.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/AbpLdvAQSW3XvgRuCaJ3QGiNOp4.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F399dac8c-4348-4f8e-a1fb-1b4e4b3d071e%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F399dac8c-4348-4f8e-a1fb-1b4e4b3d071e%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/399dac8c-4348-4f8e-a1fb-1b4e4b3d071e/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F399dac8c-4348-4f8e-a1fb-1b4e4b3d071e%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/br58txzg8rqt",
+     "embedUrl": "https://www.mp4upload.com/embed-br58txzg8rqt.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw6mykarg1V39q_MN17y20MmO5KZeMgkuiK2-IlJxJ-s1Gmi1DmZFehzYGvhqpxK2AKYaYysWbr_Ws_MADXbbuKLCQ0IsY3mfiITkPBxdiW9DYPLPr3d2yGcOnZi2FXj1NRtGc",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw6mykarg1V39q_MN17y20MmO5KZeMgkuiK2-IlJxJ-s1Gmi1DmZFehzYGvhqpxK2AKYaYysWbr_Ws_MADXbbuKLCQ0IsY3mfiITkPBxdiW9DYPLPr3d2yGcOnZi2FXj1NRtGc"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Fia, ke Sutherland",
+   "duration": "24m",
+   "synopsis": "Fia pergi ke Sutherland untuk membantu. Cyril membutuhkan bantuannya untuk melakukan sesuatu yang hanya bisa dia lakukan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/tNRzj7OUeh3kf1Fy3DmwIeGtmTW.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F847094a3-66af-4216-9c36-5b28748fc3ed%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F847094a3-66af-4216-9c36-5b28748fc3ed%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/847094a3-66af-4216-9c36-5b28748fc3ed/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F847094a3-66af-4216-9c36-5b28748fc3ed%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/he5egsmoqh3i",
+     "embedUrl": "https://www.mp4upload.com/embed-he5egsmoqh3i.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Ratapan Sutherland",
+   "duration": "24m",
+   "synopsis": "Pada peringatan kematian orang tuanya, Cyril mengenang kembali masa kecilnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/lsb7shnFZ3uWhABKWtL73xDre5m.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5322d529-1373-4668-8df1-edc402859334%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5322d529-1373-4668-8df1-edc402859334%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5322d529-1373-4668-8df1-edc402859334/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5322d529-1373-4668-8df1-edc402859334%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/h2otrj2ozn3a",
+     "embedUrl": "https://www.mp4upload.com/embed-h2otrj2ozn3a.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "kanopi",
+   "duration": "24m",
+   "synopsis": "Rumor menyebar di pulau bahwa Fia adalah Orang Suci Agung.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/cQwtR2MX8YgFB16BZ4ZNWLaoXEn.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb0729b34-aca0-4f5f-83cd-76baeddc9de8%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb0729b34-aca0-4f5f-83cd-76baeddc9de8%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/b0729b34-aca0-4f5f-83cd-76baeddc9de8/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb0729b34-aca0-4f5f-83cd-76baeddc9de8%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/nesupwi21ux7",
+     "embedUrl": "https://www.mp4upload.com/embed-nesupwi21ux7.html"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Fia Menjadikan Penduduk Pulau Terpencil sebagai Subjeknya",
+   "duration": "24m",
+   "synopsis": "Fia, dengan bantuan Saliera, mengobati warga yang terkena demam bintik kuning.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/pGUL9ZRUoV5M2zLba9Me9z6rboa.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6d6fbb79-6219-4654-8848-6d1dc3b931d1%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6d6fbb79-6219-4654-8848-6d1dc3b931d1%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6d6fbb79-6219-4654-8848-6d1dc3b931d1/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6d6fbb79-6219-4654-8848-6d1dc3b931d1%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qs6ja43j95jf",
+     "embedUrl": "https://www.mp4upload.com/embed-qs6ja43j95jf.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzC9Z6I7o5VUph16NZGeMt0iDM_lHUTSphol2lLdB3qWio-5N8P7PkbND1Jd4KwlFolPfrHLVNySpxcS9W6KBwzFi7gPN_MAHXS5SK2_V0Sn2ztqhiWetPSZj2i5WfT-7GQZFEE",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzC9Z6I7o5VUph16NZGeMt0iDM_lHUTSphol2lLdB3qWio-5N8P7PkbND1Jd4KwlFolPfrHLVNySpxcS9W6KBwzFi7gPN_MAHXS5SK2_V0Sn2ztqhiWetPSZj2i5WfT-7GQZFEE"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Orang Suci Fajar yang Agung",
+   "duration": "24m",
+   "synopsis": "Kecelakaan saat upacara tahunan membawa kembali kenangan masa lalu yang akan membentuk hari esok yang baru.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5tsRd2P7biVMwVVAuSLYeQBwLIL.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabcfdc14-f932-414b-936b-5e9d4e1896d1%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabcfdc14-f932-414b-936b-5e9d4e1896d1%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/abcfdc14-f932-414b-936b-5e9d4e1896d1/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabcfdc14-f932-414b-936b-5e9d4e1896d1%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/x3oftseizji7",
+     "embedUrl": "https://www.mp4upload.com/embed-x3oftseizji7.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw-iyC2sQUvaNqvvJnxUNvLNhv5A5NW-z3ZFHjeQlD4-pWAF2D-jEjXYtUMrxk0OJVItEX9jlnNOlb-vUvlJrRZ70NpxlP-cGXQ6U5J7aZH952ibCvEMSQFY99dXxrHHS1Seko",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw-iyC2sQUvaNqvvJnxUNvLNhv5A5NW-z3ZFHjeQlD4-pWAF2D-jEjXYtUMrxk0OJVItEX9jlnNOlb-vUvlJrRZ70NpxlP-cGXQ6U5J7aZH952ibCvEMSQFY99dXxrHHS1Seko"
+    }
+   ]
+  }
+ ]
 }

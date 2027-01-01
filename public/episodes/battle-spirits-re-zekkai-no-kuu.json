@@ -1,7 +1,7 @@
 {
   "id": "battle-spirits-re-zekkai-no-kuu",
   "title": "Battle Spirits [Re] Zekkai no Kuu",
-  "total": 11,
+  "total": 12,
   "episodes": [
     {
       "number": 1,
@@ -15,16 +15,12 @@
         {
           "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://vz-cdaa3112-e48.b-cdn.net/f0a0d822-d2f2-4713-9eec-18fe48f142ef/playlist.m3u8",
           "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff0a0d822-d2f2-4713-9eec-18fe48f142ef%2Fplaylist.m3u8"
         },
         {
           "serverName": "[Anoboy] MP4Upload 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://www.mp4upload.com/9rdcoac6ht02",
           "embedUrl": "https://www.mp4upload.com/embed-9rdcoac6ht02.html"
         }
@@ -42,16 +38,12 @@
         {
           "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://vz-cdaa3112-e48.b-cdn.net/42da9247-fff6-4dde-a5dd-dbd654e28321/playlist.m3u8",
           "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F42da9247-fff6-4dde-a5dd-dbd654e28321%2Fplaylist.m3u8"
         },
         {
           "serverName": "[Anoboy] MP4Upload 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://www.mp4upload.com/7x8k45pm9pc4",
           "embedUrl": "https://www.mp4upload.com/embed-7x8k45pm9pc4.html"
         }
@@ -69,16 +61,12 @@
         {
           "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://vz-cdaa3112-e48.b-cdn.net/aba04005-0909-4d1f-ba56-521a1e1baa0b/playlist.m3u8",
           "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faba04005-0909-4d1f-ba56-521a1e1baa0b%2Fplaylist.m3u8"
         },
         {
           "serverName": "[Anoboy] MP4Upload 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://www.mp4upload.com/fp7sz8usrbnx",
           "embedUrl": "https://www.mp4upload.com/embed-fp7sz8usrbnx.html"
         }
@@ -96,24 +84,18 @@
         {
           "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://vz-cdaa3112-e48.b-cdn.net/584e5a71-d39f-4e91-a13c-30f576b8442d/playlist.m3u8",
           "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F584e5a71-d39f-4e91-a13c-30f576b8442d%2Fplaylist.m3u8"
         },
         {
           "serverName": "[Anoboy] MP4Upload 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://www.mp4upload.com/nlc62pnrv8b3",
           "embedUrl": "https://www.mp4upload.com/embed-nlc62pnrv8b3.html"
         },
         {
           "serverName": "Video",
           "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxc4ElBefRD0pBXj-IXFaqOIvsEbN8NfO9dLUjVBhmFZzdiOuOd8yerd32ztf7WZvzV8RSkPFgcXGm0v65vauzfzGaD6wpQCLsZSUS7NulklWWs81Xg_yVUJD7Jwpg6vPa-MAU",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxc4ElBefRD0pBXj-IXFaqOIvsEbN8NfO9dLUjVBhmFZzdiOuOd8yerd32ztf7WZvzV8RSkPFgcXGm0v65vauzfzGaD6wpQCLsZSUS7NulklWWs81Xg_yVUJD7Jwpg6vPa-MAU"
         }
@@ -131,24 +113,18 @@
         {
           "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://vz-cdaa3112-e48.b-cdn.net/c890ca68-dfcb-4710-8235-7b802a562e15/playlist.m3u8",
           "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc890ca68-dfcb-4710-8235-7b802a562e15%2Fplaylist.m3u8"
         },
         {
           "serverName": "[Anoboy] MP4Upload 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://www.mp4upload.com/wnwaq3msqk6k",
           "embedUrl": "https://www.mp4upload.com/embed-wnwaq3msqk6k.html"
         },
         {
           "serverName": "Video",
           "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxQgxJHG3ZbmdPlmtowrEGHgcGvHqfbmb-t0hnH7eir68aiZfhOKzrhG_Jzw0pGFd419JGUt6PUxervEBckoNBBiPhtsRkjRy_QZtZ2olF-cv7N8dCK3Dxh21KVBS5dGSJqVc0",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxQgxJHG3ZbmdPlmtowrEGHgcGvHqfbmb-t0hnH7eir68aiZfhOKzrhG_Jzw0pGFd419JGUt6PUxervEBckoNBBiPhtsRkjRy_QZtZ2olF-cv7N8dCK3Dxh21KVBS5dGSJqVc0"
         }
@@ -166,32 +142,24 @@
         {
           "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://vz-cdaa3112-e48.b-cdn.net/5a62fad6-ba3e-4bbf-a482-0d6b4169308f/playlist.m3u8",
           "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a62fad6-ba3e-4bbf-a482-0d6b4169308f%2Fplaylist.m3u8"
         },
         {
           "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
           "url": "https://player.abyssplayer.com/510BFLHhh",
           "embedUrl": "https://player.abyssplayer.com/510BFLHhh"
         },
         {
           "serverName": "[Anoboy] MP4Upload 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://www.mp4upload.com/guba6y21frgz",
           "embedUrl": "https://www.mp4upload.com/embed-guba6y21frgz.html"
         },
         {
           "serverName": "Video",
           "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwGyVMzIolJG6kWX3deOS7oc3ZBECRhOwe6o8IUaN33f6dGZGRMKGI_78Qiq02LhaHVtdSURfhfa6r_U_YeUd8N519YTsZkRNIHi4qBJHB1B7Xx6t7PKSm3YsrRH94R76Lm_2mj",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwGyVMzIolJG6kWX3deOS7oc3ZBECRhOwe6o8IUaN33f6dGZGRMKGI_78Qiq02LhaHVtdSURfhfa6r_U_YeUd8N519YTsZkRNIHi4qBJHB1B7Xx6t7PKSm3YsrRH94R76Lm_2mj"
         }
@@ -209,24 +177,18 @@
         {
           "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://vz-cdaa3112-e48.b-cdn.net/82681339-b009-4dc4-981b-8cffe011ef4a/playlist.m3u8",
           "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F82681339-b009-4dc4-981b-8cffe011ef4a%2Fplaylist.m3u8"
         },
         {
           "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
           "url": "https://player.abyssplayer.com/tWs6-ehl0",
           "embedUrl": "https://player.abyssplayer.com/tWs6-ehl0"
         },
         {
           "serverName": "[Anoboy] MP4Upload 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://www.mp4upload.com/j530hawj7epu",
           "embedUrl": "https://www.mp4upload.com/embed-j530hawj7epu.html"
         }
@@ -244,24 +206,18 @@
         {
           "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://vz-cdaa3112-e48.b-cdn.net/a2a1308a-6881-4412-8c56-f485f8795a30/playlist.m3u8",
           "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa2a1308a-6881-4412-8c56-f485f8795a30%2Fplaylist.m3u8"
         },
         {
           "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
           "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
           "url": "https://player.abyssplayer.com/pkCUh-c8N",
           "embedUrl": "https://player.abyssplayer.com/pkCUh-c8N"
         },
         {
           "serverName": "[Anoboy] MP4Upload 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://www.mp4upload.com/yq0nvfav57ka",
           "embedUrl": "https://www.mp4upload.com/embed-yq0nvfav57ka.html"
         }
@@ -279,8 +235,6 @@
         {
           "serverName": "[Anoboy] MP4Upload 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://www.mp4upload.com/3fbrx6qgix55",
           "embedUrl": "https://www.mp4upload.com/embed-3fbrx6qgix55.html"
         }
@@ -298,8 +252,6 @@
         {
           "serverName": "[Anoboy] MP4Upload 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://www.mp4upload.com/temqpwip6sxf",
           "embedUrl": "https://www.mp4upload.com/embed-temqpwip6sxf.html"
         }
@@ -317,18 +269,33 @@
         {
           "serverName": "[Anoboy] MP4Upload 1080p FHD",
           "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
           "url": "https://www.mp4upload.com/s0x0vqw368bp",
           "embedUrl": "https://www.mp4upload.com/embed-s0x0vqw368bp.html"
         },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
           "url": "https://www.blogger.com/video.g?token=AD6v5dx-HkzpMbZn9UmKXvW3m62TuqooI8pxdCrBWX3FVfP9VcVMjdyJV5gw717XJeRTeKAuW1lJgaJD6xCx5-W7eWNTH9FyMyEp4Mk8YDip7WRehifoofjJV0Tj9VS73sytcG0jI3s",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx-HkzpMbZn9UmKXvW3m62TuqooI8pxdCrBWX3FVfP9VcVMjdyJV5gw717XJeRTeKAuW1lJgaJD6xCx5-W7eWNTH9FyMyEp4Mk8YDip7WRehifoofjJV0Tj9VS73sytcG0jI3s"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "12 Battle Spirits [Re]: Zekkai no Kuu Episode 12 Subtitle Indonesia Sub December 29, 2026",
+      "duration": "24m",
+      "synopsis": "Battle Spirits [Re] Zekkai no Kuu — 12 Battle Spirits [Re]: Zekkai no Kuu Episode 12 Subtitle Indonesia Sub December 29, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187990-tNyQPmr9TkYi.png",
+      "url": "https://vkspeed.com/embed-1i3dgs6nbm16.html",
+      "embedUrl": "https://vkspeed.com/embed-1i3dgs6nbm16.html",
+      "servers": [
+        {
+          "serverName": "[Auto] Server 1 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://vkspeed.com/embed-1i3dgs6nbm16.html",
+          "embedUrl": "https://vkspeed.com/embed-1i3dgs6nbm16.html"
         }
       ]
     }

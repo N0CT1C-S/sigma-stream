@@ -1,571 +1,555 @@
 {
-  "id": "toumei-na-yoru-ni-kakeru-kimi-to-me-ni-mienai-koi-wo-shita",
-  "title": "Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",
-  "total": 12,
-  "episodes": [
+ "id": "toumei-na-yoru-ni-kakeru-kimi-to-me-ni-mienai-koi-wo-shita",
+ "title": "Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Sebuah Pertemuan",
+   "duration": "24m",
+   "synopsis": "Di sebuah pesta, mahasiswa pendiam Kakeru bertemu dengan seorang wanita muda misterius dan menawan yang tidak dapat melihat.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/mcmbm0qc0TIlO8cHqJSIV4Cxsnp.jpg",
+   "url": "https://www.mp4upload.com/embed-lk7zmlbibatz.html",
+   "embedUrl": "https://www.mp4upload.com/embed-lk7zmlbibatz.html",
+   "servers": [
     {
-      "number": 1.0,
-      "title": "Sebuah Pertemuan",
-      "duration": "24m",
-      "synopsis": "Di sebuah pesta, mahasiswa pendiam Kakeru bertemu dengan seorang wanita muda misterius dan menawan yang tidak dapat melihat.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/mcmbm0qc0TIlO8cHqJSIV4Cxsnp.jpg",
-      "url": "https://www.mp4upload.com/embed-lk7zmlbibatz.html",
-      "embedUrl": "https://www.mp4upload.com/embed-lk7zmlbibatz.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/video/2026/07/episode-154117-2331cbd581ee8a8b.mp4",
-          "embedUrl": "https://storage.animekita.org/video/2026/07/episode-154117-2331cbd581ee8a8b.mp4",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/lk7zmlbibatz",
-          "embedUrl": "https://www.mp4upload.com/embed-lk7zmlbibatz.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/g8r8viy5d86h",
-          "embedUrl": "https://www.mp4upload.com/embed-g8r8viy5d86h.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/9owcstckt9du",
-          "embedUrl": "https://www.mp4upload.com/embed-9owcstckt9du.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy-qw_WX6WgAc672nC7rjSnz0iCU_YuaBGTRMIZIK0m74IoLbeiq6dzco1dkT1mUC4_DaYANT4-7sV1wulMs2Cbai7srz1pwcu2Ww6q3Mq8KP6bcaPGk2eozX8cuYBvetUhO4JD",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy-qw_WX6WgAc672nC7rjSnz0iCU_YuaBGTRMIZIK0m74IoLbeiq6dzco1dkT1mUC4_DaYANT4-7sV1wulMs2Cbai7srz1pwcu2Ww6q3Mq8KP6bcaPGk2eozX8cuYBvetUhO4JD",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/video/2026/07/episode-154117-2331cbd581ee8a8b.mp4",
+     "embedUrl": "https://storage.animekita.org/video/2026/07/episode-154117-2331cbd581ee8a8b.mp4",
+     "label": "720p HD",
+     "bitrate": ""
     },
     {
-      "number": 2.0,
-      "title": "Fuyutsuki Koharu",
-      "duration": "24m",
-      "synopsis": "Kakeru mengajak Koyuki mencoba piano tua dan keduanya menjelajahi perahu layar era Meiji yang dilestarikan di kampus.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/2mMguEL4fzTav8mfx0aaomrLZyQ.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2cc62ecf-b418-4842-8dec-2ae105194e2f%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2cc62ecf-b418-4842-8dec-2ae105194e2f%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/2cc62ecf-b418-4842-8dec-2ae105194e2f/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2cc62ecf-b418-4842-8dec-2ae105194e2f%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/whrsq00wwkm7",
-          "embedUrl": "https://www.mp4upload.com/embed-whrsq00wwkm7.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/v1bjglv9eyi8",
-          "embedUrl": "https://www.mp4upload.com/embed-v1bjglv9eyi8.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/se0beok3mhbe",
-          "embedUrl": "https://www.mp4upload.com/embed-se0beok3mhbe.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxF_DCnWX6pKXmDm4REmpHnQDBV3JCYGiTfX34chuBtcMsn2bOeSF4IcJtJam3IZVnngbJtMengm4eJZRo-22y06U7IWGniOxvtsxYYcgM3cp8xdq3Ubbc9xF-dam-1vdw9onLL",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxF_DCnWX6pKXmDm4REmpHnQDBV3JCYGiTfX34chuBtcMsn2bOeSF4IcJtJam3IZVnngbJtMengm4eJZRo-22y06U7IWGniOxvtsxYYcgM3cp8xdq3Ubbc9xF-dam-1vdw9onLL",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/lk7zmlbibatz",
+     "embedUrl": "https://www.mp4upload.com/embed-lk7zmlbibatz.html",
+     "label": "1080p FHD",
+     "bitrate": ""
     },
     {
-      "number": 3.0,
-      "title": "Penanda Kuning",
-      "duration": "24m",
-      "synopsis": "Kakeru dan Koharu pergi ke karaoke bersama teman-temannya dan memutuskan untuk mengunjungi klub kembang api universitas bersama.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/yZQtgZpukUc3oaISUcEFCyRBfa.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F851213fc-5af0-4212-acaf-cbbbed2bd172%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F851213fc-5af0-4212-acaf-cbbbed2bd172%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/851213fc-5af0-4212-acaf-cbbbed2bd172/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F851213fc-5af0-4212-acaf-cbbbed2bd172%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/4p8msupbsz47",
-          "embedUrl": "https://www.mp4upload.com/embed-4p8msupbsz47.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/r4nr4wiw95tv",
-          "embedUrl": "https://www.mp4upload.com/embed-r4nr4wiw95tv.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/4gngdo6nkjbr",
-          "embedUrl": "https://www.mp4upload.com/embed-4gngdo6nkjbr.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxyQypUYq_0-RTSuQaiL0WoAA5WZAm65MnIl9ErEB5KAW3dUNEk0Tk_5Om2WjlBJMymjA8TRb1Okqf0a8ccZ5bEZBe3YfH6HuAYu5g_aRZ-lgwS8Rchsd-ZffJZQd6VA9GE1YM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxyQypUYq_0-RTSuQaiL0WoAA5WZAm65MnIl9ErEB5KAW3dUNEk0Tk_5Om2WjlBJMymjA8TRb1Okqf0a8ccZ5bEZBe3YfH6HuAYu5g_aRZ-lgwS8Rchsd-ZffJZQd6VA9GE1YM",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/g8r8viy5d86h",
+     "embedUrl": "https://www.mp4upload.com/embed-g8r8viy5d86h.html",
+     "bitrate": "",
+     "label": "720p HD"
     },
     {
-      "number": 4.0,
-      "title": "Kencan Pertama",
-      "duration": "24m",
-      "synopsis": "Kakeru dan Koharu pergi berbelanja kembang api dan kemudian menikmati perjalanan pulang yang sangat santai dengan bus air.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5KPxEWWrXh8LanfqkzovB5cLLcw.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa84f258b-cf24-43ae-8e2c-f093944dcf81%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa84f258b-cf24-43ae-8e2c-f093944dcf81%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a84f258b-cf24-43ae-8e2c-f093944dcf81/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa84f258b-cf24-43ae-8e2c-f093944dcf81%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/lucwy5ge13oi",
-          "embedUrl": "https://www.mp4upload.com/embed-lucwy5ge13oi.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/dv7uru4p5j8w",
-          "embedUrl": "https://www.mp4upload.com/embed-dv7uru4p5j8w.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/7zsgercnq5np",
-          "embedUrl": "https://www.mp4upload.com/embed-7zsgercnq5np.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwsBFW5wMoMWfd6jdswSSkynUe8sCTDA_cZSuzJhyNimdLxhiXyQMh1Ghhq7kIgTgiWWDXO4uJ9hhdBpkrCJCaS-GdfNBMrfd6Sis3a8ZiggXxGkKmcxjMcyGrKjsoKGzG16ADr",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwsBFW5wMoMWfd6jdswSSkynUe8sCTDA_cZSuzJhyNimdLxhiXyQMh1Ghhq7kIgTgiWWDXO4uJ9hhdBpkrCJCaS-GdfNBMrfd6Sis3a8ZiggXxGkKmcxjMcyGrKjsoKGzG16ADr",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/9owcstckt9du",
+     "embedUrl": "https://www.mp4upload.com/embed-9owcstckt9du.html",
+     "bitrate": "",
+     "label": "480p SD"
     },
     {
-      "number": 5.0,
-      "title": "Kembang Api Udara",
-      "duration": "24m",
-      "synopsis": "Kakeru dan teman sekamarnya Narumi berkesempatan mengajak Koharu dan Yuko naik perahu pemotong kampus.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/9G67bDkf8clM3HT0iwsbwwZFIEw.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faa0b1250-219b-4355-ac37-195aa1d4187f%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faa0b1250-219b-4355-ac37-195aa1d4187f%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/aa0b1250-219b-4355-ac37-195aa1d4187f/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faa0b1250-219b-4355-ac37-195aa1d4187f%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/zfckqzp83goe",
-          "embedUrl": "https://www.mp4upload.com/embed-zfckqzp83goe.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/drkfhitstuqc",
-          "embedUrl": "https://www.mp4upload.com/embed-drkfhitstuqc.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/8dgln3r61hst",
-          "embedUrl": "https://www.mp4upload.com/embed-8dgln3r61hst.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxO7q5YVed5zI7nXNIKFKs8HNSMZnO-FzeKFS9s50VidAvJS23oh8EaaPtkozc0zMKu83JubIY9MTqaFzyiKgCa-j831e2esjcJaL2hbV41Bz2utw5d4NCnAhmNp9qDCyrRdxI",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxO7q5YVed5zI7nXNIKFKs8HNSMZnO-FzeKFS9s50VidAvJS23oh8EaaPtkozc0zMKu83JubIY9MTqaFzyiKgCa-j831e2esjcJaL2hbV41Bz2utw5d4NCnAhmNp9qDCyrRdxI",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 6.0,
-      "title": "Kursi Teras Kosong",
-      "duration": "24m",
-      "synopsis": "Kakeru berbagi momen intim dengan Koharu dan kemudian meminta nasihat Narumi dan Hayase tentang cara melanjutkan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/AnUauaDMJVp0S9P7bEdA8Mwwy8J.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2ea292a0-e6db-4184-8d70-5287063aa70c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2ea292a0-e6db-4184-8d70-5287063aa70c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/2ea292a0-e6db-4184-8d70-5287063aa70c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2ea292a0-e6db-4184-8d70-5287063aa70c%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/w3hl5dupt6kw",
-          "embedUrl": "https://www.mp4upload.com/embed-w3hl5dupt6kw.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/tcrwd0cbgkud",
-          "embedUrl": "https://www.mp4upload.com/embed-tcrwd0cbgkud.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/ae2t2buo7kvd",
-          "embedUrl": "https://www.mp4upload.com/embed-ae2t2buo7kvd.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzzkrg7n-mc2eGB9lpJoa5Tm2S4md01qSkYcGPkqa5KMJFpyl2biIe8_vrmbBi-_SVwziRmL2Umr5x7owCzH9ekub6a5y4gDk7pCkCMC8OhCXm4atMqdOcTX3H8N8mW57oGa7Tx",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzzkrg7n-mc2eGB9lpJoa5Tm2S4md01qSkYcGPkqa5KMJFpyl2biIe8_vrmbBi-_SVwziRmL2Umr5x7owCzH9ekub6a5y4gDk7pCkCMC8OhCXm4atMqdOcTX3H8N8mW57oGa7Tx",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 7.0,
-      "title": "Transparan",
-      "duration": "24m",
-      "synopsis": "Setelah Koharu menghilang selama seminggu, Kakeru dan Yuko mendapat petunjuk tentang keberadaannya dan berlari mencarinya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/tHhR6iLorsoIzcBKh0esnztAQk8.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faf6ed6d1-848d-45a3-80cd-dfa22813f401%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faf6ed6d1-848d-45a3-80cd-dfa22813f401%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/af6ed6d1-848d-45a3-80cd-dfa22813f401/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faf6ed6d1-848d-45a3-80cd-dfa22813f401%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/bqv9652q8jdl",
-          "embedUrl": "https://www.mp4upload.com/embed-bqv9652q8jdl.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/thbkyr3kfltj",
-          "embedUrl": "https://www.mp4upload.com/embed-thbkyr3kfltj.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/eljdjezzz9u2",
-          "embedUrl": "https://www.mp4upload.com/embed-eljdjezzz9u2.html",
-          "bitrate": "",
-          "label": "480p SD"
-        }
-      ]
-    },
-    {
-      "number": 8.0,
-      "title": "Kepedihan Cinta",
-      "duration": "24m",
-      "synopsis": "Berharap bisa menghabiskan waktu bersama Koharu, Kakeru dan teman-temannya memutuskan untuk menjadi sukarelawan di rumah sakit tempat dia menginap.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/dHgD0qA1twrcxDRaS6NyDI855H3.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F765a8964-0e85-443c-8184-a88d22e601ed%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F765a8964-0e85-443c-8184-a88d22e601ed%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/765a8964-0e85-443c-8184-a88d22e601ed/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F765a8964-0e85-443c-8184-a88d22e601ed%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/nr10dhfmeguj",
-          "embedUrl": "https://www.mp4upload.com/embed-nr10dhfmeguj.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/qfrraecidsjr",
-          "embedUrl": "https://www.mp4upload.com/embed-qfrraecidsjr.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/zdhh9rl2garp",
-          "embedUrl": "https://www.mp4upload.com/embed-zdhh9rl2garp.html",
-          "label": "480p SD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 9.0,
-      "title": "Sendiri",
-      "duration": "24m",
-      "synopsis": "Masih menjadi sukarelawan di rumah sakit, Kakeru mengetahui lebih banyak tentang penyakit Koharu dan kebetulan bertemu dengan ibunya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5Hz8BydIhjyofRhTMETFpyoSt6O.jpg",
-      "url": "https://www.mp4upload.com/embed-qq6iotyjv7b9.html",
-      "embedUrl": "https://www.mp4upload.com/embed-qq6iotyjv7b9.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/p0xkntx2olxw",
-          "embedUrl": "https://www.mp4upload.com/embed-p0xkntx2olxw.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/4kou4xdk6mx6",
-          "embedUrl": "https://www.mp4upload.com/embed-4kou4xdk6mx6.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/qq6iotyjv7b9",
-          "embedUrl": "https://www.mp4upload.com/embed-qq6iotyjv7b9.html",
-          "label": "480p SD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 10.0,
-      "title": "Tetaplah di sisinya",
-      "duration": "24m",
-      "synopsis": "Kakeru menemani Koharu melewati suka dan duka sementara Yuko memimpin persiapan pertunjukan kembang api.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/g2ekLKT3UpK1LNdW4SIHJBqoWrt.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F939c2515-6a70-4153-b2be-463e94fcb4aa%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F939c2515-6a70-4153-b2be-463e94fcb4aa%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/939c2515-6a70-4153-b2be-463e94fcb4aa/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F939c2515-6a70-4153-b2be-463e94fcb4aa%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/wj5obwdjriys",
-          "embedUrl": "https://www.mp4upload.com/embed-wj5obwdjriys.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/3plt14nk0cqk",
-          "embedUrl": "https://www.mp4upload.com/embed-3plt14nk0cqk.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/3qzqz9hg7318",
-          "embedUrl": "https://www.mp4upload.com/embed-3qzqz9hg7318.html",
-          "bitrate": "",
-          "label": "480p SD"
-        }
-      ]
-    },
-    {
-      "number": 11.0,
-      "title": "Sorano Kakeru",
-      "duration": "24m",
-      "synopsis": "Menjelang acara kembang api, Koharu terus berupaya selangkah demi selangkah untuk mendapatkan kembali sebagian kekuatannya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/cRbhLsxtsSYGo4WBtNFtIEanzfM.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e544302-75f8-49d3-91d6-423fbcb05c58%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e544302-75f8-49d3-91d6-423fbcb05c58%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/7e544302-75f8-49d3-91d6-423fbcb05c58/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e544302-75f8-49d3-91d6-423fbcb05c58%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/j5ck46u9c6r1",
-          "embedUrl": "https://www.mp4upload.com/embed-j5ck46u9c6r1.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/ft70o8ed07kn",
-          "embedUrl": "https://www.mp4upload.com/embed-ft70o8ed07kn.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/mnh3ra1fn3j5",
-          "embedUrl": "https://www.mp4upload.com/embed-mnh3ra1fn3j5.html",
-          "label": "480p SD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 12.0,
-      "title": "Kenangan Seumur Hidup",
-      "duration": "24m",
-      "synopsis": "Kakeru dan Koharu menikmati momen terakhir mereka bersama sebelum dia dipindahkan ke rumah sakit baru di Hokkaido.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/jPjAxsI4FWDgFcNwJrGaE1TSJmZ.jpg",
-      "url": "https://www.mp4upload.com/embed-tajmycy8a4qc.html",
-      "embedUrl": "https://www.mp4upload.com/embed-tajmycy8a4qc.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "url": "https://playernontonku.my.id/e/wtgvd7cv2e6y",
-          "embedUrl": "https://playernontonku.my.id/e/wtgvd7cv2e6y",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "url": "https://playernontonku.my.id/e/t4u55ck4zyil",
-          "embedUrl": "https://playernontonku.my.id/e/t4u55ck4zyil",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/tajmycy8a4qc",
-          "embedUrl": "https://www.mp4upload.com/embed-tajmycy8a4qc.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/ve9c0tb6sbwe",
-          "embedUrl": "https://www.mp4upload.com/embed-ve9c0tb6sbwe.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/nyqx0np0xmkw",
-          "embedUrl": "https://www.mp4upload.com/embed-nyqx0np0xmkw.html",
-          "label": "480p SD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy-qw_WX6WgAc672nC7rjSnz0iCU_YuaBGTRMIZIK0m74IoLbeiq6dzco1dkT1mUC4_DaYANT4-7sV1wulMs2Cbai7srz1pwcu2Ww6q3Mq8KP6bcaPGk2eozX8cuYBvetUhO4JD",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy-qw_WX6WgAc672nC7rjSnz0iCU_YuaBGTRMIZIK0m74IoLbeiq6dzco1dkT1mUC4_DaYANT4-7sV1wulMs2Cbai7srz1pwcu2Ww6q3Mq8KP6bcaPGk2eozX8cuYBvetUhO4JD",
+     "bitrate": "",
+     "label": "720p HD"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Fuyutsuki Koharu",
+   "duration": "24m",
+   "synopsis": "Kakeru mengajak Koyuki mencoba piano tua dan keduanya menjelajahi perahu layar era Meiji yang dilestarikan di kampus.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/2mMguEL4fzTav8mfx0aaomrLZyQ.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2cc62ecf-b418-4842-8dec-2ae105194e2f%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2cc62ecf-b418-4842-8dec-2ae105194e2f%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/2cc62ecf-b418-4842-8dec-2ae105194e2f/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2cc62ecf-b418-4842-8dec-2ae105194e2f%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/whrsq00wwkm7",
+     "embedUrl": "https://www.mp4upload.com/embed-whrsq00wwkm7.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/v1bjglv9eyi8",
+     "embedUrl": "https://www.mp4upload.com/embed-v1bjglv9eyi8.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/se0beok3mhbe",
+     "embedUrl": "https://www.mp4upload.com/embed-se0beok3mhbe.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxF_DCnWX6pKXmDm4REmpHnQDBV3JCYGiTfX34chuBtcMsn2bOeSF4IcJtJam3IZVnngbJtMengm4eJZRo-22y06U7IWGniOxvtsxYYcgM3cp8xdq3Ubbc9xF-dam-1vdw9onLL",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxF_DCnWX6pKXmDm4REmpHnQDBV3JCYGiTfX34chuBtcMsn2bOeSF4IcJtJam3IZVnngbJtMengm4eJZRo-22y06U7IWGniOxvtsxYYcgM3cp8xdq3Ubbc9xF-dam-1vdw9onLL",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Penanda Kuning",
+   "duration": "24m",
+   "synopsis": "Kakeru dan Koharu pergi ke karaoke bersama teman-temannya dan memutuskan untuk mengunjungi klub kembang api universitas bersama.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/yZQtgZpukUc3oaISUcEFCyRBfa.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F851213fc-5af0-4212-acaf-cbbbed2bd172%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F851213fc-5af0-4212-acaf-cbbbed2bd172%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/851213fc-5af0-4212-acaf-cbbbed2bd172/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F851213fc-5af0-4212-acaf-cbbbed2bd172%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/4p8msupbsz47",
+     "embedUrl": "https://www.mp4upload.com/embed-4p8msupbsz47.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/r4nr4wiw95tv",
+     "embedUrl": "https://www.mp4upload.com/embed-r4nr4wiw95tv.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/4gngdo6nkjbr",
+     "embedUrl": "https://www.mp4upload.com/embed-4gngdo6nkjbr.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxyQypUYq_0-RTSuQaiL0WoAA5WZAm65MnIl9ErEB5KAW3dUNEk0Tk_5Om2WjlBJMymjA8TRb1Okqf0a8ccZ5bEZBe3YfH6HuAYu5g_aRZ-lgwS8Rchsd-ZffJZQd6VA9GE1YM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxyQypUYq_0-RTSuQaiL0WoAA5WZAm65MnIl9ErEB5KAW3dUNEk0Tk_5Om2WjlBJMymjA8TRb1Okqf0a8ccZ5bEZBe3YfH6HuAYu5g_aRZ-lgwS8Rchsd-ZffJZQd6VA9GE1YM",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Kencan Pertama",
+   "duration": "24m",
+   "synopsis": "Kakeru dan Koharu pergi berbelanja kembang api dan kemudian menikmati perjalanan pulang yang sangat santai dengan bus air.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5KPxEWWrXh8LanfqkzovB5cLLcw.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa84f258b-cf24-43ae-8e2c-f093944dcf81%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa84f258b-cf24-43ae-8e2c-f093944dcf81%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a84f258b-cf24-43ae-8e2c-f093944dcf81/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa84f258b-cf24-43ae-8e2c-f093944dcf81%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/lucwy5ge13oi",
+     "embedUrl": "https://www.mp4upload.com/embed-lucwy5ge13oi.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/dv7uru4p5j8w",
+     "embedUrl": "https://www.mp4upload.com/embed-dv7uru4p5j8w.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/7zsgercnq5np",
+     "embedUrl": "https://www.mp4upload.com/embed-7zsgercnq5np.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwsBFW5wMoMWfd6jdswSSkynUe8sCTDA_cZSuzJhyNimdLxhiXyQMh1Ghhq7kIgTgiWWDXO4uJ9hhdBpkrCJCaS-GdfNBMrfd6Sis3a8ZiggXxGkKmcxjMcyGrKjsoKGzG16ADr",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwsBFW5wMoMWfd6jdswSSkynUe8sCTDA_cZSuzJhyNimdLxhiXyQMh1Ghhq7kIgTgiWWDXO4uJ9hhdBpkrCJCaS-GdfNBMrfd6Sis3a8ZiggXxGkKmcxjMcyGrKjsoKGzG16ADr",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Kembang Api Udara",
+   "duration": "24m",
+   "synopsis": "Kakeru dan teman sekamarnya Narumi berkesempatan mengajak Koharu dan Yuko naik perahu pemotong kampus.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/9G67bDkf8clM3HT0iwsbwwZFIEw.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faa0b1250-219b-4355-ac37-195aa1d4187f%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faa0b1250-219b-4355-ac37-195aa1d4187f%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/aa0b1250-219b-4355-ac37-195aa1d4187f/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faa0b1250-219b-4355-ac37-195aa1d4187f%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/zfckqzp83goe",
+     "embedUrl": "https://www.mp4upload.com/embed-zfckqzp83goe.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/drkfhitstuqc",
+     "embedUrl": "https://www.mp4upload.com/embed-drkfhitstuqc.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/8dgln3r61hst",
+     "embedUrl": "https://www.mp4upload.com/embed-8dgln3r61hst.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxO7q5YVed5zI7nXNIKFKs8HNSMZnO-FzeKFS9s50VidAvJS23oh8EaaPtkozc0zMKu83JubIY9MTqaFzyiKgCa-j831e2esjcJaL2hbV41Bz2utw5d4NCnAhmNp9qDCyrRdxI",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxO7q5YVed5zI7nXNIKFKs8HNSMZnO-FzeKFS9s50VidAvJS23oh8EaaPtkozc0zMKu83JubIY9MTqaFzyiKgCa-j831e2esjcJaL2hbV41Bz2utw5d4NCnAhmNp9qDCyrRdxI",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Kursi Teras Kosong",
+   "duration": "24m",
+   "synopsis": "Kakeru berbagi momen intim dengan Koharu dan kemudian meminta nasihat Narumi dan Hayase tentang cara melanjutkan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/AnUauaDMJVp0S9P7bEdA8Mwwy8J.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2ea292a0-e6db-4184-8d70-5287063aa70c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2ea292a0-e6db-4184-8d70-5287063aa70c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/2ea292a0-e6db-4184-8d70-5287063aa70c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2ea292a0-e6db-4184-8d70-5287063aa70c%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/w3hl5dupt6kw",
+     "embedUrl": "https://www.mp4upload.com/embed-w3hl5dupt6kw.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/tcrwd0cbgkud",
+     "embedUrl": "https://www.mp4upload.com/embed-tcrwd0cbgkud.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/ae2t2buo7kvd",
+     "embedUrl": "https://www.mp4upload.com/embed-ae2t2buo7kvd.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzzkrg7n-mc2eGB9lpJoa5Tm2S4md01qSkYcGPkqa5KMJFpyl2biIe8_vrmbBi-_SVwziRmL2Umr5x7owCzH9ekub6a5y4gDk7pCkCMC8OhCXm4atMqdOcTX3H8N8mW57oGa7Tx",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzzkrg7n-mc2eGB9lpJoa5Tm2S4md01qSkYcGPkqa5KMJFpyl2biIe8_vrmbBi-_SVwziRmL2Umr5x7owCzH9ekub6a5y4gDk7pCkCMC8OhCXm4atMqdOcTX3H8N8mW57oGa7Tx",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Transparan",
+   "duration": "24m",
+   "synopsis": "Setelah Koharu menghilang selama seminggu, Kakeru dan Yuko mendapat petunjuk tentang keberadaannya dan berlari mencarinya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/tHhR6iLorsoIzcBKh0esnztAQk8.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faf6ed6d1-848d-45a3-80cd-dfa22813f401%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faf6ed6d1-848d-45a3-80cd-dfa22813f401%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/af6ed6d1-848d-45a3-80cd-dfa22813f401/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faf6ed6d1-848d-45a3-80cd-dfa22813f401%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/bqv9652q8jdl",
+     "embedUrl": "https://www.mp4upload.com/embed-bqv9652q8jdl.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/thbkyr3kfltj",
+     "embedUrl": "https://www.mp4upload.com/embed-thbkyr3kfltj.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/eljdjezzz9u2",
+     "embedUrl": "https://www.mp4upload.com/embed-eljdjezzz9u2.html",
+     "bitrate": "",
+     "label": "480p SD"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Kepedihan Cinta",
+   "duration": "24m",
+   "synopsis": "Berharap bisa menghabiskan waktu bersama Koharu, Kakeru dan teman-temannya memutuskan untuk menjadi sukarelawan di rumah sakit tempat dia menginap.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/dHgD0qA1twrcxDRaS6NyDI855H3.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F765a8964-0e85-443c-8184-a88d22e601ed%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F765a8964-0e85-443c-8184-a88d22e601ed%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/765a8964-0e85-443c-8184-a88d22e601ed/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F765a8964-0e85-443c-8184-a88d22e601ed%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/nr10dhfmeguj",
+     "embedUrl": "https://www.mp4upload.com/embed-nr10dhfmeguj.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/qfrraecidsjr",
+     "embedUrl": "https://www.mp4upload.com/embed-qfrraecidsjr.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/zdhh9rl2garp",
+     "embedUrl": "https://www.mp4upload.com/embed-zdhh9rl2garp.html",
+     "label": "480p SD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Sendiri",
+   "duration": "24m",
+   "synopsis": "Masih menjadi sukarelawan di rumah sakit, Kakeru mengetahui lebih banyak tentang penyakit Koharu dan kebetulan bertemu dengan ibunya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5Hz8BydIhjyofRhTMETFpyoSt6O.jpg",
+   "url": "https://www.mp4upload.com/embed-qq6iotyjv7b9.html",
+   "embedUrl": "https://www.mp4upload.com/embed-qq6iotyjv7b9.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/p0xkntx2olxw",
+     "embedUrl": "https://www.mp4upload.com/embed-p0xkntx2olxw.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/4kou4xdk6mx6",
+     "embedUrl": "https://www.mp4upload.com/embed-4kou4xdk6mx6.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/qq6iotyjv7b9",
+     "embedUrl": "https://www.mp4upload.com/embed-qq6iotyjv7b9.html",
+     "label": "480p SD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Tetaplah di sisinya",
+   "duration": "24m",
+   "synopsis": "Kakeru menemani Koharu melewati suka dan duka sementara Yuko memimpin persiapan pertunjukan kembang api.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/g2ekLKT3UpK1LNdW4SIHJBqoWrt.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F939c2515-6a70-4153-b2be-463e94fcb4aa%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F939c2515-6a70-4153-b2be-463e94fcb4aa%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/939c2515-6a70-4153-b2be-463e94fcb4aa/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F939c2515-6a70-4153-b2be-463e94fcb4aa%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/wj5obwdjriys",
+     "embedUrl": "https://www.mp4upload.com/embed-wj5obwdjriys.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/3plt14nk0cqk",
+     "embedUrl": "https://www.mp4upload.com/embed-3plt14nk0cqk.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/3qzqz9hg7318",
+     "embedUrl": "https://www.mp4upload.com/embed-3qzqz9hg7318.html",
+     "bitrate": "",
+     "label": "480p SD"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Sorano Kakeru",
+   "duration": "24m",
+   "synopsis": "Menjelang acara kembang api, Koharu terus berupaya selangkah demi selangkah untuk mendapatkan kembali sebagian kekuatannya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/cRbhLsxtsSYGo4WBtNFtIEanzfM.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e544302-75f8-49d3-91d6-423fbcb05c58%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e544302-75f8-49d3-91d6-423fbcb05c58%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/7e544302-75f8-49d3-91d6-423fbcb05c58/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e544302-75f8-49d3-91d6-423fbcb05c58%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/j5ck46u9c6r1",
+     "embedUrl": "https://www.mp4upload.com/embed-j5ck46u9c6r1.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/ft70o8ed07kn",
+     "embedUrl": "https://www.mp4upload.com/embed-ft70o8ed07kn.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/mnh3ra1fn3j5",
+     "embedUrl": "https://www.mp4upload.com/embed-mnh3ra1fn3j5.html",
+     "label": "480p SD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Kenangan Seumur Hidup",
+   "duration": "24m",
+   "synopsis": "Kakeru dan Koharu menikmati momen terakhir mereka bersama sebelum dia dipindahkan ke rumah sakit baru di Hokkaido.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/jPjAxsI4FWDgFcNwJrGaE1TSJmZ.jpg",
+   "url": "https://www.mp4upload.com/embed-tajmycy8a4qc.html",
+   "embedUrl": "https://www.mp4upload.com/embed-tajmycy8a4qc.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/tajmycy8a4qc",
+     "embedUrl": "https://www.mp4upload.com/embed-tajmycy8a4qc.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/ve9c0tb6sbwe",
+     "embedUrl": "https://www.mp4upload.com/embed-ve9c0tb6sbwe.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/nyqx0np0xmkw",
+     "embedUrl": "https://www.mp4upload.com/embed-nyqx0np0xmkw.html",
+     "label": "480p SD",
+     "bitrate": ""
+    }
+   ]
+  }
+ ]
 }

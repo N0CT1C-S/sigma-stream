@@ -1,539 +1,403 @@
 {
-  "id": "omae-gotoki-ga-maou-ni-kateru-to-omouna",
-  "title": "Omae Gotoki ga Maou ni Kateru to Omouna",
-  "total": 12,
-  "episodes": [
+ "id": "omae-gotoki-ga-maou-ni-kateru-to-omouna",
+ "title": "Omae Gotoki ga Maou ni Kateru to Omouna",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Awal dan Akhir",
+   "duration": "23m",
+   "synopsis": "Perjalanan Flum Apricot dimulai dengan awal yang buruk saat ia berubah dari pahlawan menjadi nol.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/oHs4GdG4ZTRAknvqeA8Z9OrPOol.jpg",
+   "url": "https://www.mp4upload.com/embed-382nu0b3xsun.html",
+   "embedUrl": "https://www.mp4upload.com/embed-382nu0b3xsun.html",
+   "servers": [
     {
-      "number": 1,
-      "title": "Awal dan Akhir",
-      "duration": "23m",
-      "synopsis": "Perjalanan Flum Apricot dimulai dengan awal yang buruk saat ia berubah dari pahlawan menjadi nol.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/oHs4GdG4ZTRAknvqeA8Z9OrPOol.jpg",
-      "url": "https://www.mp4upload.com/embed-382nu0b3xsun.html",
-      "embedUrl": "https://www.mp4upload.com/embed-382nu0b3xsun.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/1325-1767896522276.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/1325-1767896522276.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/731f-1767896552310.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/731f-1767896552310.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/382nu0b3xsun",
-          "embedUrl": "https://www.mp4upload.com/embed-382nu0b3xsun.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/xizcwlgt4ddz",
-          "embedUrl": "https://www.mp4upload.com/embed-xizcwlgt4ddz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/i7odiq7x4no9",
-          "embedUrl": "https://www.mp4upload.com/embed-i7odiq7x4no9.html"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/1325-1767896522276.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/1325-1767896522276.mp4"
     },
     {
-      "number": 2,
-      "title": "Kebetulan dan Takdir",
-      "duration": "23m",
-      "synopsis": "Flum berangkat mencari manusia serigala dari permintaan pekerjaan, tapi dia menemukan lebih dari yang dia duga.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/AgeoZyq5ml0tbvJx7ujOARdJ7Y1.jpg",
-      "url": "https://www.mp4upload.com/embed-t3k7lnb2pnt1.html",
-      "embedUrl": "https://www.mp4upload.com/embed-t3k7lnb2pnt1.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/1b2b-1768500078604.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/1b2b-1768500078604.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/aa7d-1768500356430.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/aa7d-1768500356430.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/t3k7lnb2pnt1",
-          "embedUrl": "https://www.mp4upload.com/embed-t3k7lnb2pnt1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ic0rliks92fr",
-          "embedUrl": "https://www.mp4upload.com/embed-ic0rliks92fr.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/m1tkff2di88x",
-          "embedUrl": "https://www.mp4upload.com/embed-m1tkff2di88x.html"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/731f-1767896552310.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/731f-1767896552310.mp4"
     },
     {
-      "number": 3,
-      "title": "Kemurnian dan Korupsi",
-      "duration": "23m",
-      "synopsis": "Flum membantu pria bermasalah dan mendapat permintaan pekerjaan tak terduga.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/xPiyNaGOFYn8DO0F0sn1fg23HyW.jpg",
-      "url": "https://www.mp4upload.com/embed-6hdgfsa6mecl.html",
-      "embedUrl": "https://www.mp4upload.com/embed-6hdgfsa6mecl.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/e3ed-1769105882093.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/e3ed-1769105882093.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6hdgfsa6mecl",
-          "embedUrl": "https://www.mp4upload.com/embed-6hdgfsa6mecl.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1ns3igpwjc1p",
-          "embedUrl": "https://www.mp4upload.com/embed-1ns3igpwjc1p.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/a6queowwjwgp",
-          "embedUrl": "https://www.mp4upload.com/embed-a6queowwjwgp.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/382nu0b3xsun",
+     "embedUrl": "https://www.mp4upload.com/embed-382nu0b3xsun.html"
     },
     {
-      "number": 4,
-      "title": "Kegelapan dan Cahaya",
-      "duration": "23m",
-      "synopsis": "Flum dan Sara, dalam pelarian dari binatang itu, menemukan reruntuhan bawah tanah yang teduh.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qUIWRCICGSy7bafGOQ3rUPllM34.jpg",
-      "url": "https://www.mp4upload.com/embed-lm0o6hsvnnzw.html",
-      "embedUrl": "https://www.mp4upload.com/embed-lm0o6hsvnnzw.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/3043-1769734504836.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/3043-1769734504836.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lm0o6hsvnnzw",
-          "embedUrl": "https://www.mp4upload.com/embed-lm0o6hsvnnzw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/31mhepzanvkw",
-          "embedUrl": "https://www.mp4upload.com/embed-31mhepzanvkw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qm846t0y6ck4",
-          "embedUrl": "https://www.mp4upload.com/embed-qm846t0y6ck4.html"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "Kekejaman dan Persahabatan",
-      "duration": "23m",
-      "synopsis": "Apa yang Flum dan Sara temukan saat mereka kembali dari gua?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/4uWVsOHLxrMx0gp1vYfXpa5fPUx.jpg",
-      "url": "https://www.mp4upload.com/embed-y35bqq1bp8aq.html",
-      "embedUrl": "https://www.mp4upload.com/embed-y35bqq1bp8aq.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/dde2-1770314983884.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/dde2-1770314983884.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/y35bqq1bp8aq",
-          "embedUrl": "https://www.mp4upload.com/embed-y35bqq1bp8aq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/uew9uvqtorh4",
-          "embedUrl": "https://www.mp4upload.com/embed-uew9uvqtorh4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2lpr32cy1za4",
-          "embedUrl": "https://www.mp4upload.com/embed-2lpr32cy1za4.html"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Kehidupan Biasa",
-      "duration": "23m",
-      "synopsis": "Kini setelah kembali ke ibu kota, Flum mulai terbiasa dengan keadaan kehidupan barunya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/nUUiIwMGktAze8lzG44G1ETCqwh.jpg",
-      "url": "https://www.mp4upload.com/embed-osf23s2zf8mu.html",
-      "embedUrl": "https://www.mp4upload.com/embed-osf23s2zf8mu.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/56aa-1770917609375.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/56aa-1770917609375.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/osf23s2zf8mu",
-          "embedUrl": "https://www.mp4upload.com/embed-osf23s2zf8mu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1dco0wb0dpff",
-          "embedUrl": "https://www.mp4upload.com/embed-1dco0wb0dpff.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3hh9pxk047ni",
-          "embedUrl": "https://www.mp4upload.com/embed-3hh9pxk047ni.html"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Pertemuan dan Perpisahan",
-      "duration": "23m",
-      "synopsis": "Flum mendapat masalah saat melawan geng Dein dan penjaga korup.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/vAFOgjim3fgdXp1f35TDcqrcusJ.jpg",
-      "url": "https://www.mp4upload.com/embed-2opetrbfy95k.html",
-      "embedUrl": "https://www.mp4upload.com/embed-2opetrbfy95k.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/ca8f-1771522180608.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/ca8f-1771522180608.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2opetrbfy95k",
-          "embedUrl": "https://www.mp4upload.com/embed-2opetrbfy95k.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qzm34g1bd1v0",
-          "embedUrl": "https://www.mp4upload.com/embed-qzm34g1bd1v0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7ugke7nkvvwc",
-          "embedUrl": "https://www.mp4upload.com/embed-7ugke7nkvvwc.html"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Tunas dan Layu",
-      "duration": "23m",
-      "synopsis": "Geng tersebut mencoba mempelajari lebih lanjut tentang gadis buta dengan amnesia yang tiba-tiba mereka alami.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/8SZehazq0Ugjjf2v4f6hQ1yswHz.jpg",
-      "url": "https://www.mp4upload.com/embed-a6tyeonezhmy.html",
-      "embedUrl": "https://www.mp4upload.com/embed-a6tyeonezhmy.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/dbef-1772127442216.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/dbef-1772127442216.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/a6tyeonezhmy",
-          "embedUrl": "https://www.mp4upload.com/embed-a6tyeonezhmy.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/akf21amdzl1l",
-          "embedUrl": "https://www.mp4upload.com/embed-akf21amdzl1l.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3vwe0jjmqmrd",
-          "embedUrl": "https://www.mp4upload.com/embed-3vwe0jjmqmrd.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Kesendirian dan Keluarga",
-      "duration": "23m",
-      "synopsis": "Ed, Johnny, Maria, dan Sara tumbuh bersama seperti keluarga, dan mereka menganggap diri mereka saudara kandung.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/tAt9Frif99eRCy3hVfriX4UUd2I.jpg",
-      "url": "https://www.mp4upload.com/embed-j26wf3hjs8cx.html",
-      "embedUrl": "https://www.mp4upload.com/embed-j26wf3hjs8cx.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/aa50-1772732369826.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/aa50-1772732369826.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/j26wf3hjs8cx",
-          "embedUrl": "https://www.mp4upload.com/embed-j26wf3hjs8cx.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lulwts8rzs1z",
-          "embedUrl": "https://www.mp4upload.com/embed-lulwts8rzs1z.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2932j5psbxrf",
-          "embedUrl": "https://www.mp4upload.com/embed-2932j5psbxrf.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Kebenaran dan Realitas",
-      "duration": "23m",
-      "synopsis": "Flum mengetahui bahwa beberapa temannya telah menghilang dan menyalahkan dirinya sendiri karena membuat mereka mendapat masalah.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qoSDyJObdo2WHOi42GKk57TJo0q.jpg",
-      "url": "https://www.mp4upload.com/embed-sb81ix2ia8o4.html",
-      "embedUrl": "https://www.mp4upload.com/embed-sb81ix2ia8o4.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/80fb-1773341426695.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/80fb-1773341426695.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sb81ix2ia8o4",
-          "embedUrl": "https://www.mp4upload.com/embed-sb81ix2ia8o4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qhs51u2rutks",
-          "embedUrl": "https://www.mp4upload.com/embed-qhs51u2rutks.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0vjw7x45nqfd",
-          "embedUrl": "https://www.mp4upload.com/embed-0vjw7x45nqfd.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Milikmu dan Flum",
-      "duration": "23m",
-      "synopsis": "Flum kesulitan menerima keadaan yang dialami Ink, dan Dein muncul untuk memperumit masalah.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/nrXYhQoJGAuMPBRTmsGAPoVnXo3.jpg",
-      "url": "https://www.mp4upload.com/embed-u59nmkqvqyt7.html",
-      "embedUrl": "https://www.mp4upload.com/embed-u59nmkqvqyt7.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/d452-1773944685955.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/d452-1773944685955.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/u59nmkqvqyt7",
-          "embedUrl": "https://www.mp4upload.com/embed-u59nmkqvqyt7.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2nzb905gdpdu",
-          "embedUrl": "https://www.mp4upload.com/embed-2nzb905gdpdu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8ac5iq7znvc4",
-          "embedUrl": "https://www.mp4upload.com/embed-8ac5iq7znvc4.html"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Akhir dan Awal",
-      "duration": "23m",
-      "synopsis": "Setelah Dein diurus, Flum melanjutkan menyelamatkan Milkit.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/t2HeyeIjoQdP7f6vFHFQT3e7voh.jpg",
-      "url": "https://www.mp4upload.com/embed-vaffer1ex26g.html",
-      "embedUrl": "https://www.mp4upload.com/embed-vaffer1ex26g.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/ccb4-1774551965023.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/ccb4-1774551965023.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vaffer1ex26g",
-          "embedUrl": "https://www.mp4upload.com/embed-vaffer1ex26g.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/64j7u6a15jcx",
-          "embedUrl": "https://www.mp4upload.com/embed-64j7u6a15jcx.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vf4qk22zwbf8",
-          "embedUrl": "https://www.mp4upload.com/embed-vf4qk22zwbf8.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/xizcwlgt4ddz",
+     "embedUrl": "https://www.mp4upload.com/embed-xizcwlgt4ddz.html"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Kebetulan dan Takdir",
+   "duration": "23m",
+   "synopsis": "Flum berangkat mencari manusia serigala dari permintaan pekerjaan, tapi dia menemukan lebih dari yang dia duga.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/AgeoZyq5ml0tbvJx7ujOARdJ7Y1.jpg",
+   "url": "https://www.mp4upload.com/embed-t3k7lnb2pnt1.html",
+   "embedUrl": "https://www.mp4upload.com/embed-t3k7lnb2pnt1.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/1b2b-1768500078604.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/1b2b-1768500078604.mp4"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/aa7d-1768500356430.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/aa7d-1768500356430.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ic0rliks92fr",
+     "embedUrl": "https://www.mp4upload.com/embed-ic0rliks92fr.html"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Kemurnian dan Korupsi",
+   "duration": "23m",
+   "synopsis": "Flum membantu pria bermasalah dan mendapat permintaan pekerjaan tak terduga.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/xPiyNaGOFYn8DO0F0sn1fg23HyW.jpg",
+   "url": "https://www.mp4upload.com/embed-6hdgfsa6mecl.html",
+   "embedUrl": "https://www.mp4upload.com/embed-6hdgfsa6mecl.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/e3ed-1769105882093.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/e3ed-1769105882093.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1ns3igpwjc1p",
+     "embedUrl": "https://www.mp4upload.com/embed-1ns3igpwjc1p.html"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Kegelapan dan Cahaya",
+   "duration": "23m",
+   "synopsis": "Flum dan Sara, dalam pelarian dari binatang itu, menemukan reruntuhan bawah tanah yang teduh.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qUIWRCICGSy7bafGOQ3rUPllM34.jpg",
+   "url": "https://www.mp4upload.com/embed-lm0o6hsvnnzw.html",
+   "embedUrl": "https://www.mp4upload.com/embed-lm0o6hsvnnzw.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/3043-1769734504836.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/3043-1769734504836.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/31mhepzanvkw",
+     "embedUrl": "https://www.mp4upload.com/embed-31mhepzanvkw.html"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Kekejaman dan Persahabatan",
+   "duration": "23m",
+   "synopsis": "Apa yang Flum dan Sara temukan saat mereka kembali dari gua?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/4uWVsOHLxrMx0gp1vYfXpa5fPUx.jpg",
+   "url": "https://www.mp4upload.com/embed-y35bqq1bp8aq.html",
+   "embedUrl": "https://www.mp4upload.com/embed-y35bqq1bp8aq.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/dde2-1770314983884.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/dde2-1770314983884.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/uew9uvqtorh4",
+     "embedUrl": "https://www.mp4upload.com/embed-uew9uvqtorh4.html"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Kehidupan Biasa",
+   "duration": "23m",
+   "synopsis": "Kini setelah kembali ke ibu kota, Flum mulai terbiasa dengan keadaan kehidupan barunya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/nUUiIwMGktAze8lzG44G1ETCqwh.jpg",
+   "url": "https://www.mp4upload.com/embed-osf23s2zf8mu.html",
+   "embedUrl": "https://www.mp4upload.com/embed-osf23s2zf8mu.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/56aa-1770917609375.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/56aa-1770917609375.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1dco0wb0dpff",
+     "embedUrl": "https://www.mp4upload.com/embed-1dco0wb0dpff.html"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Pertemuan dan Perpisahan",
+   "duration": "23m",
+   "synopsis": "Flum mendapat masalah saat melawan geng Dein dan penjaga korup.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/vAFOgjim3fgdXp1f35TDcqrcusJ.jpg",
+   "url": "https://www.mp4upload.com/embed-2opetrbfy95k.html",
+   "embedUrl": "https://www.mp4upload.com/embed-2opetrbfy95k.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/ca8f-1771522180608.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/ca8f-1771522180608.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qzm34g1bd1v0",
+     "embedUrl": "https://www.mp4upload.com/embed-qzm34g1bd1v0.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7ugke7nkvvwc",
+     "embedUrl": "https://www.mp4upload.com/embed-7ugke7nkvvwc.html"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Tunas dan Layu",
+   "duration": "23m",
+   "synopsis": "Geng tersebut mencoba mempelajari lebih lanjut tentang gadis buta dengan amnesia yang tiba-tiba mereka alami.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/8SZehazq0Ugjjf2v4f6hQ1yswHz.jpg",
+   "url": "https://www.mp4upload.com/embed-a6tyeonezhmy.html",
+   "embedUrl": "https://www.mp4upload.com/embed-a6tyeonezhmy.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/dbef-1772127442216.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/dbef-1772127442216.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/akf21amdzl1l",
+     "embedUrl": "https://www.mp4upload.com/embed-akf21amdzl1l.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3vwe0jjmqmrd",
+     "embedUrl": "https://www.mp4upload.com/embed-3vwe0jjmqmrd.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Kesendirian dan Keluarga",
+   "duration": "23m",
+   "synopsis": "Ed, Johnny, Maria, dan Sara tumbuh bersama seperti keluarga, dan mereka menganggap diri mereka saudara kandung.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/tAt9Frif99eRCy3hVfriX4UUd2I.jpg",
+   "url": "https://www.mp4upload.com/embed-j26wf3hjs8cx.html",
+   "embedUrl": "https://www.mp4upload.com/embed-j26wf3hjs8cx.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/aa50-1772732369826.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/aa50-1772732369826.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/lulwts8rzs1z",
+     "embedUrl": "https://www.mp4upload.com/embed-lulwts8rzs1z.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2932j5psbxrf",
+     "embedUrl": "https://www.mp4upload.com/embed-2932j5psbxrf.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Kebenaran dan Realitas",
+   "duration": "23m",
+   "synopsis": "Flum mengetahui bahwa beberapa temannya telah menghilang dan menyalahkan dirinya sendiri karena membuat mereka mendapat masalah.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qoSDyJObdo2WHOi42GKk57TJo0q.jpg",
+   "url": "https://www.mp4upload.com/embed-sb81ix2ia8o4.html",
+   "embedUrl": "https://www.mp4upload.com/embed-sb81ix2ia8o4.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/80fb-1773341426695.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/80fb-1773341426695.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qhs51u2rutks",
+     "embedUrl": "https://www.mp4upload.com/embed-qhs51u2rutks.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0vjw7x45nqfd",
+     "embedUrl": "https://www.mp4upload.com/embed-0vjw7x45nqfd.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Milikmu dan Flum",
+   "duration": "23m",
+   "synopsis": "Flum kesulitan menerima keadaan yang dialami Ink, dan Dein muncul untuk memperumit masalah.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/nrXYhQoJGAuMPBRTmsGAPoVnXo3.jpg",
+   "url": "https://www.mp4upload.com/embed-u59nmkqvqyt7.html",
+   "embedUrl": "https://www.mp4upload.com/embed-u59nmkqvqyt7.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/d452-1773944685955.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/d452-1773944685955.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2nzb905gdpdu",
+     "embedUrl": "https://www.mp4upload.com/embed-2nzb905gdpdu.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8ac5iq7znvc4",
+     "embedUrl": "https://www.mp4upload.com/embed-8ac5iq7znvc4.html"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Akhir dan Awal",
+   "duration": "23m",
+   "synopsis": "Setelah Dein diurus, Flum melanjutkan menyelamatkan Milkit.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/t2HeyeIjoQdP7f6vFHFQT3e7voh.jpg",
+   "url": "https://www.mp4upload.com/embed-vaffer1ex26g.html",
+   "embedUrl": "https://www.mp4upload.com/embed-vaffer1ex26g.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/ccb4-1774551965023.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/ccb4-1774551965023.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/64j7u6a15jcx",
+     "embedUrl": "https://www.mp4upload.com/embed-64j7u6a15jcx.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vf4qk22zwbf8",
+     "embedUrl": "https://www.mp4upload.com/embed-vf4qk22zwbf8.html"
+    }
+   ]
+  }
+ ]
 }

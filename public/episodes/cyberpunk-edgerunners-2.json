@@ -1,197 +1,197 @@
 {
-  "id": "cyberpunk-edgerunners-2",
-  "title": "Cyberpunk: Edgerunners 2",
-  "total": 10,
-  "episodes": [
+ "id": "cyberpunk-edgerunners-2",
+ "title": "Cyberpunk: Edgerunners 2",
+ "total": 10,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Kesempatan Terakhir untuk Tarian Lambat",
+   "duration": "29m",
+   "synopsis": "Seorang mantan edgerunner yang terjerumus ke dalam cyberpsychosis dan seorang penyintas kesepian dengan masa lalu yang retak, memulai kisah mereka di ujung berlawanan dari Night City.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/sMnzI5Oo01QdxZhjAf48rehrHWy.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4e1f5c2d-caab-4382-af24-903162e73980%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4e1f5c2d-caab-4382-af24-903162e73980%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Kesempatan Terakhir untuk Tarian Lambat",
-      "duration": "29m",
-      "synopsis": "Seorang mantan edgerunner yang terjerumus ke dalam cyberpsychosis dan seorang penyintas kesepian dengan masa lalu yang retak, memulai kisah mereka di ujung berlawanan dari Night City.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/sMnzI5Oo01QdxZhjAf48rehrHWy.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4e1f5c2d-caab-4382-af24-903162e73980%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4e1f5c2d-caab-4382-af24-903162e73980%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4e1f5c2d-caab-4382-af24-903162e73980/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4e1f5c2d-caab-4382-af24-903162e73980%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 2,
-      "title": "Beri Aku Satu Hari Lagi",
-      "duration": "28m",
-      "synopsis": "Panggilan putus asa menyeret Weak kembali ke dalam bahaya demi menyelamatkan remaja pemberontak. Saat D terikat dengan seorang bioskop muda, kilas balik yang menyakitkan memicu rasa hausnya untuk membalas dendam.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/cQYGjBr6mtVh2XglfXa8gVvMjDH.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8ea2af82-82f0-433c-9f31-6c5c895faf80%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8ea2af82-82f0-433c-9f31-6c5c895faf80%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/8ea2af82-82f0-433c-9f31-6c5c895faf80/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8ea2af82-82f0-433c-9f31-6c5c895faf80%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 3,
-      "title": "0+2=1",
-      "duration": "29m",
-      "synopsis": "Weak mencoba menyelamatkan Talia dari operasi berbahaya, namun konfrontasi tersebut berakhir dengan bencana. D dan Roman menemukan chip kacau yang memicu kekacauan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/u8vsox0soaP2HXWUVSKLxiTMgMR.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabee1213-d465-47b4-ac52-7644ea756898%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabee1213-d465-47b4-ac52-7644ea756898%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/abee1213-d465-47b4-ac52-7644ea756898/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabee1213-d465-47b4-ac52-7644ea756898%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 4,
-      "title": "Seseorang yang Dulu Saya Kenal",
-      "duration": "29m",
-      "synopsis": "Berbekal kemampuan yang tidak sepenuhnya dia pahami, D menggunakan kekuatan Capri untuk menyusup ke fasilitas penelitian Arasaka. Talia dan Weak menemukan titik temu.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/fBLNQdQjOaBlrbK3c1lM80c05Mj.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F026a01be-c0f5-4d77-bfa0-f981980ad379%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F026a01be-c0f5-4d77-bfa0-f981980ad379%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/026a01be-c0f5-4d77-bfa0-f981980ad379/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F026a01be-c0f5-4d77-bfa0-f981980ad379%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "Memudar (Melewati Jarak)",
-      "duration": "27m",
-      "synopsis": "Tindakan impulsif membuat Talia terjerumus ke dalam spiral yang menakutkan. Obsesi D terhadap balas dendam mencapai tingkat kekerasan baru yang meresahkan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/6U7XgNsbua4HQOigZysIO4gOmmA.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe577a3d8-1e3d-448b-959c-574407913d8a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe577a3d8-1e3d-448b-959c-574407913d8a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/e577a3d8-1e3d-448b-959c-574407913d8a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe577a3d8-1e3d-448b-959c-574407913d8a%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Semuanya Benci",
-      "duration": "29m",
-      "synopsis": "D menjadi main hakim sendiri anti-perusahaan dan meminta Roman memfilmkan setiap gerakannya. Lemah mengkaji rumor tentang teknologi yang dapat mentransfer kesadaran digital.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/oRaMBmRQDYEGJEEC1wseNLMaiX2.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2586eb99-19a7-4105-9063-1a990d19a342%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2586eb99-19a7-4105-9063-1a990d19a342%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/2586eb99-19a7-4105-9063-1a990d19a342/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2586eb99-19a7-4105-9063-1a990d19a342%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Sedalam-dalamnya bersamamu",
-      "duration": "29m",
-      "synopsis": "Kondisi Talia berubah drastis di bawah pengawasan Capri. D berhubungan kembali dengan teman lama. Lemah dan Avida mengejar obat ajaib.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/l2ewtDsHimpBxKmHBETgDC9CpBy.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F25352b7f-cc91-4a48-89f5-313bc0ef0c97%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F25352b7f-cc91-4a48-89f5-313bc0ef0c97%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/25352b7f-cc91-4a48-89f5-313bc0ef0c97/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F25352b7f-cc91-4a48-89f5-313bc0ef0c97%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Jantung",
-      "duration": "28m",
-      "synopsis": "Kerusuhan terjadi di jalanan saat D menggali lebih dalam masa lalu kelam Project Capricorn. Seiring berjalannya waktu, Avida dan Weak berjuang demi masa depan Talia.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/znrUJWLn0OW76DxZvpglp73fFaq.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2cf92df5-b7d7-4f17-9904-3c9f637223af%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2cf92df5-b7d7-4f17-9904-3c9f637223af%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/2cf92df5-b7d7-4f17-9904-3c9f637223af/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2cf92df5-b7d7-4f17-9904-3c9f637223af%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Khusus Dicadangkan untuk Anda",
-      "duration": "30m",
-      "synopsis": "Omi dan D keluar dari jaringan, dan Kiril menahan Talia. Kyoko mendorong Project Capricorn maju dengan hasil yang menakutkan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/i7Th9qKryIvTkJEBNoCfeXKzgmM.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9cc24df8-51c5-43ec-ab41-b2b60bc145bc%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9cc24df8-51c5-43ec-ab41-b2b60bc145bc%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/9cc24df8-51c5-43ec-ab41-b2b60bc145bc/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9cc24df8-51c5-43ec-ab41-b2b60bc145bc%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Kemudian Semua Orang Pulang",
-      "duration": "31m",
-      "synopsis": "Transformasi yang mengerikan mengubah kota ini menjadi zona perang, yang memicu konfrontasi yang eksplosif.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/lMYYI8BzJk90iKfem7MGvkXEO9T.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5aa3ec17-a588-4b24-8005-269e3fe60a61%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5aa3ec17-a588-4b24-8005-269e3fe60a61%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5aa3ec17-a588-4b24-8005-269e3fe60a61/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5aa3ec17-a588-4b24-8005-269e3fe60a61%2Fplaylist.m3u8"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4e1f5c2d-caab-4382-af24-903162e73980/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4e1f5c2d-caab-4382-af24-903162e73980%2Fplaylist.m3u8"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Beri Aku Satu Hari Lagi",
+   "duration": "28m",
+   "synopsis": "Panggilan putus asa menyeret Weak kembali ke dalam bahaya demi menyelamatkan remaja pemberontak. Saat D terikat dengan seorang bioskop muda, kilas balik yang menyakitkan memicu rasa hausnya untuk membalas dendam.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/cQYGjBr6mtVh2XglfXa8gVvMjDH.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8ea2af82-82f0-433c-9f31-6c5c895faf80%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8ea2af82-82f0-433c-9f31-6c5c895faf80%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/8ea2af82-82f0-433c-9f31-6c5c895faf80/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8ea2af82-82f0-433c-9f31-6c5c895faf80%2Fplaylist.m3u8"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "0+2=1",
+   "duration": "29m",
+   "synopsis": "Weak mencoba menyelamatkan Talia dari operasi berbahaya, namun konfrontasi tersebut berakhir dengan bencana. D dan Roman menemukan chip kacau yang memicu kekacauan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/u8vsox0soaP2HXWUVSKLxiTMgMR.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabee1213-d465-47b4-ac52-7644ea756898%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabee1213-d465-47b4-ac52-7644ea756898%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/abee1213-d465-47b4-ac52-7644ea756898/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fabee1213-d465-47b4-ac52-7644ea756898%2Fplaylist.m3u8"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Seseorang yang Dulu Saya Kenal",
+   "duration": "29m",
+   "synopsis": "Berbekal kemampuan yang tidak sepenuhnya dia pahami, D menggunakan kekuatan Capri untuk menyusup ke fasilitas penelitian Arasaka. Talia dan Weak menemukan titik temu.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/fBLNQdQjOaBlrbK3c1lM80c05Mj.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F026a01be-c0f5-4d77-bfa0-f981980ad379%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F026a01be-c0f5-4d77-bfa0-f981980ad379%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/026a01be-c0f5-4d77-bfa0-f981980ad379/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F026a01be-c0f5-4d77-bfa0-f981980ad379%2Fplaylist.m3u8"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Memudar (Melewati Jarak)",
+   "duration": "27m",
+   "synopsis": "Tindakan impulsif membuat Talia terjerumus ke dalam spiral yang menakutkan. Obsesi D terhadap balas dendam mencapai tingkat kekerasan baru yang meresahkan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/6U7XgNsbua4HQOigZysIO4gOmmA.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe577a3d8-1e3d-448b-959c-574407913d8a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe577a3d8-1e3d-448b-959c-574407913d8a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/e577a3d8-1e3d-448b-959c-574407913d8a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe577a3d8-1e3d-448b-959c-574407913d8a%2Fplaylist.m3u8"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Semuanya Benci",
+   "duration": "29m",
+   "synopsis": "D menjadi main hakim sendiri anti-perusahaan dan meminta Roman memfilmkan setiap gerakannya. Lemah mengkaji rumor tentang teknologi yang dapat mentransfer kesadaran digital.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/oRaMBmRQDYEGJEEC1wseNLMaiX2.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2586eb99-19a7-4105-9063-1a990d19a342%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2586eb99-19a7-4105-9063-1a990d19a342%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/2586eb99-19a7-4105-9063-1a990d19a342/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2586eb99-19a7-4105-9063-1a990d19a342%2Fplaylist.m3u8"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Sedalam-dalamnya bersamamu",
+   "duration": "29m",
+   "synopsis": "Kondisi Talia berubah drastis di bawah pengawasan Capri. D berhubungan kembali dengan teman lama. Lemah dan Avida mengejar obat ajaib.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/l2ewtDsHimpBxKmHBETgDC9CpBy.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F25352b7f-cc91-4a48-89f5-313bc0ef0c97%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F25352b7f-cc91-4a48-89f5-313bc0ef0c97%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/25352b7f-cc91-4a48-89f5-313bc0ef0c97/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F25352b7f-cc91-4a48-89f5-313bc0ef0c97%2Fplaylist.m3u8"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Jantung",
+   "duration": "28m",
+   "synopsis": "Kerusuhan terjadi di jalanan saat D menggali lebih dalam masa lalu kelam Project Capricorn. Seiring berjalannya waktu, Avida dan Weak berjuang demi masa depan Talia.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/znrUJWLn0OW76DxZvpglp73fFaq.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2cf92df5-b7d7-4f17-9904-3c9f637223af%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2cf92df5-b7d7-4f17-9904-3c9f637223af%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/2cf92df5-b7d7-4f17-9904-3c9f637223af/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2cf92df5-b7d7-4f17-9904-3c9f637223af%2Fplaylist.m3u8"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Khusus Dicadangkan untuk Anda",
+   "duration": "30m",
+   "synopsis": "Omi dan D keluar dari jaringan, dan Kiril menahan Talia. Kyoko mendorong Project Capricorn maju dengan hasil yang menakutkan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/i7Th9qKryIvTkJEBNoCfeXKzgmM.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9cc24df8-51c5-43ec-ab41-b2b60bc145bc%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9cc24df8-51c5-43ec-ab41-b2b60bc145bc%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/9cc24df8-51c5-43ec-ab41-b2b60bc145bc/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9cc24df8-51c5-43ec-ab41-b2b60bc145bc%2Fplaylist.m3u8"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Kemudian Semua Orang Pulang",
+   "duration": "31m",
+   "synopsis": "Transformasi yang mengerikan mengubah kota ini menjadi zona perang, yang memicu konfrontasi yang eksplosif.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/lMYYI8BzJk90iKfem7MGvkXEO9T.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5aa3ec17-a588-4b24-8005-269e3fe60a61%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5aa3ec17-a588-4b24-8005-269e3fe60a61%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5aa3ec17-a588-4b24-8005-269e3fe60a61/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5aa3ec17-a588-4b24-8005-269e3fe60a61%2Fplaylist.m3u8"
+    }
+   ]
+  }
+ ]
 }

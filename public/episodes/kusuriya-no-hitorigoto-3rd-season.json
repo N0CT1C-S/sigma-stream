@@ -1,667 +1,627 @@
 {
-  "id": "kusuriya-no-hitorigoto-3rd-season",
-  "title": "Kusuriya no Hitorigoto 3rd Season",
-  "total": 12,
-  "episodes": [
+ "id": "kusuriya-no-hitorigoto-3rd-season",
+ "title": "Kusuriya no Hitorigoto 3rd Season",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Episode 1",
+   "duration": "24m",
+   "synopsis": "Kusuriya no Hitorigoto 3rd Season — 1 Kusuriya no Hitorigoto Season 3 Episode 1 Subtitle Indonesia Sub October 31, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/914d695e-6feb-4d12-94c4-cc477d8a2f06/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F914d695e-6feb-4d12-94c4-cc477d8a2f06%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F914d695e-6feb-4d12-94c4-cc477d8a2f06%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Episode 1",
-      "duration": "24m",
-      "synopsis": "Kusuriya no Hitorigoto 3rd Season — 1 Kusuriya no Hitorigoto Season 3 Episode 1 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/914d695e-6feb-4d12-94c4-cc477d8a2f06/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F914d695e-6feb-4d12-94c4-cc477d8a2f06%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F914d695e-6feb-4d12-94c4-cc477d8a2f06%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/914d695e-6feb-4d12-94c4-cc477d8a2f06/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F914d695e-6feb-4d12-94c4-cc477d8a2f06%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/y1vt6q3rf4ix",
-          "embedUrl": "https://www.mp4upload.com/embed-y1vt6q3rf4ix.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2tqo6y7mzh5t",
-          "embedUrl": "https://www.mp4upload.com/embed-2tqo6y7mzh5t.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gcxyk0gfc6u5",
-          "embedUrl": "https://www.mp4upload.com/embed-gcxyk0gfc6u5.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxORMEnqeiSGsEI7cXWFX6OgUoOkHwSoWr54s5qXokKxltK0uVJ_xio43g4uFS1_n1eJd4qn4gfO8ghW5U4_oNi65pio7pBrRDhrtZC8b5-cJBU7CdSAoBoW6PrzEF2iQi3URKw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxORMEnqeiSGsEI7cXWFX6OgUoOkHwSoWr54s5qXokKxltK0uVJ_xio43g4uFS1_n1eJd4qn4gfO8ghW5U4_oNi65pio7pBrRDhrtZC8b5-cJBU7CdSAoBoW6PrzEF2iQi3URKw"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/914d695e-6feb-4d12-94c4-cc477d8a2f06/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F914d695e-6feb-4d12-94c4-cc477d8a2f06%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Episode 2",
-      "duration": "24m",
-      "synopsis": "Kusuriya no Hitorigoto 3rd Season — 2 Kusuriya no Hitorigoto Season 3 Episode 2 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/6c3e00a0-b373-466c-808a-d7580ca7532f/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6c3e00a0-b373-466c-808a-d7580ca7532f%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6c3e00a0-b373-466c-808a-d7580ca7532f%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6c3e00a0-b373-466c-808a-d7580ca7532f/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6c3e00a0-b373-466c-808a-d7580ca7532f%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jcgtl4pclm2b",
-          "embedUrl": "https://www.mp4upload.com/embed-jcgtl4pclm2b.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lbrkin7ntyb9",
-          "embedUrl": "https://www.mp4upload.com/embed-lbrkin7ntyb9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n75yz1apzgbc",
-          "embedUrl": "https://www.mp4upload.com/embed-n75yz1apzgbc.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwKNdww0Q8HaAQBn5o8OOBpjVOTFFuEjQk5m8pZQMQZni0E9bODyxnebvfVbyTlRZq_qoila4CaYsggBQ-hKkq9pHe4Lu21aWUuK6XP680-JrprhBeHu2gG1Qo3wpKR6U6AcNk",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwKNdww0Q8HaAQBn5o8OOBpjVOTFFuEjQk5m8pZQMQZni0E9bODyxnebvfVbyTlRZq_qoila4CaYsggBQ-hKkq9pHe4Lu21aWUuK6XP680-JrprhBeHu2gG1Qo3wpKR6U6AcNk"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/y1vt6q3rf4ix",
+     "embedUrl": "https://www.mp4upload.com/embed-y1vt6q3rf4ix.html"
     },
     {
-      "number": 3,
-      "title": "Episode 3",
-      "duration": "24m",
-      "synopsis": "Kusuriya no Hitorigoto 3rd Season — 3 Kusuriya no Hitorigoto Season 3 Episode 3 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/5330eb80-8a79-46cb-8763-1b91d88bc8d1/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5330eb80-8a79-46cb-8763-1b91d88bc8d1%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5330eb80-8a79-46cb-8763-1b91d88bc8d1%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5330eb80-8a79-46cb-8763-1b91d88bc8d1/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5330eb80-8a79-46cb-8763-1b91d88bc8d1%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/VaEHsYi_W",
-          "embedUrl": "https://player.abyssplayer.com/VaEHsYi_W"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/xxi2249pcweq",
-          "embedUrl": "https://playernontonku.my.id/e/xxi2249pcweq"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/uebrwgzikvyd",
-          "embedUrl": "https://www.mp4upload.com/embed-uebrwgzikvyd.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/xyronp63bw7q",
-          "embedUrl": "https://www.mp4upload.com/embed-xyronp63bw7q.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mq47q9yyrj1h",
-          "embedUrl": "https://www.mp4upload.com/embed-mq47q9yyrj1h.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxnZlk3e74tOSo19YOlYplVIiaujdBQNX8Bp2OAO8vymtPy4youO38fQ3AO4dFfNw8kfnyznVd4RxIngsgFnQaScR9z_cpvknkqlyAFAHv05JM9C2kzL1BYCHQCSVvAVcmmmA0j",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxnZlk3e74tOSo19YOlYplVIiaujdBQNX8Bp2OAO8vymtPy4youO38fQ3AO4dFfNw8kfnyznVd4RxIngsgFnQaScR9z_cpvknkqlyAFAHv05JM9C2kzL1BYCHQCSVvAVcmmmA0j"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2tqo6y7mzh5t",
+     "embedUrl": "https://www.mp4upload.com/embed-2tqo6y7mzh5t.html"
     },
     {
-      "number": 4,
-      "title": "Episode 4",
-      "duration": "24m",
-      "synopsis": "Kusuriya no Hitorigoto 3rd Season — 4 Kusuriya no Hitorigoto Season 3 Episode 4 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/658b3c85-c7b2-4994-9a74-4a81dcf3a636/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F658b3c85-c7b2-4994-9a74-4a81dcf3a636%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F658b3c85-c7b2-4994-9a74-4a81dcf3a636%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/658b3c85-c7b2-4994-9a74-4a81dcf3a636/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F658b3c85-c7b2-4994-9a74-4a81dcf3a636%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/FaZvaKsQm",
-          "embedUrl": "https://player.abyssplayer.com/FaZvaKsQm"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/jvruayqum80b",
-          "embedUrl": "https://playernontonku.my.id/e/jvruayqum80b"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/o23zf2wxrng0",
-          "embedUrl": "https://www.mp4upload.com/embed-o23zf2wxrng0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tgunjo4h9b4o",
-          "embedUrl": "https://www.mp4upload.com/embed-tgunjo4h9b4o.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n0pdorx2t8d1",
-          "embedUrl": "https://www.mp4upload.com/embed-n0pdorx2t8d1.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyCorb4EVmpRPV82CUlvGvFqcamfESTvLQcG1baMj5QMqGu_54aUfNZKHWHZPekWo9OHbXDD5oGVWoNGpSDnj4B7txsbSdoZml88q0Pyy6y8YyYO-C_SbUFPLTvWHACvXC09Q",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyCorb4EVmpRPV82CUlvGvFqcamfESTvLQcG1baMj5QMqGu_54aUfNZKHWHZPekWo9OHbXDD5oGVWoNGpSDnj4B7txsbSdoZml88q0Pyy6y8YyYO-C_SbUFPLTvWHACvXC09Q"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gcxyk0gfc6u5",
+     "embedUrl": "https://www.mp4upload.com/embed-gcxyk0gfc6u5.html"
     },
     {
-      "number": 5,
-      "title": "Episode 5",
-      "duration": "24m",
-      "synopsis": "Kusuriya no Hitorigoto 3rd Season — 5 Kusuriya no Hitorigoto Season 3 Episode 5 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/fb4cb77d-f5d2-4b6f-9154-7fba2907e32b/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb4cb77d-f5d2-4b6f-9154-7fba2907e32b%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb4cb77d-f5d2-4b6f-9154-7fba2907e32b%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/fb4cb77d-f5d2-4b6f-9154-7fba2907e32b/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb4cb77d-f5d2-4b6f-9154-7fba2907e32b%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/zol0mMNxi",
-          "embedUrl": "https://player.abyssplayer.com/zol0mMNxi"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/64hathj5t2zy",
-          "embedUrl": "https://playernontonku.my.id/e/64hathj5t2zy"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/d02ac151e2ze",
-          "embedUrl": "https://www.mp4upload.com/embed-d02ac151e2ze.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/yn8mdmyxnaam",
-          "embedUrl": "https://www.mp4upload.com/embed-yn8mdmyxnaam.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zttftnws9cs3",
-          "embedUrl": "https://www.mp4upload.com/embed-zttftnws9cs3.html"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Episode 6",
-      "duration": "24m",
-      "synopsis": "Kusuriya no Hitorigoto 3rd Season — 6 Kusuriya no Hitorigoto Season 3 Episode 6 Subtitle Indonesia Sub November 1, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/bf67b064-730a-4f29-997c-b271cc44b3e9/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbf67b064-730a-4f29-997c-b271cc44b3e9%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbf67b064-730a-4f29-997c-b271cc44b3e9%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/bf67b064-730a-4f29-997c-b271cc44b3e9/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbf67b064-730a-4f29-997c-b271cc44b3e9%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/82Jgk-wZ5",
-          "embedUrl": "https://player.abyssplayer.com/82Jgk-wZ5"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/y1i2ngxvp37d",
-          "embedUrl": "https://playernontonku.my.id/e/y1i2ngxvp37d"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7t99hgh4lo7j",
-          "embedUrl": "https://www.mp4upload.com/embed-7t99hgh4lo7j.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/r92p34e4obqv",
-          "embedUrl": "https://www.mp4upload.com/embed-r92p34e4obqv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/60kziqa6nmvj",
-          "embedUrl": "https://www.mp4upload.com/embed-60kziqa6nmvj.html"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Episode 7",
-      "duration": "24m",
-      "synopsis": "Kusuriya no Hitorigoto 3rd Season — 7 Kusuriya no Hitorigoto 3rd Season Episode 7 Subtitle Indonesia Sub November 7, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/957c79c6-8cee-4c3f-9ff3-b6309c5d1f4c/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F957c79c6-8cee-4c3f-9ff3-b6309c5d1f4c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F957c79c6-8cee-4c3f-9ff3-b6309c5d1f4c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/957c79c6-8cee-4c3f-9ff3-b6309c5d1f4c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F957c79c6-8cee-4c3f-9ff3-b6309c5d1f4c%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/IjcbFEk1U",
-          "embedUrl": "https://player.abyssplayer.com/IjcbFEk1U"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/3smozvvzpiit",
-          "embedUrl": "https://playernontonku.my.id/e/3smozvvzpiit"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/r5nkac73xmpp",
-          "embedUrl": "https://www.mp4upload.com/embed-r5nkac73xmpp.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8jce3cn1z4cu",
-          "embedUrl": "https://www.mp4upload.com/embed-8jce3cn1z4cu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vz55dgrick0f",
-          "embedUrl": "https://www.mp4upload.com/embed-vz55dgrick0f.html"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Episode 8",
-      "duration": "24m",
-      "synopsis": "Kusuriya no Hitorigoto 3rd Season — 8 Kusuriya no Hitorigoto Season 3 Episode 8 Subtitle Indonesia Sub November 20, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/2628da80-068a-4a69-809f-7c611efb053e/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2628da80-068a-4a69-809f-7c611efb053e%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2628da80-068a-4a69-809f-7c611efb053e%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/2628da80-068a-4a69-809f-7c611efb053e/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2628da80-068a-4a69-809f-7c611efb053e%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/WDvIFUxHPo",
-          "embedUrl": "https://player.abyssplayer.com/WDvIFUxHPo"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/kv1dzaiqtysy",
-          "embedUrl": "https://www.mp4upload.com/embed-kv1dzaiqtysy.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/up3pyamh3628",
-          "embedUrl": "https://www.mp4upload.com/embed-up3pyamh3628.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/t5ity5c1uv42",
-          "embedUrl": "https://www.mp4upload.com/embed-t5ity5c1uv42.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxJtWGQDuXiO4FhvQlABTP3YFovzcBso3onK7Q_1NjKvX3P0ZeTR4Uv9T2OAXYCTrr22_jh1zrQNR1wGMYxjT10fYy_UrQv-7l0pCzlmEqO5aleTUqbJDvTmT4_0mBCKvGfJm8",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxJtWGQDuXiO4FhvQlABTP3YFovzcBso3onK7Q_1NjKvX3P0ZeTR4Uv9T2OAXYCTrr22_jh1zrQNR1wGMYxjT10fYy_UrQv-7l0pCzlmEqO5aleTUqbJDvTmT4_0mBCKvGfJm8"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Episode 9",
-      "duration": "24m",
-      "synopsis": "Kusuriya no Hitorigoto 3rd Season — 9 Kusuriya no Hitorigoto Season 3 Episode 9 Subtitle Indonesia Sub November 27, 2026",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/ebd779f8-25fc-43c9-9db0-cd26daacc7fb/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Febd779f8-25fc-43c9-9db0-cd26daacc7fb%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Febd779f8-25fc-43c9-9db0-cd26daacc7fb%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/ebd779f8-25fc-43c9-9db0-cd26daacc7fb/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Febd779f8-25fc-43c9-9db0-cd26daacc7fb%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/OW8cOOZMl",
-          "embedUrl": "https://player.abyssplayer.com/OW8cOOZMl"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/907w0404ff74",
-          "embedUrl": "https://www.mp4upload.com/embed-907w0404ff74.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/peygnjlnvs90",
-          "embedUrl": "https://www.mp4upload.com/embed-peygnjlnvs90.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/amqftn750gtl",
-          "embedUrl": "https://www.mp4upload.com/embed-amqftn750gtl.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Episode 10",
-      "duration": "24m",
-      "synopsis": "Kusuriya no Hitorigoto 3rd Season — New Episode Episode 10",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/7d8fa3ad-c0a2-4423-8233-3cacb519e2d5/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7d8fa3ad-c0a2-4423-8233-3cacb519e2d5%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7d8fa3ad-c0a2-4423-8233-3cacb519e2d5%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/7d8fa3ad-c0a2-4423-8233-3cacb519e2d5/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7d8fa3ad-c0a2-4423-8233-3cacb519e2d5%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/mDPReLeZX",
-          "embedUrl": "https://player.abyssplayer.com/mDPReLeZX"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/71ckr88ta2hy",
-          "embedUrl": "https://www.mp4upload.com/embed-71ckr88ta2hy.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9wma8xoe0cev",
-          "embedUrl": "https://www.mp4upload.com/embed-9wma8xoe0cev.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vqvbtnnb51ax",
-          "embedUrl": "https://www.mp4upload.com/embed-vqvbtnnb51ax.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Kusuriya no Hitorigoto Season 3 Episode 11 Subtitle Indonesia",
-      "duration": "24m",
-      "synopsis": "Kusuriya no Hitorigoto Season 3 — Kusuriya no Hitorigoto Season 3 Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/160277-1.jpg",
-      "url": "https://www.mp4upload.com/embed-ycyhknu0uhyx.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ycyhknu0uhyx.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ycyhknu0uhyx",
-          "embedUrl": "https://www.mp4upload.com/embed-ycyhknu0uhyx.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/y351kypd18zk",
-          "embedUrl": "https://www.mp4upload.com/embed-y351kypd18zk.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hk5xftc6w92t",
-          "embedUrl": "https://www.mp4upload.com/embed-hk5xftc6w92t.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxkj8rGmfoYDj8pOmz1t51nFHYOXuULktYDUZNHNh2yIYg4nnhoGl3JGEO_BqAWN68Hv7J9BULP5-CKfoRhD2ZUCx_NjPX4e-Dwc3tYXBfjCeLkdh3tNvnWk72IZ1LOt56vFf0",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxkj8rGmfoYDj8pOmz1t51nFHYOXuULktYDUZNHNh2yIYg4nnhoGl3JGEO_BqAWN68Hv7J9BULP5-CKfoRhD2ZUCx_NjPX4e-Dwc3tYXBfjCeLkdh3tNvnWk72IZ1LOt56vFf0"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "12 Kusuriya no Hitorigoto Season 3 Episode 12 Subtitle Indonesia Sub December 18, 2026",
-      "duration": "24m",
-      "synopsis": "Kusuriya no Hitorigoto 3rd Season — 12 Kusuriya no Hitorigoto Season 3 Episode 12 Subtitle Indonesia Sub December 18, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195516-MJpUZlOberqH.jpg",
-      "url": "https://www.mp4upload.com/embed-80ejc2nxwbm4.html",
-      "embedUrl": "https://www.mp4upload.com/embed-80ejc2nxwbm4.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/80ejc2nxwbm4",
-          "embedUrl": "https://www.mp4upload.com/embed-80ejc2nxwbm4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ipnib43jsw8w",
-          "embedUrl": "https://www.mp4upload.com/embed-ipnib43jsw8w.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mi4t861fb4ap",
-          "embedUrl": "https://www.mp4upload.com/embed-mi4t861fb4ap.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzkBv_nPh43fgk34rDcDNuqsJquv-5b4d_why9lqr3Lodle-NTXgiNcimKWZvPhXzc-C_p0sC7DHUXt9JNFo0zTP7ONkCcs8FjAkKbZZPkC93ARYsKHpOKpAlxWTonr7EtiGwI",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzkBv_nPh43fgk34rDcDNuqsJquv-5b4d_why9lqr3Lodle-NTXgiNcimKWZvPhXzc-C_p0sC7DHUXt9JNFo0zTP7ONkCcs8FjAkKbZZPkC93ARYsKHpOKpAlxWTonr7EtiGwI"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxORMEnqeiSGsEI7cXWFX6OgUoOkHwSoWr54s5qXokKxltK0uVJ_xio43g4uFS1_n1eJd4qn4gfO8ghW5U4_oNi65pio7pBrRDhrtZC8b5-cJBU7CdSAoBoW6PrzEF2iQi3URKw",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxORMEnqeiSGsEI7cXWFX6OgUoOkHwSoWr54s5qXokKxltK0uVJ_xio43g4uFS1_n1eJd4qn4gfO8ghW5U4_oNi65pio7pBrRDhrtZC8b5-cJBU7CdSAoBoW6PrzEF2iQi3URKw"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Episode 2",
+   "duration": "24m",
+   "synopsis": "Kusuriya no Hitorigoto 3rd Season — 2 Kusuriya no Hitorigoto Season 3 Episode 2 Subtitle Indonesia Sub October 31, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/6c3e00a0-b373-466c-808a-d7580ca7532f/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6c3e00a0-b373-466c-808a-d7580ca7532f%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6c3e00a0-b373-466c-808a-d7580ca7532f%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6c3e00a0-b373-466c-808a-d7580ca7532f/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6c3e00a0-b373-466c-808a-d7580ca7532f%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/jcgtl4pclm2b",
+     "embedUrl": "https://www.mp4upload.com/embed-jcgtl4pclm2b.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/lbrkin7ntyb9",
+     "embedUrl": "https://www.mp4upload.com/embed-lbrkin7ntyb9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n75yz1apzgbc",
+     "embedUrl": "https://www.mp4upload.com/embed-n75yz1apzgbc.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwKNdww0Q8HaAQBn5o8OOBpjVOTFFuEjQk5m8pZQMQZni0E9bODyxnebvfVbyTlRZq_qoila4CaYsggBQ-hKkq9pHe4Lu21aWUuK6XP680-JrprhBeHu2gG1Qo3wpKR6U6AcNk",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwKNdww0Q8HaAQBn5o8OOBpjVOTFFuEjQk5m8pZQMQZni0E9bODyxnebvfVbyTlRZq_qoila4CaYsggBQ-hKkq9pHe4Lu21aWUuK6XP680-JrprhBeHu2gG1Qo3wpKR6U6AcNk"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Episode 3",
+   "duration": "24m",
+   "synopsis": "Kusuriya no Hitorigoto 3rd Season — 3 Kusuriya no Hitorigoto Season 3 Episode 3 Subtitle Indonesia Sub October 31, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/5330eb80-8a79-46cb-8763-1b91d88bc8d1/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5330eb80-8a79-46cb-8763-1b91d88bc8d1%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5330eb80-8a79-46cb-8763-1b91d88bc8d1%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5330eb80-8a79-46cb-8763-1b91d88bc8d1/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5330eb80-8a79-46cb-8763-1b91d88bc8d1%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/VaEHsYi_W",
+     "embedUrl": "https://player.abyssplayer.com/VaEHsYi_W"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/uebrwgzikvyd",
+     "embedUrl": "https://www.mp4upload.com/embed-uebrwgzikvyd.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/xyronp63bw7q",
+     "embedUrl": "https://www.mp4upload.com/embed-xyronp63bw7q.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/mq47q9yyrj1h",
+     "embedUrl": "https://www.mp4upload.com/embed-mq47q9yyrj1h.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxnZlk3e74tOSo19YOlYplVIiaujdBQNX8Bp2OAO8vymtPy4youO38fQ3AO4dFfNw8kfnyznVd4RxIngsgFnQaScR9z_cpvknkqlyAFAHv05JM9C2kzL1BYCHQCSVvAVcmmmA0j",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxnZlk3e74tOSo19YOlYplVIiaujdBQNX8Bp2OAO8vymtPy4youO38fQ3AO4dFfNw8kfnyznVd4RxIngsgFnQaScR9z_cpvknkqlyAFAHv05JM9C2kzL1BYCHQCSVvAVcmmmA0j"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Episode 4",
+   "duration": "24m",
+   "synopsis": "Kusuriya no Hitorigoto 3rd Season — 4 Kusuriya no Hitorigoto Season 3 Episode 4 Subtitle Indonesia Sub October 31, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/658b3c85-c7b2-4994-9a74-4a81dcf3a636/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F658b3c85-c7b2-4994-9a74-4a81dcf3a636%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F658b3c85-c7b2-4994-9a74-4a81dcf3a636%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/658b3c85-c7b2-4994-9a74-4a81dcf3a636/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F658b3c85-c7b2-4994-9a74-4a81dcf3a636%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/FaZvaKsQm",
+     "embedUrl": "https://player.abyssplayer.com/FaZvaKsQm"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/o23zf2wxrng0",
+     "embedUrl": "https://www.mp4upload.com/embed-o23zf2wxrng0.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/tgunjo4h9b4o",
+     "embedUrl": "https://www.mp4upload.com/embed-tgunjo4h9b4o.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n0pdorx2t8d1",
+     "embedUrl": "https://www.mp4upload.com/embed-n0pdorx2t8d1.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyCorb4EVmpRPV82CUlvGvFqcamfESTvLQcG1baMj5QMqGu_54aUfNZKHWHZPekWo9OHbXDD5oGVWoNGpSDnj4B7txsbSdoZml88q0Pyy6y8YyYO-C_SbUFPLTvWHACvXC09Q",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyCorb4EVmpRPV82CUlvGvFqcamfESTvLQcG1baMj5QMqGu_54aUfNZKHWHZPekWo9OHbXDD5oGVWoNGpSDnj4B7txsbSdoZml88q0Pyy6y8YyYO-C_SbUFPLTvWHACvXC09Q"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Episode 5",
+   "duration": "24m",
+   "synopsis": "Kusuriya no Hitorigoto 3rd Season — 5 Kusuriya no Hitorigoto Season 3 Episode 5 Subtitle Indonesia Sub October 31, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/fb4cb77d-f5d2-4b6f-9154-7fba2907e32b/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb4cb77d-f5d2-4b6f-9154-7fba2907e32b%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb4cb77d-f5d2-4b6f-9154-7fba2907e32b%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/fb4cb77d-f5d2-4b6f-9154-7fba2907e32b/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ffb4cb77d-f5d2-4b6f-9154-7fba2907e32b%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/zol0mMNxi",
+     "embedUrl": "https://player.abyssplayer.com/zol0mMNxi"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/d02ac151e2ze",
+     "embedUrl": "https://www.mp4upload.com/embed-d02ac151e2ze.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/yn8mdmyxnaam",
+     "embedUrl": "https://www.mp4upload.com/embed-yn8mdmyxnaam.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zttftnws9cs3",
+     "embedUrl": "https://www.mp4upload.com/embed-zttftnws9cs3.html"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Episode 6",
+   "duration": "24m",
+   "synopsis": "Kusuriya no Hitorigoto 3rd Season — 6 Kusuriya no Hitorigoto Season 3 Episode 6 Subtitle Indonesia Sub November 1, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/bf67b064-730a-4f29-997c-b271cc44b3e9/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbf67b064-730a-4f29-997c-b271cc44b3e9%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbf67b064-730a-4f29-997c-b271cc44b3e9%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/bf67b064-730a-4f29-997c-b271cc44b3e9/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbf67b064-730a-4f29-997c-b271cc44b3e9%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/82Jgk-wZ5",
+     "embedUrl": "https://player.abyssplayer.com/82Jgk-wZ5"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7t99hgh4lo7j",
+     "embedUrl": "https://www.mp4upload.com/embed-7t99hgh4lo7j.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/r92p34e4obqv",
+     "embedUrl": "https://www.mp4upload.com/embed-r92p34e4obqv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/60kziqa6nmvj",
+     "embedUrl": "https://www.mp4upload.com/embed-60kziqa6nmvj.html"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Episode 7",
+   "duration": "24m",
+   "synopsis": "Kusuriya no Hitorigoto 3rd Season — 7 Kusuriya no Hitorigoto 3rd Season Episode 7 Subtitle Indonesia Sub November 7, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/957c79c6-8cee-4c3f-9ff3-b6309c5d1f4c/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F957c79c6-8cee-4c3f-9ff3-b6309c5d1f4c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F957c79c6-8cee-4c3f-9ff3-b6309c5d1f4c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/957c79c6-8cee-4c3f-9ff3-b6309c5d1f4c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F957c79c6-8cee-4c3f-9ff3-b6309c5d1f4c%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/IjcbFEk1U",
+     "embedUrl": "https://player.abyssplayer.com/IjcbFEk1U"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/r5nkac73xmpp",
+     "embedUrl": "https://www.mp4upload.com/embed-r5nkac73xmpp.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8jce3cn1z4cu",
+     "embedUrl": "https://www.mp4upload.com/embed-8jce3cn1z4cu.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vz55dgrick0f",
+     "embedUrl": "https://www.mp4upload.com/embed-vz55dgrick0f.html"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Episode 8",
+   "duration": "24m",
+   "synopsis": "Kusuriya no Hitorigoto 3rd Season — 8 Kusuriya no Hitorigoto Season 3 Episode 8 Subtitle Indonesia Sub November 20, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/2628da80-068a-4a69-809f-7c611efb053e/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2628da80-068a-4a69-809f-7c611efb053e%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2628da80-068a-4a69-809f-7c611efb053e%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/2628da80-068a-4a69-809f-7c611efb053e/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2628da80-068a-4a69-809f-7c611efb053e%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/WDvIFUxHPo",
+     "embedUrl": "https://player.abyssplayer.com/WDvIFUxHPo"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/kv1dzaiqtysy",
+     "embedUrl": "https://www.mp4upload.com/embed-kv1dzaiqtysy.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/up3pyamh3628",
+     "embedUrl": "https://www.mp4upload.com/embed-up3pyamh3628.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/t5ity5c1uv42",
+     "embedUrl": "https://www.mp4upload.com/embed-t5ity5c1uv42.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxJtWGQDuXiO4FhvQlABTP3YFovzcBso3onK7Q_1NjKvX3P0ZeTR4Uv9T2OAXYCTrr22_jh1zrQNR1wGMYxjT10fYy_UrQv-7l0pCzlmEqO5aleTUqbJDvTmT4_0mBCKvGfJm8",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxJtWGQDuXiO4FhvQlABTP3YFovzcBso3onK7Q_1NjKvX3P0ZeTR4Uv9T2OAXYCTrr22_jh1zrQNR1wGMYxjT10fYy_UrQv-7l0pCzlmEqO5aleTUqbJDvTmT4_0mBCKvGfJm8"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Episode 9",
+   "duration": "24m",
+   "synopsis": "Kusuriya no Hitorigoto 3rd Season — 9 Kusuriya no Hitorigoto Season 3 Episode 9 Subtitle Indonesia Sub November 27, 2026",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/ebd779f8-25fc-43c9-9db0-cd26daacc7fb/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Febd779f8-25fc-43c9-9db0-cd26daacc7fb%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Febd779f8-25fc-43c9-9db0-cd26daacc7fb%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/ebd779f8-25fc-43c9-9db0-cd26daacc7fb/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Febd779f8-25fc-43c9-9db0-cd26daacc7fb%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/OW8cOOZMl",
+     "embedUrl": "https://player.abyssplayer.com/OW8cOOZMl"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/907w0404ff74",
+     "embedUrl": "https://www.mp4upload.com/embed-907w0404ff74.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/peygnjlnvs90",
+     "embedUrl": "https://www.mp4upload.com/embed-peygnjlnvs90.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/amqftn750gtl",
+     "embedUrl": "https://www.mp4upload.com/embed-amqftn750gtl.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Episode 10",
+   "duration": "24m",
+   "synopsis": "Kusuriya no Hitorigoto 3rd Season — New Episode Episode 10",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/7d8fa3ad-c0a2-4423-8233-3cacb519e2d5/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7d8fa3ad-c0a2-4423-8233-3cacb519e2d5%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7d8fa3ad-c0a2-4423-8233-3cacb519e2d5%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/7d8fa3ad-c0a2-4423-8233-3cacb519e2d5/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7d8fa3ad-c0a2-4423-8233-3cacb519e2d5%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/mDPReLeZX",
+     "embedUrl": "https://player.abyssplayer.com/mDPReLeZX"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/71ckr88ta2hy",
+     "embedUrl": "https://www.mp4upload.com/embed-71ckr88ta2hy.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9wma8xoe0cev",
+     "embedUrl": "https://www.mp4upload.com/embed-9wma8xoe0cev.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vqvbtnnb51ax",
+     "embedUrl": "https://www.mp4upload.com/embed-vqvbtnnb51ax.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Kusuriya no Hitorigoto Season 3 Episode 11 Subtitle Indonesia",
+   "duration": "24m",
+   "synopsis": "Kusuriya no Hitorigoto Season 3 — Kusuriya no Hitorigoto Season 3 Episode 11 Subtitle Indonesia",
+   "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/160277-1.jpg",
+   "url": "https://www.mp4upload.com/embed-ycyhknu0uhyx.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ycyhknu0uhyx.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ycyhknu0uhyx",
+     "embedUrl": "https://www.mp4upload.com/embed-ycyhknu0uhyx.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/y351kypd18zk",
+     "embedUrl": "https://www.mp4upload.com/embed-y351kypd18zk.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hk5xftc6w92t",
+     "embedUrl": "https://www.mp4upload.com/embed-hk5xftc6w92t.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxkj8rGmfoYDj8pOmz1t51nFHYOXuULktYDUZNHNh2yIYg4nnhoGl3JGEO_BqAWN68Hv7J9BULP5-CKfoRhD2ZUCx_NjPX4e-Dwc3tYXBfjCeLkdh3tNvnWk72IZ1LOt56vFf0",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxkj8rGmfoYDj8pOmz1t51nFHYOXuULktYDUZNHNh2yIYg4nnhoGl3JGEO_BqAWN68Hv7J9BULP5-CKfoRhD2ZUCx_NjPX4e-Dwc3tYXBfjCeLkdh3tNvnWk72IZ1LOt56vFf0"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "12 Kusuriya no Hitorigoto Season 3 Episode 12 Subtitle Indonesia Sub December 18, 2026",
+   "duration": "24m",
+   "synopsis": "Kusuriya no Hitorigoto 3rd Season — 12 Kusuriya no Hitorigoto Season 3 Episode 12 Subtitle Indonesia Sub December 18, 2026",
+   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195516-MJpUZlOberqH.jpg",
+   "url": "https://www.mp4upload.com/embed-80ejc2nxwbm4.html",
+   "embedUrl": "https://www.mp4upload.com/embed-80ejc2nxwbm4.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/80ejc2nxwbm4",
+     "embedUrl": "https://www.mp4upload.com/embed-80ejc2nxwbm4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ipnib43jsw8w",
+     "embedUrl": "https://www.mp4upload.com/embed-ipnib43jsw8w.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/mi4t861fb4ap",
+     "embedUrl": "https://www.mp4upload.com/embed-mi4t861fb4ap.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzkBv_nPh43fgk34rDcDNuqsJquv-5b4d_why9lqr3Lodle-NTXgiNcimKWZvPhXzc-C_p0sC7DHUXt9JNFo0zTP7ONkCcs8FjAkKbZZPkC93ARYsKHpOKpAlxWTonr7EtiGwI",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzkBv_nPh43fgk34rDcDNuqsJquv-5b4d_why9lqr3Lodle-NTXgiNcimKWZvPhXzc-C_p0sC7DHUXt9JNFo0zTP7ONkCcs8FjAkKbZZPkC93ARYsKHpOKpAlxWTonr7EtiGwI"
+    }
+   ]
+  }
+ ]
 }

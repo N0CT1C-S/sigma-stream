@@ -1,614 +1,614 @@
 {
-  "id": "hell-mode-season-2",
-  "title": "Hell Mode Season 2",
-  "total": 13,
-  "episodes": [
+ "id": "hell-mode-season-2",
+ "title": "Hell Mode Season 2",
+ "total": 13,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Episode 1",
+   "duration": "24m",
+   "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 1 Subtitle Indonesia",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ukxaO4Y9M0kbDgErMDEp6kSvuVj.jpg",
+   "url": "https://www.mp4upload.com/embed-3pcr4q0j5n53.html",
+   "embedUrl": "https://www.mp4upload.com/embed-3pcr4q0j5n53.html",
+   "servers": [
     {
-      "number": 1.0,
-      "title": "Episode 1",
-      "duration": "24m",
-      "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ukxaO4Y9M0kbDgErMDEp6kSvuVj.jpg",
-      "url": "https://www.mp4upload.com/embed-3pcr4q0j5n53.html",
-      "embedUrl": "https://www.mp4upload.com/embed-3pcr4q0j5n53.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/4290-1783108538470.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/4290-1783108538470.mp4",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/3pcr4q0j5n53",
-          "embedUrl": "https://www.mp4upload.com/embed-3pcr4q0j5n53.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/95i042rhvewq",
-          "embedUrl": "https://www.mp4upload.com/embed-95i042rhvewq.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/j6lp74xkztva",
-          "embedUrl": "https://www.mp4upload.com/embed-j6lp74xkztva.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw_DPdTe6JkUG8y23CNnD_2iXGn_XbH4URVnsP9U9RfWPYg-_58tPYWrpgD4b3ZbiU8l7vT9lpbrsKzufV-HT7diWvpHUwtfOM7Xl_Xz6gNm-dq1fyzywXsjt57L58lRRpFjGs&origin=desudesudesuongosdesu.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw_DPdTe6JkUG8y23CNnD_2iXGn_XbH4URVnsP9U9RfWPYg-_58tPYWrpgD4b3ZbiU8l7vT9lpbrsKzufV-HT7diWvpHUwtfOM7Xl_Xz6gNm-dq1fyzywXsjt57L58lRRpFjGs&origin=desudesudesuongosdesu.blogspot.com",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/4290-1783108538470.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/4290-1783108538470.mp4",
+     "bitrate": "",
+     "label": "720p HD"
     },
     {
-      "number": 2.0,
-      "title": "Episode 2",
-      "duration": "24m",
-      "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/396cd869-8b88-4e9d-b9d3-371f46d837a5/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F396cd869-8b88-4e9d-b9d3-371f46d837a5%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F396cd869-8b88-4e9d-b9d3-371f46d837a5%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/396cd869-8b88-4e9d-b9d3-371f46d837a5/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F396cd869-8b88-4e9d-b9d3-371f46d837a5%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/y4oy2jptijgo",
-          "embedUrl": "https://www.mp4upload.com/embed-y4oy2jptijgo.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/6523xib91a65",
-          "embedUrl": "https://www.mp4upload.com/embed-6523xib91a65.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/7uyn52gtmg8c",
-          "embedUrl": "https://www.mp4upload.com/embed-7uyn52gtmg8c.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dz6bRuY7hOUo6H3hSU0Rx85S-sRlV2RcsCArYm-5nFQF-3ItmhXomtOei7am6j6cMDqP36a-dli_fn7GSyBhK3o3e7WEtlA3rwVAELTZum2dwUFEn_aD1Ch5h9veSG13E1xcQ8&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz6bRuY7hOUo6H3hSU0Rx85S-sRlV2RcsCArYm-5nFQF-3ItmhXomtOei7am6j6cMDqP36a-dli_fn7GSyBhK3o3e7WEtlA3rwVAELTZum2dwUFEn_aD1Ch5h9veSG13E1xcQ8&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/3pcr4q0j5n53",
+     "embedUrl": "https://www.mp4upload.com/embed-3pcr4q0j5n53.html",
+     "label": "1080p FHD",
+     "bitrate": ""
     },
     {
-      "number": 3.0,
-      "title": "Episode 3",
-      "duration": "24m",
-      "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/4552d604-d8ee-4759-94eb-ac2b88f486a3/thumbnail_c2c5916c.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4552d604-d8ee-4759-94eb-ac2b88f486a3%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4552d604-d8ee-4759-94eb-ac2b88f486a3%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4552d604-d8ee-4759-94eb-ac2b88f486a3/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4552d604-d8ee-4759-94eb-ac2b88f486a3%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/70sg43bwncos",
-          "embedUrl": "https://www.mp4upload.com/embed-70sg43bwncos.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/2oxnh1wp7zw7",
-          "embedUrl": "https://www.mp4upload.com/embed-2oxnh1wp7zw7.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/e8i94rv90vxi",
-          "embedUrl": "https://www.mp4upload.com/embed-e8i94rv90vxi.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwr6siAFk1HiDWuFR47Nsayrxv2iF7z33Zso6qo3pHteKUk0_rmc7MaHHVqcQsFy_CBWa2hCKs7-OH1ALvw7exy7HTeAOsePC1cKnk3hwSdfLQ2sXAm0o32DxmefeazSjzqrHJF&origin=odgoingthree.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwr6siAFk1HiDWuFR47Nsayrxv2iF7z33Zso6qo3pHteKUk0_rmc7MaHHVqcQsFy_CBWa2hCKs7-OH1ALvw7exy7HTeAOsePC1cKnk3hwSdfLQ2sXAm0o32DxmefeazSjzqrHJF&origin=odgoingthree.blogspot.com",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/95i042rhvewq",
+     "embedUrl": "https://www.mp4upload.com/embed-95i042rhvewq.html",
+     "label": "720p HD",
+     "bitrate": ""
     },
     {
-      "number": 4.0,
-      "title": "Episode 4",
-      "duration": "24m",
-      "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/e5c90e9a-5835-4822-a209-5579dd8b8bf3/thumbnail_fd30fe05.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe5c90e9a-5835-4822-a209-5579dd8b8bf3%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe5c90e9a-5835-4822-a209-5579dd8b8bf3%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/e5c90e9a-5835-4822-a209-5579dd8b8bf3/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe5c90e9a-5835-4822-a209-5579dd8b8bf3%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/ybqe0sxm2y36",
-          "embedUrl": "https://www.mp4upload.com/embed-ybqe0sxm2y36.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/nxvsfjf4rxku",
-          "embedUrl": "https://www.mp4upload.com/embed-nxvsfjf4rxku.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/y1lxuqj2xann",
-          "embedUrl": "https://www.mp4upload.com/embed-y1lxuqj2xann.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx_houwXJ85f_CHftqCdBL-i67nWb5ZZun0ja40IGcqttBFa_LXEajhGtymB6dyA5dLQZUXCk6ysQZmk8o98OBtizMDtcvu0WEqdSxeYM32Q6fY8pLa2Q-Edylf_zKeLr8MLKs&origin=odongoing2deredesu.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx_houwXJ85f_CHftqCdBL-i67nWb5ZZun0ja40IGcqttBFa_LXEajhGtymB6dyA5dLQZUXCk6ysQZmk8o98OBtizMDtcvu0WEqdSxeYM32Q6fY8pLa2Q-Edylf_zKeLr8MLKs&origin=odongoing2deredesu.blogspot.com",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/j6lp74xkztva",
+     "embedUrl": "https://www.mp4upload.com/embed-j6lp74xkztva.html",
+     "label": "480p SD",
+     "bitrate": ""
     },
     {
-      "number": 5.0,
-      "title": "Episode 5",
-      "duration": "24m",
-      "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/b3a18ca8-7d48-4cff-999b-670ff625d93a/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb3a18ca8-7d48-4cff-999b-670ff625d93a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb3a18ca8-7d48-4cff-999b-670ff625d93a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/b3a18ca8-7d48-4cff-999b-670ff625d93a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb3a18ca8-7d48-4cff-999b-670ff625d93a%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/snudmhfwl2im",
-          "embedUrl": "https://www.mp4upload.com/embed-snudmhfwl2im.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/krh1h389n5qs",
-          "embedUrl": "https://www.mp4upload.com/embed-krh1h389n5qs.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/t3maulz08evg",
-          "embedUrl": "https://www.mp4upload.com/embed-t3maulz08evg.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxN72NRSGq0CIOGwvbu-H3C7-jLt_jSGIyuMFBaBAKzZ8j_Vf72NE3elDNd9YNAWwnGB5oo_eYNSzwhtwOcOV_snI6ry6rVUBTjs5gkNb6QdS5eA12vwruc6pife5QD6oPEjhY&origin=desudesudesuongosdesu.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxN72NRSGq0CIOGwvbu-H3C7-jLt_jSGIyuMFBaBAKzZ8j_Vf72NE3elDNd9YNAWwnGB5oo_eYNSzwhtwOcOV_snI6ry6rVUBTjs5gkNb6QdS5eA12vwruc6pife5QD6oPEjhY&origin=desudesudesuongosdesu.blogspot.com",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 6.0,
-      "title": "Episode 6",
-      "duration": "24m",
-      "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/092a19a1-b7aa-4119-807b-865abb4d10bd/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F092a19a1-b7aa-4119-807b-865abb4d10bd%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F092a19a1-b7aa-4119-807b-865abb4d10bd%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/092a19a1-b7aa-4119-807b-865abb4d10bd/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F092a19a1-b7aa-4119-807b-865abb4d10bd%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/visoevmyr749",
-          "embedUrl": "https://www.mp4upload.com/embed-visoevmyr749.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/gxth4qkambcs",
-          "embedUrl": "https://www.mp4upload.com/embed-gxth4qkambcs.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/6l3d3sl94s4d",
-          "embedUrl": "https://www.mp4upload.com/embed-6l3d3sl94s4d.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzq0Oz25BaLo783OUQ8vTkR1O19KSfueqfBvZ2fxA5dulBSHfS8BYY2JWXix5xEuBkQbg8pelAAHoMTcLXAiVzp_ZyTm2ukv1VAyChO1I5HQ0o_tZcHeOr2hub14BAy-_5GsGc&origin=odongoing2deredesu.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzq0Oz25BaLo783OUQ8vTkR1O19KSfueqfBvZ2fxA5dulBSHfS8BYY2JWXix5xEuBkQbg8pelAAHoMTcLXAiVzp_ZyTm2ukv1VAyChO1I5HQ0o_tZcHeOr2hub14BAy-_5GsGc&origin=odongoing2deredesu.blogspot.com",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 7.0,
-      "title": "Episode 7",
-      "duration": "24m",
-      "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/d6081c55-3726-4a95-a892-52746c6d8027/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd6081c55-3726-4a95-a892-52746c6d8027%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd6081c55-3726-4a95-a892-52746c6d8027%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/d6081c55-3726-4a95-a892-52746c6d8027/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd6081c55-3726-4a95-a892-52746c6d8027%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/laabawp44iw7",
-          "embedUrl": "https://www.mp4upload.com/embed-laabawp44iw7.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/n9714hte4aet",
-          "embedUrl": "https://www.mp4upload.com/embed-n9714hte4aet.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/0n3ygo35fny1",
-          "embedUrl": "https://www.mp4upload.com/embed-0n3ygo35fny1.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyjgPKXwNY2BQ0_5zEXADqnqrTehzyuUoR4AUv32U4HxjAzfNVuSHhVKLepsEv2GvHpAmx_Cy2ElTfLcZZ9FtWyyyRGA5xzMTc8qCRsVMcvDtzp0dvjixUJoouXAXX5SLpeDJ8&origin=odongoing2deredesu.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyjgPKXwNY2BQ0_5zEXADqnqrTehzyuUoR4AUv32U4HxjAzfNVuSHhVKLepsEv2GvHpAmx_Cy2ElTfLcZZ9FtWyyyRGA5xzMTc8qCRsVMcvDtzp0dvjixUJoouXAXX5SLpeDJ8&origin=odongoing2deredesu.blogspot.com",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 8.0,
-      "title": "Episode 8",
-      "duration": "24m",
-      "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/a762f8ad-504d-4646-8643-fdec6f0c19d1/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa762f8ad-504d-4646-8643-fdec6f0c19d1%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa762f8ad-504d-4646-8643-fdec6f0c19d1%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a762f8ad-504d-4646-8643-fdec6f0c19d1/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa762f8ad-504d-4646-8643-fdec6f0c19d1%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/343cdqkaukkj",
-          "embedUrl": "https://www.mp4upload.com/embed-343cdqkaukkj.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/m0jzebq07fib",
-          "embedUrl": "https://www.mp4upload.com/embed-m0jzebq07fib.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/0xgbfnmox39o",
-          "embedUrl": "https://www.mp4upload.com/embed-0xgbfnmox39o.html",
-          "label": "480p SD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 9.0,
-      "title": "Episode 9",
-      "duration": "24m",
-      "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/156314.jpg",
-      "url": "https://www.mp4upload.com/embed-lu4yqpqrwx03.html",
-      "embedUrl": "https://www.mp4upload.com/embed-lu4yqpqrwx03.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/6qn60fjdm57r",
-          "embedUrl": "https://www.mp4upload.com/embed-6qn60fjdm57r.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/ta3m9drcq4os",
-          "embedUrl": "https://www.mp4upload.com/embed-ta3m9drcq4os.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/lu4yqpqrwx03",
-          "embedUrl": "https://www.mp4upload.com/embed-lu4yqpqrwx03.html",
-          "label": "480p SD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 10.0,
-      "title": "Episode 10",
-      "duration": "24m",
-      "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/3a25ca31-2c5d-47a6-8e01-0c5279eb453e/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a25ca31-2c5d-47a6-8e01-0c5279eb453e%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a25ca31-2c5d-47a6-8e01-0c5279eb453e%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/3a25ca31-2c5d-47a6-8e01-0c5279eb453e/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a25ca31-2c5d-47a6-8e01-0c5279eb453e%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/n1h5t40hjo1e",
-          "embedUrl": "https://www.mp4upload.com/embed-n1h5t40hjo1e.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/68ol4gy63qp5",
-          "embedUrl": "https://www.mp4upload.com/embed-68ol4gy63qp5.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/9khnlr80nz62",
-          "embedUrl": "https://www.mp4upload.com/embed-9khnlr80nz62.html",
-          "label": "480p SD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 11.0,
-      "title": "Episode 11",
-      "duration": "24m",
-      "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/ef10ae31-1661-4bc2-b14a-59ed2f2052e6/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fef10ae31-1661-4bc2-b14a-59ed2f2052e6%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fef10ae31-1661-4bc2-b14a-59ed2f2052e6%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/ef10ae31-1661-4bc2-b14a-59ed2f2052e6/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fef10ae31-1661-4bc2-b14a-59ed2f2052e6%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/medx1ks9rev8",
-          "embedUrl": "https://www.mp4upload.com/embed-medx1ks9rev8.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/wp59c3c1r99q",
-          "embedUrl": "https://www.mp4upload.com/embed-wp59c3c1r99q.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/ea64fptacjag",
-          "embedUrl": "https://www.mp4upload.com/embed-ea64fptacjag.html",
-          "bitrate": "",
-          "label": "480p SD"
-        }
-      ]
-    },
-    {
-      "number": 12.0,
-      "title": "Episode 12",
-      "duration": "24m",
-      "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 12 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/8f534c23-2e23-4779-8831-4887f50ee451/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8f534c23-2e23-4779-8831-4887f50ee451%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8f534c23-2e23-4779-8831-4887f50ee451%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/8f534c23-2e23-4779-8831-4887f50ee451/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8f534c23-2e23-4779-8831-4887f50ee451%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/1tno6h8iyibb",
-          "embedUrl": "https://www.mp4upload.com/embed-1tno6h8iyibb.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/cyd1014d3e5i",
-          "embedUrl": "https://www.mp4upload.com/embed-cyd1014d3e5i.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/kd9fzg6tfxkv",
-          "embedUrl": "https://www.mp4upload.com/embed-kd9fzg6tfxkv.html",
-          "bitrate": "",
-          "label": "480p SD"
-        }
-      ]
-    },
-    {
-      "number": 13.0,
-      "title": "Episode 13",
-      "duration": "24m",
-      "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 13 (End) Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/1aba7c84-b805-49d7-a901-c64b64b502f7/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1aba7c84-b805-49d7-a901-c64b64b502f7%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1aba7c84-b805-49d7-a901-c64b64b502f7%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/1aba7c84-b805-49d7-a901-c64b64b502f7/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1aba7c84-b805-49d7-a901-c64b64b502f7%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/cxchwtjqql7z",
-          "embedUrl": "https://www.mp4upload.com/embed-cxchwtjqql7z.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/okctoe4labh1",
-          "embedUrl": "https://www.mp4upload.com/embed-okctoe4labh1.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/zq0rhytruewb",
-          "embedUrl": "https://www.mp4upload.com/embed-zq0rhytruewb.html",
-          "label": "480p SD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw_DPdTe6JkUG8y23CNnD_2iXGn_XbH4URVnsP9U9RfWPYg-_58tPYWrpgD4b3ZbiU8l7vT9lpbrsKzufV-HT7diWvpHUwtfOM7Xl_Xz6gNm-dq1fyzywXsjt57L58lRRpFjGs&origin=desudesudesuongosdesu.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw_DPdTe6JkUG8y23CNnD_2iXGn_XbH4URVnsP9U9RfWPYg-_58tPYWrpgD4b3ZbiU8l7vT9lpbrsKzufV-HT7diWvpHUwtfOM7Xl_Xz6gNm-dq1fyzywXsjt57L58lRRpFjGs&origin=desudesudesuongosdesu.blogspot.com",
+     "label": "720p HD",
+     "bitrate": ""
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Episode 2",
+   "duration": "24m",
+   "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 2 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/396cd869-8b88-4e9d-b9d3-371f46d837a5/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F396cd869-8b88-4e9d-b9d3-371f46d837a5%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F396cd869-8b88-4e9d-b9d3-371f46d837a5%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/396cd869-8b88-4e9d-b9d3-371f46d837a5/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F396cd869-8b88-4e9d-b9d3-371f46d837a5%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/y4oy2jptijgo",
+     "embedUrl": "https://www.mp4upload.com/embed-y4oy2jptijgo.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/6523xib91a65",
+     "embedUrl": "https://www.mp4upload.com/embed-6523xib91a65.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/7uyn52gtmg8c",
+     "embedUrl": "https://www.mp4upload.com/embed-7uyn52gtmg8c.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dz6bRuY7hOUo6H3hSU0Rx85S-sRlV2RcsCArYm-5nFQF-3ItmhXomtOei7am6j6cMDqP36a-dli_fn7GSyBhK3o3e7WEtlA3rwVAELTZum2dwUFEn_aD1Ch5h9veSG13E1xcQ8&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz6bRuY7hOUo6H3hSU0Rx85S-sRlV2RcsCArYm-5nFQF-3ItmhXomtOei7am6j6cMDqP36a-dli_fn7GSyBhK3o3e7WEtlA3rwVAELTZum2dwUFEn_aD1Ch5h9veSG13E1xcQ8&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Episode 3",
+   "duration": "24m",
+   "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 3 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/4552d604-d8ee-4759-94eb-ac2b88f486a3/thumbnail_c2c5916c.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4552d604-d8ee-4759-94eb-ac2b88f486a3%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4552d604-d8ee-4759-94eb-ac2b88f486a3%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4552d604-d8ee-4759-94eb-ac2b88f486a3/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4552d604-d8ee-4759-94eb-ac2b88f486a3%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/70sg43bwncos",
+     "embedUrl": "https://www.mp4upload.com/embed-70sg43bwncos.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/2oxnh1wp7zw7",
+     "embedUrl": "https://www.mp4upload.com/embed-2oxnh1wp7zw7.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/e8i94rv90vxi",
+     "embedUrl": "https://www.mp4upload.com/embed-e8i94rv90vxi.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwr6siAFk1HiDWuFR47Nsayrxv2iF7z33Zso6qo3pHteKUk0_rmc7MaHHVqcQsFy_CBWa2hCKs7-OH1ALvw7exy7HTeAOsePC1cKnk3hwSdfLQ2sXAm0o32DxmefeazSjzqrHJF&origin=odgoingthree.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwr6siAFk1HiDWuFR47Nsayrxv2iF7z33Zso6qo3pHteKUk0_rmc7MaHHVqcQsFy_CBWa2hCKs7-OH1ALvw7exy7HTeAOsePC1cKnk3hwSdfLQ2sXAm0o32DxmefeazSjzqrHJF&origin=odgoingthree.blogspot.com",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Episode 4",
+   "duration": "24m",
+   "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 4 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/e5c90e9a-5835-4822-a209-5579dd8b8bf3/thumbnail_fd30fe05.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe5c90e9a-5835-4822-a209-5579dd8b8bf3%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe5c90e9a-5835-4822-a209-5579dd8b8bf3%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/e5c90e9a-5835-4822-a209-5579dd8b8bf3/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe5c90e9a-5835-4822-a209-5579dd8b8bf3%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/ybqe0sxm2y36",
+     "embedUrl": "https://www.mp4upload.com/embed-ybqe0sxm2y36.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/nxvsfjf4rxku",
+     "embedUrl": "https://www.mp4upload.com/embed-nxvsfjf4rxku.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/y1lxuqj2xann",
+     "embedUrl": "https://www.mp4upload.com/embed-y1lxuqj2xann.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx_houwXJ85f_CHftqCdBL-i67nWb5ZZun0ja40IGcqttBFa_LXEajhGtymB6dyA5dLQZUXCk6ysQZmk8o98OBtizMDtcvu0WEqdSxeYM32Q6fY8pLa2Q-Edylf_zKeLr8MLKs&origin=odongoing2deredesu.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx_houwXJ85f_CHftqCdBL-i67nWb5ZZun0ja40IGcqttBFa_LXEajhGtymB6dyA5dLQZUXCk6ysQZmk8o98OBtizMDtcvu0WEqdSxeYM32Q6fY8pLa2Q-Edylf_zKeLr8MLKs&origin=odongoing2deredesu.blogspot.com",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Episode 5",
+   "duration": "24m",
+   "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 5 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/b3a18ca8-7d48-4cff-999b-670ff625d93a/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb3a18ca8-7d48-4cff-999b-670ff625d93a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb3a18ca8-7d48-4cff-999b-670ff625d93a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/b3a18ca8-7d48-4cff-999b-670ff625d93a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb3a18ca8-7d48-4cff-999b-670ff625d93a%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/snudmhfwl2im",
+     "embedUrl": "https://www.mp4upload.com/embed-snudmhfwl2im.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/krh1h389n5qs",
+     "embedUrl": "https://www.mp4upload.com/embed-krh1h389n5qs.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/t3maulz08evg",
+     "embedUrl": "https://www.mp4upload.com/embed-t3maulz08evg.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxN72NRSGq0CIOGwvbu-H3C7-jLt_jSGIyuMFBaBAKzZ8j_Vf72NE3elDNd9YNAWwnGB5oo_eYNSzwhtwOcOV_snI6ry6rVUBTjs5gkNb6QdS5eA12vwruc6pife5QD6oPEjhY&origin=desudesudesuongosdesu.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxN72NRSGq0CIOGwvbu-H3C7-jLt_jSGIyuMFBaBAKzZ8j_Vf72NE3elDNd9YNAWwnGB5oo_eYNSzwhtwOcOV_snI6ry6rVUBTjs5gkNb6QdS5eA12vwruc6pife5QD6oPEjhY&origin=desudesudesuongosdesu.blogspot.com",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Episode 6",
+   "duration": "24m",
+   "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 6 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/092a19a1-b7aa-4119-807b-865abb4d10bd/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F092a19a1-b7aa-4119-807b-865abb4d10bd%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F092a19a1-b7aa-4119-807b-865abb4d10bd%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/092a19a1-b7aa-4119-807b-865abb4d10bd/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F092a19a1-b7aa-4119-807b-865abb4d10bd%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/visoevmyr749",
+     "embedUrl": "https://www.mp4upload.com/embed-visoevmyr749.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/gxth4qkambcs",
+     "embedUrl": "https://www.mp4upload.com/embed-gxth4qkambcs.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/6l3d3sl94s4d",
+     "embedUrl": "https://www.mp4upload.com/embed-6l3d3sl94s4d.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzq0Oz25BaLo783OUQ8vTkR1O19KSfueqfBvZ2fxA5dulBSHfS8BYY2JWXix5xEuBkQbg8pelAAHoMTcLXAiVzp_ZyTm2ukv1VAyChO1I5HQ0o_tZcHeOr2hub14BAy-_5GsGc&origin=odongoing2deredesu.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzq0Oz25BaLo783OUQ8vTkR1O19KSfueqfBvZ2fxA5dulBSHfS8BYY2JWXix5xEuBkQbg8pelAAHoMTcLXAiVzp_ZyTm2ukv1VAyChO1I5HQ0o_tZcHeOr2hub14BAy-_5GsGc&origin=odongoing2deredesu.blogspot.com",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Episode 7",
+   "duration": "24m",
+   "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 7 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/d6081c55-3726-4a95-a892-52746c6d8027/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd6081c55-3726-4a95-a892-52746c6d8027%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd6081c55-3726-4a95-a892-52746c6d8027%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/d6081c55-3726-4a95-a892-52746c6d8027/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd6081c55-3726-4a95-a892-52746c6d8027%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/laabawp44iw7",
+     "embedUrl": "https://www.mp4upload.com/embed-laabawp44iw7.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/n9714hte4aet",
+     "embedUrl": "https://www.mp4upload.com/embed-n9714hte4aet.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/0n3ygo35fny1",
+     "embedUrl": "https://www.mp4upload.com/embed-0n3ygo35fny1.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyjgPKXwNY2BQ0_5zEXADqnqrTehzyuUoR4AUv32U4HxjAzfNVuSHhVKLepsEv2GvHpAmx_Cy2ElTfLcZZ9FtWyyyRGA5xzMTc8qCRsVMcvDtzp0dvjixUJoouXAXX5SLpeDJ8&origin=odongoing2deredesu.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyjgPKXwNY2BQ0_5zEXADqnqrTehzyuUoR4AUv32U4HxjAzfNVuSHhVKLepsEv2GvHpAmx_Cy2ElTfLcZZ9FtWyyyRGA5xzMTc8qCRsVMcvDtzp0dvjixUJoouXAXX5SLpeDJ8&origin=odongoing2deredesu.blogspot.com",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Episode 8",
+   "duration": "24m",
+   "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 8 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/a762f8ad-504d-4646-8643-fdec6f0c19d1/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa762f8ad-504d-4646-8643-fdec6f0c19d1%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa762f8ad-504d-4646-8643-fdec6f0c19d1%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a762f8ad-504d-4646-8643-fdec6f0c19d1/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa762f8ad-504d-4646-8643-fdec6f0c19d1%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/343cdqkaukkj",
+     "embedUrl": "https://www.mp4upload.com/embed-343cdqkaukkj.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/m0jzebq07fib",
+     "embedUrl": "https://www.mp4upload.com/embed-m0jzebq07fib.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/0xgbfnmox39o",
+     "embedUrl": "https://www.mp4upload.com/embed-0xgbfnmox39o.html",
+     "label": "480p SD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Episode 9",
+   "duration": "24m",
+   "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 9 Subtitle Indonesia",
+   "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/156314.jpg",
+   "url": "https://www.mp4upload.com/embed-lu4yqpqrwx03.html",
+   "embedUrl": "https://www.mp4upload.com/embed-lu4yqpqrwx03.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/6qn60fjdm57r",
+     "embedUrl": "https://www.mp4upload.com/embed-6qn60fjdm57r.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/ta3m9drcq4os",
+     "embedUrl": "https://www.mp4upload.com/embed-ta3m9drcq4os.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/lu4yqpqrwx03",
+     "embedUrl": "https://www.mp4upload.com/embed-lu4yqpqrwx03.html",
+     "label": "480p SD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Episode 10",
+   "duration": "24m",
+   "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 10 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/3a25ca31-2c5d-47a6-8e01-0c5279eb453e/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a25ca31-2c5d-47a6-8e01-0c5279eb453e%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a25ca31-2c5d-47a6-8e01-0c5279eb453e%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/3a25ca31-2c5d-47a6-8e01-0c5279eb453e/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a25ca31-2c5d-47a6-8e01-0c5279eb453e%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/n1h5t40hjo1e",
+     "embedUrl": "https://www.mp4upload.com/embed-n1h5t40hjo1e.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/68ol4gy63qp5",
+     "embedUrl": "https://www.mp4upload.com/embed-68ol4gy63qp5.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/9khnlr80nz62",
+     "embedUrl": "https://www.mp4upload.com/embed-9khnlr80nz62.html",
+     "label": "480p SD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Episode 11",
+   "duration": "24m",
+   "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 11 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/ef10ae31-1661-4bc2-b14a-59ed2f2052e6/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fef10ae31-1661-4bc2-b14a-59ed2f2052e6%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fef10ae31-1661-4bc2-b14a-59ed2f2052e6%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/ef10ae31-1661-4bc2-b14a-59ed2f2052e6/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fef10ae31-1661-4bc2-b14a-59ed2f2052e6%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/medx1ks9rev8",
+     "embedUrl": "https://www.mp4upload.com/embed-medx1ks9rev8.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/wp59c3c1r99q",
+     "embedUrl": "https://www.mp4upload.com/embed-wp59c3c1r99q.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/ea64fptacjag",
+     "embedUrl": "https://www.mp4upload.com/embed-ea64fptacjag.html",
+     "bitrate": "",
+     "label": "480p SD"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Episode 12",
+   "duration": "24m",
+   "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 12 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/8f534c23-2e23-4779-8831-4887f50ee451/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8f534c23-2e23-4779-8831-4887f50ee451%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8f534c23-2e23-4779-8831-4887f50ee451%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/8f534c23-2e23-4779-8831-4887f50ee451/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8f534c23-2e23-4779-8831-4887f50ee451%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/1tno6h8iyibb",
+     "embedUrl": "https://www.mp4upload.com/embed-1tno6h8iyibb.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/cyd1014d3e5i",
+     "embedUrl": "https://www.mp4upload.com/embed-cyd1014d3e5i.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/kd9fzg6tfxkv",
+     "embedUrl": "https://www.mp4upload.com/embed-kd9fzg6tfxkv.html",
+     "bitrate": "",
+     "label": "480p SD"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Episode 13",
+   "duration": "24m",
+   "synopsis": "Hell Mode Season 2 — Hell Mode Season 2 Episode 13 (End) Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/1aba7c84-b805-49d7-a901-c64b64b502f7/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1aba7c84-b805-49d7-a901-c64b64b502f7%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1aba7c84-b805-49d7-a901-c64b64b502f7%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/1aba7c84-b805-49d7-a901-c64b64b502f7/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1aba7c84-b805-49d7-a901-c64b64b502f7%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/cxchwtjqql7z",
+     "embedUrl": "https://www.mp4upload.com/embed-cxchwtjqql7z.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/okctoe4labh1",
+     "embedUrl": "https://www.mp4upload.com/embed-okctoe4labh1.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/zq0rhytruewb",
+     "embedUrl": "https://www.mp4upload.com/embed-zq0rhytruewb.html",
+     "label": "480p SD",
+     "bitrate": ""
+    }
+   ]
+  }
+ ]
 }

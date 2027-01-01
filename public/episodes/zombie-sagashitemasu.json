@@ -1,627 +1,627 @@
 {
-  "id": "zombie-sagashitemasu",
-  "title": "#Zombie Sagashitemasu",
-  "total": 12,
-  "episodes": [
+ "id": "zombie-sagashitemasu",
+ "title": "#Zombie Sagashitemasu",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Aku sedang mencari ayahku",
+   "duration": "24m",
+   "synopsis": "13 tahun setelah \"Hari Merah\", Aki meninggalkan desa bersama Natsuki dan Haru untuk mencari ayahnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/9ViNpdwhuypw5SjR5Zq7L2IJLxY.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa99b828d-4c77-4f06-8efc-637c5efdfe6e%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa99b828d-4c77-4f06-8efc-637c5efdfe6e%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Aku sedang mencari ayahku",
-      "duration": "24m",
-      "synopsis": "13 tahun setelah \"Hari Merah\", Aki meninggalkan desa bersama Natsuki dan Haru untuk mencari ayahnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/9ViNpdwhuypw5SjR5Zq7L2IJLxY.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa99b828d-4c77-4f06-8efc-637c5efdfe6e%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa99b828d-4c77-4f06-8efc-637c5efdfe6e%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a99b828d-4c77-4f06-8efc-637c5efdfe6e/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa99b828d-4c77-4f06-8efc-637c5efdfe6e%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/d8qxiejb25ek",
-          "embedUrl": "https://www.mp4upload.com/embed-d8qxiejb25ek.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0xs1zc207iy5",
-          "embedUrl": "https://www.mp4upload.com/embed-0xs1zc207iy5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ec5v93t0thz6",
-          "embedUrl": "https://www.mp4upload.com/embed-ec5v93t0thz6.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzFqfEnU9p_8ycRPwBP0ZBkZ9roxsApbWUHHfhkA7FJDEXB-MSh_YPKEDhxGvphBq9P1S9QZrw00rEWFXxf_TkNBObR0jSe2oOnvTGfaEIKjBdoc28yWIPcHltDMyR1mnwEZhY",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzFqfEnU9p_8ycRPwBP0ZBkZ9roxsApbWUHHfhkA7FJDEXB-MSh_YPKEDhxGvphBq9P1S9QZrw00rEWFXxf_TkNBObR0jSe2oOnvTGfaEIKjBdoc28yWIPcHltDMyR1mnwEZhY"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a99b828d-4c77-4f06-8efc-637c5efdfe6e/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa99b828d-4c77-4f06-8efc-637c5efdfe6e%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Saya Mencari Teman Saya",
-      "duration": "24m",
-      "synopsis": "Aki dan kelompoknya bertemu Mikazuki yang sedang mencari teman-temannya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/xumCA4pVDIMC4qRrk94WoopGndN.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F13e581d4-0cc8-4075-9214-34086ce862d4%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F13e581d4-0cc8-4075-9214-34086ce862d4%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/13e581d4-0cc8-4075-9214-34086ce862d4/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F13e581d4-0cc8-4075-9214-34086ce862d4%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/flerae4zrkie",
-          "embedUrl": "https://www.mp4upload.com/embed-flerae4zrkie.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/m2mdvlyq2m46",
-          "embedUrl": "https://www.mp4upload.com/embed-m2mdvlyq2m46.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/552anc9xba0b",
-          "embedUrl": "https://www.mp4upload.com/embed-552anc9xba0b.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxEESq0RsfutBbBCODufhusZBQACpxBCE79gkVKC4YClnM4fRYqrlkR6DfxC2DYkw-BEWwHaBPDsXXmattho2TzgN0lpJhJoye3bmunecqE0eJB4oFTnpm-HUgCzMgVfPYkVi0",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxEESq0RsfutBbBCODufhusZBQACpxBCE79gkVKC4YClnM4fRYqrlkR6DfxC2DYkw-BEWwHaBPDsXXmattho2TzgN0lpJhJoye3bmunecqE0eJB4oFTnpm-HUgCzMgVfPYkVi0"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/d8qxiejb25ek",
+     "embedUrl": "https://www.mp4upload.com/embed-d8qxiejb25ek.html"
     },
     {
-      "number": 3,
-      "title": "Saya sedang mencari toko foto",
-      "duration": "24m",
-      "synopsis": "Aki dan kelompoknya pergi mencari toko foto untuk mengembangkan film yang tersisa di kamera ayahnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/yNkz6obKiU4P3bblyKq5r0YInoe.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8b1d42f7-87c8-42bd-bcd0-a5cd61bb6d8d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8b1d42f7-87c8-42bd-bcd0-a5cd61bb6d8d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/8b1d42f7-87c8-42bd-bcd0-a5cd61bb6d8d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8b1d42f7-87c8-42bd-bcd0-a5cd61bb6d8d%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/l84ob6icxvee",
-          "embedUrl": "https://www.mp4upload.com/embed-l84ob6icxvee.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7vk2iuugxr1d",
-          "embedUrl": "https://www.mp4upload.com/embed-7vk2iuugxr1d.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5lc1df0164n0",
-          "embedUrl": "https://www.mp4upload.com/embed-5lc1df0164n0.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyhIiGK6K2R-hqU88P4GSMscfB0L3bYVrPDOCpB0wKuz4D4_UXcrejeCTnOtT1ZQTLs2CqV8wkScI22TLOaZGFaZ4k4ULeZLvFePSAooCoHSmtar60z9IFDgi32BHELltVjs5c",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyhIiGK6K2R-hqU88P4GSMscfB0L3bYVrPDOCpB0wKuz4D4_UXcrejeCTnOtT1ZQTLs2CqV8wkScI22TLOaZGFaZ4k4ULeZLvFePSAooCoHSmtar60z9IFDgi32BHELltVjs5c"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0xs1zc207iy5",
+     "embedUrl": "https://www.mp4upload.com/embed-0xs1zc207iy5.html"
     },
     {
-      "number": 4,
-      "title": "Saya sedang mencari rumah sakit",
-      "duration": "24m",
-      "synopsis": "Aki dan Yu berangkat mencari rumah sakit untuk mengobati luka Natsuki.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/gII2dKQsTOOqZ1BPQEW97eyvmpL.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faa5816e9-6504-464b-82d0-fa4cdacde78d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faa5816e9-6504-464b-82d0-fa4cdacde78d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/aa5816e9-6504-464b-82d0-fa4cdacde78d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faa5816e9-6504-464b-82d0-fa4cdacde78d%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/tYMgOvJQ_",
-          "embedUrl": "https://player.abyssplayer.com/tYMgOvJQ_"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/g4fujhgval3r",
-          "embedUrl": "https://www.mp4upload.com/embed-g4fujhgval3r.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0ibjpnk0eaxn",
-          "embedUrl": "https://www.mp4upload.com/embed-0ibjpnk0eaxn.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tih9ur9ay5ve",
-          "embedUrl": "https://www.mp4upload.com/embed-tih9ur9ay5ve.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw-IX_J2AVFL0jSLwLLxiLniLEcqYrzjH9IdoBSw4faG5d5oenza3ledYs49Xq1McVBlaHF0ytdVxoV6zl5TfD8mbMZPDwKZbkfv78v2ASmSGmIYIbyj23CV1ZPxaB8enq6qydI",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw-IX_J2AVFL0jSLwLLxiLniLEcqYrzjH9IdoBSw4faG5d5oenza3ledYs49Xq1McVBlaHF0ytdVxoV6zl5TfD8mbMZPDwKZbkfv78v2ASmSGmIYIbyj23CV1ZPxaB8enq6qydI"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ec5v93t0thz6",
+     "embedUrl": "https://www.mp4upload.com/embed-ec5v93t0thz6.html"
     },
     {
-      "number": 5,
-      "title": "Saya sedang mencari mekanik",
-      "duration": "24m",
-      "synopsis": "Yu dan Haru menemui Toka saat mencari suku cadang untuk memperbaiki mobil.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/nRWiN9o84RZ1NvdAfa6kn2FeTB8.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcaad12eb-7983-442e-8660-21b34d55991e%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcaad12eb-7983-442e-8660-21b34d55991e%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/caad12eb-7983-442e-8660-21b34d55991e/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcaad12eb-7983-442e-8660-21b34d55991e%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/KcosfCvN5",
-          "embedUrl": "https://player.abyssplayer.com/KcosfCvN5"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tz7hrydmhjfo",
-          "embedUrl": "https://www.mp4upload.com/embed-tz7hrydmhjfo.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/x653w7vkm39k",
-          "embedUrl": "https://www.mp4upload.com/embed-x653w7vkm39k.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n716supjgcqa",
-          "embedUrl": "https://www.mp4upload.com/embed-n716supjgcqa.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxvSXQnlPsLVTyBUCouNQQ9AWkZulFLHJzbc_dCvQB5XKtfH5Ns91rZqSX-mqz-0HhBfFYrM1Ktj97uCEdGk4uxV8PHO32XLohjrSQvH4yk3BgvPiL1ETIr9eAkxNlqm59qeg",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxvSXQnlPsLVTyBUCouNQQ9AWkZulFLHJzbc_dCvQB5XKtfH5Ns91rZqSX-mqz-0HhBfFYrM1Ktj97uCEdGk4uxV8PHO32XLohjrSQvH4yk3BgvPiL1ETIr9eAkxNlqm59qeg"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Saya mengunjungi kebun binatang",
-      "duration": "24m",
-      "synopsis": "Dalam perjalanan menuju Menara Tokyo, rombongan mengambil jalan memutar untuk menjelajahi markas yang dibangun oleh Takamo dan orang-orangnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/7QjzXxYsV288H5UjaZBcMh4n9z0.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6624967-93f2-400c-a01d-654154c0cba3%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6624967-93f2-400c-a01d-654154c0cba3%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/f6624967-93f2-400c-a01d-654154c0cba3/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6624967-93f2-400c-a01d-654154c0cba3%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/bezaPSdH0",
-          "embedUrl": "https://player.abyssplayer.com/bezaPSdH0"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0ouvbrg3u950",
-          "embedUrl": "https://www.mp4upload.com/embed-0ouvbrg3u950.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/k7bgfkapj6sh",
-          "embedUrl": "https://www.mp4upload.com/embed-k7bgfkapj6sh.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/e63yi58int7v",
-          "embedUrl": "https://www.mp4upload.com/embed-e63yi58int7v.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyAMV0nUX4lz8ifD0zacHXhwMKj6uhyKhq_MKqn6iiljcZrLvD-zjKWOFRn_Lx2s-kakTiwOXU83wd2xS7Y3e6wzQsEVMycrmoynp8iZmI0j7Ok8Gj8UAuEYdGM0A0G6XMrpsQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyAMV0nUX4lz8ifD0zacHXhwMKj6uhyKhq_MKqn6iiljcZrLvD-zjKWOFRn_Lx2s-kakTiwOXU83wd2xS7Y3e6wzQsEVMycrmoynp8iZmI0j7Ok8Gj8UAuEYdGM0A0G6XMrpsQ"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Saya Membantu Kebun Binatang",
-      "duration": "24m",
-      "synopsis": "Saat Aki dan teman-temannya melawan zombie untuk menyelamatkan kebun binatang, Sakura dan Saigo menjadi teman.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/cjc502ZUuL81DELIz0DGem49yK3.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc05dc56a-ac06-4e54-8ffe-93aac3ac2a13%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc05dc56a-ac06-4e54-8ffe-93aac3ac2a13%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/c05dc56a-ac06-4e54-8ffe-93aac3ac2a13/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc05dc56a-ac06-4e54-8ffe-93aac3ac2a13%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gclemznzn5ww",
-          "embedUrl": "https://www.mp4upload.com/embed-gclemznzn5ww.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/y1nmdh2q9nl0",
-          "embedUrl": "https://www.mp4upload.com/embed-y1nmdh2q9nl0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/srms87rd4nj3",
-          "embedUrl": "https://www.mp4upload.com/embed-srms87rd4nj3.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzagC72dMVd-fUoqb51nKgXS-mkevdDAPmaI8jhGpFMD44EuC4VkXEMgedSjUWUS3_LMtntSUIU_gPmjLOJesabU3gXSD0x0IFXtVOM8nt1mAVBUsVrfWZokAcyMYBaVlyUHg0N",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzagC72dMVd-fUoqb51nKgXS-mkevdDAPmaI8jhGpFMD44EuC4VkXEMgedSjUWUS3_LMtntSUIU_gPmjLOJesabU3gXSD0x0IFXtVOM8nt1mAVBUsVrfWZokAcyMYBaVlyUHg0N"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Saya mencari Zomko",
-      "duration": "24m",
-      "synopsis": "Haru tidak selalu sekuat dia saat ini.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/jQUui8CWmDHrQn64zEx1zkrFpFV.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F81e78bd5-57f4-45f0-bc42-8064b2786787%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F81e78bd5-57f4-45f0-bc42-8064b2786787%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/81e78bd5-57f4-45f0-bc42-8064b2786787/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F81e78bd5-57f4-45f0-bc42-8064b2786787%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/j4cu8upzyxxk",
-          "embedUrl": "https://www.mp4upload.com/embed-j4cu8upzyxxk.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/epevsshxn9ec",
-          "embedUrl": "https://www.mp4upload.com/embed-epevsshxn9ec.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1m6lvn320v8b",
-          "embedUrl": "https://www.mp4upload.com/embed-1m6lvn320v8b.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Saya Menemukan Menara Tokyo",
-      "duration": "24m",
-      "synopsis": "Aki dan teman-temannya tiba di Menara Tokyo, dan mereka menemukan penemuan tak terduga.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/s6QSXn5rnOgvdyIEcjvURQvkLIT.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fddb00cde-052d-41c5-a714-dcebae52bd29%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fddb00cde-052d-41c5-a714-dcebae52bd29%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/ddb00cde-052d-41c5-a714-dcebae52bd29/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fddb00cde-052d-41c5-a714-dcebae52bd29%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8kc2ribb1n2g",
-          "embedUrl": "https://www.mp4upload.com/embed-8kc2ribb1n2g.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9hq02d74pgsq",
-          "embedUrl": "https://www.mp4upload.com/embed-9hq02d74pgsq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/180chv14d4e6",
-          "embedUrl": "https://www.mp4upload.com/embed-180chv14d4e6.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzKoACmVcLvR9WCUI8r83z6tWM6IjrNKWhUMYEW7t6BoVZ5tjVepFae1n-5jxz_Vn_WNxqZac0Pl3-q9K88DCX_bLR2D3J4ps2co0q66SRbPgDknGT_zHLaTH2fX8ox039Il5aL",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzKoACmVcLvR9WCUI8r83z6tWM6IjrNKWhUMYEW7t6BoVZ5tjVepFae1n-5jxz_Vn_WNxqZac0Pl3-q9K88DCX_bLR2D3J4ps2co0q66SRbPgDknGT_zHLaTH2fX8ox039Il5aL"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Saya Mengambil Rute Indah",
-      "duration": "24m",
-      "synopsis": "Saat Aki dan teman-temannya menuju kuil bawah tanah, mereka mengalami sesuatu yang baru.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/uHYj8ry2WMn2SBmapRtrvDnbBoj.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa1276b5d-56ce-4b14-af16-2e11d7556761%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa1276b5d-56ce-4b14-af16-2e11d7556761%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a1276b5d-56ce-4b14-af16-2e11d7556761/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa1276b5d-56ce-4b14-af16-2e11d7556761%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/y15els32852q",
-          "embedUrl": "https://www.mp4upload.com/embed-y15els32852q.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1f0ik3u280z9",
-          "embedUrl": "https://www.mp4upload.com/embed-1f0ik3u280z9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fvyezp4qvhnp",
-          "embedUrl": "https://www.mp4upload.com/embed-fvyezp4qvhnp.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzZ6R7H_1R8rMMj8m0y52kJ0r19YPZntFYwjR5F5WIezh2WF1yPo2VsfR8hC9Cf3B4oSmBOjaZnhFxwp9v1xpuETw9F4dEIWbHDEl4RyoppNqM5-xlWUkgo5T5jPf36m3aFr1Y",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzZ6R7H_1R8rMMj8m0y52kJ0r19YPZntFYwjR5F5WIezh2WF1yPo2VsfR8hC9Cf3B4oSmBOjaZnhFxwp9v1xpuETw9F4dEIWbHDEl4RyoppNqM5-xlWUkgo5T5jPf36m3aFr1Y"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Saya Menuju Kuil Bawah Tanah",
-      "duration": "24m",
-      "synopsis": "Aki dan teman-temannya menuju ke kuil bawah tanah. Apa yang menanti mereka di sana adalah...",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5x4FrokyNcLyprnoQ858ak2HFyc.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7cee8262-1fcd-46a2-a8a6-5ec618079df6%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7cee8262-1fcd-46a2-a8a6-5ec618079df6%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/7cee8262-1fcd-46a2-a8a6-5ec618079df6/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7cee8262-1fcd-46a2-a8a6-5ec618079df6%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4swpb2gcubnp",
-          "embedUrl": "https://www.mp4upload.com/embed-4swpb2gcubnp.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/e5gy1e08ejp7",
-          "embedUrl": "https://www.mp4upload.com/embed-e5gy1e08ejp7.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sa07p8my6fuv",
-          "embedUrl": "https://www.mp4upload.com/embed-sa07p8my6fuv.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxi-rv_P9Xe-SqX7TYSMWGc_ngThY7gqNKK3hV7X1DJc9ir2DGjLZn7L1S7PgqsVMUNmu4g90_G1EONwBQobrHK0fk6RePYLWF3HipdNl_JLEkyWzYsuYDLXrJM324yt0_oaOTu",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxi-rv_P9Xe-SqX7TYSMWGc_ngThY7gqNKK3hV7X1DJc9ir2DGjLZn7L1S7PgqsVMUNmu4g90_G1EONwBQobrHK0fk6RePYLWF3HipdNl_JLEkyWzYsuYDLXrJM324yt0_oaOTu"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "12 #Zombie Sagashitemasu Episode 12 Subtitle Indonesia Sub December 26, 2026",
-      "duration": "24m",
-      "synopsis": "#Zombie Sagashitemasu — 12 #Zombie Sagashitemasu Episode 12 Subtitle Indonesia Sub December 26, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199007-8R1HsnflnHJE.jpg",
-      "url": "https://www.mp4upload.com/embed-ujzt4d3p113z.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ujzt4d3p113z.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ujzt4d3p113z",
-          "embedUrl": "https://www.mp4upload.com/embed-ujzt4d3p113z.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ll70thzazsyi",
-          "embedUrl": "https://www.mp4upload.com/embed-ll70thzazsyi.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8x6ny2maurjm",
-          "embedUrl": "https://www.mp4upload.com/embed-8x6ny2maurjm.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyFdKQ9JP9F-PbWNWF-dAUjNh0neutDTYcR14TWI7C9j59KzcDaHrwAU9DL8SjG_hthDWbrYo1Byz3CNvapdOBkWS7TJBnpwmFuKikzCNq-kJk_DwVFc1Jc_lIcKsuRfSEeFF0-",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyFdKQ9JP9F-PbWNWF-dAUjNh0neutDTYcR14TWI7C9j59KzcDaHrwAU9DL8SjG_hthDWbrYo1Byz3CNvapdOBkWS7TJBnpwmFuKikzCNq-kJk_DwVFc1Jc_lIcKsuRfSEeFF0-"
-        }
-      ]
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzFqfEnU9p_8ycRPwBP0ZBkZ9roxsApbWUHHfhkA7FJDEXB-MSh_YPKEDhxGvphBq9P1S9QZrw00rEWFXxf_TkNBObR0jSe2oOnvTGfaEIKjBdoc28yWIPcHltDMyR1mnwEZhY",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzFqfEnU9p_8ycRPwBP0ZBkZ9roxsApbWUHHfhkA7FJDEXB-MSh_YPKEDhxGvphBq9P1S9QZrw00rEWFXxf_TkNBObR0jSe2oOnvTGfaEIKjBdoc28yWIPcHltDMyR1mnwEZhY"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Saya Mencari Teman Saya",
+   "duration": "24m",
+   "synopsis": "Aki dan kelompoknya bertemu Mikazuki yang sedang mencari teman-temannya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/xumCA4pVDIMC4qRrk94WoopGndN.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F13e581d4-0cc8-4075-9214-34086ce862d4%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F13e581d4-0cc8-4075-9214-34086ce862d4%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/13e581d4-0cc8-4075-9214-34086ce862d4/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F13e581d4-0cc8-4075-9214-34086ce862d4%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/flerae4zrkie",
+     "embedUrl": "https://www.mp4upload.com/embed-flerae4zrkie.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/m2mdvlyq2m46",
+     "embedUrl": "https://www.mp4upload.com/embed-m2mdvlyq2m46.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/552anc9xba0b",
+     "embedUrl": "https://www.mp4upload.com/embed-552anc9xba0b.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxEESq0RsfutBbBCODufhusZBQACpxBCE79gkVKC4YClnM4fRYqrlkR6DfxC2DYkw-BEWwHaBPDsXXmattho2TzgN0lpJhJoye3bmunecqE0eJB4oFTnpm-HUgCzMgVfPYkVi0",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxEESq0RsfutBbBCODufhusZBQACpxBCE79gkVKC4YClnM4fRYqrlkR6DfxC2DYkw-BEWwHaBPDsXXmattho2TzgN0lpJhJoye3bmunecqE0eJB4oFTnpm-HUgCzMgVfPYkVi0"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Saya sedang mencari toko foto",
+   "duration": "24m",
+   "synopsis": "Aki dan kelompoknya pergi mencari toko foto untuk mengembangkan film yang tersisa di kamera ayahnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/yNkz6obKiU4P3bblyKq5r0YInoe.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8b1d42f7-87c8-42bd-bcd0-a5cd61bb6d8d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8b1d42f7-87c8-42bd-bcd0-a5cd61bb6d8d%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/8b1d42f7-87c8-42bd-bcd0-a5cd61bb6d8d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8b1d42f7-87c8-42bd-bcd0-a5cd61bb6d8d%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/l84ob6icxvee",
+     "embedUrl": "https://www.mp4upload.com/embed-l84ob6icxvee.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7vk2iuugxr1d",
+     "embedUrl": "https://www.mp4upload.com/embed-7vk2iuugxr1d.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5lc1df0164n0",
+     "embedUrl": "https://www.mp4upload.com/embed-5lc1df0164n0.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyhIiGK6K2R-hqU88P4GSMscfB0L3bYVrPDOCpB0wKuz4D4_UXcrejeCTnOtT1ZQTLs2CqV8wkScI22TLOaZGFaZ4k4ULeZLvFePSAooCoHSmtar60z9IFDgi32BHELltVjs5c",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyhIiGK6K2R-hqU88P4GSMscfB0L3bYVrPDOCpB0wKuz4D4_UXcrejeCTnOtT1ZQTLs2CqV8wkScI22TLOaZGFaZ4k4ULeZLvFePSAooCoHSmtar60z9IFDgi32BHELltVjs5c"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Saya sedang mencari rumah sakit",
+   "duration": "24m",
+   "synopsis": "Aki dan Yu berangkat mencari rumah sakit untuk mengobati luka Natsuki.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/gII2dKQsTOOqZ1BPQEW97eyvmpL.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faa5816e9-6504-464b-82d0-fa4cdacde78d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faa5816e9-6504-464b-82d0-fa4cdacde78d%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/aa5816e9-6504-464b-82d0-fa4cdacde78d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faa5816e9-6504-464b-82d0-fa4cdacde78d%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/tYMgOvJQ_",
+     "embedUrl": "https://player.abyssplayer.com/tYMgOvJQ_"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/g4fujhgval3r",
+     "embedUrl": "https://www.mp4upload.com/embed-g4fujhgval3r.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0ibjpnk0eaxn",
+     "embedUrl": "https://www.mp4upload.com/embed-0ibjpnk0eaxn.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/tih9ur9ay5ve",
+     "embedUrl": "https://www.mp4upload.com/embed-tih9ur9ay5ve.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw-IX_J2AVFL0jSLwLLxiLniLEcqYrzjH9IdoBSw4faG5d5oenza3ledYs49Xq1McVBlaHF0ytdVxoV6zl5TfD8mbMZPDwKZbkfv78v2ASmSGmIYIbyj23CV1ZPxaB8enq6qydI",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw-IX_J2AVFL0jSLwLLxiLniLEcqYrzjH9IdoBSw4faG5d5oenza3ledYs49Xq1McVBlaHF0ytdVxoV6zl5TfD8mbMZPDwKZbkfv78v2ASmSGmIYIbyj23CV1ZPxaB8enq6qydI"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Saya sedang mencari mekanik",
+   "duration": "24m",
+   "synopsis": "Yu dan Haru menemui Toka saat mencari suku cadang untuk memperbaiki mobil.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/nRWiN9o84RZ1NvdAfa6kn2FeTB8.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcaad12eb-7983-442e-8660-21b34d55991e%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcaad12eb-7983-442e-8660-21b34d55991e%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/caad12eb-7983-442e-8660-21b34d55991e/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcaad12eb-7983-442e-8660-21b34d55991e%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/KcosfCvN5",
+     "embedUrl": "https://player.abyssplayer.com/KcosfCvN5"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/tz7hrydmhjfo",
+     "embedUrl": "https://www.mp4upload.com/embed-tz7hrydmhjfo.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/x653w7vkm39k",
+     "embedUrl": "https://www.mp4upload.com/embed-x653w7vkm39k.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n716supjgcqa",
+     "embedUrl": "https://www.mp4upload.com/embed-n716supjgcqa.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxvSXQnlPsLVTyBUCouNQQ9AWkZulFLHJzbc_dCvQB5XKtfH5Ns91rZqSX-mqz-0HhBfFYrM1Ktj97uCEdGk4uxV8PHO32XLohjrSQvH4yk3BgvPiL1ETIr9eAkxNlqm59qeg",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxvSXQnlPsLVTyBUCouNQQ9AWkZulFLHJzbc_dCvQB5XKtfH5Ns91rZqSX-mqz-0HhBfFYrM1Ktj97uCEdGk4uxV8PHO32XLohjrSQvH4yk3BgvPiL1ETIr9eAkxNlqm59qeg"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Saya mengunjungi kebun binatang",
+   "duration": "24m",
+   "synopsis": "Dalam perjalanan menuju Menara Tokyo, rombongan mengambil jalan memutar untuk menjelajahi markas yang dibangun oleh Takamo dan orang-orangnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/7QjzXxYsV288H5UjaZBcMh4n9z0.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6624967-93f2-400c-a01d-654154c0cba3%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6624967-93f2-400c-a01d-654154c0cba3%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/f6624967-93f2-400c-a01d-654154c0cba3/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6624967-93f2-400c-a01d-654154c0cba3%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/bezaPSdH0",
+     "embedUrl": "https://player.abyssplayer.com/bezaPSdH0"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0ouvbrg3u950",
+     "embedUrl": "https://www.mp4upload.com/embed-0ouvbrg3u950.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/k7bgfkapj6sh",
+     "embedUrl": "https://www.mp4upload.com/embed-k7bgfkapj6sh.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/e63yi58int7v",
+     "embedUrl": "https://www.mp4upload.com/embed-e63yi58int7v.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyAMV0nUX4lz8ifD0zacHXhwMKj6uhyKhq_MKqn6iiljcZrLvD-zjKWOFRn_Lx2s-kakTiwOXU83wd2xS7Y3e6wzQsEVMycrmoynp8iZmI0j7Ok8Gj8UAuEYdGM0A0G6XMrpsQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyAMV0nUX4lz8ifD0zacHXhwMKj6uhyKhq_MKqn6iiljcZrLvD-zjKWOFRn_Lx2s-kakTiwOXU83wd2xS7Y3e6wzQsEVMycrmoynp8iZmI0j7Ok8Gj8UAuEYdGM0A0G6XMrpsQ"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Saya Membantu Kebun Binatang",
+   "duration": "24m",
+   "synopsis": "Saat Aki dan teman-temannya melawan zombie untuk menyelamatkan kebun binatang, Sakura dan Saigo menjadi teman.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/cjc502ZUuL81DELIz0DGem49yK3.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc05dc56a-ac06-4e54-8ffe-93aac3ac2a13%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc05dc56a-ac06-4e54-8ffe-93aac3ac2a13%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/c05dc56a-ac06-4e54-8ffe-93aac3ac2a13/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc05dc56a-ac06-4e54-8ffe-93aac3ac2a13%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gclemznzn5ww",
+     "embedUrl": "https://www.mp4upload.com/embed-gclemznzn5ww.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/y1nmdh2q9nl0",
+     "embedUrl": "https://www.mp4upload.com/embed-y1nmdh2q9nl0.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/srms87rd4nj3",
+     "embedUrl": "https://www.mp4upload.com/embed-srms87rd4nj3.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzagC72dMVd-fUoqb51nKgXS-mkevdDAPmaI8jhGpFMD44EuC4VkXEMgedSjUWUS3_LMtntSUIU_gPmjLOJesabU3gXSD0x0IFXtVOM8nt1mAVBUsVrfWZokAcyMYBaVlyUHg0N",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzagC72dMVd-fUoqb51nKgXS-mkevdDAPmaI8jhGpFMD44EuC4VkXEMgedSjUWUS3_LMtntSUIU_gPmjLOJesabU3gXSD0x0IFXtVOM8nt1mAVBUsVrfWZokAcyMYBaVlyUHg0N"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Saya mencari Zomko",
+   "duration": "24m",
+   "synopsis": "Haru tidak selalu sekuat dia saat ini.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/jQUui8CWmDHrQn64zEx1zkrFpFV.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F81e78bd5-57f4-45f0-bc42-8064b2786787%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F81e78bd5-57f4-45f0-bc42-8064b2786787%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/81e78bd5-57f4-45f0-bc42-8064b2786787/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F81e78bd5-57f4-45f0-bc42-8064b2786787%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/j4cu8upzyxxk",
+     "embedUrl": "https://www.mp4upload.com/embed-j4cu8upzyxxk.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/epevsshxn9ec",
+     "embedUrl": "https://www.mp4upload.com/embed-epevsshxn9ec.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1m6lvn320v8b",
+     "embedUrl": "https://www.mp4upload.com/embed-1m6lvn320v8b.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Saya Menemukan Menara Tokyo",
+   "duration": "24m",
+   "synopsis": "Aki dan teman-temannya tiba di Menara Tokyo, dan mereka menemukan penemuan tak terduga.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/s6QSXn5rnOgvdyIEcjvURQvkLIT.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fddb00cde-052d-41c5-a714-dcebae52bd29%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fddb00cde-052d-41c5-a714-dcebae52bd29%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/ddb00cde-052d-41c5-a714-dcebae52bd29/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fddb00cde-052d-41c5-a714-dcebae52bd29%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8kc2ribb1n2g",
+     "embedUrl": "https://www.mp4upload.com/embed-8kc2ribb1n2g.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9hq02d74pgsq",
+     "embedUrl": "https://www.mp4upload.com/embed-9hq02d74pgsq.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/180chv14d4e6",
+     "embedUrl": "https://www.mp4upload.com/embed-180chv14d4e6.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzKoACmVcLvR9WCUI8r83z6tWM6IjrNKWhUMYEW7t6BoVZ5tjVepFae1n-5jxz_Vn_WNxqZac0Pl3-q9K88DCX_bLR2D3J4ps2co0q66SRbPgDknGT_zHLaTH2fX8ox039Il5aL",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzKoACmVcLvR9WCUI8r83z6tWM6IjrNKWhUMYEW7t6BoVZ5tjVepFae1n-5jxz_Vn_WNxqZac0Pl3-q9K88DCX_bLR2D3J4ps2co0q66SRbPgDknGT_zHLaTH2fX8ox039Il5aL"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Saya Mengambil Rute Indah",
+   "duration": "24m",
+   "synopsis": "Saat Aki dan teman-temannya menuju kuil bawah tanah, mereka mengalami sesuatu yang baru.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/uHYj8ry2WMn2SBmapRtrvDnbBoj.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa1276b5d-56ce-4b14-af16-2e11d7556761%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa1276b5d-56ce-4b14-af16-2e11d7556761%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a1276b5d-56ce-4b14-af16-2e11d7556761/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa1276b5d-56ce-4b14-af16-2e11d7556761%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/y15els32852q",
+     "embedUrl": "https://www.mp4upload.com/embed-y15els32852q.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1f0ik3u280z9",
+     "embedUrl": "https://www.mp4upload.com/embed-1f0ik3u280z9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fvyezp4qvhnp",
+     "embedUrl": "https://www.mp4upload.com/embed-fvyezp4qvhnp.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzZ6R7H_1R8rMMj8m0y52kJ0r19YPZntFYwjR5F5WIezh2WF1yPo2VsfR8hC9Cf3B4oSmBOjaZnhFxwp9v1xpuETw9F4dEIWbHDEl4RyoppNqM5-xlWUkgo5T5jPf36m3aFr1Y",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzZ6R7H_1R8rMMj8m0y52kJ0r19YPZntFYwjR5F5WIezh2WF1yPo2VsfR8hC9Cf3B4oSmBOjaZnhFxwp9v1xpuETw9F4dEIWbHDEl4RyoppNqM5-xlWUkgo5T5jPf36m3aFr1Y"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Saya Menuju Kuil Bawah Tanah",
+   "duration": "24m",
+   "synopsis": "Aki dan teman-temannya menuju ke kuil bawah tanah. Apa yang menanti mereka di sana adalah...",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5x4FrokyNcLyprnoQ858ak2HFyc.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7cee8262-1fcd-46a2-a8a6-5ec618079df6%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7cee8262-1fcd-46a2-a8a6-5ec618079df6%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/7cee8262-1fcd-46a2-a8a6-5ec618079df6/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7cee8262-1fcd-46a2-a8a6-5ec618079df6%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4swpb2gcubnp",
+     "embedUrl": "https://www.mp4upload.com/embed-4swpb2gcubnp.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/e5gy1e08ejp7",
+     "embedUrl": "https://www.mp4upload.com/embed-e5gy1e08ejp7.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/sa07p8my6fuv",
+     "embedUrl": "https://www.mp4upload.com/embed-sa07p8my6fuv.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxi-rv_P9Xe-SqX7TYSMWGc_ngThY7gqNKK3hV7X1DJc9ir2DGjLZn7L1S7PgqsVMUNmu4g90_G1EONwBQobrHK0fk6RePYLWF3HipdNl_JLEkyWzYsuYDLXrJM324yt0_oaOTu",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxi-rv_P9Xe-SqX7TYSMWGc_ngThY7gqNKK3hV7X1DJc9ir2DGjLZn7L1S7PgqsVMUNmu4g90_G1EONwBQobrHK0fk6RePYLWF3HipdNl_JLEkyWzYsuYDLXrJM324yt0_oaOTu"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "12 #Zombie Sagashitemasu Episode 12 Subtitle Indonesia Sub December 26, 2026",
+   "duration": "24m",
+   "synopsis": "#Zombie Sagashitemasu — 12 #Zombie Sagashitemasu Episode 12 Subtitle Indonesia Sub December 26, 2026",
+   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199007-8R1HsnflnHJE.jpg",
+   "url": "https://www.mp4upload.com/embed-ujzt4d3p113z.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ujzt4d3p113z.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ujzt4d3p113z",
+     "embedUrl": "https://www.mp4upload.com/embed-ujzt4d3p113z.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ll70thzazsyi",
+     "embedUrl": "https://www.mp4upload.com/embed-ll70thzazsyi.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8x6ny2maurjm",
+     "embedUrl": "https://www.mp4upload.com/embed-8x6ny2maurjm.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyFdKQ9JP9F-PbWNWF-dAUjNh0neutDTYcR14TWI7C9j59KzcDaHrwAU9DL8SjG_hthDWbrYo1Byz3CNvapdOBkWS7TJBnpwmFuKikzCNq-kJk_DwVFc1Jc_lIcKsuRfSEeFF0-",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyFdKQ9JP9F-PbWNWF-dAUjNh0neutDTYcR14TWI7C9j59KzcDaHrwAU9DL8SjG_hthDWbrYo1Byz3CNvapdOBkWS7TJBnpwmFuKikzCNq-kJk_DwVFc1Jc_lIcKsuRfSEeFF0-"
+    }
+   ]
+  }
+ ]
 }

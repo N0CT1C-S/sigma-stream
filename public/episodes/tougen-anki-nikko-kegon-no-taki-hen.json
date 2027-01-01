@@ -1,619 +1,619 @@
 {
-  "id": "tougen-anki-nikko-kegon-no-taki-hen",
-  "title": "Tougen Anki: Nikko Kegon no Taki-hen",
-  "total": 12,
-  "episodes": [
+ "id": "tougen-anki-nikko-kegon-no-taki-hen",
+ "title": "Tougen Anki: Nikko Kegon no Taki-hen",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Darah Oni",
+   "duration": "24m",
+   "synopsis": "Remaja Shiki diserang oleh pria misterius. Saat ayah angkatnya Tsuyoshi membantunya melarikan diri, dia mengetahui warisannya yang mengejutkan dan legendaris.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/2GzS012iY43EIijGpk7vMQx8qd4.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6cc7d857-1884-402c-99dd-cfd0ed55d078%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6cc7d857-1884-402c-99dd-cfd0ed55d078%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Darah Oni",
-      "duration": "24m",
-      "synopsis": "Remaja Shiki diserang oleh pria misterius. Saat ayah angkatnya Tsuyoshi membantunya melarikan diri, dia mengetahui warisannya yang mengejutkan dan legendaris.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/2GzS012iY43EIijGpk7vMQx8qd4.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6cc7d857-1884-402c-99dd-cfd0ed55d078%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6cc7d857-1884-402c-99dd-cfd0ed55d078%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6cc7d857-1884-402c-99dd-cfd0ed55d078/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6cc7d857-1884-402c-99dd-cfd0ed55d078%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/99dufrd9uhap",
-          "embedUrl": "https://www.mp4upload.com/embed-99dufrd9uhap.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0ccvqnnoq6kt",
-          "embedUrl": "https://www.mp4upload.com/embed-0ccvqnnoq6kt.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/g1ou64f8vyy0",
-          "embedUrl": "https://www.mp4upload.com/embed-g1ou64f8vyy0.html"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6cc7d857-1884-402c-99dd-cfd0ed55d078/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6cc7d857-1884-402c-99dd-cfd0ed55d078%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Jika Anda Ingin Berhasil, Teruslah Menang",
-      "duration": "24m",
-      "synopsis": "Shiki terbangun dengan kebingungan di depan Naito, yang menjelaskan situasi antara Oni dan Momotaro.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/wQqR7ohZVpQaGgqky3TkVsZSeO1.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff4b3e8dc-c07f-4254-b51d-b37a510c40d4%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff4b3e8dc-c07f-4254-b51d-b37a510c40d4%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/f4b3e8dc-c07f-4254-b51d-b37a510c40d4/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff4b3e8dc-c07f-4254-b51d-b37a510c40d4%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jwlw9ewuutrq",
-          "embedUrl": "https://www.mp4upload.com/embed-jwlw9ewuutrq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fs1mgik7s60r",
-          "embedUrl": "https://www.mp4upload.com/embed-fs1mgik7s60r.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8wq66c1wqq0y",
-          "embedUrl": "https://www.mp4upload.com/embed-8wq66c1wqq0y.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/99dufrd9uhap",
+     "embedUrl": "https://www.mp4upload.com/embed-99dufrd9uhap.html"
     },
     {
-      "number": 3,
-      "title": "Pelepasan Gerhana Darah",
-      "duration": "24m",
-      "synopsis": "Ujian pertama yang dihadapi anak laki-laki untuk masuk akademi adalah bermain \"penangkap setan\".",
-      "thumbnail": "https://image.tmdb.org/t/p/original/kInybbaSdSPdFw4yZ9aUTuPlJvI.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8e05de67-5b1e-499b-8dd8-d3b104064419%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8e05de67-5b1e-499b-8dd8-d3b104064419%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/8e05de67-5b1e-499b-8dd8-d3b104064419/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8e05de67-5b1e-499b-8dd8-d3b104064419%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/lH2QjkiPz",
-          "embedUrl": "https://player.abyssplayer.com/lH2QjkiPz"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/y73b83c91whm",
-          "embedUrl": "https://www.mp4upload.com/embed-y73b83c91whm.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9d3xivjqxuup",
-          "embedUrl": "https://www.mp4upload.com/embed-9d3xivjqxuup.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/flutgpkls2o7",
-          "embedUrl": "https://www.mp4upload.com/embed-flutgpkls2o7.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dza01Q90MwzAmZp7JH5fDUt8a3OBWuQK5BDeULxYzSt66cIOPumvty20B83Zv4FBQQAeln_Lko8BfVLpcInJZwSP1-OM7APAVs5psqYTYK_tsy5AyKciE3GiHUjaUAYgzEbQCc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dza01Q90MwzAmZp7JH5fDUt8a3OBWuQK5BDeULxYzSt66cIOPumvty20B83Zv4FBQQAeln_Lko8BfVLpcInJZwSP1-OM7APAVs5psqYTYK_tsy5AyKciE3GiHUjaUAYgzEbQCc"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0ccvqnnoq6kt",
+     "embedUrl": "https://www.mp4upload.com/embed-0ccvqnnoq6kt.html"
     },
     {
-      "number": 4,
-      "title": "Bekerja dengan Saya",
-      "duration": "24m",
-      "synopsis": "Jika mereka ingin lulus ujian yang diberikan gurunya, siswa harus bekerja sama.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/pzpIfkSloYxiduWdc1friR8aMdH.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F86b6dcd7-18e5-4a71-95e5-6fb2137eee8b%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F86b6dcd7-18e5-4a71-95e5-6fb2137eee8b%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/86b6dcd7-18e5-4a71-95e5-6fb2137eee8b/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F86b6dcd7-18e5-4a71-95e5-6fb2137eee8b%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/pDBvZAKdl",
-          "embedUrl": "https://player.abyssplayer.com/pDBvZAKdl"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lvnzzu6xu0ee",
-          "embedUrl": "https://www.mp4upload.com/embed-lvnzzu6xu0ee.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/kn5gyjhiv7nu",
-          "embedUrl": "https://www.mp4upload.com/embed-kn5gyjhiv7nu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gtjq05xpsznx",
-          "embedUrl": "https://www.mp4upload.com/embed-gtjq05xpsznx.html"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "Berita Buruk",
-      "duration": "24m",
-      "synopsis": "Para siswa mencapai bawah tanah Kyoto dan menemukan hal-hal baru tentang perang yang mereka ikuti.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/pRPYAQK14xBTOoX4RBQerlUrdkT.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc1a587ae-4891-4c4a-bb5a-503b3a1fe7fa%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc1a587ae-4891-4c4a-bb5a-503b3a1fe7fa%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/c1a587ae-4891-4c4a-bb5a-503b3a1fe7fa/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc1a587ae-4891-4c4a-bb5a-503b3a1fe7fa%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/iT5VJ_Toy",
-          "embedUrl": "https://player.abyssplayer.com/iT5VJ_Toy"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0ya730b4pvdz",
-          "embedUrl": "https://www.mp4upload.com/embed-0ya730b4pvdz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dtlhr2v6jylg",
-          "embedUrl": "https://www.mp4upload.com/embed-dtlhr2v6jylg.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/u65ww3wa0m3x",
-          "embedUrl": "https://www.mp4upload.com/embed-u65ww3wa0m3x.html"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Bahkan Jalan Penyendiri Ada Batasnya",
-      "duration": "24m",
-      "synopsis": "Mayat hidup menyerang para siswa dan Shiki terpaksa membuat keputusan yang akan mengubah pikirannya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/7ApHssm8Al5io22Ug7UIhFkSLu.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F106be339-7fed-4465-b36b-f99685a02cfa%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F106be339-7fed-4465-b36b-f99685a02cfa%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/106be339-7fed-4465-b36b-f99685a02cfa/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F106be339-7fed-4465-b36b-f99685a02cfa%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/AszSWLO55",
-          "embedUrl": "https://player.abyssplayer.com/AszSWLO55"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zg0r1zv4zbkz",
-          "embedUrl": "https://www.mp4upload.com/embed-zg0r1zv4zbkz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/36sqz9j0yw96",
-          "embedUrl": "https://www.mp4upload.com/embed-36sqz9j0yw96.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/kbj73q7hnjbb",
-          "embedUrl": "https://www.mp4upload.com/embed-kbj73q7hnjbb.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzkH9f4AChzhv1vS7ntFZi2H5xKx4pYxxgO_gBm3CXvQpP_hohEePPK5q0DIt6OuJOuv-2uVycTkLuXl7oBGUa_sZykk9_gHshXGnfRtpcYrlLM7WY5HNbwv1VFj_pBUQQgjps",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzkH9f4AChzhv1vS7ntFZi2H5xKx4pYxxgO_gBm3CXvQpP_hohEePPK5q0DIt6OuJOuv-2uVycTkLuXl7oBGUa_sZykk9_gHshXGnfRtpcYrlLM7WY5HNbwv1VFj_pBUQQgjps"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Si Cantik adalah Binatang",
-      "duration": "24m",
-      "synopsis": "Yomogi menggunakan kekuatannya untuk menutup ruang bawah tanah dan para siswa harus berjuang untuk bertahan hidup.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/kJbrmuADG4gIMox8TdIB0FtImyB.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F243113d2-e125-45ba-9abb-de5c93cb515d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F243113d2-e125-45ba-9abb-de5c93cb515d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/243113d2-e125-45ba-9abb-de5c93cb515d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F243113d2-e125-45ba-9abb-de5c93cb515d%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/mttH8nX4I",
-          "embedUrl": "https://player.abyssplayer.com/mttH8nX4I"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/t4f7f0q2yhhm",
-          "embedUrl": "https://www.mp4upload.com/embed-t4f7f0q2yhhm.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rqa0on1ia99e",
-          "embedUrl": "https://www.mp4upload.com/embed-rqa0on1ia99e.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bbjwqzxnkalk",
-          "embedUrl": "https://www.mp4upload.com/embed-bbjwqzxnkalk.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy6D2v_VqOL6LzCQdOJzBZP3UQBYPLdyTFLWZ-3CBwxRCrDQCeqnApfVynH33bNZTqnp2PjwEOU4UkkyfZ_eq9XRWdQgkaIxDAy0n7xDRUBBf_N2G7BSV9NeN-j1xoM22VewMA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy6D2v_VqOL6LzCQdOJzBZP3UQBYPLdyTFLWZ-3CBwxRCrDQCeqnApfVynH33bNZTqnp2PjwEOU4UkkyfZ_eq9XRWdQgkaIxDAy0n7xDRUBBf_N2G7BSV9NeN-j1xoM22VewMA"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Jalannya Sendiri",
-      "duration": "24m",
-      "synopsis": "Pada saat Shiki dan yang lainnya tiba di Air Terjun Kegon, Brigade Oni telah memulai serangannya. Karena tidak ada waktu untuk menunggu bala bantuan, mereka masuk ke laboratorium bersama Enomoto. Sementara itu, Kusabi melihat Mudano dan Shiki melalui drone pengintainya, senang karena spesimen ideal telah datang kepadanya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/2wLJYOudHvPjM8ccJ8LBXh7SV5.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29d2f5ba-0284-460e-9c44-fc1b0f5fe966%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29d2f5ba-0284-460e-9c44-fc1b0f5fe966%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/29d2f5ba-0284-460e-9c44-fc1b0f5fe966/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29d2f5ba-0284-460e-9c44-fc1b0f5fe966%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dyfl9jiq1w3g",
-          "embedUrl": "https://www.mp4upload.com/embed-dyfl9jiq1w3g.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bx9g7m2btzl8",
-          "embedUrl": "https://www.mp4upload.com/embed-bx9g7m2btzl8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n5jes91p559o",
-          "embedUrl": "https://www.mp4upload.com/embed-n5jes91p559o.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyFcInXvkjElnMSatemVjQUeavUkDvVunZm8b00hXD45hE1XvKzh8AImKoy4IsJ6HNB31K4cJdcDDSx7Y-da1ZcoCyGDGb7DVYE3wBaDuRRHkgf6kxu1jtFTOS1thMBV2ZApko",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyFcInXvkjElnMSatemVjQUeavUkDvVunZm8b00hXD45hE1XvKzh8AImKoy4IsJ6HNB31K4cJdcDDSx7Y-da1ZcoCyGDGb7DVYE3wBaDuRRHkgf6kxu1jtFTOS1thMBV2ZApko"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Campur Langsung",
-      "duration": "24m",
-      "synopsis": "Saat Shiki dan teman-temannya menyerbu lab, mereka bertemu dengan kapten dan wakil kapten Unit Kelima, Keenam, dan Ketujuh, bersama dengan pasukan Momotaro dalam jumlah besar. Mudano menghentikan langkah para prajurit hanya dengan niat membunuhnya dan menghadapi keenam perwira tersebut, mengirim yang lain ke depan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/mvlpr1G45CMzM51DaOeUO8F9jZV.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F137c86d9-d603-4b93-aee8-dbdbba724cb4%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F137c86d9-d603-4b93-aee8-dbdbba724cb4%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/137c86d9-d603-4b93-aee8-dbdbba724cb4/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F137c86d9-d603-4b93-aee8-dbdbba724cb4%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hu5ndleon0kf",
-          "embedUrl": "https://www.mp4upload.com/embed-hu5ndleon0kf.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6po81xo35yf3",
-          "embedUrl": "https://www.mp4upload.com/embed-6po81xo35yf3.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/s8nyzzuearkn",
-          "embedUrl": "https://www.mp4upload.com/embed-s8nyzzuearkn.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dz1qXPdtSsqqkctubWQeyzTdKrytzFGbrdgwRSk0KfQdSEtpvUjIvaOKv8MV9bx7oiJMXBrUon8OrO_AHZVAtjJpO4MVnMBWvME5eW0XbCAAQv4B9GX9FDey8HsPH19yXn-UvM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz1qXPdtSsqqkctubWQeyzTdKrytzFGbrdgwRSk0KfQdSEtpvUjIvaOKv8MV9bx7oiJMXBrUon8OrO_AHZVAtjJpO4MVnMBWvME5eW0XbCAAQv4B9GX9FDey8HsPH19yXn-UvM"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Apa yang Dapat Dilihat",
-      "duration": "24m",
-      "synopsis": "Senritsu selalu menyukai musik, namun kemampuannya membuat dia kehilangan kesempatan berkarir sebagai musisi. Masih bertekad untuk menjangkau orang-orang dengan musiknya, dia mengeluarkan teriakan yang membuat Kogasaki mundur. Di lantai lain, para kapten dan wakil kapten bergerak untuk mengusir Oni.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/iwcYD2wszxh9S3ok6zlB5rbStOQ.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F16ce86a1-76d1-4dbd-bc27-533c268325f3%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F16ce86a1-76d1-4dbd-bc27-533c268325f3%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/16ce86a1-76d1-4dbd-bc27-533c268325f3/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F16ce86a1-76d1-4dbd-bc27-533c268325f3%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ib94epvpb2la",
-          "embedUrl": "https://www.mp4upload.com/embed-ib94epvpb2la.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7ig66vs4ac7i",
-          "embedUrl": "https://www.mp4upload.com/embed-7ig66vs4ac7i.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7kakax5dfo7g",
-          "embedUrl": "https://www.mp4upload.com/embed-7kakax5dfo7g.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyzwY9baO4b65b40lYO4nCU1AVC6Vyd_1abnONsEqMA3DzAGitf3TjXu4EmeCyhNH5A95VmCP65NGy9t-8eFTb2QkIP7p5b_dGFGglWmJfHMrGaAdu_18NG_ouSQST87RjxEVXO",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyzwY9baO4b65b40lYO4nCU1AVC6Vyd_1abnONsEqMA3DzAGitf3TjXu4EmeCyhNH5A95VmCP65NGy9t-8eFTb2QkIP7p5b_dGFGglWmJfHMrGaAdu_18NG_ouSQST87RjxEVXO"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Terganggu",
-      "duration": "24m",
-      "synopsis": "Saat Kuina bertemu Yoichi dan Fuwa sedang berkelahi, yang dia pedulikan hanyalah menemukan Rokuro. Dia mengabaikan tawaran Fuwa untuk bekerja sama dan meninju Yoichi ketika dia menghalanginya. Meski begitu, Fuwa berjuang untuk melindunginya, tidak menyadari bahwa Rokuro sedang mengawasi dari tempat persembunyiannya di langit-langit...",
-      "thumbnail": "https://image.tmdb.org/t/p/original/lZ4bgZ8b9cQ8b6J4HrRusFj6LIq.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb49f6d05-6759-451f-acb8-9bbd910392de%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb49f6d05-6759-451f-acb8-9bbd910392de%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/b49f6d05-6759-451f-acb8-9bbd910392de/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb49f6d05-6759-451f-acb8-9bbd910392de%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/a82rkn24mrx7",
-          "embedUrl": "https://www.mp4upload.com/embed-a82rkn24mrx7.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/l0qvn2tomdwa",
-          "embedUrl": "https://www.mp4upload.com/embed-l0qvn2tomdwa.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5l6u8qvkmt77",
-          "embedUrl": "https://www.mp4upload.com/embed-5l6u8qvkmt77.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyMUarilQtI3Bp4Uoacoa2se9tlW8UCOy98dh8adjHaDEXO9QhQYXmePoaYP6FAo8O5gDPDX67hlbbqvMoRYXm27lxWow3zJ9wCM8pvt3TaUplT234RdGKKPY4jbcrDsQQkSZ8",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyMUarilQtI3Bp4Uoacoa2se9tlW8UCOy98dh8adjHaDEXO9QhQYXmePoaYP6FAo8O5gDPDX67hlbbqvMoRYXm27lxWow3zJ9wCM8pvt3TaUplT234RdGKKPY4jbcrDsQQkSZ8"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Pemanasan Sudah Berakhir",
-      "duration": "24m",
-      "synopsis": "Di luar lab, pertarungan Mudano dengan Momotaro berlanjut. Wakil Kapten Unit Kelima Kokuryou Momosaka telah menutup kemampuan Mudano untuk menggunakan darahnya, namun Mudano masih lebih unggul. Dia membuat musuh tetap fokus padanya sementara Shiki dan yang lainnya melewati lab.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/4ExSpcqzdmzsotnZkHpStRIoYCS.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F75e874dd-a1b8-4792-b723-63054db4f700%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F75e874dd-a1b8-4792-b723-63054db4f700%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/75e874dd-a1b8-4792-b723-63054db4f700/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F75e874dd-a1b8-4792-b723-63054db4f700%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hoo5gu4zl3yg",
-          "embedUrl": "https://www.mp4upload.com/embed-hoo5gu4zl3yg.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7oir2tcdouw4",
-          "embedUrl": "https://www.mp4upload.com/embed-7oir2tcdouw4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/klpbmjv95u61",
-          "embedUrl": "https://www.mp4upload.com/embed-klpbmjv95u61.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/g1ou64f8vyy0",
+     "embedUrl": "https://www.mp4upload.com/embed-g1ou64f8vyy0.html"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Jika Anda Ingin Berhasil, Teruslah Menang",
+   "duration": "24m",
+   "synopsis": "Shiki terbangun dengan kebingungan di depan Naito, yang menjelaskan situasi antara Oni dan Momotaro.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/wQqR7ohZVpQaGgqky3TkVsZSeO1.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff4b3e8dc-c07f-4254-b51d-b37a510c40d4%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff4b3e8dc-c07f-4254-b51d-b37a510c40d4%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/f4b3e8dc-c07f-4254-b51d-b37a510c40d4/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff4b3e8dc-c07f-4254-b51d-b37a510c40d4%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/jwlw9ewuutrq",
+     "embedUrl": "https://www.mp4upload.com/embed-jwlw9ewuutrq.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fs1mgik7s60r",
+     "embedUrl": "https://www.mp4upload.com/embed-fs1mgik7s60r.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8wq66c1wqq0y",
+     "embedUrl": "https://www.mp4upload.com/embed-8wq66c1wqq0y.html"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Pelepasan Gerhana Darah",
+   "duration": "24m",
+   "synopsis": "Ujian pertama yang dihadapi anak laki-laki untuk masuk akademi adalah bermain \"penangkap setan\".",
+   "thumbnail": "https://image.tmdb.org/t/p/original/kInybbaSdSPdFw4yZ9aUTuPlJvI.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8e05de67-5b1e-499b-8dd8-d3b104064419%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8e05de67-5b1e-499b-8dd8-d3b104064419%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/8e05de67-5b1e-499b-8dd8-d3b104064419/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8e05de67-5b1e-499b-8dd8-d3b104064419%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/lH2QjkiPz",
+     "embedUrl": "https://player.abyssplayer.com/lH2QjkiPz"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/y73b83c91whm",
+     "embedUrl": "https://www.mp4upload.com/embed-y73b83c91whm.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9d3xivjqxuup",
+     "embedUrl": "https://www.mp4upload.com/embed-9d3xivjqxuup.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/flutgpkls2o7",
+     "embedUrl": "https://www.mp4upload.com/embed-flutgpkls2o7.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dza01Q90MwzAmZp7JH5fDUt8a3OBWuQK5BDeULxYzSt66cIOPumvty20B83Zv4FBQQAeln_Lko8BfVLpcInJZwSP1-OM7APAVs5psqYTYK_tsy5AyKciE3GiHUjaUAYgzEbQCc",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dza01Q90MwzAmZp7JH5fDUt8a3OBWuQK5BDeULxYzSt66cIOPumvty20B83Zv4FBQQAeln_Lko8BfVLpcInJZwSP1-OM7APAVs5psqYTYK_tsy5AyKciE3GiHUjaUAYgzEbQCc"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Bekerja dengan Saya",
+   "duration": "24m",
+   "synopsis": "Jika mereka ingin lulus ujian yang diberikan gurunya, siswa harus bekerja sama.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/pzpIfkSloYxiduWdc1friR8aMdH.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F86b6dcd7-18e5-4a71-95e5-6fb2137eee8b%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F86b6dcd7-18e5-4a71-95e5-6fb2137eee8b%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/86b6dcd7-18e5-4a71-95e5-6fb2137eee8b/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F86b6dcd7-18e5-4a71-95e5-6fb2137eee8b%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/pDBvZAKdl",
+     "embedUrl": "https://player.abyssplayer.com/pDBvZAKdl"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/lvnzzu6xu0ee",
+     "embedUrl": "https://www.mp4upload.com/embed-lvnzzu6xu0ee.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/kn5gyjhiv7nu",
+     "embedUrl": "https://www.mp4upload.com/embed-kn5gyjhiv7nu.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gtjq05xpsznx",
+     "embedUrl": "https://www.mp4upload.com/embed-gtjq05xpsznx.html"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Berita Buruk",
+   "duration": "24m",
+   "synopsis": "Para siswa mencapai bawah tanah Kyoto dan menemukan hal-hal baru tentang perang yang mereka ikuti.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/pRPYAQK14xBTOoX4RBQerlUrdkT.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc1a587ae-4891-4c4a-bb5a-503b3a1fe7fa%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc1a587ae-4891-4c4a-bb5a-503b3a1fe7fa%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/c1a587ae-4891-4c4a-bb5a-503b3a1fe7fa/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc1a587ae-4891-4c4a-bb5a-503b3a1fe7fa%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/iT5VJ_Toy",
+     "embedUrl": "https://player.abyssplayer.com/iT5VJ_Toy"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0ya730b4pvdz",
+     "embedUrl": "https://www.mp4upload.com/embed-0ya730b4pvdz.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/dtlhr2v6jylg",
+     "embedUrl": "https://www.mp4upload.com/embed-dtlhr2v6jylg.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/u65ww3wa0m3x",
+     "embedUrl": "https://www.mp4upload.com/embed-u65ww3wa0m3x.html"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Bahkan Jalan Penyendiri Ada Batasnya",
+   "duration": "24m",
+   "synopsis": "Mayat hidup menyerang para siswa dan Shiki terpaksa membuat keputusan yang akan mengubah pikirannya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/7ApHssm8Al5io22Ug7UIhFkSLu.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F106be339-7fed-4465-b36b-f99685a02cfa%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F106be339-7fed-4465-b36b-f99685a02cfa%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/106be339-7fed-4465-b36b-f99685a02cfa/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F106be339-7fed-4465-b36b-f99685a02cfa%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/AszSWLO55",
+     "embedUrl": "https://player.abyssplayer.com/AszSWLO55"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zg0r1zv4zbkz",
+     "embedUrl": "https://www.mp4upload.com/embed-zg0r1zv4zbkz.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/36sqz9j0yw96",
+     "embedUrl": "https://www.mp4upload.com/embed-36sqz9j0yw96.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/kbj73q7hnjbb",
+     "embedUrl": "https://www.mp4upload.com/embed-kbj73q7hnjbb.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzkH9f4AChzhv1vS7ntFZi2H5xKx4pYxxgO_gBm3CXvQpP_hohEePPK5q0DIt6OuJOuv-2uVycTkLuXl7oBGUa_sZykk9_gHshXGnfRtpcYrlLM7WY5HNbwv1VFj_pBUQQgjps",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzkH9f4AChzhv1vS7ntFZi2H5xKx4pYxxgO_gBm3CXvQpP_hohEePPK5q0DIt6OuJOuv-2uVycTkLuXl7oBGUa_sZykk9_gHshXGnfRtpcYrlLM7WY5HNbwv1VFj_pBUQQgjps"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Si Cantik adalah Binatang",
+   "duration": "24m",
+   "synopsis": "Yomogi menggunakan kekuatannya untuk menutup ruang bawah tanah dan para siswa harus berjuang untuk bertahan hidup.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/kJbrmuADG4gIMox8TdIB0FtImyB.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F243113d2-e125-45ba-9abb-de5c93cb515d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F243113d2-e125-45ba-9abb-de5c93cb515d%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/243113d2-e125-45ba-9abb-de5c93cb515d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F243113d2-e125-45ba-9abb-de5c93cb515d%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/mttH8nX4I",
+     "embedUrl": "https://player.abyssplayer.com/mttH8nX4I"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/t4f7f0q2yhhm",
+     "embedUrl": "https://www.mp4upload.com/embed-t4f7f0q2yhhm.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rqa0on1ia99e",
+     "embedUrl": "https://www.mp4upload.com/embed-rqa0on1ia99e.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bbjwqzxnkalk",
+     "embedUrl": "https://www.mp4upload.com/embed-bbjwqzxnkalk.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy6D2v_VqOL6LzCQdOJzBZP3UQBYPLdyTFLWZ-3CBwxRCrDQCeqnApfVynH33bNZTqnp2PjwEOU4UkkyfZ_eq9XRWdQgkaIxDAy0n7xDRUBBf_N2G7BSV9NeN-j1xoM22VewMA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy6D2v_VqOL6LzCQdOJzBZP3UQBYPLdyTFLWZ-3CBwxRCrDQCeqnApfVynH33bNZTqnp2PjwEOU4UkkyfZ_eq9XRWdQgkaIxDAy0n7xDRUBBf_N2G7BSV9NeN-j1xoM22VewMA"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Jalannya Sendiri",
+   "duration": "24m",
+   "synopsis": "Pada saat Shiki dan yang lainnya tiba di Air Terjun Kegon, Brigade Oni telah memulai serangannya. Karena tidak ada waktu untuk menunggu bala bantuan, mereka masuk ke laboratorium bersama Enomoto. Sementara itu, Kusabi melihat Mudano dan Shiki melalui drone pengintainya, senang karena spesimen ideal telah datang kepadanya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/2wLJYOudHvPjM8ccJ8LBXh7SV5.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29d2f5ba-0284-460e-9c44-fc1b0f5fe966%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29d2f5ba-0284-460e-9c44-fc1b0f5fe966%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/29d2f5ba-0284-460e-9c44-fc1b0f5fe966/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29d2f5ba-0284-460e-9c44-fc1b0f5fe966%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/dyfl9jiq1w3g",
+     "embedUrl": "https://www.mp4upload.com/embed-dyfl9jiq1w3g.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bx9g7m2btzl8",
+     "embedUrl": "https://www.mp4upload.com/embed-bx9g7m2btzl8.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n5jes91p559o",
+     "embedUrl": "https://www.mp4upload.com/embed-n5jes91p559o.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyFcInXvkjElnMSatemVjQUeavUkDvVunZm8b00hXD45hE1XvKzh8AImKoy4IsJ6HNB31K4cJdcDDSx7Y-da1ZcoCyGDGb7DVYE3wBaDuRRHkgf6kxu1jtFTOS1thMBV2ZApko",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyFcInXvkjElnMSatemVjQUeavUkDvVunZm8b00hXD45hE1XvKzh8AImKoy4IsJ6HNB31K4cJdcDDSx7Y-da1ZcoCyGDGb7DVYE3wBaDuRRHkgf6kxu1jtFTOS1thMBV2ZApko"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Campur Langsung",
+   "duration": "24m",
+   "synopsis": "Saat Shiki dan teman-temannya menyerbu lab, mereka bertemu dengan kapten dan wakil kapten Unit Kelima, Keenam, dan Ketujuh, bersama dengan pasukan Momotaro dalam jumlah besar. Mudano menghentikan langkah para prajurit hanya dengan niat membunuhnya dan menghadapi keenam perwira tersebut, mengirim yang lain ke depan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/mvlpr1G45CMzM51DaOeUO8F9jZV.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F137c86d9-d603-4b93-aee8-dbdbba724cb4%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F137c86d9-d603-4b93-aee8-dbdbba724cb4%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/137c86d9-d603-4b93-aee8-dbdbba724cb4/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F137c86d9-d603-4b93-aee8-dbdbba724cb4%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hu5ndleon0kf",
+     "embedUrl": "https://www.mp4upload.com/embed-hu5ndleon0kf.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/6po81xo35yf3",
+     "embedUrl": "https://www.mp4upload.com/embed-6po81xo35yf3.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/s8nyzzuearkn",
+     "embedUrl": "https://www.mp4upload.com/embed-s8nyzzuearkn.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dz1qXPdtSsqqkctubWQeyzTdKrytzFGbrdgwRSk0KfQdSEtpvUjIvaOKv8MV9bx7oiJMXBrUon8OrO_AHZVAtjJpO4MVnMBWvME5eW0XbCAAQv4B9GX9FDey8HsPH19yXn-UvM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz1qXPdtSsqqkctubWQeyzTdKrytzFGbrdgwRSk0KfQdSEtpvUjIvaOKv8MV9bx7oiJMXBrUon8OrO_AHZVAtjJpO4MVnMBWvME5eW0XbCAAQv4B9GX9FDey8HsPH19yXn-UvM"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Apa yang Dapat Dilihat",
+   "duration": "24m",
+   "synopsis": "Senritsu selalu menyukai musik, namun kemampuannya membuat dia kehilangan kesempatan berkarir sebagai musisi. Masih bertekad untuk menjangkau orang-orang dengan musiknya, dia mengeluarkan teriakan yang membuat Kogasaki mundur. Di lantai lain, para kapten dan wakil kapten bergerak untuk mengusir Oni.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/iwcYD2wszxh9S3ok6zlB5rbStOQ.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F16ce86a1-76d1-4dbd-bc27-533c268325f3%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F16ce86a1-76d1-4dbd-bc27-533c268325f3%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/16ce86a1-76d1-4dbd-bc27-533c268325f3/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F16ce86a1-76d1-4dbd-bc27-533c268325f3%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ib94epvpb2la",
+     "embedUrl": "https://www.mp4upload.com/embed-ib94epvpb2la.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7ig66vs4ac7i",
+     "embedUrl": "https://www.mp4upload.com/embed-7ig66vs4ac7i.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7kakax5dfo7g",
+     "embedUrl": "https://www.mp4upload.com/embed-7kakax5dfo7g.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyzwY9baO4b65b40lYO4nCU1AVC6Vyd_1abnONsEqMA3DzAGitf3TjXu4EmeCyhNH5A95VmCP65NGy9t-8eFTb2QkIP7p5b_dGFGglWmJfHMrGaAdu_18NG_ouSQST87RjxEVXO",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyzwY9baO4b65b40lYO4nCU1AVC6Vyd_1abnONsEqMA3DzAGitf3TjXu4EmeCyhNH5A95VmCP65NGy9t-8eFTb2QkIP7p5b_dGFGglWmJfHMrGaAdu_18NG_ouSQST87RjxEVXO"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Terganggu",
+   "duration": "24m",
+   "synopsis": "Saat Kuina bertemu Yoichi dan Fuwa sedang berkelahi, yang dia pedulikan hanyalah menemukan Rokuro. Dia mengabaikan tawaran Fuwa untuk bekerja sama dan meninju Yoichi ketika dia menghalanginya. Meski begitu, Fuwa berjuang untuk melindunginya, tidak menyadari bahwa Rokuro sedang mengawasi dari tempat persembunyiannya di langit-langit...",
+   "thumbnail": "https://image.tmdb.org/t/p/original/lZ4bgZ8b9cQ8b6J4HrRusFj6LIq.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb49f6d05-6759-451f-acb8-9bbd910392de%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb49f6d05-6759-451f-acb8-9bbd910392de%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/b49f6d05-6759-451f-acb8-9bbd910392de/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb49f6d05-6759-451f-acb8-9bbd910392de%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/a82rkn24mrx7",
+     "embedUrl": "https://www.mp4upload.com/embed-a82rkn24mrx7.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/l0qvn2tomdwa",
+     "embedUrl": "https://www.mp4upload.com/embed-l0qvn2tomdwa.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5l6u8qvkmt77",
+     "embedUrl": "https://www.mp4upload.com/embed-5l6u8qvkmt77.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyMUarilQtI3Bp4Uoacoa2se9tlW8UCOy98dh8adjHaDEXO9QhQYXmePoaYP6FAo8O5gDPDX67hlbbqvMoRYXm27lxWow3zJ9wCM8pvt3TaUplT234RdGKKPY4jbcrDsQQkSZ8",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyMUarilQtI3Bp4Uoacoa2se9tlW8UCOy98dh8adjHaDEXO9QhQYXmePoaYP6FAo8O5gDPDX67hlbbqvMoRYXm27lxWow3zJ9wCM8pvt3TaUplT234RdGKKPY4jbcrDsQQkSZ8"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Pemanasan Sudah Berakhir",
+   "duration": "24m",
+   "synopsis": "Di luar lab, pertarungan Mudano dengan Momotaro berlanjut. Wakil Kapten Unit Kelima Kokuryou Momosaka telah menutup kemampuan Mudano untuk menggunakan darahnya, namun Mudano masih lebih unggul. Dia membuat musuh tetap fokus padanya sementara Shiki dan yang lainnya melewati lab.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/4ExSpcqzdmzsotnZkHpStRIoYCS.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F75e874dd-a1b8-4792-b723-63054db4f700%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F75e874dd-a1b8-4792-b723-63054db4f700%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/75e874dd-a1b8-4792-b723-63054db4f700/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F75e874dd-a1b8-4792-b723-63054db4f700%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hoo5gu4zl3yg",
+     "embedUrl": "https://www.mp4upload.com/embed-hoo5gu4zl3yg.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7oir2tcdouw4",
+     "embedUrl": "https://www.mp4upload.com/embed-7oir2tcdouw4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/klpbmjv95u61",
+     "embedUrl": "https://www.mp4upload.com/embed-klpbmjv95u61.html"
+    }
+   ]
+  }
+ ]
 }

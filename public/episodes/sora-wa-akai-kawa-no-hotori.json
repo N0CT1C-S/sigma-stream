@@ -4,7 +4,7 @@
   "total": 24,
   "episodes": [
     {
-      "number": 1.0,
+      "number": 1,
       "title": "Ciuman Selamat Tinggal, Ciuman Halo",
       "duration": "23m",
       "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 1 Subtitle Indonesia",
@@ -27,7 +27,7 @@
       ]
     },
     {
-      "number": 2.0,
+      "number": 2,
       "title": "Air Hitam",
       "duration": "23m",
       "synopsis": "Yuri mengetahui bahwa satu-satunya cara untuk kembali ke rumah adalah dengan mempertaruhkan nyawanya dan mengambil pakaian lamanya dari Nakia.",
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "number": 3.0,
+      "number": 3,
       "title": "Saya Tidak Bisa Kembali, Saya Tidak Akan Kembali",
       "duration": "23m",
       "synopsis": "Yuri akhirnya memiliki semua yang dia butuhkan untuk pulang. Namun nasib Tito mengubah semua yang diperjuangkannya.",
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "number": 4.0,
+      "number": 4,
       "title": "Ishtar Menjelma",
       "duration": "23m",
       "synopsis": "Yuri menemani Kail bertempur di Alinna, di mana dia menghadapi bahaya dari musuh dan teman-temannya!",
@@ -96,7 +96,7 @@
       ]
     },
     {
-      "number": 5.0,
+      "number": 5,
       "title": "Pedang untuk Dilawan",
       "duration": "23m",
       "synopsis": "Seorang lelaki tua misterius memaksa Yuri untuk melawan pejuang kejam Zuwa, dengan senjata pilihannya.",
@@ -119,7 +119,7 @@
       ]
     },
     {
-      "number": 6.0,
+      "number": 6,
       "title": "Yang Tidak Bisa Aku Cintai",
       "duration": "23m",
       "synopsis": "Pangeran Zannanza terkena mantra dari Nakia yang mendorongnya untuk bertindak berdasarkan keinginan tergelapnya.",
@@ -142,7 +142,7 @@
       ]
     },
     {
-      "number": 7.0,
+      "number": 7,
       "title": "Bibir Dingin",
       "duration": "23m",
       "synopsis": "Disergap oleh Pangeran Kegelapan, Yuri harus menembus garis musuh untuk menyelamatkan kerajaan Kizzuwatna.",
@@ -159,7 +159,7 @@
       ]
     },
     {
-      "number": 8.0,
+      "number": 8,
       "title": "Di bawah Pohon Apel",
       "duration": "23m",
       "synopsis": "Kail diperintahkan untuk menghancurkan Mitanni, tapi dia menolak membiarkan Yuri bergabung dengannya sampai Zannanza turun tangan.",
@@ -182,7 +182,7 @@
       ]
     },
     {
-      "number": 9.0,
+      "number": 9,
       "title": "Tanda di Telapak Tangan",
       "duration": "23m",
       "synopsis": "Pangeran Kegelapan telah menduduki Malatya, namun Kail dan Yuri menyelinap ke dalam kota untuk menjatuhkannya.",
@@ -205,7 +205,7 @@
       ]
     },
     {
-      "number": 10.0,
+      "number": 10,
       "title": "Ishtar Dicuri",
       "duration": "23m",
       "synopsis": "Pangeran Kegelapan menangkap Yuri, dan dia menghukum mati Yuri di sebuah koloseum untuk membuktikan bahwa dia bukan Ishtar.",
@@ -222,7 +222,7 @@
       ]
     },
     {
-      "number": 11.0,
+      "number": 11,
       "title": "Dimana Hatiku Berada",
       "duration": "23m",
       "synopsis": "Ditawan di harem Pangeran Kegelapan, Yuri merencanakan pelariannya sementara selir teratas merencanakan pembunuhannya.",
@@ -245,7 +245,7 @@
       ]
     },
     {
-      "number": 12.0,
+      "number": 12,
       "title": "Waktu yang Ditetapkan",
       "duration": "23m",
       "synopsis": "Pangeran Kegelapan menyandera Yuri untuk menyelamatkan dirinya sendiri. Akankah Kail menyelamatkan Yuri tepat waktu dan mengirimnya pulang?",
@@ -253,18 +253,6 @@
       "url": "https://playernontonku.my.id/e/5aoxsk005m2z",
       "embedUrl": "https://playernontonku.my.id/e/5aoxsk005m2z",
       "servers": [
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "url": "https://playernontonku.my.id/e/5aoxsk005m2z",
-          "embedUrl": "https://playernontonku.my.id/e/5aoxsk005m2z"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "url": "https://playernontonku.my.id/e/830rixch677h",
-          "embedUrl": "https://playernontonku.my.id/e/830rixch677h"
-        },
         {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
@@ -274,7 +262,7 @@
       ]
     },
     {
-      "number": 13.0,
+      "number": 13,
       "title": "Surat Dari Mesir",
       "duration": "23m",
       "synopsis": "Ratu Mesir yang menjanda berupaya menikahi seorang pangeran Het, dan pengantin prianya akan dipilih melalui perlombaan kereta!",
@@ -283,15 +271,17 @@
       "embedUrl": "https://playernontonku.my.id/e/4gigkfi3qpow",
       "servers": [
         {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
+          "serverName": "[Auto] Server 1 720p HD",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://playernontonku.my.id/e/4gigkfi3qpow",
           "embedUrl": "https://playernontonku.my.id/e/4gigkfi3qpow"
         }
       ]
     },
     {
-      "number": 14.0,
+      "number": 14,
       "title": "Luka Panah Duka",
       "duration": "23m",
       "synopsis": "Bangsa Het akan berperang dengan Mesir atas kematian Zannanza, dan Yuri harus menghentikannya!",
@@ -308,7 +298,7 @@
       ]
     },
     {
-      "number": 15.0,
+      "number": 15,
       "title": "Ishtar Palsu",
       "duration": "23m",
       "synopsis": "Setelah epidemi mematikan merenggut nyawa raja, Ishtar palsu muncul untuk mencoreng reputasi Kail.",
@@ -325,7 +315,7 @@
       ]
     },
     {
-      "number": 16.0,
+      "number": 16,
       "title": "Sumpah di Kuburan",
       "duration": "23m",
       "synopsis": "Seorang wanita dari masa lalu Kail datang dengan seorang putra dan sebuah rahasia yang mengejutkan istana—dan Yuri.",
@@ -342,7 +332,7 @@
       ]
     },
     {
-      "number": 17.0,
+      "number": 17,
       "title": "Konspirasi Baru",
       "duration": "23m",
       "synopsis": "Ursula mengungkap rencana jahat yang dipimpin oleh Ratu Nakia, namun upaya Yuri untuk menghentikannya gagal.",
@@ -359,7 +349,7 @@
       ]
     },
     {
-      "number": 18.0,
+      "number": 18,
       "title": "Bukti Tidak Bersalah",
       "duration": "23m",
       "synopsis": "Dituduh membunuh raja, Yuri melarikan diri ke Alinna saat Kail berusaha membuktikan bahwa dia tidak bersalah.",
@@ -376,7 +366,7 @@
       ]
     },
     {
-      "number": 19.0,
+      "number": 19,
       "title": "Mimpi tentang Hari yang Indah Itu",
       "duration": "23m",
       "synopsis": "Perebutan kekuasaan Kail dengan Nakia menemui jalan buntu, dan Yuri tiba-tiba diculik oleh Ramses.",
@@ -399,7 +389,7 @@
       ]
     },
     {
-      "number": 20.0,
+      "number": 20,
       "title": "Divisi",
       "duration": "23m",
       "synopsis": "Yuri sangat gembira saat Kail menyelamatkannya dari Ramses, sampai dia mengetahui nasib Ursula.",
@@ -422,7 +412,7 @@
       ]
     },
     {
-      "number": 21.0,
+      "number": 21,
       "title": "Keputusan untuk Pergi",
       "duration": "23m",
       "synopsis": "Kail akan dinobatkan sebagai raja baru, tetapi Yuri menolak menghadiri penobatan karena kesedihannya terhadap Ursula.",
@@ -445,7 +435,7 @@
       ]
     },
     {
-      "number": 22.0,
+      "number": 22,
       "title": "22 Sora wa Akai Kawa no Hotori Episode 22 Subtitle Indonesia Sub December 8, 2026",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — 22 Sora wa Akai Kawa no Hotori Episode 22 Subtitle Indonesia Sub December 8, 2026",
@@ -454,15 +444,17 @@
       "embedUrl": "https://upbolt.to/e/wz747as3cp4m",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[Auto] Server 1 720p HD",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://upbolt.to/e/wz747as3cp4m",
           "embedUrl": "https://upbolt.to/e/wz747as3cp4m"
         }
       ]
     },
     {
-      "number": 23.0,
+      "number": 23,
       "title": "23 Sora wa Akai Kawa no Hotori Episode 23 Subtitle Indonesia Sub December 8, 2026",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — 23 Sora wa Akai Kawa no Hotori Episode 23 Subtitle Indonesia Sub December 8, 2026",
@@ -471,15 +463,17 @@
       "embedUrl": "https://upbolt.to/e/nodg42rs1jqz",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[Auto] Server 1 720p HD",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://upbolt.to/e/nodg42rs1jqz",
           "embedUrl": "https://upbolt.to/e/nodg42rs1jqz"
         }
       ]
     },
     {
-      "number": 24.0,
+      "number": 24,
       "title": "24 Sora wa Akai Kawa no Hotori Episode 24 Subtitle Indonesia Sub December 15, 2026",
       "duration": "24m",
       "synopsis": "Sora wa Akai Kawa no Hotori — 24 Sora wa Akai Kawa no Hotori Episode 24 Subtitle Indonesia Sub December 15, 2026",
@@ -488,8 +482,10 @@
       "embedUrl": "https://upbolt.to/e/cmc6tb7b7ws1",
       "servers": [
         {
-          "serverName": "[Samehadaku] Server 1 720p",
+          "serverName": "[Auto] Server 1 720p HD",
           "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
           "url": "https://upbolt.to/e/cmc6tb7b7ws1",
           "embedUrl": "https://upbolt.to/e/cmc6tb7b7ws1"
         }

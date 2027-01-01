@@ -1,611 +1,603 @@
 {
-  "id": "nige-jouzu-no-wakagimi-season-2",
-  "title": "Nige Jouzu no Wakagimi Season 2",
-  "total": 12,
-  "episodes": [
+ "id": "nige-jouzu-no-wakagimi-season-2",
+ "title": "Nige Jouzu no Wakagimi Season 2",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "22 Mei",
+   "duration": "24m",
+   "synopsis": "Saat itu tahun 1333, Kamakura. Tokiyuki Hojo, pewaris sah bupati yang memerintah Keshogunan Kamakura, adalah seorang anak baik hati berhati emas yang tidak menyukai konflik – meskipun ia adalah putra seorang pejuang.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ikmfWtuh5WNgU4hcgCi130lUTfw.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F05586822-f782-4ad4-9eed-f818348c8b20%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F05586822-f782-4ad4-9eed-f818348c8b20%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1.0,
-      "title": "22 Mei",
-      "duration": "24m",
-      "synopsis": "Saat itu tahun 1333, Kamakura. Tokiyuki Hojo, pewaris sah bupati yang memerintah Keshogunan Kamakura, adalah seorang anak baik hati berhati emas yang tidak menyukai konflik – meskipun ia adalah putra seorang pejuang.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ikmfWtuh5WNgU4hcgCi130lUTfw.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F05586822-f782-4ad4-9eed-f818348c8b20%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F05586822-f782-4ad4-9eed-f818348c8b20%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/05586822-f782-4ad4-9eed-f818348c8b20/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F05586822-f782-4ad4-9eed-f818348c8b20%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/903jlrhywyuk",
-          "embedUrl": "https://www.mp4upload.com/embed-903jlrhywyuk.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/qlnpwf3gdooa",
-          "embedUrl": "https://www.mp4upload.com/embed-qlnpwf3gdooa.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/m0qyhjmkcksd",
-          "embedUrl": "https://www.mp4upload.com/embed-m0qyhjmkcksd.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxs0Q8PxIn-WkfBXljbDKUuzuKp3gGANokPTpnXrSWn6-BaGxUI2gEfLozd7UDma2AE2q33kFDKEt41CColrTDHc0687AzqiP0N67XAJNujWHtV9znuFShcDbE2rn3t9cTeC9zH&origin=odgoingthree.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxs0Q8PxIn-WkfBXljbDKUuzuKp3gGANokPTpnXrSWn6-BaGxUI2gEfLozd7UDma2AE2q33kFDKEt41CColrTDHc0687AzqiP0N67XAJNujWHtV9znuFShcDbE2rn3t9cTeC9zH&origin=odgoingthree.blogspot.com",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/05586822-f782-4ad4-9eed-f818348c8b20/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F05586822-f782-4ad4-9eed-f818348c8b20%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
     },
     {
-      "number": 2.0,
-      "title": "Paman yang Lembut",
-      "duration": "24m",
-      "synopsis": "Takauji Ashikaga, yang pernah dianggap sebagai penjaga Keshogunan Kamakura, melancarkan pemberontakan yang menyebabkan kehancurannya dengan cepat. Kakak laki-laki Tokiyuki, Kunitoki, berhasil menghindari pandangan para prajurit yang setia kepada Takauji, dan dia ditempatkan di bawah asuhan paman mereka, Muneshige Godaiin.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/tjtW3JNQeP7rywJVUvuZdrkY31M.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe576d1b6-a167-43d1-a655-59754d799e33%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe576d1b6-a167-43d1-a655-59754d799e33%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/e576d1b6-a167-43d1-a655-59754d799e33/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe576d1b6-a167-43d1-a655-59754d799e33%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/pdndeped0ltq",
-          "embedUrl": "https://www.mp4upload.com/embed-pdndeped0ltq.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/oxxe0d0hachs",
-          "embedUrl": "https://www.mp4upload.com/embed-oxxe0d0hachs.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/zg45f93yj1bk",
-          "embedUrl": "https://www.mp4upload.com/embed-zg45f93yj1bk.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwJUt0PFcL5JW6qQkmqiF0uuE23bI4iNFv2kl5N8RMSHH39guR1PxPJEV-5JTSNhbB4DNeA4k8t8RawmnI_QYQlcNVVNYFAEub70QZIgGfAbtrLa2VFrjCktBURZ52gCK0ZyHux&origin=odgoingthree.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwJUt0PFcL5JW6qQkmqiF0uuE23bI4iNFv2kl5N8RMSHH39guR1PxPJEV-5JTSNhbB4DNeA4k8t8RawmnI_QYQlcNVVNYFAEub70QZIgGfAbtrLa2VFrjCktBURZ52gCK0ZyHux&origin=odgoingthree.blogspot.com",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/903jlrhywyuk",
+     "embedUrl": "https://www.mp4upload.com/embed-903jlrhywyuk.html",
+     "bitrate": "",
+     "label": "1080p FHD"
     },
     {
-      "number": 3.0,
-      "title": "Hutan yang Dihuni oleh Dewa",
-      "duration": "24m",
-      "synopsis": "Tokiyuki mempertaruhkan nyawanya dan memenangkan permainan kejar-kejaran, mengalahkan musuh yang mengkhianati saudaranya. Begitu dia tiba di Suwa, Yorishige mendesaknya untuk memulai pelajaran dan pelatihannya untuk merebut kembali Kamakura.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/fbl8XaZoLO6VvsgwZxT8diaLPeI.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49263352-447a-4a1f-a141-927927d15acb%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49263352-447a-4a1f-a141-927927d15acb%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/49263352-447a-4a1f-a141-927927d15acb/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49263352-447a-4a1f-a141-927927d15acb%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/8ygmi7cz3wt2",
-          "embedUrl": "https://www.mp4upload.com/embed-8ygmi7cz3wt2.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/gvx5bf7xu61i",
-          "embedUrl": "https://www.mp4upload.com/embed-gvx5bf7xu61i.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/4qaxmuz6wuki",
-          "embedUrl": "https://www.mp4upload.com/embed-4qaxmuz6wuki.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwK7VBqXbUrja_HGMm6MXhV6T9T6R41S6JvU0kzeDVOBvQMXGWOYopYrQvikWqg6LK5Uc-apK5Z_GmdNWaFqRqAFAZGejCbsnU_vnUrqvTYSJaL8gJvXEyyOROH3NdUr3enTkQ&origin=odongoing2deredesu.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwK7VBqXbUrja_HGMm6MXhV6T9T6R41S6JvU0kzeDVOBvQMXGWOYopYrQvikWqg6LK5Uc-apK5Z_GmdNWaFqRqAFAZGejCbsnU_vnUrqvTYSJaL8gJvXEyyOROH3NdUr3enTkQ&origin=odongoing2deredesu.blogspot.com",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/qlnpwf3gdooa",
+     "embedUrl": "https://www.mp4upload.com/embed-qlnpwf3gdooa.html",
+     "label": "720p HD",
+     "bitrate": ""
     },
     {
-      "number": 4.0,
-      "title": "Sadamune Muncul!",
-      "duration": "24m",
-      "synopsis": "Tokiyuki menghabiskan hari-harinya menjalani pelatihan berat untuk menyempurnakan teknik pedangnya – sesuatu yang diperintahkan untuk dilakukannya demi merebut kembali Kamakura untuk dirinya sendiri. Namun, semua orang terkejut dengan betapa lemahnya ilmu pedangnya. Ternyata Tokiyuki jauh lebih baik jika menggunakan senjata lain: busur.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/kFI0EACLdIFG3KB5yPOPwSNyBLE.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4d4144e3-ed27-43e9-834f-abb0b02fdc98%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4d4144e3-ed27-43e9-834f-abb0b02fdc98%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4d4144e3-ed27-43e9-834f-abb0b02fdc98/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4d4144e3-ed27-43e9-834f-abb0b02fdc98%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/gevcegc74ily",
-          "embedUrl": "https://www.mp4upload.com/embed-gevcegc74ily.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/3k0cy8e4sw6k",
-          "embedUrl": "https://www.mp4upload.com/embed-3k0cy8e4sw6k.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/9iejg4wngzk1",
-          "embedUrl": "https://www.mp4upload.com/embed-9iejg4wngzk1.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzocGWAyZMZi0iE2-g2gf6gsqSHG945u3nCJjIkqMj0_-cKbFCeuWZ3O7E9w-QqvTjJKx1HEnUv1SJBQauZk6V4Uh2gK-CJSvIHBDukwwcW0rhp3Rmd0wFy9ZvuBuUV6qgK7dy7&origin=odongoing2deredesu.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzocGWAyZMZi0iE2-g2gf6gsqSHG945u3nCJjIkqMj0_-cKbFCeuWZ3O7E9w-QqvTjJKx1HEnUv1SJBQauZk6V4Uh2gK-CJSvIHBDukwwcW0rhp3Rmd0wFy9ZvuBuUV6qgK7dy7&origin=odongoing2deredesu.blogspot.com",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/m0qyhjmkcksd",
+     "embedUrl": "https://www.mp4upload.com/embed-m0qyhjmkcksd.html",
+     "label": "480p SD",
+     "bitrate": ""
     },
     {
-      "number": 5.0,
-      "title": "Menyelesaikan Skor! Kompetisi Menembak Anjing, dan Kemudian…",
-      "duration": "24m",
-      "synopsis": "Tokiyuki berhadapan dengan Sadamune dalam kompetisi menembak anjing, meskipun lawannya unggul dalam memanah dan memiliki mata yang sangat tajam dalam hal detail. Dengan keunggulan poin yang besar, Tokiyuki menghadapi kekalahan saat dia terkena pukulan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/jUBXUbJFwVlSwWzvjpaCLm9e7AZ.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdc821c8d-e2fc-4f0e-ba24-bdf0858131b0%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdc821c8d-e2fc-4f0e-ba24-bdf0858131b0%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/dc821c8d-e2fc-4f0e-ba24-bdf0858131b0/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdc821c8d-e2fc-4f0e-ba24-bdf0858131b0%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/gwp62eilrxy7",
-          "embedUrl": "https://www.mp4upload.com/embed-gwp62eilrxy7.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/3a697ichaszg",
-          "embedUrl": "https://www.mp4upload.com/embed-3a697ichaszg.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/nqv2jks8j59e",
-          "embedUrl": "https://www.mp4upload.com/embed-nqv2jks8j59e.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw9nfmWYVUCsoCv_PZq31CtMbdiXTYR9RJzTfNeGCVGnElD7g40zKRRzCRln5fBdWYtSXDq0FB7SjQkvYa6DGHBzQacNKk5qT9xnzJV4e1DktS0u-mtxhb3JjWku-0R_4pIj_w&origin=odongoing2deredesu.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw9nfmWYVUCsoCv_PZq31CtMbdiXTYR9RJzTfNeGCVGnElD7g40zKRRzCRln5fBdWYtSXDq0FB7SjQkvYa6DGHBzQacNKk5qT9xnzJV4e1DktS0u-mtxhb3JjWku-0R_4pIj_w&origin=odongoing2deredesu.blogspot.com",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 6.0,
-      "title": "Curi Komando Kekaisaran dari Kediaman Ogasawara di Malam Hari",
-      "duration": "24m",
-      "synopsis": "Tokiyuki dan Genba menyelinap ke kediaman Ogasawara dan berhasil menyusup ke gudang tempat Komando Kekaisaran Kaisar disimpan. Namun, bawahan Sadamune, Sukefusa Ichikawa, mengetahui dan mendengar apa yang dilakukan keduanya...",
-      "thumbnail": "https://image.tmdb.org/t/p/original/lkZ4FKxCRMFiDmZvnqAKXAv4kOK.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F83e5695c-62b8-4d41-adda-4f8bce7cce01%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F83e5695c-62b8-4d41-adda-4f8bce7cce01%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/83e5695c-62b8-4d41-adda-4f8bce7cce01/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F83e5695c-62b8-4d41-adda-4f8bce7cce01%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/i57grlqbmxza",
-          "embedUrl": "https://www.mp4upload.com/embed-i57grlqbmxza.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/ouvnndngwd6j",
-          "embedUrl": "https://www.mp4upload.com/embed-ouvnndngwd6j.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/m0b1qnbla3n6",
-          "embedUrl": "https://www.mp4upload.com/embed-m0b1qnbla3n6.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzmysZCV0Kq3TsnzN_d-YhqhGcbdnxUTQd2g6ueCY6B66r_6wgWHIU4Xw_Zjj3cwtLPLPcx9pKCtFjBgv3IUc036tPVvCELXI0hma-T9GJvE8t5l9bW-EqHqe42IO8HuXbkQFWW",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzmysZCV0Kq3TsnzN_d-YhqhGcbdnxUTQd2g6ueCY6B66r_6wgWHIU4Xw_Zjj3cwtLPLPcx9pKCtFjBgv3IUc036tPVvCELXI0hma-T9GJvE8t5l9bW-EqHqe42IO8HuXbkQFWW",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 7.0,
-      "title": "Anak-anak di Musim Dingin",
-      "duration": "24m",
-      "synopsis": "Tokiyuki memerintah pada tahun baru untuk pertama kalinya di Suwa. Ketika kekacauan akibat kejatuhan ekonomi mereda di seluruh negeri, bentrokan masih terjadi di sana-sini, dan krisis lain menghadang Suwa.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/vOyG9kvTt7TFRHJTWGVGbAF3tBu.jpg",
-      "url": "https://www.mp4upload.com/embed-al1tauqjpoga.html",
-      "embedUrl": "https://www.mp4upload.com/embed-al1tauqjpoga.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/r5bi1o5r12n0",
-          "embedUrl": "https://www.mp4upload.com/embed-r5bi1o5r12n0.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/v77g16eww6kg",
-          "embedUrl": "https://www.mp4upload.com/embed-v77g16eww6kg.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/al1tauqjpoga",
-          "embedUrl": "https://www.mp4upload.com/embed-al1tauqjpoga.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzw8BTGHr9VKl375hqLdq8O4rqigv-3LCTLc_gGYB4oIKsCet88rDl5cp7m28O7jIzC3ByIJ-uWPde8m0RTcHN0MiR-xMVcrsCcCBRXaiVNzcfBtCiPxNtq7MxLMGqLjO07uMo",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzw8BTGHr9VKl375hqLdq8O4rqigv-3LCTLc_gGYB4oIKsCet88rDl5cp7m28O7jIzC3ByIJ-uWPde8m0RTcHN0MiR-xMVcrsCcCBRXaiVNzcfBtCiPxNtq7MxLMGqLjO07uMo",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 8.0,
-      "title": "Perang Petak Umpet",
-      "duration": "24m",
-      "synopsis": "Para Prajurit yang Sulit Dicapai berjalan menuju Nakayama Manor di ujung utara Suwa. Di sana, Tokiyuki bertemu dengan seorang anak laki-laki bernama Fubuki.\r\n\r\nDi sebuah desa di mana Ogasawara dan pasukannya membunuh semua orang dewasa, Fubuki mengambil alih dan terus menjaga semua anak-anak yang tersisa setelah kejadian tersebut.\r\n\r\nPara pejuang bergabung dengan Fubuki, yang akrab dengan strategi militer, dan menjalankan misi untuk menghadapi musuh.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ztsdIuMJ1mtkMXisXJpLqoOXM3s.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb40cd8e6-722f-452f-a09c-c7086d551655%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb40cd8e6-722f-452f-a09c-c7086d551655%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/b40cd8e6-722f-452f-a09c-c7086d551655/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb40cd8e6-722f-452f-a09c-c7086d551655%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/k2cx1k91w2uq",
-          "embedUrl": "https://www.mp4upload.com/embed-k2cx1k91w2uq.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/p9ky5u7o582m",
-          "embedUrl": "https://www.mp4upload.com/embed-p9ky5u7o582m.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/pbwvpvzzz8l0",
-          "embedUrl": "https://www.mp4upload.com/embed-pbwvpvzzz8l0.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dztdseRO1UVIYR85T_RBbQsK64bU1wuMUdLld_XQ8XOaKlsTxExEjL4bUc_onmNMFjHRRxD9e0GxWtr_vjUzBkHrm9PnTiKsAs3bZOgL2-BxhiqluO1PvwVU_U1WybhEK68IA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dztdseRO1UVIYR85T_RBbQsK64bU1wuMUdLld_XQ8XOaKlsTxExEjL4bUc_onmNMFjHRRxD9e0GxWtr_vjUzBkHrm9PnTiKsAs3bZOgL2-BxhiqluO1PvwVU_U1WybhEK68IA",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 9.0,
-      "title": "Budha saya",
-      "duration": "24m",
-      "synopsis": "Para Elusive Warriors terlibat dalam pertempuran sengit dengan Partai Seigi, sebuah kelompok yang dipelopori oleh Shokan sendiri. Terjebak di sebuah ruangan kecil dan berhadapan dengan lawan yang mengenakan baju besi, Tokiyuki menggunakan teknik “melarikan diri” yang dia pelajari dari Fubuki untuk menghadapi Jenderal Shokan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/xk0rHb0sc4HibVNlYBZIP6jgdz.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a558b0a-7d54-4df7-ae46-bb2b563fdf75%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a558b0a-7d54-4df7-ae46-bb2b563fdf75%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5a558b0a-7d54-4df7-ae46-bb2b563fdf75/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a558b0a-7d54-4df7-ae46-bb2b563fdf75%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/ul65auewuccj",
-          "embedUrl": "https://www.mp4upload.com/embed-ul65auewuccj.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/5gr1o7ldnc69",
-          "embedUrl": "https://www.mp4upload.com/embed-5gr1o7ldnc69.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/x1f0gfgps8vg",
-          "embedUrl": "https://www.mp4upload.com/embed-x1f0gfgps8vg.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxXoFg4AC-4Z7eNCvLsUhskWcTmbXV4pDvhKoiq6KqbRrQxyJufRHlUzeY0Onu9B3TflPEAsTJOWFOAocsEvaRUYeIrNobHyITztktm7YeDsJGXlwvwr3WjTgP_h-ugEbEU6-I",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxXoFg4AC-4Z7eNCvLsUhskWcTmbXV4pDvhKoiq6KqbRrQxyJufRHlUzeY0Onu9B3TflPEAsTJOWFOAocsEvaRUYeIrNobHyITztktm7YeDsJGXlwvwr3WjTgP_h-ugEbEU6-I",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 10.0,
-      "title": "Anak Mesum dan Gangguan Kekuasaan Suci",
-      "duration": "24m",
-      "synopsis": "Yorishige memberi tahu Tokiyuki bahwa ada saatnya dia tidak bisa melihat masa depan; karena beberapa orang mengandalkan reputasi dan kekuatan Yorishige sebagai dewa, dia tidak dapat mengungkapkan kekurangan ini kepada siapa pun.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/lGq4GO08AcgtO9ULwoaNPY290A4.jpg",
-      "url": "https://www.mp4upload.com/embed-k1m8dw7njjk4.html",
-      "embedUrl": "https://www.mp4upload.com/embed-k1m8dw7njjk4.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] playmogo.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://playmogo.com/e/0hxkym6x4gv7",
-          "embedUrl": "https://playmogo.com/e/0hxkym6x4gv7",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/k1m8dw7njjk4",
-          "embedUrl": "https://www.mp4upload.com/embed-k1m8dw7njjk4.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/rd3ba03ia485",
-          "embedUrl": "https://www.mp4upload.com/embed-rd3ba03ia485.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/k5jka9t1o8pj",
-          "embedUrl": "https://www.mp4upload.com/embed-k5jka9t1o8pj.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwBdHAJcwh7qsJDCx2nUZHIX7SwpSzZpg5mCQrIg289LGti8wxomI7M95Ol0U081AqeEhdHGWE3GV7DSbZE5X27bcymrWS39vdgGDfbbHTQSHTzsR11UQhJjiHYFaS1O-W6rr3N",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwBdHAJcwh7qsJDCx2nUZHIX7SwpSzZpg5mCQrIg289LGti8wxomI7M95Ol0U081AqeEhdHGWE3GV7DSbZE5X27bcymrWS39vdgGDfbbHTQSHTzsR11UQhJjiHYFaS1O-W6rr3N",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 11.0,
-      "title": "Samurai yang Ingin Mati & Samurai yang Sulit Dicapai",
-      "duration": "24m",
-      "synopsis": "Pengadilan kekaisaran menugaskan pejabat provinsi baru untuk Shinano: Shinanonokami Kiyohara. Kiyohara tidak ragu-ragu menggunakan kekuasaannya atas manusia. Ia dianggap sebagai pejabat provinsi korup yang membuat masyarakat di wilayahnya menderita.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/h2RLt6Mmbgmulge4aRMCAyT1MCN.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4c574e20-ef36-4b01-9262-fdcd06ffa48a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4c574e20-ef36-4b01-9262-fdcd06ffa48a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4c574e20-ef36-4b01-9262-fdcd06ffa48a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4c574e20-ef36-4b01-9262-fdcd06ffa48a%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/psx0fiqxokq9",
-          "embedUrl": "https://www.mp4upload.com/embed-psx0fiqxokq9.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/tv3yzzy9716q",
-          "embedUrl": "https://www.mp4upload.com/embed-tv3yzzy9716q.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/46eji6psqeit",
-          "embedUrl": "https://www.mp4upload.com/embed-46eji6psqeit.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzYpu4rdBcrDS3m3pKAPx-cAcy8LLdir0rvxaaHCDZt0_YKjuKgPzC2fbQO61jhkC7nzkCnCd5SBxSzC9xrylC6m10y2ocORdwyki1dhvVw8bfZkTiShS2-CT9YvwksMiKmjS0",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzYpu4rdBcrDS3m3pKAPx-cAcy8LLdir0rvxaaHCDZt0_YKjuKgPzC2fbQO61jhkC7nzkCnCd5SBxSzC9xrylC6m10y2ocORdwyki1dhvVw8bfZkTiShS2-CT9YvwksMiKmjS0",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 12.0,
-      "title": "Bertahanlah, Tokiyuki, Sampai Hari Kamu Merebut Kembali Kamakura",
-      "duration": "24m",
-      "synopsis": "Hoshina dan pasukannya memutuskan untuk mundur dari Kawanakajima setelah mendengar apa yang dikatakan Tokiyuki dan Saemontaro Shinomiya, seorang pejuang Sekte Suwa. Tapi Kiyohara jahat dan licik – dia tidak akan membiarkan ini berlalu begitu saja tanpa perlawanan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/mV0AQzHD8USQXFc1SQkJj9976lY.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff0ebe249-e53e-4ffc-9117-277222de032e%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff0ebe249-e53e-4ffc-9117-277222de032e%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/f0ebe249-e53e-4ffc-9117-277222de032e/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff0ebe249-e53e-4ffc-9117-277222de032e%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/l9w5a9oq010m",
-          "embedUrl": "https://www.mp4upload.com/embed-l9w5a9oq010m.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/xyncnxlmjkgv",
-          "embedUrl": "https://www.mp4upload.com/embed-xyncnxlmjkgv.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/d10rv11m75b7",
-          "embedUrl": "https://www.mp4upload.com/embed-d10rv11m75b7.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxQ3jCSggNLl516vGNpjxVQ9WNy4xcKRsG-cg7b_Es9gp-kv4ZY4B_22xw1IVHQkduSprXckTKRSc7oRB-wVcVjh6MVT_mTa7M4obc0N_6dufIgTV3K68G8KnIEE_OKNy1Eu9Dm",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxQ3jCSggNLl516vGNpjxVQ9WNy4xcKRsG-cg7b_Es9gp-kv4ZY4B_22xw1IVHQkduSprXckTKRSc7oRB-wVcVjh6MVT_mTa7M4obc0N_6dufIgTV3K68G8KnIEE_OKNy1Eu9Dm",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxs0Q8PxIn-WkfBXljbDKUuzuKp3gGANokPTpnXrSWn6-BaGxUI2gEfLozd7UDma2AE2q33kFDKEt41CColrTDHc0687AzqiP0N67XAJNujWHtV9znuFShcDbE2rn3t9cTeC9zH&origin=odgoingthree.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxs0Q8PxIn-WkfBXljbDKUuzuKp3gGANokPTpnXrSWn6-BaGxUI2gEfLozd7UDma2AE2q33kFDKEt41CColrTDHc0687AzqiP0N67XAJNujWHtV9znuFShcDbE2rn3t9cTeC9zH&origin=odgoingthree.blogspot.com",
+     "bitrate": "",
+     "label": "720p HD"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Paman yang Lembut",
+   "duration": "24m",
+   "synopsis": "Takauji Ashikaga, yang pernah dianggap sebagai penjaga Keshogunan Kamakura, melancarkan pemberontakan yang menyebabkan kehancurannya dengan cepat. Kakak laki-laki Tokiyuki, Kunitoki, berhasil menghindari pandangan para prajurit yang setia kepada Takauji, dan dia ditempatkan di bawah asuhan paman mereka, Muneshige Godaiin.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/tjtW3JNQeP7rywJVUvuZdrkY31M.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe576d1b6-a167-43d1-a655-59754d799e33%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe576d1b6-a167-43d1-a655-59754d799e33%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/e576d1b6-a167-43d1-a655-59754d799e33/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe576d1b6-a167-43d1-a655-59754d799e33%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/pdndeped0ltq",
+     "embedUrl": "https://www.mp4upload.com/embed-pdndeped0ltq.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/oxxe0d0hachs",
+     "embedUrl": "https://www.mp4upload.com/embed-oxxe0d0hachs.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/zg45f93yj1bk",
+     "embedUrl": "https://www.mp4upload.com/embed-zg45f93yj1bk.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwJUt0PFcL5JW6qQkmqiF0uuE23bI4iNFv2kl5N8RMSHH39guR1PxPJEV-5JTSNhbB4DNeA4k8t8RawmnI_QYQlcNVVNYFAEub70QZIgGfAbtrLa2VFrjCktBURZ52gCK0ZyHux&origin=odgoingthree.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwJUt0PFcL5JW6qQkmqiF0uuE23bI4iNFv2kl5N8RMSHH39guR1PxPJEV-5JTSNhbB4DNeA4k8t8RawmnI_QYQlcNVVNYFAEub70QZIgGfAbtrLa2VFrjCktBURZ52gCK0ZyHux&origin=odgoingthree.blogspot.com",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Hutan yang Dihuni oleh Dewa",
+   "duration": "24m",
+   "synopsis": "Tokiyuki mempertaruhkan nyawanya dan memenangkan permainan kejar-kejaran, mengalahkan musuh yang mengkhianati saudaranya. Begitu dia tiba di Suwa, Yorishige mendesaknya untuk memulai pelajaran dan pelatihannya untuk merebut kembali Kamakura.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/fbl8XaZoLO6VvsgwZxT8diaLPeI.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49263352-447a-4a1f-a141-927927d15acb%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49263352-447a-4a1f-a141-927927d15acb%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/49263352-447a-4a1f-a141-927927d15acb/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49263352-447a-4a1f-a141-927927d15acb%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/8ygmi7cz3wt2",
+     "embedUrl": "https://www.mp4upload.com/embed-8ygmi7cz3wt2.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/gvx5bf7xu61i",
+     "embedUrl": "https://www.mp4upload.com/embed-gvx5bf7xu61i.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/4qaxmuz6wuki",
+     "embedUrl": "https://www.mp4upload.com/embed-4qaxmuz6wuki.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwK7VBqXbUrja_HGMm6MXhV6T9T6R41S6JvU0kzeDVOBvQMXGWOYopYrQvikWqg6LK5Uc-apK5Z_GmdNWaFqRqAFAZGejCbsnU_vnUrqvTYSJaL8gJvXEyyOROH3NdUr3enTkQ&origin=odongoing2deredesu.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwK7VBqXbUrja_HGMm6MXhV6T9T6R41S6JvU0kzeDVOBvQMXGWOYopYrQvikWqg6LK5Uc-apK5Z_GmdNWaFqRqAFAZGejCbsnU_vnUrqvTYSJaL8gJvXEyyOROH3NdUr3enTkQ&origin=odongoing2deredesu.blogspot.com",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Sadamune Muncul!",
+   "duration": "24m",
+   "synopsis": "Tokiyuki menghabiskan hari-harinya menjalani pelatihan berat untuk menyempurnakan teknik pedangnya – sesuatu yang diperintahkan untuk dilakukannya demi merebut kembali Kamakura untuk dirinya sendiri. Namun, semua orang terkejut dengan betapa lemahnya ilmu pedangnya. Ternyata Tokiyuki jauh lebih baik jika menggunakan senjata lain: busur.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/kFI0EACLdIFG3KB5yPOPwSNyBLE.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4d4144e3-ed27-43e9-834f-abb0b02fdc98%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4d4144e3-ed27-43e9-834f-abb0b02fdc98%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4d4144e3-ed27-43e9-834f-abb0b02fdc98/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4d4144e3-ed27-43e9-834f-abb0b02fdc98%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/gevcegc74ily",
+     "embedUrl": "https://www.mp4upload.com/embed-gevcegc74ily.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/3k0cy8e4sw6k",
+     "embedUrl": "https://www.mp4upload.com/embed-3k0cy8e4sw6k.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/9iejg4wngzk1",
+     "embedUrl": "https://www.mp4upload.com/embed-9iejg4wngzk1.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzocGWAyZMZi0iE2-g2gf6gsqSHG945u3nCJjIkqMj0_-cKbFCeuWZ3O7E9w-QqvTjJKx1HEnUv1SJBQauZk6V4Uh2gK-CJSvIHBDukwwcW0rhp3Rmd0wFy9ZvuBuUV6qgK7dy7&origin=odongoing2deredesu.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzocGWAyZMZi0iE2-g2gf6gsqSHG945u3nCJjIkqMj0_-cKbFCeuWZ3O7E9w-QqvTjJKx1HEnUv1SJBQauZk6V4Uh2gK-CJSvIHBDukwwcW0rhp3Rmd0wFy9ZvuBuUV6qgK7dy7&origin=odongoing2deredesu.blogspot.com",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Menyelesaikan Skor! Kompetisi Menembak Anjing, dan Kemudian…",
+   "duration": "24m",
+   "synopsis": "Tokiyuki berhadapan dengan Sadamune dalam kompetisi menembak anjing, meskipun lawannya unggul dalam memanah dan memiliki mata yang sangat tajam dalam hal detail. Dengan keunggulan poin yang besar, Tokiyuki menghadapi kekalahan saat dia terkena pukulan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/jUBXUbJFwVlSwWzvjpaCLm9e7AZ.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdc821c8d-e2fc-4f0e-ba24-bdf0858131b0%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdc821c8d-e2fc-4f0e-ba24-bdf0858131b0%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/dc821c8d-e2fc-4f0e-ba24-bdf0858131b0/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdc821c8d-e2fc-4f0e-ba24-bdf0858131b0%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/gwp62eilrxy7",
+     "embedUrl": "https://www.mp4upload.com/embed-gwp62eilrxy7.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/3a697ichaszg",
+     "embedUrl": "https://www.mp4upload.com/embed-3a697ichaszg.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/nqv2jks8j59e",
+     "embedUrl": "https://www.mp4upload.com/embed-nqv2jks8j59e.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw9nfmWYVUCsoCv_PZq31CtMbdiXTYR9RJzTfNeGCVGnElD7g40zKRRzCRln5fBdWYtSXDq0FB7SjQkvYa6DGHBzQacNKk5qT9xnzJV4e1DktS0u-mtxhb3JjWku-0R_4pIj_w&origin=odongoing2deredesu.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw9nfmWYVUCsoCv_PZq31CtMbdiXTYR9RJzTfNeGCVGnElD7g40zKRRzCRln5fBdWYtSXDq0FB7SjQkvYa6DGHBzQacNKk5qT9xnzJV4e1DktS0u-mtxhb3JjWku-0R_4pIj_w&origin=odongoing2deredesu.blogspot.com",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Curi Komando Kekaisaran dari Kediaman Ogasawara di Malam Hari",
+   "duration": "24m",
+   "synopsis": "Tokiyuki dan Genba menyelinap ke kediaman Ogasawara dan berhasil menyusup ke gudang tempat Komando Kekaisaran Kaisar disimpan. Namun, bawahan Sadamune, Sukefusa Ichikawa, mengetahui dan mendengar apa yang dilakukan keduanya...",
+   "thumbnail": "https://image.tmdb.org/t/p/original/lkZ4FKxCRMFiDmZvnqAKXAv4kOK.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F83e5695c-62b8-4d41-adda-4f8bce7cce01%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F83e5695c-62b8-4d41-adda-4f8bce7cce01%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/83e5695c-62b8-4d41-adda-4f8bce7cce01/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F83e5695c-62b8-4d41-adda-4f8bce7cce01%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/i57grlqbmxza",
+     "embedUrl": "https://www.mp4upload.com/embed-i57grlqbmxza.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/ouvnndngwd6j",
+     "embedUrl": "https://www.mp4upload.com/embed-ouvnndngwd6j.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/m0b1qnbla3n6",
+     "embedUrl": "https://www.mp4upload.com/embed-m0b1qnbla3n6.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzmysZCV0Kq3TsnzN_d-YhqhGcbdnxUTQd2g6ueCY6B66r_6wgWHIU4Xw_Zjj3cwtLPLPcx9pKCtFjBgv3IUc036tPVvCELXI0hma-T9GJvE8t5l9bW-EqHqe42IO8HuXbkQFWW",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzmysZCV0Kq3TsnzN_d-YhqhGcbdnxUTQd2g6ueCY6B66r_6wgWHIU4Xw_Zjj3cwtLPLPcx9pKCtFjBgv3IUc036tPVvCELXI0hma-T9GJvE8t5l9bW-EqHqe42IO8HuXbkQFWW",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Anak-anak di Musim Dingin",
+   "duration": "24m",
+   "synopsis": "Tokiyuki memerintah pada tahun baru untuk pertama kalinya di Suwa. Ketika kekacauan akibat kejatuhan ekonomi mereda di seluruh negeri, bentrokan masih terjadi di sana-sini, dan krisis lain menghadang Suwa.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/vOyG9kvTt7TFRHJTWGVGbAF3tBu.jpg",
+   "url": "https://www.mp4upload.com/embed-al1tauqjpoga.html",
+   "embedUrl": "https://www.mp4upload.com/embed-al1tauqjpoga.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/r5bi1o5r12n0",
+     "embedUrl": "https://www.mp4upload.com/embed-r5bi1o5r12n0.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/v77g16eww6kg",
+     "embedUrl": "https://www.mp4upload.com/embed-v77g16eww6kg.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/al1tauqjpoga",
+     "embedUrl": "https://www.mp4upload.com/embed-al1tauqjpoga.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzw8BTGHr9VKl375hqLdq8O4rqigv-3LCTLc_gGYB4oIKsCet88rDl5cp7m28O7jIzC3ByIJ-uWPde8m0RTcHN0MiR-xMVcrsCcCBRXaiVNzcfBtCiPxNtq7MxLMGqLjO07uMo",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzw8BTGHr9VKl375hqLdq8O4rqigv-3LCTLc_gGYB4oIKsCet88rDl5cp7m28O7jIzC3ByIJ-uWPde8m0RTcHN0MiR-xMVcrsCcCBRXaiVNzcfBtCiPxNtq7MxLMGqLjO07uMo",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Perang Petak Umpet",
+   "duration": "24m",
+   "synopsis": "Para Prajurit yang Sulit Dicapai berjalan menuju Nakayama Manor di ujung utara Suwa. Di sana, Tokiyuki bertemu dengan seorang anak laki-laki bernama Fubuki.\r\n\r\nDi sebuah desa di mana Ogasawara dan pasukannya membunuh semua orang dewasa, Fubuki mengambil alih dan terus menjaga semua anak-anak yang tersisa setelah kejadian tersebut.\r\n\r\nPara pejuang bergabung dengan Fubuki, yang akrab dengan strategi militer, dan menjalankan misi untuk menghadapi musuh.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ztsdIuMJ1mtkMXisXJpLqoOXM3s.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb40cd8e6-722f-452f-a09c-c7086d551655%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb40cd8e6-722f-452f-a09c-c7086d551655%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/b40cd8e6-722f-452f-a09c-c7086d551655/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb40cd8e6-722f-452f-a09c-c7086d551655%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/k2cx1k91w2uq",
+     "embedUrl": "https://www.mp4upload.com/embed-k2cx1k91w2uq.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/p9ky5u7o582m",
+     "embedUrl": "https://www.mp4upload.com/embed-p9ky5u7o582m.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/pbwvpvzzz8l0",
+     "embedUrl": "https://www.mp4upload.com/embed-pbwvpvzzz8l0.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dztdseRO1UVIYR85T_RBbQsK64bU1wuMUdLld_XQ8XOaKlsTxExEjL4bUc_onmNMFjHRRxD9e0GxWtr_vjUzBkHrm9PnTiKsAs3bZOgL2-BxhiqluO1PvwVU_U1WybhEK68IA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dztdseRO1UVIYR85T_RBbQsK64bU1wuMUdLld_XQ8XOaKlsTxExEjL4bUc_onmNMFjHRRxD9e0GxWtr_vjUzBkHrm9PnTiKsAs3bZOgL2-BxhiqluO1PvwVU_U1WybhEK68IA",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Budha saya",
+   "duration": "24m",
+   "synopsis": "Para Elusive Warriors terlibat dalam pertempuran sengit dengan Partai Seigi, sebuah kelompok yang dipelopori oleh Shokan sendiri. Terjebak di sebuah ruangan kecil dan berhadapan dengan lawan yang mengenakan baju besi, Tokiyuki menggunakan teknik “melarikan diri” yang dia pelajari dari Fubuki untuk menghadapi Jenderal Shokan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/xk0rHb0sc4HibVNlYBZIP6jgdz.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a558b0a-7d54-4df7-ae46-bb2b563fdf75%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a558b0a-7d54-4df7-ae46-bb2b563fdf75%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5a558b0a-7d54-4df7-ae46-bb2b563fdf75/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a558b0a-7d54-4df7-ae46-bb2b563fdf75%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/ul65auewuccj",
+     "embedUrl": "https://www.mp4upload.com/embed-ul65auewuccj.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/5gr1o7ldnc69",
+     "embedUrl": "https://www.mp4upload.com/embed-5gr1o7ldnc69.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/x1f0gfgps8vg",
+     "embedUrl": "https://www.mp4upload.com/embed-x1f0gfgps8vg.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxXoFg4AC-4Z7eNCvLsUhskWcTmbXV4pDvhKoiq6KqbRrQxyJufRHlUzeY0Onu9B3TflPEAsTJOWFOAocsEvaRUYeIrNobHyITztktm7YeDsJGXlwvwr3WjTgP_h-ugEbEU6-I",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxXoFg4AC-4Z7eNCvLsUhskWcTmbXV4pDvhKoiq6KqbRrQxyJufRHlUzeY0Onu9B3TflPEAsTJOWFOAocsEvaRUYeIrNobHyITztktm7YeDsJGXlwvwr3WjTgP_h-ugEbEU6-I",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Anak Mesum dan Gangguan Kekuasaan Suci",
+   "duration": "24m",
+   "synopsis": "Yorishige memberi tahu Tokiyuki bahwa ada saatnya dia tidak bisa melihat masa depan; karena beberapa orang mengandalkan reputasi dan kekuatan Yorishige sebagai dewa, dia tidak dapat mengungkapkan kekurangan ini kepada siapa pun.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/lGq4GO08AcgtO9ULwoaNPY290A4.jpg",
+   "url": "https://www.mp4upload.com/embed-k1m8dw7njjk4.html",
+   "embedUrl": "https://www.mp4upload.com/embed-k1m8dw7njjk4.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/k1m8dw7njjk4",
+     "embedUrl": "https://www.mp4upload.com/embed-k1m8dw7njjk4.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/rd3ba03ia485",
+     "embedUrl": "https://www.mp4upload.com/embed-rd3ba03ia485.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/k5jka9t1o8pj",
+     "embedUrl": "https://www.mp4upload.com/embed-k5jka9t1o8pj.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwBdHAJcwh7qsJDCx2nUZHIX7SwpSzZpg5mCQrIg289LGti8wxomI7M95Ol0U081AqeEhdHGWE3GV7DSbZE5X27bcymrWS39vdgGDfbbHTQSHTzsR11UQhJjiHYFaS1O-W6rr3N",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwBdHAJcwh7qsJDCx2nUZHIX7SwpSzZpg5mCQrIg289LGti8wxomI7M95Ol0U081AqeEhdHGWE3GV7DSbZE5X27bcymrWS39vdgGDfbbHTQSHTzsR11UQhJjiHYFaS1O-W6rr3N",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Samurai yang Ingin Mati & Samurai yang Sulit Dicapai",
+   "duration": "24m",
+   "synopsis": "Pengadilan kekaisaran menugaskan pejabat provinsi baru untuk Shinano: Shinanonokami Kiyohara. Kiyohara tidak ragu-ragu menggunakan kekuasaannya atas manusia. Ia dianggap sebagai pejabat provinsi korup yang membuat masyarakat di wilayahnya menderita.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/h2RLt6Mmbgmulge4aRMCAyT1MCN.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4c574e20-ef36-4b01-9262-fdcd06ffa48a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4c574e20-ef36-4b01-9262-fdcd06ffa48a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4c574e20-ef36-4b01-9262-fdcd06ffa48a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4c574e20-ef36-4b01-9262-fdcd06ffa48a%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/psx0fiqxokq9",
+     "embedUrl": "https://www.mp4upload.com/embed-psx0fiqxokq9.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/tv3yzzy9716q",
+     "embedUrl": "https://www.mp4upload.com/embed-tv3yzzy9716q.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/46eji6psqeit",
+     "embedUrl": "https://www.mp4upload.com/embed-46eji6psqeit.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzYpu4rdBcrDS3m3pKAPx-cAcy8LLdir0rvxaaHCDZt0_YKjuKgPzC2fbQO61jhkC7nzkCnCd5SBxSzC9xrylC6m10y2ocORdwyki1dhvVw8bfZkTiShS2-CT9YvwksMiKmjS0",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzYpu4rdBcrDS3m3pKAPx-cAcy8LLdir0rvxaaHCDZt0_YKjuKgPzC2fbQO61jhkC7nzkCnCd5SBxSzC9xrylC6m10y2ocORdwyki1dhvVw8bfZkTiShS2-CT9YvwksMiKmjS0",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Bertahanlah, Tokiyuki, Sampai Hari Kamu Merebut Kembali Kamakura",
+   "duration": "24m",
+   "synopsis": "Hoshina dan pasukannya memutuskan untuk mundur dari Kawanakajima setelah mendengar apa yang dikatakan Tokiyuki dan Saemontaro Shinomiya, seorang pejuang Sekte Suwa. Tapi Kiyohara jahat dan licik – dia tidak akan membiarkan ini berlalu begitu saja tanpa perlawanan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/mV0AQzHD8USQXFc1SQkJj9976lY.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff0ebe249-e53e-4ffc-9117-277222de032e%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff0ebe249-e53e-4ffc-9117-277222de032e%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/f0ebe249-e53e-4ffc-9117-277222de032e/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff0ebe249-e53e-4ffc-9117-277222de032e%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/l9w5a9oq010m",
+     "embedUrl": "https://www.mp4upload.com/embed-l9w5a9oq010m.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/xyncnxlmjkgv",
+     "embedUrl": "https://www.mp4upload.com/embed-xyncnxlmjkgv.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/d10rv11m75b7",
+     "embedUrl": "https://www.mp4upload.com/embed-d10rv11m75b7.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxQ3jCSggNLl516vGNpjxVQ9WNy4xcKRsG-cg7b_Es9gp-kv4ZY4B_22xw1IVHQkduSprXckTKRSc7oRB-wVcVjh6MVT_mTa7M4obc0N_6dufIgTV3K68G8KnIEE_OKNy1Eu9Dm",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxQ3jCSggNLl516vGNpjxVQ9WNy4xcKRsG-cg7b_Es9gp-kv4ZY4B_22xw1IVHQkduSprXckTKRSc7oRB-wVcVjh6MVT_mTa7M4obc0N_6dufIgTV3K68G8KnIEE_OKNy1Eu9Dm",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  }
+ ]
 }

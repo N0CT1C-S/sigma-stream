@@ -1,662 +1,582 @@
 {
-  "id": "enen-no-shouboutai-san-no-shou-part-2",
-  "title": "Enen no Shouboutai: San no Shou Part 2",
-  "total": 13,
-  "episodes": [
+ "id": "enen-no-shouboutai-san-no-shou-part-2",
+ "title": "Enen no Shouboutai: San no Shou Part 2",
+ "total": 13,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Tidak sadar",
+   "duration": "24m",
+   "synopsis": "Shinra kehilangan kesadaran saat mengamati dunia sebelum Bencana Alam Besar. Saat dia bangun berikutnya, tiga bulan telah berlalu dan pilar raksasa kelima telah muncul. Selain itu semua, Shinra sendiri terikat di ruangan asing. Bingung dengan situasinya, Shinra mulai panik. Saat itu, seseorang datang.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/erIr9pU4weGTg9NBETQGoHMpDgC.jpg",
+   "url": "https://www.mp4upload.com/embed-ig2afos9kkp4.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ig2afos9kkp4.html",
+   "servers": [
     {
-      "number": 1,
-      "title": "Tidak sadar",
-      "duration": "24m",
-      "synopsis": "Shinra kehilangan kesadaran saat mengamati dunia sebelum Bencana Alam Besar. Saat dia bangun berikutnya, tiga bulan telah berlalu dan pilar raksasa kelima telah muncul. Selain itu semua, Shinra sendiri terikat di ruangan asing. Bingung dengan situasinya, Shinra mulai panik. Saat itu, seseorang datang.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/erIr9pU4weGTg9NBETQGoHMpDgC.jpg",
-      "url": "https://www.mp4upload.com/embed-ig2afos9kkp4.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ig2afos9kkp4.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/981a-1767986019898.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/981a-1767986019898.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ig2afos9kkp4",
-          "embedUrl": "https://www.mp4upload.com/embed-ig2afos9kkp4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ig8m56x5xf9d",
-          "embedUrl": "https://www.mp4upload.com/embed-ig8m56x5xf9d.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bfqwbakima4v",
-          "embedUrl": "https://www.mp4upload.com/embed-bfqwbakima4v.html"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/981a-1767986019898.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/981a-1767986019898.mp4"
     },
     {
-      "number": 2,
-      "title": "Dengan Matahari di Punggungnya",
-      "duration": "24m",
-      "synopsis": "Setelah mendengar bahwa pilar raksasa keenam dan ketujuh telah muncul secara bersamaan, tentara Pemadam Kebakaran diberangkatkan. Mereka berusaha mengatasi situasi ini dengan meminjam tenaga dari Haijima dan Tentara Kekaisaran, namun menangani dua pilar sekaligus terbukti sulit dan mereka kekurangan tenaga. Saat itu, Benimaru melihat Infernal tertentu di dekat pilar ketujuh.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/7IZkxJvhucexnwcA3tXJIXwZJnf.jpg",
-      "url": "https://www.mp4upload.com/embed-11bogmqmpw1e.html",
-      "embedUrl": "https://www.mp4upload.com/embed-11bogmqmpw1e.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/dfd9-1768609302301.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/dfd9-1768609302301.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/11bogmqmpw1e",
-          "embedUrl": "https://www.mp4upload.com/embed-11bogmqmpw1e.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ii6ljtiqkyqf",
-          "embedUrl": "https://www.mp4upload.com/embed-ii6ljtiqkyqf.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5yon9jic1gfn",
-          "embedUrl": "https://www.mp4upload.com/embed-5yon9jic1gfn.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dza4--UwOVNtd5Q8ywNp7zk3RBfu2E-KLO-kkSuUlk6ZlvzJKY8q16zUz_Ab2sF4UfcOuECKifYjXNhwB0J9UNj5KOdE_sCfRtA2b2SIGcAaJYpCkZCt8zNhjkjBxtQ0YsgV-0",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dza4--UwOVNtd5Q8ywNp7zk3RBfu2E-KLO-kkSuUlk6ZlvzJKY8q16zUz_Ab2sF4UfcOuECKifYjXNhwB0J9UNj5KOdE_sCfRtA2b2SIGcAaJYpCkZCt8zNhjkjBxtQ0YsgV-0"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ig2afos9kkp4",
+     "embedUrl": "https://www.mp4upload.com/embed-ig2afos9kkp4.html"
     },
     {
-      "number": 3,
-      "title": "Kelahiran",
-      "duration": "24m",
-      "synopsis": "Pertarungan sengit antara Benimaru dan Hibachi membuat Adolla semakin dekat, dan pantulan bulan di permukaan laut yang tercungkil tampak aneh. Mengamati peristiwa-peristiwa ini membuat Licht memahami kebenaran para doppelganger dan tujuan dari Bencana Alam Besar. Sekitar waktu yang sama, Sho berusaha untuk mengetahui tentang keluarganya sebelum dunia hancur.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/aHscusvTEN38CC01JJZ9ZpYmaDF.jpg",
-      "url": "https://www.mp4upload.com/embed-ged7iwkgap3b.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ged7iwkgap3b.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/d3e0-1769196147908.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/d3e0-1769196147908.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ged7iwkgap3b",
-          "embedUrl": "https://www.mp4upload.com/embed-ged7iwkgap3b.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/g1byav9vt82j",
-          "embedUrl": "https://www.mp4upload.com/embed-g1byav9vt82j.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8g85m4ojwmoq",
-          "embedUrl": "https://www.mp4upload.com/embed-8g85m4ojwmoq.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyLKK1mh_qZPEWasFL4VBmWZxTNtUWbLu9SrhinqwiY-ipVYTkuqMIGtp2GGMGYxVwB6IAyNTd5g0rqUO_TjyVLeSsbelQN3Ww4uWwlX9E5NoKSWe6Rtd-ksLHDIDL9qBfUi6Nw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyLKK1mh_qZPEWasFL4VBmWZxTNtUWbLu9SrhinqwiY-ipVYTkuqMIGtp2GGMGYxVwB6IAyNTd5g0rqUO_TjyVLeSsbelQN3Ww4uWwlX9E5NoKSWe6Rtd-ksLHDIDL9qBfUi6Nw"
-        }
-      ]
-    },
-    {
-      "number": 4,
-      "title": "Penyelamat",
-      "duration": "24m",
-      "synopsis": "Pilar besar terakhir telah muncul. Setiap momen mendekatkan Bencana Alam Besar. Kompi Pasukan Pemadam Kebakaran Khusus 2 mengerahkan semua yang mereka miliki untuk melepaskan satu pukulan kuat terhadap Infernal raksasa, namun itu tidak cukup. Kemudian matahari terbenam sepenuhnya, menyelimuti dunia dalam kegelapan dan keputusasaan. Pada saat itu, seberkas cahaya muncul dan Kaisar Raffles I turun.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/zfghCGzlr2fV2JGXPmI8kMShMI9.jpg",
-      "url": "https://www.mp4upload.com/embed-o2jajf0uhxdg.html",
-      "embedUrl": "https://www.mp4upload.com/embed-o2jajf0uhxdg.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/044d-1769800871048.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/044d-1769800871048.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/o2jajf0uhxdg",
-          "embedUrl": "https://www.mp4upload.com/embed-o2jajf0uhxdg.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/x8kc9jeori8h",
-          "embedUrl": "https://www.mp4upload.com/embed-x8kc9jeori8h.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4q3u4jg9rnb2",
-          "embedUrl": "https://www.mp4upload.com/embed-4q3u4jg9rnb2.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzeG3xBpgXQ7rikI5Vmf1aadTpY6t9dg8pPLBnpFz2HMHI6oihn4Yv1y7580Kaz9HGjNKvu1IeYEPNbjWNJMZBjdVWhnIzrxYP1vFrVLXha5KPQB7a5KmoQSv3dTM7NwjL0_zlN",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzeG3xBpgXQ7rikI5Vmf1aadTpY6t9dg8pPLBnpFz2HMHI6oihn4Yv1y7580Kaz9HGjNKvu1IeYEPNbjWNJMZBjdVWhnIzrxYP1vFrVLXha5KPQB7a5KmoQSv3dTM7NwjL0_zlN"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "Di Pusat Dunia",
-      "duration": "24m",
-      "synopsis": "Setelah Raffles I dikuburkan, Shinra, Sho, dan Iris tiba-tiba menghilang bersama Pilar lainnya. Dan sekarang, setelah delapan orang berkumpul, Bencana Alam Besar tinggal selangkah lagi. Bahkan dalam situasi tanpa harapan ini, tanggal 8 ingin pergi mencari Shinra dan yang lainnya, tapi tanpa petunjuk apa pun, mereka tidak punya cara untuk mengambil tindakan. Lalu, ada yang mengulurkan tangan membantu mereka, tapi siapa?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/suSmGan4NrZviqpm1UwS1KU5Kun.jpg",
-      "url": "https://www.mp4upload.com/embed-ev3b3g7d3u5r.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ev3b3g7d3u5r.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/5c03-1770407569883.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/5c03-1770407569883.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ev3b3g7d3u5r",
-          "embedUrl": "https://www.mp4upload.com/embed-ev3b3g7d3u5r.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/pu0pxhv5imzt",
-          "embedUrl": "https://www.mp4upload.com/embed-pu0pxhv5imzt.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rjvr152dm877",
-          "embedUrl": "https://www.mp4upload.com/embed-rjvr152dm877.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwppC66iiV6H9Fwrzm_EM9dMyfhqugCFhtCKtug-KmRQ5A8l-bW-liEA4hmhpSEyL8bZkOvMloc8d4AntCGwcTzz2u-yM7PwbaI97VdA4tZpXBP839-9rLsp--7dVv_gXJlvA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwppC66iiV6H9Fwrzm_EM9dMyfhqugCFhtCKtug-KmRQ5A8l-bW-liEA4hmhpSEyL8bZkOvMloc8d4AntCGwcTzz2u-yM7PwbaI97VdA4tZpXBP839-9rLsp--7dVv_gXJlvA"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Mantra Penghancuran",
-      "duration": "24m",
-      "synopsis": "Untuk membawa Shinra dan yang lainnya kembali, dan untuk mencegah Bencana Besar, Kompi Pemadam Kebakaran Khusus 8 bergerak menuju Amaterasu. Saat Ogun dan yang lainnya menahan Si Berpakaian Putih, tim Vulcan mulai menyelidiki bagian dalam Amaterasu. Dengan menggunakan peta yang diberikan Joker, mereka mencapai area inti. Mereka bahkan berhasil membuka pintu ke area tersebut, namun pada saat itu, Dr. Giovanni muncul.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/nZGwkF7viO0PX8PIHZt8z0DzHZa.jpg",
-      "url": "https://www.mp4upload.com/embed-pt3tux3caxni.html",
-      "embedUrl": "https://www.mp4upload.com/embed-pt3tux3caxni.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/cb48-1771010928929.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/cb48-1771010928929.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/pt3tux3caxni",
-          "embedUrl": "https://www.mp4upload.com/embed-pt3tux3caxni.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/s93u88fxtw2p",
-          "embedUrl": "https://www.mp4upload.com/embed-s93u88fxtw2p.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/r9a8zb9q2fq5",
-          "embedUrl": "https://www.mp4upload.com/embed-r9a8zb9q2fq5.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx7R-j7M7fINZ9_PwqsEmzFFDu-LjrVag_cErTDwMwdy2iyJa3MJZaCa18-JQOH5X6rf4sejyMeQF8uzAK5vBVuDX0Q57mqZ4HzPtelSYNgkUNwmSN9nJuMC5kZIeRfZ8rABalA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx7R-j7M7fINZ9_PwqsEmzFFDu-LjrVag_cErTDwMwdy2iyJa3MJZaCa18-JQOH5X6rf4sejyMeQF8uzAK5vBVuDX0Q57mqZ4HzPtelSYNgkUNwmSN9nJuMC5kZIeRfZ8rABalA"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Mereka yang Melawan / Imajinasi Terakhir",
-      "duration": "24m",
-      "synopsis": "Dr Giovanni telah menjadi Infernal dan mengambil alih tubuh Yu. Dia memasukkan kunci ke generator listrik Amaterasu dan memicu Bencana Alam Besar. Ketika dia melakukannya, dunia dan gambar Adolla mulai bergabung menjadi satu, dan kebakaran skala besar terjadi di seluruh Kekaisaran. Ketika seruan keputusasaan muncul dari masyarakat, para prajurit Pasukan Pemadam Kebakaran Khusus tidak berdaya dan tidak ada tindakan yang tersisa.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/2rZ5goxe6xcGdVGtCksWbQX4QSG.jpg",
-      "url": "https://www.mp4upload.com/embed-yzyz3yvfczwu.html",
-      "embedUrl": "https://www.mp4upload.com/embed-yzyz3yvfczwu.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/d9c5-1771616830997.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/d9c5-1771616830997.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/yzyz3yvfczwu",
-          "embedUrl": "https://www.mp4upload.com/embed-yzyz3yvfczwu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/999o2gvcmfzu",
-          "embedUrl": "https://www.mp4upload.com/embed-999o2gvcmfzu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n0g2mux7rv6o",
-          "embedUrl": "https://www.mp4upload.com/embed-n0g2mux7rv6o.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyo_jWuVYr5J34wG-dMTBSOL6Q9VklOGY1sKLSzLmfBvf-0NnJ2oENlbBngI2J2qEANtXcSBS910PFMg-Dt1cp7knm3cSmep_am73P1TXLamJtqrCyBcDbZ3vEWK07IsdvAs7Wr",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyo_jWuVYr5J34wG-dMTBSOL6Q9VklOGY1sKLSzLmfBvf-0NnJ2oENlbBngI2J2qEANtXcSBS910PFMg-Dt1cp7knm3cSmep_am73P1TXLamJtqrCyBcDbZ3vEWK07IsdvAs7Wr"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Dimana Harapan Berada",
-      "duration": "24m",
-      "synopsis": "Kebakaran besar membuat Kekaisaran Tokyo kacau balau. Teriakan putus asa dari masyarakat menyebar hingga mereka mengancam akan menelan tentara Pemadam Kebakaran juga. Saat itulah Obi menyemangati rekan-rekannya untuk bangkit. Kata-katanya membuat petugas pemadam kebakaran bangkit kembali, dan mereka memulai operasi penyelamatan untuk memberikan harapan kepada masyarakat. Kemudian, seolah mengejek mereka, muncullah setan-setan yang membawa keputusasaan ke dunia.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/xRFSpcqve4St1JXn7oLukUNuYJO.jpg",
-      "url": "https://www.mp4upload.com/embed-26v9difuxipc.html",
-      "embedUrl": "https://www.mp4upload.com/embed-26v9difuxipc.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/0028-1772222633594.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/0028-1772222633594.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/26v9difuxipc",
-          "embedUrl": "https://www.mp4upload.com/embed-26v9difuxipc.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/p6au69bnv0j0",
-          "embedUrl": "https://www.mp4upload.com/embed-p6au69bnv0j0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sfzwowclildw",
-          "embedUrl": "https://www.mp4upload.com/embed-sfzwowclildw.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyCGBROlvfYYv1_Ubt6vuT5IYLHE0mRe6WIDj9xjNtSCnegd50dxCu4I8AX4F1lgsUHeoUngIoc-FRIQZyIx4lRQItsMIQRKpKbQjxreiLiivpy5VId_P5ZckOzAfB9xcGssCo",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyCGBROlvfYYv1_Ubt6vuT5IYLHE0mRe6WIDj9xjNtSCnegd50dxCu4I8AX4F1lgsUHeoUngIoc-FRIQZyIx4lRQItsMIQRKpKbQjxreiLiivpy5VId_P5ZckOzAfB9xcGssCo"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Naga dan Ksatria Melonjak Menuju Surga",
-      "duration": "24m",
-      "synopsis": "Berusaha menyelesaikan masalah dari pertemuan terakhir mereka, Arthur menantang Dragon untuk bertarung sendirian. Pertarungan mereka berkecamuk di darat, laut, dan udara. Dan kemudian, mereka melakukan perjalanan ke permukaan bulan yang aneh. Dalam ruang hampa udara dan cuaca yang sangat dingin, Arthur mati-matian melawan, tapi akhirnya, dia pingsan. Nasib dunia bergantung pada pertempuran ini. Akankah Raja Ksatria, Arthur, mampu menang?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/hWNSiAO20TPdvup2w8LK4nLsu5F.jpg",
-      "url": "https://www.mp4upload.com/embed-8nqo29v3fwmc.html",
-      "embedUrl": "https://www.mp4upload.com/embed-8nqo29v3fwmc.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/67f6-1772824429800.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/67f6-1772824429800.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8nqo29v3fwmc",
-          "embedUrl": "https://www.mp4upload.com/embed-8nqo29v3fwmc.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/yd717ts4a8ag",
-          "embedUrl": "https://www.mp4upload.com/embed-yd717ts4a8ag.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4wnkjbuin6o4",
-          "embedUrl": "https://www.mp4upload.com/embed-4wnkjbuin6o4.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dynbrkLUAbvvazZWNKSOJUOEv3scWXfSBM-8swaP1HKL8fnvK_ETbhRQCL0kFC1kGvgtkbTB67ZIS4EVacSatCRgWFur6byUKB6Zw5zDnXwcbfpHXuNsIQ14j8OvfOxuBNINRnq",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dynbrkLUAbvvazZWNKSOJUOEv3scWXfSBM-8swaP1HKL8fnvK_ETbhRQCL0kFC1kGvgtkbTB67ZIS4EVacSatCRgWFur6byUKB6Zw5zDnXwcbfpHXuNsIQ14j8OvfOxuBNINRnq"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Pahlawan Dibangkitkan",
-      "duration": "24m",
-      "synopsis": "Arthur telah mengusir keputusasaan yang besar. Saat semua orang bertanya-tanya apakah Bencana Alam Besar telah berhenti, bulan mulai jatuh ke arah Bumi. Di saat yang sama, Kurono dan Joker berhadapan dengan kembaran mereka. Dan kemudian, “iblis terkuat” juga muncul.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/7dqvACBvU86ntHfFvJA58ee2onb.jpg",
-      "url": "https://www.mp4upload.com/embed-88qxtdkyvd74.html",
-      "embedUrl": "https://www.mp4upload.com/embed-88qxtdkyvd74.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/6f73-1773431791481.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/6f73-1773431791481.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/88qxtdkyvd74",
-          "embedUrl": "https://www.mp4upload.com/embed-88qxtdkyvd74.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/icdgxz9gqxt8",
-          "embedUrl": "https://www.mp4upload.com/embed-icdgxz9gqxt8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hadhuuaol9ii",
-          "embedUrl": "https://www.mp4upload.com/embed-hadhuuaol9ii.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzHTyQ-WL5FgjOokdfAHLZQezUHvzGhUiBxfOI9Wj1gG8_KfU5EpyiZlMzKWzZsd8Osh5CQ49CkPbBWJtOKZy-IBB2ov8FvB-s_2c85bCos5nF74Q0DUGtUGheshv76W-sQTd8",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzHTyQ-WL5FgjOokdfAHLZQezUHvzGhUiBxfOI9Wj1gG8_KfU5EpyiZlMzKWzZsd8Osh5CQ49CkPbBWJtOKZy-IBB2ov8FvB-s_2c85bCos5nF74Q0DUGtUGheshv76W-sQTd8"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Orang Suci yang putus asa",
-      "duration": "24m",
-      "synopsis": "Shinra dan Sho menghadapi Haumea di Adolla. Haumea percaya bahwa ketidaksadaran kolektif umat manusia menyimpan keinginan untuk mati. Dia membunuh Inca dan Sumire tepat di depan Shinra dan Sho. Saudara-saudara menolak kata-kata Haumea dan melancarkan serangan, tapi karena alasan tertentu pukulan mereka tidak sampai padanya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/urKtmAncwJTHGmkKaPqgrz2n9Zo.jpg",
-      "url": "https://www.mp4upload.com/embed-tzbeo4uxzkwe.html",
-      "embedUrl": "https://www.mp4upload.com/embed-tzbeo4uxzkwe.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/3a0b-1774034715800.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/3a0b-1774034715800.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tzbeo4uxzkwe",
-          "embedUrl": "https://www.mp4upload.com/embed-tzbeo4uxzkwe.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/036331grz6v3",
-          "embedUrl": "https://www.mp4upload.com/embed-036331grz6v3.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/u9zc68f0s2jt",
-          "embedUrl": "https://www.mp4upload.com/embed-u9zc68f0s2jt.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzv4UJDXAxnkj5IwjFMbB_il7dl6cfZ5e0OW8g0LG3tB-YKnoNea8ZNY1PWezPMYXgKSQGAlS6RKvFH1188Niz0nsIQkN4-UCbs85RPIIjbLt9uH-GUL-UnOvbHcsiJsxwuchs",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzv4UJDXAxnkj5IwjFMbB_il7dl6cfZ5e0OW8g0LG3tB-YKnoNea8ZNY1PWezPMYXgKSQGAlS6RKvFH1188Niz0nsIQkN4-UCbs85RPIIjbLt9uH-GUL-UnOvbHcsiJsxwuchs"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Menjawab",
-      "duration": "24m",
-      "synopsis": "Kemarahan dan keputusasaan Shinra memicu transformasi bumi menjadi matahari kedua. Ketika harapan umat manusia terpenuhi, Haumea berdoa untuk kematiannya sendiri. Shinra menghadapinya dengan ekspresi setan, berniat membunuhnya. Kemudian, kilatan cahaya besar menyambar dari luar angkasa! Pertarungan antara orang suci (Haumea) dan pahlawan (Shinra) mencapai klimaksnya!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/dv0SboWloTlcLVxFsfeDWzgvTYw.jpg",
-      "url": "https://www.mp4upload.com/embed-90w4u58wq3qe.html",
-      "embedUrl": "https://www.mp4upload.com/embed-90w4u58wq3qe.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/4572-1774640395991.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/4572-1774640395991.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/90w4u58wq3qe",
-          "embedUrl": "https://www.mp4upload.com/embed-90w4u58wq3qe.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/x0ba33moaul6",
-          "embedUrl": "https://www.mp4upload.com/embed-x0ba33moaul6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/px4we9lahaqs",
-          "embedUrl": "https://www.mp4upload.com/embed-px4we9lahaqs.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzPPOm-u8kQKTAnU5E_TWcRyVXYkXkpPbPxR_EWHyvvcqDfWlOqnQGuoRMfG9U_MxLn80Y4pn9e9JFI1MjqyK0d4SDjwsc_Zz2FkQsdu2fDVuGepWB4BkV8mq3LN_DiLljU20aq&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzPPOm-u8kQKTAnU5E_TWcRyVXYkXkpPbPxR_EWHyvvcqDfWlOqnQGuoRMfG9U_MxLn80Y4pn9e9JFI1MjqyK0d4SDjwsc_Zz2FkQsdu2fDVuGepWB4BkV8mq3LN_DiLljU20aq&origin="
-        }
-      ]
-    },
-    {
-      "number": 13,
-      "title": "Kisah Pahlawan",
-      "duration": "24m",
-      "synopsis": "Shinra Bansho Man menghidupkan kembali dunia, menghidupkan kembali semua orang mati, dan sepertinya itulah yang terjadi. Namun dunia telah berubah. Shinra Bansho Man telah mengubah kematian menjadi sesuatu yang akrab dan bersahabat. Ketika dia mengatakan untuk menjalani hidup sepenuhnya, Haumea menolak dia dan dunia, dan mencoba untuk memilih keputusasaan lagi. Kemudian, Kematian muncul. Fantasi gelap yang membara yang dipimpin oleh api kini telah berakhir!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/7R3wSPk1uBblYts7weCOgX69ky4.jpg",
-      "url": "https://www.mp4upload.com/embed-odds5p2z1eho.html",
-      "embedUrl": "https://www.mp4upload.com/embed-odds5p2z1eho.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/3929-1775245001260.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/3929-1775245001260.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/odds5p2z1eho",
-          "embedUrl": "https://www.mp4upload.com/embed-odds5p2z1eho.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/y2tb8gwqdnnd",
-          "embedUrl": "https://www.mp4upload.com/embed-y2tb8gwqdnnd.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9wbmh4icgsx1",
-          "embedUrl": "https://www.mp4upload.com/embed-9wbmh4icgsx1.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyQWXx61ohlDPYgB-6bbNkEx4V0VxPVi13oOTaor9QqamUpI10oVVATngW8L4bomVtxaMe4EdbE5ix_5Ub4SKhnHrmD1H-uakunhs1Y2waA2lFI_9QXT5x1WWqjarQ6UX76Ybw&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyQWXx61ohlDPYgB-6bbNkEx4V0VxPVi13oOTaor9QqamUpI10oVVATngW8L4bomVtxaMe4EdbE5ix_5Ub4SKhnHrmD1H-uakunhs1Y2waA2lFI_9QXT5x1WWqjarQ6UX76Ybw&origin="
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ig8m56x5xf9d",
+     "embedUrl": "https://www.mp4upload.com/embed-ig8m56x5xf9d.html"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Dengan Matahari di Punggungnya",
+   "duration": "24m",
+   "synopsis": "Setelah mendengar bahwa pilar raksasa keenam dan ketujuh telah muncul secara bersamaan, tentara Pemadam Kebakaran diberangkatkan. Mereka berusaha mengatasi situasi ini dengan meminjam tenaga dari Haijima dan Tentara Kekaisaran, namun menangani dua pilar sekaligus terbukti sulit dan mereka kekurangan tenaga. Saat itu, Benimaru melihat Infernal tertentu di dekat pilar ketujuh.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/7IZkxJvhucexnwcA3tXJIXwZJnf.jpg",
+   "url": "https://www.mp4upload.com/embed-11bogmqmpw1e.html",
+   "embedUrl": "https://www.mp4upload.com/embed-11bogmqmpw1e.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/dfd9-1768609302301.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/dfd9-1768609302301.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/11bogmqmpw1e",
+     "embedUrl": "https://www.mp4upload.com/embed-11bogmqmpw1e.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ii6ljtiqkyqf",
+     "embedUrl": "https://www.mp4upload.com/embed-ii6ljtiqkyqf.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dza4--UwOVNtd5Q8ywNp7zk3RBfu2E-KLO-kkSuUlk6ZlvzJKY8q16zUz_Ab2sF4UfcOuECKifYjXNhwB0J9UNj5KOdE_sCfRtA2b2SIGcAaJYpCkZCt8zNhjkjBxtQ0YsgV-0",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dza4--UwOVNtd5Q8ywNp7zk3RBfu2E-KLO-kkSuUlk6ZlvzJKY8q16zUz_Ab2sF4UfcOuECKifYjXNhwB0J9UNj5KOdE_sCfRtA2b2SIGcAaJYpCkZCt8zNhjkjBxtQ0YsgV-0"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Kelahiran",
+   "duration": "24m",
+   "synopsis": "Pertarungan sengit antara Benimaru dan Hibachi membuat Adolla semakin dekat, dan pantulan bulan di permukaan laut yang tercungkil tampak aneh. Mengamati peristiwa-peristiwa ini membuat Licht memahami kebenaran para doppelganger dan tujuan dari Bencana Alam Besar. Sekitar waktu yang sama, Sho berusaha untuk mengetahui tentang keluarganya sebelum dunia hancur.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/aHscusvTEN38CC01JJZ9ZpYmaDF.jpg",
+   "url": "https://www.mp4upload.com/embed-ged7iwkgap3b.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ged7iwkgap3b.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/d3e0-1769196147908.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/d3e0-1769196147908.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ged7iwkgap3b",
+     "embedUrl": "https://www.mp4upload.com/embed-ged7iwkgap3b.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/g1byav9vt82j",
+     "embedUrl": "https://www.mp4upload.com/embed-g1byav9vt82j.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyLKK1mh_qZPEWasFL4VBmWZxTNtUWbLu9SrhinqwiY-ipVYTkuqMIGtp2GGMGYxVwB6IAyNTd5g0rqUO_TjyVLeSsbelQN3Ww4uWwlX9E5NoKSWe6Rtd-ksLHDIDL9qBfUi6Nw",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyLKK1mh_qZPEWasFL4VBmWZxTNtUWbLu9SrhinqwiY-ipVYTkuqMIGtp2GGMGYxVwB6IAyNTd5g0rqUO_TjyVLeSsbelQN3Ww4uWwlX9E5NoKSWe6Rtd-ksLHDIDL9qBfUi6Nw"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Penyelamat",
+   "duration": "24m",
+   "synopsis": "Pilar besar terakhir telah muncul. Setiap momen mendekatkan Bencana Alam Besar. Kompi Pasukan Pemadam Kebakaran Khusus 2 mengerahkan semua yang mereka miliki untuk melepaskan satu pukulan kuat terhadap Infernal raksasa, namun itu tidak cukup. Kemudian matahari terbenam sepenuhnya, menyelimuti dunia dalam kegelapan dan keputusasaan. Pada saat itu, seberkas cahaya muncul dan Kaisar Raffles I turun.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/zfghCGzlr2fV2JGXPmI8kMShMI9.jpg",
+   "url": "https://www.mp4upload.com/embed-o2jajf0uhxdg.html",
+   "embedUrl": "https://www.mp4upload.com/embed-o2jajf0uhxdg.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/044d-1769800871048.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/044d-1769800871048.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/o2jajf0uhxdg",
+     "embedUrl": "https://www.mp4upload.com/embed-o2jajf0uhxdg.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/x8kc9jeori8h",
+     "embedUrl": "https://www.mp4upload.com/embed-x8kc9jeori8h.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzeG3xBpgXQ7rikI5Vmf1aadTpY6t9dg8pPLBnpFz2HMHI6oihn4Yv1y7580Kaz9HGjNKvu1IeYEPNbjWNJMZBjdVWhnIzrxYP1vFrVLXha5KPQB7a5KmoQSv3dTM7NwjL0_zlN",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzeG3xBpgXQ7rikI5Vmf1aadTpY6t9dg8pPLBnpFz2HMHI6oihn4Yv1y7580Kaz9HGjNKvu1IeYEPNbjWNJMZBjdVWhnIzrxYP1vFrVLXha5KPQB7a5KmoQSv3dTM7NwjL0_zlN"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Di Pusat Dunia",
+   "duration": "24m",
+   "synopsis": "Setelah Raffles I dikuburkan, Shinra, Sho, dan Iris tiba-tiba menghilang bersama Pilar lainnya. Dan sekarang, setelah delapan orang berkumpul, Bencana Alam Besar tinggal selangkah lagi. Bahkan dalam situasi tanpa harapan ini, tanggal 8 ingin pergi mencari Shinra dan yang lainnya, tapi tanpa petunjuk apa pun, mereka tidak punya cara untuk mengambil tindakan. Lalu, ada yang mengulurkan tangan membantu mereka, tapi siapa?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/suSmGan4NrZviqpm1UwS1KU5Kun.jpg",
+   "url": "https://www.mp4upload.com/embed-ev3b3g7d3u5r.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ev3b3g7d3u5r.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/5c03-1770407569883.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/5c03-1770407569883.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ev3b3g7d3u5r",
+     "embedUrl": "https://www.mp4upload.com/embed-ev3b3g7d3u5r.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/pu0pxhv5imzt",
+     "embedUrl": "https://www.mp4upload.com/embed-pu0pxhv5imzt.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwppC66iiV6H9Fwrzm_EM9dMyfhqugCFhtCKtug-KmRQ5A8l-bW-liEA4hmhpSEyL8bZkOvMloc8d4AntCGwcTzz2u-yM7PwbaI97VdA4tZpXBP839-9rLsp--7dVv_gXJlvA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwppC66iiV6H9Fwrzm_EM9dMyfhqugCFhtCKtug-KmRQ5A8l-bW-liEA4hmhpSEyL8bZkOvMloc8d4AntCGwcTzz2u-yM7PwbaI97VdA4tZpXBP839-9rLsp--7dVv_gXJlvA"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Mantra Penghancuran",
+   "duration": "24m",
+   "synopsis": "Untuk membawa Shinra dan yang lainnya kembali, dan untuk mencegah Bencana Besar, Kompi Pemadam Kebakaran Khusus 8 bergerak menuju Amaterasu. Saat Ogun dan yang lainnya menahan Si Berpakaian Putih, tim Vulcan mulai menyelidiki bagian dalam Amaterasu. Dengan menggunakan peta yang diberikan Joker, mereka mencapai area inti. Mereka bahkan berhasil membuka pintu ke area tersebut, namun pada saat itu, Dr. Giovanni muncul.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/nZGwkF7viO0PX8PIHZt8z0DzHZa.jpg",
+   "url": "https://www.mp4upload.com/embed-pt3tux3caxni.html",
+   "embedUrl": "https://www.mp4upload.com/embed-pt3tux3caxni.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/cb48-1771010928929.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/cb48-1771010928929.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/pt3tux3caxni",
+     "embedUrl": "https://www.mp4upload.com/embed-pt3tux3caxni.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/s93u88fxtw2p",
+     "embedUrl": "https://www.mp4upload.com/embed-s93u88fxtw2p.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx7R-j7M7fINZ9_PwqsEmzFFDu-LjrVag_cErTDwMwdy2iyJa3MJZaCa18-JQOH5X6rf4sejyMeQF8uzAK5vBVuDX0Q57mqZ4HzPtelSYNgkUNwmSN9nJuMC5kZIeRfZ8rABalA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx7R-j7M7fINZ9_PwqsEmzFFDu-LjrVag_cErTDwMwdy2iyJa3MJZaCa18-JQOH5X6rf4sejyMeQF8uzAK5vBVuDX0Q57mqZ4HzPtelSYNgkUNwmSN9nJuMC5kZIeRfZ8rABalA"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Mereka yang Melawan / Imajinasi Terakhir",
+   "duration": "24m",
+   "synopsis": "Dr Giovanni telah menjadi Infernal dan mengambil alih tubuh Yu. Dia memasukkan kunci ke generator listrik Amaterasu dan memicu Bencana Alam Besar. Ketika dia melakukannya, dunia dan gambar Adolla mulai bergabung menjadi satu, dan kebakaran skala besar terjadi di seluruh Kekaisaran. Ketika seruan keputusasaan muncul dari masyarakat, para prajurit Pasukan Pemadam Kebakaran Khusus tidak berdaya dan tidak ada tindakan yang tersisa.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/2rZ5goxe6xcGdVGtCksWbQX4QSG.jpg",
+   "url": "https://www.mp4upload.com/embed-yzyz3yvfczwu.html",
+   "embedUrl": "https://www.mp4upload.com/embed-yzyz3yvfczwu.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/d9c5-1771616830997.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/d9c5-1771616830997.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/yzyz3yvfczwu",
+     "embedUrl": "https://www.mp4upload.com/embed-yzyz3yvfczwu.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/999o2gvcmfzu",
+     "embedUrl": "https://www.mp4upload.com/embed-999o2gvcmfzu.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyo_jWuVYr5J34wG-dMTBSOL6Q9VklOGY1sKLSzLmfBvf-0NnJ2oENlbBngI2J2qEANtXcSBS910PFMg-Dt1cp7knm3cSmep_am73P1TXLamJtqrCyBcDbZ3vEWK07IsdvAs7Wr",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyo_jWuVYr5J34wG-dMTBSOL6Q9VklOGY1sKLSzLmfBvf-0NnJ2oENlbBngI2J2qEANtXcSBS910PFMg-Dt1cp7knm3cSmep_am73P1TXLamJtqrCyBcDbZ3vEWK07IsdvAs7Wr"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Dimana Harapan Berada",
+   "duration": "24m",
+   "synopsis": "Kebakaran besar membuat Kekaisaran Tokyo kacau balau. Teriakan putus asa dari masyarakat menyebar hingga mereka mengancam akan menelan tentara Pemadam Kebakaran juga. Saat itulah Obi menyemangati rekan-rekannya untuk bangkit. Kata-katanya membuat petugas pemadam kebakaran bangkit kembali, dan mereka memulai operasi penyelamatan untuk memberikan harapan kepada masyarakat. Kemudian, seolah mengejek mereka, muncullah setan-setan yang membawa keputusasaan ke dunia.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/xRFSpcqve4St1JXn7oLukUNuYJO.jpg",
+   "url": "https://www.mp4upload.com/embed-26v9difuxipc.html",
+   "embedUrl": "https://www.mp4upload.com/embed-26v9difuxipc.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/0028-1772222633594.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/0028-1772222633594.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/26v9difuxipc",
+     "embedUrl": "https://www.mp4upload.com/embed-26v9difuxipc.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/p6au69bnv0j0",
+     "embedUrl": "https://www.mp4upload.com/embed-p6au69bnv0j0.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyCGBROlvfYYv1_Ubt6vuT5IYLHE0mRe6WIDj9xjNtSCnegd50dxCu4I8AX4F1lgsUHeoUngIoc-FRIQZyIx4lRQItsMIQRKpKbQjxreiLiivpy5VId_P5ZckOzAfB9xcGssCo",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyCGBROlvfYYv1_Ubt6vuT5IYLHE0mRe6WIDj9xjNtSCnegd50dxCu4I8AX4F1lgsUHeoUngIoc-FRIQZyIx4lRQItsMIQRKpKbQjxreiLiivpy5VId_P5ZckOzAfB9xcGssCo"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Naga dan Ksatria Melonjak Menuju Surga",
+   "duration": "24m",
+   "synopsis": "Berusaha menyelesaikan masalah dari pertemuan terakhir mereka, Arthur menantang Dragon untuk bertarung sendirian. Pertarungan mereka berkecamuk di darat, laut, dan udara. Dan kemudian, mereka melakukan perjalanan ke permukaan bulan yang aneh. Dalam ruang hampa udara dan cuaca yang sangat dingin, Arthur mati-matian melawan, tapi akhirnya, dia pingsan. Nasib dunia bergantung pada pertempuran ini. Akankah Raja Ksatria, Arthur, mampu menang?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/hWNSiAO20TPdvup2w8LK4nLsu5F.jpg",
+   "url": "https://www.mp4upload.com/embed-8nqo29v3fwmc.html",
+   "embedUrl": "https://www.mp4upload.com/embed-8nqo29v3fwmc.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/67f6-1772824429800.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/67f6-1772824429800.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8nqo29v3fwmc",
+     "embedUrl": "https://www.mp4upload.com/embed-8nqo29v3fwmc.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/yd717ts4a8ag",
+     "embedUrl": "https://www.mp4upload.com/embed-yd717ts4a8ag.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dynbrkLUAbvvazZWNKSOJUOEv3scWXfSBM-8swaP1HKL8fnvK_ETbhRQCL0kFC1kGvgtkbTB67ZIS4EVacSatCRgWFur6byUKB6Zw5zDnXwcbfpHXuNsIQ14j8OvfOxuBNINRnq",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dynbrkLUAbvvazZWNKSOJUOEv3scWXfSBM-8swaP1HKL8fnvK_ETbhRQCL0kFC1kGvgtkbTB67ZIS4EVacSatCRgWFur6byUKB6Zw5zDnXwcbfpHXuNsIQ14j8OvfOxuBNINRnq"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Pahlawan Dibangkitkan",
+   "duration": "24m",
+   "synopsis": "Arthur telah mengusir keputusasaan yang besar. Saat semua orang bertanya-tanya apakah Bencana Alam Besar telah berhenti, bulan mulai jatuh ke arah Bumi. Di saat yang sama, Kurono dan Joker berhadapan dengan kembaran mereka. Dan kemudian, “iblis terkuat” juga muncul.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/7dqvACBvU86ntHfFvJA58ee2onb.jpg",
+   "url": "https://www.mp4upload.com/embed-88qxtdkyvd74.html",
+   "embedUrl": "https://www.mp4upload.com/embed-88qxtdkyvd74.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/6f73-1773431791481.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/6f73-1773431791481.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/88qxtdkyvd74",
+     "embedUrl": "https://www.mp4upload.com/embed-88qxtdkyvd74.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/icdgxz9gqxt8",
+     "embedUrl": "https://www.mp4upload.com/embed-icdgxz9gqxt8.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzHTyQ-WL5FgjOokdfAHLZQezUHvzGhUiBxfOI9Wj1gG8_KfU5EpyiZlMzKWzZsd8Osh5CQ49CkPbBWJtOKZy-IBB2ov8FvB-s_2c85bCos5nF74Q0DUGtUGheshv76W-sQTd8",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzHTyQ-WL5FgjOokdfAHLZQezUHvzGhUiBxfOI9Wj1gG8_KfU5EpyiZlMzKWzZsd8Osh5CQ49CkPbBWJtOKZy-IBB2ov8FvB-s_2c85bCos5nF74Q0DUGtUGheshv76W-sQTd8"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Orang Suci yang putus asa",
+   "duration": "24m",
+   "synopsis": "Shinra dan Sho menghadapi Haumea di Adolla. Haumea percaya bahwa ketidaksadaran kolektif umat manusia menyimpan keinginan untuk mati. Dia membunuh Inca dan Sumire tepat di depan Shinra dan Sho. Saudara-saudara menolak kata-kata Haumea dan melancarkan serangan, tapi karena alasan tertentu pukulan mereka tidak sampai padanya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/urKtmAncwJTHGmkKaPqgrz2n9Zo.jpg",
+   "url": "https://www.mp4upload.com/embed-tzbeo4uxzkwe.html",
+   "embedUrl": "https://www.mp4upload.com/embed-tzbeo4uxzkwe.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/3a0b-1774034715800.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/3a0b-1774034715800.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/tzbeo4uxzkwe",
+     "embedUrl": "https://www.mp4upload.com/embed-tzbeo4uxzkwe.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/036331grz6v3",
+     "embedUrl": "https://www.mp4upload.com/embed-036331grz6v3.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/u9zc68f0s2jt",
+     "embedUrl": "https://www.mp4upload.com/embed-u9zc68f0s2jt.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzv4UJDXAxnkj5IwjFMbB_il7dl6cfZ5e0OW8g0LG3tB-YKnoNea8ZNY1PWezPMYXgKSQGAlS6RKvFH1188Niz0nsIQkN4-UCbs85RPIIjbLt9uH-GUL-UnOvbHcsiJsxwuchs",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzv4UJDXAxnkj5IwjFMbB_il7dl6cfZ5e0OW8g0LG3tB-YKnoNea8ZNY1PWezPMYXgKSQGAlS6RKvFH1188Niz0nsIQkN4-UCbs85RPIIjbLt9uH-GUL-UnOvbHcsiJsxwuchs"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Menjawab",
+   "duration": "24m",
+   "synopsis": "Kemarahan dan keputusasaan Shinra memicu transformasi bumi menjadi matahari kedua. Ketika harapan umat manusia terpenuhi, Haumea berdoa untuk kematiannya sendiri. Shinra menghadapinya dengan ekspresi setan, berniat membunuhnya. Kemudian, kilatan cahaya besar menyambar dari luar angkasa! Pertarungan antara orang suci (Haumea) dan pahlawan (Shinra) mencapai klimaksnya!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/dv0SboWloTlcLVxFsfeDWzgvTYw.jpg",
+   "url": "https://www.mp4upload.com/embed-90w4u58wq3qe.html",
+   "embedUrl": "https://www.mp4upload.com/embed-90w4u58wq3qe.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/4572-1774640395991.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/4572-1774640395991.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/90w4u58wq3qe",
+     "embedUrl": "https://www.mp4upload.com/embed-90w4u58wq3qe.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/x0ba33moaul6",
+     "embedUrl": "https://www.mp4upload.com/embed-x0ba33moaul6.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/px4we9lahaqs",
+     "embedUrl": "https://www.mp4upload.com/embed-px4we9lahaqs.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzPPOm-u8kQKTAnU5E_TWcRyVXYkXkpPbPxR_EWHyvvcqDfWlOqnQGuoRMfG9U_MxLn80Y4pn9e9JFI1MjqyK0d4SDjwsc_Zz2FkQsdu2fDVuGepWB4BkV8mq3LN_DiLljU20aq&origin=",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzPPOm-u8kQKTAnU5E_TWcRyVXYkXkpPbPxR_EWHyvvcqDfWlOqnQGuoRMfG9U_MxLn80Y4pn9e9JFI1MjqyK0d4SDjwsc_Zz2FkQsdu2fDVuGepWB4BkV8mq3LN_DiLljU20aq&origin="
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Kisah Pahlawan",
+   "duration": "24m",
+   "synopsis": "Shinra Bansho Man menghidupkan kembali dunia, menghidupkan kembali semua orang mati, dan sepertinya itulah yang terjadi. Namun dunia telah berubah. Shinra Bansho Man telah mengubah kematian menjadi sesuatu yang akrab dan bersahabat. Ketika dia mengatakan untuk menjalani hidup sepenuhnya, Haumea menolak dia dan dunia, dan mencoba untuk memilih keputusasaan lagi. Kemudian, Kematian muncul. Fantasi gelap yang membara yang dipimpin oleh api kini telah berakhir!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/7R3wSPk1uBblYts7weCOgX69ky4.jpg",
+   "url": "https://www.mp4upload.com/embed-odds5p2z1eho.html",
+   "embedUrl": "https://www.mp4upload.com/embed-odds5p2z1eho.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/3929-1775245001260.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/3929-1775245001260.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/odds5p2z1eho",
+     "embedUrl": "https://www.mp4upload.com/embed-odds5p2z1eho.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/y2tb8gwqdnnd",
+     "embedUrl": "https://www.mp4upload.com/embed-y2tb8gwqdnnd.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9wbmh4icgsx1",
+     "embedUrl": "https://www.mp4upload.com/embed-9wbmh4icgsx1.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyQWXx61ohlDPYgB-6bbNkEx4V0VxPVi13oOTaor9QqamUpI10oVVATngW8L4bomVtxaMe4EdbE5ix_5Ub4SKhnHrmD1H-uakunhs1Y2waA2lFI_9QXT5x1WWqjarQ6UX76Ybw&origin=",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyQWXx61ohlDPYgB-6bbNkEx4V0VxPVi13oOTaor9QqamUpI10oVVATngW8L4bomVtxaMe4EdbE5ix_5Ub4SKhnHrmD1H-uakunhs1Y2waA2lFI_9QXT5x1WWqjarQ6UX76Ybw&origin="
+    }
+   ]
+  }
+ ]
 }

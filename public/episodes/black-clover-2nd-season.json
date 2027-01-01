@@ -1,630 +1,630 @@
 {
-  "id": "black-clover-2nd-season",
-  "title": "Black Clover 2nd Season",
-  "total": 13,
-  "episodes": [
+ "id": "black-clover-2nd-season",
+ "title": "Black Clover 2nd Season",
+ "total": 13,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Asta dan Yuno",
+   "duration": "24m",
+   "synopsis": "Di dunia ini, semua orang bisa menggunakan sihir… dan di negeri bernama Kerajaan Semanggi, dua pemuda, Asta dan Yuno, berusaha menjadi Raja Penyihir, pengguna sihir terhebat. Asta dan Yuno ditinggalkan bersama di sebuah gereja di Hage, sebuah desa di daerah terpencil, dan hidup sebagai saudara sejak hari itu dan seterusnya. Namun entah kenapa, Asta tidak pernah mengembangkan kemampuan menggunakan sihir, bahkan ketika Yuno sudah menguasai sihir angin. Sekarang, akhirnya, anak laki-laki itu berusia lima belas tahun, usia di mana anak-anak bisa menerima buku sihir mereka sendiri. Asta memiliki harapan besar bahwa menerima grimoire-nya akan membangkitkan kemampuan terpendamnya dalam menggunakan sihir, tetapi ketika saatnya tiba…",
+   "thumbnail": "https://image.tmdb.org/t/p/original/iqfTpMZgkfNWCuJ5ARP9quFTfCy.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fff6f49b5-28c1-4ed3-beef-6e8b746570f8%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fff6f49b5-28c1-4ed3-beef-6e8b746570f8%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Asta dan Yuno",
-      "duration": "24m",
-      "synopsis": "Di dunia ini, semua orang bisa menggunakan sihir… dan di negeri bernama Kerajaan Semanggi, dua pemuda, Asta dan Yuno, berusaha menjadi Raja Penyihir, pengguna sihir terhebat. Asta dan Yuno ditinggalkan bersama di sebuah gereja di Hage, sebuah desa di daerah terpencil, dan hidup sebagai saudara sejak hari itu dan seterusnya. Namun entah kenapa, Asta tidak pernah mengembangkan kemampuan menggunakan sihir, bahkan ketika Yuno sudah menguasai sihir angin. Sekarang, akhirnya, anak laki-laki itu berusia lima belas tahun, usia di mana anak-anak bisa menerima buku sihir mereka sendiri. Asta memiliki harapan besar bahwa menerima grimoire-nya akan membangkitkan kemampuan terpendamnya dalam menggunakan sihir, tetapi ketika saatnya tiba…",
-      "thumbnail": "https://image.tmdb.org/t/p/original/iqfTpMZgkfNWCuJ5ARP9quFTfCy.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fff6f49b5-28c1-4ed3-beef-6e8b746570f8%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fff6f49b5-28c1-4ed3-beef-6e8b746570f8%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/ff6f49b5-28c1-4ed3-beef-6e8b746570f8/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fff6f49b5-28c1-4ed3-beef-6e8b746570f8%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/p8vcrmqikmoc",
-          "embedUrl": "https://www.mp4upload.com/embed-p8vcrmqikmoc.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tn61clrrromn",
-          "embedUrl": "https://www.mp4upload.com/embed-tn61clrrromn.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gjvg5hkxovq1",
-          "embedUrl": "https://www.mp4upload.com/embed-gjvg5hkxovq1.html"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/ff6f49b5-28c1-4ed3-beef-6e8b746570f8/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fff6f49b5-28c1-4ed3-beef-6e8b746570f8%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Sumpah Seorang Pemuda",
-      "duration": "24m",
-      "synopsis": "Grimoire yang diterima Yuno merupakan grimoire legendaris dengan semanggi berdaun empat. Seorang bandit bernama Revchi datang untuk mencurinya, dan Asta datang menyelamatkan Yuno.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/mgjnfc5WNJHqc1fcjs142i4FQoV.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe5225a4e-e7c8-4e2c-bce8-2e49846ae974%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe5225a4e-e7c8-4e2c-bce8-2e49846ae974%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/e5225a4e-e7c8-4e2c-bce8-2e49846ae974/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe5225a4e-e7c8-4e2c-bce8-2e49846ae974%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fxie8v9629ue",
-          "embedUrl": "https://www.mp4upload.com/embed-fxie8v9629ue.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/oy4baoz3dt39",
-          "embedUrl": "https://www.mp4upload.com/embed-oy4baoz3dt39.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/21rdxq9tbzi6",
-          "embedUrl": "https://www.mp4upload.com/embed-21rdxq9tbzi6.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/p8vcrmqikmoc",
+     "embedUrl": "https://www.mp4upload.com/embed-p8vcrmqikmoc.html"
     },
     {
-      "number": 3,
-      "title": "Penjaga Hitam",
-      "duration": "24m",
-      "synopsis": "Gerbang menuju dunia bawah akhirnya terbuka. Apa yang akan dilakukan para Ksatria Sihir?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/bKxeP8GVyZdhf2sDsfhIKgwGnXn.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F05051026-8b7a-4353-9f30-5eb233618844%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F05051026-8b7a-4353-9f30-5eb233618844%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/05051026-8b7a-4353-9f30-5eb233618844/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F05051026-8b7a-4353-9f30-5eb233618844%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/cynqnc5lgthv",
-          "embedUrl": "https://www.mp4upload.com/embed-cynqnc5lgthv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ivll20rcp6dy",
-          "embedUrl": "https://www.mp4upload.com/embed-ivll20rcp6dy.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nhhhd96omo90",
-          "embedUrl": "https://www.mp4upload.com/embed-nhhhd96omo90.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/tn61clrrromn",
+     "embedUrl": "https://www.mp4upload.com/embed-tn61clrrromn.html"
     },
     {
-      "number": 4,
-      "title": "Hari Pendamaian",
-      "duration": "24m",
-      "synopsis": "Nacht mengingat masa lalunya saat dia mencoba menyelesaikan pertarungannya dengan dua iblis tertinggi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/3D5oN0sUEvGGBuptDuBzaWQy8DG.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa08fe613-335c-459f-8fb5-6a1a029f54ab%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa08fe613-335c-459f-8fb5-6a1a029f54ab%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a08fe613-335c-459f-8fb5-6a1a029f54ab/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa08fe613-335c-459f-8fb5-6a1a029f54ab%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mcxnumqjm2iv",
-          "embedUrl": "https://www.mp4upload.com/embed-mcxnumqjm2iv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8usdtmlx2gyi",
-          "embedUrl": "https://www.mp4upload.com/embed-8usdtmlx2gyi.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3fej6prve9e2",
-          "embedUrl": "https://www.mp4upload.com/embed-3fej6prve9e2.html"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "Yang Tertinggi vs. Yang Terendah",
-      "duration": "24m",
-      "synopsis": "Dua Ksatria Sihir tak terduga muncul untuk berhadapan dengan Dante dari Triad Kegelapan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/vWcMBqXCkFfGc2ZDUJC6HRTvzY.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb53ee396-615c-4886-b476-a6f757759458%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb53ee396-615c-4886-b476-a6f757759458%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/b53ee396-615c-4886-b476-a6f757759458/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb53ee396-615c-4886-b476-a6f757759458%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2o90tskgolli",
-          "embedUrl": "https://www.mp4upload.com/embed-2o90tskgolli.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ww820a9lwsxv",
-          "embedUrl": "https://www.mp4upload.com/embed-ww820a9lwsxv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bwn52urpupbx",
-          "embedUrl": "https://www.mp4upload.com/embed-bwn52urpupbx.html"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Valkyrie Suci",
-      "duration": "24m",
-      "synopsis": "Noelle dan Vanica menjalani pertarungan terakhir mereka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/dmEAezUnzicY81pD2ID347T69Ku.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19345589-36c3-44e2-87a2-2e7341138bbd%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19345589-36c3-44e2-87a2-2e7341138bbd%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/19345589-36c3-44e2-87a2-2e7341138bbd/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19345589-36c3-44e2-87a2-2e7341138bbd%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/Uw7_66RaV",
-          "embedUrl": "https://player.abyssplayer.com/Uw7_66RaV"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/e405coia1ask",
-          "embedUrl": "https://www.mp4upload.com/embed-e405coia1ask.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8prc5x0upust",
-          "embedUrl": "https://www.mp4upload.com/embed-8prc5x0upust.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9zkf0uunj14z",
-          "embedUrl": "https://www.mp4upload.com/embed-9zkf0uunj14z.html"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Melampaui Keuletan",
-      "duration": "24m",
-      "synopsis": "Noelle dan Nozel akhirnya berhadapan dengan Megicula dan berusaha membalaskan dendam ibu mereka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/88PG5KGUJh1JmbfEftPkMq3CNNC.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3b82f5d9-acc9-4eda-a87a-87afacec868e%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3b82f5d9-acc9-4eda-a87a-87afacec868e%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/3b82f5d9-acc9-4eda-a87a-87afacec868e/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3b82f5d9-acc9-4eda-a87a-87afacec868e%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/wxa2VK2iV",
-          "embedUrl": "https://player.abyssplayer.com/wxa2VK2iV"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bcqhs5fbee96",
-          "embedUrl": "https://www.mp4upload.com/embed-bcqhs5fbee96.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/faybvfuio83y",
-          "embedUrl": "https://www.mp4upload.com/embed-faybvfuio83y.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/k4r9no2n0sdp",
-          "embedUrl": "https://www.mp4upload.com/embed-k4r9no2n0sdp.html"
-        },
-        {
-          "serverName": "Video",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxvcvQvqhti9umgBKD3QDBvaXdCWy3fMxsQDpD4C8vSMa0iOQQpvCJhxEdp-xXo15EJyNxkGRChlhOnHlTZqwmdfF0hAw1WMSz0RbcBdvsUTwWcVNsLaAp6ARe9ewCEQyhq9GXp",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxvcvQvqhti9umgBKD3QDBvaXdCWy3fMxsQDpD4C8vSMa0iOQQpvCJhxEdp-xXo15EJyNxkGRChlhOnHlTZqwmdfF0hAw1WMSz0RbcBdvsUTwWcVNsLaAp6ARe9ewCEQyhq9GXp"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Hati Iblis",
-      "duration": "24m",
-      "synopsis": "Yuri dan Langris berhadapan dengan Zenon dan Zenon mengingat masa lalunya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/cAmUPl9Xf1SoQyMfyoDTkIFJtFm.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F493292ab-97a6-4ff6-bca9-74255d9d1b95%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F493292ab-97a6-4ff6-bca9-74255d9d1b95%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/493292ab-97a6-4ff6-bca9-74255d9d1b95/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F493292ab-97a6-4ff6-bca9-74255d9d1b95%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/0zf9xbZ9x",
-          "embedUrl": "https://player.abyssplayer.com/0zf9xbZ9x"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/cawmm08v8g28",
-          "embedUrl": "https://www.mp4upload.com/embed-cawmm08v8g28.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/22kyb6b1a773",
-          "embedUrl": "https://www.mp4upload.com/embed-22kyb6b1a773.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mbpv979seexy",
-          "embedUrl": "https://www.mp4upload.com/embed-mbpv979seexy.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Yuno Grinberry semuanya",
-      "duration": "24m",
-      "synopsis": "Yuno menyelesaikan pertarungannya dengan Zenon.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/bwqFZHqtTh4Qxat8tzcNQEi1lsS.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd828ff15-0495-4742-a251-2457abf60e3b%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd828ff15-0495-4742-a251-2457abf60e3b%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/d828ff15-0495-4742-a251-2457abf60e3b/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd828ff15-0495-4742-a251-2457abf60e3b%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/HI4lwRbP8",
-          "embedUrl": "https://player.abyssplayer.com/HI4lwRbP8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n70bnkxn7o4j",
-          "embedUrl": "https://www.mp4upload.com/embed-n70bnkxn7o4j.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/k0wlt5cj69oe",
-          "embedUrl": "https://www.mp4upload.com/embed-k0wlt5cj69oe.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/j89tltisag8f",
-          "embedUrl": "https://www.mp4upload.com/embed-j89tltisag8f.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Tebasan yang Tidak Terpilih",
-      "duration": "24m",
-      "synopsis": "Gerbang menuju dunia bawah tingkat kedua terbuka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/8Y0ijXEJHt07JNf40Js4NDIJY0n.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fef875544-11c0-425c-ad25-9cd1eb1bf7ef%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fef875544-11c0-425c-ad25-9cd1eb1bf7ef%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/ef875544-11c0-425c-ad25-9cd1eb1bf7ef/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fef875544-11c0-425c-ad25-9cd1eb1bf7ef%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/qpyGjh-JZ",
-          "embedUrl": "https://player.abyssplayer.com/qpyGjh-JZ"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/csfgxjpnze75",
-          "embedUrl": "https://www.mp4upload.com/embed-csfgxjpnze75.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qfw3rp08sm13",
-          "embedUrl": "https://www.mp4upload.com/embed-qfw3rp08sm13.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rjrcp0kg9ij7",
-          "embedUrl": "https://www.mp4upload.com/embed-rjrcp0kg9ij7.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Mitra",
-      "duration": "24m",
-      "synopsis": "Asta dan kapten Pasukan Ksatria Sihir bertarung melawan Lucifero.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/1ahtH31FwCPZfcD7857EItW3ADe.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F694f02cf-870b-4a34-950d-7bdd46175878%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F694f02cf-870b-4a34-950d-7bdd46175878%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/694f02cf-870b-4a34-950d-7bdd46175878/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F694f02cf-870b-4a34-950d-7bdd46175878%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zju8zuk4uyit",
-          "embedUrl": "https://www.mp4upload.com/embed-zju8zuk4uyit.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/w01n6r6u51c4",
-          "embedUrl": "https://www.mp4upload.com/embed-w01n6r6u51c4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nrgqh2nrdm3m",
-          "embedUrl": "https://www.mp4upload.com/embed-nrgqh2nrdm3m.html"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Raja Iblis dan Anak Laki-Laki Tanpa Sihir",
-      "duration": "24m",
-      "synopsis": "Asta dan Liebe mengadakan pertarungan terakhir mereka dengan Lucifero.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/abRpstcEMF4gisg5Y52k43I06XG.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5c911274-dcea-4cdb-8ac6-d719fdd9175c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5c911274-dcea-4cdb-8ac6-d719fdd9175c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5c911274-dcea-4cdb-8ac6-d719fdd9175c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5c911274-dcea-4cdb-8ac6-d719fdd9175c%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/go2cRARlh",
-          "embedUrl": "https://player.abyssplayer.com/go2cRARlh"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2v1ksbp3m0r9",
-          "embedUrl": "https://www.mp4upload.com/embed-2v1ksbp3m0r9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9iaqtt8g96zm",
-          "embedUrl": "https://www.mp4upload.com/embed-9iaqtt8g96zm.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/p2ugxrslwl9d",
-          "embedUrl": "https://www.mp4upload.com/embed-p2ugxrslwl9d.html"
-        }
-      ]
-    },
-    {
-      "number": 13,
-      "title": "Deklarasi Akhir",
-      "duration": "24m",
-      "synopsis": "Pertarungan melawan iblis berakhir dan Asta membuat pengakuan yang sudah lama ditunggu-tunggu. Tapi kemudian...",
-      "thumbnail": "https://image.tmdb.org/t/p/original/jkZD4DupRV6Ou1C3e4llcCzICfI.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcd5c6b97-b9b0-4834-8c4a-64dbfe84e202%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcd5c6b97-b9b0-4834-8c4a-64dbfe84e202%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/cd5c6b97-b9b0-4834-8c4a-64dbfe84e202/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcd5c6b97-b9b0-4834-8c4a-64dbfe84e202%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/nWzpLfjOSN",
-          "embedUrl": "https://player.abyssplayer.com/nWzpLfjOSN"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3xp9t9bv5xt6",
-          "embedUrl": "https://www.mp4upload.com/embed-3xp9t9bv5xt6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zws0nhqao4y0",
-          "embedUrl": "https://www.mp4upload.com/embed-zws0nhqao4y0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/yvnlwuu009sl",
-          "embedUrl": "https://www.mp4upload.com/embed-yvnlwuu009sl.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gjvg5hkxovq1",
+     "embedUrl": "https://www.mp4upload.com/embed-gjvg5hkxovq1.html"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Sumpah Seorang Pemuda",
+   "duration": "24m",
+   "synopsis": "Grimoire yang diterima Yuno merupakan grimoire legendaris dengan semanggi berdaun empat. Seorang bandit bernama Revchi datang untuk mencurinya, dan Asta datang menyelamatkan Yuno.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/mgjnfc5WNJHqc1fcjs142i4FQoV.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe5225a4e-e7c8-4e2c-bce8-2e49846ae974%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe5225a4e-e7c8-4e2c-bce8-2e49846ae974%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/e5225a4e-e7c8-4e2c-bce8-2e49846ae974/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe5225a4e-e7c8-4e2c-bce8-2e49846ae974%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fxie8v9629ue",
+     "embedUrl": "https://www.mp4upload.com/embed-fxie8v9629ue.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/oy4baoz3dt39",
+     "embedUrl": "https://www.mp4upload.com/embed-oy4baoz3dt39.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/21rdxq9tbzi6",
+     "embedUrl": "https://www.mp4upload.com/embed-21rdxq9tbzi6.html"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Penjaga Hitam",
+   "duration": "24m",
+   "synopsis": "Gerbang menuju dunia bawah akhirnya terbuka. Apa yang akan dilakukan para Ksatria Sihir?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/bKxeP8GVyZdhf2sDsfhIKgwGnXn.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F05051026-8b7a-4353-9f30-5eb233618844%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F05051026-8b7a-4353-9f30-5eb233618844%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/05051026-8b7a-4353-9f30-5eb233618844/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F05051026-8b7a-4353-9f30-5eb233618844%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/cynqnc5lgthv",
+     "embedUrl": "https://www.mp4upload.com/embed-cynqnc5lgthv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ivll20rcp6dy",
+     "embedUrl": "https://www.mp4upload.com/embed-ivll20rcp6dy.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/nhhhd96omo90",
+     "embedUrl": "https://www.mp4upload.com/embed-nhhhd96omo90.html"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Hari Pendamaian",
+   "duration": "24m",
+   "synopsis": "Nacht mengingat masa lalunya saat dia mencoba menyelesaikan pertarungannya dengan dua iblis tertinggi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/3D5oN0sUEvGGBuptDuBzaWQy8DG.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa08fe613-335c-459f-8fb5-6a1a029f54ab%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa08fe613-335c-459f-8fb5-6a1a029f54ab%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a08fe613-335c-459f-8fb5-6a1a029f54ab/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa08fe613-335c-459f-8fb5-6a1a029f54ab%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/mcxnumqjm2iv",
+     "embedUrl": "https://www.mp4upload.com/embed-mcxnumqjm2iv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8usdtmlx2gyi",
+     "embedUrl": "https://www.mp4upload.com/embed-8usdtmlx2gyi.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3fej6prve9e2",
+     "embedUrl": "https://www.mp4upload.com/embed-3fej6prve9e2.html"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Yang Tertinggi vs. Yang Terendah",
+   "duration": "24m",
+   "synopsis": "Dua Ksatria Sihir tak terduga muncul untuk berhadapan dengan Dante dari Triad Kegelapan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/vWcMBqXCkFfGc2ZDUJC6HRTvzY.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb53ee396-615c-4886-b476-a6f757759458%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb53ee396-615c-4886-b476-a6f757759458%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/b53ee396-615c-4886-b476-a6f757759458/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb53ee396-615c-4886-b476-a6f757759458%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2o90tskgolli",
+     "embedUrl": "https://www.mp4upload.com/embed-2o90tskgolli.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ww820a9lwsxv",
+     "embedUrl": "https://www.mp4upload.com/embed-ww820a9lwsxv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bwn52urpupbx",
+     "embedUrl": "https://www.mp4upload.com/embed-bwn52urpupbx.html"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Valkyrie Suci",
+   "duration": "24m",
+   "synopsis": "Noelle dan Vanica menjalani pertarungan terakhir mereka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/dmEAezUnzicY81pD2ID347T69Ku.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19345589-36c3-44e2-87a2-2e7341138bbd%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19345589-36c3-44e2-87a2-2e7341138bbd%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/19345589-36c3-44e2-87a2-2e7341138bbd/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19345589-36c3-44e2-87a2-2e7341138bbd%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/Uw7_66RaV",
+     "embedUrl": "https://player.abyssplayer.com/Uw7_66RaV"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/e405coia1ask",
+     "embedUrl": "https://www.mp4upload.com/embed-e405coia1ask.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8prc5x0upust",
+     "embedUrl": "https://www.mp4upload.com/embed-8prc5x0upust.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9zkf0uunj14z",
+     "embedUrl": "https://www.mp4upload.com/embed-9zkf0uunj14z.html"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Melampaui Keuletan",
+   "duration": "24m",
+   "synopsis": "Noelle dan Nozel akhirnya berhadapan dengan Megicula dan berusaha membalaskan dendam ibu mereka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/88PG5KGUJh1JmbfEftPkMq3CNNC.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3b82f5d9-acc9-4eda-a87a-87afacec868e%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3b82f5d9-acc9-4eda-a87a-87afacec868e%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/3b82f5d9-acc9-4eda-a87a-87afacec868e/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3b82f5d9-acc9-4eda-a87a-87afacec868e%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/wxa2VK2iV",
+     "embedUrl": "https://player.abyssplayer.com/wxa2VK2iV"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bcqhs5fbee96",
+     "embedUrl": "https://www.mp4upload.com/embed-bcqhs5fbee96.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/faybvfuio83y",
+     "embedUrl": "https://www.mp4upload.com/embed-faybvfuio83y.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/k4r9no2n0sdp",
+     "embedUrl": "https://www.mp4upload.com/embed-k4r9no2n0sdp.html"
+    },
+    {
+     "serverName": "Video",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxvcvQvqhti9umgBKD3QDBvaXdCWy3fMxsQDpD4C8vSMa0iOQQpvCJhxEdp-xXo15EJyNxkGRChlhOnHlTZqwmdfF0hAw1WMSz0RbcBdvsUTwWcVNsLaAp6ARe9ewCEQyhq9GXp",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxvcvQvqhti9umgBKD3QDBvaXdCWy3fMxsQDpD4C8vSMa0iOQQpvCJhxEdp-xXo15EJyNxkGRChlhOnHlTZqwmdfF0hAw1WMSz0RbcBdvsUTwWcVNsLaAp6ARe9ewCEQyhq9GXp"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Hati Iblis",
+   "duration": "24m",
+   "synopsis": "Yuri dan Langris berhadapan dengan Zenon dan Zenon mengingat masa lalunya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/cAmUPl9Xf1SoQyMfyoDTkIFJtFm.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F493292ab-97a6-4ff6-bca9-74255d9d1b95%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F493292ab-97a6-4ff6-bca9-74255d9d1b95%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/493292ab-97a6-4ff6-bca9-74255d9d1b95/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F493292ab-97a6-4ff6-bca9-74255d9d1b95%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/0zf9xbZ9x",
+     "embedUrl": "https://player.abyssplayer.com/0zf9xbZ9x"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/cawmm08v8g28",
+     "embedUrl": "https://www.mp4upload.com/embed-cawmm08v8g28.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/22kyb6b1a773",
+     "embedUrl": "https://www.mp4upload.com/embed-22kyb6b1a773.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/mbpv979seexy",
+     "embedUrl": "https://www.mp4upload.com/embed-mbpv979seexy.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Yuno Grinberry semuanya",
+   "duration": "24m",
+   "synopsis": "Yuno menyelesaikan pertarungannya dengan Zenon.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/bwqFZHqtTh4Qxat8tzcNQEi1lsS.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd828ff15-0495-4742-a251-2457abf60e3b%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd828ff15-0495-4742-a251-2457abf60e3b%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/d828ff15-0495-4742-a251-2457abf60e3b/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd828ff15-0495-4742-a251-2457abf60e3b%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/HI4lwRbP8",
+     "embedUrl": "https://player.abyssplayer.com/HI4lwRbP8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n70bnkxn7o4j",
+     "embedUrl": "https://www.mp4upload.com/embed-n70bnkxn7o4j.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/k0wlt5cj69oe",
+     "embedUrl": "https://www.mp4upload.com/embed-k0wlt5cj69oe.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/j89tltisag8f",
+     "embedUrl": "https://www.mp4upload.com/embed-j89tltisag8f.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Tebasan yang Tidak Terpilih",
+   "duration": "24m",
+   "synopsis": "Gerbang menuju dunia bawah tingkat kedua terbuka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/8Y0ijXEJHt07JNf40Js4NDIJY0n.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fef875544-11c0-425c-ad25-9cd1eb1bf7ef%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fef875544-11c0-425c-ad25-9cd1eb1bf7ef%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/ef875544-11c0-425c-ad25-9cd1eb1bf7ef/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fef875544-11c0-425c-ad25-9cd1eb1bf7ef%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/qpyGjh-JZ",
+     "embedUrl": "https://player.abyssplayer.com/qpyGjh-JZ"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/csfgxjpnze75",
+     "embedUrl": "https://www.mp4upload.com/embed-csfgxjpnze75.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qfw3rp08sm13",
+     "embedUrl": "https://www.mp4upload.com/embed-qfw3rp08sm13.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rjrcp0kg9ij7",
+     "embedUrl": "https://www.mp4upload.com/embed-rjrcp0kg9ij7.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Mitra",
+   "duration": "24m",
+   "synopsis": "Asta dan kapten Pasukan Ksatria Sihir bertarung melawan Lucifero.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/1ahtH31FwCPZfcD7857EItW3ADe.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F694f02cf-870b-4a34-950d-7bdd46175878%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F694f02cf-870b-4a34-950d-7bdd46175878%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/694f02cf-870b-4a34-950d-7bdd46175878/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F694f02cf-870b-4a34-950d-7bdd46175878%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zju8zuk4uyit",
+     "embedUrl": "https://www.mp4upload.com/embed-zju8zuk4uyit.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/w01n6r6u51c4",
+     "embedUrl": "https://www.mp4upload.com/embed-w01n6r6u51c4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/nrgqh2nrdm3m",
+     "embedUrl": "https://www.mp4upload.com/embed-nrgqh2nrdm3m.html"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Raja Iblis dan Anak Laki-Laki Tanpa Sihir",
+   "duration": "24m",
+   "synopsis": "Asta dan Liebe mengadakan pertarungan terakhir mereka dengan Lucifero.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/abRpstcEMF4gisg5Y52k43I06XG.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5c911274-dcea-4cdb-8ac6-d719fdd9175c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5c911274-dcea-4cdb-8ac6-d719fdd9175c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5c911274-dcea-4cdb-8ac6-d719fdd9175c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5c911274-dcea-4cdb-8ac6-d719fdd9175c%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/go2cRARlh",
+     "embedUrl": "https://player.abyssplayer.com/go2cRARlh"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2v1ksbp3m0r9",
+     "embedUrl": "https://www.mp4upload.com/embed-2v1ksbp3m0r9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9iaqtt8g96zm",
+     "embedUrl": "https://www.mp4upload.com/embed-9iaqtt8g96zm.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/p2ugxrslwl9d",
+     "embedUrl": "https://www.mp4upload.com/embed-p2ugxrslwl9d.html"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Deklarasi Akhir",
+   "duration": "24m",
+   "synopsis": "Pertarungan melawan iblis berakhir dan Asta membuat pengakuan yang sudah lama ditunggu-tunggu. Tapi kemudian...",
+   "thumbnail": "https://image.tmdb.org/t/p/original/jkZD4DupRV6Ou1C3e4llcCzICfI.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcd5c6b97-b9b0-4834-8c4a-64dbfe84e202%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcd5c6b97-b9b0-4834-8c4a-64dbfe84e202%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/cd5c6b97-b9b0-4834-8c4a-64dbfe84e202/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcd5c6b97-b9b0-4834-8c4a-64dbfe84e202%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/nWzpLfjOSN",
+     "embedUrl": "https://player.abyssplayer.com/nWzpLfjOSN"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3xp9t9bv5xt6",
+     "embedUrl": "https://www.mp4upload.com/embed-3xp9t9bv5xt6.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zws0nhqao4y0",
+     "embedUrl": "https://www.mp4upload.com/embed-zws0nhqao4y0.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/yvnlwuu009sl",
+     "embedUrl": "https://www.mp4upload.com/embed-yvnlwuu009sl.html"
+    }
+   ]
+  }
+ ]
 }

@@ -1,627 +1,603 @@
 {
-  "id": "sayonara-lara",
-  "title": "Sayonara Lara",
-  "total": 12,
-  "episodes": [
+ "id": "sayonara-lara",
+ "title": "Sayonara Lara",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Putri Duyung Putri Lara",
+   "duration": "24m",
+   "synopsis": "Grace, penyihir yang diasingkan, memberi Lara, seorang putri duyung, ramuan yang mengubahnya menjadi manusia.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/3QodUhz0nD2zTRdB5MQfawavnKl.jpg",
+   "url": "https://www.mp4upload.com/embed-jzlkdkw28bcb.html",
+   "embedUrl": "https://www.mp4upload.com/embed-jzlkdkw28bcb.html",
+   "servers": [
     {
-      "number": 1.0,
-      "title": "Putri Duyung Putri Lara",
-      "duration": "24m",
-      "synopsis": "Grace, penyihir yang diasingkan, memberi Lara, seorang putri duyung, ramuan yang mengubahnya menjadi manusia.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/3QodUhz0nD2zTRdB5MQfawavnKl.jpg",
-      "url": "https://www.mp4upload.com/embed-jzlkdkw28bcb.html",
-      "embedUrl": "https://www.mp4upload.com/embed-jzlkdkw28bcb.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/video/2026/07/episode-154120-3c58788ee2030541.mp4",
-          "embedUrl": "https://storage.animekita.org/video/2026/07/episode-154120-3c58788ee2030541.mp4",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/jzlkdkw28bcb",
-          "embedUrl": "https://www.mp4upload.com/embed-jzlkdkw28bcb.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/ronwvk865dhu",
-          "embedUrl": "https://www.mp4upload.com/embed-ronwvk865dhu.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/obm8ewln1kcg",
-          "embedUrl": "https://www.mp4upload.com/embed-obm8ewln1kcg.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwY8jwkZCOLaonfY_YUVIfHHQ_S80bECqTaa8mhEQibGRCptxyDVgMUEQL5Avy95DiP7TzanDBIKI_pOEdcHSi916D8-7UzbwxXFP8UPTJr1w0fqUORhBpqQfPFeABpfk38hZk",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwY8jwkZCOLaonfY_YUVIfHHQ_S80bECqTaa8mhEQibGRCptxyDVgMUEQL5Avy95DiP7TzanDBIKI_pOEdcHSi916D8-7UzbwxXFP8UPTJr1w0fqUORhBpqQfPFeABpfk38hZk",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/video/2026/07/episode-154120-3c58788ee2030541.mp4",
+     "embedUrl": "https://storage.animekita.org/video/2026/07/episode-154120-3c58788ee2030541.mp4",
+     "bitrate": "",
+     "label": "720p HD"
     },
     {
-      "number": 2.0,
-      "title": "Berlari Melalui Shiga",
-      "duration": "24m",
-      "synopsis": "Lara terbangun di dunia manusia di Shiga dan bertemu Grace dalam bentuk ikan peliharaan, yang dipelihara oleh Mari.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/8rwFK9Lshh0StPRqVxiANXlgKnT.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F521d28ee-f0a6-4722-8bbe-e242304f8c52%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F521d28ee-f0a6-4722-8bbe-e242304f8c52%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/521d28ee-f0a6-4722-8bbe-e242304f8c52/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F521d28ee-f0a6-4722-8bbe-e242304f8c52%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/6oiq7055drqp",
-          "embedUrl": "https://www.mp4upload.com/embed-6oiq7055drqp.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/dand3edvlnis",
-          "embedUrl": "https://www.mp4upload.com/embed-dand3edvlnis.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/hcc2dlgfyvya",
-          "embedUrl": "https://www.mp4upload.com/embed-hcc2dlgfyvya.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx0rQmQRsrpFZVjnZ3DpPpLOTGit0MFP8iUMSliFukHolTew1C1Ydphjv3CkpR6Ni65vmMMXvD3wMmvmpC3U6nFSqmNOolWbHIVo3sYn9FVm2GjzGh705I0JPt_vwxjbqElcQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx0rQmQRsrpFZVjnZ3DpPpLOTGit0MFP8iUMSliFukHolTew1C1Ydphjv3CkpR6Ni65vmMMXvD3wMmvmpC3U6nFSqmNOolWbHIVo3sYn9FVm2GjzGh705I0JPt_vwxjbqElcQ",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/jzlkdkw28bcb",
+     "embedUrl": "https://www.mp4upload.com/embed-jzlkdkw28bcb.html",
+     "bitrate": "",
+     "label": "1080p FHD"
     },
     {
-      "number": 3.0,
-      "title": "Melihat ke Jauh dan Anda Kalah",
-      "duration": "24m",
-      "synopsis": "Lara penasaran dengan \"sekolah\", dan Mari melawan seniornya untuk berpartisipasi dalam turnamen tinju berikutnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/rvB4ZXgLnStEtmeAecH5kwzGvyY.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4253be67-7670-4300-9242-c3fca20d9fb8%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4253be67-7670-4300-9242-c3fca20d9fb8%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4253be67-7670-4300-9242-c3fca20d9fb8/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4253be67-7670-4300-9242-c3fca20d9fb8%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/lew7zli2h9o4",
-          "embedUrl": "https://www.mp4upload.com/embed-lew7zli2h9o4.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/tuioo9zmj7u8",
-          "embedUrl": "https://www.mp4upload.com/embed-tuioo9zmj7u8.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/a98gjm2jxygx",
-          "embedUrl": "https://www.mp4upload.com/embed-a98gjm2jxygx.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw3KJJB96uV8q0d3jwq41Afd8yGCTIfTC-Vx6r8i6IbYOg3NNvU8QX5c191n-Omi45a0ryef8hFjdu0qQzFuWf6fs1rI27FeaU8KOoqUvtR8HU_BW_D7c4mwyDpQEAEPPRZe4Y",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw3KJJB96uV8q0d3jwq41Afd8yGCTIfTC-Vx6r8i6IbYOg3NNvU8QX5c191n-Omi45a0ryef8hFjdu0qQzFuWf6fs1rI27FeaU8KOoqUvtR8HU_BW_D7c4mwyDpQEAEPPRZe4Y",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/ronwvk865dhu",
+     "embedUrl": "https://www.mp4upload.com/embed-ronwvk865dhu.html",
+     "bitrate": "",
+     "label": "720p HD"
     },
     {
-      "number": 4.0,
-      "title": "Sang Putri dan Pangeran",
-      "duration": "24m",
-      "synopsis": "Lara meyakinkan Mari untuk mengantarnya ke sekolah dan bertemu Himeka dan bertanya tentang \"pangeran\" nya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/45G1QmzIlqdPjUrBXn3rkO6dyT2.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1705bb6e-1542-49eb-a6bd-a057c687ebe1%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1705bb6e-1542-49eb-a6bd-a057c687ebe1%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/1705bb6e-1542-49eb-a6bd-a057c687ebe1/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1705bb6e-1542-49eb-a6bd-a057c687ebe1%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/29yc9kycpt0j",
-          "embedUrl": "https://www.mp4upload.com/embed-29yc9kycpt0j.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/yhbr68rjdnrc",
-          "embedUrl": "https://www.mp4upload.com/embed-yhbr68rjdnrc.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/2cibxgy0vb4e",
-          "embedUrl": "https://www.mp4upload.com/embed-2cibxgy0vb4e.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwe7mMmT4QPdvBvBmOlAZtsSJhUN4yFwu5bZN6zdElSh0S9WkuIVKDM-RP2hY9XFova7BUHFSTrFTmfFkI9sOcIZ7Thrix9dGM9akKOrDNcg0zuNMjJHUT0F41J0cfqsSqUYsOy",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwe7mMmT4QPdvBvBmOlAZtsSJhUN4yFwu5bZN6zdElSh0S9WkuIVKDM-RP2hY9XFova7BUHFSTrFTmfFkI9sOcIZ7Thrix9dGM9akKOrDNcg0zuNMjJHUT0F41J0cfqsSqUYsOy",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/obm8ewln1kcg",
+     "embedUrl": "https://www.mp4upload.com/embed-obm8ewln1kcg.html",
+     "label": "480p SD",
+     "bitrate": ""
     },
     {
-      "number": 5.0,
-      "title": "Saya Rela Mati Demi Kue!",
-      "duration": "24m",
-      "synopsis": "Lara dan Mari dipekerjakan di toko roti. Lara berjuang melawan tekanan pekerjaan dan menemukan pangerannya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/6T8x2SBmEvcxbOuZWP8ZNbf4dVL.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf60ce72-2120-4c10-b1ab-5fda9433ddf0%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf60ce72-2120-4c10-b1ab-5fda9433ddf0%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/cf60ce72-2120-4c10-b1ab-5fda9433ddf0/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf60ce72-2120-4c10-b1ab-5fda9433ddf0%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/qxi76j1jw9ix",
-          "embedUrl": "https://www.mp4upload.com/embed-qxi76j1jw9ix.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/4wmdy7q6ny6u",
-          "embedUrl": "https://www.mp4upload.com/embed-4wmdy7q6ny6u.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/tp5p8750kiug",
-          "embedUrl": "https://www.mp4upload.com/embed-tp5p8750kiug.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwluieTquhycr9r1nCKN1CwUy4G6H8cmaTPZ8D_h5stEgwB8k_AkVjnlO1E9DsWRG5pXImbtX3nNgFc4NtKJ5Lmhe66WFCE_dVUv2fsDOGFvkWaLH6Haei2HLJCvqvRYUH5Sg",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwluieTquhycr9r1nCKN1CwUy4G6H8cmaTPZ8D_h5stEgwB8k_AkVjnlO1E9DsWRG5pXImbtX3nNgFc4NtKJ5Lmhe66WFCE_dVUv2fsDOGFvkWaLH6Haei2HLJCvqvRYUH5Sg",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 6.0,
-      "title": "Cahaya yang Menyinariku",
-      "duration": "24m",
-      "synopsis": "Masa lalu Lisa dan Kota serta bagaimana mereka menjadi manusia terungkap.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/JVeiCNrMACXUvq3G7g20qJrQqT.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a150358-6357-42e4-8306-62cffe3e0d01%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a150358-6357-42e4-8306-62cffe3e0d01%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5a150358-6357-42e4-8306-62cffe3e0d01/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a150358-6357-42e4-8306-62cffe3e0d01%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/16amnxkpy9e4",
-          "embedUrl": "https://www.mp4upload.com/embed-16amnxkpy9e4.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/77jmk4v6ovqn",
-          "embedUrl": "https://www.mp4upload.com/embed-77jmk4v6ovqn.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/h11we9zb7zdr",
-          "embedUrl": "https://www.mp4upload.com/embed-h11we9zb7zdr.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwcLr30qgXL0-OtT-2MFVBCG5qQmxllHdPjMQfV3mTjdnmoDVZmW-qWnVReGvX9ONAsclsMcFPfrpK6SqitNQcF0XPr5jIwu4QW8Kl0N1VMjCha0uHVEpTpcAbbDP0hNDeg_4Q",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwcLr30qgXL0-OtT-2MFVBCG5qQmxllHdPjMQfV3mTjdnmoDVZmW-qWnVReGvX9ONAsclsMcFPfrpK6SqitNQcF0XPr5jIwu4QW8Kl0N1VMjCha0uHVEpTpcAbbDP0hNDeg_4Q",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 7.0,
-      "title": "Temui Aku di Biwako Terrace Sabtu jam 10",
-      "duration": "24m",
-      "synopsis": "Lara bertemu Luca, seorang anak laki-laki yang terlihat persis seperti pangeran yang pernah dicintainya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/kVDqW9owcq3r7SqMMEpi4s4jInj.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1c684b47-b138-4154-b740-97ce0dff9ffa%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1c684b47-b138-4154-b740-97ce0dff9ffa%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/1c684b47-b138-4154-b740-97ce0dff9ffa/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1c684b47-b138-4154-b740-97ce0dff9ffa%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/d9o6dl400a7s",
-          "embedUrl": "https://www.mp4upload.com/embed-d9o6dl400a7s.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/677wf6rfex57",
-          "embedUrl": "https://www.mp4upload.com/embed-677wf6rfex57.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/9iagk9vjycm6",
-          "embedUrl": "https://www.mp4upload.com/embed-9iagk9vjycm6.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyxen6oY4E8Kp1n7hSGEJNa5G-7g0cG1aPQLjBbZziezo-Eu8GQAqJIrF3oFPq-cuNREiApj_O2YszB3gmwgaYQU6zI9MJL4xox0JvvBamdPVEMinjj2aiaos0TgJzrrlyaC8g",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyxen6oY4E8Kp1n7hSGEJNa5G-7g0cG1aPQLjBbZziezo-Eu8GQAqJIrF3oFPq-cuNREiApj_O2YszB3gmwgaYQU6zI9MJL4xox0JvvBamdPVEMinjj2aiaos0TgJzrrlyaC8g",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 8.0,
-      "title": "Malam Pertandingan Final",
-      "duration": "24m",
-      "synopsis": "Menjelang final turnamen tinju, Mari menyadari bahwa dia hanya punya sedikit waktu tersisa untuk Lara. Saat Mari bertemu Lisa, Lara mulai merasa tidak enak badan karena waktunya hampir habis.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/p5UjeKi73R6Tzx85oX5szi9E4IN.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F54bd1de1-1c0a-4f3b-95bc-438d43461012%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F54bd1de1-1c0a-4f3b-95bc-438d43461012%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/54bd1de1-1c0a-4f3b-95bc-438d43461012/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F54bd1de1-1c0a-4f3b-95bc-438d43461012%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/o5bo5rjnbrmy",
-          "embedUrl": "https://www.mp4upload.com/embed-o5bo5rjnbrmy.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/62g5che058od",
-          "embedUrl": "https://www.mp4upload.com/embed-62g5che058od.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/rwmaeuo8s72s",
-          "embedUrl": "https://www.mp4upload.com/embed-rwmaeuo8s72s.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzqoJaQy4QO-eBM6bTl7SCeCHf5bqmmnIdToo28LpuirL1z2-QjfsdovFYbW9DWKDogMuifnuZc4Yk5ExVH0fetIUx3rAGrCNRHRyov05sAHvrvGX89PcQ8Xb2752vQHxsefW4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzqoJaQy4QO-eBM6bTl7SCeCHf5bqmmnIdToo28LpuirL1z2-QjfsdovFYbW9DWKDogMuifnuZc4Yk5ExVH0fetIUx3rAGrCNRHRyov05sAHvrvGX89PcQ8Xb2752vQHxsefW4",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 9.0,
-      "title": "Cinta sejati",
-      "duration": "24m",
-      "synopsis": "Lara merasakan tekanan untuk menemukan cinta sejati saat sihir penyihir hampir habis. Apakah Luca orangnya?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/jHZBAJYDteyOjMVtsqWNc563kor.jpg",
-      "url": "https://www.mp4upload.com/embed-i99bgc3u5nhe.html",
-      "embedUrl": "https://www.mp4upload.com/embed-i99bgc3u5nhe.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/9yobqcvghj7q",
-          "embedUrl": "https://www.mp4upload.com/embed-9yobqcvghj7q.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/9c7b5dut7s5n",
-          "embedUrl": "https://www.mp4upload.com/embed-9c7b5dut7s5n.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/i99bgc3u5nhe",
-          "embedUrl": "https://www.mp4upload.com/embed-i99bgc3u5nhe.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyfeBDV8qNQMCg4eoIkS08Chf5SWxVLAipl98oTGuJLTtEK-__A4diWYtV2jVp3riI3cAsrJ7aqv6C2VPfI-ueP9lr0TSJxA43ottAGdi0dp4d6hyfAhjCIVTnaZYIyL03tboAc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyfeBDV8qNQMCg4eoIkS08Chf5SWxVLAipl98oTGuJLTtEK-__A4diWYtV2jVp3riI3cAsrJ7aqv6C2VPfI-ueP9lr0TSJxA43ottAGdi0dp4d6hyfAhjCIVTnaZYIyL03tboAc",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 10.0,
-      "title": "Putri Dengan Pisau",
-      "duration": "24m",
-      "synopsis": "Keluarga Lara mulai terbangun saat sihir penyihirnya hilang. Mereka sangat membutuhkan cahaya Lara.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/bsrIvaUyuQo4qkxxa0IFRgNLL3O.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fadb50726-2b26-4cf8-ad57-fd3006a43c67%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fadb50726-2b26-4cf8-ad57-fd3006a43c67%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/adb50726-2b26-4cf8-ad57-fd3006a43c67/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fadb50726-2b26-4cf8-ad57-fd3006a43c67%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/hxtuanmykulq",
-          "embedUrl": "https://www.mp4upload.com/embed-hxtuanmykulq.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/llbcec4ecv0x",
-          "embedUrl": "https://www.mp4upload.com/embed-llbcec4ecv0x.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/3tlmv96zdvkg",
-          "embedUrl": "https://www.mp4upload.com/embed-3tlmv96zdvkg.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dykQkEcwcf_Lt8-YN7wCZqoP7yFOdbD64kw1EQLhO9dLoO4x1hft0K4l2C_eITskblABZroHysLxV1p5Xh9lWUfHk0E8OX6U1v06elRPjGLZqUroJU2jnMfAwPedhjLIvxhln4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dykQkEcwcf_Lt8-YN7wCZqoP7yFOdbD64kw1EQLhO9dLoO4x1hft0K4l2C_eITskblABZroHysLxV1p5Xh9lWUfHk0E8OX6U1v06elRPjGLZqUroJU2jnMfAwPedhjLIvxhln4",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 11.0,
-      "title": "Anugerah sang Penyihir",
-      "duration": "24m",
-      "synopsis": "Grace dan saudara kembarnya Rigmor pernah berbagi mimpi. Namun mimpi itu membuat Rowan menciptakan undang-undang yang ketat.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/lizYPLiNhZblIMhUg1KIzGsACOh.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbbc7fbb8-440b-49e2-9e4e-33975b7c4daf%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbbc7fbb8-440b-49e2-9e4e-33975b7c4daf%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/bbc7fbb8-440b-49e2-9e4e-33975b7c4daf/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbbc7fbb8-440b-49e2-9e4e-33975b7c4daf%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/djyx7us67eee",
-          "embedUrl": "https://www.mp4upload.com/embed-djyx7us67eee.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/cef25ococaua",
-          "embedUrl": "https://www.mp4upload.com/embed-cef25ococaua.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/ywbi2g21ql6g",
-          "embedUrl": "https://www.mp4upload.com/embed-ywbi2g21ql6g.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxaW81Xt_Rs_OjVJgCLGy1ZykVZW-ZmjizEnl_ikSx59PH7IykToxlzZfmQF31MjA1cfo8R2xSb8QNKnDfJuzGN6gQbsJryGPWlBkBT4OBXdl3rDyo5_1aD6MRWY62Qzi0ATRvC",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxaW81Xt_Rs_OjVJgCLGy1ZykVZW-ZmjizEnl_ikSx59PH7IykToxlzZfmQF31MjA1cfo8R2xSb8QNKnDfJuzGN6gQbsJryGPWlBkBT4OBXdl3rDyo5_1aD6MRWY62Qzi0ATRvC",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 12.0,
-      "title": "Selamat tinggal, Lara",
-      "duration": "24m",
-      "synopsis": "Lara harus menembus orang yang dicintainya. Satu-satunya yang terlintas dalam pikiran adalah Mari.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/3zsPBBzLOdZ4psiCptzJyw5ydM8.jpg",
-      "url": "https://www.mp4upload.com/embed-31y4py7qn5lj.html",
-      "embedUrl": "https://www.mp4upload.com/embed-31y4py7qn5lj.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "url": "https://playernontonku.my.id/e/8hbtpz22ujr3",
-          "embedUrl": "https://playernontonku.my.id/e/8hbtpz22ujr3",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "url": "https://playernontonku.my.id/e/fnekqpr2by52",
-          "embedUrl": "https://playernontonku.my.id/e/fnekqpr2by52",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "url": "https://playernontonku.my.id/e/2t4h8li4ddxv",
-          "embedUrl": "https://playernontonku.my.id/e/2t4h8li4ddxv",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/31y4py7qn5lj",
-          "embedUrl": "https://www.mp4upload.com/embed-31y4py7qn5lj.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/ret7dihulblv",
-          "embedUrl": "https://www.mp4upload.com/embed-ret7dihulblv.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/h3u96wxemo9k",
-          "embedUrl": "https://www.mp4upload.com/embed-h3u96wxemo9k.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyvDc2s1rp2dFs1VEs6AgNlPvYI0DqnsEi8p4kYOwOzv9gib1V2YnZ7GBFPlZjRUmc_pjNYrdB7XedZJuusl8k0-R-1OguL1o3dCN6nvwsdo5aeMkNmCvpGsLk0WLvi1HSH1rCw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyvDc2s1rp2dFs1VEs6AgNlPvYI0DqnsEi8p4kYOwOzv9gib1V2YnZ7GBFPlZjRUmc_pjNYrdB7XedZJuusl8k0-R-1OguL1o3dCN6nvwsdo5aeMkNmCvpGsLk0WLvi1HSH1rCw",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwY8jwkZCOLaonfY_YUVIfHHQ_S80bECqTaa8mhEQibGRCptxyDVgMUEQL5Avy95DiP7TzanDBIKI_pOEdcHSi916D8-7UzbwxXFP8UPTJr1w0fqUORhBpqQfPFeABpfk38hZk",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwY8jwkZCOLaonfY_YUVIfHHQ_S80bECqTaa8mhEQibGRCptxyDVgMUEQL5Avy95DiP7TzanDBIKI_pOEdcHSi916D8-7UzbwxXFP8UPTJr1w0fqUORhBpqQfPFeABpfk38hZk",
+     "bitrate": "",
+     "label": "720p HD"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Berlari Melalui Shiga",
+   "duration": "24m",
+   "synopsis": "Lara terbangun di dunia manusia di Shiga dan bertemu Grace dalam bentuk ikan peliharaan, yang dipelihara oleh Mari.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/8rwFK9Lshh0StPRqVxiANXlgKnT.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F521d28ee-f0a6-4722-8bbe-e242304f8c52%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F521d28ee-f0a6-4722-8bbe-e242304f8c52%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/521d28ee-f0a6-4722-8bbe-e242304f8c52/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F521d28ee-f0a6-4722-8bbe-e242304f8c52%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/6oiq7055drqp",
+     "embedUrl": "https://www.mp4upload.com/embed-6oiq7055drqp.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/dand3edvlnis",
+     "embedUrl": "https://www.mp4upload.com/embed-dand3edvlnis.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/hcc2dlgfyvya",
+     "embedUrl": "https://www.mp4upload.com/embed-hcc2dlgfyvya.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx0rQmQRsrpFZVjnZ3DpPpLOTGit0MFP8iUMSliFukHolTew1C1Ydphjv3CkpR6Ni65vmMMXvD3wMmvmpC3U6nFSqmNOolWbHIVo3sYn9FVm2GjzGh705I0JPt_vwxjbqElcQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx0rQmQRsrpFZVjnZ3DpPpLOTGit0MFP8iUMSliFukHolTew1C1Ydphjv3CkpR6Ni65vmMMXvD3wMmvmpC3U6nFSqmNOolWbHIVo3sYn9FVm2GjzGh705I0JPt_vwxjbqElcQ",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Melihat ke Jauh dan Anda Kalah",
+   "duration": "24m",
+   "synopsis": "Lara penasaran dengan \"sekolah\", dan Mari melawan seniornya untuk berpartisipasi dalam turnamen tinju berikutnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/rvB4ZXgLnStEtmeAecH5kwzGvyY.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4253be67-7670-4300-9242-c3fca20d9fb8%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4253be67-7670-4300-9242-c3fca20d9fb8%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4253be67-7670-4300-9242-c3fca20d9fb8/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4253be67-7670-4300-9242-c3fca20d9fb8%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/lew7zli2h9o4",
+     "embedUrl": "https://www.mp4upload.com/embed-lew7zli2h9o4.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/tuioo9zmj7u8",
+     "embedUrl": "https://www.mp4upload.com/embed-tuioo9zmj7u8.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/a98gjm2jxygx",
+     "embedUrl": "https://www.mp4upload.com/embed-a98gjm2jxygx.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw3KJJB96uV8q0d3jwq41Afd8yGCTIfTC-Vx6r8i6IbYOg3NNvU8QX5c191n-Omi45a0ryef8hFjdu0qQzFuWf6fs1rI27FeaU8KOoqUvtR8HU_BW_D7c4mwyDpQEAEPPRZe4Y",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw3KJJB96uV8q0d3jwq41Afd8yGCTIfTC-Vx6r8i6IbYOg3NNvU8QX5c191n-Omi45a0ryef8hFjdu0qQzFuWf6fs1rI27FeaU8KOoqUvtR8HU_BW_D7c4mwyDpQEAEPPRZe4Y",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Sang Putri dan Pangeran",
+   "duration": "24m",
+   "synopsis": "Lara meyakinkan Mari untuk mengantarnya ke sekolah dan bertemu Himeka dan bertanya tentang \"pangeran\" nya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/45G1QmzIlqdPjUrBXn3rkO6dyT2.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1705bb6e-1542-49eb-a6bd-a057c687ebe1%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1705bb6e-1542-49eb-a6bd-a057c687ebe1%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/1705bb6e-1542-49eb-a6bd-a057c687ebe1/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1705bb6e-1542-49eb-a6bd-a057c687ebe1%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/29yc9kycpt0j",
+     "embedUrl": "https://www.mp4upload.com/embed-29yc9kycpt0j.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/yhbr68rjdnrc",
+     "embedUrl": "https://www.mp4upload.com/embed-yhbr68rjdnrc.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/2cibxgy0vb4e",
+     "embedUrl": "https://www.mp4upload.com/embed-2cibxgy0vb4e.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwe7mMmT4QPdvBvBmOlAZtsSJhUN4yFwu5bZN6zdElSh0S9WkuIVKDM-RP2hY9XFova7BUHFSTrFTmfFkI9sOcIZ7Thrix9dGM9akKOrDNcg0zuNMjJHUT0F41J0cfqsSqUYsOy",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwe7mMmT4QPdvBvBmOlAZtsSJhUN4yFwu5bZN6zdElSh0S9WkuIVKDM-RP2hY9XFova7BUHFSTrFTmfFkI9sOcIZ7Thrix9dGM9akKOrDNcg0zuNMjJHUT0F41J0cfqsSqUYsOy",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Saya Rela Mati Demi Kue!",
+   "duration": "24m",
+   "synopsis": "Lara dan Mari dipekerjakan di toko roti. Lara berjuang melawan tekanan pekerjaan dan menemukan pangerannya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/6T8x2SBmEvcxbOuZWP8ZNbf4dVL.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf60ce72-2120-4c10-b1ab-5fda9433ddf0%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf60ce72-2120-4c10-b1ab-5fda9433ddf0%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/cf60ce72-2120-4c10-b1ab-5fda9433ddf0/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf60ce72-2120-4c10-b1ab-5fda9433ddf0%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/qxi76j1jw9ix",
+     "embedUrl": "https://www.mp4upload.com/embed-qxi76j1jw9ix.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/4wmdy7q6ny6u",
+     "embedUrl": "https://www.mp4upload.com/embed-4wmdy7q6ny6u.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/tp5p8750kiug",
+     "embedUrl": "https://www.mp4upload.com/embed-tp5p8750kiug.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwluieTquhycr9r1nCKN1CwUy4G6H8cmaTPZ8D_h5stEgwB8k_AkVjnlO1E9DsWRG5pXImbtX3nNgFc4NtKJ5Lmhe66WFCE_dVUv2fsDOGFvkWaLH6Haei2HLJCvqvRYUH5Sg",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwluieTquhycr9r1nCKN1CwUy4G6H8cmaTPZ8D_h5stEgwB8k_AkVjnlO1E9DsWRG5pXImbtX3nNgFc4NtKJ5Lmhe66WFCE_dVUv2fsDOGFvkWaLH6Haei2HLJCvqvRYUH5Sg",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Cahaya yang Menyinariku",
+   "duration": "24m",
+   "synopsis": "Masa lalu Lisa dan Kota serta bagaimana mereka menjadi manusia terungkap.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/JVeiCNrMACXUvq3G7g20qJrQqT.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a150358-6357-42e4-8306-62cffe3e0d01%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a150358-6357-42e4-8306-62cffe3e0d01%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5a150358-6357-42e4-8306-62cffe3e0d01/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a150358-6357-42e4-8306-62cffe3e0d01%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/16amnxkpy9e4",
+     "embedUrl": "https://www.mp4upload.com/embed-16amnxkpy9e4.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/77jmk4v6ovqn",
+     "embedUrl": "https://www.mp4upload.com/embed-77jmk4v6ovqn.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/h11we9zb7zdr",
+     "embedUrl": "https://www.mp4upload.com/embed-h11we9zb7zdr.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwcLr30qgXL0-OtT-2MFVBCG5qQmxllHdPjMQfV3mTjdnmoDVZmW-qWnVReGvX9ONAsclsMcFPfrpK6SqitNQcF0XPr5jIwu4QW8Kl0N1VMjCha0uHVEpTpcAbbDP0hNDeg_4Q",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwcLr30qgXL0-OtT-2MFVBCG5qQmxllHdPjMQfV3mTjdnmoDVZmW-qWnVReGvX9ONAsclsMcFPfrpK6SqitNQcF0XPr5jIwu4QW8Kl0N1VMjCha0uHVEpTpcAbbDP0hNDeg_4Q",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Temui Aku di Biwako Terrace Sabtu jam 10",
+   "duration": "24m",
+   "synopsis": "Lara bertemu Luca, seorang anak laki-laki yang terlihat persis seperti pangeran yang pernah dicintainya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/kVDqW9owcq3r7SqMMEpi4s4jInj.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1c684b47-b138-4154-b740-97ce0dff9ffa%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1c684b47-b138-4154-b740-97ce0dff9ffa%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/1c684b47-b138-4154-b740-97ce0dff9ffa/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1c684b47-b138-4154-b740-97ce0dff9ffa%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/d9o6dl400a7s",
+     "embedUrl": "https://www.mp4upload.com/embed-d9o6dl400a7s.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/677wf6rfex57",
+     "embedUrl": "https://www.mp4upload.com/embed-677wf6rfex57.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/9iagk9vjycm6",
+     "embedUrl": "https://www.mp4upload.com/embed-9iagk9vjycm6.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyxen6oY4E8Kp1n7hSGEJNa5G-7g0cG1aPQLjBbZziezo-Eu8GQAqJIrF3oFPq-cuNREiApj_O2YszB3gmwgaYQU6zI9MJL4xox0JvvBamdPVEMinjj2aiaos0TgJzrrlyaC8g",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyxen6oY4E8Kp1n7hSGEJNa5G-7g0cG1aPQLjBbZziezo-Eu8GQAqJIrF3oFPq-cuNREiApj_O2YszB3gmwgaYQU6zI9MJL4xox0JvvBamdPVEMinjj2aiaos0TgJzrrlyaC8g",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Malam Pertandingan Final",
+   "duration": "24m",
+   "synopsis": "Menjelang final turnamen tinju, Mari menyadari bahwa dia hanya punya sedikit waktu tersisa untuk Lara. Saat Mari bertemu Lisa, Lara mulai merasa tidak enak badan karena waktunya hampir habis.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/p5UjeKi73R6Tzx85oX5szi9E4IN.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F54bd1de1-1c0a-4f3b-95bc-438d43461012%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F54bd1de1-1c0a-4f3b-95bc-438d43461012%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/54bd1de1-1c0a-4f3b-95bc-438d43461012/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F54bd1de1-1c0a-4f3b-95bc-438d43461012%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/o5bo5rjnbrmy",
+     "embedUrl": "https://www.mp4upload.com/embed-o5bo5rjnbrmy.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/62g5che058od",
+     "embedUrl": "https://www.mp4upload.com/embed-62g5che058od.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/rwmaeuo8s72s",
+     "embedUrl": "https://www.mp4upload.com/embed-rwmaeuo8s72s.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzqoJaQy4QO-eBM6bTl7SCeCHf5bqmmnIdToo28LpuirL1z2-QjfsdovFYbW9DWKDogMuifnuZc4Yk5ExVH0fetIUx3rAGrCNRHRyov05sAHvrvGX89PcQ8Xb2752vQHxsefW4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzqoJaQy4QO-eBM6bTl7SCeCHf5bqmmnIdToo28LpuirL1z2-QjfsdovFYbW9DWKDogMuifnuZc4Yk5ExVH0fetIUx3rAGrCNRHRyov05sAHvrvGX89PcQ8Xb2752vQHxsefW4",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Cinta sejati",
+   "duration": "24m",
+   "synopsis": "Lara merasakan tekanan untuk menemukan cinta sejati saat sihir penyihir hampir habis. Apakah Luca orangnya?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/jHZBAJYDteyOjMVtsqWNc563kor.jpg",
+   "url": "https://www.mp4upload.com/embed-i99bgc3u5nhe.html",
+   "embedUrl": "https://www.mp4upload.com/embed-i99bgc3u5nhe.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/9yobqcvghj7q",
+     "embedUrl": "https://www.mp4upload.com/embed-9yobqcvghj7q.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/9c7b5dut7s5n",
+     "embedUrl": "https://www.mp4upload.com/embed-9c7b5dut7s5n.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/i99bgc3u5nhe",
+     "embedUrl": "https://www.mp4upload.com/embed-i99bgc3u5nhe.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyfeBDV8qNQMCg4eoIkS08Chf5SWxVLAipl98oTGuJLTtEK-__A4diWYtV2jVp3riI3cAsrJ7aqv6C2VPfI-ueP9lr0TSJxA43ottAGdi0dp4d6hyfAhjCIVTnaZYIyL03tboAc",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyfeBDV8qNQMCg4eoIkS08Chf5SWxVLAipl98oTGuJLTtEK-__A4diWYtV2jVp3riI3cAsrJ7aqv6C2VPfI-ueP9lr0TSJxA43ottAGdi0dp4d6hyfAhjCIVTnaZYIyL03tboAc",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Putri Dengan Pisau",
+   "duration": "24m",
+   "synopsis": "Keluarga Lara mulai terbangun saat sihir penyihirnya hilang. Mereka sangat membutuhkan cahaya Lara.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/bsrIvaUyuQo4qkxxa0IFRgNLL3O.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fadb50726-2b26-4cf8-ad57-fd3006a43c67%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fadb50726-2b26-4cf8-ad57-fd3006a43c67%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/adb50726-2b26-4cf8-ad57-fd3006a43c67/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fadb50726-2b26-4cf8-ad57-fd3006a43c67%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/hxtuanmykulq",
+     "embedUrl": "https://www.mp4upload.com/embed-hxtuanmykulq.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/llbcec4ecv0x",
+     "embedUrl": "https://www.mp4upload.com/embed-llbcec4ecv0x.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/3tlmv96zdvkg",
+     "embedUrl": "https://www.mp4upload.com/embed-3tlmv96zdvkg.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dykQkEcwcf_Lt8-YN7wCZqoP7yFOdbD64kw1EQLhO9dLoO4x1hft0K4l2C_eITskblABZroHysLxV1p5Xh9lWUfHk0E8OX6U1v06elRPjGLZqUroJU2jnMfAwPedhjLIvxhln4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dykQkEcwcf_Lt8-YN7wCZqoP7yFOdbD64kw1EQLhO9dLoO4x1hft0K4l2C_eITskblABZroHysLxV1p5Xh9lWUfHk0E8OX6U1v06elRPjGLZqUroJU2jnMfAwPedhjLIvxhln4",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Anugerah sang Penyihir",
+   "duration": "24m",
+   "synopsis": "Grace dan saudara kembarnya Rigmor pernah berbagi mimpi. Namun mimpi itu membuat Rowan menciptakan undang-undang yang ketat.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/lizYPLiNhZblIMhUg1KIzGsACOh.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbbc7fbb8-440b-49e2-9e4e-33975b7c4daf%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbbc7fbb8-440b-49e2-9e4e-33975b7c4daf%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/bbc7fbb8-440b-49e2-9e4e-33975b7c4daf/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbbc7fbb8-440b-49e2-9e4e-33975b7c4daf%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/djyx7us67eee",
+     "embedUrl": "https://www.mp4upload.com/embed-djyx7us67eee.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/cef25ococaua",
+     "embedUrl": "https://www.mp4upload.com/embed-cef25ococaua.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/ywbi2g21ql6g",
+     "embedUrl": "https://www.mp4upload.com/embed-ywbi2g21ql6g.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxaW81Xt_Rs_OjVJgCLGy1ZykVZW-ZmjizEnl_ikSx59PH7IykToxlzZfmQF31MjA1cfo8R2xSb8QNKnDfJuzGN6gQbsJryGPWlBkBT4OBXdl3rDyo5_1aD6MRWY62Qzi0ATRvC",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxaW81Xt_Rs_OjVJgCLGy1ZykVZW-ZmjizEnl_ikSx59PH7IykToxlzZfmQF31MjA1cfo8R2xSb8QNKnDfJuzGN6gQbsJryGPWlBkBT4OBXdl3rDyo5_1aD6MRWY62Qzi0ATRvC",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Selamat tinggal, Lara",
+   "duration": "24m",
+   "synopsis": "Lara harus menembus orang yang dicintainya. Satu-satunya yang terlintas dalam pikiran adalah Mari.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/3zsPBBzLOdZ4psiCptzJyw5ydM8.jpg",
+   "url": "https://www.mp4upload.com/embed-31y4py7qn5lj.html",
+   "embedUrl": "https://www.mp4upload.com/embed-31y4py7qn5lj.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/31y4py7qn5lj",
+     "embedUrl": "https://www.mp4upload.com/embed-31y4py7qn5lj.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/ret7dihulblv",
+     "embedUrl": "https://www.mp4upload.com/embed-ret7dihulblv.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/h3u96wxemo9k",
+     "embedUrl": "https://www.mp4upload.com/embed-h3u96wxemo9k.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyvDc2s1rp2dFs1VEs6AgNlPvYI0DqnsEi8p4kYOwOzv9gib1V2YnZ7GBFPlZjRUmc_pjNYrdB7XedZJuusl8k0-R-1OguL1o3dCN6nvwsdo5aeMkNmCvpGsLk0WLvi1HSH1rCw",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyvDc2s1rp2dFs1VEs6AgNlPvYI0DqnsEi8p4kYOwOzv9gib1V2YnZ7GBFPlZjRUmc_pjNYrdB7XedZJuusl8k0-R-1OguL1o3dCN6nvwsdo5aeMkNmCvpGsLk0WLvi1HSH1rCw",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  }
+ ]
 }

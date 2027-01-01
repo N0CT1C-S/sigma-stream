@@ -1,627 +1,611 @@
 {
-  "id": "tai-ari-deshita-ojousama-wa-kakutou-game-nante-shinai",
-  "title": "Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai",
-  "total": 12,
-  "episodes": [
+ "id": "tai-ari-deshita-ojousama-wa-kakutou-game-nante-shinai",
+ "title": "Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Saya Selesai Dengan Game Pertarungan",
+   "duration": "24m",
+   "synopsis": "Aya pergi ke sekolah berasrama untuk menjadi seorang wanita muda yang baik, hanya untuk menemukan permainan idola sekolah secara rahasia.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/l7e6yvTyC7ePfbK5zzfjjWBXksi.jpg",
+   "url": "https://www.mp4upload.com/embed-wlqszqhw4tka.html",
+   "embedUrl": "https://www.mp4upload.com/embed-wlqszqhw4tka.html",
+   "servers": [
     {
-      "number": 1,
-      "title": "Saya Selesai Dengan Game Pertarungan",
-      "duration": "24m",
-      "synopsis": "Aya pergi ke sekolah berasrama untuk menjadi seorang wanita muda yang baik, hanya untuk menemukan permainan idola sekolah secara rahasia.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/l7e6yvTyC7ePfbK5zzfjjWBXksi.jpg",
-      "url": "https://www.mp4upload.com/embed-wlqszqhw4tka.html",
-      "embedUrl": "https://www.mp4upload.com/embed-wlqszqhw4tka.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/e522-1783447033224.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/e522-1783447033224.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wlqszqhw4tka",
-          "embedUrl": "https://www.mp4upload.com/embed-wlqszqhw4tka.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rqgp8vezjne8",
-          "embedUrl": "https://www.mp4upload.com/embed-rqgp8vezjne8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wdeqp4dy5pc0",
-          "embedUrl": "https://www.mp4upload.com/embed-wdeqp4dy5pc0.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyYWM1-ZSYjGK3Y_V_lPpfmyD8FPJcm2N8wnLTmT4Hwr6ykHw_bctYMSkM4tDCeRPV1TfDIjSAxXW_MxQELQiGM_jkjIDmprveck9u5Txb8FNHArPFfEQYxUA6TUKGtxH3Mcuk",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyYWM1-ZSYjGK3Y_V_lPpfmyD8FPJcm2N8wnLTmT4Hwr6ykHw_bctYMSkM4tDCeRPV1TfDIjSAxXW_MxQELQiGM_jkjIDmprveck9u5Txb8FNHArPFfEQYxUA6TUKGtxH3Mcuk"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/e522-1783447033224.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/e522-1783447033224.mp4"
     },
     {
-      "number": 2,
-      "title": "Permainan Bagus",
-      "duration": "24m",
-      "synopsis": "Aya mencoba bersikap tenang setelah hampir ketahuan bermain game, tapi Mio bertekad untuk bertanding ulang.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ePAmgm44ayFPod3cYFs0lZtNm0o.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b30bd8f-f63b-4d8c-9757-63c0127f2c6e%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b30bd8f-f63b-4d8c-9757-63c0127f2c6e%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6b30bd8f-f63b-4d8c-9757-63c0127f2c6e/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b30bd8f-f63b-4d8c-9757-63c0127f2c6e%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ct0v6txpk384",
-          "embedUrl": "https://www.mp4upload.com/embed-ct0v6txpk384.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/c5x6ibiftess",
-          "embedUrl": "https://www.mp4upload.com/embed-c5x6ibiftess.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lcv8odieg6uu",
-          "embedUrl": "https://www.mp4upload.com/embed-lcv8odieg6uu.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzThIkCTI8IjWtVlZSlmRXsy0F3tJ9NRQahcMWQFGmGKcXHZoDXhMvaRiS9Rpblnos94xqko-MfqlmKgAiX_dEsBjFtLHaH_hpvONz7Huc-I8QHkf9YHzgnDfAcw1MY0SlH93g",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzThIkCTI8IjWtVlZSlmRXsy0F3tJ9NRQahcMWQFGmGKcXHZoDXhMvaRiS9Rpblnos94xqko-MfqlmKgAiX_dEsBjFtLHaH_hpvONz7Huc-I8QHkf9YHzgnDfAcw1MY0SlH93g"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wlqszqhw4tka",
+     "embedUrl": "https://www.mp4upload.com/embed-wlqszqhw4tka.html"
     },
     {
-      "number": 3,
-      "title": "Penduduk Larut Malam",
-      "duration": "24m",
-      "synopsis": "Aya dan Mio menemukan tempat bermain yang sempurna, namun monitor asrama menangkap basah mereka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/rZwEOAyF3zDhfXc7iiHEmEpfSm6.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F34cb1026-2572-45c8-a214-c4c3121f3128%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F34cb1026-2572-45c8-a214-c4c3121f3128%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/34cb1026-2572-45c8-a214-c4c3121f3128/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F34cb1026-2572-45c8-a214-c4c3121f3128%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ey98cqn5dwlc",
-          "embedUrl": "https://www.mp4upload.com/embed-ey98cqn5dwlc.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sdp8njlvvzq2",
-          "embedUrl": "https://www.mp4upload.com/embed-sdp8njlvvzq2.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jrm5p3qopn7u",
-          "embedUrl": "https://www.mp4upload.com/embed-jrm5p3qopn7u.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyg95XXT24V8JdoBXh3EC8MQGyqDKIPvYnAZxVAvCRZb6T_uyeTs9F0C-esuovWkRxJQfDn2IYzV5VRA-ppbGZOAIfoY_j04SQTfzFjOb5IfWBpnEanZ5uxcaWQwj_Jovblpusm",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyg95XXT24V8JdoBXh3EC8MQGyqDKIPvYnAZxVAvCRZb6T_uyeTs9F0C-esuovWkRxJQfDn2IYzV5VRA-ppbGZOAIfoY_j04SQTfzFjOb5IfWBpnEanZ5uxcaWQwj_Jovblpusm"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rqgp8vezjne8",
+     "embedUrl": "https://www.mp4upload.com/embed-rqgp8vezjne8.html"
     },
     {
-      "number": 4,
-      "title": "Sesi Belajar Larut Malam",
-      "duration": "24m",
-      "synopsis": "Ujian yang akan datang membuat Mio menangis. Bisakah dia meletakkan tongkatnya cukup lama untuk mendapatkan nilai kelulusan?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/4qwYvo5pooz57uuC9FKF5DDuQ5o.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F58816c15-afa7-430f-9999-428600384854%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F58816c15-afa7-430f-9999-428600384854%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/58816c15-afa7-430f-9999-428600384854/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F58816c15-afa7-430f-9999-428600384854%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0xi1flps0o87",
-          "embedUrl": "https://www.mp4upload.com/embed-0xi1flps0o87.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/o0rtamb2bb3b",
-          "embedUrl": "https://www.mp4upload.com/embed-o0rtamb2bb3b.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/obgu9dju2h2b",
-          "embedUrl": "https://www.mp4upload.com/embed-obgu9dju2h2b.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyFHtkdrPYWgR1qIOTOIxygFCYI7-v7cStft19UsxO7P2HNquqOgFoydYmIsaf5_C0qvCx34u3ohJOUt46kx6fJMdqsr2YCOXYvnO5i8IFrmYJK-eCiHpKzE5aDtRtf4zTX93o",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyFHtkdrPYWgR1qIOTOIxygFCYI7-v7cStft19UsxO7P2HNquqOgFoydYmIsaf5_C0qvCx34u3ohJOUt46kx6fJMdqsr2YCOXYvnO5i8IFrmYJK-eCiHpKzE5aDtRtf4zTX93o"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wdeqp4dy5pc0",
+     "embedUrl": "https://www.mp4upload.com/embed-wdeqp4dy5pc0.html"
     },
     {
-      "number": 5,
-      "title": "Malam Sebelumnya",
-      "duration": "24m",
-      "synopsis": "Gadis-gadis itu memutuskan untuk mengikuti turnamen di Tokyo, tapi Mio memerlukan izin dari ibunya yang membenci permainan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/xZP8hcz3YOtJCOEEIKGHvRJ3ac7.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F34dc27e0-3ba4-4516-893d-8fb8f7f557ac%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F34dc27e0-3ba4-4516-893d-8fb8f7f557ac%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/34dc27e0-3ba4-4516-893d-8fb8f7f557ac/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F34dc27e0-3ba4-4516-893d-8fb8f7f557ac%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/r767f2me1n9k",
-          "embedUrl": "https://www.mp4upload.com/embed-r767f2me1n9k.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bgu0nx3j6vbx",
-          "embedUrl": "https://www.mp4upload.com/embed-bgu0nx3j6vbx.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4xskodmv6k8x",
-          "embedUrl": "https://www.mp4upload.com/embed-4xskodmv6k8x.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxErsFRdfnShI0a1WONZJ-i-hHeulRY4zVHqWJTl5kpWoG7DBvj2Vs9L4cg46NF4w9Fs-xoJUbjFRz5y7k0pjMGy0f7bioZzd8VM_mmX_MjLjGcFxdyk1EuamDERmZeDrInAUB-",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxErsFRdfnShI0a1WONZJ-i-hHeulRY4zVHqWJTl5kpWoG7DBvj2Vs9L4cg46NF4w9Fs-xoJUbjFRz5y7k0pjMGy0f7bioZzd8VM_mmX_MjLjGcFxdyk1EuamDERmZeDrInAUB-"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Duel Mulia",
-      "duration": "24m",
-      "synopsis": "Patch keseimbangan memberikan nerf pada main Aya dan buff pada Mio. Mio bertekad untuk menguasai teknik baru.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/faYE3zndbvSu6OKwYnDX8eqAwjx.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49a8c4e4-c069-4dc0-bad6-89d7bdeae51b%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49a8c4e4-c069-4dc0-bad6-89d7bdeae51b%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/49a8c4e4-c069-4dc0-bad6-89d7bdeae51b/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49a8c4e4-c069-4dc0-bad6-89d7bdeae51b%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dujroapxtlq8",
-          "embedUrl": "https://www.mp4upload.com/embed-dujroapxtlq8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/kjl9osbccrou",
-          "embedUrl": "https://www.mp4upload.com/embed-kjl9osbccrou.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jv9a2u96btkl",
-          "embedUrl": "https://www.mp4upload.com/embed-jv9a2u96btkl.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dz5oIjeHmFRXPa0AgGdvLGvXTYgyYVLEPwO2QFsg-F9g8rObZ4vn4mhNUd181bfNbpIKFcw-LRGQ7BJQev-3LPdCNe7d9tHdPhfI95wgoL04FaEH2MAPjVFw0C0vJ_X6ErfGSa5",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz5oIjeHmFRXPa0AgGdvLGvXTYgyYVLEPwO2QFsg-F9g8rObZ4vn4mhNUd181bfNbpIKFcw-LRGQ7BJQev-3LPdCNe7d9tHdPhfI95wgoL04FaEH2MAPjVFw0C0vJ_X6ErfGSa5"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Iblis Kecil",
-      "duration": "24m",
-      "synopsis": "Para gadis memainkan pertandingan turnamen pertama mereka, dengan hasil yang beragam, sementara dua pemain profesional menyelesaikan skor lama.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qMAK5HkY6PqaUkXkd6FONdrhzWJ.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F80b3e312-e509-4c0d-a68a-49b235a17402%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F80b3e312-e509-4c0d-a68a-49b235a17402%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/80b3e312-e509-4c0d-a68a-49b235a17402/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F80b3e312-e509-4c0d-a68a-49b235a17402%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jmzu61kun9qb",
-          "embedUrl": "https://www.mp4upload.com/embed-jmzu61kun9qb.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sqmf6rjyyk2e",
-          "embedUrl": "https://www.mp4upload.com/embed-sqmf6rjyyk2e.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dwyx1esbhzh0",
-          "embedUrl": "https://www.mp4upload.com/embed-dwyx1esbhzh0.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzVw47M83BRMMrZtfVpGNB5u2yzS-LsSFIOGjsvoZxcIPeROd3f1l0eHgAdJoIBSrvOlSXsUszmlr62R3mS8G1UaT4JEEdAu37W-HMW1DyUTJCwoAs-_0uEN_bcYlGCdOFPS84",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzVw47M83BRMMrZtfVpGNB5u2yzS-LsSFIOGjsvoZxcIPeROd3f1l0eHgAdJoIBSrvOlSXsUszmlr62R3mS8G1UaT4JEEdAu37W-HMW1DyUTJCwoAs-_0uEN_bcYlGCdOFPS84"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Dijamin Kalah",
-      "duration": "24m",
-      "synopsis": "Aya dan Mio mendapati diri mereka bermain melawan pemain profesional. Apakah mereka ditakdirkan untuk tenggelam di kolam?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/dflJ6rVrPsT0hCSp0QqRm6vHmm2.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf1f95df-d9ad-42b0-a2f4-4c8e0920dd4c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf1f95df-d9ad-42b0-a2f4-4c8e0920dd4c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/cf1f95df-d9ad-42b0-a2f4-4c8e0920dd4c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf1f95df-d9ad-42b0-a2f4-4c8e0920dd4c%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/g3605emjkf8v",
-          "embedUrl": "https://www.mp4upload.com/embed-g3605emjkf8v.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/f9bi3gn0dpw4",
-          "embedUrl": "https://www.mp4upload.com/embed-f9bi3gn0dpw4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ds7smh5omq8r",
-          "embedUrl": "https://www.mp4upload.com/embed-ds7smh5omq8r.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyoLxyu286rzjfIUAi1HICucHtY4IDqQFFMCrSDL38Z2guw01hmEBRelPNeBIZ1bHXh5oE2IRMuT7qHmHaUQvf2uuFHGbM-xCqtgUR3FC-ndw1v4Vhn1Ju6VVXr5qQgesmuIEs",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyoLxyu286rzjfIUAi1HICucHtY4IDqQFFMCrSDL38Z2guw01hmEBRelPNeBIZ1bHXh5oE2IRMuT7qHmHaUQvf2uuFHGbM-xCqtgUR3FC-ndw1v4Vhn1Ju6VVXr5qQgesmuIEs"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Bermain untuk Kesenangan",
-      "duration": "24m",
-      "synopsis": "Aya dan Mio kesulitan setelah awal yang baik. Tamaki mencoba mencari kesenangan dalam pertandingannya dengan Arisa.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/p9rP8y8HnjDh3C4Bq6xehNhIkz4.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F895d9141-c5da-4450-b8e8-feeb218be843%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F895d9141-c5da-4450-b8e8-feeb218be843%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/895d9141-c5da-4450-b8e8-feeb218be843/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F895d9141-c5da-4450-b8e8-feeb218be843%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ibpbyu6vwoqt",
-          "embedUrl": "https://www.mp4upload.com/embed-ibpbyu6vwoqt.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3k6exh8zyex4",
-          "embedUrl": "https://www.mp4upload.com/embed-3k6exh8zyex4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/of2o7xru2fo7",
-          "embedUrl": "https://www.mp4upload.com/embed-of2o7xru2fo7.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxQnIJvnUIL_89ugUGUbyiqZ2sQ_V1Xw5Y8C6okLzCUkHGn5Jeur2dMNgKvS6ft4Ls_1dq4VYZngxfbXZDxo0KVUzTdFJfyz2nLQeEqIAgLlRuRsgeMrE5fF9lQ-U1qRJylcA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxQnIJvnUIL_89ugUGUbyiqZ2sQ_V1Xw5Y8C6okLzCUkHGn5Jeur2dMNgKvS6ft4Ls_1dq4VYZngxfbXZDxo0KVUzTdFJfyz2nLQeEqIAgLlRuRsgeMrE5fF9lQ-U1qRJylcA"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Tapi Aku Memang Memikirkannya",
-      "duration": "24m",
-      "synopsis": "Pertandingan Aya sudah usai, tapi pertandingan Mio masih memanas. Menonton temannya bermain mengguncang kepercayaan diri Aya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/gYjxPNbwye1wMMQK67I8IGSYk0I.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fded15b9a-6b0c-42e6-914e-6fd09b924911%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fded15b9a-6b0c-42e6-914e-6fd09b924911%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/ded15b9a-6b0c-42e6-914e-6fd09b924911/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fded15b9a-6b0c-42e6-914e-6fd09b924911%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9jp4zirg9i8c",
-          "embedUrl": "https://www.mp4upload.com/embed-9jp4zirg9i8c.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dc28nfg8f6b8",
-          "embedUrl": "https://www.mp4upload.com/embed-dc28nfg8f6b8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/oajep8mv917q",
-          "embedUrl": "https://www.mp4upload.com/embed-oajep8mv917q.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzrX17JBRSB_s_ew5QwtNcghdTozuxdMYX78vn6kgiho1NFU2mCtIjHSkP6ToIVy562mEBoiAUH669wCYmDyk06UfvIj2VKTjHbnp5YrwYmalDk0kDJXPjDmLJ0a-68uUYC-sKs",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzrX17JBRSB_s_ew5QwtNcghdTozuxdMYX78vn6kgiho1NFU2mCtIjHSkP6ToIVy562mEBoiAUH669wCYmDyk06UfvIj2VKTjHbnp5YrwYmalDk0kDJXPjDmLJ0a-68uUYC-sKs"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Binatang itu",
-      "duration": "24m",
-      "synopsis": "Pertandingan Mio menjadi viral, dan perhatian mengikutinya ke pertandingan berikutnya melawan Arisa yang marah.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/w1ZN1HBBRkvTLVpPVP90II3Ir2d.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03b5ba38-6fe7-49c0-b2b2-e8b17cd83077%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03b5ba38-6fe7-49c0-b2b2-e8b17cd83077%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/03b5ba38-6fe7-49c0-b2b2-e8b17cd83077/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03b5ba38-6fe7-49c0-b2b2-e8b17cd83077%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/l3ip8tu8e7yb",
-          "embedUrl": "https://www.mp4upload.com/embed-l3ip8tu8e7yb.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/z1rvbr1i0zfv",
-          "embedUrl": "https://www.mp4upload.com/embed-z1rvbr1i0zfv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9ykp04fkwl08",
-          "embedUrl": "https://www.mp4upload.com/embed-9ykp04fkwl08.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzz9mIY7xkCuTb5XfwmcXLkQxKBiSutGAHYtif74YGsVVteX90gr4zpyHp2W6JGmpdxo5spBdJAPN2jdelcyWazTvT5R54u0qGi3IpxR2A1WuMUHtK6Gk0oiCyMzoWraYiuI2k",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzz9mIY7xkCuTb5XfwmcXLkQxKBiSutGAHYtif74YGsVVteX90gr4zpyHp2W6JGmpdxo5spBdJAPN2jdelcyWazTvT5R54u0qGi3IpxR2A1WuMUHtK6Gk0oiCyMzoWraYiuI2k"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Semoga Sukses, Selamat Bersenang-senang!",
-      "duration": "24m",
-      "synopsis": "Ryu Mio berjuang melawan Tipuan Arisa. Aya memperhatikan, terengah-engah. Apa yang akan dipelajari masing-masing dari hasilnya?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/u37vDheO1Ipfe2HFZi7zFmGOmiw.jpg",
-      "url": "https://www.mp4upload.com/embed-ktwawpityc1e.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ktwawpityc1e.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/lxyhjxhhm2xy",
-          "embedUrl": "https://playernontonku.my.id/e/lxyhjxhhm2xy"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/osrz7so9eqpk",
-          "embedUrl": "https://playernontonku.my.id/e/osrz7so9eqpk"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ktwawpityc1e",
-          "embedUrl": "https://www.mp4upload.com/embed-ktwawpityc1e.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/iil4ohvg9pfp",
-          "embedUrl": "https://www.mp4upload.com/embed-iil4ohvg9pfp.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/j7wsocdnbpx7",
-          "embedUrl": "https://www.mp4upload.com/embed-j7wsocdnbpx7.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxSZ6G-IAjZSjtMInjorq_s3Rr6In5BfjUi_KgooOhpKgwz4ddLU4eJGJTEYiGcrFIWS-Zy1xbLxPKzch73FmhFJizDfBH6posXk9r9MJPmggSmLq1kZHP2bAcXSN2Il3edtA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxSZ6G-IAjZSjtMInjorq_s3Rr6In5BfjUi_KgooOhpKgwz4ddLU4eJGJTEYiGcrFIWS-Zy1xbLxPKzch73FmhFJizDfBH6posXk9r9MJPmggSmLq1kZHP2bAcXSN2Il3edtA"
-        }
-      ]
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyYWM1-ZSYjGK3Y_V_lPpfmyD8FPJcm2N8wnLTmT4Hwr6ykHw_bctYMSkM4tDCeRPV1TfDIjSAxXW_MxQELQiGM_jkjIDmprveck9u5Txb8FNHArPFfEQYxUA6TUKGtxH3Mcuk",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyYWM1-ZSYjGK3Y_V_lPpfmyD8FPJcm2N8wnLTmT4Hwr6ykHw_bctYMSkM4tDCeRPV1TfDIjSAxXW_MxQELQiGM_jkjIDmprveck9u5Txb8FNHArPFfEQYxUA6TUKGtxH3Mcuk"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Permainan Bagus",
+   "duration": "24m",
+   "synopsis": "Aya mencoba bersikap tenang setelah hampir ketahuan bermain game, tapi Mio bertekad untuk bertanding ulang.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ePAmgm44ayFPod3cYFs0lZtNm0o.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b30bd8f-f63b-4d8c-9757-63c0127f2c6e%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b30bd8f-f63b-4d8c-9757-63c0127f2c6e%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6b30bd8f-f63b-4d8c-9757-63c0127f2c6e/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b30bd8f-f63b-4d8c-9757-63c0127f2c6e%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ct0v6txpk384",
+     "embedUrl": "https://www.mp4upload.com/embed-ct0v6txpk384.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/c5x6ibiftess",
+     "embedUrl": "https://www.mp4upload.com/embed-c5x6ibiftess.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/lcv8odieg6uu",
+     "embedUrl": "https://www.mp4upload.com/embed-lcv8odieg6uu.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzThIkCTI8IjWtVlZSlmRXsy0F3tJ9NRQahcMWQFGmGKcXHZoDXhMvaRiS9Rpblnos94xqko-MfqlmKgAiX_dEsBjFtLHaH_hpvONz7Huc-I8QHkf9YHzgnDfAcw1MY0SlH93g",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzThIkCTI8IjWtVlZSlmRXsy0F3tJ9NRQahcMWQFGmGKcXHZoDXhMvaRiS9Rpblnos94xqko-MfqlmKgAiX_dEsBjFtLHaH_hpvONz7Huc-I8QHkf9YHzgnDfAcw1MY0SlH93g"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Penduduk Larut Malam",
+   "duration": "24m",
+   "synopsis": "Aya dan Mio menemukan tempat bermain yang sempurna, namun monitor asrama menangkap basah mereka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/rZwEOAyF3zDhfXc7iiHEmEpfSm6.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F34cb1026-2572-45c8-a214-c4c3121f3128%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F34cb1026-2572-45c8-a214-c4c3121f3128%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/34cb1026-2572-45c8-a214-c4c3121f3128/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F34cb1026-2572-45c8-a214-c4c3121f3128%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ey98cqn5dwlc",
+     "embedUrl": "https://www.mp4upload.com/embed-ey98cqn5dwlc.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/sdp8njlvvzq2",
+     "embedUrl": "https://www.mp4upload.com/embed-sdp8njlvvzq2.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/jrm5p3qopn7u",
+     "embedUrl": "https://www.mp4upload.com/embed-jrm5p3qopn7u.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyg95XXT24V8JdoBXh3EC8MQGyqDKIPvYnAZxVAvCRZb6T_uyeTs9F0C-esuovWkRxJQfDn2IYzV5VRA-ppbGZOAIfoY_j04SQTfzFjOb5IfWBpnEanZ5uxcaWQwj_Jovblpusm",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyg95XXT24V8JdoBXh3EC8MQGyqDKIPvYnAZxVAvCRZb6T_uyeTs9F0C-esuovWkRxJQfDn2IYzV5VRA-ppbGZOAIfoY_j04SQTfzFjOb5IfWBpnEanZ5uxcaWQwj_Jovblpusm"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Sesi Belajar Larut Malam",
+   "duration": "24m",
+   "synopsis": "Ujian yang akan datang membuat Mio menangis. Bisakah dia meletakkan tongkatnya cukup lama untuk mendapatkan nilai kelulusan?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/4qwYvo5pooz57uuC9FKF5DDuQ5o.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F58816c15-afa7-430f-9999-428600384854%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F58816c15-afa7-430f-9999-428600384854%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/58816c15-afa7-430f-9999-428600384854/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F58816c15-afa7-430f-9999-428600384854%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0xi1flps0o87",
+     "embedUrl": "https://www.mp4upload.com/embed-0xi1flps0o87.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/o0rtamb2bb3b",
+     "embedUrl": "https://www.mp4upload.com/embed-o0rtamb2bb3b.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/obgu9dju2h2b",
+     "embedUrl": "https://www.mp4upload.com/embed-obgu9dju2h2b.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyFHtkdrPYWgR1qIOTOIxygFCYI7-v7cStft19UsxO7P2HNquqOgFoydYmIsaf5_C0qvCx34u3ohJOUt46kx6fJMdqsr2YCOXYvnO5i8IFrmYJK-eCiHpKzE5aDtRtf4zTX93o",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyFHtkdrPYWgR1qIOTOIxygFCYI7-v7cStft19UsxO7P2HNquqOgFoydYmIsaf5_C0qvCx34u3ohJOUt46kx6fJMdqsr2YCOXYvnO5i8IFrmYJK-eCiHpKzE5aDtRtf4zTX93o"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Malam Sebelumnya",
+   "duration": "24m",
+   "synopsis": "Gadis-gadis itu memutuskan untuk mengikuti turnamen di Tokyo, tapi Mio memerlukan izin dari ibunya yang membenci permainan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/xZP8hcz3YOtJCOEEIKGHvRJ3ac7.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F34dc27e0-3ba4-4516-893d-8fb8f7f557ac%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F34dc27e0-3ba4-4516-893d-8fb8f7f557ac%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/34dc27e0-3ba4-4516-893d-8fb8f7f557ac/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F34dc27e0-3ba4-4516-893d-8fb8f7f557ac%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/r767f2me1n9k",
+     "embedUrl": "https://www.mp4upload.com/embed-r767f2me1n9k.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bgu0nx3j6vbx",
+     "embedUrl": "https://www.mp4upload.com/embed-bgu0nx3j6vbx.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4xskodmv6k8x",
+     "embedUrl": "https://www.mp4upload.com/embed-4xskodmv6k8x.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxErsFRdfnShI0a1WONZJ-i-hHeulRY4zVHqWJTl5kpWoG7DBvj2Vs9L4cg46NF4w9Fs-xoJUbjFRz5y7k0pjMGy0f7bioZzd8VM_mmX_MjLjGcFxdyk1EuamDERmZeDrInAUB-",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxErsFRdfnShI0a1WONZJ-i-hHeulRY4zVHqWJTl5kpWoG7DBvj2Vs9L4cg46NF4w9Fs-xoJUbjFRz5y7k0pjMGy0f7bioZzd8VM_mmX_MjLjGcFxdyk1EuamDERmZeDrInAUB-"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Duel Mulia",
+   "duration": "24m",
+   "synopsis": "Patch keseimbangan memberikan nerf pada main Aya dan buff pada Mio. Mio bertekad untuk menguasai teknik baru.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/faYE3zndbvSu6OKwYnDX8eqAwjx.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49a8c4e4-c069-4dc0-bad6-89d7bdeae51b%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49a8c4e4-c069-4dc0-bad6-89d7bdeae51b%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/49a8c4e4-c069-4dc0-bad6-89d7bdeae51b/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49a8c4e4-c069-4dc0-bad6-89d7bdeae51b%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/dujroapxtlq8",
+     "embedUrl": "https://www.mp4upload.com/embed-dujroapxtlq8.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/kjl9osbccrou",
+     "embedUrl": "https://www.mp4upload.com/embed-kjl9osbccrou.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/jv9a2u96btkl",
+     "embedUrl": "https://www.mp4upload.com/embed-jv9a2u96btkl.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dz5oIjeHmFRXPa0AgGdvLGvXTYgyYVLEPwO2QFsg-F9g8rObZ4vn4mhNUd181bfNbpIKFcw-LRGQ7BJQev-3LPdCNe7d9tHdPhfI95wgoL04FaEH2MAPjVFw0C0vJ_X6ErfGSa5",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz5oIjeHmFRXPa0AgGdvLGvXTYgyYVLEPwO2QFsg-F9g8rObZ4vn4mhNUd181bfNbpIKFcw-LRGQ7BJQev-3LPdCNe7d9tHdPhfI95wgoL04FaEH2MAPjVFw0C0vJ_X6ErfGSa5"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Iblis Kecil",
+   "duration": "24m",
+   "synopsis": "Para gadis memainkan pertandingan turnamen pertama mereka, dengan hasil yang beragam, sementara dua pemain profesional menyelesaikan skor lama.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qMAK5HkY6PqaUkXkd6FONdrhzWJ.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F80b3e312-e509-4c0d-a68a-49b235a17402%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F80b3e312-e509-4c0d-a68a-49b235a17402%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/80b3e312-e509-4c0d-a68a-49b235a17402/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F80b3e312-e509-4c0d-a68a-49b235a17402%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/jmzu61kun9qb",
+     "embedUrl": "https://www.mp4upload.com/embed-jmzu61kun9qb.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/sqmf6rjyyk2e",
+     "embedUrl": "https://www.mp4upload.com/embed-sqmf6rjyyk2e.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/dwyx1esbhzh0",
+     "embedUrl": "https://www.mp4upload.com/embed-dwyx1esbhzh0.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzVw47M83BRMMrZtfVpGNB5u2yzS-LsSFIOGjsvoZxcIPeROd3f1l0eHgAdJoIBSrvOlSXsUszmlr62R3mS8G1UaT4JEEdAu37W-HMW1DyUTJCwoAs-_0uEN_bcYlGCdOFPS84",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzVw47M83BRMMrZtfVpGNB5u2yzS-LsSFIOGjsvoZxcIPeROd3f1l0eHgAdJoIBSrvOlSXsUszmlr62R3mS8G1UaT4JEEdAu37W-HMW1DyUTJCwoAs-_0uEN_bcYlGCdOFPS84"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Dijamin Kalah",
+   "duration": "24m",
+   "synopsis": "Aya dan Mio mendapati diri mereka bermain melawan pemain profesional. Apakah mereka ditakdirkan untuk tenggelam di kolam?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/dflJ6rVrPsT0hCSp0QqRm6vHmm2.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf1f95df-d9ad-42b0-a2f4-4c8e0920dd4c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf1f95df-d9ad-42b0-a2f4-4c8e0920dd4c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/cf1f95df-d9ad-42b0-a2f4-4c8e0920dd4c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf1f95df-d9ad-42b0-a2f4-4c8e0920dd4c%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/g3605emjkf8v",
+     "embedUrl": "https://www.mp4upload.com/embed-g3605emjkf8v.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/f9bi3gn0dpw4",
+     "embedUrl": "https://www.mp4upload.com/embed-f9bi3gn0dpw4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ds7smh5omq8r",
+     "embedUrl": "https://www.mp4upload.com/embed-ds7smh5omq8r.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyoLxyu286rzjfIUAi1HICucHtY4IDqQFFMCrSDL38Z2guw01hmEBRelPNeBIZ1bHXh5oE2IRMuT7qHmHaUQvf2uuFHGbM-xCqtgUR3FC-ndw1v4Vhn1Ju6VVXr5qQgesmuIEs",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyoLxyu286rzjfIUAi1HICucHtY4IDqQFFMCrSDL38Z2guw01hmEBRelPNeBIZ1bHXh5oE2IRMuT7qHmHaUQvf2uuFHGbM-xCqtgUR3FC-ndw1v4Vhn1Ju6VVXr5qQgesmuIEs"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Bermain untuk Kesenangan",
+   "duration": "24m",
+   "synopsis": "Aya dan Mio kesulitan setelah awal yang baik. Tamaki mencoba mencari kesenangan dalam pertandingannya dengan Arisa.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/p9rP8y8HnjDh3C4Bq6xehNhIkz4.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F895d9141-c5da-4450-b8e8-feeb218be843%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F895d9141-c5da-4450-b8e8-feeb218be843%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/895d9141-c5da-4450-b8e8-feeb218be843/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F895d9141-c5da-4450-b8e8-feeb218be843%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ibpbyu6vwoqt",
+     "embedUrl": "https://www.mp4upload.com/embed-ibpbyu6vwoqt.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3k6exh8zyex4",
+     "embedUrl": "https://www.mp4upload.com/embed-3k6exh8zyex4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/of2o7xru2fo7",
+     "embedUrl": "https://www.mp4upload.com/embed-of2o7xru2fo7.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxQnIJvnUIL_89ugUGUbyiqZ2sQ_V1Xw5Y8C6okLzCUkHGn5Jeur2dMNgKvS6ft4Ls_1dq4VYZngxfbXZDxo0KVUzTdFJfyz2nLQeEqIAgLlRuRsgeMrE5fF9lQ-U1qRJylcA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxQnIJvnUIL_89ugUGUbyiqZ2sQ_V1Xw5Y8C6okLzCUkHGn5Jeur2dMNgKvS6ft4Ls_1dq4VYZngxfbXZDxo0KVUzTdFJfyz2nLQeEqIAgLlRuRsgeMrE5fF9lQ-U1qRJylcA"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Tapi Aku Memang Memikirkannya",
+   "duration": "24m",
+   "synopsis": "Pertandingan Aya sudah usai, tapi pertandingan Mio masih memanas. Menonton temannya bermain mengguncang kepercayaan diri Aya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/gYjxPNbwye1wMMQK67I8IGSYk0I.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fded15b9a-6b0c-42e6-914e-6fd09b924911%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fded15b9a-6b0c-42e6-914e-6fd09b924911%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/ded15b9a-6b0c-42e6-914e-6fd09b924911/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fded15b9a-6b0c-42e6-914e-6fd09b924911%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9jp4zirg9i8c",
+     "embedUrl": "https://www.mp4upload.com/embed-9jp4zirg9i8c.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/dc28nfg8f6b8",
+     "embedUrl": "https://www.mp4upload.com/embed-dc28nfg8f6b8.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/oajep8mv917q",
+     "embedUrl": "https://www.mp4upload.com/embed-oajep8mv917q.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzrX17JBRSB_s_ew5QwtNcghdTozuxdMYX78vn6kgiho1NFU2mCtIjHSkP6ToIVy562mEBoiAUH669wCYmDyk06UfvIj2VKTjHbnp5YrwYmalDk0kDJXPjDmLJ0a-68uUYC-sKs",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzrX17JBRSB_s_ew5QwtNcghdTozuxdMYX78vn6kgiho1NFU2mCtIjHSkP6ToIVy562mEBoiAUH669wCYmDyk06UfvIj2VKTjHbnp5YrwYmalDk0kDJXPjDmLJ0a-68uUYC-sKs"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Binatang itu",
+   "duration": "24m",
+   "synopsis": "Pertandingan Mio menjadi viral, dan perhatian mengikutinya ke pertandingan berikutnya melawan Arisa yang marah.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/w1ZN1HBBRkvTLVpPVP90II3Ir2d.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03b5ba38-6fe7-49c0-b2b2-e8b17cd83077%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03b5ba38-6fe7-49c0-b2b2-e8b17cd83077%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/03b5ba38-6fe7-49c0-b2b2-e8b17cd83077/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03b5ba38-6fe7-49c0-b2b2-e8b17cd83077%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/l3ip8tu8e7yb",
+     "embedUrl": "https://www.mp4upload.com/embed-l3ip8tu8e7yb.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/z1rvbr1i0zfv",
+     "embedUrl": "https://www.mp4upload.com/embed-z1rvbr1i0zfv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9ykp04fkwl08",
+     "embedUrl": "https://www.mp4upload.com/embed-9ykp04fkwl08.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzz9mIY7xkCuTb5XfwmcXLkQxKBiSutGAHYtif74YGsVVteX90gr4zpyHp2W6JGmpdxo5spBdJAPN2jdelcyWazTvT5R54u0qGi3IpxR2A1WuMUHtK6Gk0oiCyMzoWraYiuI2k",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzz9mIY7xkCuTb5XfwmcXLkQxKBiSutGAHYtif74YGsVVteX90gr4zpyHp2W6JGmpdxo5spBdJAPN2jdelcyWazTvT5R54u0qGi3IpxR2A1WuMUHtK6Gk0oiCyMzoWraYiuI2k"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Semoga Sukses, Selamat Bersenang-senang!",
+   "duration": "24m",
+   "synopsis": "Ryu Mio berjuang melawan Tipuan Arisa. Aya memperhatikan, terengah-engah. Apa yang akan dipelajari masing-masing dari hasilnya?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/u37vDheO1Ipfe2HFZi7zFmGOmiw.jpg",
+   "url": "https://www.mp4upload.com/embed-ktwawpityc1e.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ktwawpityc1e.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ktwawpityc1e",
+     "embedUrl": "https://www.mp4upload.com/embed-ktwawpityc1e.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/iil4ohvg9pfp",
+     "embedUrl": "https://www.mp4upload.com/embed-iil4ohvg9pfp.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/j7wsocdnbpx7",
+     "embedUrl": "https://www.mp4upload.com/embed-j7wsocdnbpx7.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxSZ6G-IAjZSjtMInjorq_s3Rr6In5BfjUi_KgooOhpKgwz4ddLU4eJGJTEYiGcrFIWS-Zy1xbLxPKzch73FmhFJizDfBH6posXk9r9MJPmggSmLq1kZHP2bAcXSN2Il3edtA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxSZ6G-IAjZSjtMInjorq_s3Rr6In5BfjUi_KgooOhpKgwz4ddLU4eJGJTEYiGcrFIWS-Zy1xbLxPKzch73FmhFJizDfBH6posXk9r9MJPmggSmLq1kZHP2bAcXSN2Il3edtA"
+    }
+   ]
+  }
+ ]
 }

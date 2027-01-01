@@ -1,34 +1,26 @@
 {
-  "id": "jujutsu-kaisen-0-movie",
-  "title": "Jujutsu Kaisen 0 Movie",
-  "total": 1,
-  "episodes": [
+ "id": "jujutsu-kaisen-0-movie",
+ "title": "Jujutsu Kaisen 0 Movie",
+ "total": 1,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Episode Movie",
+   "duration": "24m",
+   "synopsis": "Yuta Okkotsu adalah siswa SMA yang dihantui oleh arwah terkutuk teman masa kecilnya, Rika Orimoto. Satoru Gojo membawanya ke SMA Jujutsu Tokyo untuk belajar mengendalikan kutukan tersebut.",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3pNgjmgwbpuklzcbltW0uAg9M51yw71QnV3LvwkcMi7zNuX8WST_91Py1&s=10",
+   "url": "https://acefile.co/player/85417660/",
+   "embedUrl": "https://acefile.co/player/85417660/",
+   "servers": [
     {
-      "number": 1,
-      "title": "Episode Movie",
-      "duration": "24m",
-      "synopsis": "Yuta Okkotsu adalah siswa SMA yang dihantui oleh arwah terkutuk teman masa kecilnya, Rika Orimoto. Satoru Gojo membawanya ke SMA Jujutsu Tokyo untuk belajar mengendalikan kutukan tersebut.",
-      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3pNgjmgwbpuklzcbltW0uAg9M51yw71QnV3LvwkcMi7zNuX8WST_91Py1&s=10",
-      "url": "https://acefile.co/player/85417660/",
-      "embedUrl": "https://acefile.co/player/85417660/",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ngentot/xBbtEUTe.mp4",
-          "embedUrl": "https://storage.animekita.org/ngentot/xBbtEUTe.mp4"
-        },
-        {
-          "serverName": "[Movie HD] Acefile 1080p",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://acefile.co/player/85417660/",
-          "embedUrl": "https://acefile.co/player/85417660/"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ngentot/xBbtEUTe.mp4",
+     "embedUrl": "https://storage.animekita.org/ngentot/xBbtEUTe.mp4"
     }
-  ]
+   ]
+  }
+ ]
 }

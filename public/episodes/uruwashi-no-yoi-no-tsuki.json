@@ -29,14 +29,6 @@
           "embedUrl": "https://storage.animekita.org/ro/3122-1768126277006.mp4"
         },
         {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/47779k0y597a",
-          "embedUrl": "https://www.mp4upload.com/embed-47779k0y597a.html"
-        },
-        {
           "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
           "label": "720p HD",
@@ -80,14 +72,6 @@
           "embedUrl": "https://storage.animekita.org/ro/bea8-1769337969676.mp4"
         },
         {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7ozsomk6y9er",
-          "embedUrl": "https://www.mp4upload.com/embed-7ozsomk6y9er.html"
-        },
-        {
           "serverName": "[Anoboy] MP4Upload 720p HD",
           "quality": "720p HD",
           "label": "720p HD",
@@ -123,20 +107,36 @@
       "embedUrl": "https://www.mp4upload.com/embed-anc8xwj448f2.html",
       "servers": [
         {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/8s9gMVjf",
+          "embedUrl": "https://pixeldrain.com/api/file/8s9gMVjf"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/QVcsGNsb",
+          "embedUrl": "https://pixeldrain.com/api/file/QVcsGNsb"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/geYtpdww",
+          "embedUrl": "https://pixeldrain.com/api/file/geYtpdww"
+        },
+        {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "label": "720p HD",
           "bitrate": "",
           "url": "https://storage.animekita.org/ro/4b53-1769337937177.mp4",
           "embedUrl": "https://storage.animekita.org/ro/4b53-1769337937177.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/anc8xwj448f2",
-          "embedUrl": "https://www.mp4upload.com/embed-anc8xwj448f2.html"
         },
         {
           "serverName": "[Anoboy] MP4Upload 720p HD",
@@ -174,20 +174,36 @@
       "embedUrl": "https://www.mp4upload.com/embed-dnsgkgmkjezo.html",
       "servers": [
         {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/r2ZtCh5n",
+          "embedUrl": "https://pixeldrain.com/api/file/r2ZtCh5n"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/LqkvG5c4",
+          "embedUrl": "https://pixeldrain.com/api/file/LqkvG5c4"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/uuLCGa6t",
+          "embedUrl": "https://pixeldrain.com/api/file/uuLCGa6t"
+        },
+        {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "label": "720p HD",
           "bitrate": "",
           "url": "https://storage.animekita.org/ro/249c-1769939961581.mp4",
           "embedUrl": "https://storage.animekita.org/ro/249c-1769939961581.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dnsgkgmkjezo",
-          "embedUrl": "https://www.mp4upload.com/embed-dnsgkgmkjezo.html"
         },
         {
           "serverName": "[Anoboy] MP4Upload 720p HD",
@@ -225,20 +241,36 @@
       "embedUrl": "https://www.mp4upload.com/embed-70gyc05s5drp.html",
       "servers": [
         {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/mgdNNLMj",
+          "embedUrl": "https://pixeldrain.com/api/file/mgdNNLMj"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/m1MJ6oPY",
+          "embedUrl": "https://pixeldrain.com/api/file/m1MJ6oPY"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/3vZkS7rK",
+          "embedUrl": "https://pixeldrain.com/api/file/3vZkS7rK"
+        },
+        {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "label": "720p HD",
           "bitrate": "",
           "url": "https://storage.animekita.org/ro/2d23-1770543913725.mp4",
           "embedUrl": "https://storage.animekita.org/ro/2d23-1770543913725.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/70gyc05s5drp",
-          "embedUrl": "https://www.mp4upload.com/embed-70gyc05s5drp.html"
         },
         {
           "serverName": "[Anoboy] MP4Upload 720p HD",
@@ -276,20 +308,36 @@
       "embedUrl": "https://www.mp4upload.com/embed-2z2t2qthxnu5.html",
       "servers": [
         {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/TDoB2bzk",
+          "embedUrl": "https://pixeldrain.com/api/file/TDoB2bzk"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/w2xPxB45",
+          "embedUrl": "https://pixeldrain.com/api/file/w2xPxB45"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/cGeCoMvX",
+          "embedUrl": "https://pixeldrain.com/api/file/cGeCoMvX"
+        },
+        {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "label": "720p HD",
           "bitrate": "",
           "url": "https://storage.animekita.org/ro/4db1-1771156043809.mp4",
           "embedUrl": "https://storage.animekita.org/ro/4db1-1771156043809.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2z2t2qthxnu5",
-          "embedUrl": "https://www.mp4upload.com/embed-2z2t2qthxnu5.html"
         },
         {
           "serverName": "[Anoboy] MP4Upload 720p HD",
@@ -327,20 +375,36 @@
       "embedUrl": "https://www.mp4upload.com/embed-e04d4iqeiueh.html",
       "servers": [
         {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/96oxtvUv",
+          "embedUrl": "https://pixeldrain.com/api/file/96oxtvUv"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/5pL41WTk",
+          "embedUrl": "https://pixeldrain.com/api/file/5pL41WTk"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/JKcMB7Ri",
+          "embedUrl": "https://pixeldrain.com/api/file/JKcMB7Ri"
+        },
+        {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "label": "720p HD",
           "bitrate": "",
           "url": "https://storage.animekita.org/ro/e855-1771760208561.mp4",
           "embedUrl": "https://storage.animekita.org/ro/e855-1771760208561.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/e04d4iqeiueh",
-          "embedUrl": "https://www.mp4upload.com/embed-e04d4iqeiueh.html"
         },
         {
           "serverName": "[Anoboy] MP4Upload 720p HD",
@@ -378,20 +442,36 @@
       "embedUrl": "https://www.mp4upload.com/embed-nfbvtrqpuvrq.html",
       "servers": [
         {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/mwaAFVrC",
+          "embedUrl": "https://pixeldrain.com/api/file/mwaAFVrC"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/a8Ua6gqF",
+          "embedUrl": "https://pixeldrain.com/api/file/a8Ua6gqF"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/GjAWge9q",
+          "embedUrl": "https://pixeldrain.com/api/file/GjAWge9q"
+        },
+        {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "label": "720p HD",
           "bitrate": "",
           "url": "https://storage.animekita.org/ro/81fe-1772360203696.mp4",
           "embedUrl": "https://storage.animekita.org/ro/81fe-1772360203696.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nfbvtrqpuvrq",
-          "embedUrl": "https://www.mp4upload.com/embed-nfbvtrqpuvrq.html"
         },
         {
           "serverName": "[Anoboy] MP4Upload 720p HD",
@@ -429,20 +509,36 @@
       "embedUrl": "https://www.mp4upload.com/embed-q9qcxjnpkem1.html",
       "servers": [
         {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/ZuDTwtWU",
+          "embedUrl": "https://pixeldrain.com/api/file/ZuDTwtWU"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/Tf6CErGJ",
+          "embedUrl": "https://pixeldrain.com/api/file/Tf6CErGJ"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/CtPtcGvA",
+          "embedUrl": "https://pixeldrain.com/api/file/CtPtcGvA"
+        },
+        {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "label": "720p HD",
           "bitrate": "",
           "url": "https://storage.animekita.org/ro/5abe-1772964241155.mp4",
           "embedUrl": "https://storage.animekita.org/ro/5abe-1772964241155.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/q9qcxjnpkem1",
-          "embedUrl": "https://www.mp4upload.com/embed-q9qcxjnpkem1.html"
         },
         {
           "serverName": "[Anoboy] MP4Upload 720p HD",
@@ -480,20 +576,36 @@
       "embedUrl": "https://www.mp4upload.com/embed-c49bklwzaj75.html",
       "servers": [
         {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/sgE48hrX",
+          "embedUrl": "https://pixeldrain.com/api/file/sgE48hrX"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/XLNwaCeo",
+          "embedUrl": "https://pixeldrain.com/api/file/XLNwaCeo"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/vxUDJ3Gv",
+          "embedUrl": "https://pixeldrain.com/api/file/vxUDJ3Gv"
+        },
+        {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "label": "720p HD",
           "bitrate": "",
           "url": "https://storage.animekita.org/ro/9a1d-1773569799783.mp4",
           "embedUrl": "https://storage.animekita.org/ro/9a1d-1773569799783.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/c49bklwzaj75",
-          "embedUrl": "https://www.mp4upload.com/embed-c49bklwzaj75.html"
         },
         {
           "serverName": "[Anoboy] MP4Upload 720p HD",
@@ -531,20 +643,36 @@
       "embedUrl": "https://www.mp4upload.com/embed-th7ny7tgl2ob.html",
       "servers": [
         {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/y2x4JB7v",
+          "embedUrl": "https://pixeldrain.com/api/file/y2x4JB7v"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/bC4AuyAq",
+          "embedUrl": "https://pixeldrain.com/api/file/bC4AuyAq"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/xz3JQHh2",
+          "embedUrl": "https://pixeldrain.com/api/file/xz3JQHh2"
+        },
+        {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "label": "720p HD",
           "bitrate": "",
           "url": "https://storage.animekita.org/ro/b858-1774177513011.mp4",
           "embedUrl": "https://storage.animekita.org/ro/b858-1774177513011.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/th7ny7tgl2ob",
-          "embedUrl": "https://www.mp4upload.com/embed-th7ny7tgl2ob.html"
         },
         {
           "serverName": "[Anoboy] MP4Upload 720p HD",
@@ -588,14 +716,6 @@
           "bitrate": "",
           "url": "https://storage.animekita.org/ro/f8ea-1774778359902.mp4",
           "embedUrl": "https://storage.animekita.org/ro/f8ea-1774778359902.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/kishvlvi91ky",
-          "embedUrl": "https://www.mp4upload.com/embed-kishvlvi91ky.html"
         },
         {
           "serverName": "[Anoboy] MP4Upload 720p HD",

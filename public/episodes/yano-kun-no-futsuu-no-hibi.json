@@ -1,651 +1,587 @@
 {
-  "id": "yano-kun-no-futsuu-no-hibi",
-  "title": "Yano-kun no Futsuu no Hibi",
-  "total": 12,
-  "episodes": [
+ "id": "yano-kun-no-futsuu-no-hibi",
+ "title": "Yano-kun no Futsuu no Hibi",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Yano-kun",
+   "duration": "23m",
+   "synopsis": "Kiyoko mulai menyukai Yano-kun, teman sekelasnya yang rentan terhadap cedera.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/rTWHHNptLvWZCSy1itRIIhMqZit.jpg",
+   "url": "https://www.mp4upload.com/embed-v4yfuuytcjdz.html",
+   "embedUrl": "https://www.mp4upload.com/embed-v4yfuuytcjdz.html",
+   "servers": [
     {
-      "number": 1,
-      "title": "Yano-kun",
-      "duration": "23m",
-      "synopsis": "Kiyoko mulai menyukai Yano-kun, teman sekelasnya yang rentan terhadap cedera.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/rTWHHNptLvWZCSy1itRIIhMqZit.jpg",
-      "url": "https://www.mp4upload.com/embed-v4yfuuytcjdz.html",
-      "embedUrl": "https://www.mp4upload.com/embed-v4yfuuytcjdz.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/d2dd-1759309238993.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/d2dd-1759309238993.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/v4yfuuytcjdz",
-          "embedUrl": "https://www.mp4upload.com/embed-v4yfuuytcjdz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/95dfqhsfn22u",
-          "embedUrl": "https://www.mp4upload.com/embed-95dfqhsfn22u.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rflnfj6vdklz",
-          "embedUrl": "https://www.mp4upload.com/embed-rflnfj6vdklz.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzXsK-sC1DHeuF9I0KHHpmK0M5y6R5Z19C6XGzsHt7YjNMrSaHinq1p03H4YXzybhR7Cx7yIzCthv4jAheVtWWNGBHrs9TDiFeglxUuBqFBAtf1EwfrNouhil9x5CngrG0J0GCQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzXsK-sC1DHeuF9I0KHHpmK0M5y6R5Z19C6XGzsHt7YjNMrSaHinq1p03H4YXzybhR7Cx7yIzCthv4jAheVtWWNGBHrs9TDiFeglxUuBqFBAtf1EwfrNouhil9x5CngrG0J0GCQ"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/d2dd-1759309238993.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/d2dd-1759309238993.mp4"
     },
     {
-      "number": 2,
-      "title": "Potret yang Indah",
-      "duration": "23m",
-      "synopsis": "Kiyoko membuatkan makan siang untuk Yano-kun dan menggambar potretnya di kelas seni.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/j4VuPgbsoquVavLmpQvocsjKSwF.jpg",
-      "url": "https://www.mp4upload.com/embed-emlsyrabj6rp.html",
-      "embedUrl": "https://www.mp4upload.com/embed-emlsyrabj6rp.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/146b-1760064210112.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/146b-1760064210112.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/emlsyrabj6rp",
-          "embedUrl": "https://www.mp4upload.com/embed-emlsyrabj6rp.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/l7szrej6xu8u",
-          "embedUrl": "https://www.mp4upload.com/embed-l7szrej6xu8u.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/togwaklhaimd",
-          "embedUrl": "https://www.mp4upload.com/embed-togwaklhaimd.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyVmklDrEKsJzQmaEk31MDGJLKNGDdWKDWVFjxDqElT7OpgC5GNI_cJiHEGHmVmH1ANQHXwC_ETVJi3Y2kgzqi574-df-2LfokuinXTXqvL1CrTjY0294LYiLeqQpDgupDhTek",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyVmklDrEKsJzQmaEk31MDGJLKNGDdWKDWVFjxDqElT7OpgC5GNI_cJiHEGHmVmH1ANQHXwC_ETVJi3Y2kgzqi574-df-2LfokuinXTXqvL1CrTjY0294LYiLeqQpDgupDhTek"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/v4yfuuytcjdz",
+     "embedUrl": "https://www.mp4upload.com/embed-v4yfuuytcjdz.html"
     },
     {
-      "number": 3,
-      "title": "Keren abis",
-      "duration": "23m",
-      "synopsis": "Kelas Kiyoko Memainkan Dodgeball Selama P.E. Belakangan, Kiyoko bertemu ayah Yano-kun.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5igkegyxxXcErYbHqZGQRLMlLME.jpg",
-      "url": "https://www.mp4upload.com/embed-h3t56cw7t0bc.html",
-      "embedUrl": "https://www.mp4upload.com/embed-h3t56cw7t0bc.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/c8f5-1760476407961.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/c8f5-1760476407961.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/h3t56cw7t0bc",
-          "embedUrl": "https://www.mp4upload.com/embed-h3t56cw7t0bc.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/c3nvm3zow7ib",
-          "embedUrl": "https://www.mp4upload.com/embed-c3nvm3zow7ib.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jadrqbpxjv38",
-          "embedUrl": "https://www.mp4upload.com/embed-jadrqbpxjv38.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzNJfKrV2bc6885FrEToHpQ85Pu7dFmA03jEWcgWPi4OGKvuPsFy9F68nllfmZblsTmj8zs_DDNtoKqDNwKaYNfhXsSZXyBxgK5w_TWc75GXmINzOhielde_4dpjDOfOD7Mmd4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzNJfKrV2bc6885FrEToHpQ85Pu7dFmA03jEWcgWPi4OGKvuPsFy9F68nllfmZblsTmj8zs_DDNtoKqDNwKaYNfhXsSZXyBxgK5w_TWc75GXmINzOhielde_4dpjDOfOD7Mmd4"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/95dfqhsfn22u",
+     "embedUrl": "https://www.mp4upload.com/embed-95dfqhsfn22u.html"
     },
     {
-      "number": 4,
-      "title": "Orang yang kutaksir",
-      "duration": "23m",
-      "synopsis": "Hashiba mengaku kepada Kiyoko bahwa dia menyukainya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/l8u5OshsJrrIFDId3QRr4B6qHq.jpg",
-      "url": "https://www.mp4upload.com/embed-lelapemfpija.html",
-      "embedUrl": "https://www.mp4upload.com/embed-lelapemfpija.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/3c8d-1761411136524.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/3c8d-1761411136524.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lelapemfpija",
-          "embedUrl": "https://www.mp4upload.com/embed-lelapemfpija.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rdy6mbj25a1h",
-          "embedUrl": "https://www.mp4upload.com/embed-rdy6mbj25a1h.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0zgxttyrqcao",
-          "embedUrl": "https://www.mp4upload.com/embed-0zgxttyrqcao.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw6HCdBklFpnqCK1FFfzFwerpuCuB8XJc2tl1Y80qUoWU7mBzgX5d03A4cn6UkoHqVejYloKBgsqZ5Fktfb0fJNOK0FaxAzFWxVf7pYdKWb7rkXupf9uYisFDH_JA52mRVwGQZb",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw6HCdBklFpnqCK1FFfzFwerpuCuB8XJc2tl1Y80qUoWU7mBzgX5d03A4cn6UkoHqVejYloKBgsqZ5Fktfb0fJNOK0FaxAzFWxVf7pYdKWb7rkXupf9uYisFDH_JA52mRVwGQZb"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "Sesi Belajar",
-      "duration": "23m",
-      "synopsis": "Yano-kun, Kiyoko, Mei, Hashiba, Izumi, dan Tanaka melakukan sesi belajar sebelum ujian tengah semester.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/mKYZSFxRc5C9rUQ5uD75sA4fpZW.jpg",
-      "url": "https://www.mp4upload.com/embed-ti8l047d63x8.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ti8l047d63x8.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/df1d-1766903961275.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/df1d-1766903961275.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ti8l047d63x8",
-          "embedUrl": "https://www.mp4upload.com/embed-ti8l047d63x8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/67wyi9vvkion",
-          "embedUrl": "https://www.mp4upload.com/embed-67wyi9vvkion.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/g2gcm31ev9av",
-          "embedUrl": "https://www.mp4upload.com/embed-g2gcm31ev9av.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyNlP2BEfVMwtnjBpq9Kl0E5WQKRWmLCFeIAcK5r780H_gdV1HRxwFybCevKCAcV81jP0tDWCF_EcoKZR1kCekznsJDDqwyDLfONUVEg4yGRxu1idVbDRlIOsRyaSUDQMlCNt33",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyNlP2BEfVMwtnjBpq9Kl0E5WQKRWmLCFeIAcK5r780H_gdV1HRxwFybCevKCAcV81jP0tDWCF_EcoKZR1kCekznsJDDqwyDLfONUVEg4yGRxu1idVbDRlIOsRyaSUDQMlCNt33"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Cinta",
-      "duration": "23m",
-      "synopsis": "Yano-kun memberi tahu Kiyoko bahwa dia menyukainya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/3ka92CCg2tSOwH6QZqRPkFQq1O9.jpg",
-      "url": "https://www.mp4upload.com/embed-ugody2cwszq4.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ugody2cwszq4.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/4b30-1766952439672.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/4b30-1766952439672.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ugody2cwszq4",
-          "embedUrl": "https://www.mp4upload.com/embed-ugody2cwszq4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qdnjzhs853zu",
-          "embedUrl": "https://www.mp4upload.com/embed-qdnjzhs853zu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6cw1qyw0qsjx",
-          "embedUrl": "https://www.mp4upload.com/embed-6cw1qyw0qsjx.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzlN8jsHzReLta1c2g0yF7LA3a87Te6zDV7A2WfBRfky0oNdWmPnnvn6SBrv8xGtdenpHnRdoUGz1_y96zIFX7_5CQSYQfNsj0aVailKmf3ANDxkg0h6rwZFoQP_jXeoaRX4a6X",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzlN8jsHzReLta1c2g0yF7LA3a87Te6zDV7A2WfBRfky0oNdWmPnnvn6SBrv8xGtdenpHnRdoUGz1_y96zIFX7_5CQSYQfNsj0aVailKmf3ANDxkg0h6rwZFoQP_jXeoaRX4a6X"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Alasan",
-      "duration": "23m",
-      "synopsis": "Yano-kun dan Kiyoko pergi kencan pertama mereka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/565S3fTIKBzKnze0pmPGvHh1mDn.jpg",
-      "url": "https://www.mp4upload.com/embed-h47hb6qoqd81.html",
-      "embedUrl": "https://www.mp4upload.com/embed-h47hb6qoqd81.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/e036-1767112940900.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/e036-1767112940900.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/h47hb6qoqd81",
-          "embedUrl": "https://www.mp4upload.com/embed-h47hb6qoqd81.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/o4qbex28b4mg",
-          "embedUrl": "https://www.mp4upload.com/embed-o4qbex28b4mg.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lskr2hsb646t",
-          "embedUrl": "https://www.mp4upload.com/embed-lskr2hsb646t.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxq4MNhMlKIdsMU5c3UzgnkeQ1VJLjBBd606yHtct_b4uQ2nxjcEgk4sFD-dkjVYetdH_iIcnOTy4w3TI6idep7UDNl7UjmO4oqjnkQI8p_h0z2h5gOiBzcPfJuuQvk7ekQi5Qj",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxq4MNhMlKIdsMU5c3UzgnkeQ1VJLjBBd606yHtct_b4uQ2nxjcEgk4sFD-dkjVYetdH_iIcnOTy4w3TI6idep7UDNl7UjmO4oqjnkQI8p_h0z2h5gOiBzcPfJuuQvk7ekQi5Qj"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Festival Musim Panas",
-      "duration": "23m",
-      "synopsis": "Yano-kun, Kiyoko, Hashiba, Izumi, Mei, dan Tanaka pergi ke festival musim panas bersama.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/pGW0mQZDpkKAnBk5P0Eue8ro88A.jpg",
-      "url": "https://www.mp4upload.com/embed-8xqefmme82u8.html",
-      "embedUrl": "https://www.mp4upload.com/embed-8xqefmme82u8.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/b4e8-1767300632098.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/b4e8-1767300632098.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8xqefmme82u8",
-          "embedUrl": "https://www.mp4upload.com/embed-8xqefmme82u8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hrspt6amjs66",
-          "embedUrl": "https://www.mp4upload.com/embed-hrspt6amjs66.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9n00gfr4pmo4",
-          "embedUrl": "https://www.mp4upload.com/embed-9n00gfr4pmo4.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxT8PsxLaW48jknViAKyT_jufUHVbrXRkjM7TkQSSkNndIHwnN3SUAoAwaKBcNymmp2rkxk-AozkuyiZfmJdE2t9Tqjnm1gcVsOvZETd8RxKtxQTcjnP2Hy9LoBueAxAr6rLBs",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxT8PsxLaW48jknViAKyT_jufUHVbrXRkjM7TkQSSkNndIHwnN3SUAoAwaKBcNymmp2rkxk-AozkuyiZfmJdE2t9Tqjnm1gcVsOvZETd8RxKtxQTcjnP2Hy9LoBueAxAr6rLBs"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Hatiku Adalah...",
-      "duration": "23m",
-      "synopsis": "Yano-kun pergi ke tempat Kiyoko untuk belajar, hanya berdua.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/oQZ0P97okNQmfEMvb15Cft9ysDQ.jpg",
-      "url": "https://www.mp4upload.com/embed-iy533mbblx96.html",
-      "embedUrl": "https://www.mp4upload.com/embed-iy533mbblx96.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/adc8-1767388406954.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/adc8-1767388406954.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/d079-1767388432288.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/d079-1767388432288.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/iy533mbblx96",
-          "embedUrl": "https://www.mp4upload.com/embed-iy533mbblx96.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/xr0ema3wppvw",
-          "embedUrl": "https://www.mp4upload.com/embed-xr0ema3wppvw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/yszphldm4w1f",
-          "embedUrl": "https://www.mp4upload.com/embed-yszphldm4w1f.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dylWU80q01NRE42az5o90JjTSwE6Cxz-FyASd4jVKF97uq8YjbfrCUABnrizFQH0YV3nq2KHkzfjtCsCHfnLJqYWeupheQlQ6nE1O1KYMsdm81Anx0XWuazWS8ReLREiWzbqZ6z",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dylWU80q01NRE42az5o90JjTSwE6Cxz-FyASd4jVKF97uq8YjbfrCUABnrizFQH0YV3nq2KHkzfjtCsCHfnLJqYWeupheQlQ6nE1O1KYMsdm81Anx0XWuazWS8ReLREiWzbqZ6z"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Hari ulang tahun",
-      "duration": "23m",
-      "synopsis": "Kiyoko, Mei, dan Izumi merencanakan kejutan ulang tahun untuk Yano-kun.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/2xvXHM2mk7LYTmbyqlPb3DLKw2B.jpg",
-      "url": "https://www.mp4upload.com/embed-2ex1zb84kocn.html",
-      "embedUrl": "https://www.mp4upload.com/embed-2ex1zb84kocn.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/5854-1767470684309.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/5854-1767470684309.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/83b2-1767470706692.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/83b2-1767470706692.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2ex1zb84kocn",
-          "embedUrl": "https://www.mp4upload.com/embed-2ex1zb84kocn.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/44psiezhzhli",
-          "embedUrl": "https://www.mp4upload.com/embed-44psiezhzhli.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8djcbgp294ho",
-          "embedUrl": "https://www.mp4upload.com/embed-8djcbgp294ho.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxtLFK6Orj-wBzs1IN45NK_yTzQhn0ce_copGPs049I8lUB4oCpdQ5Ht8nuDiVjfPitnWqw9GE6ZtpAlND8KFhQboQ9sjHAnIGhlRHSRvEQulNWpZS7SfBxf2VcqllBVjhCSVne",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxtLFK6Orj-wBzs1IN45NK_yTzQhn0ce_copGPs049I8lUB4oCpdQ5Ht8nuDiVjfPitnWqw9GE6ZtpAlND8KFhQboQ9sjHAnIGhlRHSRvEQulNWpZS7SfBxf2VcqllBVjhCSVne"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Festival Sekolah",
-      "duration": "23m",
-      "synopsis": "Yano-kun berpartisipasi dalam persiapan festival sekolah untuk pertama kalinya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/2BWhr8UYDSmzopFvu7SRVftaX55.jpg",
-      "url": "https://www.mp4upload.com/embed-o0onmbye9zus.html",
-      "embedUrl": "https://www.mp4upload.com/embed-o0onmbye9zus.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/ded2-1767709733591.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/ded2-1767709733591.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/00c2-1767709786611.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/00c2-1767709786611.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/o0onmbye9zus",
-          "embedUrl": "https://www.mp4upload.com/embed-o0onmbye9zus.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/m96gb2s8rrl4",
-          "embedUrl": "https://www.mp4upload.com/embed-m96gb2s8rrl4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5j8sq6op7jhh",
-          "embedUrl": "https://www.mp4upload.com/embed-5j8sq6op7jhh.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzZkefd_Ty6Z1UnifOjtzBdDWCfK4JM01yxKXIMYUaNCc8Mz-TTJ9AUtpoMxfObJsH6kr9koRsuAi0pTEM-uUVUg3uScS1Q2T0kcU1BU-NNrV1e6V0llz7a6D56u9ny45bJp8rO",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzZkefd_Ty6Z1UnifOjtzBdDWCfK4JM01yxKXIMYUaNCc8Mz-TTJ9AUtpoMxfObJsH6kr9koRsuAi0pTEM-uUVUg3uScS1Q2T0kcU1BU-NNrV1e6V0llz7a6D56u9ny45bJp8rO"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Hari Biasa",
-      "duration": "23m",
-      "synopsis": "Masa lalu kelam Yano-kun terungkap.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/nuI6zwPQelZfpBfOF8T0BgyC0la.jpg",
-      "url": "https://www.mp4upload.com/embed-ovnrzujpse4m.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ovnrzujpse4m.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/125f-1767973521872.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/125f-1767973521872.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/f3a8-1767973481498.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/f3a8-1767973481498.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ovnrzujpse4m",
-          "embedUrl": "https://www.mp4upload.com/embed-ovnrzujpse4m.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fo43ie7v4ah6",
-          "embedUrl": "https://www.mp4upload.com/embed-fo43ie7v4ah6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ig8zdihj2w8y",
-          "embedUrl": "https://www.mp4upload.com/embed-ig8zdihj2w8y.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwaCnW4Xz7gzRAD7jA0R4vOPnxjMpmEaKAZ5OgIyxiEM6TuFcHoTTKkWcbgWdhlueZia9HODDj1gSJPxyHLwqzmrWZ-of53imCqjBnD9tHrAzkkRwirvauuwbksC1WpBeN9Z7Q",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwaCnW4Xz7gzRAD7jA0R4vOPnxjMpmEaKAZ5OgIyxiEM6TuFcHoTTKkWcbgWdhlueZia9HODDj1gSJPxyHLwqzmrWZ-of53imCqjBnD9tHrAzkkRwirvauuwbksC1WpBeN9Z7Q"
-        }
-      ]
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzXsK-sC1DHeuF9I0KHHpmK0M5y6R5Z19C6XGzsHt7YjNMrSaHinq1p03H4YXzybhR7Cx7yIzCthv4jAheVtWWNGBHrs9TDiFeglxUuBqFBAtf1EwfrNouhil9x5CngrG0J0GCQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzXsK-sC1DHeuF9I0KHHpmK0M5y6R5Z19C6XGzsHt7YjNMrSaHinq1p03H4YXzybhR7Cx7yIzCthv4jAheVtWWNGBHrs9TDiFeglxUuBqFBAtf1EwfrNouhil9x5CngrG0J0GCQ"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Potret yang Indah",
+   "duration": "23m",
+   "synopsis": "Kiyoko membuatkan makan siang untuk Yano-kun dan menggambar potretnya di kelas seni.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/j4VuPgbsoquVavLmpQvocsjKSwF.jpg",
+   "url": "https://www.mp4upload.com/embed-emlsyrabj6rp.html",
+   "embedUrl": "https://www.mp4upload.com/embed-emlsyrabj6rp.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/146b-1760064210112.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/146b-1760064210112.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/emlsyrabj6rp",
+     "embedUrl": "https://www.mp4upload.com/embed-emlsyrabj6rp.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/l7szrej6xu8u",
+     "embedUrl": "https://www.mp4upload.com/embed-l7szrej6xu8u.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyVmklDrEKsJzQmaEk31MDGJLKNGDdWKDWVFjxDqElT7OpgC5GNI_cJiHEGHmVmH1ANQHXwC_ETVJi3Y2kgzqi574-df-2LfokuinXTXqvL1CrTjY0294LYiLeqQpDgupDhTek",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyVmklDrEKsJzQmaEk31MDGJLKNGDdWKDWVFjxDqElT7OpgC5GNI_cJiHEGHmVmH1ANQHXwC_ETVJi3Y2kgzqi574-df-2LfokuinXTXqvL1CrTjY0294LYiLeqQpDgupDhTek"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Keren abis",
+   "duration": "23m",
+   "synopsis": "Kelas Kiyoko Memainkan Dodgeball Selama P.E. Belakangan, Kiyoko bertemu ayah Yano-kun.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5igkegyxxXcErYbHqZGQRLMlLME.jpg",
+   "url": "https://www.mp4upload.com/embed-h3t56cw7t0bc.html",
+   "embedUrl": "https://www.mp4upload.com/embed-h3t56cw7t0bc.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/c8f5-1760476407961.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/c8f5-1760476407961.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/h3t56cw7t0bc",
+     "embedUrl": "https://www.mp4upload.com/embed-h3t56cw7t0bc.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/c3nvm3zow7ib",
+     "embedUrl": "https://www.mp4upload.com/embed-c3nvm3zow7ib.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/jadrqbpxjv38",
+     "embedUrl": "https://www.mp4upload.com/embed-jadrqbpxjv38.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzNJfKrV2bc6885FrEToHpQ85Pu7dFmA03jEWcgWPi4OGKvuPsFy9F68nllfmZblsTmj8zs_DDNtoKqDNwKaYNfhXsSZXyBxgK5w_TWc75GXmINzOhielde_4dpjDOfOD7Mmd4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzNJfKrV2bc6885FrEToHpQ85Pu7dFmA03jEWcgWPi4OGKvuPsFy9F68nllfmZblsTmj8zs_DDNtoKqDNwKaYNfhXsSZXyBxgK5w_TWc75GXmINzOhielde_4dpjDOfOD7Mmd4"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Orang yang kutaksir",
+   "duration": "23m",
+   "synopsis": "Hashiba mengaku kepada Kiyoko bahwa dia menyukainya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/l8u5OshsJrrIFDId3QRr4B6qHq.jpg",
+   "url": "https://www.mp4upload.com/embed-lelapemfpija.html",
+   "embedUrl": "https://www.mp4upload.com/embed-lelapemfpija.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/3c8d-1761411136524.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/3c8d-1761411136524.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/lelapemfpija",
+     "embedUrl": "https://www.mp4upload.com/embed-lelapemfpija.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rdy6mbj25a1h",
+     "embedUrl": "https://www.mp4upload.com/embed-rdy6mbj25a1h.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw6HCdBklFpnqCK1FFfzFwerpuCuB8XJc2tl1Y80qUoWU7mBzgX5d03A4cn6UkoHqVejYloKBgsqZ5Fktfb0fJNOK0FaxAzFWxVf7pYdKWb7rkXupf9uYisFDH_JA52mRVwGQZb",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw6HCdBklFpnqCK1FFfzFwerpuCuB8XJc2tl1Y80qUoWU7mBzgX5d03A4cn6UkoHqVejYloKBgsqZ5Fktfb0fJNOK0FaxAzFWxVf7pYdKWb7rkXupf9uYisFDH_JA52mRVwGQZb"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Sesi Belajar",
+   "duration": "23m",
+   "synopsis": "Yano-kun, Kiyoko, Mei, Hashiba, Izumi, dan Tanaka melakukan sesi belajar sebelum ujian tengah semester.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/mKYZSFxRc5C9rUQ5uD75sA4fpZW.jpg",
+   "url": "https://www.mp4upload.com/embed-ti8l047d63x8.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ti8l047d63x8.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/df1d-1766903961275.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/df1d-1766903961275.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ti8l047d63x8",
+     "embedUrl": "https://www.mp4upload.com/embed-ti8l047d63x8.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/67wyi9vvkion",
+     "embedUrl": "https://www.mp4upload.com/embed-67wyi9vvkion.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/g2gcm31ev9av",
+     "embedUrl": "https://www.mp4upload.com/embed-g2gcm31ev9av.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyNlP2BEfVMwtnjBpq9Kl0E5WQKRWmLCFeIAcK5r780H_gdV1HRxwFybCevKCAcV81jP0tDWCF_EcoKZR1kCekznsJDDqwyDLfONUVEg4yGRxu1idVbDRlIOsRyaSUDQMlCNt33",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyNlP2BEfVMwtnjBpq9Kl0E5WQKRWmLCFeIAcK5r780H_gdV1HRxwFybCevKCAcV81jP0tDWCF_EcoKZR1kCekznsJDDqwyDLfONUVEg4yGRxu1idVbDRlIOsRyaSUDQMlCNt33"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Cinta",
+   "duration": "23m",
+   "synopsis": "Yano-kun memberi tahu Kiyoko bahwa dia menyukainya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/3ka92CCg2tSOwH6QZqRPkFQq1O9.jpg",
+   "url": "https://www.mp4upload.com/embed-ugody2cwszq4.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ugody2cwszq4.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/4b30-1766952439672.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/4b30-1766952439672.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ugody2cwszq4",
+     "embedUrl": "https://www.mp4upload.com/embed-ugody2cwszq4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qdnjzhs853zu",
+     "embedUrl": "https://www.mp4upload.com/embed-qdnjzhs853zu.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzlN8jsHzReLta1c2g0yF7LA3a87Te6zDV7A2WfBRfky0oNdWmPnnvn6SBrv8xGtdenpHnRdoUGz1_y96zIFX7_5CQSYQfNsj0aVailKmf3ANDxkg0h6rwZFoQP_jXeoaRX4a6X",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzlN8jsHzReLta1c2g0yF7LA3a87Te6zDV7A2WfBRfky0oNdWmPnnvn6SBrv8xGtdenpHnRdoUGz1_y96zIFX7_5CQSYQfNsj0aVailKmf3ANDxkg0h6rwZFoQP_jXeoaRX4a6X"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Alasan",
+   "duration": "23m",
+   "synopsis": "Yano-kun dan Kiyoko pergi kencan pertama mereka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/565S3fTIKBzKnze0pmPGvHh1mDn.jpg",
+   "url": "https://www.mp4upload.com/embed-h47hb6qoqd81.html",
+   "embedUrl": "https://www.mp4upload.com/embed-h47hb6qoqd81.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/e036-1767112940900.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/e036-1767112940900.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/h47hb6qoqd81",
+     "embedUrl": "https://www.mp4upload.com/embed-h47hb6qoqd81.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/o4qbex28b4mg",
+     "embedUrl": "https://www.mp4upload.com/embed-o4qbex28b4mg.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/lskr2hsb646t",
+     "embedUrl": "https://www.mp4upload.com/embed-lskr2hsb646t.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxq4MNhMlKIdsMU5c3UzgnkeQ1VJLjBBd606yHtct_b4uQ2nxjcEgk4sFD-dkjVYetdH_iIcnOTy4w3TI6idep7UDNl7UjmO4oqjnkQI8p_h0z2h5gOiBzcPfJuuQvk7ekQi5Qj",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxq4MNhMlKIdsMU5c3UzgnkeQ1VJLjBBd606yHtct_b4uQ2nxjcEgk4sFD-dkjVYetdH_iIcnOTy4w3TI6idep7UDNl7UjmO4oqjnkQI8p_h0z2h5gOiBzcPfJuuQvk7ekQi5Qj"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Festival Musim Panas",
+   "duration": "23m",
+   "synopsis": "Yano-kun, Kiyoko, Hashiba, Izumi, Mei, dan Tanaka pergi ke festival musim panas bersama.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/pGW0mQZDpkKAnBk5P0Eue8ro88A.jpg",
+   "url": "https://www.mp4upload.com/embed-8xqefmme82u8.html",
+   "embedUrl": "https://www.mp4upload.com/embed-8xqefmme82u8.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/b4e8-1767300632098.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/b4e8-1767300632098.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8xqefmme82u8",
+     "embedUrl": "https://www.mp4upload.com/embed-8xqefmme82u8.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hrspt6amjs66",
+     "embedUrl": "https://www.mp4upload.com/embed-hrspt6amjs66.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9n00gfr4pmo4",
+     "embedUrl": "https://www.mp4upload.com/embed-9n00gfr4pmo4.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxT8PsxLaW48jknViAKyT_jufUHVbrXRkjM7TkQSSkNndIHwnN3SUAoAwaKBcNymmp2rkxk-AozkuyiZfmJdE2t9Tqjnm1gcVsOvZETd8RxKtxQTcjnP2Hy9LoBueAxAr6rLBs",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxT8PsxLaW48jknViAKyT_jufUHVbrXRkjM7TkQSSkNndIHwnN3SUAoAwaKBcNymmp2rkxk-AozkuyiZfmJdE2t9Tqjnm1gcVsOvZETd8RxKtxQTcjnP2Hy9LoBueAxAr6rLBs"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Hatiku Adalah...",
+   "duration": "23m",
+   "synopsis": "Yano-kun pergi ke tempat Kiyoko untuk belajar, hanya berdua.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/oQZ0P97okNQmfEMvb15Cft9ysDQ.jpg",
+   "url": "https://www.mp4upload.com/embed-iy533mbblx96.html",
+   "embedUrl": "https://www.mp4upload.com/embed-iy533mbblx96.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/adc8-1767388406954.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/adc8-1767388406954.mp4"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/d079-1767388432288.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/d079-1767388432288.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/iy533mbblx96",
+     "embedUrl": "https://www.mp4upload.com/embed-iy533mbblx96.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/xr0ema3wppvw",
+     "embedUrl": "https://www.mp4upload.com/embed-xr0ema3wppvw.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dylWU80q01NRE42az5o90JjTSwE6Cxz-FyASd4jVKF97uq8YjbfrCUABnrizFQH0YV3nq2KHkzfjtCsCHfnLJqYWeupheQlQ6nE1O1KYMsdm81Anx0XWuazWS8ReLREiWzbqZ6z",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dylWU80q01NRE42az5o90JjTSwE6Cxz-FyASd4jVKF97uq8YjbfrCUABnrizFQH0YV3nq2KHkzfjtCsCHfnLJqYWeupheQlQ6nE1O1KYMsdm81Anx0XWuazWS8ReLREiWzbqZ6z"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Hari ulang tahun",
+   "duration": "23m",
+   "synopsis": "Kiyoko, Mei, dan Izumi merencanakan kejutan ulang tahun untuk Yano-kun.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/2xvXHM2mk7LYTmbyqlPb3DLKw2B.jpg",
+   "url": "https://www.mp4upload.com/embed-2ex1zb84kocn.html",
+   "embedUrl": "https://www.mp4upload.com/embed-2ex1zb84kocn.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/5854-1767470684309.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/5854-1767470684309.mp4"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/83b2-1767470706692.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/83b2-1767470706692.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2ex1zb84kocn",
+     "embedUrl": "https://www.mp4upload.com/embed-2ex1zb84kocn.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/44psiezhzhli",
+     "embedUrl": "https://www.mp4upload.com/embed-44psiezhzhli.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxtLFK6Orj-wBzs1IN45NK_yTzQhn0ce_copGPs049I8lUB4oCpdQ5Ht8nuDiVjfPitnWqw9GE6ZtpAlND8KFhQboQ9sjHAnIGhlRHSRvEQulNWpZS7SfBxf2VcqllBVjhCSVne",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxtLFK6Orj-wBzs1IN45NK_yTzQhn0ce_copGPs049I8lUB4oCpdQ5Ht8nuDiVjfPitnWqw9GE6ZtpAlND8KFhQboQ9sjHAnIGhlRHSRvEQulNWpZS7SfBxf2VcqllBVjhCSVne"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Festival Sekolah",
+   "duration": "23m",
+   "synopsis": "Yano-kun berpartisipasi dalam persiapan festival sekolah untuk pertama kalinya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/2BWhr8UYDSmzopFvu7SRVftaX55.jpg",
+   "url": "https://www.mp4upload.com/embed-o0onmbye9zus.html",
+   "embedUrl": "https://www.mp4upload.com/embed-o0onmbye9zus.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/ded2-1767709733591.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/ded2-1767709733591.mp4"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/00c2-1767709786611.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/00c2-1767709786611.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/o0onmbye9zus",
+     "embedUrl": "https://www.mp4upload.com/embed-o0onmbye9zus.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/m96gb2s8rrl4",
+     "embedUrl": "https://www.mp4upload.com/embed-m96gb2s8rrl4.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzZkefd_Ty6Z1UnifOjtzBdDWCfK4JM01yxKXIMYUaNCc8Mz-TTJ9AUtpoMxfObJsH6kr9koRsuAi0pTEM-uUVUg3uScS1Q2T0kcU1BU-NNrV1e6V0llz7a6D56u9ny45bJp8rO",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzZkefd_Ty6Z1UnifOjtzBdDWCfK4JM01yxKXIMYUaNCc8Mz-TTJ9AUtpoMxfObJsH6kr9koRsuAi0pTEM-uUVUg3uScS1Q2T0kcU1BU-NNrV1e6V0llz7a6D56u9ny45bJp8rO"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Hari Biasa",
+   "duration": "23m",
+   "synopsis": "Masa lalu kelam Yano-kun terungkap.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/nuI6zwPQelZfpBfOF8T0BgyC0la.jpg",
+   "url": "https://www.mp4upload.com/embed-ovnrzujpse4m.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ovnrzujpse4m.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/125f-1767973521872.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/125f-1767973521872.mp4"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/f3a8-1767973481498.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/f3a8-1767973481498.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ovnrzujpse4m",
+     "embedUrl": "https://www.mp4upload.com/embed-ovnrzujpse4m.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fo43ie7v4ah6",
+     "embedUrl": "https://www.mp4upload.com/embed-fo43ie7v4ah6.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwaCnW4Xz7gzRAD7jA0R4vOPnxjMpmEaKAZ5OgIyxiEM6TuFcHoTTKkWcbgWdhlueZia9HODDj1gSJPxyHLwqzmrWZ-of53imCqjBnD9tHrAzkkRwirvauuwbksC1WpBeN9Z7Q",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwaCnW4Xz7gzRAD7jA0R4vOPnxjMpmEaKAZ5OgIyxiEM6TuFcHoTTKkWcbgWdhlueZia9HODDj1gSJPxyHLwqzmrWZ-of53imCqjBnD9tHrAzkkRwirvauuwbksC1WpBeN9Z7Q"
+    }
+   ]
+  }
+ ]
 }

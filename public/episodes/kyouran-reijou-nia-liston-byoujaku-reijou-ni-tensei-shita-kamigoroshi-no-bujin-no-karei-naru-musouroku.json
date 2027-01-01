@@ -1,355 +1,355 @@
 {
-  "id": "kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku",
-  "title": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
-  "total": 12,
-  "episodes": [
+ "id": "kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku",
+ "title": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Bangkit Dari Kegelapan",
+   "duration": "24m",
+   "synopsis": "Saat memulihkan diri, pejuang yang kini hidup sebagai Nia Liston menemukan ketertarikan tak terduga terhadap teknologi Magivision.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/1fbcQhANNi8oWuv1ELkHdIVbqJn.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2cbf1f32-3fd9-4f03-acd0-07bd465b93dd%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2cbf1f32-3fd9-4f03-acd0-07bd465b93dd%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Bangkit Dari Kegelapan",
-      "duration": "24m",
-      "synopsis": "Saat memulihkan diri, pejuang yang kini hidup sebagai Nia Liston menemukan ketertarikan tak terduga terhadap teknologi Magivision.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/1fbcQhANNi8oWuv1ELkHdIVbqJn.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2cbf1f32-3fd9-4f03-acd0-07bd465b93dd%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2cbf1f32-3fd9-4f03-acd0-07bd465b93dd%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/2cbf1f32-3fd9-4f03-acd0-07bd465b93dd/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2cbf1f32-3fd9-4f03-acd0-07bd465b93dd%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/t21s58nhplp5",
-          "embedUrl": "https://www.mp4upload.com/embed-t21s58nhplp5.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzgyeKnDj4pi_Vk2SoklHbCZE7Qrh2nUO2ZKAetQzFu-PMvH2ihMSvodv8TAcylB75XPkGGmzouze_XF5_qja6ZFFzpCVaiuoLAlLuv4U6my5IpzxwiacSqenFpRyxao5iYqa-b",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzgyeKnDj4pi_Vk2SoklHbCZE7Qrh2nUO2ZKAetQzFu-PMvH2ihMSvodv8TAcylB75XPkGGmzouze_XF5_qja6ZFFzpCVaiuoLAlLuv4U6my5IpzxwiacSqenFpRyxao5iYqa-b"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/2cbf1f32-3fd9-4f03-acd0-07bd465b93dd/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2cbf1f32-3fd9-4f03-acd0-07bd465b93dd%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Pekerjaan di Ibukota Kerajaan",
-      "duration": "24m",
-      "synopsis": "Seorang aktris yang menuntut tidak terlalu memikirkan Nia, tidak menyadari betapa hebatnya dia sebenarnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/1RIFwnDZ4w6DXJfYroTE1GlpO05.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd930b1dc-6019-40da-9f1b-e3e1d75c6877%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd930b1dc-6019-40da-9f1b-e3e1d75c6877%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/d930b1dc-6019-40da-9f1b-e3e1d75c6877/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd930b1dc-6019-40da-9f1b-e3e1d75c6877%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/epw3o2yijipb",
-          "embedUrl": "https://www.mp4upload.com/embed-epw3o2yijipb.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyEUEE9HuX9pDWPceWAdEWhZ70wi1nxtZfYUq9_tBwPEgst-sy87FPU6cnanbEY33EuFjbgp2MtB788WUXUkgELr95-IgZBCK3t39qI5SNVIhf1rfGfIAAiiF9rxQMQXR_I8zA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyEUEE9HuX9pDWPceWAdEWhZ70wi1nxtZfYUq9_tBwPEgst-sy87FPU6cnanbEY33EuFjbgp2MtB788WUXUkgELr95-IgZBCK3t39qI5SNVIhf1rfGfIAAiiF9rxQMQXR_I8zA"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/t21s58nhplp5",
+     "embedUrl": "https://www.mp4upload.com/embed-t21s58nhplp5.html"
     },
     {
-      "number": 3,
-      "title": "Setelah Tirai Jatuh",
-      "duration": "24m",
-      "synopsis": "Nia akan pergi tetapi sebelumnya menepati janjinya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/nBuR9zJofrQ9qUZpjPntsL1zKiI.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbfe97af8-febd-4306-8da3-4237a8a95dbf%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbfe97af8-febd-4306-8da3-4237a8a95dbf%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/bfe97af8-febd-4306-8da3-4237a8a95dbf/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbfe97af8-febd-4306-8da3-4237a8a95dbf%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hr3wy9lhgcre",
-          "embedUrl": "https://www.mp4upload.com/embed-hr3wy9lhgcre.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwhiOLnn8RVSZjEnPUkQQgNYK0dyW_JTa_2TcoW2pgsMgIun23d0d5tEUXhnku71VJyEy4gunbGGqfsxuELX79u5hKTyz5QHO4n40_gkEZ146jHcknofr6MT-mKam7kzwfNbyrz",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwhiOLnn8RVSZjEnPUkQQgNYK0dyW_JTa_2TcoW2pgsMgIun23d0d5tEUXhnku71VJyEy4gunbGGqfsxuELX79u5hKTyz5QHO4n40_gkEZ146jHcknofr6MT-mKam7kzwfNbyrz"
-        }
-      ]
-    },
-    {
-      "number": 4,
-      "title": "Para Gadis Bertemu",
-      "duration": "24m",
-      "synopsis": "Hari pertama Nia di Akademi Altoire ditandai dengan teman baru dan saingan baru.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/wIXZCDy5ows6IGIUaINnENoRj4h.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F10186cf2-6f26-4e10-bad7-de9a9506ca88%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F10186cf2-6f26-4e10-bad7-de9a9506ca88%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/10186cf2-6f26-4e10-bad7-de9a9506ca88/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F10186cf2-6f26-4e10-bad7-de9a9506ca88%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/flpze81t6udn",
-          "embedUrl": "https://www.mp4upload.com/embed-flpze81t6udn.html"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "Pertemuan Pembukaan Proyek Magivision",
-      "duration": "24m",
-      "synopsis": "Nia menjalani kehidupan barunya di akademi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/7GrOPHa0MIeRKllIxmlYoI9LdMT.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fde861b91-43ed-47ad-bb67-5b8611751cfc%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fde861b91-43ed-47ad-bb67-5b8611751cfc%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/de861b91-43ed-47ad-bb67-5b8611751cfc/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fde861b91-43ed-47ad-bb67-5b8611751cfc%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/u9k4zi0o3nie",
-          "embedUrl": "https://www.mp4upload.com/embed-u9k4zi0o3nie.html"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Turnamen Akademi Seni Bela Diri Telah Dimulai!",
-      "duration": "25m",
-      "synopsis": "Saat akademi mempersiapkan turnamen seni bela diri, Nia belajar tentang arena yang jauh lebih berbahaya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/uJxdJxpphiAqXbrE4dAWiXXr171.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2017e088-322e-4ce2-9fa4-ee4d76e2cec4%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2017e088-322e-4ce2-9fa4-ee4d76e2cec4%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/2017e088-322e-4ce2-9fa4-ee4d76e2cec4/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2017e088-322e-4ce2-9fa4-ee4d76e2cec4%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/3EavaM-Jg",
-          "embedUrl": "https://player.abyssplayer.com/3EavaM-Jg"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/m6kpqv1yfns2",
-          "embedUrl": "https://www.mp4upload.com/embed-m6kpqv1yfns2.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwhqL45Vlrceoz1exRD-rpWMXY_U2oqZZlmGpMuWNFDUKKRlgzLA1pA5U56QnL8RloRlWX0uJOY0ePaZOc0NtLVvJgXc61jaXXTnGNT-nEkAkNiNPvl56gsYMkpyA9l1yjYNMfg",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwhqL45Vlrceoz1exRD-rpWMXY_U2oqZZlmGpMuWNFDUKKRlgzLA1pA5U56QnL8RloRlWX0uJOY0ePaZOc0NtLVvJgXc61jaXXTnGNT-nEkAkNiNPvl56gsYMkpyA9l1yjYNMfg"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Menyusup ke Umbral Arena",
-      "duration": "25m",
-      "synopsis": "Umbral Arena adalah segalanya yang Nia harapkan. Namun ada satu hal yang tidak dia duga: dia mengenali salah satu petarung.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ebfiDpZ2JeNCZsyLYeksaa7gwQn.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbe50b576-6fd2-4a58-ab4f-20fd9371fc8e%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbe50b576-6fd2-4a58-ab4f-20fd9371fc8e%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/be50b576-6fd2-4a58-ab4f-20fd9371fc8e/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbe50b576-6fd2-4a58-ab4f-20fd9371fc8e%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/XQlROt9pZ",
-          "embedUrl": "https://player.abyssplayer.com/XQlROt9pZ"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7cl3i6y0qybx",
-          "embedUrl": "https://www.mp4upload.com/embed-7cl3i6y0qybx.html"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Bilah Pedang Iblis",
-      "duration": "25m",
-      "synopsis": "Nia turun tangan setelah menyaksikan cedera.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/cNUfxmhKyCZKYoemjD5zSdL6Bs0.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5bf687b1-168c-47a3-a9aa-39f19557602f%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5bf687b1-168c-47a3-a9aa-39f19557602f%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5bf687b1-168c-47a3-a9aa-39f19557602f/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5bf687b1-168c-47a3-a9aa-39f19557602f%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/Ut9CzE8RH",
-          "embedUrl": "https://player.abyssplayer.com/Ut9CzE8RH"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/i29umh1mjx64",
-          "embedUrl": "https://www.mp4upload.com/embed-i29umh1mjx64.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "9 Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku Episode 9 Subtitle Indonesia Sub December 1, 2026",
-      "duration": "24m",
-      "synopsis": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku — 9 Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku Episode 9 Subtitle Indonesia Sub December 1, 2026",
-      "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376252-5317-159223.jpg?resize=247,350",
-      "url": "https://www.mp4upload.com/embed-hq9bm3gb3qbz.html",
-      "embedUrl": "https://www.mp4upload.com/embed-hq9bm3gb3qbz.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hq9bm3gb3qbz",
-          "embedUrl": "https://www.mp4upload.com/embed-hq9bm3gb3qbz.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "10 Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku Episode 10 Subtitle Indonesia Sub December 8, 2026",
-      "duration": "24m",
-      "synopsis": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku — 10 Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku Episode 10 Subtitle Indonesia Sub December 8, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/656/1641570.jpg",
-      "url": "https://www.mp4upload.com/embed-zfyt938hs35e.html",
-      "embedUrl": "https://www.mp4upload.com/embed-zfyt938hs35e.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zfyt938hs35e",
-          "embedUrl": "https://www.mp4upload.com/embed-zfyt938hs35e.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "New Episode Episode 11",
-      "duration": "24m",
-      "synopsis": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku — New Episode Episode 11",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/658/1645456.jpg",
-      "url": "https://www.mp4upload.com/embed-w7umxoebplbr.html",
-      "embedUrl": "https://www.mp4upload.com/embed-w7umxoebplbr.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/w7umxoebplbr",
-          "embedUrl": "https://www.mp4upload.com/embed-w7umxoebplbr.html"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "12 Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku Episode 12 Subtitle Indonesia Sub December 22, 2026",
-      "duration": "24m",
-      "synopsis": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku — 12 Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku Episode 12 Subtitle Indonesia Sub December 22, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/658/1647481.jpg",
-      "url": "https://www.mp4upload.com/embed-sg4oo6nnwm6i.html",
-      "embedUrl": "https://www.mp4upload.com/embed-sg4oo6nnwm6i.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sg4oo6nnwm6i",
-          "embedUrl": "https://www.mp4upload.com/embed-sg4oo6nnwm6i.html"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzgyeKnDj4pi_Vk2SoklHbCZE7Qrh2nUO2ZKAetQzFu-PMvH2ihMSvodv8TAcylB75XPkGGmzouze_XF5_qja6ZFFzpCVaiuoLAlLuv4U6my5IpzxwiacSqenFpRyxao5iYqa-b",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzgyeKnDj4pi_Vk2SoklHbCZE7Qrh2nUO2ZKAetQzFu-PMvH2ihMSvodv8TAcylB75XPkGGmzouze_XF5_qja6ZFFzpCVaiuoLAlLuv4U6my5IpzxwiacSqenFpRyxao5iYqa-b"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Pekerjaan di Ibukota Kerajaan",
+   "duration": "24m",
+   "synopsis": "Seorang aktris yang menuntut tidak terlalu memikirkan Nia, tidak menyadari betapa hebatnya dia sebenarnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/1RIFwnDZ4w6DXJfYroTE1GlpO05.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd930b1dc-6019-40da-9f1b-e3e1d75c6877%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd930b1dc-6019-40da-9f1b-e3e1d75c6877%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/d930b1dc-6019-40da-9f1b-e3e1d75c6877/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd930b1dc-6019-40da-9f1b-e3e1d75c6877%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/epw3o2yijipb",
+     "embedUrl": "https://www.mp4upload.com/embed-epw3o2yijipb.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyEUEE9HuX9pDWPceWAdEWhZ70wi1nxtZfYUq9_tBwPEgst-sy87FPU6cnanbEY33EuFjbgp2MtB788WUXUkgELr95-IgZBCK3t39qI5SNVIhf1rfGfIAAiiF9rxQMQXR_I8zA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyEUEE9HuX9pDWPceWAdEWhZ70wi1nxtZfYUq9_tBwPEgst-sy87FPU6cnanbEY33EuFjbgp2MtB788WUXUkgELr95-IgZBCK3t39qI5SNVIhf1rfGfIAAiiF9rxQMQXR_I8zA"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Setelah Tirai Jatuh",
+   "duration": "24m",
+   "synopsis": "Nia akan pergi tetapi sebelumnya menepati janjinya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/nBuR9zJofrQ9qUZpjPntsL1zKiI.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbfe97af8-febd-4306-8da3-4237a8a95dbf%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbfe97af8-febd-4306-8da3-4237a8a95dbf%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/bfe97af8-febd-4306-8da3-4237a8a95dbf/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbfe97af8-febd-4306-8da3-4237a8a95dbf%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hr3wy9lhgcre",
+     "embedUrl": "https://www.mp4upload.com/embed-hr3wy9lhgcre.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwhiOLnn8RVSZjEnPUkQQgNYK0dyW_JTa_2TcoW2pgsMgIun23d0d5tEUXhnku71VJyEy4gunbGGqfsxuELX79u5hKTyz5QHO4n40_gkEZ146jHcknofr6MT-mKam7kzwfNbyrz",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwhiOLnn8RVSZjEnPUkQQgNYK0dyW_JTa_2TcoW2pgsMgIun23d0d5tEUXhnku71VJyEy4gunbGGqfsxuELX79u5hKTyz5QHO4n40_gkEZ146jHcknofr6MT-mKam7kzwfNbyrz"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Para Gadis Bertemu",
+   "duration": "24m",
+   "synopsis": "Hari pertama Nia di Akademi Altoire ditandai dengan teman baru dan saingan baru.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/wIXZCDy5ows6IGIUaINnENoRj4h.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F10186cf2-6f26-4e10-bad7-de9a9506ca88%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F10186cf2-6f26-4e10-bad7-de9a9506ca88%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/10186cf2-6f26-4e10-bad7-de9a9506ca88/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F10186cf2-6f26-4e10-bad7-de9a9506ca88%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/flpze81t6udn",
+     "embedUrl": "https://www.mp4upload.com/embed-flpze81t6udn.html"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Pertemuan Pembukaan Proyek Magivision",
+   "duration": "24m",
+   "synopsis": "Nia menjalani kehidupan barunya di akademi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/7GrOPHa0MIeRKllIxmlYoI9LdMT.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fde861b91-43ed-47ad-bb67-5b8611751cfc%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fde861b91-43ed-47ad-bb67-5b8611751cfc%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/de861b91-43ed-47ad-bb67-5b8611751cfc/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fde861b91-43ed-47ad-bb67-5b8611751cfc%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/u9k4zi0o3nie",
+     "embedUrl": "https://www.mp4upload.com/embed-u9k4zi0o3nie.html"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Turnamen Akademi Seni Bela Diri Telah Dimulai!",
+   "duration": "25m",
+   "synopsis": "Saat akademi mempersiapkan turnamen seni bela diri, Nia belajar tentang arena yang jauh lebih berbahaya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/uJxdJxpphiAqXbrE4dAWiXXr171.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2017e088-322e-4ce2-9fa4-ee4d76e2cec4%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2017e088-322e-4ce2-9fa4-ee4d76e2cec4%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/2017e088-322e-4ce2-9fa4-ee4d76e2cec4/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2017e088-322e-4ce2-9fa4-ee4d76e2cec4%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/3EavaM-Jg",
+     "embedUrl": "https://player.abyssplayer.com/3EavaM-Jg"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/m6kpqv1yfns2",
+     "embedUrl": "https://www.mp4upload.com/embed-m6kpqv1yfns2.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwhqL45Vlrceoz1exRD-rpWMXY_U2oqZZlmGpMuWNFDUKKRlgzLA1pA5U56QnL8RloRlWX0uJOY0ePaZOc0NtLVvJgXc61jaXXTnGNT-nEkAkNiNPvl56gsYMkpyA9l1yjYNMfg",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwhqL45Vlrceoz1exRD-rpWMXY_U2oqZZlmGpMuWNFDUKKRlgzLA1pA5U56QnL8RloRlWX0uJOY0ePaZOc0NtLVvJgXc61jaXXTnGNT-nEkAkNiNPvl56gsYMkpyA9l1yjYNMfg"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Menyusup ke Umbral Arena",
+   "duration": "25m",
+   "synopsis": "Umbral Arena adalah segalanya yang Nia harapkan. Namun ada satu hal yang tidak dia duga: dia mengenali salah satu petarung.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ebfiDpZ2JeNCZsyLYeksaa7gwQn.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbe50b576-6fd2-4a58-ab4f-20fd9371fc8e%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbe50b576-6fd2-4a58-ab4f-20fd9371fc8e%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/be50b576-6fd2-4a58-ab4f-20fd9371fc8e/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbe50b576-6fd2-4a58-ab4f-20fd9371fc8e%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/XQlROt9pZ",
+     "embedUrl": "https://player.abyssplayer.com/XQlROt9pZ"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7cl3i6y0qybx",
+     "embedUrl": "https://www.mp4upload.com/embed-7cl3i6y0qybx.html"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Bilah Pedang Iblis",
+   "duration": "25m",
+   "synopsis": "Nia turun tangan setelah menyaksikan cedera.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/cNUfxmhKyCZKYoemjD5zSdL6Bs0.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5bf687b1-168c-47a3-a9aa-39f19557602f%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5bf687b1-168c-47a3-a9aa-39f19557602f%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5bf687b1-168c-47a3-a9aa-39f19557602f/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5bf687b1-168c-47a3-a9aa-39f19557602f%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/Ut9CzE8RH",
+     "embedUrl": "https://player.abyssplayer.com/Ut9CzE8RH"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/i29umh1mjx64",
+     "embedUrl": "https://www.mp4upload.com/embed-i29umh1mjx64.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "9 Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku Episode 9 Subtitle Indonesia Sub December 1, 2026",
+   "duration": "24m",
+   "synopsis": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku — 9 Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku Episode 9 Subtitle Indonesia Sub December 1, 2026",
+   "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376252-5317-159223.jpg?resize=247,350",
+   "url": "https://www.mp4upload.com/embed-hq9bm3gb3qbz.html",
+   "embedUrl": "https://www.mp4upload.com/embed-hq9bm3gb3qbz.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hq9bm3gb3qbz",
+     "embedUrl": "https://www.mp4upload.com/embed-hq9bm3gb3qbz.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "10 Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku Episode 10 Subtitle Indonesia Sub December 8, 2026",
+   "duration": "24m",
+   "synopsis": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku — 10 Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku Episode 10 Subtitle Indonesia Sub December 8, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/656/1641570.jpg",
+   "url": "https://www.mp4upload.com/embed-zfyt938hs35e.html",
+   "embedUrl": "https://www.mp4upload.com/embed-zfyt938hs35e.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zfyt938hs35e",
+     "embedUrl": "https://www.mp4upload.com/embed-zfyt938hs35e.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "New Episode Episode 11",
+   "duration": "24m",
+   "synopsis": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku — New Episode Episode 11",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/658/1645456.jpg",
+   "url": "https://www.mp4upload.com/embed-w7umxoebplbr.html",
+   "embedUrl": "https://www.mp4upload.com/embed-w7umxoebplbr.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/w7umxoebplbr",
+     "embedUrl": "https://www.mp4upload.com/embed-w7umxoebplbr.html"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "12 Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku Episode 12 Subtitle Indonesia Sub December 22, 2026",
+   "duration": "24m",
+   "synopsis": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku — 12 Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku Episode 12 Subtitle Indonesia Sub December 22, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/658/1647481.jpg",
+   "url": "https://www.mp4upload.com/embed-sg4oo6nnwm6i.html",
+   "embedUrl": "https://www.mp4upload.com/embed-sg4oo6nnwm6i.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/sg4oo6nnwm6i",
+     "embedUrl": "https://www.mp4upload.com/embed-sg4oo6nnwm6i.html"
+    }
+   ]
+  }
+ ]
 }

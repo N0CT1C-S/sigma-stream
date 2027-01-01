@@ -1,611 +1,611 @@
 {
-  "id": "otome-kaijuu-caram-liser",
-  "title": "Otome Kaijuu Caraméliser",
-  "total": 12,
-  "episodes": [
+ "id": "otome-kaijuu-caram-liser",
+ "title": "Otome Kaijuu Caraméliser",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Gadis Kaiju Muncul di Tokyo",
+   "duration": "24m",
+   "synopsis": "Kuroe orang luar mulai mengalami perubahan fisiologis yang rumit di masa remaja.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/aaSAx6CHnPdnGOz2LC6SELTscfK.jpg",
+   "url": "https://www.mp4upload.com/embed-1byyhl7v27xy.html",
+   "embedUrl": "https://www.mp4upload.com/embed-1byyhl7v27xy.html",
+   "servers": [
     {
-      "number": 1.0,
-      "title": "Gadis Kaiju Muncul di Tokyo",
-      "duration": "24m",
-      "synopsis": "Kuroe orang luar mulai mengalami perubahan fisiologis yang rumit di masa remaja.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/aaSAx6CHnPdnGOz2LC6SELTscfK.jpg",
-      "url": "https://www.mp4upload.com/embed-1byyhl7v27xy.html",
-      "embedUrl": "https://www.mp4upload.com/embed-1byyhl7v27xy.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/a503kegenbyr",
-          "embedUrl": "https://www.mp4upload.com/embed-a503kegenbyr.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/ve8dbf1wj3hc",
-          "embedUrl": "https://www.mp4upload.com/embed-ve8dbf1wj3hc.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/1byyhl7v27xy",
-          "embedUrl": "https://www.mp4upload.com/embed-1byyhl7v27xy.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyEnOFB6o7IYk0h8KdFWyMFDHMx_1gbAhBB0n9y4J3DKzn_mRy08XNvW5dkxEQdOmv_4myNg8ljeMmhJsF1uZL8OUh4vpIaseS_jaBkFSGhB6S7ju3mEQqH9VIe15gZ5yXZsYdd",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyEnOFB6o7IYk0h8KdFWyMFDHMx_1gbAhBB0n9y4J3DKzn_mRy08XNvW5dkxEQdOmv_4myNg8ljeMmhJsF1uZL8OUh4vpIaseS_jaBkFSGhB6S7ju3mEQqH9VIe15gZ5yXZsYdd",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/a503kegenbyr",
+     "embedUrl": "https://www.mp4upload.com/embed-a503kegenbyr.html",
+     "label": "1080p FHD",
+     "bitrate": ""
     },
     {
-      "number": 2.0,
-      "title": "Pintu yang Belum Dibuka",
-      "duration": "25m",
-      "synopsis": "Setelah kemarahannya, Kuroe menghadapi konsekuensi dari ketertarikannya yang semakin meningkat.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/q2H07GeK3KWb3g1CyEHkncBE1pR.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F669c3e6e-dbc0-4f16-aeb4-e92a40e5d680%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F669c3e6e-dbc0-4f16-aeb4-e92a40e5d680%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/669c3e6e-dbc0-4f16-aeb4-e92a40e5d680/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F669c3e6e-dbc0-4f16-aeb4-e92a40e5d680%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/x2hfvymdb46j",
-          "embedUrl": "https://www.mp4upload.com/embed-x2hfvymdb46j.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/5th47lo4t3ei",
-          "embedUrl": "https://www.mp4upload.com/embed-5th47lo4t3ei.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/v1q24t5d7nv6",
-          "embedUrl": "https://www.mp4upload.com/embed-v1q24t5d7nv6.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzBvb_mQAc3rSg9Jpi6ULuerBqbvh8aJfRUjnpUCB01kto4E_ivN3W1dxOxCHG5K0-fr4wUX8pEgHSOwEWO-lNNUhBvCMTUKcO7aGkdIen67q1s22wTbsdqYIkx_VBWA4UEr88",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzBvb_mQAc3rSg9Jpi6ULuerBqbvh8aJfRUjnpUCB01kto4E_ivN3W1dxOxCHG5K0-fr4wUX8pEgHSOwEWO-lNNUhBvCMTUKcO7aGkdIen67q1s22wTbsdqYIkx_VBWA4UEr88",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/ve8dbf1wj3hc",
+     "embedUrl": "https://www.mp4upload.com/embed-ve8dbf1wj3hc.html",
+     "label": "720p HD",
+     "bitrate": ""
     },
     {
-      "number": 3.0,
-      "title": "Akhir Pekan yang Berkilau ~Di Mana Impian Menjadi Kenyataan~",
-      "duration": "25m",
-      "synopsis": "Kuroe menerima undangan Minami ke taman hiburan, dengan mempertimbangkan rencana permainan jika kaiju muncul.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/y8Ecg5oMYq0WVyiLHqQ2Lx2vLBc.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faa2b2aee-2401-436b-bf89-22e6944e1b53%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faa2b2aee-2401-436b-bf89-22e6944e1b53%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/aa2b2aee-2401-436b-bf89-22e6944e1b53/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faa2b2aee-2401-436b-bf89-22e6944e1b53%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/9f8pbfy46b2x",
-          "embedUrl": "https://www.mp4upload.com/embed-9f8pbfy46b2x.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/0j0dmggwx1w6",
-          "embedUrl": "https://www.mp4upload.com/embed-0j0dmggwx1w6.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/x8ou9l1lrd3c",
-          "embedUrl": "https://www.mp4upload.com/embed-x8ou9l1lrd3c.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxtyI_uW1A5IG3BUVqPvtiCrMILqDxzPHBKW56AZ8c07gA2Xs8eRWkbok5kX2H6Gf8w8bQhc3vB4fdzDrwxFBZO_8Pn9776yLKNdAp7yFNM-19nQYP4uTmJXc_31Bl1SQlmYQdQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxtyI_uW1A5IG3BUVqPvtiCrMILqDxzPHBKW56AZ8c07gA2Xs8eRWkbok5kX2H6Gf8w8bQhc3vB4fdzDrwxFBZO_8Pn9776yLKNdAp7yFNM-19nQYP4uTmJXc_31Bl1SQlmYQdQ",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/1byyhl7v27xy",
+     "embedUrl": "https://www.mp4upload.com/embed-1byyhl7v27xy.html",
+     "bitrate": "",
+     "label": "480p SD"
     },
     {
-      "number": 4.0,
-      "title": "Festival Kaiju yang Menakutkan",
-      "duration": "25m",
-      "synopsis": "Kekasih lama Rinko kembali mengajak Kuroe ke festival heavy metal.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/sIGU41VUvvYBKP1NECuJ6FMh1NV.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fda3b497f-50d5-4e06-bc7e-efbbfcd7c6d8%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fda3b497f-50d5-4e06-bc7e-efbbfcd7c6d8%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/da3b497f-50d5-4e06-bc7e-efbbfcd7c6d8/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fda3b497f-50d5-4e06-bc7e-efbbfcd7c6d8%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/37o8imai99cx",
-          "embedUrl": "https://www.mp4upload.com/embed-37o8imai99cx.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/q44sjmtcecra",
-          "embedUrl": "https://www.mp4upload.com/embed-q44sjmtcecra.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/40c0so2yv9r0",
-          "embedUrl": "https://www.mp4upload.com/embed-40c0so2yv9r0.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyE7rV7YrBB_nzv0wgeCZAtXSLyFy5a3IcZkY0qjLIEVk2R69UTq__yi6-Oq5iPZQ6rZXMf8cNCO_LbLv-BY15P8-FytMsVtXVwExWSR3twjsBchzMci8dSbfX0aJEV625Mmk7o",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyE7rV7YrBB_nzv0wgeCZAtXSLyFy5a3IcZkY0qjLIEVk2R69UTq__yi6-Oq5iPZQ6rZXMf8cNCO_LbLv-BY15P8-FytMsVtXVwExWSR3twjsBchzMci8dSbfX0aJEV625Mmk7o",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 5.0,
-      "title": "Gyaru dan Lipstik",
-      "duration": "25m",
-      "synopsis": "Tahun ajaran baru menempatkan Kuroe di kelas bersama teman tak terduga.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/993dzedm0Kalv5cV9R4YUixyMSn.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F01686638-4593-490d-a195-fc536f8d89ba%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F01686638-4593-490d-a195-fc536f8d89ba%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/01686638-4593-490d-a195-fc536f8d89ba/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F01686638-4593-490d-a195-fc536f8d89ba%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/igdpiar3ujbj",
-          "embedUrl": "https://www.mp4upload.com/embed-igdpiar3ujbj.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/dwccz2qbetxp",
-          "embedUrl": "https://www.mp4upload.com/embed-dwccz2qbetxp.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/sor6122wmjw9",
-          "embedUrl": "https://www.mp4upload.com/embed-sor6122wmjw9.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw79p77Ppek4YfVxe6B17ekniRqum1Qd73UunFTgIeiPhWqVQrXXf--jEbiMHCGzlRrDLJJTfUG0nWf5-vNhlN3-jONvXZP7OzN6z-fwiRIG1DAe8ltCRmtsYATzunpyIDOzUQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw79p77Ppek4YfVxe6B17ekniRqum1Qd73UunFTgIeiPhWqVQrXXf--jEbiMHCGzlRrDLJJTfUG0nWf5-vNhlN3-jONvXZP7OzN6z-fwiRIG1DAe8ltCRmtsYATzunpyIDOzUQ",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 6.0,
-      "title": "Hutan Rairi",
-      "duration": "25m",
-      "synopsis": "Kunjungan lapangan memberi Kuroe dan Minami kesempatan untuk menjadi lebih dekat, sementara Raimu menghadapi masalah tak terduga.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/xtakCzHbcUqpCV9MiN9i0BWupDD.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37c3cb9b-e3f3-4a78-ad3f-aafb0a6c4f33%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37c3cb9b-e3f3-4a78-ad3f-aafb0a6c4f33%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/37c3cb9b-e3f3-4a78-ad3f-aafb0a6c4f33/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37c3cb9b-e3f3-4a78-ad3f-aafb0a6c4f33%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/yeipkvrcpijd",
-          "embedUrl": "https://www.mp4upload.com/embed-yeipkvrcpijd.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/zsdievaa0igw",
-          "embedUrl": "https://www.mp4upload.com/embed-zsdievaa0igw.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/u23302fdjorm",
-          "embedUrl": "https://www.mp4upload.com/embed-u23302fdjorm.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyVtm6p2DmWc1_G9zXnbIiKg8F7WETGf8GGH-Ke-_xA4Qm3Zx9V4aNE-VxWYvCZpTPeeoyu0TAvcrC7-VKUjkt_0ar3QKRMA0PT7DopN47deSHkLyfyhcJY-NqvHO17AJ-mmC1w",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyVtm6p2DmWc1_G9zXnbIiKg8F7WETGf8GGH-Ke-_xA4Qm3Zx9V4aNE-VxWYvCZpTPeeoyu0TAvcrC7-VKUjkt_0ar3QKRMA0PT7DopN47deSHkLyfyhcJY-NqvHO17AJ-mmC1w",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 7.0,
-      "title": "Semua Mata tertuju pada Arata",
-      "duration": "25m",
-      "synopsis": "Arata menghadapi dampak dari ketenaran barunya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/7EPgXWrvj95hhMvNghMXetRL8FK.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F12a8fe85-5632-496c-9ccf-b3d9d5090ade%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F12a8fe85-5632-496c-9ccf-b3d9d5090ade%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/12a8fe85-5632-496c-9ccf-b3d9d5090ade/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F12a8fe85-5632-496c-9ccf-b3d9d5090ade%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/x7man20afyz2",
-          "embedUrl": "https://www.mp4upload.com/embed-x7man20afyz2.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/tw9j0ji9nnlj",
-          "embedUrl": "https://www.mp4upload.com/embed-tw9j0ji9nnlj.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/4plk4nh1u2g5",
-          "embedUrl": "https://www.mp4upload.com/embed-4plk4nh1u2g5.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw2lEaEmGLRMc0lHOoaAgCbNqfxIQOlw6i66ZtaGaZd7M5oqn5TZgvRrm3SEVy0SaxQrHMXxOdM9VOuBkXVrno6CQJ9bTBsaKy58STZJszq4wISnFi_xCmqD092odSr0Zg4qQM8",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw2lEaEmGLRMc0lHOoaAgCbNqfxIQOlw6i66ZtaGaZd7M5oqn5TZgvRrm3SEVy0SaxQrHMXxOdM9VOuBkXVrno6CQJ9bTBsaKy58STZJszq4wISnFi_xCmqD092odSr0Zg4qQM8",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 8.0,
-      "title": "Terbang ke Pulau Kaiju Manatsu!!",
-      "duration": "25m",
-      "synopsis": "Manatsu melakukan perjalanan untuk merayu Harugon dan mengundang Kuroe dan Raimu untuk menjadi pendampingnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/cGZ5lOtI9T5OruJwXlXwI7QMkPV.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe3d0574f-e69a-4a80-a0d1-ad54423962cc%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe3d0574f-e69a-4a80-a0d1-ad54423962cc%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/e3d0574f-e69a-4a80-a0d1-ad54423962cc/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe3d0574f-e69a-4a80-a0d1-ad54423962cc%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/irqv711dzn4s",
-          "embedUrl": "https://www.mp4upload.com/embed-irqv711dzn4s.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/atlm5uu8f82b",
-          "embedUrl": "https://www.mp4upload.com/embed-atlm5uu8f82b.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/x6gn4kqbczig",
-          "embedUrl": "https://www.mp4upload.com/embed-x6gn4kqbczig.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzt_llqQevkJGfY64F88-2MlpyMRoOZYqi4vRJ2JuJNE4QOTOHOzwr7olmlF_jQV7N_FPL25S9j-EoblumY16Ajno14t-P9sv3pnFqPnjT0soTm9tE9FFCaLV7Yiv0s8dJ-xO0",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzt_llqQevkJGfY64F88-2MlpyMRoOZYqi4vRJ2JuJNE4QOTOHOzwr7olmlF_jQV7N_FPL25S9j-EoblumY16Ajno14t-P9sv3pnFqPnjT0soTm9tE9FFCaLV7Yiv0s8dJ-xO0",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 9.0,
-      "title": "Lepaskan Aliran Keluhan, Gadis Kaiju!",
-      "duration": "25m",
-      "synopsis": "Kemunculan pertama Arata di TV memicu rasa tidak aman bagi Kuroe.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/4G89b0rbyBt5PBTVbmSNKp6Qu4O.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5515235a-b830-42a8-9590-9a18f626550d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5515235a-b830-42a8-9590-9a18f626550d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5515235a-b830-42a8-9590-9a18f626550d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5515235a-b830-42a8-9590-9a18f626550d%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/n2tbocam7bdg",
-          "embedUrl": "https://www.mp4upload.com/embed-n2tbocam7bdg.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/xjpa87y6vrdo",
-          "embedUrl": "https://www.mp4upload.com/embed-xjpa87y6vrdo.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/zwt2mdr2w22t",
-          "embedUrl": "https://www.mp4upload.com/embed-zwt2mdr2w22t.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyj-c6btKlqvYjxn4sbrrlQNx5R65GWX9p6_HtLlXiLnb_246S7j41MfVSeDAI2VHL_XfsgYW0QN3NvztChvvH2zzQB1vKaNIHfsbLOB7WI-G4fmNlfG0vj1oGAHR1UtR9H_Z8K",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyj-c6btKlqvYjxn4sbrrlQNx5R65GWX9p6_HtLlXiLnb_246S7j41MfVSeDAI2VHL_XfsgYW0QN3NvztChvvH2zzQB1vKaNIHfsbLOB7WI-G4fmNlfG0vj1oGAHR1UtR9H_Z8K",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 10.0,
-      "title": "Don't Cry, Heartbroken Kaiju",
-      "duration": "25m",
-      "synopsis": "Kuroe bonds with a kindred spirit while experiencing friction in her relationship with Arata.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5QKbxSg0YyH9Bv354LDZNggrAfc.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa4f89482-82d3-49e4-8402-a8a8027a4a42%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa4f89482-82d3-49e4-8402-a8a8027a4a42%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a4f89482-82d3-49e4-8402-a8a8027a4a42/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa4f89482-82d3-49e4-8402-a8a8027a4a42%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/cx77zw5achsb",
-          "embedUrl": "https://www.mp4upload.com/embed-cx77zw5achsb.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/bfc6dxf1q6y8",
-          "embedUrl": "https://www.mp4upload.com/embed-bfc6dxf1q6y8.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/1e9j6oxdlfhd",
-          "embedUrl": "https://www.mp4upload.com/embed-1e9j6oxdlfhd.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwCY4kv4dssQZwQVlX48VS89nTqqyVi-29LQOe4nN4OHqo8ZXIOfeTjm64RkX8pUaXlOTMHBW77KVX9HIRuxNNKUDAHL8i-EICPQFXAdZNd7TsLp4baH4nK8JDZPMuqJzGlJKve",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwCY4kv4dssQZwQVlX48VS89nTqqyVi-29LQOe4nN4OHqo8ZXIOfeTjm64RkX8pUaXlOTMHBW77KVX9HIRuxNNKUDAHL8i-EICPQFXAdZNd7TsLp4baH4nK8JDZPMuqJzGlJKve",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 11.0,
-      "title": "Kuroe vs.Akae",
-      "duration": "25m",
-      "synopsis": "Saat Kuroe berada di titik terendah, kaiju terbang raksasa mengancam kota.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/sLqaXguaUGv9V6yRxK6JLVfMp6q.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c8d3bd8-1ba5-4046-abc9-0105fafe2dc5%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c8d3bd8-1ba5-4046-abc9-0105fafe2dc5%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/8c8d3bd8-1ba5-4046-abc9-0105fafe2dc5/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c8d3bd8-1ba5-4046-abc9-0105fafe2dc5%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/gsxoddrbf3ya",
-          "embedUrl": "https://www.mp4upload.com/embed-gsxoddrbf3ya.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/rx5m8k79z581",
-          "embedUrl": "https://www.mp4upload.com/embed-rx5m8k79z581.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/p4b088qeyuyg",
-          "embedUrl": "https://www.mp4upload.com/embed-p4b088qeyuyg.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxXumjTI06J2D5y7jAH0s5aRJ_-0XLRho4093Tao4d4z3ZSQgbCoRKn0F5sJewa_cK0eDIIjSa08AMPqHNpiTfbgExap5MIyKLh-GAIHS1H7Z2ygBLNjINTe3dXR54YYKp-bs5z",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxXumjTI06J2D5y7jAH0s5aRJ_-0XLRho4093Tao4d4z3ZSQgbCoRKn0F5sJewa_cK0eDIIjSa08AMPqHNpiTfbgExap5MIyKLh-GAIHS1H7Z2ygBLNjINTe3dXR54YYKp-bs5z",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 12.0,
-      "title": "Isi Satu Serangan Ini dengan Cinta",
-      "duration": "25m",
-      "synopsis": "Ancaman kaiju terbang terus berlanjut karena semua harapan tampaknya hilang.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/t4K0tOjV4djnOoDQebXq4TimFXG.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4fba4cce-0e40-4a4f-97fb-22305e8cb904%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4fba4cce-0e40-4a4f-97fb-22305e8cb904%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4fba4cce-0e40-4a4f-97fb-22305e8cb904/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4fba4cce-0e40-4a4f-97fb-22305e8cb904%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/5xmc9adn3za4",
-          "embedUrl": "https://www.mp4upload.com/embed-5xmc9adn3za4.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/fwzlmz22t2wz",
-          "embedUrl": "https://www.mp4upload.com/embed-fwzlmz22t2wz.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/5nje1b7o1c4u",
-          "embedUrl": "https://www.mp4upload.com/embed-5nje1b7o1c4u.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy0q6tpc3OwZrhv0iD2nzgGlCk22Wrt9PpFWPC6u9UKTaYtzDbQVzISX3a1cwrS_FWBMBeBu8ebkAu547eUXbhBtiuOli8_Hld5CF4eKBkPf1WXD_bo02CBLUJjWS8bleJF8dvT",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy0q6tpc3OwZrhv0iD2nzgGlCk22Wrt9PpFWPC6u9UKTaYtzDbQVzISX3a1cwrS_FWBMBeBu8ebkAu547eUXbhBtiuOli8_Hld5CF4eKBkPf1WXD_bo02CBLUJjWS8bleJF8dvT",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyEnOFB6o7IYk0h8KdFWyMFDHMx_1gbAhBB0n9y4J3DKzn_mRy08XNvW5dkxEQdOmv_4myNg8ljeMmhJsF1uZL8OUh4vpIaseS_jaBkFSGhB6S7ju3mEQqH9VIe15gZ5yXZsYdd",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyEnOFB6o7IYk0h8KdFWyMFDHMx_1gbAhBB0n9y4J3DKzn_mRy08XNvW5dkxEQdOmv_4myNg8ljeMmhJsF1uZL8OUh4vpIaseS_jaBkFSGhB6S7ju3mEQqH9VIe15gZ5yXZsYdd",
+     "bitrate": "",
+     "label": "720p HD"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Pintu yang Belum Dibuka",
+   "duration": "25m",
+   "synopsis": "Setelah kemarahannya, Kuroe menghadapi konsekuensi dari ketertarikannya yang semakin meningkat.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/q2H07GeK3KWb3g1CyEHkncBE1pR.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F669c3e6e-dbc0-4f16-aeb4-e92a40e5d680%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F669c3e6e-dbc0-4f16-aeb4-e92a40e5d680%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/669c3e6e-dbc0-4f16-aeb4-e92a40e5d680/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F669c3e6e-dbc0-4f16-aeb4-e92a40e5d680%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/x2hfvymdb46j",
+     "embedUrl": "https://www.mp4upload.com/embed-x2hfvymdb46j.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/5th47lo4t3ei",
+     "embedUrl": "https://www.mp4upload.com/embed-5th47lo4t3ei.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/v1q24t5d7nv6",
+     "embedUrl": "https://www.mp4upload.com/embed-v1q24t5d7nv6.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzBvb_mQAc3rSg9Jpi6ULuerBqbvh8aJfRUjnpUCB01kto4E_ivN3W1dxOxCHG5K0-fr4wUX8pEgHSOwEWO-lNNUhBvCMTUKcO7aGkdIen67q1s22wTbsdqYIkx_VBWA4UEr88",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzBvb_mQAc3rSg9Jpi6ULuerBqbvh8aJfRUjnpUCB01kto4E_ivN3W1dxOxCHG5K0-fr4wUX8pEgHSOwEWO-lNNUhBvCMTUKcO7aGkdIen67q1s22wTbsdqYIkx_VBWA4UEr88",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Akhir Pekan yang Berkilau ~Di Mana Impian Menjadi Kenyataan~",
+   "duration": "25m",
+   "synopsis": "Kuroe menerima undangan Minami ke taman hiburan, dengan mempertimbangkan rencana permainan jika kaiju muncul.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/y8Ecg5oMYq0WVyiLHqQ2Lx2vLBc.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faa2b2aee-2401-436b-bf89-22e6944e1b53%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faa2b2aee-2401-436b-bf89-22e6944e1b53%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/aa2b2aee-2401-436b-bf89-22e6944e1b53/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faa2b2aee-2401-436b-bf89-22e6944e1b53%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/9f8pbfy46b2x",
+     "embedUrl": "https://www.mp4upload.com/embed-9f8pbfy46b2x.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/0j0dmggwx1w6",
+     "embedUrl": "https://www.mp4upload.com/embed-0j0dmggwx1w6.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/x8ou9l1lrd3c",
+     "embedUrl": "https://www.mp4upload.com/embed-x8ou9l1lrd3c.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxtyI_uW1A5IG3BUVqPvtiCrMILqDxzPHBKW56AZ8c07gA2Xs8eRWkbok5kX2H6Gf8w8bQhc3vB4fdzDrwxFBZO_8Pn9776yLKNdAp7yFNM-19nQYP4uTmJXc_31Bl1SQlmYQdQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxtyI_uW1A5IG3BUVqPvtiCrMILqDxzPHBKW56AZ8c07gA2Xs8eRWkbok5kX2H6Gf8w8bQhc3vB4fdzDrwxFBZO_8Pn9776yLKNdAp7yFNM-19nQYP4uTmJXc_31Bl1SQlmYQdQ",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Festival Kaiju yang Menakutkan",
+   "duration": "25m",
+   "synopsis": "Kekasih lama Rinko kembali mengajak Kuroe ke festival heavy metal.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/sIGU41VUvvYBKP1NECuJ6FMh1NV.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fda3b497f-50d5-4e06-bc7e-efbbfcd7c6d8%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fda3b497f-50d5-4e06-bc7e-efbbfcd7c6d8%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/da3b497f-50d5-4e06-bc7e-efbbfcd7c6d8/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fda3b497f-50d5-4e06-bc7e-efbbfcd7c6d8%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/37o8imai99cx",
+     "embedUrl": "https://www.mp4upload.com/embed-37o8imai99cx.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/q44sjmtcecra",
+     "embedUrl": "https://www.mp4upload.com/embed-q44sjmtcecra.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/40c0so2yv9r0",
+     "embedUrl": "https://www.mp4upload.com/embed-40c0so2yv9r0.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyE7rV7YrBB_nzv0wgeCZAtXSLyFy5a3IcZkY0qjLIEVk2R69UTq__yi6-Oq5iPZQ6rZXMf8cNCO_LbLv-BY15P8-FytMsVtXVwExWSR3twjsBchzMci8dSbfX0aJEV625Mmk7o",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyE7rV7YrBB_nzv0wgeCZAtXSLyFy5a3IcZkY0qjLIEVk2R69UTq__yi6-Oq5iPZQ6rZXMf8cNCO_LbLv-BY15P8-FytMsVtXVwExWSR3twjsBchzMci8dSbfX0aJEV625Mmk7o",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Gyaru dan Lipstik",
+   "duration": "25m",
+   "synopsis": "Tahun ajaran baru menempatkan Kuroe di kelas bersama teman tak terduga.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/993dzedm0Kalv5cV9R4YUixyMSn.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F01686638-4593-490d-a195-fc536f8d89ba%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F01686638-4593-490d-a195-fc536f8d89ba%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/01686638-4593-490d-a195-fc536f8d89ba/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F01686638-4593-490d-a195-fc536f8d89ba%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/igdpiar3ujbj",
+     "embedUrl": "https://www.mp4upload.com/embed-igdpiar3ujbj.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/dwccz2qbetxp",
+     "embedUrl": "https://www.mp4upload.com/embed-dwccz2qbetxp.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/sor6122wmjw9",
+     "embedUrl": "https://www.mp4upload.com/embed-sor6122wmjw9.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw79p77Ppek4YfVxe6B17ekniRqum1Qd73UunFTgIeiPhWqVQrXXf--jEbiMHCGzlRrDLJJTfUG0nWf5-vNhlN3-jONvXZP7OzN6z-fwiRIG1DAe8ltCRmtsYATzunpyIDOzUQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw79p77Ppek4YfVxe6B17ekniRqum1Qd73UunFTgIeiPhWqVQrXXf--jEbiMHCGzlRrDLJJTfUG0nWf5-vNhlN3-jONvXZP7OzN6z-fwiRIG1DAe8ltCRmtsYATzunpyIDOzUQ",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Hutan Rairi",
+   "duration": "25m",
+   "synopsis": "Kunjungan lapangan memberi Kuroe dan Minami kesempatan untuk menjadi lebih dekat, sementara Raimu menghadapi masalah tak terduga.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/xtakCzHbcUqpCV9MiN9i0BWupDD.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37c3cb9b-e3f3-4a78-ad3f-aafb0a6c4f33%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37c3cb9b-e3f3-4a78-ad3f-aafb0a6c4f33%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/37c3cb9b-e3f3-4a78-ad3f-aafb0a6c4f33/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37c3cb9b-e3f3-4a78-ad3f-aafb0a6c4f33%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/yeipkvrcpijd",
+     "embedUrl": "https://www.mp4upload.com/embed-yeipkvrcpijd.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/zsdievaa0igw",
+     "embedUrl": "https://www.mp4upload.com/embed-zsdievaa0igw.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/u23302fdjorm",
+     "embedUrl": "https://www.mp4upload.com/embed-u23302fdjorm.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyVtm6p2DmWc1_G9zXnbIiKg8F7WETGf8GGH-Ke-_xA4Qm3Zx9V4aNE-VxWYvCZpTPeeoyu0TAvcrC7-VKUjkt_0ar3QKRMA0PT7DopN47deSHkLyfyhcJY-NqvHO17AJ-mmC1w",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyVtm6p2DmWc1_G9zXnbIiKg8F7WETGf8GGH-Ke-_xA4Qm3Zx9V4aNE-VxWYvCZpTPeeoyu0TAvcrC7-VKUjkt_0ar3QKRMA0PT7DopN47deSHkLyfyhcJY-NqvHO17AJ-mmC1w",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Semua Mata tertuju pada Arata",
+   "duration": "25m",
+   "synopsis": "Arata menghadapi dampak dari ketenaran barunya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/7EPgXWrvj95hhMvNghMXetRL8FK.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F12a8fe85-5632-496c-9ccf-b3d9d5090ade%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F12a8fe85-5632-496c-9ccf-b3d9d5090ade%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/12a8fe85-5632-496c-9ccf-b3d9d5090ade/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F12a8fe85-5632-496c-9ccf-b3d9d5090ade%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/x7man20afyz2",
+     "embedUrl": "https://www.mp4upload.com/embed-x7man20afyz2.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/tw9j0ji9nnlj",
+     "embedUrl": "https://www.mp4upload.com/embed-tw9j0ji9nnlj.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/4plk4nh1u2g5",
+     "embedUrl": "https://www.mp4upload.com/embed-4plk4nh1u2g5.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw2lEaEmGLRMc0lHOoaAgCbNqfxIQOlw6i66ZtaGaZd7M5oqn5TZgvRrm3SEVy0SaxQrHMXxOdM9VOuBkXVrno6CQJ9bTBsaKy58STZJszq4wISnFi_xCmqD092odSr0Zg4qQM8",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw2lEaEmGLRMc0lHOoaAgCbNqfxIQOlw6i66ZtaGaZd7M5oqn5TZgvRrm3SEVy0SaxQrHMXxOdM9VOuBkXVrno6CQJ9bTBsaKy58STZJszq4wISnFi_xCmqD092odSr0Zg4qQM8",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Terbang ke Pulau Kaiju Manatsu!!",
+   "duration": "25m",
+   "synopsis": "Manatsu melakukan perjalanan untuk merayu Harugon dan mengundang Kuroe dan Raimu untuk menjadi pendampingnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/cGZ5lOtI9T5OruJwXlXwI7QMkPV.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe3d0574f-e69a-4a80-a0d1-ad54423962cc%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe3d0574f-e69a-4a80-a0d1-ad54423962cc%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/e3d0574f-e69a-4a80-a0d1-ad54423962cc/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe3d0574f-e69a-4a80-a0d1-ad54423962cc%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/irqv711dzn4s",
+     "embedUrl": "https://www.mp4upload.com/embed-irqv711dzn4s.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/atlm5uu8f82b",
+     "embedUrl": "https://www.mp4upload.com/embed-atlm5uu8f82b.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/x6gn4kqbczig",
+     "embedUrl": "https://www.mp4upload.com/embed-x6gn4kqbczig.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzt_llqQevkJGfY64F88-2MlpyMRoOZYqi4vRJ2JuJNE4QOTOHOzwr7olmlF_jQV7N_FPL25S9j-EoblumY16Ajno14t-P9sv3pnFqPnjT0soTm9tE9FFCaLV7Yiv0s8dJ-xO0",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzt_llqQevkJGfY64F88-2MlpyMRoOZYqi4vRJ2JuJNE4QOTOHOzwr7olmlF_jQV7N_FPL25S9j-EoblumY16Ajno14t-P9sv3pnFqPnjT0soTm9tE9FFCaLV7Yiv0s8dJ-xO0",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Lepaskan Aliran Keluhan, Gadis Kaiju!",
+   "duration": "25m",
+   "synopsis": "Kemunculan pertama Arata di TV memicu rasa tidak aman bagi Kuroe.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/4G89b0rbyBt5PBTVbmSNKp6Qu4O.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5515235a-b830-42a8-9590-9a18f626550d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5515235a-b830-42a8-9590-9a18f626550d%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5515235a-b830-42a8-9590-9a18f626550d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5515235a-b830-42a8-9590-9a18f626550d%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/n2tbocam7bdg",
+     "embedUrl": "https://www.mp4upload.com/embed-n2tbocam7bdg.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/xjpa87y6vrdo",
+     "embedUrl": "https://www.mp4upload.com/embed-xjpa87y6vrdo.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/zwt2mdr2w22t",
+     "embedUrl": "https://www.mp4upload.com/embed-zwt2mdr2w22t.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyj-c6btKlqvYjxn4sbrrlQNx5R65GWX9p6_HtLlXiLnb_246S7j41MfVSeDAI2VHL_XfsgYW0QN3NvztChvvH2zzQB1vKaNIHfsbLOB7WI-G4fmNlfG0vj1oGAHR1UtR9H_Z8K",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyj-c6btKlqvYjxn4sbrrlQNx5R65GWX9p6_HtLlXiLnb_246S7j41MfVSeDAI2VHL_XfsgYW0QN3NvztChvvH2zzQB1vKaNIHfsbLOB7WI-G4fmNlfG0vj1oGAHR1UtR9H_Z8K",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Don't Cry, Heartbroken Kaiju",
+   "duration": "25m",
+   "synopsis": "Kuroe bonds with a kindred spirit while experiencing friction in her relationship with Arata.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5QKbxSg0YyH9Bv354LDZNggrAfc.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa4f89482-82d3-49e4-8402-a8a8027a4a42%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa4f89482-82d3-49e4-8402-a8a8027a4a42%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a4f89482-82d3-49e4-8402-a8a8027a4a42/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa4f89482-82d3-49e4-8402-a8a8027a4a42%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/cx77zw5achsb",
+     "embedUrl": "https://www.mp4upload.com/embed-cx77zw5achsb.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/bfc6dxf1q6y8",
+     "embedUrl": "https://www.mp4upload.com/embed-bfc6dxf1q6y8.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/1e9j6oxdlfhd",
+     "embedUrl": "https://www.mp4upload.com/embed-1e9j6oxdlfhd.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwCY4kv4dssQZwQVlX48VS89nTqqyVi-29LQOe4nN4OHqo8ZXIOfeTjm64RkX8pUaXlOTMHBW77KVX9HIRuxNNKUDAHL8i-EICPQFXAdZNd7TsLp4baH4nK8JDZPMuqJzGlJKve",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwCY4kv4dssQZwQVlX48VS89nTqqyVi-29LQOe4nN4OHqo8ZXIOfeTjm64RkX8pUaXlOTMHBW77KVX9HIRuxNNKUDAHL8i-EICPQFXAdZNd7TsLp4baH4nK8JDZPMuqJzGlJKve",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Kuroe vs.Akae",
+   "duration": "25m",
+   "synopsis": "Saat Kuroe berada di titik terendah, kaiju terbang raksasa mengancam kota.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/sLqaXguaUGv9V6yRxK6JLVfMp6q.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c8d3bd8-1ba5-4046-abc9-0105fafe2dc5%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c8d3bd8-1ba5-4046-abc9-0105fafe2dc5%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/8c8d3bd8-1ba5-4046-abc9-0105fafe2dc5/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c8d3bd8-1ba5-4046-abc9-0105fafe2dc5%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/gsxoddrbf3ya",
+     "embedUrl": "https://www.mp4upload.com/embed-gsxoddrbf3ya.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/rx5m8k79z581",
+     "embedUrl": "https://www.mp4upload.com/embed-rx5m8k79z581.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/p4b088qeyuyg",
+     "embedUrl": "https://www.mp4upload.com/embed-p4b088qeyuyg.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxXumjTI06J2D5y7jAH0s5aRJ_-0XLRho4093Tao4d4z3ZSQgbCoRKn0F5sJewa_cK0eDIIjSa08AMPqHNpiTfbgExap5MIyKLh-GAIHS1H7Z2ygBLNjINTe3dXR54YYKp-bs5z",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxXumjTI06J2D5y7jAH0s5aRJ_-0XLRho4093Tao4d4z3ZSQgbCoRKn0F5sJewa_cK0eDIIjSa08AMPqHNpiTfbgExap5MIyKLh-GAIHS1H7Z2ygBLNjINTe3dXR54YYKp-bs5z",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Isi Satu Serangan Ini dengan Cinta",
+   "duration": "25m",
+   "synopsis": "Ancaman kaiju terbang terus berlanjut karena semua harapan tampaknya hilang.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/t4K0tOjV4djnOoDQebXq4TimFXG.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4fba4cce-0e40-4a4f-97fb-22305e8cb904%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4fba4cce-0e40-4a4f-97fb-22305e8cb904%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4fba4cce-0e40-4a4f-97fb-22305e8cb904/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4fba4cce-0e40-4a4f-97fb-22305e8cb904%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/5xmc9adn3za4",
+     "embedUrl": "https://www.mp4upload.com/embed-5xmc9adn3za4.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/fwzlmz22t2wz",
+     "embedUrl": "https://www.mp4upload.com/embed-fwzlmz22t2wz.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/5nje1b7o1c4u",
+     "embedUrl": "https://www.mp4upload.com/embed-5nje1b7o1c4u.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy0q6tpc3OwZrhv0iD2nzgGlCk22Wrt9PpFWPC6u9UKTaYtzDbQVzISX3a1cwrS_FWBMBeBu8ebkAu547eUXbhBtiuOli8_Hld5CF4eKBkPf1WXD_bo02CBLUJjWS8bleJF8dvT",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy0q6tpc3OwZrhv0iD2nzgGlCk22Wrt9PpFWPC6u9UKTaYtzDbQVzISX3a1cwrS_FWBMBeBu8ebkAu547eUXbhBtiuOli8_Hld5CF4eKBkPf1WXD_bo02CBLUJjWS8bleJF8dvT",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  }
+ ]
 }

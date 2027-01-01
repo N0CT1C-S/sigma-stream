@@ -1,584 +1,576 @@
 {
-  "id": "toaru-anbu-no-item",
-  "title": "Toaru Anbu no Item",
-  "total": 11,
-  "episodes": [
+ "id": "toaru-anbu-no-item",
+ "title": "Toaru Anbu no Item",
+ "total": 11,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "BARANG",
+   "duration": "24m",
+   "synopsis": "ITEM mengejar dokter yang melakukan eksperimen tidak etis pada anak-anak.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ezBiIiZfg3AG6SW3TAzif1J7XaV.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F77604263-3986-4ca0-9ea2-76bc2efbbaff%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F77604263-3986-4ca0-9ea2-76bc2efbbaff%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "BARANG",
-      "duration": "24m",
-      "synopsis": "ITEM mengejar dokter yang melakukan eksperimen tidak etis pada anak-anak.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ezBiIiZfg3AG6SW3TAzif1J7XaV.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F77604263-3986-4ca0-9ea2-76bc2efbbaff%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F77604263-3986-4ca0-9ea2-76bc2efbbaff%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/77604263-3986-4ca0-9ea2-76bc2efbbaff/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F77604263-3986-4ca0-9ea2-76bc2efbbaff%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/j27nhrdGL",
-          "embedUrl": "https://player.abyssplayer.com/j27nhrdGL"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/4pd76kjp45nl",
-          "embedUrl": "https://playernontonku.my.id/e/4pd76kjp45nl"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/d50837oebhf0",
-          "embedUrl": "https://www.mp4upload.com/embed-d50837oebhf0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dfh5ccfdn2ym",
-          "embedUrl": "https://www.mp4upload.com/embed-dfh5ccfdn2ym.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/eoifeh603n91",
-          "embedUrl": "https://www.mp4upload.com/embed-eoifeh603n91.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxh33cY-SOoBltO2rREmlL4bJ1ksrt94IxJk5BkKA7dXL4-m5gfficnflI-dpQxklUv1Pax1u_arlI0H_b0EjPdOvr19qhrg6V6PHF5WYY1-TH2a3mKfktMvj0fcE443r038Y9o",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxh33cY-SOoBltO2rREmlL4bJ1ksrt94IxJk5BkKA7dXL4-m5gfficnflI-dpQxklUv1Pax1u_arlI0H_b0EjPdOvr19qhrg6V6PHF5WYY1-TH2a3mKfktMvj0fcE443r038Y9o"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/77604263-3986-4ca0-9ea2-76bc2efbbaff/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F77604263-3986-4ca0-9ea2-76bc2efbbaff%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Saiai Kinuhata - Pendatang baru",
-      "duration": "24m",
-      "synopsis": "ITEM menyelamatkan seorang gadis dari Proyek Dark May.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/pqfJrdUNEZTDgkcXqmecnbN0f2Y.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F98f1bf9b-a545-41d8-a099-6b831e2100e8%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F98f1bf9b-a545-41d8-a099-6b831e2100e8%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/98f1bf9b-a545-41d8-a099-6b831e2100e8/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F98f1bf9b-a545-41d8-a099-6b831e2100e8%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/lIg-6HZps",
-          "embedUrl": "https://player.abyssplayer.com/lIg-6HZps"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tfopa9qpsva4",
-          "embedUrl": "https://www.mp4upload.com/embed-tfopa9qpsva4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/u2ndbvzrcgah",
-          "embedUrl": "https://www.mp4upload.com/embed-u2ndbvzrcgah.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/g9m8a6eu953s",
-          "embedUrl": "https://www.mp4upload.com/embed-g9m8a6eu953s.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dynsiiAdd7IGzMlLHE7V0jfhw1BcbaLWLgGdfzjAtNbWIez9UZbLLDzZIm-XbPMO9YgotL_SrMT-BFBymbEDbmKMckAjfyqQuXC6LSdTwrlgbKA8UBwKDi96uithm2iSqqmssk",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dynsiiAdd7IGzMlLHE7V0jfhw1BcbaLWLgGdfzjAtNbWIez9UZbLLDzZIm-XbPMO9YgotL_SrMT-BFBymbEDbmKMckAjfyqQuXC6LSdTwrlgbKA8UBwKDi96uithm2iSqqmssk"
-        }
-      ]
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/j27nhrdGL",
+     "embedUrl": "https://player.abyssplayer.com/j27nhrdGL"
     },
     {
-      "number": 3,
-      "title": "Choubi Hanano - Yang Kelima",
-      "duration": "24m",
-      "synopsis": "Choubi Hanano bergabung dengan ITEM saat mereka menyelidiki arena pertempuran bawah tanah.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/oDil7X0Gw3CNOkyXPdfx2mHbTUN.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F38ce8981-bd29-4755-ae00-cd60d1022dea%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F38ce8981-bd29-4755-ae00-cd60d1022dea%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/38ce8981-bd29-4755-ae00-cd60d1022dea/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F38ce8981-bd29-4755-ae00-cd60d1022dea%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/SIFzV9uOX",
-          "embedUrl": "https://player.abyssplayer.com/SIFzV9uOX"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/usfzlb4iwddd",
-          "embedUrl": "https://www.mp4upload.com/embed-usfzlb4iwddd.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8tfo5pq2844c",
-          "embedUrl": "https://www.mp4upload.com/embed-8tfo5pq2844c.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zlu15wbbl82s",
-          "embedUrl": "https://www.mp4upload.com/embed-zlu15wbbl82s.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzkmgUOT4b4aV3lFTaZVpb2MKipgxF-Zya_GIZFsbAnUo_RN1yQM2bOj1kfY6cDpKoQDXAC6oSzOJ3mMlvKXrltCfzWfChWALQ2jVCY68TZ-qCPQ4y3gBb9oMsfnCPvoPaXqxaE",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzkmgUOT4b4aV3lFTaZVpb2MKipgxF-Zya_GIZFsbAnUo_RN1yQM2bOj1kfY6cDpKoQDXAC6oSzOJ3mMlvKXrltCfzWfChWALQ2jVCY68TZ-qCPQ4y3gBb9oMsfnCPvoPaXqxaE"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/d50837oebhf0",
+     "embedUrl": "https://www.mp4upload.com/embed-d50837oebhf0.html"
     },
     {
-      "number": 4,
-      "title": "Mitori Kouzaku - Bayangan Cair",
-      "duration": "24m",
-      "synopsis": "ITEM bertarung melawan seorang gadis yang bisa membuat boneka dan senjata dari logam cair.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/gu4J43ANsDSaQxn5eDXmRi7etdy.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F857846a8-b817-4065-8b29-9048bf4196bf%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F857846a8-b817-4065-8b29-9048bf4196bf%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/857846a8-b817-4065-8b29-9048bf4196bf/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F857846a8-b817-4065-8b29-9048bf4196bf%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/oz8JrHjGL",
-          "embedUrl": "https://player.abyssplayer.com/oz8JrHjGL"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/iinso77102jn",
-          "embedUrl": "https://www.mp4upload.com/embed-iinso77102jn.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2998bk6vfv9w",
-          "embedUrl": "https://www.mp4upload.com/embed-2998bk6vfv9w.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ew0epmr5eage",
-          "embedUrl": "https://www.mp4upload.com/embed-ew0epmr5eage.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwWhvL-wKncUJpMUc16Ru-7W5ty8FfDWBpzd8dRY0KlOUBRtlp7GUb5rlY8juLr5jZ99o8tRPCEumJAqicGTaIlcYDENZU7FIz5DHGz6RmjfijWwDlSPzipnLTYIUbtXO0YGLPF",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwWhvL-wKncUJpMUc16Ru-7W5ty8FfDWBpzd8dRY0KlOUBRtlp7GUb5rlY8juLr5jZ99o8tRPCEumJAqicGTaIlcYDENZU7FIz5DHGz6RmjfijWwDlSPzipnLTYIUbtXO0YGLPF"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/dfh5ccfdn2ym",
+     "embedUrl": "https://www.mp4upload.com/embed-dfh5ccfdn2ym.html"
     },
     {
-      "number": 5,
-      "title": "Infiltrasi",
-      "duration": "24m",
-      "synopsis": "Hanano menyusup ke gedung yang aman untuk mendapatkan informasi yang dibutuhkan ITEM.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/w8z00Chw5cPcDbkYPSVEMvqZL5D.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff2c55f12-9838-4114-8a0a-faf2fcdb1d1e%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff2c55f12-9838-4114-8a0a-faf2fcdb1d1e%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/f2c55f12-9838-4114-8a0a-faf2fcdb1d1e/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff2c55f12-9838-4114-8a0a-faf2fcdb1d1e%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/AdrcXk1iD",
-          "embedUrl": "https://player.abyssplayer.com/AdrcXk1iD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n0tuy4pup6kj",
-          "embedUrl": "https://www.mp4upload.com/embed-n0tuy4pup6kj.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/am9do2mrpi6a",
-          "embedUrl": "https://www.mp4upload.com/embed-am9do2mrpi6a.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/yzf1gnvzide9",
-          "embedUrl": "https://www.mp4upload.com/embed-yzf1gnvzide9.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyWH_wiUL51Ypypg9BzRAS2n7RNzuI5PrIa6Zh2Tf9jt1ueTTKj1VBF0EkiALIc76t0spay4uH85ub66ENdc09wpSPzIAsgO_GhG-u_5F0bvi39EtiUA4gi5BUal2R7_zTMiMQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyWH_wiUL51Ypypg9BzRAS2n7RNzuI5PrIa6Zh2Tf9jt1ueTTKj1VBF0EkiALIc76t0spay4uH85ub66ENdc09wpSPzIAsgO_GhG-u_5F0bvi39EtiUA4gi5BUal2R7_zTMiMQ"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/eoifeh603n91",
+     "embedUrl": "https://www.mp4upload.com/embed-eoifeh603n91.html"
     },
     {
-      "number": 6,
-      "title": "Colosseum",
-      "duration": "24m",
-      "synopsis": "ITEM melacak buruan mereka ke perpustakaan kosong tempat turnamen pertarungan diadakan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/u3Ea03yieZvhQSCQ7HeC9QKbjDJ.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6c6357b9-66b1-474d-8d71-77f12c0e1cfb%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6c6357b9-66b1-474d-8d71-77f12c0e1cfb%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6c6357b9-66b1-474d-8d71-77f12c0e1cfb/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6c6357b9-66b1-474d-8d71-77f12c0e1cfb%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/UzUuk1xrK",
-          "embedUrl": "https://player.abyssplayer.com/UzUuk1xrK"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/makz86h7vuuc",
-          "embedUrl": "https://www.mp4upload.com/embed-makz86h7vuuc.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dxizykrddorx",
-          "embedUrl": "https://www.mp4upload.com/embed-dxizykrddorx.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rmrv6j2gb2go",
-          "embedUrl": "https://www.mp4upload.com/embed-rmrv6j2gb2go.html"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "BARANG vs. BARANG",
-      "duration": "24m",
-      "synopsis": "ITEM berhadapan dengan rekan-rekan mereka di colosseum bawah tanah.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/2R7OndyDF6IJ0rcUQKEwV1fWYZ4.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fea4db7d6-040a-4a1f-9127-1baee8eb51e0%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fea4db7d6-040a-4a1f-9127-1baee8eb51e0%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/ea4db7d6-040a-4a1f-9127-1baee8eb51e0/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fea4db7d6-040a-4a1f-9127-1baee8eb51e0%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/aex1iwr94ndw",
-          "embedUrl": "https://www.mp4upload.com/embed-aex1iwr94ndw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/koi5as1293ri",
-          "embedUrl": "https://www.mp4upload.com/embed-koi5as1293ri.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0ajx7o6lp6wd",
-          "embedUrl": "https://www.mp4upload.com/embed-0ajx7o6lp6wd.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw4xEbERRiSIjy0naGB1xZbpYTRW_OI_Ebnq3vO4xkXqzJ3h8aPIwrwFp5ArqDK0n12VGAiBYh-O0pxNh-pEewfIlq5hjV4dm8VTw03OS_hx1Oi01KRCOmjBxMDsIxAtUv4xjs",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw4xEbERRiSIjy0naGB1xZbpYTRW_OI_Ebnq3vO4xkXqzJ3h8aPIwrwFp5ArqDK0n12VGAiBYh-O0pxNh-pEewfIlq5hjV4dm8VTw03OS_hx1Oi01KRCOmjBxMDsIxAtUv4xjs"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Rencana",
-      "duration": "24m",
-      "synopsis": "ITEM datang dengan rencana untuk mendapatkan Hanano kembali dan mengalahkan yang palsu.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/x1IcXsVxlYvf0xOggX93av1a6Bu.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe8ac03f3-24aa-46d9-a2e9-b0bbdcccc51b%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe8ac03f3-24aa-46d9-a2e9-b0bbdcccc51b%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/e8ac03f3-24aa-46d9-a2e9-b0bbdcccc51b/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe8ac03f3-24aa-46d9-a2e9-b0bbdcccc51b%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zwu63l1rowyh",
-          "embedUrl": "https://www.mp4upload.com/embed-zwu63l1rowyh.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/x1st2oflvqbq",
-          "embedUrl": "https://www.mp4upload.com/embed-x1st2oflvqbq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tvq9e56ico0g",
-          "embedUrl": "https://www.mp4upload.com/embed-tvq9e56ico0g.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://draft.blogger.com/video.g?token=AD6v5dzN5g1rM9ZXV7xtktkIR3HwKnX3HbKxJJE2S17pmO52dULRxaURiKgzJc4cqEQTgHr-VhLVGx8DacvFRkR1sfeATHOLA23tImozEgkuZKwf7zGL85i1KM_G-p9yYsxnoJULPn3q",
-          "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dzN5g1rM9ZXV7xtktkIR3HwKnX3HbKxJJE2S17pmO52dULRxaURiKgzJc4cqEQTgHr-VhLVGx8DacvFRkR1sfeATHOLA23tImozEgkuZKwf7zGL85i1KM_G-p9yYsxnoJULPn3q"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Menyelamatkan",
-      "duration": "24m",
-      "synopsis": "Tim pergi untuk menyelamatkan Hanano dari ITEM palsu.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/xfhfXmEAlLYNk4atM1Wr3VAZtPS.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c70fea9-2666-4298-939b-3a982ca5da34%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c70fea9-2666-4298-939b-3a982ca5da34%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/8c70fea9-2666-4298-939b-3a982ca5da34/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c70fea9-2666-4298-939b-3a982ca5da34%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/a7f7pssd0xvz",
-          "embedUrl": "https://www.mp4upload.com/embed-a7f7pssd0xvz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/prwd96m4m9gz",
-          "embedUrl": "https://www.mp4upload.com/embed-prwd96m4m9gz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3ftzvvw2vzn0",
-          "embedUrl": "https://www.mp4upload.com/embed-3ftzvvw2vzn0.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "New Episode Episode 10",
-      "duration": "24m",
-      "synopsis": "Toaru Anbu no Item — New Episode Episode 10",
-      "thumbnail": "https://i3.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793368354-9622-159988.jpg?resize=247,350",
-      "url": "https://www.mp4upload.com/embed-5zq5jiz6bdrk.html",
-      "embedUrl": "https://www.mp4upload.com/embed-5zq5jiz6bdrk.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5zq5jiz6bdrk",
-          "embedUrl": "https://www.mp4upload.com/embed-5zq5jiz6bdrk.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sp39gkxbcdgg",
-          "embedUrl": "https://www.mp4upload.com/embed-sp39gkxbcdgg.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/z36t3mkbnzmi",
-          "embedUrl": "https://www.mp4upload.com/embed-z36t3mkbnzmi.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "11 Toaru Anbu no Item Episode 11 Subtitle Indonesia Sub December 25, 2026",
-      "duration": "24m",
-      "synopsis": "Toaru Anbu no Item — 11 Toaru Anbu no Item Episode 11 Subtitle Indonesia Sub December 25, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186742-v7yfbefc8fuO.png",
-      "url": "https://www.mp4upload.com/embed-yrwqqb38vhfb.html",
-      "embedUrl": "https://www.mp4upload.com/embed-yrwqqb38vhfb.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/yrwqqb38vhfb",
-          "embedUrl": "https://www.mp4upload.com/embed-yrwqqb38vhfb.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2kw2gzijsh35",
-          "embedUrl": "https://www.mp4upload.com/embed-2kw2gzijsh35.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/u91ysnizrrh6",
-          "embedUrl": "https://www.mp4upload.com/embed-u91ysnizrrh6.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx2O47MxBzdP2apTIzgi53P0fTU9p_PklLKB6eaybOpTGhUvQBCxeQfMC3thaHgH1wVWQ535AcAFMDCBDzT9G6XHsw6Whd1whNpKZQ7RKboSNL2MbTHhDSbAHPtCporQ0Qs-w",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx2O47MxBzdP2apTIzgi53P0fTU9p_PklLKB6eaybOpTGhUvQBCxeQfMC3thaHgH1wVWQ535AcAFMDCBDzT9G6XHsw6Whd1whNpKZQ7RKboSNL2MbTHhDSbAHPtCporQ0Qs-w"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxh33cY-SOoBltO2rREmlL4bJ1ksrt94IxJk5BkKA7dXL4-m5gfficnflI-dpQxklUv1Pax1u_arlI0H_b0EjPdOvr19qhrg6V6PHF5WYY1-TH2a3mKfktMvj0fcE443r038Y9o",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxh33cY-SOoBltO2rREmlL4bJ1ksrt94IxJk5BkKA7dXL4-m5gfficnflI-dpQxklUv1Pax1u_arlI0H_b0EjPdOvr19qhrg6V6PHF5WYY1-TH2a3mKfktMvj0fcE443r038Y9o"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Saiai Kinuhata - Pendatang baru",
+   "duration": "24m",
+   "synopsis": "ITEM menyelamatkan seorang gadis dari Proyek Dark May.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/pqfJrdUNEZTDgkcXqmecnbN0f2Y.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F98f1bf9b-a545-41d8-a099-6b831e2100e8%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F98f1bf9b-a545-41d8-a099-6b831e2100e8%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/98f1bf9b-a545-41d8-a099-6b831e2100e8/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F98f1bf9b-a545-41d8-a099-6b831e2100e8%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/lIg-6HZps",
+     "embedUrl": "https://player.abyssplayer.com/lIg-6HZps"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/tfopa9qpsva4",
+     "embedUrl": "https://www.mp4upload.com/embed-tfopa9qpsva4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/u2ndbvzrcgah",
+     "embedUrl": "https://www.mp4upload.com/embed-u2ndbvzrcgah.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/g9m8a6eu953s",
+     "embedUrl": "https://www.mp4upload.com/embed-g9m8a6eu953s.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dynsiiAdd7IGzMlLHE7V0jfhw1BcbaLWLgGdfzjAtNbWIez9UZbLLDzZIm-XbPMO9YgotL_SrMT-BFBymbEDbmKMckAjfyqQuXC6LSdTwrlgbKA8UBwKDi96uithm2iSqqmssk",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dynsiiAdd7IGzMlLHE7V0jfhw1BcbaLWLgGdfzjAtNbWIez9UZbLLDzZIm-XbPMO9YgotL_SrMT-BFBymbEDbmKMckAjfyqQuXC6LSdTwrlgbKA8UBwKDi96uithm2iSqqmssk"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Choubi Hanano - Yang Kelima",
+   "duration": "24m",
+   "synopsis": "Choubi Hanano bergabung dengan ITEM saat mereka menyelidiki arena pertempuran bawah tanah.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/oDil7X0Gw3CNOkyXPdfx2mHbTUN.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F38ce8981-bd29-4755-ae00-cd60d1022dea%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F38ce8981-bd29-4755-ae00-cd60d1022dea%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/38ce8981-bd29-4755-ae00-cd60d1022dea/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F38ce8981-bd29-4755-ae00-cd60d1022dea%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/SIFzV9uOX",
+     "embedUrl": "https://player.abyssplayer.com/SIFzV9uOX"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/usfzlb4iwddd",
+     "embedUrl": "https://www.mp4upload.com/embed-usfzlb4iwddd.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8tfo5pq2844c",
+     "embedUrl": "https://www.mp4upload.com/embed-8tfo5pq2844c.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zlu15wbbl82s",
+     "embedUrl": "https://www.mp4upload.com/embed-zlu15wbbl82s.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzkmgUOT4b4aV3lFTaZVpb2MKipgxF-Zya_GIZFsbAnUo_RN1yQM2bOj1kfY6cDpKoQDXAC6oSzOJ3mMlvKXrltCfzWfChWALQ2jVCY68TZ-qCPQ4y3gBb9oMsfnCPvoPaXqxaE",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzkmgUOT4b4aV3lFTaZVpb2MKipgxF-Zya_GIZFsbAnUo_RN1yQM2bOj1kfY6cDpKoQDXAC6oSzOJ3mMlvKXrltCfzWfChWALQ2jVCY68TZ-qCPQ4y3gBb9oMsfnCPvoPaXqxaE"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Mitori Kouzaku - Bayangan Cair",
+   "duration": "24m",
+   "synopsis": "ITEM bertarung melawan seorang gadis yang bisa membuat boneka dan senjata dari logam cair.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/gu4J43ANsDSaQxn5eDXmRi7etdy.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F857846a8-b817-4065-8b29-9048bf4196bf%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F857846a8-b817-4065-8b29-9048bf4196bf%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/857846a8-b817-4065-8b29-9048bf4196bf/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F857846a8-b817-4065-8b29-9048bf4196bf%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/oz8JrHjGL",
+     "embedUrl": "https://player.abyssplayer.com/oz8JrHjGL"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/iinso77102jn",
+     "embedUrl": "https://www.mp4upload.com/embed-iinso77102jn.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2998bk6vfv9w",
+     "embedUrl": "https://www.mp4upload.com/embed-2998bk6vfv9w.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ew0epmr5eage",
+     "embedUrl": "https://www.mp4upload.com/embed-ew0epmr5eage.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwWhvL-wKncUJpMUc16Ru-7W5ty8FfDWBpzd8dRY0KlOUBRtlp7GUb5rlY8juLr5jZ99o8tRPCEumJAqicGTaIlcYDENZU7FIz5DHGz6RmjfijWwDlSPzipnLTYIUbtXO0YGLPF",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwWhvL-wKncUJpMUc16Ru-7W5ty8FfDWBpzd8dRY0KlOUBRtlp7GUb5rlY8juLr5jZ99o8tRPCEumJAqicGTaIlcYDENZU7FIz5DHGz6RmjfijWwDlSPzipnLTYIUbtXO0YGLPF"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Infiltrasi",
+   "duration": "24m",
+   "synopsis": "Hanano menyusup ke gedung yang aman untuk mendapatkan informasi yang dibutuhkan ITEM.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/w8z00Chw5cPcDbkYPSVEMvqZL5D.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff2c55f12-9838-4114-8a0a-faf2fcdb1d1e%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff2c55f12-9838-4114-8a0a-faf2fcdb1d1e%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/f2c55f12-9838-4114-8a0a-faf2fcdb1d1e/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff2c55f12-9838-4114-8a0a-faf2fcdb1d1e%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/AdrcXk1iD",
+     "embedUrl": "https://player.abyssplayer.com/AdrcXk1iD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n0tuy4pup6kj",
+     "embedUrl": "https://www.mp4upload.com/embed-n0tuy4pup6kj.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/am9do2mrpi6a",
+     "embedUrl": "https://www.mp4upload.com/embed-am9do2mrpi6a.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/yzf1gnvzide9",
+     "embedUrl": "https://www.mp4upload.com/embed-yzf1gnvzide9.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyWH_wiUL51Ypypg9BzRAS2n7RNzuI5PrIa6Zh2Tf9jt1ueTTKj1VBF0EkiALIc76t0spay4uH85ub66ENdc09wpSPzIAsgO_GhG-u_5F0bvi39EtiUA4gi5BUal2R7_zTMiMQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyWH_wiUL51Ypypg9BzRAS2n7RNzuI5PrIa6Zh2Tf9jt1ueTTKj1VBF0EkiALIc76t0spay4uH85ub66ENdc09wpSPzIAsgO_GhG-u_5F0bvi39EtiUA4gi5BUal2R7_zTMiMQ"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Colosseum",
+   "duration": "24m",
+   "synopsis": "ITEM melacak buruan mereka ke perpustakaan kosong tempat turnamen pertarungan diadakan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/u3Ea03yieZvhQSCQ7HeC9QKbjDJ.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6c6357b9-66b1-474d-8d71-77f12c0e1cfb%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6c6357b9-66b1-474d-8d71-77f12c0e1cfb%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6c6357b9-66b1-474d-8d71-77f12c0e1cfb/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6c6357b9-66b1-474d-8d71-77f12c0e1cfb%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/UzUuk1xrK",
+     "embedUrl": "https://player.abyssplayer.com/UzUuk1xrK"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/makz86h7vuuc",
+     "embedUrl": "https://www.mp4upload.com/embed-makz86h7vuuc.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/dxizykrddorx",
+     "embedUrl": "https://www.mp4upload.com/embed-dxizykrddorx.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rmrv6j2gb2go",
+     "embedUrl": "https://www.mp4upload.com/embed-rmrv6j2gb2go.html"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "BARANG vs. BARANG",
+   "duration": "24m",
+   "synopsis": "ITEM berhadapan dengan rekan-rekan mereka di colosseum bawah tanah.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/2R7OndyDF6IJ0rcUQKEwV1fWYZ4.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fea4db7d6-040a-4a1f-9127-1baee8eb51e0%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fea4db7d6-040a-4a1f-9127-1baee8eb51e0%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/ea4db7d6-040a-4a1f-9127-1baee8eb51e0/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fea4db7d6-040a-4a1f-9127-1baee8eb51e0%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/aex1iwr94ndw",
+     "embedUrl": "https://www.mp4upload.com/embed-aex1iwr94ndw.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/koi5as1293ri",
+     "embedUrl": "https://www.mp4upload.com/embed-koi5as1293ri.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0ajx7o6lp6wd",
+     "embedUrl": "https://www.mp4upload.com/embed-0ajx7o6lp6wd.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw4xEbERRiSIjy0naGB1xZbpYTRW_OI_Ebnq3vO4xkXqzJ3h8aPIwrwFp5ArqDK0n12VGAiBYh-O0pxNh-pEewfIlq5hjV4dm8VTw03OS_hx1Oi01KRCOmjBxMDsIxAtUv4xjs",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw4xEbERRiSIjy0naGB1xZbpYTRW_OI_Ebnq3vO4xkXqzJ3h8aPIwrwFp5ArqDK0n12VGAiBYh-O0pxNh-pEewfIlq5hjV4dm8VTw03OS_hx1Oi01KRCOmjBxMDsIxAtUv4xjs"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Rencana",
+   "duration": "24m",
+   "synopsis": "ITEM datang dengan rencana untuk mendapatkan Hanano kembali dan mengalahkan yang palsu.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/x1IcXsVxlYvf0xOggX93av1a6Bu.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe8ac03f3-24aa-46d9-a2e9-b0bbdcccc51b%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe8ac03f3-24aa-46d9-a2e9-b0bbdcccc51b%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/e8ac03f3-24aa-46d9-a2e9-b0bbdcccc51b/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe8ac03f3-24aa-46d9-a2e9-b0bbdcccc51b%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zwu63l1rowyh",
+     "embedUrl": "https://www.mp4upload.com/embed-zwu63l1rowyh.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/x1st2oflvqbq",
+     "embedUrl": "https://www.mp4upload.com/embed-x1st2oflvqbq.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/tvq9e56ico0g",
+     "embedUrl": "https://www.mp4upload.com/embed-tvq9e56ico0g.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://draft.blogger.com/video.g?token=AD6v5dzN5g1rM9ZXV7xtktkIR3HwKnX3HbKxJJE2S17pmO52dULRxaURiKgzJc4cqEQTgHr-VhLVGx8DacvFRkR1sfeATHOLA23tImozEgkuZKwf7zGL85i1KM_G-p9yYsxnoJULPn3q",
+     "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dzN5g1rM9ZXV7xtktkIR3HwKnX3HbKxJJE2S17pmO52dULRxaURiKgzJc4cqEQTgHr-VhLVGx8DacvFRkR1sfeATHOLA23tImozEgkuZKwf7zGL85i1KM_G-p9yYsxnoJULPn3q"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Menyelamatkan",
+   "duration": "24m",
+   "synopsis": "Tim pergi untuk menyelamatkan Hanano dari ITEM palsu.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/xfhfXmEAlLYNk4atM1Wr3VAZtPS.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c70fea9-2666-4298-939b-3a982ca5da34%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c70fea9-2666-4298-939b-3a982ca5da34%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/8c70fea9-2666-4298-939b-3a982ca5da34/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8c70fea9-2666-4298-939b-3a982ca5da34%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/a7f7pssd0xvz",
+     "embedUrl": "https://www.mp4upload.com/embed-a7f7pssd0xvz.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/prwd96m4m9gz",
+     "embedUrl": "https://www.mp4upload.com/embed-prwd96m4m9gz.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3ftzvvw2vzn0",
+     "embedUrl": "https://www.mp4upload.com/embed-3ftzvvw2vzn0.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "New Episode Episode 10",
+   "duration": "24m",
+   "synopsis": "Toaru Anbu no Item — New Episode Episode 10",
+   "thumbnail": "https://i3.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793368354-9622-159988.jpg?resize=247,350",
+   "url": "https://www.mp4upload.com/embed-5zq5jiz6bdrk.html",
+   "embedUrl": "https://www.mp4upload.com/embed-5zq5jiz6bdrk.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5zq5jiz6bdrk",
+     "embedUrl": "https://www.mp4upload.com/embed-5zq5jiz6bdrk.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/sp39gkxbcdgg",
+     "embedUrl": "https://www.mp4upload.com/embed-sp39gkxbcdgg.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/z36t3mkbnzmi",
+     "embedUrl": "https://www.mp4upload.com/embed-z36t3mkbnzmi.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "11 Toaru Anbu no Item Episode 11 Subtitle Indonesia Sub December 25, 2026",
+   "duration": "24m",
+   "synopsis": "Toaru Anbu no Item — 11 Toaru Anbu no Item Episode 11 Subtitle Indonesia Sub December 25, 2026",
+   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186742-v7yfbefc8fuO.png",
+   "url": "https://www.mp4upload.com/embed-yrwqqb38vhfb.html",
+   "embedUrl": "https://www.mp4upload.com/embed-yrwqqb38vhfb.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/yrwqqb38vhfb",
+     "embedUrl": "https://www.mp4upload.com/embed-yrwqqb38vhfb.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2kw2gzijsh35",
+     "embedUrl": "https://www.mp4upload.com/embed-2kw2gzijsh35.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/u91ysnizrrh6",
+     "embedUrl": "https://www.mp4upload.com/embed-u91ysnizrrh6.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx2O47MxBzdP2apTIzgi53P0fTU9p_PklLKB6eaybOpTGhUvQBCxeQfMC3thaHgH1wVWQ535AcAFMDCBDzT9G6XHsw6Whd1whNpKZQ7RKboSNL2MbTHhDSbAHPtCporQ0Qs-w",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx2O47MxBzdP2apTIzgi53P0fTU9p_PklLKB6eaybOpTGhUvQBCxeQfMC3thaHgH1wVWQ535AcAFMDCBDzT9G6XHsw6Whd1whNpKZQ7RKboSNL2MbTHhDSbAHPtCporQ0Qs-w"
+    }
+   ]
+  }
+ ]
 }

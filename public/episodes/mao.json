@@ -1,1413 +1,1301 @@
 {
-  "id": "mao",
-  "title": "Mao",
-  "total": 26,
-  "episodes": [
+ "id": "mao",
+ "title": "Mao",
+ "total": 26,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Nanoka dan Mao",
+   "duration": "25m",
+   "synopsis": "Nanoka adalah remaja yang selaras. Jadi ketika pusat perbelanjaan tertutup mengundang, dunia aneh menanti.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/8djC95hvi1KoMnw3VwtYW7la2sF.jpg",
+   "url": "https://www.mp4upload.com/embed-46zts7ty7mb8.html",
+   "embedUrl": "https://www.mp4upload.com/embed-46zts7ty7mb8.html",
+   "servers": [
     {
-      "number": 1.0,
-      "title": "Nanoka dan Mao",
-      "duration": "25m",
-      "synopsis": "Nanoka adalah remaja yang selaras. Jadi ketika pusat perbelanjaan tertutup mengundang, dunia aneh menanti.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/8djC95hvi1KoMnw3VwtYW7la2sF.jpg",
-      "url": "https://www.mp4upload.com/embed-46zts7ty7mb8.html",
-      "embedUrl": "https://www.mp4upload.com/embed-46zts7ty7mb8.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/f5fc-1775329093413.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/f5fc-1775329093413.mp4",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/46zts7ty7mb8",
-          "embedUrl": "https://www.mp4upload.com/embed-46zts7ty7mb8.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/4c5wmvzas23p",
-          "embedUrl": "https://www.mp4upload.com/embed-4c5wmvzas23p.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/1htsnshw1rtj",
-          "embedUrl": "https://www.mp4upload.com/embed-1htsnshw1rtj.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/os2apepird8v",
-          "embedUrl": "https://www.mp4upload.com/embed-os2apepird8v.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxxjRwafEcQ9azaAJGHXobHcbsRd_OyZ3Sv1SaLriPgihsl9gc6tJ7Lh1YcxKEulBeNjM0uDWvZ-obvjet2Iu-_Zl-hUgtrWytXrg1nuPXEyQypQ0wdwb5sZybA4wVClOi9n0E",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxxjRwafEcQ9azaAJGHXobHcbsRd_OyZ3Sv1SaLriPgihsl9gc6tJ7Lh1YcxKEulBeNjM0uDWvZ-obvjet2Iu-_Zl-hUgtrWytXrg1nuPXEyQypQ0wdwb5sZybA4wVClOi9n0E",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/f5fc-1775329093413.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/f5fc-1775329093413.mp4",
+     "label": "720p HD",
+     "bitrate": ""
     },
     {
-      "number": 2.0,
-      "title": "Wanita Laba-laba",
-      "duration": "25m",
-      "synopsis": "Nanoka mengetahui bahwa arcade tersebut berhubungan dengan era Taisho, sementara Mao menyelidiki kasus pembunuhan misterius.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/1yMO27ew7Nzq6uvFgSP2ShshLYc.jpg",
-      "url": "https://www.mp4upload.com/embed-ss0plbmrjdnc.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ss0plbmrjdnc.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/7df2-1775929754546.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/7df2-1775929754546.mp4",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/ss0plbmrjdnc",
-          "embedUrl": "https://www.mp4upload.com/embed-ss0plbmrjdnc.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/z62zlnl8banq",
-          "embedUrl": "https://www.mp4upload.com/embed-z62zlnl8banq.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/fbg8xx1idcrt",
-          "embedUrl": "https://www.mp4upload.com/embed-fbg8xx1idcrt.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/52mgbtzihhns",
-          "embedUrl": "https://www.mp4upload.com/embed-52mgbtzihhns.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyC6baLAcDLTwy1zTMz-KdUMj7ekLMThdYurTNg5oTMdE_gHtrP-dsfA51iguw4G8MsSwcAHxn94N8YDn6IjISfXzIikDEFYPRqUJvoD5Fgh8yABpxHkwwPnHzQnSJ__fDExos",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyC6baLAcDLTwy1zTMz-KdUMj7ekLMThdYurTNg5oTMdE_gHtrP-dsfA51iguw4G8MsSwcAHxn94N8YDn6IjISfXzIikDEFYPRqUJvoD5Fgh8yABpxHkwwPnHzQnSJ__fDExos",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/46zts7ty7mb8",
+     "embedUrl": "https://www.mp4upload.com/embed-46zts7ty7mb8.html",
+     "label": "1080p FHD",
+     "bitrate": ""
     },
     {
-      "number": 3.0,
-      "title": "Yang Terkutuk",
-      "duration": "25m",
-      "synopsis": "Nanoka tidak terluka oleh pedang terkutuk Mao. Dia kembali ke zaman modern untuk menyelidiki kecelakaan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/iasueP0oo184xw0EELEnBlG1qrx.jpg",
-      "url": "https://www.mp4upload.com/embed-hfdq4o9s8t86.html",
-      "embedUrl": "https://www.mp4upload.com/embed-hfdq4o9s8t86.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/8ec6-1776535791348.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/8ec6-1776535791348.mp4",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/hfdq4o9s8t86",
-          "embedUrl": "https://www.mp4upload.com/embed-hfdq4o9s8t86.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/3l3wlxl28vgr",
-          "embedUrl": "https://www.mp4upload.com/embed-3l3wlxl28vgr.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/f2q95nx5ayjo",
-          "embedUrl": "https://www.mp4upload.com/embed-f2q95nx5ayjo.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/htc4hzzprnta",
-          "embedUrl": "https://www.mp4upload.com/embed-htc4hzzprnta.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwajZxdDDg5X2l8_WxaeSv7FFkxkkZy-HGzC8yrrbAN5dK_0JsFZ7U1Zz2wQrYa3jgn4-r1nXjNAdRHytBZ8WLlMGRSgVyW6jkYOHLGsHPrVZ_miB_ejY6Rk8ugc__Iee8nWQ95",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwajZxdDDg5X2l8_WxaeSv7FFkxkkZy-HGzC8yrrbAN5dK_0JsFZ7U1Zz2wQrYa3jgn4-r1nXjNAdRHytBZ8WLlMGRSgVyW6jkYOHLGsHPrVZ_miB_ejY6Rk8ugc__Iee8nWQ95",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/4c5wmvzas23p",
+     "embedUrl": "https://www.mp4upload.com/embed-4c5wmvzas23p.html",
+     "bitrate": "",
+     "label": "720p HD"
     },
     {
-      "number": 4.0,
-      "title": "Insiden Shorinkyo",
-      "duration": "25m",
-      "synopsis": "Nanoka dan Otoya menyusup ke sekte Shorinkyo, namun terjebak di dalam oleh pemimpinnya, Shoko.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/3fyhj8xdn1O6oR665kh2FS367cr.jpg",
-      "url": "https://www.mp4upload.com/embed-r8ze97rj2hhw.html",
-      "embedUrl": "https://www.mp4upload.com/embed-r8ze97rj2hhw.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/40e4-1777144676425.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/40e4-1777144676425.mp4",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/r8ze97rj2hhw",
-          "embedUrl": "https://www.mp4upload.com/embed-r8ze97rj2hhw.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/kadh4jcchk1l",
-          "embedUrl": "https://www.mp4upload.com/embed-kadh4jcchk1l.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/km5ohld6667d",
-          "embedUrl": "https://www.mp4upload.com/embed-km5ohld6667d.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/qzpdm1g2q61j",
-          "embedUrl": "https://www.mp4upload.com/embed-qzpdm1g2q61j.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dymScBHMskWvU2kNQii31pa55VtnLMOrgv0BIYeN1adkCoG4hEM-7UzSeHYfC9PsZlPGvG6XzkS_cmgdZDsAA6gnHelJe80l6rmOwm_SmiCe5LqP2Y0L3vhXI4L_gWMdy_gWqI",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dymScBHMskWvU2kNQii31pa55VtnLMOrgv0BIYeN1adkCoG4hEM-7UzSeHYfC9PsZlPGvG6XzkS_cmgdZDsAA6gnHelJe80l6rmOwm_SmiCe5LqP2Y0L3vhXI4L_gWMdy_gWqI",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/1htsnshw1rtj",
+     "embedUrl": "https://www.mp4upload.com/embed-1htsnshw1rtj.html",
+     "label": "480p SD",
+     "bitrate": ""
     },
     {
-      "number": 5.0,
-      "title": "Batu Kunci",
-      "duration": "25m",
-      "synopsis": "Gempa bumi melanda Jalan Kelima era Taisho. Mao dan Otoya menemukan gereja di atas situs batu kunci suci.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/w9SXspxaYkCzhXUazYn2ufvPBjl.jpg",
-      "url": "https://www.mp4upload.com/embed-yv7fvcl3bis4.html",
-      "embedUrl": "https://www.mp4upload.com/embed-yv7fvcl3bis4.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/bf0c-1777745118643.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/bf0c-1777745118643.mp4",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/yv7fvcl3bis4",
-          "embedUrl": "https://www.mp4upload.com/embed-yv7fvcl3bis4.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/9wzky54y0frp",
-          "embedUrl": "https://www.mp4upload.com/embed-9wzky54y0frp.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/66gbazln3ks1",
-          "embedUrl": "https://www.mp4upload.com/embed-66gbazln3ks1.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/zo4e6uecaowg",
-          "embedUrl": "https://www.mp4upload.com/embed-zo4e6uecaowg.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzjZJS-s_WzjMSYzorwLKCjRKgwQ_lg4D5SMdd7SNnLHVdaEYJHJ0jspMtL7uW86EpqhDW9sMkcSv-sEQXdXC5LQdwBf3G5L2WmBspFOGMuuJGxKWIwUzVsSC9iLp-Vy1juepoT",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzjZJS-s_WzjMSYzorwLKCjRKgwQ_lg4D5SMdd7SNnLHVdaEYJHJ0jspMtL7uW86EpqhDW9sMkcSv-sEQXdXC5LQdwBf3G5L2WmBspFOGMuuJGxKWIwUzVsSC9iLp-Vy1juepoT",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 6.0,
-      "title": "Kenangan Hari Itu",
-      "duration": "25m",
-      "synopsis": "Nanoka mengungkapkan bahwa dia berasal dari 100 tahun ke depan. Dia kembali ke masa lalu untuk menanyai Mao.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/9ER9qZ64x2D1xUoMjnW2IncJDxM.jpg",
-      "url": "https://www.mp4upload.com/embed-o4sjvxotyznr.html",
-      "embedUrl": "https://www.mp4upload.com/embed-o4sjvxotyznr.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/ce10-1778352366396.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/ce10-1778352366396.mp4",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/o4sjvxotyznr",
-          "embedUrl": "https://www.mp4upload.com/embed-o4sjvxotyznr.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/bav6evmo40yl",
-          "embedUrl": "https://www.mp4upload.com/embed-bav6evmo40yl.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/izcz4acxem0d",
-          "embedUrl": "https://www.mp4upload.com/embed-izcz4acxem0d.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/4vhct4vhf855",
-          "embedUrl": "https://www.mp4upload.com/embed-4vhct4vhf855.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dws-v3G3tFEnMVtebXkG-yfDOxOo9dPnMDvv0MIY5kR161EdaB7maC64qNPZXibPXECoHQNiXBppaLCsd6wWfyWZL-nNrkAgkYDVwBmbHU0t1U6wQpQ2iRQ2t0CfrZoshsn8fuk",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dws-v3G3tFEnMVtebXkG-yfDOxOo9dPnMDvv0MIY5kR161EdaB7maC64qNPZXibPXECoHQNiXBppaLCsd6wWfyWZL-nNrkAgkYDVwBmbHU0t1U6wQpQ2iRQ2t0CfrZoshsn8fuk",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 7.0,
-      "title": "Kapal Baru",
-      "duration": "25m",
-      "synopsis": "Di era Taisho, Nanoka diculik oleh Byoki. Mao mencoba membantu tetapi pingsan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qbh6dqfTA4CsdPnM0FDxfvR9vJr.jpg",
-      "url": "https://www.mp4upload.com/embed-u0kb67k9txth.html",
-      "embedUrl": "https://www.mp4upload.com/embed-u0kb67k9txth.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/04a2-1778959974994.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/04a2-1778959974994.mp4",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/u0kb67k9txth",
-          "embedUrl": "https://www.mp4upload.com/embed-u0kb67k9txth.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/tfrtvia4t3sq",
-          "embedUrl": "https://www.mp4upload.com/embed-tfrtvia4t3sq.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/0n43s23ltm3l",
-          "embedUrl": "https://www.mp4upload.com/embed-0n43s23ltm3l.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/8t9aojvfstkq",
-          "embedUrl": "https://www.mp4upload.com/embed-8t9aojvfstkq.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxNPqIuy203-UwQ43xnzEI-CXKQ_w40V9yEvhabicUzAYU1kW0sP_0cCZwzVWT5-80vBAvaJj6Cy6tLi_iYuLqWouRv9OfLws32Dct6AipboTIhbzqZErbrKBvaxr1t0-p8guY",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxNPqIuy203-UwQ43xnzEI-CXKQ_w40V9yEvhabicUzAYU1kW0sP_0cCZwzVWT5-80vBAvaJj6Cy6tLi_iYuLqWouRv9OfLws32Dct6AipboTIhbzqZErbrKBvaxr1t0-p8guY",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 8.0,
-      "title": "Hyakka",
-      "duration": "25m",
-      "synopsis": "Mao diserang oleh Hyakka, seorang onmyoji yang menggunakan api. Dia mengungkapkan rahasia tentang Goshikido.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/nmcSWCJSBVBuuQysbtMj9ZA4Tas.jpg",
-      "url": "https://www.mp4upload.com/embed-fi0kyklybu0m.html",
-      "embedUrl": "https://www.mp4upload.com/embed-fi0kyklybu0m.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/9f33-1779571724375.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/9f33-1779571724375.mp4",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/fi0kyklybu0m",
-          "embedUrl": "https://www.mp4upload.com/embed-fi0kyklybu0m.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/yvxud2uwjgn2",
-          "embedUrl": "https://www.mp4upload.com/embed-yvxud2uwjgn2.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/sxglcjzlk14h",
-          "embedUrl": "https://www.mp4upload.com/embed-sxglcjzlk14h.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/urve6mtpqh8i",
-          "embedUrl": "https://www.mp4upload.com/embed-urve6mtpqh8i.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw7opIn1g9Fd88RRjxiBujz1aqQItitRI6Dy8PT5vlnWw7jVi9yn_AOhFqw6YO_ysVeuLJvf-W77Qsi-2r5ZRBxsdyChL9pbrq0oDPyaB5ZiE2nzzjX2jWGGuSqTlDEs9uR-fA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw7opIn1g9Fd88RRjxiBujz1aqQItitRI6Dy8PT5vlnWw7jVi9yn_AOhFqw6YO_ysVeuLJvf-W77Qsi-2r5ZRBxsdyChL9pbrq0oDPyaB5ZiE2nzzjX2jWGGuSqTlDEs9uR-fA",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 9.0,
-      "title": "Busur",
-      "duration": "25m",
-      "synopsis": "Mao dan kawan-kawan membantu Tenko yang terluka. Kuchinawa yang muncul di tempat kejadian ternyata adalah Kamon.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/gxS1rlxBB3YDupJD7wrn6xQ0pA1.jpg",
-      "url": "https://www.mp4upload.com/embed-xvdmcdme0ydj.html",
-      "embedUrl": "https://www.mp4upload.com/embed-xvdmcdme0ydj.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/0972-1780166761209.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/0972-1780166761209.mp4",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/xvdmcdme0ydj",
-          "embedUrl": "https://www.mp4upload.com/embed-xvdmcdme0ydj.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/0nuvx8ra1twi",
-          "embedUrl": "https://www.mp4upload.com/embed-0nuvx8ra1twi.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/4eh5nypcl5o1",
-          "embedUrl": "https://www.mp4upload.com/embed-4eh5nypcl5o1.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/tljqobhym7mk",
-          "embedUrl": "https://www.mp4upload.com/embed-tljqobhym7mk.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxfzGH2H-lPw9RAszDudIG6lOcGjFW7nn3zGU2o9QD_GIJ536T4TglrH186FdXpsK0Y0XupiHNNsrwn2KWouyApgCJYBsozeTGjV7R-C-6kVHUxv35O1-HX_532otSxS7DQ_CSN",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxfzGH2H-lPw9RAszDudIG6lOcGjFW7nn3zGU2o9QD_GIJ536T4TglrH186FdXpsK0Y0XupiHNNsrwn2KWouyApgCJYBsozeTGjV7R-C-6kVHUxv35O1-HX_532otSxS7DQ_CSN",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 10.0,
-      "title": "Taizanfukun",
-      "duration": "24m",
-      "synopsis": "Raksasa yang terbuat dari ikan dan air menuntut Mao mengajarinya mantra onmyoji terhebat, Taizanfukun.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5oBLmJmLoAnM9tQuqHybwhBIDWq.jpg",
-      "url": "https://www.mp4upload.com/embed-0v03zuunc2di.html",
-      "embedUrl": "https://www.mp4upload.com/embed-0v03zuunc2di.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/b011-1780771894177.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/b011-1780771894177.mp4",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/0v03zuunc2di",
-          "embedUrl": "https://www.mp4upload.com/embed-0v03zuunc2di.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/ikd08r5jk5hk",
-          "embedUrl": "https://www.mp4upload.com/embed-ikd08r5jk5hk.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/qeawgy7hy67q",
-          "embedUrl": "https://www.mp4upload.com/embed-qeawgy7hy67q.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/zz678ybgugcj",
-          "embedUrl": "https://www.mp4upload.com/embed-zz678ybgugcj.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxg1tUBnp8IQWh4ZNjFTv_WOxOFQx3WM3vNCZLMxJrpNIaBJrILD2qIMT8EAGfLgJB3Oee1DGTmtSpyGx6puo1t6Ak1DFkN7aTOt7CaAinlg4gjn2LIpoLtV7xjOvGg5iyWM4yt",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxg1tUBnp8IQWh4ZNjFTv_WOxOFQx3WM3vNCZLMxJrpNIaBJrILD2qIMT8EAGfLgJB3Oee1DGTmtSpyGx6puo1t6Ak1DFkN7aTOt7CaAinlg4gjn2LIpoLtV7xjOvGg5iyWM4yt",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 11.0,
-      "title": "episode 11",
-      "duration": "25m",
-      "synopsis": "Mao — Mao Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ys1SiaPDiVhojNqjvusmKowBnaD.jpg",
-      "url": "https://www.mp4upload.com/embed-1d56prix3qbs.html",
-      "embedUrl": "https://www.mp4upload.com/embed-1d56prix3qbs.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/bnjk46q8wlta",
-          "embedUrl": "https://www.mp4upload.com/embed-bnjk46q8wlta.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/jqzbox6wlemw",
-          "embedUrl": "https://www.mp4upload.com/embed-jqzbox6wlemw.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/yf48kp8c04su",
-          "embedUrl": "https://www.mp4upload.com/embed-yf48kp8c04su.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/1d56prix3qbs",
-          "embedUrl": "https://www.mp4upload.com/embed-1d56prix3qbs.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzUyFR-lUFMI1_gr0TpWc-Fb7kBbmhTQTU9VzcDsyv_jYGOHtwyz1zlnkLfikmk77OmmFqPjKywtlRBclNkOOweur4gUdHE9KGy87mlr7zFgNFUWcKL4xvuN60pEdiMcJsCTneN",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzUyFR-lUFMI1_gr0TpWc-Fb7kBbmhTQTU9VzcDsyv_jYGOHtwyz1zlnkLfikmk77OmmFqPjKywtlRBclNkOOweur4gUdHE9KGy87mlr7zFgNFUWcKL4xvuN60pEdiMcJsCTneN",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 12.0,
-      "title": "Penyihir Air",
-      "duration": "24m",
-      "synopsis": "Mao mengenang penyihir air Klan Goko. Kamon bertemu kembali dengan Shiranui di kuil air.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5ENdyrLdj26XziYhDkZIXRStq0B.jpg",
-      "url": "https://www.mp4upload.com/embed-9ef9vmj5w8k3.html",
-      "embedUrl": "https://www.mp4upload.com/embed-9ef9vmj5w8k3.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/4r0z872php1x",
-          "embedUrl": "https://www.mp4upload.com/embed-4r0z872php1x.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/srfarkbjxgds",
-          "embedUrl": "https://www.mp4upload.com/embed-srfarkbjxgds.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/qonwgw5yah9b",
-          "embedUrl": "https://www.mp4upload.com/embed-qonwgw5yah9b.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/9ef9vmj5w8k3",
-          "embedUrl": "https://www.mp4upload.com/embed-9ef9vmj5w8k3.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx8T_-_50-RsjyO9RvSoGSbAy-wxiYqyc4nbuSRz9w-NqI4AOnX-FSRkNcw1m6-1RENTNtwlUfh3fXLTNT8iMt9KvYhx0EAAT7Nd2cUXDpPlViuW094Ss6SFiG3mqJnPT-hCmk",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx8T_-_50-RsjyO9RvSoGSbAy-wxiYqyc4nbuSRz9w-NqI4AOnX-FSRkNcw1m6-1RENTNtwlUfh3fXLTNT8iMt9KvYhx0EAAT7Nd2cUXDpPlViuW094Ss6SFiG3mqJnPT-hCmk",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 13.0,
-      "title": "Byoki",
-      "duration": "24m",
-      "synopsis": "Nanoka membawa pesan Byoki untuk Mao ke era Taisho. Kamon mengungkap penipuan Shiranui.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/fdlHcIDkrZjoQLWZy0x27JPPbUl.jpg",
-      "url": "https://www.mp4upload.com/embed-5ewm67fq55us.html",
-      "embedUrl": "https://www.mp4upload.com/embed-5ewm67fq55us.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/8a37-1782585292072.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/8a37-1782585292072.mp4",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/5ewm67fq55us",
-          "embedUrl": "https://www.mp4upload.com/embed-5ewm67fq55us.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/3ctey48ds5zr",
-          "embedUrl": "https://www.mp4upload.com/embed-3ctey48ds5zr.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/r8ouyp3g67ky",
-          "embedUrl": "https://www.mp4upload.com/embed-r8ouyp3g67ky.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwScokFKuq4eYW6QgwJdS5Qskcmi_plFQ3_FoTKGdgXQTlaThOOay4vMco8XbV7IC6ytCdJURLvrXa2gmfklDLT9A69fwUtvrJhtxXPR6nTrfSoZ4QQUd5eh41_NsMR8dVaX8E",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwScokFKuq4eYW6QgwJdS5Qskcmi_plFQ3_FoTKGdgXQTlaThOOay4vMco8XbV7IC6ytCdJURLvrXa2gmfklDLT9A69fwUtvrJhtxXPR6nTrfSoZ4QQUd5eh41_NsMR8dVaX8E",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 14.0,
-      "title": "Topeng Besi",
-      "duration": "25m",
-      "synopsis": "Rumor tentang onmyoji Klan Goko yang memperpanjang hidup membuat Kamon dan Mao menyelidiki Yurako.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/lUsAlARDDlHY6gTtofq1B8RXUG9.jpg",
-      "url": "https://www.mp4upload.com/embed-psbf7rpxesit.html",
-      "embedUrl": "https://www.mp4upload.com/embed-psbf7rpxesit.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/kt7cxnezff4m",
-          "embedUrl": "https://www.mp4upload.com/embed-kt7cxnezff4m.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/ds0f1acve8xz",
-          "embedUrl": "https://www.mp4upload.com/embed-ds0f1acve8xz.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/psbf7rpxesit",
-          "embedUrl": "https://www.mp4upload.com/embed-psbf7rpxesit.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwvAKU1wf86Bqd5tuE89trPWSFSzRw1WPJMWcowNX2Wixz6jn0oeiVlfm8bSsKCczZbZmlJCy7SqGunb6fvQmMHFx2kTRu9qa2Yyv37UUbNNofnl_LKfGOG4RBhfse4VYsVFZQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwvAKU1wf86Bqd5tuE89trPWSFSzRw1WPJMWcowNX2Wixz6jn0oeiVlfm8bSsKCczZbZmlJCy7SqGunb6fvQmMHFx2kTRu9qa2Yyv37UUbNNofnl_LKfGOG4RBhfse4VYsVFZQ",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 15.0,
-      "title": "Shiranui",
-      "duration": "26m",
-      "synopsis": "Shiranui meminta mantra Taizanfukun dari Mao, tapi Mao marah karena Yurako bekerja untuknya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/zu6MleIjBQwJ41J8a86if7JnlL.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe729adc0-d374-4f49-bb57-016433f7220b%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe729adc0-d374-4f49-bb57-016433f7220b%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/e729adc0-d374-4f49-bb57-016433f7220b/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe729adc0-d374-4f49-bb57-016433f7220b%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/bzg3ndua2fa8",
-          "embedUrl": "https://www.mp4upload.com/embed-bzg3ndua2fa8.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/lv39ujb9hi4h",
-          "embedUrl": "https://www.mp4upload.com/embed-lv39ujb9hi4h.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/0lgn8j89qsl7",
-          "embedUrl": "https://www.mp4upload.com/embed-0lgn8j89qsl7.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwOoAQxyQFM-x4I6rGl3K7AlCqc7dbuBGr4KjJ9QKUnEToI2vMxbmJeXteZGLgYpjtlfYE1CWsX2m0HO7Y1qWUfscTghaIkdhcNP7O4xaLF3V9HehvMqky1XhCI1ym2JZTGRoIv",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwOoAQxyQFM-x4I6rGl3K7AlCqc7dbuBGr4KjJ9QKUnEToI2vMxbmJeXteZGLgYpjtlfYE1CWsX2m0HO7Y1qWUfscTghaIkdhcNP7O4xaLF3V9HehvMqky1XhCI1ym2JZTGRoIv",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 16.0,
-      "title": "Hakubi",
-      "duration": "26m",
-      "synopsis": "Hakubi menyerang Mao dengan sihir Logam. Mao berubah menjadi binatang buas dan mengamuk.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/3cfEkPAgC3QqPcdpxTMOBTzr6mh.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0081ebf0-cc51-44cd-8fe1-40c86e83afb0%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0081ebf0-cc51-44cd-8fe1-40c86e83afb0%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/0081ebf0-cc51-44cd-8fe1-40c86e83afb0/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0081ebf0-cc51-44cd-8fe1-40c86e83afb0%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/4t7lohxsgsxu",
-          "embedUrl": "https://www.mp4upload.com/embed-4t7lohxsgsxu.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/qfdfov0ywv6p",
-          "embedUrl": "https://www.mp4upload.com/embed-qfdfov0ywv6p.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/dec425gt5x7d",
-          "embedUrl": "https://www.mp4upload.com/embed-dec425gt5x7d.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxLRzxHBcXpnnR8RHMvLCfSw9C2x5kiQ5ALWXeFuFHa58r1m6UC5UH5rGhXM1PcWRJrwvd1F5RopI0aKZOc5EmW2EZtyjZnt3LCv7csGJgu-IDcuwzSOslhyLm15rSZFyqF6J0n",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxLRzxHBcXpnnR8RHMvLCfSw9C2x5kiQ5ALWXeFuFHa58r1m6UC5UH5rGhXM1PcWRJrwvd1F5RopI0aKZOc5EmW2EZtyjZnt3LCv7csGJgu-IDcuwzSOslhyLm15rSZFyqF6J0n",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 17.0,
-      "title": "Maogui",
-      "duration": "26m",
-      "synopsis": "Setelah melawan Hakubi, Mao tertidur lelap. Nanoka dan Shiraha menyelidiki kucing dan Onmyodo.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/e5QJFfzi1iRoPS4F2fabz3KmOFr.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e06fbaf-0f3a-44af-b269-79f02f8b0c04%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e06fbaf-0f3a-44af-b269-79f02f8b0c04%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/7e06fbaf-0f3a-44af-b269-79f02f8b0c04/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e06fbaf-0f3a-44af-b269-79f02f8b0c04%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/61m4h1kvs1gu",
-          "embedUrl": "https://www.mp4upload.com/embed-61m4h1kvs1gu.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/exvi3dz6ngjy",
-          "embedUrl": "https://www.mp4upload.com/embed-exvi3dz6ngjy.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/q9j0qdjmic7v",
-          "embedUrl": "https://www.mp4upload.com/embed-q9j0qdjmic7v.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyXz-vc0-DMVBtbZeWbjmCVvU6s-ns5MmTTwRM5_roJbDNbyuyKtGH8Rlvh1uz_mXnZ_G7DtpbZGrZSA05IIGLkosP0_7g1vY5mDaFHnQ5QZksynuxWJ6gqQkZOMzrexW5CcOC2",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyXz-vc0-DMVBtbZeWbjmCVvU6s-ns5MmTTwRM5_roJbDNbyuyKtGH8Rlvh1uz_mXnZ_G7DtpbZGrZSA05IIGLkosP0_7g1vY5mDaFHnQ5QZksynuxWJ6gqQkZOMzrexW5CcOC2",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 18.0,
-      "title": "Natsono",
-      "duration": "26m",
-      "synopsis": "Natsuno mengungkap masa lalu Daigo dan Sana. Mao dan Kamon mengungkap misteri Kuil Bawah Laut.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/oG89muB3t02QGvG4J8o2EHJy8ga.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feb300433-8218-4e7f-845d-d4cc10cdc579%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feb300433-8218-4e7f-845d-d4cc10cdc579%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/eb300433-8218-4e7f-845d-d4cc10cdc579/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feb300433-8218-4e7f-845d-d4cc10cdc579%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/ef5v9866rkco",
-          "embedUrl": "https://www.mp4upload.com/embed-ef5v9866rkco.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/4qo76phe6qqk",
-          "embedUrl": "https://www.mp4upload.com/embed-4qo76phe6qqk.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/z2wvzqjh5ri8",
-          "embedUrl": "https://www.mp4upload.com/embed-z2wvzqjh5ri8.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxS4YJwwg9X0bo-8pRkT9NQYBINeqBkH3-wZfobEO3LqhGWOsfc7al159PUMwE0PAr1StoFcwz9K6lAs5wdmgDNKid-SG_0jXbiyhl2LiA3N2aJfxKgkbd_ZBObxispl0gq1u2g",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxS4YJwwg9X0bo-8pRkT9NQYBINeqBkH3-wZfobEO3LqhGWOsfc7al159PUMwE0PAr1StoFcwz9K6lAs5wdmgDNKid-SG_0jXbiyhl2LiA3N2aJfxKgkbd_ZBObxispl0gq1u2g",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 19.0,
-      "title": "Kuil Bawah Laut",
-      "duration": "26m",
-      "synopsis": "Mao dan krunya menuju Kuil Bawah Laut. Kamon terpojok oleh sihir Shiranui.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/8DqbEvHtO6PJoq68w4sfFq3ZyYX.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fed6e3c5c-6eab-4ae9-860d-ccd62e9f1be9%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fed6e3c5c-6eab-4ae9-860d-ccd62e9f1be9%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/ed6e3c5c-6eab-4ae9-860d-ccd62e9f1be9/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fed6e3c5c-6eab-4ae9-860d-ccd62e9f1be9%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/u0ygyw6u9ros",
-          "embedUrl": "https://www.mp4upload.com/embed-u0ygyw6u9ros.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/1rj10tw0u8nf",
-          "embedUrl": "https://www.mp4upload.com/embed-1rj10tw0u8nf.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/vkmaelgp6bs2",
-          "embedUrl": "https://www.mp4upload.com/embed-vkmaelgp6bs2.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwtJi5yQGbjpRETzGlsvFu0wMVvX1eCParmp7GYdTRq_ACcWKplNzZ21gBnxynOcWvxzEjoo98cV7tPZrJ01x9S9sWQvf0b2FRhZEu1VEUJEGHYume5nFy1HE6m86Ukf7Re5JY&origin=odongoing2deredesu.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwtJi5yQGbjpRETzGlsvFu0wMVvX1eCParmp7GYdTRq_ACcWKplNzZ21gBnxynOcWvxzEjoo98cV7tPZrJ01x9S9sWQvf0b2FRhZEu1VEUJEGHYume5nFy1HE6m86Ukf7Re5JY&origin=odongoing2deredesu.blogspot.com",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 20.0,
-      "title": "Hati Sana",
-      "duration": "26m",
-      "synopsis": "Kamon mencari tubuh Masago yang dicuri. Natsuno menghubungkan energi jahat Yurako dengan kematian Sana.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/50d1YaU6t3P4CUamLVgeY4mB3s3.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F828e2fdf-5319-457a-9515-ae2462999a73%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F828e2fdf-5319-457a-9515-ae2462999a73%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/828e2fdf-5319-457a-9515-ae2462999a73/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F828e2fdf-5319-457a-9515-ae2462999a73%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/1rtgh1hu406c",
-          "embedUrl": "https://www.mp4upload.com/embed-1rtgh1hu406c.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/5o5lgz1ahzcj",
-          "embedUrl": "https://www.mp4upload.com/embed-5o5lgz1ahzcj.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/hp4zzgqpbxwy",
-          "embedUrl": "https://www.mp4upload.com/embed-hp4zzgqpbxwy.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwBu-d_L9SNbzFnq4VjqaDuaVqy8KHTRGrVbhhuMaFgt9c4xwHqcxmG0FNnFikecfeuKjyzru4mSbRDXeIZqj39Y8gVM0dzI7dvm3O4lmNfT1Bjtxo-lovk6_kRdGgohjSEzzcr&origin=odongoing2deredesu.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwBu-d_L9SNbzFnq4VjqaDuaVqy8KHTRGrVbhhuMaFgt9c4xwHqcxmG0FNnFikecfeuKjyzru4mSbRDXeIZqj39Y8gVM0dzI7dvm3O4lmNfT1Bjtxo-lovk6_kRdGgohjSEzzcr&origin=odongoing2deredesu.blogspot.com",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 21.0,
-      "title": "Soma",
-      "duration": "26m",
-      "synopsis": "Setelah melawan Ichima Kagami, Mao membawa Soma yang terluka ke klinik, tapi Soma menyelinap pergi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/aWATEMWmSqeMFy5UmETaMkzRbca.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3898e811-30c7-4776-b019-504cdf4dc859%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3898e811-30c7-4776-b019-504cdf4dc859%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/3898e811-30c7-4776-b019-504cdf4dc859/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3898e811-30c7-4776-b019-504cdf4dc859%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/s5zk4efe52un",
-          "embedUrl": "https://www.mp4upload.com/embed-s5zk4efe52un.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/v3rwttxzeses",
-          "embedUrl": "https://www.mp4upload.com/embed-v3rwttxzeses.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/rti3d04fsxft",
-          "embedUrl": "https://www.mp4upload.com/embed-rti3d04fsxft.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwx-Ymv0JQcYoWxad78FJZI3LIW3aw8Im0lPDf5N1zTnoB30JZ3VfiGjb0T-JqyXywGCuthZ5Tqo1l3Cugm-XmaeLYfFzNq-dzt5bFdcqRDUiz-atZINYFyyltJs4glr6oa_v4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwx-Ymv0JQcYoWxad78FJZI3LIW3aw8Im0lPDf5N1zTnoB30JZ3VfiGjb0T-JqyXywGCuthZ5Tqo1l3Cugm-XmaeLYfFzNq-dzt5bFdcqRDUiz-atZINYFyyltJs4glr6oa_v4",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 22.0,
-      "title": "Risiko Hidupku",
-      "duration": "26m",
-      "synopsis": "Jarum boneka terkutuk mengubah Mao menjadi binatang buas dan membuatnya melawan teman-temannya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/6imaTbMEP97w8mQnmu4OLyaXQa2.jpg",
-      "url": "https://www.mp4upload.com/embed-tcy5wyfatcrh.html",
-      "embedUrl": "https://www.mp4upload.com/embed-tcy5wyfatcrh.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/gflamzbdko5b",
-          "embedUrl": "https://www.mp4upload.com/embed-gflamzbdko5b.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/d7es5ygzoogi",
-          "embedUrl": "https://www.mp4upload.com/embed-d7es5ygzoogi.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/tcy5wyfatcrh",
-          "embedUrl": "https://www.mp4upload.com/embed-tcy5wyfatcrh.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx5e2kynUyUVcVt1FnawagHdODBRAJySBWP4zrtZc-ZlOhyrg8lEFEUtiD_P2YXiWxQMJr-pjPWs5Bj_8aiygrYHosEGGS39c6k_KVZ8px9J70N9wrwIg4huOLiTH0qtMpms3az",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx5e2kynUyUVcVt1FnawagHdODBRAJySBWP4zrtZc-ZlOhyrg8lEFEUtiD_P2YXiWxQMJr-pjPWs5Bj_8aiygrYHosEGGS39c6k_KVZ8px9J70N9wrwIg4huOLiTH0qtMpms3az",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 23.0,
-      "title": "Pasien Berjalan Dalam Tidur",
-      "duration": "26m",
-      "synopsis": "Mao mengikuti seorang pasien yang keluar dari rumah sakit untuk memakan tanah kubur dan mengungkap kutukan yang kuat.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/xfvAeInXjX0fC2gZ4WTnqbkxQZX.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1612252c-b03f-4938-922a-879d2d25d40c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1612252c-b03f-4938-922a-879d2d25d40c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/1612252c-b03f-4938-922a-879d2d25d40c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1612252c-b03f-4938-922a-879d2d25d40c%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/hcnkeyfe1fwi",
-          "embedUrl": "https://www.mp4upload.com/embed-hcnkeyfe1fwi.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/ph0qyeslg8rc",
-          "embedUrl": "https://www.mp4upload.com/embed-ph0qyeslg8rc.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/yg39xhu989z4",
-          "embedUrl": "https://www.mp4upload.com/embed-yg39xhu989z4.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwsE-lYhDa_mdMElH_R5-sFSaBx2uAIRn0UEc7Y0kSx7tCyg-1rnzK-ERDxMu1gO6kBC7iuWSlDrAeMS8OAKasMCcu-zx-yufE-JmN6CRr8qWlnth8_Aw44RKvTOlD12jHSbOLm",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwsE-lYhDa_mdMElH_R5-sFSaBx2uAIRn0UEc7Y0kSx7tCyg-1rnzK-ERDxMu1gO6kBC7iuWSlDrAeMS8OAKasMCcu-zx-yufE-JmN6CRr8qWlnth8_Aw44RKvTOlD12jHSbOLm",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 24.0,
-      "title": "Pelaku Bepergian",
-      "duration": "24m",
-      "synopsis": "Natsuno menemukan desa terkubur, namun mencari bantuan Kamon setelah diserang oleh ayakashi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/o7uKbl9gWWny8RpGnmDj7uVkx0z.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F17b8106a-afd5-464b-96c5-5e62cfeb1502%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F17b8106a-afd5-464b-96c5-5e62cfeb1502%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/17b8106a-afd5-464b-96c5-5e62cfeb1502/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F17b8106a-afd5-464b-96c5-5e62cfeb1502%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/k0p2xxg8trp3",
-          "embedUrl": "https://www.mp4upload.com/embed-k0p2xxg8trp3.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/8rnhw4s0vex8",
-          "embedUrl": "https://www.mp4upload.com/embed-8rnhw4s0vex8.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/qsl5r2qsfiao",
-          "embedUrl": "https://www.mp4upload.com/embed-qsl5r2qsfiao.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwm9cPZmn3In9-4XqLwjDR5a7UCJcyNXUGDh8Klcd3bCWPXtZxri_PwNn6d5XS3B25wFsARmgU7ie3oQkSxgJS-SKTnVf8voEkayqRFCsfY9ND44_rFkvg9ZIU6VNw4DuDAHVU",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwm9cPZmn3In9-4XqLwjDR5a7UCJcyNXUGDh8Klcd3bCWPXtZxri_PwNn6d5XS3B25wFsARmgU7ie3oQkSxgJS-SKTnVf8voEkayqRFCsfY9ND44_rFkvg9ZIU6VNw4DuDAHVU",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 25.0,
-      "title": "Ghoul dan Rakshasa",
-      "duration": "25m",
-      "synopsis": "Kagari Hosho menyerang Nanoka, tapi Mao menyelamatkannya. Kagari melacaknya dan membawanya ke Yurako.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/gjrpetkEOxenhkAZOCPyvSEwRuc.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37f83028-a447-49c0-a84d-b47753a49e48%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37f83028-a447-49c0-a84d-b47753a49e48%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/37f83028-a447-49c0-a84d-b47753a49e48/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37f83028-a447-49c0-a84d-b47753a49e48%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[NontonAnime] hgcloud.to 720p HD",
-          "quality": "720p HD",
-          "url": "https://hgcloud.to/e/avwtwjloufbx",
-          "embedUrl": "https://hgcloud.to/e/avwtwjloufbx",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[NontonAnime] playmogo.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://playmogo.com/e/3x4ow29l4e0b",
-          "embedUrl": "https://playmogo.com/e/3x4ow29l4e0b",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/zdynwntcg0ew",
-          "embedUrl": "https://www.mp4upload.com/embed-zdynwntcg0ew.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/dytlr5ehmjdk",
-          "embedUrl": "https://www.mp4upload.com/embed-dytlr5ehmjdk.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/wcz6sl4besg6",
-          "embedUrl": "https://www.mp4upload.com/embed-wcz6sl4besg6.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyznnBfQeBccTj2kDeMaJDjGpRaHOTFhTGdgBWHq1-_aVB63US0JCIrZbP_43ylc5YMUYfxypwokUIsMShGng3yi4Nqg7GEKO3Wj5VXNTWiYXnIIaasJiF5Glduz6dq3CsofsI",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyznnBfQeBccTj2kDeMaJDjGpRaHOTFhTGdgBWHq1-_aVB63US0JCIrZbP_43ylc5YMUYfxypwokUIsMShGng3yi4Nqg7GEKO3Wj5VXNTWiYXnIIaasJiF5Glduz6dq3CsofsI",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 26.0,
-      "title": "Yurako's World",
-      "duration": "25m",
-      "synopsis": "Yurako reveals her past as a vessel for curses in the Heian period and her first meeting with Mao.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/hmUkygyNLFWGzYQ9Z2O3OJyZCAq.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc28a0789-3950-4aeb-bf38-140df749f500%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc28a0789-3950-4aeb-bf38-140df749f500%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/c28a0789-3950-4aeb-bf38-140df749f500/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc28a0789-3950-4aeb-bf38-140df749f500%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/dk20bof1syp4",
-          "embedUrl": "https://www.mp4upload.com/embed-dk20bof1syp4.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/kmopl3u9o77k",
-          "embedUrl": "https://www.mp4upload.com/embed-kmopl3u9o77k.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/uwjsyghhj9os",
-          "embedUrl": "https://www.mp4upload.com/embed-uwjsyghhj9os.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxvxG1V_ZdjApaX4pJ3cn5ilIGJoeb87r18U213_xlyT9sQlrvpY4lK7b5P0STiNmGlil6WizZB8CefcgSxbuzrdID_JRXRrymGUbS5snZj0cX8kVIa7jOnjCO_EJ8JzwwXAIc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxvxG1V_ZdjApaX4pJ3cn5ilIGJoeb87r18U213_xlyT9sQlrvpY4lK7b5P0STiNmGlil6WizZB8CefcgSxbuzrdID_JRXRrymGUbS5snZj0cX8kVIa7jOnjCO_EJ8JzwwXAIc",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxxjRwafEcQ9azaAJGHXobHcbsRd_OyZ3Sv1SaLriPgihsl9gc6tJ7Lh1YcxKEulBeNjM0uDWvZ-obvjet2Iu-_Zl-hUgtrWytXrg1nuPXEyQypQ0wdwb5sZybA4wVClOi9n0E",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxxjRwafEcQ9azaAJGHXobHcbsRd_OyZ3Sv1SaLriPgihsl9gc6tJ7Lh1YcxKEulBeNjM0uDWvZ-obvjet2Iu-_Zl-hUgtrWytXrg1nuPXEyQypQ0wdwb5sZybA4wVClOi9n0E",
+     "label": "720p HD",
+     "bitrate": ""
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Wanita Laba-laba",
+   "duration": "25m",
+   "synopsis": "Nanoka mengetahui bahwa arcade tersebut berhubungan dengan era Taisho, sementara Mao menyelidiki kasus pembunuhan misterius.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/1yMO27ew7Nzq6uvFgSP2ShshLYc.jpg",
+   "url": "https://www.mp4upload.com/embed-ss0plbmrjdnc.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ss0plbmrjdnc.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/7df2-1775929754546.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/7df2-1775929754546.mp4",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/ss0plbmrjdnc",
+     "embedUrl": "https://www.mp4upload.com/embed-ss0plbmrjdnc.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/z62zlnl8banq",
+     "embedUrl": "https://www.mp4upload.com/embed-z62zlnl8banq.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/fbg8xx1idcrt",
+     "embedUrl": "https://www.mp4upload.com/embed-fbg8xx1idcrt.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyC6baLAcDLTwy1zTMz-KdUMj7ekLMThdYurTNg5oTMdE_gHtrP-dsfA51iguw4G8MsSwcAHxn94N8YDn6IjISfXzIikDEFYPRqUJvoD5Fgh8yABpxHkwwPnHzQnSJ__fDExos",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyC6baLAcDLTwy1zTMz-KdUMj7ekLMThdYurTNg5oTMdE_gHtrP-dsfA51iguw4G8MsSwcAHxn94N8YDn6IjISfXzIikDEFYPRqUJvoD5Fgh8yABpxHkwwPnHzQnSJ__fDExos",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Yang Terkutuk",
+   "duration": "25m",
+   "synopsis": "Nanoka tidak terluka oleh pedang terkutuk Mao. Dia kembali ke zaman modern untuk menyelidiki kecelakaan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/iasueP0oo184xw0EELEnBlG1qrx.jpg",
+   "url": "https://www.mp4upload.com/embed-hfdq4o9s8t86.html",
+   "embedUrl": "https://www.mp4upload.com/embed-hfdq4o9s8t86.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/8ec6-1776535791348.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/8ec6-1776535791348.mp4",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/hfdq4o9s8t86",
+     "embedUrl": "https://www.mp4upload.com/embed-hfdq4o9s8t86.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/3l3wlxl28vgr",
+     "embedUrl": "https://www.mp4upload.com/embed-3l3wlxl28vgr.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/f2q95nx5ayjo",
+     "embedUrl": "https://www.mp4upload.com/embed-f2q95nx5ayjo.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwajZxdDDg5X2l8_WxaeSv7FFkxkkZy-HGzC8yrrbAN5dK_0JsFZ7U1Zz2wQrYa3jgn4-r1nXjNAdRHytBZ8WLlMGRSgVyW6jkYOHLGsHPrVZ_miB_ejY6Rk8ugc__Iee8nWQ95",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwajZxdDDg5X2l8_WxaeSv7FFkxkkZy-HGzC8yrrbAN5dK_0JsFZ7U1Zz2wQrYa3jgn4-r1nXjNAdRHytBZ8WLlMGRSgVyW6jkYOHLGsHPrVZ_miB_ejY6Rk8ugc__Iee8nWQ95",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Insiden Shorinkyo",
+   "duration": "25m",
+   "synopsis": "Nanoka dan Otoya menyusup ke sekte Shorinkyo, namun terjebak di dalam oleh pemimpinnya, Shoko.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/3fyhj8xdn1O6oR665kh2FS367cr.jpg",
+   "url": "https://www.mp4upload.com/embed-r8ze97rj2hhw.html",
+   "embedUrl": "https://www.mp4upload.com/embed-r8ze97rj2hhw.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/40e4-1777144676425.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/40e4-1777144676425.mp4",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/r8ze97rj2hhw",
+     "embedUrl": "https://www.mp4upload.com/embed-r8ze97rj2hhw.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/kadh4jcchk1l",
+     "embedUrl": "https://www.mp4upload.com/embed-kadh4jcchk1l.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/km5ohld6667d",
+     "embedUrl": "https://www.mp4upload.com/embed-km5ohld6667d.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dymScBHMskWvU2kNQii31pa55VtnLMOrgv0BIYeN1adkCoG4hEM-7UzSeHYfC9PsZlPGvG6XzkS_cmgdZDsAA6gnHelJe80l6rmOwm_SmiCe5LqP2Y0L3vhXI4L_gWMdy_gWqI",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dymScBHMskWvU2kNQii31pa55VtnLMOrgv0BIYeN1adkCoG4hEM-7UzSeHYfC9PsZlPGvG6XzkS_cmgdZDsAA6gnHelJe80l6rmOwm_SmiCe5LqP2Y0L3vhXI4L_gWMdy_gWqI",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Batu Kunci",
+   "duration": "25m",
+   "synopsis": "Gempa bumi melanda Jalan Kelima era Taisho. Mao dan Otoya menemukan gereja di atas situs batu kunci suci.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/w9SXspxaYkCzhXUazYn2ufvPBjl.jpg",
+   "url": "https://www.mp4upload.com/embed-yv7fvcl3bis4.html",
+   "embedUrl": "https://www.mp4upload.com/embed-yv7fvcl3bis4.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/bf0c-1777745118643.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/bf0c-1777745118643.mp4",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/yv7fvcl3bis4",
+     "embedUrl": "https://www.mp4upload.com/embed-yv7fvcl3bis4.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/9wzky54y0frp",
+     "embedUrl": "https://www.mp4upload.com/embed-9wzky54y0frp.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/66gbazln3ks1",
+     "embedUrl": "https://www.mp4upload.com/embed-66gbazln3ks1.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzjZJS-s_WzjMSYzorwLKCjRKgwQ_lg4D5SMdd7SNnLHVdaEYJHJ0jspMtL7uW86EpqhDW9sMkcSv-sEQXdXC5LQdwBf3G5L2WmBspFOGMuuJGxKWIwUzVsSC9iLp-Vy1juepoT",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzjZJS-s_WzjMSYzorwLKCjRKgwQ_lg4D5SMdd7SNnLHVdaEYJHJ0jspMtL7uW86EpqhDW9sMkcSv-sEQXdXC5LQdwBf3G5L2WmBspFOGMuuJGxKWIwUzVsSC9iLp-Vy1juepoT",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Kenangan Hari Itu",
+   "duration": "25m",
+   "synopsis": "Nanoka mengungkapkan bahwa dia berasal dari 100 tahun ke depan. Dia kembali ke masa lalu untuk menanyai Mao.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/9ER9qZ64x2D1xUoMjnW2IncJDxM.jpg",
+   "url": "https://www.mp4upload.com/embed-o4sjvxotyznr.html",
+   "embedUrl": "https://www.mp4upload.com/embed-o4sjvxotyznr.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/ce10-1778352366396.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/ce10-1778352366396.mp4",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/o4sjvxotyznr",
+     "embedUrl": "https://www.mp4upload.com/embed-o4sjvxotyznr.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/bav6evmo40yl",
+     "embedUrl": "https://www.mp4upload.com/embed-bav6evmo40yl.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/izcz4acxem0d",
+     "embedUrl": "https://www.mp4upload.com/embed-izcz4acxem0d.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dws-v3G3tFEnMVtebXkG-yfDOxOo9dPnMDvv0MIY5kR161EdaB7maC64qNPZXibPXECoHQNiXBppaLCsd6wWfyWZL-nNrkAgkYDVwBmbHU0t1U6wQpQ2iRQ2t0CfrZoshsn8fuk",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dws-v3G3tFEnMVtebXkG-yfDOxOo9dPnMDvv0MIY5kR161EdaB7maC64qNPZXibPXECoHQNiXBppaLCsd6wWfyWZL-nNrkAgkYDVwBmbHU0t1U6wQpQ2iRQ2t0CfrZoshsn8fuk",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Kapal Baru",
+   "duration": "25m",
+   "synopsis": "Di era Taisho, Nanoka diculik oleh Byoki. Mao mencoba membantu tetapi pingsan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qbh6dqfTA4CsdPnM0FDxfvR9vJr.jpg",
+   "url": "https://www.mp4upload.com/embed-u0kb67k9txth.html",
+   "embedUrl": "https://www.mp4upload.com/embed-u0kb67k9txth.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/04a2-1778959974994.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/04a2-1778959974994.mp4",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/u0kb67k9txth",
+     "embedUrl": "https://www.mp4upload.com/embed-u0kb67k9txth.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/tfrtvia4t3sq",
+     "embedUrl": "https://www.mp4upload.com/embed-tfrtvia4t3sq.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/0n43s23ltm3l",
+     "embedUrl": "https://www.mp4upload.com/embed-0n43s23ltm3l.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxNPqIuy203-UwQ43xnzEI-CXKQ_w40V9yEvhabicUzAYU1kW0sP_0cCZwzVWT5-80vBAvaJj6Cy6tLi_iYuLqWouRv9OfLws32Dct6AipboTIhbzqZErbrKBvaxr1t0-p8guY",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxNPqIuy203-UwQ43xnzEI-CXKQ_w40V9yEvhabicUzAYU1kW0sP_0cCZwzVWT5-80vBAvaJj6Cy6tLi_iYuLqWouRv9OfLws32Dct6AipboTIhbzqZErbrKBvaxr1t0-p8guY",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Hyakka",
+   "duration": "25m",
+   "synopsis": "Mao diserang oleh Hyakka, seorang onmyoji yang menggunakan api. Dia mengungkapkan rahasia tentang Goshikido.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/nmcSWCJSBVBuuQysbtMj9ZA4Tas.jpg",
+   "url": "https://www.mp4upload.com/embed-fi0kyklybu0m.html",
+   "embedUrl": "https://www.mp4upload.com/embed-fi0kyklybu0m.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/9f33-1779571724375.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/9f33-1779571724375.mp4",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/fi0kyklybu0m",
+     "embedUrl": "https://www.mp4upload.com/embed-fi0kyklybu0m.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/yvxud2uwjgn2",
+     "embedUrl": "https://www.mp4upload.com/embed-yvxud2uwjgn2.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/sxglcjzlk14h",
+     "embedUrl": "https://www.mp4upload.com/embed-sxglcjzlk14h.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw7opIn1g9Fd88RRjxiBujz1aqQItitRI6Dy8PT5vlnWw7jVi9yn_AOhFqw6YO_ysVeuLJvf-W77Qsi-2r5ZRBxsdyChL9pbrq0oDPyaB5ZiE2nzzjX2jWGGuSqTlDEs9uR-fA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw7opIn1g9Fd88RRjxiBujz1aqQItitRI6Dy8PT5vlnWw7jVi9yn_AOhFqw6YO_ysVeuLJvf-W77Qsi-2r5ZRBxsdyChL9pbrq0oDPyaB5ZiE2nzzjX2jWGGuSqTlDEs9uR-fA",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Busur",
+   "duration": "25m",
+   "synopsis": "Mao dan kawan-kawan membantu Tenko yang terluka. Kuchinawa yang muncul di tempat kejadian ternyata adalah Kamon.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/gxS1rlxBB3YDupJD7wrn6xQ0pA1.jpg",
+   "url": "https://www.mp4upload.com/embed-xvdmcdme0ydj.html",
+   "embedUrl": "https://www.mp4upload.com/embed-xvdmcdme0ydj.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/0972-1780166761209.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/0972-1780166761209.mp4",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/xvdmcdme0ydj",
+     "embedUrl": "https://www.mp4upload.com/embed-xvdmcdme0ydj.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/0nuvx8ra1twi",
+     "embedUrl": "https://www.mp4upload.com/embed-0nuvx8ra1twi.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/4eh5nypcl5o1",
+     "embedUrl": "https://www.mp4upload.com/embed-4eh5nypcl5o1.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxfzGH2H-lPw9RAszDudIG6lOcGjFW7nn3zGU2o9QD_GIJ536T4TglrH186FdXpsK0Y0XupiHNNsrwn2KWouyApgCJYBsozeTGjV7R-C-6kVHUxv35O1-HX_532otSxS7DQ_CSN",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxfzGH2H-lPw9RAszDudIG6lOcGjFW7nn3zGU2o9QD_GIJ536T4TglrH186FdXpsK0Y0XupiHNNsrwn2KWouyApgCJYBsozeTGjV7R-C-6kVHUxv35O1-HX_532otSxS7DQ_CSN",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Taizanfukun",
+   "duration": "24m",
+   "synopsis": "Raksasa yang terbuat dari ikan dan air menuntut Mao mengajarinya mantra onmyoji terhebat, Taizanfukun.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5oBLmJmLoAnM9tQuqHybwhBIDWq.jpg",
+   "url": "https://www.mp4upload.com/embed-0v03zuunc2di.html",
+   "embedUrl": "https://www.mp4upload.com/embed-0v03zuunc2di.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/b011-1780771894177.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/b011-1780771894177.mp4",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/0v03zuunc2di",
+     "embedUrl": "https://www.mp4upload.com/embed-0v03zuunc2di.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/ikd08r5jk5hk",
+     "embedUrl": "https://www.mp4upload.com/embed-ikd08r5jk5hk.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/qeawgy7hy67q",
+     "embedUrl": "https://www.mp4upload.com/embed-qeawgy7hy67q.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxg1tUBnp8IQWh4ZNjFTv_WOxOFQx3WM3vNCZLMxJrpNIaBJrILD2qIMT8EAGfLgJB3Oee1DGTmtSpyGx6puo1t6Ak1DFkN7aTOt7CaAinlg4gjn2LIpoLtV7xjOvGg5iyWM4yt",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxg1tUBnp8IQWh4ZNjFTv_WOxOFQx3WM3vNCZLMxJrpNIaBJrILD2qIMT8EAGfLgJB3Oee1DGTmtSpyGx6puo1t6Ak1DFkN7aTOt7CaAinlg4gjn2LIpoLtV7xjOvGg5iyWM4yt",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "episode 11",
+   "duration": "25m",
+   "synopsis": "Mao — Mao Episode 11 Subtitle Indonesia",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ys1SiaPDiVhojNqjvusmKowBnaD.jpg",
+   "url": "https://www.mp4upload.com/embed-1d56prix3qbs.html",
+   "embedUrl": "https://www.mp4upload.com/embed-1d56prix3qbs.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/bnjk46q8wlta",
+     "embedUrl": "https://www.mp4upload.com/embed-bnjk46q8wlta.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/jqzbox6wlemw",
+     "embedUrl": "https://www.mp4upload.com/embed-jqzbox6wlemw.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/yf48kp8c04su",
+     "embedUrl": "https://www.mp4upload.com/embed-yf48kp8c04su.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzUyFR-lUFMI1_gr0TpWc-Fb7kBbmhTQTU9VzcDsyv_jYGOHtwyz1zlnkLfikmk77OmmFqPjKywtlRBclNkOOweur4gUdHE9KGy87mlr7zFgNFUWcKL4xvuN60pEdiMcJsCTneN",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzUyFR-lUFMI1_gr0TpWc-Fb7kBbmhTQTU9VzcDsyv_jYGOHtwyz1zlnkLfikmk77OmmFqPjKywtlRBclNkOOweur4gUdHE9KGy87mlr7zFgNFUWcKL4xvuN60pEdiMcJsCTneN",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Penyihir Air",
+   "duration": "24m",
+   "synopsis": "Mao mengenang penyihir air Klan Goko. Kamon bertemu kembali dengan Shiranui di kuil air.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5ENdyrLdj26XziYhDkZIXRStq0B.jpg",
+   "url": "https://www.mp4upload.com/embed-9ef9vmj5w8k3.html",
+   "embedUrl": "https://www.mp4upload.com/embed-9ef9vmj5w8k3.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/4r0z872php1x",
+     "embedUrl": "https://www.mp4upload.com/embed-4r0z872php1x.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/srfarkbjxgds",
+     "embedUrl": "https://www.mp4upload.com/embed-srfarkbjxgds.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/qonwgw5yah9b",
+     "embedUrl": "https://www.mp4upload.com/embed-qonwgw5yah9b.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx8T_-_50-RsjyO9RvSoGSbAy-wxiYqyc4nbuSRz9w-NqI4AOnX-FSRkNcw1m6-1RENTNtwlUfh3fXLTNT8iMt9KvYhx0EAAT7Nd2cUXDpPlViuW094Ss6SFiG3mqJnPT-hCmk",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx8T_-_50-RsjyO9RvSoGSbAy-wxiYqyc4nbuSRz9w-NqI4AOnX-FSRkNcw1m6-1RENTNtwlUfh3fXLTNT8iMt9KvYhx0EAAT7Nd2cUXDpPlViuW094Ss6SFiG3mqJnPT-hCmk",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Byoki",
+   "duration": "24m",
+   "synopsis": "Nanoka membawa pesan Byoki untuk Mao ke era Taisho. Kamon mengungkap penipuan Shiranui.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/fdlHcIDkrZjoQLWZy0x27JPPbUl.jpg",
+   "url": "https://www.mp4upload.com/embed-5ewm67fq55us.html",
+   "embedUrl": "https://www.mp4upload.com/embed-5ewm67fq55us.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/8a37-1782585292072.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/8a37-1782585292072.mp4",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/5ewm67fq55us",
+     "embedUrl": "https://www.mp4upload.com/embed-5ewm67fq55us.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/3ctey48ds5zr",
+     "embedUrl": "https://www.mp4upload.com/embed-3ctey48ds5zr.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/r8ouyp3g67ky",
+     "embedUrl": "https://www.mp4upload.com/embed-r8ouyp3g67ky.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwScokFKuq4eYW6QgwJdS5Qskcmi_plFQ3_FoTKGdgXQTlaThOOay4vMco8XbV7IC6ytCdJURLvrXa2gmfklDLT9A69fwUtvrJhtxXPR6nTrfSoZ4QQUd5eh41_NsMR8dVaX8E",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwScokFKuq4eYW6QgwJdS5Qskcmi_plFQ3_FoTKGdgXQTlaThOOay4vMco8XbV7IC6ytCdJURLvrXa2gmfklDLT9A69fwUtvrJhtxXPR6nTrfSoZ4QQUd5eh41_NsMR8dVaX8E",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Topeng Besi",
+   "duration": "25m",
+   "synopsis": "Rumor tentang onmyoji Klan Goko yang memperpanjang hidup membuat Kamon dan Mao menyelidiki Yurako.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/lUsAlARDDlHY6gTtofq1B8RXUG9.jpg",
+   "url": "https://www.mp4upload.com/embed-psbf7rpxesit.html",
+   "embedUrl": "https://www.mp4upload.com/embed-psbf7rpxesit.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/kt7cxnezff4m",
+     "embedUrl": "https://www.mp4upload.com/embed-kt7cxnezff4m.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/ds0f1acve8xz",
+     "embedUrl": "https://www.mp4upload.com/embed-ds0f1acve8xz.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/psbf7rpxesit",
+     "embedUrl": "https://www.mp4upload.com/embed-psbf7rpxesit.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwvAKU1wf86Bqd5tuE89trPWSFSzRw1WPJMWcowNX2Wixz6jn0oeiVlfm8bSsKCczZbZmlJCy7SqGunb6fvQmMHFx2kTRu9qa2Yyv37UUbNNofnl_LKfGOG4RBhfse4VYsVFZQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwvAKU1wf86Bqd5tuE89trPWSFSzRw1WPJMWcowNX2Wixz6jn0oeiVlfm8bSsKCczZbZmlJCy7SqGunb6fvQmMHFx2kTRu9qa2Yyv37UUbNNofnl_LKfGOG4RBhfse4VYsVFZQ",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Shiranui",
+   "duration": "26m",
+   "synopsis": "Shiranui meminta mantra Taizanfukun dari Mao, tapi Mao marah karena Yurako bekerja untuknya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/zu6MleIjBQwJ41J8a86if7JnlL.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe729adc0-d374-4f49-bb57-016433f7220b%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe729adc0-d374-4f49-bb57-016433f7220b%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/e729adc0-d374-4f49-bb57-016433f7220b/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe729adc0-d374-4f49-bb57-016433f7220b%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/bzg3ndua2fa8",
+     "embedUrl": "https://www.mp4upload.com/embed-bzg3ndua2fa8.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/lv39ujb9hi4h",
+     "embedUrl": "https://www.mp4upload.com/embed-lv39ujb9hi4h.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/0lgn8j89qsl7",
+     "embedUrl": "https://www.mp4upload.com/embed-0lgn8j89qsl7.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwOoAQxyQFM-x4I6rGl3K7AlCqc7dbuBGr4KjJ9QKUnEToI2vMxbmJeXteZGLgYpjtlfYE1CWsX2m0HO7Y1qWUfscTghaIkdhcNP7O4xaLF3V9HehvMqky1XhCI1ym2JZTGRoIv",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwOoAQxyQFM-x4I6rGl3K7AlCqc7dbuBGr4KjJ9QKUnEToI2vMxbmJeXteZGLgYpjtlfYE1CWsX2m0HO7Y1qWUfscTghaIkdhcNP7O4xaLF3V9HehvMqky1XhCI1ym2JZTGRoIv",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Hakubi",
+   "duration": "26m",
+   "synopsis": "Hakubi menyerang Mao dengan sihir Logam. Mao berubah menjadi binatang buas dan mengamuk.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/3cfEkPAgC3QqPcdpxTMOBTzr6mh.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0081ebf0-cc51-44cd-8fe1-40c86e83afb0%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0081ebf0-cc51-44cd-8fe1-40c86e83afb0%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/0081ebf0-cc51-44cd-8fe1-40c86e83afb0/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0081ebf0-cc51-44cd-8fe1-40c86e83afb0%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/4t7lohxsgsxu",
+     "embedUrl": "https://www.mp4upload.com/embed-4t7lohxsgsxu.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/qfdfov0ywv6p",
+     "embedUrl": "https://www.mp4upload.com/embed-qfdfov0ywv6p.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/dec425gt5x7d",
+     "embedUrl": "https://www.mp4upload.com/embed-dec425gt5x7d.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxLRzxHBcXpnnR8RHMvLCfSw9C2x5kiQ5ALWXeFuFHa58r1m6UC5UH5rGhXM1PcWRJrwvd1F5RopI0aKZOc5EmW2EZtyjZnt3LCv7csGJgu-IDcuwzSOslhyLm15rSZFyqF6J0n",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxLRzxHBcXpnnR8RHMvLCfSw9C2x5kiQ5ALWXeFuFHa58r1m6UC5UH5rGhXM1PcWRJrwvd1F5RopI0aKZOc5EmW2EZtyjZnt3LCv7csGJgu-IDcuwzSOslhyLm15rSZFyqF6J0n",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Maogui",
+   "duration": "26m",
+   "synopsis": "Setelah melawan Hakubi, Mao tertidur lelap. Nanoka dan Shiraha menyelidiki kucing dan Onmyodo.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/e5QJFfzi1iRoPS4F2fabz3KmOFr.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e06fbaf-0f3a-44af-b269-79f02f8b0c04%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e06fbaf-0f3a-44af-b269-79f02f8b0c04%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/7e06fbaf-0f3a-44af-b269-79f02f8b0c04/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e06fbaf-0f3a-44af-b269-79f02f8b0c04%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/61m4h1kvs1gu",
+     "embedUrl": "https://www.mp4upload.com/embed-61m4h1kvs1gu.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/exvi3dz6ngjy",
+     "embedUrl": "https://www.mp4upload.com/embed-exvi3dz6ngjy.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/q9j0qdjmic7v",
+     "embedUrl": "https://www.mp4upload.com/embed-q9j0qdjmic7v.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyXz-vc0-DMVBtbZeWbjmCVvU6s-ns5MmTTwRM5_roJbDNbyuyKtGH8Rlvh1uz_mXnZ_G7DtpbZGrZSA05IIGLkosP0_7g1vY5mDaFHnQ5QZksynuxWJ6gqQkZOMzrexW5CcOC2",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyXz-vc0-DMVBtbZeWbjmCVvU6s-ns5MmTTwRM5_roJbDNbyuyKtGH8Rlvh1uz_mXnZ_G7DtpbZGrZSA05IIGLkosP0_7g1vY5mDaFHnQ5QZksynuxWJ6gqQkZOMzrexW5CcOC2",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Natsono",
+   "duration": "26m",
+   "synopsis": "Natsuno mengungkap masa lalu Daigo dan Sana. Mao dan Kamon mengungkap misteri Kuil Bawah Laut.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/oG89muB3t02QGvG4J8o2EHJy8ga.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feb300433-8218-4e7f-845d-d4cc10cdc579%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feb300433-8218-4e7f-845d-d4cc10cdc579%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/eb300433-8218-4e7f-845d-d4cc10cdc579/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Feb300433-8218-4e7f-845d-d4cc10cdc579%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/ef5v9866rkco",
+     "embedUrl": "https://www.mp4upload.com/embed-ef5v9866rkco.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/4qo76phe6qqk",
+     "embedUrl": "https://www.mp4upload.com/embed-4qo76phe6qqk.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/z2wvzqjh5ri8",
+     "embedUrl": "https://www.mp4upload.com/embed-z2wvzqjh5ri8.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxS4YJwwg9X0bo-8pRkT9NQYBINeqBkH3-wZfobEO3LqhGWOsfc7al159PUMwE0PAr1StoFcwz9K6lAs5wdmgDNKid-SG_0jXbiyhl2LiA3N2aJfxKgkbd_ZBObxispl0gq1u2g",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxS4YJwwg9X0bo-8pRkT9NQYBINeqBkH3-wZfobEO3LqhGWOsfc7al159PUMwE0PAr1StoFcwz9K6lAs5wdmgDNKid-SG_0jXbiyhl2LiA3N2aJfxKgkbd_ZBObxispl0gq1u2g",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Kuil Bawah Laut",
+   "duration": "26m",
+   "synopsis": "Mao dan krunya menuju Kuil Bawah Laut. Kamon terpojok oleh sihir Shiranui.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/8DqbEvHtO6PJoq68w4sfFq3ZyYX.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fed6e3c5c-6eab-4ae9-860d-ccd62e9f1be9%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fed6e3c5c-6eab-4ae9-860d-ccd62e9f1be9%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/ed6e3c5c-6eab-4ae9-860d-ccd62e9f1be9/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fed6e3c5c-6eab-4ae9-860d-ccd62e9f1be9%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/u0ygyw6u9ros",
+     "embedUrl": "https://www.mp4upload.com/embed-u0ygyw6u9ros.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/1rj10tw0u8nf",
+     "embedUrl": "https://www.mp4upload.com/embed-1rj10tw0u8nf.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/vkmaelgp6bs2",
+     "embedUrl": "https://www.mp4upload.com/embed-vkmaelgp6bs2.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwtJi5yQGbjpRETzGlsvFu0wMVvX1eCParmp7GYdTRq_ACcWKplNzZ21gBnxynOcWvxzEjoo98cV7tPZrJ01x9S9sWQvf0b2FRhZEu1VEUJEGHYume5nFy1HE6m86Ukf7Re5JY&origin=odongoing2deredesu.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwtJi5yQGbjpRETzGlsvFu0wMVvX1eCParmp7GYdTRq_ACcWKplNzZ21gBnxynOcWvxzEjoo98cV7tPZrJ01x9S9sWQvf0b2FRhZEu1VEUJEGHYume5nFy1HE6m86Ukf7Re5JY&origin=odongoing2deredesu.blogspot.com",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "Hati Sana",
+   "duration": "26m",
+   "synopsis": "Kamon mencari tubuh Masago yang dicuri. Natsuno menghubungkan energi jahat Yurako dengan kematian Sana.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/50d1YaU6t3P4CUamLVgeY4mB3s3.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F828e2fdf-5319-457a-9515-ae2462999a73%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F828e2fdf-5319-457a-9515-ae2462999a73%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/828e2fdf-5319-457a-9515-ae2462999a73/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F828e2fdf-5319-457a-9515-ae2462999a73%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/1rtgh1hu406c",
+     "embedUrl": "https://www.mp4upload.com/embed-1rtgh1hu406c.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/5o5lgz1ahzcj",
+     "embedUrl": "https://www.mp4upload.com/embed-5o5lgz1ahzcj.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/hp4zzgqpbxwy",
+     "embedUrl": "https://www.mp4upload.com/embed-hp4zzgqpbxwy.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwBu-d_L9SNbzFnq4VjqaDuaVqy8KHTRGrVbhhuMaFgt9c4xwHqcxmG0FNnFikecfeuKjyzru4mSbRDXeIZqj39Y8gVM0dzI7dvm3O4lmNfT1Bjtxo-lovk6_kRdGgohjSEzzcr&origin=odongoing2deredesu.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwBu-d_L9SNbzFnq4VjqaDuaVqy8KHTRGrVbhhuMaFgt9c4xwHqcxmG0FNnFikecfeuKjyzru4mSbRDXeIZqj39Y8gVM0dzI7dvm3O4lmNfT1Bjtxo-lovk6_kRdGgohjSEzzcr&origin=odongoing2deredesu.blogspot.com",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "title": "Soma",
+   "duration": "26m",
+   "synopsis": "Setelah melawan Ichima Kagami, Mao membawa Soma yang terluka ke klinik, tapi Soma menyelinap pergi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/aWATEMWmSqeMFy5UmETaMkzRbca.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3898e811-30c7-4776-b019-504cdf4dc859%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3898e811-30c7-4776-b019-504cdf4dc859%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/3898e811-30c7-4776-b019-504cdf4dc859/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3898e811-30c7-4776-b019-504cdf4dc859%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/s5zk4efe52un",
+     "embedUrl": "https://www.mp4upload.com/embed-s5zk4efe52un.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/v3rwttxzeses",
+     "embedUrl": "https://www.mp4upload.com/embed-v3rwttxzeses.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/rti3d04fsxft",
+     "embedUrl": "https://www.mp4upload.com/embed-rti3d04fsxft.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwx-Ymv0JQcYoWxad78FJZI3LIW3aw8Im0lPDf5N1zTnoB30JZ3VfiGjb0T-JqyXywGCuthZ5Tqo1l3Cugm-XmaeLYfFzNq-dzt5bFdcqRDUiz-atZINYFyyltJs4glr6oa_v4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwx-Ymv0JQcYoWxad78FJZI3LIW3aw8Im0lPDf5N1zTnoB30JZ3VfiGjb0T-JqyXywGCuthZ5Tqo1l3Cugm-XmaeLYfFzNq-dzt5bFdcqRDUiz-atZINYFyyltJs4glr6oa_v4",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "title": "Risiko Hidupku",
+   "duration": "26m",
+   "synopsis": "Jarum boneka terkutuk mengubah Mao menjadi binatang buas dan membuatnya melawan teman-temannya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/6imaTbMEP97w8mQnmu4OLyaXQa2.jpg",
+   "url": "https://www.mp4upload.com/embed-tcy5wyfatcrh.html",
+   "embedUrl": "https://www.mp4upload.com/embed-tcy5wyfatcrh.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/gflamzbdko5b",
+     "embedUrl": "https://www.mp4upload.com/embed-gflamzbdko5b.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/d7es5ygzoogi",
+     "embedUrl": "https://www.mp4upload.com/embed-d7es5ygzoogi.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/tcy5wyfatcrh",
+     "embedUrl": "https://www.mp4upload.com/embed-tcy5wyfatcrh.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx5e2kynUyUVcVt1FnawagHdODBRAJySBWP4zrtZc-ZlOhyrg8lEFEUtiD_P2YXiWxQMJr-pjPWs5Bj_8aiygrYHosEGGS39c6k_KVZ8px9J70N9wrwIg4huOLiTH0qtMpms3az",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx5e2kynUyUVcVt1FnawagHdODBRAJySBWP4zrtZc-ZlOhyrg8lEFEUtiD_P2YXiWxQMJr-pjPWs5Bj_8aiygrYHosEGGS39c6k_KVZ8px9J70N9wrwIg4huOLiTH0qtMpms3az",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "title": "Pasien Berjalan Dalam Tidur",
+   "duration": "26m",
+   "synopsis": "Mao mengikuti seorang pasien yang keluar dari rumah sakit untuk memakan tanah kubur dan mengungkap kutukan yang kuat.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/xfvAeInXjX0fC2gZ4WTnqbkxQZX.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1612252c-b03f-4938-922a-879d2d25d40c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1612252c-b03f-4938-922a-879d2d25d40c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/1612252c-b03f-4938-922a-879d2d25d40c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1612252c-b03f-4938-922a-879d2d25d40c%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/hcnkeyfe1fwi",
+     "embedUrl": "https://www.mp4upload.com/embed-hcnkeyfe1fwi.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/ph0qyeslg8rc",
+     "embedUrl": "https://www.mp4upload.com/embed-ph0qyeslg8rc.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/yg39xhu989z4",
+     "embedUrl": "https://www.mp4upload.com/embed-yg39xhu989z4.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwsE-lYhDa_mdMElH_R5-sFSaBx2uAIRn0UEc7Y0kSx7tCyg-1rnzK-ERDxMu1gO6kBC7iuWSlDrAeMS8OAKasMCcu-zx-yufE-JmN6CRr8qWlnth8_Aw44RKvTOlD12jHSbOLm",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwsE-lYhDa_mdMElH_R5-sFSaBx2uAIRn0UEc7Y0kSx7tCyg-1rnzK-ERDxMu1gO6kBC7iuWSlDrAeMS8OAKasMCcu-zx-yufE-JmN6CRr8qWlnth8_Aw44RKvTOlD12jHSbOLm",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "title": "Pelaku Bepergian",
+   "duration": "24m",
+   "synopsis": "Natsuno menemukan desa terkubur, namun mencari bantuan Kamon setelah diserang oleh ayakashi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/o7uKbl9gWWny8RpGnmDj7uVkx0z.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F17b8106a-afd5-464b-96c5-5e62cfeb1502%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F17b8106a-afd5-464b-96c5-5e62cfeb1502%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/17b8106a-afd5-464b-96c5-5e62cfeb1502/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F17b8106a-afd5-464b-96c5-5e62cfeb1502%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/k0p2xxg8trp3",
+     "embedUrl": "https://www.mp4upload.com/embed-k0p2xxg8trp3.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/8rnhw4s0vex8",
+     "embedUrl": "https://www.mp4upload.com/embed-8rnhw4s0vex8.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/qsl5r2qsfiao",
+     "embedUrl": "https://www.mp4upload.com/embed-qsl5r2qsfiao.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwm9cPZmn3In9-4XqLwjDR5a7UCJcyNXUGDh8Klcd3bCWPXtZxri_PwNn6d5XS3B25wFsARmgU7ie3oQkSxgJS-SKTnVf8voEkayqRFCsfY9ND44_rFkvg9ZIU6VNw4DuDAHVU",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwm9cPZmn3In9-4XqLwjDR5a7UCJcyNXUGDh8Klcd3bCWPXtZxri_PwNn6d5XS3B25wFsARmgU7ie3oQkSxgJS-SKTnVf8voEkayqRFCsfY9ND44_rFkvg9ZIU6VNw4DuDAHVU",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "title": "Ghoul dan Rakshasa",
+   "duration": "25m",
+   "synopsis": "Kagari Hosho menyerang Nanoka, tapi Mao menyelamatkannya. Kagari melacaknya dan membawanya ke Yurako.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/gjrpetkEOxenhkAZOCPyvSEwRuc.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37f83028-a447-49c0-a84d-b47753a49e48%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37f83028-a447-49c0-a84d-b47753a49e48%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/37f83028-a447-49c0-a84d-b47753a49e48/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F37f83028-a447-49c0-a84d-b47753a49e48%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/zdynwntcg0ew",
+     "embedUrl": "https://www.mp4upload.com/embed-zdynwntcg0ew.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/dytlr5ehmjdk",
+     "embedUrl": "https://www.mp4upload.com/embed-dytlr5ehmjdk.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/wcz6sl4besg6",
+     "embedUrl": "https://www.mp4upload.com/embed-wcz6sl4besg6.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyznnBfQeBccTj2kDeMaJDjGpRaHOTFhTGdgBWHq1-_aVB63US0JCIrZbP_43ylc5YMUYfxypwokUIsMShGng3yi4Nqg7GEKO3Wj5VXNTWiYXnIIaasJiF5Glduz6dq3CsofsI",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyznnBfQeBccTj2kDeMaJDjGpRaHOTFhTGdgBWHq1-_aVB63US0JCIrZbP_43ylc5YMUYfxypwokUIsMShGng3yi4Nqg7GEKO3Wj5VXNTWiYXnIIaasJiF5Glduz6dq3CsofsI",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "title": "Yurako's World",
+   "duration": "25m",
+   "synopsis": "Yurako reveals her past as a vessel for curses in the Heian period and her first meeting with Mao.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/hmUkygyNLFWGzYQ9Z2O3OJyZCAq.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc28a0789-3950-4aeb-bf38-140df749f500%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc28a0789-3950-4aeb-bf38-140df749f500%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/c28a0789-3950-4aeb-bf38-140df749f500/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc28a0789-3950-4aeb-bf38-140df749f500%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/dk20bof1syp4",
+     "embedUrl": "https://www.mp4upload.com/embed-dk20bof1syp4.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/kmopl3u9o77k",
+     "embedUrl": "https://www.mp4upload.com/embed-kmopl3u9o77k.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/uwjsyghhj9os",
+     "embedUrl": "https://www.mp4upload.com/embed-uwjsyghhj9os.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxvxG1V_ZdjApaX4pJ3cn5ilIGJoeb87r18U213_xlyT9sQlrvpY4lK7b5P0STiNmGlil6WizZB8CefcgSxbuzrdID_JRXRrymGUbS5snZj0cX8kVIa7jOnjCO_EJ8JzwwXAIc",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxvxG1V_ZdjApaX4pJ3cn5ilIGJoeb87r18U213_xlyT9sQlrvpY4lK7b5P0STiNmGlil6WizZB8CefcgSxbuzrdID_JRXRrymGUbS5snZj0cX8kVIa7jOnjCO_EJ8JzwwXAIc",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  }
+ ]
 }

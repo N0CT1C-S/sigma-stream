@@ -1,678 +1,422 @@
 {
-  "id": "ikoku-nikki",
-  "title": "Ikoku Nikki",
-  "total": 13,
-  "episodes": [
+ "id": "ikoku-nikki",
+ "title": "Ikoku Nikki",
+ "total": 13,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Meluap",
+   "duration": "24m",
+   "synopsis": "Ketika Asa yang berusia 15 tahun kehilangan orang tuanya karena kecelakaan, dia dirawat oleh bibinya yang aneh, Makio.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/wJlQMdd9zpmt1VFyLZN6Nsg0BNe.jpg",
+   "url": "https://www.mp4upload.com/embed-q1jkte4tsqpg.html",
+   "embedUrl": "https://www.mp4upload.com/embed-q1jkte4tsqpg.html",
+   "servers": [
     {
-      "number": 1,
-      "title": "Meluap",
-      "duration": "24m",
-      "synopsis": "Ketika Asa yang berusia 15 tahun kehilangan orang tuanya karena kecelakaan, dia dirawat oleh bibinya yang aneh, Makio.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/wJlQMdd9zpmt1VFyLZN6Nsg0BNe.jpg",
-      "url": "https://www.mp4upload.com/embed-q1jkte4tsqpg.html",
-      "embedUrl": "https://www.mp4upload.com/embed-q1jkte4tsqpg.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/c957-1767545903016.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/c957-1767545903016.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/01b2-1767545935457.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/01b2-1767545935457.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/q1jkte4tsqpg",
-          "embedUrl": "https://www.mp4upload.com/embed-q1jkte4tsqpg.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/z3v7is7gtw2v",
-          "embedUrl": "https://www.mp4upload.com/embed-z3v7is7gtw2v.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wqbmr2if5y32",
-          "embedUrl": "https://www.mp4upload.com/embed-wqbmr2if5y32.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy0bq2pDYgKWTtsBkNDN15L89ZqK3g_k1Y1EPvyUsHghNKYrq-7K64Qc-_q2mHoqqtesxC8ueTdQxCQjzygja8D3G3t99hpV0xWDRLoZfiLVGP7plWz0GnxqeTJCvAgWlGmrGJX",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy0bq2pDYgKWTtsBkNDN15L89ZqK3g_k1Y1EPvyUsHghNKYrq-7K64Qc-_q2mHoqqtesxC8ueTdQxCQjzygja8D3G3t99hpV0xWDRLoZfiLVGP7plWz0GnxqeTJCvAgWlGmrGJX"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/c957-1767545903016.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/c957-1767545903016.mp4"
     },
     {
-      "number": 2,
-      "title": "Membungkus",
-      "duration": "24m",
-      "synopsis": "Teman Makio berkunjung untuk menemui Asa.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/7zv0JLvm9PhW3QLrP2VK8K0x2bc.jpg",
-      "url": "https://www.mp4upload.com/embed-u4qv1dsptdzs.html",
-      "embedUrl": "https://www.mp4upload.com/embed-u4qv1dsptdzs.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/0566-1768177375988.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/0566-1768177375988.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/6265-1768177410694.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/6265-1768177410694.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/u4qv1dsptdzs",
-          "embedUrl": "https://www.mp4upload.com/embed-u4qv1dsptdzs.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sjtm9ku5gals",
-          "embedUrl": "https://www.mp4upload.com/embed-sjtm9ku5gals.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tlqd2thaiztn",
-          "embedUrl": "https://www.mp4upload.com/embed-tlqd2thaiztn.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwM34Q7nv8Zddh1xBsOiaMHH4IY1uv536oHX0OOY5-OZrrBNsM7sC3hJN5QqNP8EhaMDiekVe4VPoKo1prBLa8oDPik5BO2eHSVDcxehqBH4Av8JRyUrphh_VlciBb7Et_lR4Rf",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwM34Q7nv8Zddh1xBsOiaMHH4IY1uv536oHX0OOY5-OZrrBNsM7sC3hJN5QqNP8EhaMDiekVe4VPoKo1prBLa8oDPik5BO2eHSVDcxehqBH4Av8JRyUrphh_VlciBb7Et_lR4Rf"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/01b2-1767545935457.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/01b2-1767545935457.mp4"
     },
     {
-      "number": 3,
-      "title": "Membuang",
-      "duration": "24m",
-      "synopsis": "Makio dan Asa kembali ke rumah untuk memilah barang-barang keluarganya, dan Asa menghadiri wisuda sekolah menengah.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/4GdD4mx5Tt3cterGZjm852a5N5u.jpg",
-      "url": "https://www.mp4upload.com/embed-knda8xcbrf31.html",
-      "embedUrl": "https://www.mp4upload.com/embed-knda8xcbrf31.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/e83e-1768812822025.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/e83e-1768812822025.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/knda8xcbrf31",
-          "embedUrl": "https://www.mp4upload.com/embed-knda8xcbrf31.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/udaupu2bdnga",
-          "embedUrl": "https://www.mp4upload.com/embed-udaupu2bdnga.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hma9md4odh87",
-          "embedUrl": "https://www.mp4upload.com/embed-hma9md4odh87.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzGR3xAis6odeouGo9OWyto04I9v3VjGH-KfYPh7PgGJ2OcTNTj2qsFd1dMlysJcshiP19UyIycP4iZ4n5F-G7QtvyOCMtrN9-tiUJ0IqyWdvVgJO1Ln73oTLF8kUwhECFoZlM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzGR3xAis6odeouGo9OWyto04I9v3VjGH-KfYPh7PgGJ2OcTNTj2qsFd1dMlysJcshiP19UyIycP4iZ4n5F-G7QtvyOCMtrN9-tiUJ0IqyWdvVgJO1Ln73oTLF8kUwhECFoZlM"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/q1jkte4tsqpg",
+     "embedUrl": "https://www.mp4upload.com/embed-q1jkte4tsqpg.html"
     },
     {
-      "number": 4,
-      "title": "Gemetar ketakutan",
-      "duration": "24m",
-      "synopsis": "Asa mulai bersekolah di SMA saat Makio bergulat dengan tanggung jawab baru sebagai walinya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/7SIyDuiKilS3koJd1UycvSKs1Qn.jpg",
-      "url": "https://www.mp4upload.com/embed-voymvjj4njho.html",
-      "embedUrl": "https://www.mp4upload.com/embed-voymvjj4njho.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/ca38-1769362080459.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/ca38-1769362080459.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/voymvjj4njho",
-          "embedUrl": "https://www.mp4upload.com/embed-voymvjj4njho.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3s7qlathm7c8",
-          "embedUrl": "https://www.mp4upload.com/embed-3s7qlathm7c8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1dynzccaajmx",
-          "embedUrl": "https://www.mp4upload.com/embed-1dynzccaajmx.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxto5E68AIchd1eTwgfeYGhSBUiBF7kbUTZ-Ire0THfxNS7dwLiRauBtn1gqzWs7WGodNr32EISJCRqc8MFqaRkPv1cNd5td1Xvzn-G9Dn9SQmYHqxiXpCFzXVLp7XXWnRW_ZsK",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxto5E68AIchd1eTwgfeYGhSBUiBF7kbUTZ-Ire0THfxNS7dwLiRauBtn1gqzWs7WGodNr32EISJCRqc8MFqaRkPv1cNd5td1Xvzn-G9Dn9SQmYHqxiXpCFzXVLp7XXWnRW_ZsK"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/z3v7is7gtw2v",
+     "embedUrl": "https://www.mp4upload.com/embed-z3v7is7gtw2v.html"
     },
     {
-      "number": 5,
-      "title": "Memutuskan",
-      "duration": "24m",
-      "synopsis": "Asa kesulitan memilih kegiatan ekstrakurikuler sambil mengingat kenangan lama tentang Minori.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/m1nyljiVnfygsdTEhVY5m7v2SS1.jpg",
-      "url": "https://www.mp4upload.com/embed-mqfkkrepw4cg.html",
-      "embedUrl": "https://www.mp4upload.com/embed-mqfkkrepw4cg.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/9c97-1769966796960.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/9c97-1769966796960.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mqfkkrepw4cg",
-          "embedUrl": "https://www.mp4upload.com/embed-mqfkkrepw4cg.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ipdegt6nfa6p",
-          "embedUrl": "https://www.mp4upload.com/embed-ipdegt6nfa6p.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vpfd4kh9ague",
-          "embedUrl": "https://www.mp4upload.com/embed-vpfd4kh9ague.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyVJ4mero_yH-_17JhbV-u7ZOz2AubARCtc-XF3-usHKkxMTfEq5kZHDdvyscHFHSHCqVR3XmqUaf1tVqYNCJhJQOvEuxdbgdIucjl-X43fBq1jJHP2N_DUyY2esxam6dVVW7k",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyVJ4mero_yH-_17JhbV-u7ZOz2AubARCtc-XF3-usHKkxMTfEq5kZHDdvyscHFHSHCqVR3XmqUaf1tVqYNCJhJQOvEuxdbgdIucjl-X43fBq1jJHP2N_DUyY2esxam6dVVW7k"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Tumpang tindih",
-      "duration": "24m",
-      "synopsis": "As Asa enters summer break, Makio finds herself growing closer with Kasamachi-kun.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/sAaiv1LofEI29Q4ipbnX8ghX9Lm.jpg",
-      "url": "https://www.mp4upload.com/embed-1f5d6ombnlog.html",
-      "embedUrl": "https://www.mp4upload.com/embed-1f5d6ombnlog.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/23a1-1770580599959.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/23a1-1770580599959.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1f5d6ombnlog",
-          "embedUrl": "https://www.mp4upload.com/embed-1f5d6ombnlog.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0y8op71czfyn",
-          "embedUrl": "https://www.mp4upload.com/embed-0y8op71czfyn.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lh1beyiy9qw1",
-          "embedUrl": "https://www.mp4upload.com/embed-lh1beyiy9qw1.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwI8bQKcPIN99TV9H2IFJ6BKgZhMdfYv1PMn2m6IMIEdHa3sJpyYc_CtDKHHWoPohM4O2MpY-ssq65GW2n4Xntc-nbc85EFaEJ1NN7bVu0Q2L_LQJYNn-NjPlYkud-gPw7X97ra",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwI8bQKcPIN99TV9H2IFJ6BKgZhMdfYv1PMn2m6IMIEdHa3sJpyYc_CtDKHHWoPohM4O2MpY-ssq65GW2n4Xntc-nbc85EFaEJ1NN7bVu0Q2L_LQJYNn-NjPlYkud-gPw7X97ra"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Tinggalkan Secara Tertulis",
-      "duration": "24m",
-      "synopsis": "Saat Makio mempertimbangkan apa yang harus dilakukan dengan jurnal Minori, dia bertemu ibu Emiri dan mengetahui masa lalu Minori.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/iqTk5557iUQVJffhXRWTyqwNMfx.jpg",
-      "url": "https://www.mp4upload.com/embed-8eqti335os8u.html",
-      "embedUrl": "https://www.mp4upload.com/embed-8eqti335os8u.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/421c-1771177518587.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/421c-1771177518587.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8eqti335os8u",
-          "embedUrl": "https://www.mp4upload.com/embed-8eqti335os8u.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fjowl235xinr",
-          "embedUrl": "https://www.mp4upload.com/embed-fjowl235xinr.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9eohnzg62p1v",
-          "embedUrl": "https://www.mp4upload.com/embed-9eohnzg62p1v.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzfCLuDU4qOXdgdvSnwaGxpkk9jyAzgNToWTvpXcpToSQwTdGqDHCGgkJNbDcJWEsSwySUyNXsyGLht-5JHJVJRtOa_xfuEbxx4nsvrQzNtQB7-78SnsjOo4CmccMB445p0yqU",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzfCLuDU4qOXdgdvSnwaGxpkk9jyAzgNToWTvpXcpToSQwTdGqDHCGgkJNbDcJWEsSwySUyNXsyGLht-5JHJVJRtOa_xfuEbxx4nsvrQzNtQB7-78SnsjOo4CmccMB445p0yqU"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Berjalan-jalan",
-      "duration": "24m",
-      "synopsis": "Setelah menemukan jurnal Minori, Asa mulai bolos sekolah, mendorong Makio untuk mencarinya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/piM5rUCi4sUDsWJ9yhQWCOg1DBK.jpg",
-      "url": "https://www.mp4upload.com/embed-l5xjgp560apz.html",
-      "embedUrl": "https://www.mp4upload.com/embed-l5xjgp560apz.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/5884-1771781214115.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/5884-1771781214115.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/l5xjgp560apz",
-          "embedUrl": "https://www.mp4upload.com/embed-l5xjgp560apz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/abqn23mlazr4",
-          "embedUrl": "https://www.mp4upload.com/embed-abqn23mlazr4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5qot19sugrrl",
-          "embedUrl": "https://www.mp4upload.com/embed-5qot19sugrrl.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Memotong",
-      "duration": "24m",
-      "synopsis": "Asa kembali ke sekolah dan mencoba menulis lirik, sementara Makio berjuang melawan hambatan penulis.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/zrmoTG5hOkveSkjlNzphjjjWnGw.jpg",
-      "url": "https://www.mp4upload.com/embed-w5h5izdau2y8.html",
-      "embedUrl": "https://www.mp4upload.com/embed-w5h5izdau2y8.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/16d2-1772387072627.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/16d2-1772387072627.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/w5h5izdau2y8",
-          "embedUrl": "https://www.mp4upload.com/embed-w5h5izdau2y8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zy6d7v0wgo3x",
-          "embedUrl": "https://www.mp4upload.com/embed-zy6d7v0wgo3x.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fm45dq76hvab",
-          "embedUrl": "https://www.mp4upload.com/embed-fm45dq76hvab.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyxF_ChCtVVVA8zU8t30qSYom2FUISIPUdaKwanEfTuZHw7W7jxEwmq4ikCp4F8UOgu_jE58-FZ9n2oJ8fqytwM5wJ6x-fgYnfsF67hDXgwbrEccrfQa5qetDrxeEZ00pn4oYQ8",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyxF_ChCtVVVA8zU8t30qSYom2FUISIPUdaKwanEfTuZHw7W7jxEwmq4ikCp4F8UOgu_jE58-FZ9n2oJ8fqytwM5wJ6x-fgYnfsF67hDXgwbrEccrfQa5qetDrxeEZ00pn4oYQ8"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Mengikat",
-      "duration": "24m",
-      "synopsis": "Asa terus mengerjakan lirik asli sementara teman-teman sekelasnya menghadapi kesulitan mereka sendiri di sekolah.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/pUdp3YkIgLyK9BpQth37XphVwQ1.jpg",
-      "url": "https://www.mp4upload.com/embed-773qdu8crzts.html",
-      "embedUrl": "https://www.mp4upload.com/embed-773qdu8crzts.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/a52a-1772992194629.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/a52a-1772992194629.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/773qdu8crzts",
-          "embedUrl": "https://www.mp4upload.com/embed-773qdu8crzts.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/79rrieay4nd8",
-          "embedUrl": "https://www.mp4upload.com/embed-79rrieay4nd8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/z4vusd9u3hg0",
-          "embedUrl": "https://www.mp4upload.com/embed-z4vusd9u3hg0.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyhtEnyKgJ5scOog3jLCxoZwLM9OgXJO2RD1PeqeyPp1HD4DkDN6mujTnTpQ-QLl2av-EmYg47LEDRYN3-eGsVK_5wcXYaISeK2S5T71KVJdb7_uP-yENx67KKXCaoV2GyYCyw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyhtEnyKgJ5scOog3jLCxoZwLM9OgXJO2RD1PeqeyPp1HD4DkDN6mujTnTpQ-QLl2av-EmYg47LEDRYN3-eGsVK_5wcXYaISeK2S5T71KVJdb7_uP-yENx67KKXCaoV2GyYCyw"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Membebaskan",
-      "duration": "24m",
-      "synopsis": "Dengan semakin dekatnya Hari Valentine dan tidak ada Valentine, Asa bertanya kepada orang lain tentang rencana mereka dengan harapan mendapatkan coklat.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/3VOC07baIrsbRetD49De3zzxKUl.jpg",
-      "url": "https://www.mp4upload.com/embed-an3ai5xutcnc.html",
-      "embedUrl": "https://www.mp4upload.com/embed-an3ai5xutcnc.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/0740-1773597472181.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/0740-1773597472181.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/an3ai5xutcnc",
-          "embedUrl": "https://www.mp4upload.com/embed-an3ai5xutcnc.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bqtvt0zhv7jv",
-          "embedUrl": "https://www.mp4upload.com/embed-bqtvt0zhv7jv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8kq17wpntnh1",
-          "embedUrl": "https://www.mp4upload.com/embed-8kq17wpntnh1.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxD4s4c4E23jeZuXFHkgga2mM54himvsxw_belfIa1cUpna5KH1U21PjDyNK4Wy5fLUfFE2JZMaWyoGxi6n3wH_Hk6abZoW4ZzkxlLhP1W-Wmv78g7RzniV_NHrAoWgqVdDxMMH",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxD4s4c4E23jeZuXFHkgga2mM54himvsxw_belfIa1cUpna5KH1U21PjDyNK4Wy5fLUfFE2JZMaWyoGxi6n3wH_Hk6abZoW4ZzkxlLhP1W-Wmv78g7RzniV_NHrAoWgqVdDxMMH"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Menemukan",
-      "duration": "24m",
-      "synopsis": "Asa mengikuti audisi sebagai vokalis bandnya. Sementara itu, Makio dan Michiko bertemu sementara Kasamachi bertemu dengan Tono.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/yQt0k8Ek5oK3kkE11tF3orP2zP1.jpg",
-      "url": "https://www.mp4upload.com/embed-jai078d1fulk.html",
-      "embedUrl": "https://www.mp4upload.com/embed-jai078d1fulk.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/ea6c-1774200421747.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/ea6c-1774200421747.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jai078d1fulk",
-          "embedUrl": "https://www.mp4upload.com/embed-jai078d1fulk.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/g7f7nn9zvc93",
-          "embedUrl": "https://www.mp4upload.com/embed-g7f7nn9zvc93.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/popnh3w4z9cy",
-          "embedUrl": "https://www.mp4upload.com/embed-popnh3w4z9cy.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzBrd8FaUGOr_-G8aMYkOpHPnGtjmm4qidk8GiF9JV3ZG8NAtb9n0UUd-gi_3pCvpfTm8z4YxAqsSwd2vtaNZs1yYUN6HRroU3XtbfFl7wxfNPR5iBOIhAIH21R4Y4We_O0Hrk9&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzBrd8FaUGOr_-G8aMYkOpHPnGtjmm4qidk8GiF9JV3ZG8NAtb9n0UUd-gi_3pCvpfTm8z4YxAqsSwd2vtaNZs1yYUN6HRroU3XtbfFl7wxfNPR5iBOIhAIH21R4Y4We_O0Hrk9&origin="
-        }
-      ]
-    },
-    {
-      "number": 13,
-      "title": "Pagi Telah Tiba",
-      "duration": "24m",
-      "synopsis": "Sebuah pertemuan kebetulan di stasiun membuat Asa mengundang Chiyo ke pertunjukan klub bandnya yang akan datang.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/kBO7AcNb2LMQQMgDUQGKzaD4DrH.jpg",
-      "url": "https://www.mp4upload.com/embed-ojjiuxr16otx.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ojjiuxr16otx.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/b31f-1774805607859.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/b31f-1774805607859.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ojjiuxr16otx",
-          "embedUrl": "https://www.mp4upload.com/embed-ojjiuxr16otx.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ly9y4iwjzasm",
-          "embedUrl": "https://www.mp4upload.com/embed-ly9y4iwjzasm.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/yhzpbmx6pxu2",
-          "embedUrl": "https://www.mp4upload.com/embed-yhzpbmx6pxu2.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzEZUMf0cRGE9W_qzNxxby-dcMHDtKLPIxdweUt4Szwaqo8TXzRTIrN5o5j-FmFD0P9Ei5XN7_D6k4IbEWYvvSKcM5Xhw_U2-_s5jjpWeviZ_L5ntMMUOs8siLaDo2fwFKcDh30&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzEZUMf0cRGE9W_qzNxxby-dcMHDtKLPIxdweUt4Szwaqo8TXzRTIrN5o5j-FmFD0P9Ei5XN7_D6k4IbEWYvvSKcM5Xhw_U2-_s5jjpWeviZ_L5ntMMUOs8siLaDo2fwFKcDh30&origin="
-        }
-      ]
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy0bq2pDYgKWTtsBkNDN15L89ZqK3g_k1Y1EPvyUsHghNKYrq-7K64Qc-_q2mHoqqtesxC8ueTdQxCQjzygja8D3G3t99hpV0xWDRLoZfiLVGP7plWz0GnxqeTJCvAgWlGmrGJX",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy0bq2pDYgKWTtsBkNDN15L89ZqK3g_k1Y1EPvyUsHghNKYrq-7K64Qc-_q2mHoqqtesxC8ueTdQxCQjzygja8D3G3t99hpV0xWDRLoZfiLVGP7plWz0GnxqeTJCvAgWlGmrGJX"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Membungkus",
+   "duration": "24m",
+   "synopsis": "Teman Makio berkunjung untuk menemui Asa.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/7zv0JLvm9PhW3QLrP2VK8K0x2bc.jpg",
+   "url": "https://www.mp4upload.com/embed-u4qv1dsptdzs.html",
+   "embedUrl": "https://www.mp4upload.com/embed-u4qv1dsptdzs.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/0566-1768177375988.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/0566-1768177375988.mp4"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/6265-1768177410694.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/6265-1768177410694.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwM34Q7nv8Zddh1xBsOiaMHH4IY1uv536oHX0OOY5-OZrrBNsM7sC3hJN5QqNP8EhaMDiekVe4VPoKo1prBLa8oDPik5BO2eHSVDcxehqBH4Av8JRyUrphh_VlciBb7Et_lR4Rf",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwM34Q7nv8Zddh1xBsOiaMHH4IY1uv536oHX0OOY5-OZrrBNsM7sC3hJN5QqNP8EhaMDiekVe4VPoKo1prBLa8oDPik5BO2eHSVDcxehqBH4Av8JRyUrphh_VlciBb7Et_lR4Rf"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Membuang",
+   "duration": "24m",
+   "synopsis": "Makio dan Asa kembali ke rumah untuk memilah barang-barang keluarganya, dan Asa menghadiri wisuda sekolah menengah.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/4GdD4mx5Tt3cterGZjm852a5N5u.jpg",
+   "url": "https://www.mp4upload.com/embed-knda8xcbrf31.html",
+   "embedUrl": "https://www.mp4upload.com/embed-knda8xcbrf31.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/e83e-1768812822025.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/e83e-1768812822025.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzGR3xAis6odeouGo9OWyto04I9v3VjGH-KfYPh7PgGJ2OcTNTj2qsFd1dMlysJcshiP19UyIycP4iZ4n5F-G7QtvyOCMtrN9-tiUJ0IqyWdvVgJO1Ln73oTLF8kUwhECFoZlM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzGR3xAis6odeouGo9OWyto04I9v3VjGH-KfYPh7PgGJ2OcTNTj2qsFd1dMlysJcshiP19UyIycP4iZ4n5F-G7QtvyOCMtrN9-tiUJ0IqyWdvVgJO1Ln73oTLF8kUwhECFoZlM"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Gemetar ketakutan",
+   "duration": "24m",
+   "synopsis": "Asa mulai bersekolah di SMA saat Makio bergulat dengan tanggung jawab baru sebagai walinya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/7SIyDuiKilS3koJd1UycvSKs1Qn.jpg",
+   "url": "https://www.mp4upload.com/embed-voymvjj4njho.html",
+   "embedUrl": "https://www.mp4upload.com/embed-voymvjj4njho.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/ca38-1769362080459.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/ca38-1769362080459.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxto5E68AIchd1eTwgfeYGhSBUiBF7kbUTZ-Ire0THfxNS7dwLiRauBtn1gqzWs7WGodNr32EISJCRqc8MFqaRkPv1cNd5td1Xvzn-G9Dn9SQmYHqxiXpCFzXVLp7XXWnRW_ZsK",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxto5E68AIchd1eTwgfeYGhSBUiBF7kbUTZ-Ire0THfxNS7dwLiRauBtn1gqzWs7WGodNr32EISJCRqc8MFqaRkPv1cNd5td1Xvzn-G9Dn9SQmYHqxiXpCFzXVLp7XXWnRW_ZsK"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Memutuskan",
+   "duration": "24m",
+   "synopsis": "Asa kesulitan memilih kegiatan ekstrakurikuler sambil mengingat kenangan lama tentang Minori.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/m1nyljiVnfygsdTEhVY5m7v2SS1.jpg",
+   "url": "https://www.mp4upload.com/embed-mqfkkrepw4cg.html",
+   "embedUrl": "https://www.mp4upload.com/embed-mqfkkrepw4cg.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/9c97-1769966796960.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/9c97-1769966796960.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyVJ4mero_yH-_17JhbV-u7ZOz2AubARCtc-XF3-usHKkxMTfEq5kZHDdvyscHFHSHCqVR3XmqUaf1tVqYNCJhJQOvEuxdbgdIucjl-X43fBq1jJHP2N_DUyY2esxam6dVVW7k",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyVJ4mero_yH-_17JhbV-u7ZOz2AubARCtc-XF3-usHKkxMTfEq5kZHDdvyscHFHSHCqVR3XmqUaf1tVqYNCJhJQOvEuxdbgdIucjl-X43fBq1jJHP2N_DUyY2esxam6dVVW7k"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Tumpang tindih",
+   "duration": "24m",
+   "synopsis": "As Asa enters summer break, Makio finds herself growing closer with Kasamachi-kun.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/sAaiv1LofEI29Q4ipbnX8ghX9Lm.jpg",
+   "url": "https://www.mp4upload.com/embed-1f5d6ombnlog.html",
+   "embedUrl": "https://www.mp4upload.com/embed-1f5d6ombnlog.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/23a1-1770580599959.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/23a1-1770580599959.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/lh1beyiy9qw1",
+     "embedUrl": "https://www.mp4upload.com/embed-lh1beyiy9qw1.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwI8bQKcPIN99TV9H2IFJ6BKgZhMdfYv1PMn2m6IMIEdHa3sJpyYc_CtDKHHWoPohM4O2MpY-ssq65GW2n4Xntc-nbc85EFaEJ1NN7bVu0Q2L_LQJYNn-NjPlYkud-gPw7X97ra",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwI8bQKcPIN99TV9H2IFJ6BKgZhMdfYv1PMn2m6IMIEdHa3sJpyYc_CtDKHHWoPohM4O2MpY-ssq65GW2n4Xntc-nbc85EFaEJ1NN7bVu0Q2L_LQJYNn-NjPlYkud-gPw7X97ra"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Tinggalkan Secara Tertulis",
+   "duration": "24m",
+   "synopsis": "Saat Makio mempertimbangkan apa yang harus dilakukan dengan jurnal Minori, dia bertemu ibu Emiri dan mengetahui masa lalu Minori.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/iqTk5557iUQVJffhXRWTyqwNMfx.jpg",
+   "url": "https://www.mp4upload.com/embed-8eqti335os8u.html",
+   "embedUrl": "https://www.mp4upload.com/embed-8eqti335os8u.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/421c-1771177518587.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/421c-1771177518587.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9eohnzg62p1v",
+     "embedUrl": "https://www.mp4upload.com/embed-9eohnzg62p1v.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzfCLuDU4qOXdgdvSnwaGxpkk9jyAzgNToWTvpXcpToSQwTdGqDHCGgkJNbDcJWEsSwySUyNXsyGLht-5JHJVJRtOa_xfuEbxx4nsvrQzNtQB7-78SnsjOo4CmccMB445p0yqU",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzfCLuDU4qOXdgdvSnwaGxpkk9jyAzgNToWTvpXcpToSQwTdGqDHCGgkJNbDcJWEsSwySUyNXsyGLht-5JHJVJRtOa_xfuEbxx4nsvrQzNtQB7-78SnsjOo4CmccMB445p0yqU"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Berjalan-jalan",
+   "duration": "24m",
+   "synopsis": "Setelah menemukan jurnal Minori, Asa mulai bolos sekolah, mendorong Makio untuk mencarinya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/piM5rUCi4sUDsWJ9yhQWCOg1DBK.jpg",
+   "url": "https://www.mp4upload.com/embed-l5xjgp560apz.html",
+   "embedUrl": "https://www.mp4upload.com/embed-l5xjgp560apz.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/5884-1771781214115.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/5884-1771781214115.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/abqn23mlazr4",
+     "embedUrl": "https://www.mp4upload.com/embed-abqn23mlazr4.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Memotong",
+   "duration": "24m",
+   "synopsis": "Asa kembali ke sekolah dan mencoba menulis lirik, sementara Makio berjuang melawan hambatan penulis.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/zrmoTG5hOkveSkjlNzphjjjWnGw.jpg",
+   "url": "https://www.mp4upload.com/embed-w5h5izdau2y8.html",
+   "embedUrl": "https://www.mp4upload.com/embed-w5h5izdau2y8.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/16d2-1772387072627.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/16d2-1772387072627.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyxF_ChCtVVVA8zU8t30qSYom2FUISIPUdaKwanEfTuZHw7W7jxEwmq4ikCp4F8UOgu_jE58-FZ9n2oJ8fqytwM5wJ6x-fgYnfsF67hDXgwbrEccrfQa5qetDrxeEZ00pn4oYQ8",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyxF_ChCtVVVA8zU8t30qSYom2FUISIPUdaKwanEfTuZHw7W7jxEwmq4ikCp4F8UOgu_jE58-FZ9n2oJ8fqytwM5wJ6x-fgYnfsF67hDXgwbrEccrfQa5qetDrxeEZ00pn4oYQ8"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Mengikat",
+   "duration": "24m",
+   "synopsis": "Asa terus mengerjakan lirik asli sementara teman-teman sekelasnya menghadapi kesulitan mereka sendiri di sekolah.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/pUdp3YkIgLyK9BpQth37XphVwQ1.jpg",
+   "url": "https://www.mp4upload.com/embed-773qdu8crzts.html",
+   "embedUrl": "https://www.mp4upload.com/embed-773qdu8crzts.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/a52a-1772992194629.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/a52a-1772992194629.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyhtEnyKgJ5scOog3jLCxoZwLM9OgXJO2RD1PeqeyPp1HD4DkDN6mujTnTpQ-QLl2av-EmYg47LEDRYN3-eGsVK_5wcXYaISeK2S5T71KVJdb7_uP-yENx67KKXCaoV2GyYCyw",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyhtEnyKgJ5scOog3jLCxoZwLM9OgXJO2RD1PeqeyPp1HD4DkDN6mujTnTpQ-QLl2av-EmYg47LEDRYN3-eGsVK_5wcXYaISeK2S5T71KVJdb7_uP-yENx67KKXCaoV2GyYCyw"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Membebaskan",
+   "duration": "24m",
+   "synopsis": "Dengan semakin dekatnya Hari Valentine dan tidak ada Valentine, Asa bertanya kepada orang lain tentang rencana mereka dengan harapan mendapatkan coklat.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/3VOC07baIrsbRetD49De3zzxKUl.jpg",
+   "url": "https://www.mp4upload.com/embed-an3ai5xutcnc.html",
+   "embedUrl": "https://www.mp4upload.com/embed-an3ai5xutcnc.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/0740-1773597472181.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/0740-1773597472181.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxD4s4c4E23jeZuXFHkgga2mM54himvsxw_belfIa1cUpna5KH1U21PjDyNK4Wy5fLUfFE2JZMaWyoGxi6n3wH_Hk6abZoW4ZzkxlLhP1W-Wmv78g7RzniV_NHrAoWgqVdDxMMH",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxD4s4c4E23jeZuXFHkgga2mM54himvsxw_belfIa1cUpna5KH1U21PjDyNK4Wy5fLUfFE2JZMaWyoGxi6n3wH_Hk6abZoW4ZzkxlLhP1W-Wmv78g7RzniV_NHrAoWgqVdDxMMH"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Menemukan",
+   "duration": "24m",
+   "synopsis": "Asa mengikuti audisi sebagai vokalis bandnya. Sementara itu, Makio dan Michiko bertemu sementara Kasamachi bertemu dengan Tono.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/yQt0k8Ek5oK3kkE11tF3orP2zP1.jpg",
+   "url": "https://www.mp4upload.com/embed-jai078d1fulk.html",
+   "embedUrl": "https://www.mp4upload.com/embed-jai078d1fulk.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/ea6c-1774200421747.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/ea6c-1774200421747.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzBrd8FaUGOr_-G8aMYkOpHPnGtjmm4qidk8GiF9JV3ZG8NAtb9n0UUd-gi_3pCvpfTm8z4YxAqsSwd2vtaNZs1yYUN6HRroU3XtbfFl7wxfNPR5iBOIhAIH21R4Y4We_O0Hrk9&origin=",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzBrd8FaUGOr_-G8aMYkOpHPnGtjmm4qidk8GiF9JV3ZG8NAtb9n0UUd-gi_3pCvpfTm8z4YxAqsSwd2vtaNZs1yYUN6HRroU3XtbfFl7wxfNPR5iBOIhAIH21R4Y4We_O0Hrk9&origin="
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Pagi Telah Tiba",
+   "duration": "24m",
+   "synopsis": "Sebuah pertemuan kebetulan di stasiun membuat Asa mengundang Chiyo ke pertunjukan klub bandnya yang akan datang.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/kBO7AcNb2LMQQMgDUQGKzaD4DrH.jpg",
+   "url": "https://www.mp4upload.com/embed-ojjiuxr16otx.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ojjiuxr16otx.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/b31f-1774805607859.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/b31f-1774805607859.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ly9y4iwjzasm",
+     "embedUrl": "https://www.mp4upload.com/embed-ly9y4iwjzasm.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/yhzpbmx6pxu2",
+     "embedUrl": "https://www.mp4upload.com/embed-yhzpbmx6pxu2.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzEZUMf0cRGE9W_qzNxxby-dcMHDtKLPIxdweUt4Szwaqo8TXzRTIrN5o5j-FmFD0P9Ei5XN7_D6k4IbEWYvvSKcM5Xhw_U2-_s5jjpWeviZ_L5ntMMUOs8siLaDo2fwFKcDh30&origin=",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzEZUMf0cRGE9W_qzNxxby-dcMHDtKLPIxdweUt4Szwaqo8TXzRTIrN5o5j-FmFD0P9Ei5XN7_D6k4IbEWYvvSKcM5Xhw_U2-_s5jjpWeviZ_L5ntMMUOs8siLaDo2fwFKcDh30&origin="
+    }
+   ]
+  }
+ ]
 }

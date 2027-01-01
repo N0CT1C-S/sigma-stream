@@ -1,590 +1,494 @@
 {
-  "id": "yuusha-party-ni-kawaii-ko-ga-ita-node-kokuhaku-shitemita",
-  "title": "Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita.",
-  "total": 13,
-  "episodes": [
+ "id": "yuusha-party-ni-kawaii-ko-ga-ita-node-kokuhaku-shitemita",
+ "title": "Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita.",
+ "total": 13,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Saya Mencoba Mengaku",
+   "duration": "24m",
+   "synopsis": "Seorang bawahan Raja Iblis jatuh cinta pada pendeta wanita di pesta pahlawan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/8Nk0NMiooAD8muhVRnj6fDNDna5.jpg",
+   "url": "https://www.mp4upload.com/embed-qtpn0uihzhpb.html",
+   "embedUrl": "https://www.mp4upload.com/embed-qtpn0uihzhpb.html",
+   "servers": [
     {
-      "number": 1,
-      "title": "Saya Mencoba Mengaku",
-      "duration": "24m",
-      "synopsis": "Seorang bawahan Raja Iblis jatuh cinta pada pendeta wanita di pesta pahlawan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/8Nk0NMiooAD8muhVRnj6fDNDna5.jpg",
-      "url": "https://www.mp4upload.com/embed-qtpn0uihzhpb.html",
-      "embedUrl": "https://www.mp4upload.com/embed-qtpn0uihzhpb.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/2751-1767723203853.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/2751-1767723203853.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/c588-1767723238827.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/c588-1767723238827.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qtpn0uihzhpb",
-          "embedUrl": "https://www.mp4upload.com/embed-qtpn0uihzhpb.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5xo8xpaz1e3j",
-          "embedUrl": "https://www.mp4upload.com/embed-5xo8xpaz1e3j.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/x73mpt98s9wq",
-          "embedUrl": "https://www.mp4upload.com/embed-x73mpt98s9wq.html"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/2751-1767723203853.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/2751-1767723203853.mp4"
     },
     {
-      "number": 2,
-      "title": "Saya Mencoba Berkencan",
-      "duration": "24m",
-      "synopsis": "Celia meminta Yoki mengajak Cecilia berkencan sebagai pelarian dari stres dan kewajiban sehari-hari.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/d3ELjlL0lAmPRYyxCwPJL79rBUd.jpg",
-      "url": "https://www.mp4upload.com/embed-6actlciiijyt.html",
-      "embedUrl": "https://www.mp4upload.com/embed-6actlciiijyt.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/1b80-1768335480150.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/1b80-1768335480150.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/3389-1768335514758.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/3389-1768335514758.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6actlciiijyt",
-          "embedUrl": "https://www.mp4upload.com/embed-6actlciiijyt.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8k0k831iueua",
-          "embedUrl": "https://www.mp4upload.com/embed-8k0k831iueua.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/70d7fsy16nbz",
-          "embedUrl": "https://www.mp4upload.com/embed-70d7fsy16nbz.html"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/c588-1767723238827.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/c588-1767723238827.mp4"
     },
     {
-      "number": 3,
-      "title": "Saya Mencoba Memberi Nasihat Cinta",
-      "duration": "24m",
-      "synopsis": "Saat Yoki membantu Raven memenangkan hati kekasihnya, mereka bertemu dengan teman lama lain yang membutuhkan nasihat cinta.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/hA1aUaMEihsM3bS14pDK6I7GYIq.jpg",
-      "url": "https://www.mp4upload.com/embed-29b7ku2w5ej9.html",
-      "embedUrl": "https://www.mp4upload.com/embed-29b7ku2w5ej9.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/f9ba-1768971229743.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/f9ba-1768971229743.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/618d-1768971191271.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/618d-1768971191271.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/29b7ku2w5ej9",
-          "embedUrl": "https://www.mp4upload.com/embed-29b7ku2w5ej9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n5qlv5owp7pq",
-          "embedUrl": "https://www.mp4upload.com/embed-n5qlv5owp7pq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1zecvfkltbu4",
-          "embedUrl": "https://www.mp4upload.com/embed-1zecvfkltbu4.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qtpn0uihzhpb",
+     "embedUrl": "https://www.mp4upload.com/embed-qtpn0uihzhpb.html"
     },
     {
-      "number": 4,
-      "title": "Saya Memberi Ceramah kepada Pahlawan",
-      "duration": "24m",
-      "synopsis": "Setelah Raven dan Mikana, selanjutnya Yuga meminta nasihat dari Yoki.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/tTecFzJthg5XEKISxirRtBV3s4k.jpg",
-      "url": "https://www.mp4upload.com/embed-jxoeddoh6acd.html",
-      "embedUrl": "https://www.mp4upload.com/embed-jxoeddoh6acd.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/eb57-1769671130565.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/eb57-1769671130565.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jxoeddoh6acd",
-          "embedUrl": "https://www.mp4upload.com/embed-jxoeddoh6acd.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lanrr7fj25c6",
-          "embedUrl": "https://www.mp4upload.com/embed-lanrr7fj25c6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fsybzwxgo65v",
-          "embedUrl": "https://www.mp4upload.com/embed-fsybzwxgo65v.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5xo8xpaz1e3j",
+     "embedUrl": "https://www.mp4upload.com/embed-5xo8xpaz1e3j.html"
     },
     {
-      "number": 5,
-      "title": "Saya Mencoba Menjadi Iblis Lagi",
-      "duration": "24m",
-      "synopsis": "Saat membantu desa yang diserang bandit, Yoki dan Cecilia menghadapi ancaman baru.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/wh50CNGpRA8SUm2jfsAZCZU2Z9G.jpg",
-      "url": "https://www.mp4upload.com/embed-uvtk3c9i8nrh.html",
-      "embedUrl": "https://www.mp4upload.com/embed-uvtk3c9i8nrh.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/2b88-1770137604544.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/2b88-1770137604544.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/uvtk3c9i8nrh",
-          "embedUrl": "https://www.mp4upload.com/embed-uvtk3c9i8nrh.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/c5ey6a274yeq",
-          "embedUrl": "https://www.mp4upload.com/embed-c5ey6a274yeq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/p9ogof88fpmg",
-          "embedUrl": "https://www.mp4upload.com/embed-p9ogof88fpmg.html"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Saya Mencoba Terbang",
-      "duration": "24m",
-      "synopsis": "Keadaan Teal semakin memburuk, dan pada saat yang sama, Gar berada dalam bahaya. Bisakah Yoki menyelamatkan keduanya tepat waktu?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/2zZ1iPHbuzxBcUPxjDOyCTGjPpW.jpg",
-      "url": "https://www.mp4upload.com/embed-z3gkmuw4ehu1.html",
-      "embedUrl": "https://www.mp4upload.com/embed-z3gkmuw4ehu1.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/6ba8-1770742743654.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/6ba8-1770742743654.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/z3gkmuw4ehu1",
-          "embedUrl": "https://www.mp4upload.com/embed-z3gkmuw4ehu1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sc5uektp7uou",
-          "embedUrl": "https://www.mp4upload.com/embed-sc5uektp7uou.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qvpl7ajssgnn",
-          "embedUrl": "https://www.mp4upload.com/embed-qvpl7ajssgnn.html"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Saya Mencoba Menerima Cokelat",
-      "duration": "24m",
-      "synopsis": "Hari Valentine adalah hari untuk memberikan coklat kepada seseorang yang spesial, tetapi tidak semua orang setuju.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ppDGblDm0RrzaFecIIvODVZBKK9.jpg",
-      "url": "https://www.mp4upload.com/embed-4gp5kexbao2s.html",
-      "embedUrl": "https://www.mp4upload.com/embed-4gp5kexbao2s.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/a3d0-1771350451347.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/a3d0-1771350451347.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4gp5kexbao2s",
-          "embedUrl": "https://www.mp4upload.com/embed-4gp5kexbao2s.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ylcwggjhbvb8",
-          "embedUrl": "https://www.mp4upload.com/embed-ylcwggjhbvb8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dr9lfgame0i5",
-          "embedUrl": "https://www.mp4upload.com/embed-dr9lfgame0i5.html"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Saya Mencoba Menyelamatkan Putri Duyung",
-      "duration": "24m",
-      "synopsis": "Yoki menerima misi untuk menghentikan serangkaian pencurian di kapal dagang di kota pelabuhan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/i5OH8881g8jk1J41X40ICpnXEkr.jpg",
-      "url": "https://www.mp4upload.com/embed-z12rs1wd1qrm.html",
-      "embedUrl": "https://www.mp4upload.com/embed-z12rs1wd1qrm.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/db8e-1771952984546.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/db8e-1771952984546.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/z12rs1wd1qrm",
-          "embedUrl": "https://www.mp4upload.com/embed-z12rs1wd1qrm.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6qksm0yc4e5s",
-          "embedUrl": "https://www.mp4upload.com/embed-6qksm0yc4e5s.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0k5dseaar1l9",
-          "embedUrl": "https://www.mp4upload.com/embed-0k5dseaar1l9.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Saya Mencoba Belajar Lebih Banyak Tentang Gadis yang Saya Cintai",
-      "duration": "24m",
-      "synopsis": "Yoki menyadari bahwa dia tidak tahu banyak tentang Cecilia, jadi dia mencoba melakukan misi bersamanya untuk mengetahui lebih banyak.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qTsjsgErDpJf5ufQRamkArBU8HM.jpg",
-      "url": "https://www.mp4upload.com/embed-mann7yxn1496.html",
-      "embedUrl": "https://www.mp4upload.com/embed-mann7yxn1496.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/cc7b-1772556753040.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/cc7b-1772556753040.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mann7yxn1496",
-          "embedUrl": "https://www.mp4upload.com/embed-mann7yxn1496.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/b56lqtgjcs3p",
-          "embedUrl": "https://www.mp4upload.com/embed-b56lqtgjcs3p.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/z4uu99ft73qi",
-          "embedUrl": "https://www.mp4upload.com/embed-z4uu99ft73qi.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Saya Mencoba Mendengarkan Masalah Dewa Penjaga",
-      "duration": "24m",
-      "synopsis": "Gar memutuskan untuk bekerja dan menghasilkan uang sendiri untuk membayar utangnya kepada Teal.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qjLxbQHydsx71X3lmb22AyjSghb.jpg",
-      "url": "https://www.mp4upload.com/embed-fuhe6i5og77y.html",
-      "embedUrl": "https://www.mp4upload.com/embed-fuhe6i5og77y.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/9280-1773161686628.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/9280-1773161686628.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fuhe6i5og77y",
-          "embedUrl": "https://www.mp4upload.com/embed-fuhe6i5og77y.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5ogiyh0aeam0",
-          "embedUrl": "https://www.mp4upload.com/embed-5ogiyh0aeam0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vomgaona29p9",
-          "embedUrl": "https://www.mp4upload.com/embed-vomgaona29p9.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "episode 11",
-      "duration": "24m",
-      "synopsis": "Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita. Sub Indo — Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita. Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://image.tmdb.org/t/p/original/hMBS6Mq7HLoqfLiI7IXE8p0hFhk.jpg",
-      "url": "https://www.mp4upload.com/embed-0qkkp074tit5.html",
-      "embedUrl": "https://www.mp4upload.com/embed-0qkkp074tit5.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/6d58-1773772912291.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/6d58-1773772912291.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0qkkp074tit5",
-          "embedUrl": "https://www.mp4upload.com/embed-0qkkp074tit5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6ruxuxpdufqw",
-          "embedUrl": "https://www.mp4upload.com/embed-6ruxuxpdufqw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2dt30kovydab",
-          "embedUrl": "https://www.mp4upload.com/embed-2dt30kovydab.html"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "episode 12",
-      "duration": "24m",
-      "synopsis": "Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita. Sub Indo — Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita. Episode 12 Subtitle Indonesia",
-      "thumbnail": "https://image.tmdb.org/t/p/original/du2m90A2R93Z5mOg3IoJwsIUFF7.jpg",
-      "url": "https://www.mp4upload.com/embed-zi8hfte61yis.html",
-      "embedUrl": "https://www.mp4upload.com/embed-zi8hfte61yis.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/5986-1774373586094.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/5986-1774373586094.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zi8hfte61yis",
-          "embedUrl": "https://www.mp4upload.com/embed-zi8hfte61yis.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ltvidb0lb98w",
-          "embedUrl": "https://www.mp4upload.com/embed-ltvidb0lb98w.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tsz6hckz8rfh",
-          "embedUrl": "https://www.mp4upload.com/embed-tsz6hckz8rfh.html"
-        }
-      ]
-    },
-    {
-      "number": 13,
-      "title": "episode 13",
-      "duration": "24m",
-      "synopsis": "Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita. Sub Indo — Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita. Episode 13 (End) Subtitle Indonesia",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qWS2c7GLbfm1hwuTCoLGPft10E2.jpg",
-      "url": "https://www.mp4upload.com/embed-newdk45qa4im.html",
-      "embedUrl": "https://www.mp4upload.com/embed-newdk45qa4im.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/7b4b-1774978468718.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/7b4b-1774978468718.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/newdk45qa4im",
-          "embedUrl": "https://www.mp4upload.com/embed-newdk45qa4im.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3l30jyubqn2u",
-          "embedUrl": "https://www.mp4upload.com/embed-3l30jyubqn2u.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ph5h73uw1lxk",
-          "embedUrl": "https://www.mp4upload.com/embed-ph5h73uw1lxk.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/x73mpt98s9wq",
+     "embedUrl": "https://www.mp4upload.com/embed-x73mpt98s9wq.html"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Saya Mencoba Berkencan",
+   "duration": "24m",
+   "synopsis": "Celia meminta Yoki mengajak Cecilia berkencan sebagai pelarian dari stres dan kewajiban sehari-hari.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/d3ELjlL0lAmPRYyxCwPJL79rBUd.jpg",
+   "url": "https://www.mp4upload.com/embed-6actlciiijyt.html",
+   "embedUrl": "https://www.mp4upload.com/embed-6actlciiijyt.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/1b80-1768335480150.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/1b80-1768335480150.mp4"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/3389-1768335514758.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/3389-1768335514758.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/6actlciiijyt",
+     "embedUrl": "https://www.mp4upload.com/embed-6actlciiijyt.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8k0k831iueua",
+     "embedUrl": "https://www.mp4upload.com/embed-8k0k831iueua.html"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Saya Mencoba Memberi Nasihat Cinta",
+   "duration": "24m",
+   "synopsis": "Saat Yoki membantu Raven memenangkan hati kekasihnya, mereka bertemu dengan teman lama lain yang membutuhkan nasihat cinta.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/hA1aUaMEihsM3bS14pDK6I7GYIq.jpg",
+   "url": "https://www.mp4upload.com/embed-29b7ku2w5ej9.html",
+   "embedUrl": "https://www.mp4upload.com/embed-29b7ku2w5ej9.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/f9ba-1768971229743.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/f9ba-1768971229743.mp4"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/618d-1768971191271.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/618d-1768971191271.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/29b7ku2w5ej9",
+     "embedUrl": "https://www.mp4upload.com/embed-29b7ku2w5ej9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n5qlv5owp7pq",
+     "embedUrl": "https://www.mp4upload.com/embed-n5qlv5owp7pq.html"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Saya Memberi Ceramah kepada Pahlawan",
+   "duration": "24m",
+   "synopsis": "Setelah Raven dan Mikana, selanjutnya Yuga meminta nasihat dari Yoki.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/tTecFzJthg5XEKISxirRtBV3s4k.jpg",
+   "url": "https://www.mp4upload.com/embed-jxoeddoh6acd.html",
+   "embedUrl": "https://www.mp4upload.com/embed-jxoeddoh6acd.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/eb57-1769671130565.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/eb57-1769671130565.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/jxoeddoh6acd",
+     "embedUrl": "https://www.mp4upload.com/embed-jxoeddoh6acd.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/lanrr7fj25c6",
+     "embedUrl": "https://www.mp4upload.com/embed-lanrr7fj25c6.html"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Saya Mencoba Menjadi Iblis Lagi",
+   "duration": "24m",
+   "synopsis": "Saat membantu desa yang diserang bandit, Yoki dan Cecilia menghadapi ancaman baru.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/wh50CNGpRA8SUm2jfsAZCZU2Z9G.jpg",
+   "url": "https://www.mp4upload.com/embed-uvtk3c9i8nrh.html",
+   "embedUrl": "https://www.mp4upload.com/embed-uvtk3c9i8nrh.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/2b88-1770137604544.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/2b88-1770137604544.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/uvtk3c9i8nrh",
+     "embedUrl": "https://www.mp4upload.com/embed-uvtk3c9i8nrh.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/c5ey6a274yeq",
+     "embedUrl": "https://www.mp4upload.com/embed-c5ey6a274yeq.html"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Saya Mencoba Terbang",
+   "duration": "24m",
+   "synopsis": "Keadaan Teal semakin memburuk, dan pada saat yang sama, Gar berada dalam bahaya. Bisakah Yoki menyelamatkan keduanya tepat waktu?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/2zZ1iPHbuzxBcUPxjDOyCTGjPpW.jpg",
+   "url": "https://www.mp4upload.com/embed-z3gkmuw4ehu1.html",
+   "embedUrl": "https://www.mp4upload.com/embed-z3gkmuw4ehu1.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/6ba8-1770742743654.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/6ba8-1770742743654.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/z3gkmuw4ehu1",
+     "embedUrl": "https://www.mp4upload.com/embed-z3gkmuw4ehu1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/sc5uektp7uou",
+     "embedUrl": "https://www.mp4upload.com/embed-sc5uektp7uou.html"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Saya Mencoba Menerima Cokelat",
+   "duration": "24m",
+   "synopsis": "Hari Valentine adalah hari untuk memberikan coklat kepada seseorang yang spesial, tetapi tidak semua orang setuju.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ppDGblDm0RrzaFecIIvODVZBKK9.jpg",
+   "url": "https://www.mp4upload.com/embed-4gp5kexbao2s.html",
+   "embedUrl": "https://www.mp4upload.com/embed-4gp5kexbao2s.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/a3d0-1771350451347.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/a3d0-1771350451347.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4gp5kexbao2s",
+     "embedUrl": "https://www.mp4upload.com/embed-4gp5kexbao2s.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ylcwggjhbvb8",
+     "embedUrl": "https://www.mp4upload.com/embed-ylcwggjhbvb8.html"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Saya Mencoba Menyelamatkan Putri Duyung",
+   "duration": "24m",
+   "synopsis": "Yoki menerima misi untuk menghentikan serangkaian pencurian di kapal dagang di kota pelabuhan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/i5OH8881g8jk1J41X40ICpnXEkr.jpg",
+   "url": "https://www.mp4upload.com/embed-z12rs1wd1qrm.html",
+   "embedUrl": "https://www.mp4upload.com/embed-z12rs1wd1qrm.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/db8e-1771952984546.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/db8e-1771952984546.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/z12rs1wd1qrm",
+     "embedUrl": "https://www.mp4upload.com/embed-z12rs1wd1qrm.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/6qksm0yc4e5s",
+     "embedUrl": "https://www.mp4upload.com/embed-6qksm0yc4e5s.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Saya Mencoba Belajar Lebih Banyak Tentang Gadis yang Saya Cintai",
+   "duration": "24m",
+   "synopsis": "Yoki menyadari bahwa dia tidak tahu banyak tentang Cecilia, jadi dia mencoba melakukan misi bersamanya untuk mengetahui lebih banyak.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qTsjsgErDpJf5ufQRamkArBU8HM.jpg",
+   "url": "https://www.mp4upload.com/embed-mann7yxn1496.html",
+   "embedUrl": "https://www.mp4upload.com/embed-mann7yxn1496.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/cc7b-1772556753040.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/cc7b-1772556753040.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/mann7yxn1496",
+     "embedUrl": "https://www.mp4upload.com/embed-mann7yxn1496.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/b56lqtgjcs3p",
+     "embedUrl": "https://www.mp4upload.com/embed-b56lqtgjcs3p.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Saya Mencoba Mendengarkan Masalah Dewa Penjaga",
+   "duration": "24m",
+   "synopsis": "Gar memutuskan untuk bekerja dan menghasilkan uang sendiri untuk membayar utangnya kepada Teal.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qjLxbQHydsx71X3lmb22AyjSghb.jpg",
+   "url": "https://www.mp4upload.com/embed-fuhe6i5og77y.html",
+   "embedUrl": "https://www.mp4upload.com/embed-fuhe6i5og77y.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/9280-1773161686628.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/9280-1773161686628.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fuhe6i5og77y",
+     "embedUrl": "https://www.mp4upload.com/embed-fuhe6i5og77y.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5ogiyh0aeam0",
+     "embedUrl": "https://www.mp4upload.com/embed-5ogiyh0aeam0.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "episode 11",
+   "duration": "24m",
+   "synopsis": "Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita. Sub Indo — Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita. Episode 11 Subtitle Indonesia",
+   "thumbnail": "https://image.tmdb.org/t/p/original/hMBS6Mq7HLoqfLiI7IXE8p0hFhk.jpg",
+   "url": "https://www.mp4upload.com/embed-0qkkp074tit5.html",
+   "embedUrl": "https://www.mp4upload.com/embed-0qkkp074tit5.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/6d58-1773772912291.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/6d58-1773772912291.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0qkkp074tit5",
+     "embedUrl": "https://www.mp4upload.com/embed-0qkkp074tit5.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/6ruxuxpdufqw",
+     "embedUrl": "https://www.mp4upload.com/embed-6ruxuxpdufqw.html"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "episode 12",
+   "duration": "24m",
+   "synopsis": "Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita. Sub Indo — Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita. Episode 12 Subtitle Indonesia",
+   "thumbnail": "https://image.tmdb.org/t/p/original/du2m90A2R93Z5mOg3IoJwsIUFF7.jpg",
+   "url": "https://www.mp4upload.com/embed-zi8hfte61yis.html",
+   "embedUrl": "https://www.mp4upload.com/embed-zi8hfte61yis.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/5986-1774373586094.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/5986-1774373586094.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zi8hfte61yis",
+     "embedUrl": "https://www.mp4upload.com/embed-zi8hfte61yis.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ltvidb0lb98w",
+     "embedUrl": "https://www.mp4upload.com/embed-ltvidb0lb98w.html"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "episode 13",
+   "duration": "24m",
+   "synopsis": "Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita. Sub Indo — Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita. Episode 13 (End) Subtitle Indonesia",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qWS2c7GLbfm1hwuTCoLGPft10E2.jpg",
+   "url": "https://www.mp4upload.com/embed-newdk45qa4im.html",
+   "embedUrl": "https://www.mp4upload.com/embed-newdk45qa4im.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/7b4b-1774978468718.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/7b4b-1774978468718.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/newdk45qa4im",
+     "embedUrl": "https://www.mp4upload.com/embed-newdk45qa4im.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3l30jyubqn2u",
+     "embedUrl": "https://www.mp4upload.com/embed-3l30jyubqn2u.html"
+    }
+   ]
+  }
+ ]
 }

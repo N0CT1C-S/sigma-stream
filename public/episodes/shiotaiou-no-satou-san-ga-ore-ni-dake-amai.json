@@ -1,579 +1,579 @@
 {
-  "id": "shiotaiou-no-satou-san-ga-ore-ni-dake-amai",
-  "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
-  "total": 12,
-  "episodes": [
+ "id": "shiotaiou-no-satou-san-ga-ore-ni-dake-amai",
+ "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Sato-san yang Dingin",
+   "duration": "24m",
+   "synopsis": "Sota bertemu Koharu, yang dikenal sebagai \"Sato-san Dingin\", di kafe keluarganya tempat dia bekerja paruh waktu.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/mK198Oi47DvQSaOHQ0vXO2aD3Nk.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d465a7b-3f4b-442b-a241-e1eab40cf94c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d465a7b-3f4b-442b-a241-e1eab40cf94c%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Sato-san yang Dingin",
-      "duration": "24m",
-      "synopsis": "Sota bertemu Koharu, yang dikenal sebagai \"Sato-san Dingin\", di kafe keluarganya tempat dia bekerja paruh waktu.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/mK198Oi47DvQSaOHQ0vXO2aD3Nk.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d465a7b-3f4b-442b-a241-e1eab40cf94c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d465a7b-3f4b-442b-a241-e1eab40cf94c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/9d465a7b-3f4b-442b-a241-e1eab40cf94c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d465a7b-3f4b-442b-a241-e1eab40cf94c%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0d2a8lwohmac",
-          "embedUrl": "https://www.mp4upload.com/embed-0d2a8lwohmac.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rv7mv574i2i2",
-          "embedUrl": "https://www.mp4upload.com/embed-rv7mv574i2i2.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9rza53g0qmqw",
-          "embedUrl": "https://www.mp4upload.com/embed-9rza53g0qmqw.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzT8fKgkVYN2vjLWY68zseExNXw1UU0kYgosck3HXo86J9qzMOYFO8WpLoFOGvLVRws3b_Z4HhDh95W_2JAzIJ17vfvu5LdXgyvlyTelCQeW1q9tgv106zt4M3YolXn_mYfzuKB",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzT8fKgkVYN2vjLWY68zseExNXw1UU0kYgosck3HXo86J9qzMOYFO8WpLoFOGvLVRws3b_Z4HhDh95W_2JAzIJ17vfvu5LdXgyvlyTelCQeW1q9tgv106zt4M3YolXn_mYfzuKB"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/9d465a7b-3f4b-442b-a241-e1eab40cf94c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d465a7b-3f4b-442b-a241-e1eab40cf94c%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Cinta Pertama Kedua",
-      "duration": "24m",
-      "synopsis": "Koharu mengajak Sota belajar cara mengambil foto yang layak untuk Minstagram di tempat-tempat populer.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/e8614cHrJlm7MKCkVKsWh6AQAbS.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4456b6cb-cc0e-473a-8267-efc7c84d608c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4456b6cb-cc0e-473a-8267-efc7c84d608c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4456b6cb-cc0e-473a-8267-efc7c84d608c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4456b6cb-cc0e-473a-8267-efc7c84d608c%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/muoturcyhgg2",
-          "embedUrl": "https://www.mp4upload.com/embed-muoturcyhgg2.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3qk5ogf6dmk3",
-          "embedUrl": "https://www.mp4upload.com/embed-3qk5ogf6dmk3.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wo1vzx6a1ptq",
-          "embedUrl": "https://www.mp4upload.com/embed-wo1vzx6a1ptq.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dymzGqbJf7yG567sd1NaigzZuzh3k2qM7l55y_wkDc2FuQHoATzNoV3X1_FsG9MT1ma5pJDWep24VpRLo8sDrzvG4u9EFWwQjvd1Qk_7fSMFkyq4stIod5Di2n_4j-v2u3mNkE",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dymzGqbJf7yG567sd1NaigzZuzh3k2qM7l55y_wkDc2FuQHoATzNoV3X1_FsG9MT1ma5pJDWep24VpRLo8sDrzvG4u9EFWwQjvd1Qk_7fSMFkyq4stIod5Di2n_4j-v2u3mNkE"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0d2a8lwohmac",
+     "embedUrl": "https://www.mp4upload.com/embed-0d2a8lwohmac.html"
     },
     {
-      "number": 3,
-      "title": "Akhir dari Rasa Saling Menghancurkan Mereka",
-      "duration": "24m",
-      "synopsis": "Sota mengungkapkan perasaannya terhadap Koharu dengan cara yang tidak terduga.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/47idDX9XD3t2wJVy14CkWoKvrNE.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F366e2927-ac0b-4ce7-9467-7ef8c638b11a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F366e2927-ac0b-4ce7-9467-7ef8c638b11a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/366e2927-ac0b-4ce7-9467-7ef8c638b11a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F366e2927-ac0b-4ce7-9467-7ef8c638b11a%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9ekopbsbrv2p",
-          "embedUrl": "https://www.mp4upload.com/embed-9ekopbsbrv2p.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ov5big4s95pv",
-          "embedUrl": "https://www.mp4upload.com/embed-ov5big4s95pv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fjihju357sir",
-          "embedUrl": "https://www.mp4upload.com/embed-fjihju357sir.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxBOSYrigWDK5PUydu9KJ6hU-IYntIZI2HGCciia6YdFQKXE9ERjeRqfhOoJ6pqidgyGDWEF82qzt_xhqtZRNhjj1sdacJyrQQDcWrjPjTsCp06Txu9wuWVCr0FQOjdNz-dr8E",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxBOSYrigWDK5PUydu9KJ6hU-IYntIZI2HGCciia6YdFQKXE9ERjeRqfhOoJ6pqidgyGDWEF82qzt_xhqtZRNhjj1sdacJyrQQDcWrjPjTsCp06Txu9wuWVCr0FQOjdNz-dr8E"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rv7mv574i2i2",
+     "embedUrl": "https://www.mp4upload.com/embed-rv7mv574i2i2.html"
     },
     {
-      "number": 4,
-      "title": "Sihir",
-      "duration": "24m",
-      "synopsis": "Setelah terjadi kesalahpahaman, Sota mengajak ayah Koharu ke kafe untuk berdiskusi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/kquvuKTlt6VKSkXzjgzdMWYmdId.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f974d49-b53d-4ab6-8012-8ae33b6f0406%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f974d49-b53d-4ab6-8012-8ae33b6f0406%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/3f974d49-b53d-4ab6-8012-8ae33b6f0406/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f974d49-b53d-4ab6-8012-8ae33b6f0406%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mehv8nyavr6l",
-          "embedUrl": "https://www.mp4upload.com/embed-mehv8nyavr6l.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fmk97kuc1zb0",
-          "embedUrl": "https://www.mp4upload.com/embed-fmk97kuc1zb0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0zsh3ao0ujwc",
-          "embedUrl": "https://www.mp4upload.com/embed-0zsh3ao0ujwc.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwXFA3BTlz5S12qzsJmgBjnRGxV6ivFZ6i5mVkTEp5NXvP2pmhbWub1k_7Beb8PsOHmEOiCLUxIxr4f-pZ-5PrIcrfA3iSb5Qdze55BAiERpDk7wINEq3FDbu5JZHZ6AsrRBic",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwXFA3BTlz5S12qzsJmgBjnRGxV6ivFZ6i5mVkTEp5NXvP2pmhbWub1k_7Beb8PsOHmEOiCLUxIxr4f-pZ-5PrIcrfA3iSb5Qdze55BAiERpDk7wINEq3FDbu5JZHZ6AsrRBic"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9rza53g0qmqw",
+     "embedUrl": "https://www.mp4upload.com/embed-9rza53g0qmqw.html"
     },
     {
-      "number": 5,
-      "title": "Sekarang Melayani: Saling Merasa",
-      "duration": "24m",
-      "synopsis": "Sota dan Koharu resmi menjadi pasangan. Sota mengunjungi Rinka untuk meminta nasihat hubungan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/iTRJKM7N15KETfTszwZze6mLxWt.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F23d391ac-d254-42f9-a1ef-9aed030442dd%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F23d391ac-d254-42f9-a1ef-9aed030442dd%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/23d391ac-d254-42f9-a1ef-9aed030442dd/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F23d391ac-d254-42f9-a1ef-9aed030442dd%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/6tOPxh_bF",
-          "embedUrl": "https://player.abyssplayer.com/6tOPxh_bF"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qdf8obglbl9f",
-          "embedUrl": "https://www.mp4upload.com/embed-qdf8obglbl9f.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/pg2mkidznk1p",
-          "embedUrl": "https://www.mp4upload.com/embed-pg2mkidznk1p.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4j8teja54e4j",
-          "embedUrl": "https://www.mp4upload.com/embed-4j8teja54e4j.html"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Pantai, Kucing, dan Obrolan Cinta",
-      "duration": "24m",
-      "synopsis": "Koharu berteman dengan Madoka setelah membicarakan kehidupan cinta mereka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/kAVxS4ToX0ccNYxQ2uhT0WMLfEm.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8b73bfae-c322-49e5-b07e-e9a3fe7008e6%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8b73bfae-c322-49e5-b07e-e9a3fe7008e6%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/8b73bfae-c322-49e5-b07e-e9a3fe7008e6/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8b73bfae-c322-49e5-b07e-e9a3fe7008e6%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/mcQwUMESjq",
-          "embedUrl": "https://player.abyssplayer.com/mcQwUMESjq"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gxfip7tl2z3t",
-          "embedUrl": "https://www.mp4upload.com/embed-gxfip7tl2z3t.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vvv4lehhxd9b",
-          "embedUrl": "https://www.mp4upload.com/embed-vvv4lehhxd9b.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zk1h4j6m5iuy",
-          "embedUrl": "https://www.mp4upload.com/embed-zk1h4j6m5iuy.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwBTnNB020ZZq8KzGIoAa873pKDWT_4LluDbYnhqgGcEkNceP0MrxwotXAQFNKvV42LfEj6epCggHMNA_b4e0sNEmvbfyrltSuC-87UQ_nxulL3hxOEHahW6EJZTBRUZLYcKU8",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwBTnNB020ZZq8KzGIoAa873pKDWT_4LluDbYnhqgGcEkNceP0MrxwotXAQFNKvV42LfEj6epCggHMNA_b4e0sNEmvbfyrltSuC-87UQ_nxulL3hxOEHahW6EJZTBRUZLYcKU8"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Kunci Kekasih",
-      "duration": "24m",
-      "synopsis": "Koharu termotivasi untuk menikmati pantai bersama Sota setelah berbicara dengan Madoka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/8ftWb74ftK0etbKzj2HIWEhOtwI.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc696f9b8-8cf6-4cc0-b20a-8c5a000b0f14%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc696f9b8-8cf6-4cc0-b20a-8c5a000b0f14%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/c696f9b8-8cf6-4cc0-b20a-8c5a000b0f14/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc696f9b8-8cf6-4cc0-b20a-8c5a000b0f14%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/p6bn06iAfv",
-          "embedUrl": "https://player.abyssplayer.com/p6bn06iAfv"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/30fb9bkg40ei",
-          "embedUrl": "https://www.mp4upload.com/embed-30fb9bkg40ei.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5g42spdnlrrd",
-          "embedUrl": "https://www.mp4upload.com/embed-5g42spdnlrrd.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/e49aimw59ygh",
-          "embedUrl": "https://www.mp4upload.com/embed-e49aimw59ygh.html"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Tidak Bisa Membantu Jatuh Cinta Dengan Anda",
-      "duration": "24m",
-      "synopsis": "Koharu menyadari dia telah jatuh cinta pada Sota beberapa kali selama bertahun-tahun.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/1PTCkuKMEZygNCNsg3rNVg1wrFU.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F70b10712-714e-4163-925d-34f4bf979c97%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F70b10712-714e-4163-925d-34f4bf979c97%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/70b10712-714e-4163-925d-34f4bf979c97/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F70b10712-714e-4163-925d-34f4bf979c97%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/wIE74LqDi",
-          "embedUrl": "https://player.abyssplayer.com/wIE74LqDi"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ewp9flod1pvi",
-          "embedUrl": "https://www.mp4upload.com/embed-ewp9flod1pvi.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dpv63fk48qab",
-          "embedUrl": "https://www.mp4upload.com/embed-dpv63fk48qab.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/duhldf9qbsfa",
-          "embedUrl": "https://www.mp4upload.com/embed-duhldf9qbsfa.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "9 Shiotaiou no Satou-san ga Ore ni dake Amai Episode 9 Subtitle Indonesia Sub December 1, 2026",
-      "duration": "24m",
-      "synopsis": "Shiotaiou no Satou-san ga Ore ni dake Amai — 9 Shiotaiou no Satou-san ga Ore ni dake Amai Episode 9 Subtitle Indonesia Sub December 1, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375511-3866-160129.jpg?resize=247,350",
-      "url": "https://www.mp4upload.com/embed-rijgfudgegn1.html",
-      "embedUrl": "https://www.mp4upload.com/embed-rijgfudgegn1.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rijgfudgegn1",
-          "embedUrl": "https://www.mp4upload.com/embed-rijgfudgegn1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/puq5ekfs9tum",
-          "embedUrl": "https://www.mp4upload.com/embed-puq5ekfs9tum.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6hvx9068oif5",
-          "embedUrl": "https://www.mp4upload.com/embed-6hvx9068oif5.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyjDiX6OiThVFUaJfLLmoK2eJ4ShIWCeQrFly0KjUlpThYp6zoMNi5PZjRZcAOAWUSyWYVKvbf8ZQueio6IX099jEnfSCZtNISq4O2TBKniRNEeLTIWCLHkfzWv-aY9iKV9oxOm",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyjDiX6OiThVFUaJfLLmoK2eJ4ShIWCeQrFly0KjUlpThYp6zoMNi5PZjRZcAOAWUSyWYVKvbf8ZQueio6IX099jEnfSCZtNISq4O2TBKniRNEeLTIWCLHkfzWv-aY9iKV9oxOm"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "10 Shiotaiou no Satou-san ga Ore ni dake Amai Episode 10 Subtitle Indonesia Sub December 8, 2026",
-      "duration": "24m",
-      "synopsis": "Shiotaiou no Satou-san ga Ore ni dake Amai — 10 Shiotaiou no Satou-san ga Ore ni dake Amai Episode 10 Subtitle Indonesia Sub December 8, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/656/1641619.jpg",
-      "url": "https://www.mp4upload.com/embed-ozr0vp909f86.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ozr0vp909f86.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ozr0vp909f86",
-          "embedUrl": "https://www.mp4upload.com/embed-ozr0vp909f86.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/14t110g82pta",
-          "embedUrl": "https://www.mp4upload.com/embed-14t110g82pta.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/xh5lnhfyqrss",
-          "embedUrl": "https://www.mp4upload.com/embed-xh5lnhfyqrss.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "New Episode Episode 11",
-      "duration": "24m",
-      "synopsis": "Shiotaiou no Satou-san ga Ore ni dake Amai — New Episode Episode 11",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/658/1645457.jpg",
-      "url": "https://www.mp4upload.com/embed-9fzg6nplq70j.html",
-      "embedUrl": "https://www.mp4upload.com/embed-9fzg6nplq70j.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9fzg6nplq70j",
-          "embedUrl": "https://www.mp4upload.com/embed-9fzg6nplq70j.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/g5v5ut86eb1b",
-          "embedUrl": "https://www.mp4upload.com/embed-g5v5ut86eb1b.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/iincs8dyvlkr",
-          "embedUrl": "https://www.mp4upload.com/embed-iincs8dyvlkr.html"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "12 Shiotaiou no Satou-san ga Ore ni dake Amai Episode 12 Subtitle Indonesia Sub December 22, 2026",
-      "duration": "24m",
-      "synopsis": "Shiotaiou no Satou-san ga Ore ni dake Amai — 12 Shiotaiou no Satou-san ga Ore ni dake Amai Episode 12 Subtitle Indonesia Sub December 22, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209502-C81oN8M4Smlo.jpg",
-      "url": "https://www.mp4upload.com/embed-4de9r33r0g1h.html",
-      "embedUrl": "https://www.mp4upload.com/embed-4de9r33r0g1h.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4de9r33r0g1h",
-          "embedUrl": "https://www.mp4upload.com/embed-4de9r33r0g1h.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/avq9d3obnal1",
-          "embedUrl": "https://www.mp4upload.com/embed-avq9d3obnal1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nyv56b2nlkof",
-          "embedUrl": "https://www.mp4upload.com/embed-nyv56b2nlkof.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxqujXZ2hrcpk9RP9RIPn8Vu6PPg_4WABj49n-kOaoCZKQBtOlQZNm7xlicH92wDM2P0k5ryGazUWiXBv8WXq73ANyJgbhCYfo0DURbLvbwjYEM2NG4gVpY4UXvLka6WR0gU7A",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqujXZ2hrcpk9RP9RIPn8Vu6PPg_4WABj49n-kOaoCZKQBtOlQZNm7xlicH92wDM2P0k5ryGazUWiXBv8WXq73ANyJgbhCYfo0DURbLvbwjYEM2NG4gVpY4UXvLka6WR0gU7A"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzT8fKgkVYN2vjLWY68zseExNXw1UU0kYgosck3HXo86J9qzMOYFO8WpLoFOGvLVRws3b_Z4HhDh95W_2JAzIJ17vfvu5LdXgyvlyTelCQeW1q9tgv106zt4M3YolXn_mYfzuKB",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzT8fKgkVYN2vjLWY68zseExNXw1UU0kYgosck3HXo86J9qzMOYFO8WpLoFOGvLVRws3b_Z4HhDh95W_2JAzIJ17vfvu5LdXgyvlyTelCQeW1q9tgv106zt4M3YolXn_mYfzuKB"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Cinta Pertama Kedua",
+   "duration": "24m",
+   "synopsis": "Koharu mengajak Sota belajar cara mengambil foto yang layak untuk Minstagram di tempat-tempat populer.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/e8614cHrJlm7MKCkVKsWh6AQAbS.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4456b6cb-cc0e-473a-8267-efc7c84d608c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4456b6cb-cc0e-473a-8267-efc7c84d608c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4456b6cb-cc0e-473a-8267-efc7c84d608c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4456b6cb-cc0e-473a-8267-efc7c84d608c%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/muoturcyhgg2",
+     "embedUrl": "https://www.mp4upload.com/embed-muoturcyhgg2.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3qk5ogf6dmk3",
+     "embedUrl": "https://www.mp4upload.com/embed-3qk5ogf6dmk3.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wo1vzx6a1ptq",
+     "embedUrl": "https://www.mp4upload.com/embed-wo1vzx6a1ptq.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dymzGqbJf7yG567sd1NaigzZuzh3k2qM7l55y_wkDc2FuQHoATzNoV3X1_FsG9MT1ma5pJDWep24VpRLo8sDrzvG4u9EFWwQjvd1Qk_7fSMFkyq4stIod5Di2n_4j-v2u3mNkE",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dymzGqbJf7yG567sd1NaigzZuzh3k2qM7l55y_wkDc2FuQHoATzNoV3X1_FsG9MT1ma5pJDWep24VpRLo8sDrzvG4u9EFWwQjvd1Qk_7fSMFkyq4stIod5Di2n_4j-v2u3mNkE"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Akhir dari Rasa Saling Menghancurkan Mereka",
+   "duration": "24m",
+   "synopsis": "Sota mengungkapkan perasaannya terhadap Koharu dengan cara yang tidak terduga.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/47idDX9XD3t2wJVy14CkWoKvrNE.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F366e2927-ac0b-4ce7-9467-7ef8c638b11a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F366e2927-ac0b-4ce7-9467-7ef8c638b11a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/366e2927-ac0b-4ce7-9467-7ef8c638b11a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F366e2927-ac0b-4ce7-9467-7ef8c638b11a%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9ekopbsbrv2p",
+     "embedUrl": "https://www.mp4upload.com/embed-9ekopbsbrv2p.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ov5big4s95pv",
+     "embedUrl": "https://www.mp4upload.com/embed-ov5big4s95pv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fjihju357sir",
+     "embedUrl": "https://www.mp4upload.com/embed-fjihju357sir.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxBOSYrigWDK5PUydu9KJ6hU-IYntIZI2HGCciia6YdFQKXE9ERjeRqfhOoJ6pqidgyGDWEF82qzt_xhqtZRNhjj1sdacJyrQQDcWrjPjTsCp06Txu9wuWVCr0FQOjdNz-dr8E",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxBOSYrigWDK5PUydu9KJ6hU-IYntIZI2HGCciia6YdFQKXE9ERjeRqfhOoJ6pqidgyGDWEF82qzt_xhqtZRNhjj1sdacJyrQQDcWrjPjTsCp06Txu9wuWVCr0FQOjdNz-dr8E"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Sihir",
+   "duration": "24m",
+   "synopsis": "Setelah terjadi kesalahpahaman, Sota mengajak ayah Koharu ke kafe untuk berdiskusi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/kquvuKTlt6VKSkXzjgzdMWYmdId.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f974d49-b53d-4ab6-8012-8ae33b6f0406%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f974d49-b53d-4ab6-8012-8ae33b6f0406%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/3f974d49-b53d-4ab6-8012-8ae33b6f0406/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f974d49-b53d-4ab6-8012-8ae33b6f0406%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/mehv8nyavr6l",
+     "embedUrl": "https://www.mp4upload.com/embed-mehv8nyavr6l.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fmk97kuc1zb0",
+     "embedUrl": "https://www.mp4upload.com/embed-fmk97kuc1zb0.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0zsh3ao0ujwc",
+     "embedUrl": "https://www.mp4upload.com/embed-0zsh3ao0ujwc.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwXFA3BTlz5S12qzsJmgBjnRGxV6ivFZ6i5mVkTEp5NXvP2pmhbWub1k_7Beb8PsOHmEOiCLUxIxr4f-pZ-5PrIcrfA3iSb5Qdze55BAiERpDk7wINEq3FDbu5JZHZ6AsrRBic",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwXFA3BTlz5S12qzsJmgBjnRGxV6ivFZ6i5mVkTEp5NXvP2pmhbWub1k_7Beb8PsOHmEOiCLUxIxr4f-pZ-5PrIcrfA3iSb5Qdze55BAiERpDk7wINEq3FDbu5JZHZ6AsrRBic"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Sekarang Melayani: Saling Merasa",
+   "duration": "24m",
+   "synopsis": "Sota dan Koharu resmi menjadi pasangan. Sota mengunjungi Rinka untuk meminta nasihat hubungan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/iTRJKM7N15KETfTszwZze6mLxWt.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F23d391ac-d254-42f9-a1ef-9aed030442dd%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F23d391ac-d254-42f9-a1ef-9aed030442dd%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/23d391ac-d254-42f9-a1ef-9aed030442dd/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F23d391ac-d254-42f9-a1ef-9aed030442dd%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/6tOPxh_bF",
+     "embedUrl": "https://player.abyssplayer.com/6tOPxh_bF"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qdf8obglbl9f",
+     "embedUrl": "https://www.mp4upload.com/embed-qdf8obglbl9f.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/pg2mkidznk1p",
+     "embedUrl": "https://www.mp4upload.com/embed-pg2mkidznk1p.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4j8teja54e4j",
+     "embedUrl": "https://www.mp4upload.com/embed-4j8teja54e4j.html"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Pantai, Kucing, dan Obrolan Cinta",
+   "duration": "24m",
+   "synopsis": "Koharu berteman dengan Madoka setelah membicarakan kehidupan cinta mereka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/kAVxS4ToX0ccNYxQ2uhT0WMLfEm.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8b73bfae-c322-49e5-b07e-e9a3fe7008e6%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8b73bfae-c322-49e5-b07e-e9a3fe7008e6%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/8b73bfae-c322-49e5-b07e-e9a3fe7008e6/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8b73bfae-c322-49e5-b07e-e9a3fe7008e6%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/mcQwUMESjq",
+     "embedUrl": "https://player.abyssplayer.com/mcQwUMESjq"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gxfip7tl2z3t",
+     "embedUrl": "https://www.mp4upload.com/embed-gxfip7tl2z3t.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vvv4lehhxd9b",
+     "embedUrl": "https://www.mp4upload.com/embed-vvv4lehhxd9b.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zk1h4j6m5iuy",
+     "embedUrl": "https://www.mp4upload.com/embed-zk1h4j6m5iuy.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwBTnNB020ZZq8KzGIoAa873pKDWT_4LluDbYnhqgGcEkNceP0MrxwotXAQFNKvV42LfEj6epCggHMNA_b4e0sNEmvbfyrltSuC-87UQ_nxulL3hxOEHahW6EJZTBRUZLYcKU8",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwBTnNB020ZZq8KzGIoAa873pKDWT_4LluDbYnhqgGcEkNceP0MrxwotXAQFNKvV42LfEj6epCggHMNA_b4e0sNEmvbfyrltSuC-87UQ_nxulL3hxOEHahW6EJZTBRUZLYcKU8"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Kunci Kekasih",
+   "duration": "24m",
+   "synopsis": "Koharu termotivasi untuk menikmati pantai bersama Sota setelah berbicara dengan Madoka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/8ftWb74ftK0etbKzj2HIWEhOtwI.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc696f9b8-8cf6-4cc0-b20a-8c5a000b0f14%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc696f9b8-8cf6-4cc0-b20a-8c5a000b0f14%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/c696f9b8-8cf6-4cc0-b20a-8c5a000b0f14/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc696f9b8-8cf6-4cc0-b20a-8c5a000b0f14%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/p6bn06iAfv",
+     "embedUrl": "https://player.abyssplayer.com/p6bn06iAfv"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/30fb9bkg40ei",
+     "embedUrl": "https://www.mp4upload.com/embed-30fb9bkg40ei.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5g42spdnlrrd",
+     "embedUrl": "https://www.mp4upload.com/embed-5g42spdnlrrd.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/e49aimw59ygh",
+     "embedUrl": "https://www.mp4upload.com/embed-e49aimw59ygh.html"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Tidak Bisa Membantu Jatuh Cinta Dengan Anda",
+   "duration": "24m",
+   "synopsis": "Koharu menyadari dia telah jatuh cinta pada Sota beberapa kali selama bertahun-tahun.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/1PTCkuKMEZygNCNsg3rNVg1wrFU.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F70b10712-714e-4163-925d-34f4bf979c97%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F70b10712-714e-4163-925d-34f4bf979c97%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/70b10712-714e-4163-925d-34f4bf979c97/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F70b10712-714e-4163-925d-34f4bf979c97%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/wIE74LqDi",
+     "embedUrl": "https://player.abyssplayer.com/wIE74LqDi"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ewp9flod1pvi",
+     "embedUrl": "https://www.mp4upload.com/embed-ewp9flod1pvi.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/dpv63fk48qab",
+     "embedUrl": "https://www.mp4upload.com/embed-dpv63fk48qab.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/duhldf9qbsfa",
+     "embedUrl": "https://www.mp4upload.com/embed-duhldf9qbsfa.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "9 Shiotaiou no Satou-san ga Ore ni dake Amai Episode 9 Subtitle Indonesia Sub December 1, 2026",
+   "duration": "24m",
+   "synopsis": "Shiotaiou no Satou-san ga Ore ni dake Amai — 9 Shiotaiou no Satou-san ga Ore ni dake Amai Episode 9 Subtitle Indonesia Sub December 1, 2026",
+   "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375511-3866-160129.jpg?resize=247,350",
+   "url": "https://www.mp4upload.com/embed-rijgfudgegn1.html",
+   "embedUrl": "https://www.mp4upload.com/embed-rijgfudgegn1.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rijgfudgegn1",
+     "embedUrl": "https://www.mp4upload.com/embed-rijgfudgegn1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/puq5ekfs9tum",
+     "embedUrl": "https://www.mp4upload.com/embed-puq5ekfs9tum.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/6hvx9068oif5",
+     "embedUrl": "https://www.mp4upload.com/embed-6hvx9068oif5.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyjDiX6OiThVFUaJfLLmoK2eJ4ShIWCeQrFly0KjUlpThYp6zoMNi5PZjRZcAOAWUSyWYVKvbf8ZQueio6IX099jEnfSCZtNISq4O2TBKniRNEeLTIWCLHkfzWv-aY9iKV9oxOm",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyjDiX6OiThVFUaJfLLmoK2eJ4ShIWCeQrFly0KjUlpThYp6zoMNi5PZjRZcAOAWUSyWYVKvbf8ZQueio6IX099jEnfSCZtNISq4O2TBKniRNEeLTIWCLHkfzWv-aY9iKV9oxOm"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "10 Shiotaiou no Satou-san ga Ore ni dake Amai Episode 10 Subtitle Indonesia Sub December 8, 2026",
+   "duration": "24m",
+   "synopsis": "Shiotaiou no Satou-san ga Ore ni dake Amai — 10 Shiotaiou no Satou-san ga Ore ni dake Amai Episode 10 Subtitle Indonesia Sub December 8, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/656/1641619.jpg",
+   "url": "https://www.mp4upload.com/embed-ozr0vp909f86.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ozr0vp909f86.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ozr0vp909f86",
+     "embedUrl": "https://www.mp4upload.com/embed-ozr0vp909f86.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/14t110g82pta",
+     "embedUrl": "https://www.mp4upload.com/embed-14t110g82pta.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/xh5lnhfyqrss",
+     "embedUrl": "https://www.mp4upload.com/embed-xh5lnhfyqrss.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "New Episode Episode 11",
+   "duration": "24m",
+   "synopsis": "Shiotaiou no Satou-san ga Ore ni dake Amai — New Episode Episode 11",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/658/1645457.jpg",
+   "url": "https://www.mp4upload.com/embed-9fzg6nplq70j.html",
+   "embedUrl": "https://www.mp4upload.com/embed-9fzg6nplq70j.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9fzg6nplq70j",
+     "embedUrl": "https://www.mp4upload.com/embed-9fzg6nplq70j.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/g5v5ut86eb1b",
+     "embedUrl": "https://www.mp4upload.com/embed-g5v5ut86eb1b.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/iincs8dyvlkr",
+     "embedUrl": "https://www.mp4upload.com/embed-iincs8dyvlkr.html"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "12 Shiotaiou no Satou-san ga Ore ni dake Amai Episode 12 Subtitle Indonesia Sub December 22, 2026",
+   "duration": "24m",
+   "synopsis": "Shiotaiou no Satou-san ga Ore ni dake Amai — 12 Shiotaiou no Satou-san ga Ore ni dake Amai Episode 12 Subtitle Indonesia Sub December 22, 2026",
+   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209502-C81oN8M4Smlo.jpg",
+   "url": "https://www.mp4upload.com/embed-4de9r33r0g1h.html",
+   "embedUrl": "https://www.mp4upload.com/embed-4de9r33r0g1h.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4de9r33r0g1h",
+     "embedUrl": "https://www.mp4upload.com/embed-4de9r33r0g1h.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/avq9d3obnal1",
+     "embedUrl": "https://www.mp4upload.com/embed-avq9d3obnal1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/nyv56b2nlkof",
+     "embedUrl": "https://www.mp4upload.com/embed-nyv56b2nlkof.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxqujXZ2hrcpk9RP9RIPn8Vu6PPg_4WABj49n-kOaoCZKQBtOlQZNm7xlicH92wDM2P0k5ryGazUWiXBv8WXq73ANyJgbhCYfo0DURbLvbwjYEM2NG4gVpY4UXvLka6WR0gU7A",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqujXZ2hrcpk9RP9RIPn8Vu6PPg_4WABj49n-kOaoCZKQBtOlQZNm7xlicH92wDM2P0k5ryGazUWiXBv8WXq73ANyJgbhCYfo0DURbLvbwjYEM2NG4gVpY4UXvLka6WR0gU7A"
+    }
+   ]
+  }
+ ]
 }

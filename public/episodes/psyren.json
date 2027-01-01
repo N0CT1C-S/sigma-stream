@@ -1,269 +1,269 @@
 {
-  "id": "psyren",
-  "title": "Psyren",
-  "total": 10,
-  "episodes": [
+ "id": "psyren",
+ "title": "Psyren",
+ "total": 10,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Legenda Perkotaan",
+   "duration": "24m",
+   "synopsis": "Siswa sekolah menengah Ageha menemukan kartu telepon misterius di bilik telepon.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/asAwNRMJMgBoNaUpWCOrgMMbqYT.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa76ad8be-5b51-43c3-beb9-b86a277181dc%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa76ad8be-5b51-43c3-beb9-b86a277181dc%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Legenda Perkotaan",
-      "duration": "24m",
-      "synopsis": "Siswa sekolah menengah Ageha menemukan kartu telepon misterius di bilik telepon.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/asAwNRMJMgBoNaUpWCOrgMMbqYT.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa76ad8be-5b51-43c3-beb9-b86a277181dc%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa76ad8be-5b51-43c3-beb9-b86a277181dc%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a76ad8be-5b51-43c3-beb9-b86a277181dc/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa76ad8be-5b51-43c3-beb9-b86a277181dc%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/i43i6tnthudj",
-          "embedUrl": "https://www.mp4upload.com/embed-i43i6tnthudj.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwbyYiUkPyZdcxpRKvXJyWgaAHE2dbVYTILbmXjI4NYFmHFtp7RfYUC4AdrdRq3qkKsnIzRptsletkthQUROgbQKsWXaov70P4xV9OKsUFM1B7Rzx6IF4eInISQuAWHbk4lDDKt",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwbyYiUkPyZdcxpRKvXJyWgaAHE2dbVYTILbmXjI4NYFmHFtp7RfYUC4AdrdRq3qkKsnIzRptsletkthQUROgbQKsWXaov70P4xV9OKsUFM1B7Rzx6IF4eInISQuAWHbk4lDDKt"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a76ad8be-5b51-43c3-beb9-b86a277181dc/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa76ad8be-5b51-43c3-beb9-b86a277181dc%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Wow",
-      "duration": "24m",
-      "synopsis": "Permainan Psyren dimulai. Ageha harus melindungi Amamiya di dunia yang dikuasai monster.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qeu2JR5tDNq8tK82VkHhjIQPsrc.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf1cf317-9e8f-490b-97f5-aa43bd493f62%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf1cf317-9e8f-490b-97f5-aa43bd493f62%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/cf1cf317-9e8f-490b-97f5-aa43bd493f62/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf1cf317-9e8f-490b-97f5-aa43bd493f62%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7s9rmoxf4ybl",
-          "embedUrl": "https://www.mp4upload.com/embed-7s9rmoxf4ybl.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx6Idc3i_nqvc1uDQIrhOxyP94tm4HlnRVk9xKnwM9I30Y4vc0NFWYqrVDgwnVzQ5DdAjc6drpOzTrvTlQc70eMwHUZ9zaEGkY_s9MEQhPZD2lLF6Otw5JnpltUKIUWO-ljEKno",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx6Idc3i_nqvc1uDQIrhOxyP94tm4HlnRVk9xKnwM9I30Y4vc0NFWYqrVDgwnVzQ5DdAjc6drpOzTrvTlQc70eMwHUZ9zaEGkY_s9MEQhPZD2lLF6Otw5JnpltUKIUWO-ljEKno"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/i43i6tnthudj",
+     "embedUrl": "https://www.mp4upload.com/embed-i43i6tnthudj.html"
     },
     {
-      "number": 3,
-      "title": "PSI",
-      "duration": "24m",
-      "synopsis": "Ageha dan teman-temannya berakhir dalam permainan kematian. Saat menuju garis finis, sebelum mereka berhasil mencapai tempat aman, monster jahat yang disebut Tabu muncul di hadapan mereka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/dwbx24j019r1trCqZZX0aCt8P6S.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe9fea191-8ccd-4368-ac62-0b9c7c47db2d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe9fea191-8ccd-4368-ac62-0b9c7c47db2d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/e9fea191-8ccd-4368-ac62-0b9c7c47db2d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe9fea191-8ccd-4368-ac62-0b9c7c47db2d%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zc0c5z7bdx5s",
-          "embedUrl": "https://www.mp4upload.com/embed-zc0c5z7bdx5s.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzN7Yx39t5sHnySU0u_ELw3foUVWPY5gJBzzZyM8mmIxd9FbQBUs0ULUOOB9R1lLy9ISRiDA8_6RTI_lEu6mBDQB9EJ9cqeJiHONVV1cg9gt9F1kQ5rVS0e1IWtuDzWvdrrTE8",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzN7Yx39t5sHnySU0u_ELw3foUVWPY5gJBzzZyM8mmIxd9FbQBUs0ULUOOB9R1lLy9ISRiDA8_6RTI_lEu6mBDQB9EJ9cqeJiHONVV1cg9gt9F1kQ5rVS0e1IWtuDzWvdrrTE8"
-        }
-      ]
-    },
-    {
-      "number": 4,
-      "title": "4 Psyren Episode 4 Subtitle Indonesia Sub October 31, 2026",
-      "duration": "24m",
-      "synopsis": "Psyren — 4 Psyren Episode 4 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://i3.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375999-4049-160405.jpg?resize=247,350",
-      "url": "https://www.mp4upload.com/embed-vbpi3ta2ea07.html",
-      "embedUrl": "https://www.mp4upload.com/embed-vbpi3ta2ea07.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vbpi3ta2ea07",
-          "embedUrl": "https://www.mp4upload.com/embed-vbpi3ta2ea07.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxJbnO6RNxYX81kLFQDMuJGJ2WOY6jOxrJt4zwg_c0fkYMMdC1Ojj6lViDxcXSTAWazZ32Z7e66OQU9rCOseTUlAjZJQGpaSyoYJ4W1AUFBFVEYvpmAhNfMSTBy3KCSXGvy1Tc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxJbnO6RNxYX81kLFQDMuJGJ2WOY6jOxrJt4zwg_c0fkYMMdC1Ojj6lViDxcXSTAWazZ32Z7e66OQU9rCOseTUlAjZJQGpaSyoYJ4W1AUFBFVEYvpmAhNfMSTBy3KCSXGvy1Tc"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "5 Psyren Episode 5 Subtitle Indonesia Sub November 9, 2026",
-      "duration": "24m",
-      "synopsis": "Psyren — 5 Psyren Episode 5 Subtitle Indonesia Sub November 9, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/650/1626250.jpg",
-      "url": "https://www.mp4upload.com/embed-la0wyf9p1osw.html",
-      "embedUrl": "https://www.mp4upload.com/embed-la0wyf9p1osw.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/la0wyf9p1osw",
-          "embedUrl": "https://www.mp4upload.com/embed-la0wyf9p1osw.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxPnZXSD47J_P8hl_oTQCzePYpyhoNaCjBKjTLogMJJkHFwCnLOxvSoqoGv6o9mj8u7skMsQsIKxpXXVGK9akF0Aa-bPY8u4kArL65tYyliJSgRToZMgnh_xub9qIOd17mZCI1m",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxPnZXSD47J_P8hl_oTQCzePYpyhoNaCjBKjTLogMJJkHFwCnLOxvSoqoGv6o9mj8u7skMsQsIKxpXXVGK9akF0Aa-bPY8u4kArL65tYyliJSgRToZMgnh_xub9qIOd17mZCI1m"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "6 Psyren Episode 6 Subtitle Indonesia Sub November 16, 2026",
-      "duration": "24m",
-      "synopsis": "Psyren — 6 Psyren Episode 6 Subtitle Indonesia Sub November 16, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/651/1629512.jpg",
-      "url": "https://www.mp4upload.com/embed-idwh2vm6axfd.html",
-      "embedUrl": "https://www.mp4upload.com/embed-idwh2vm6axfd.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/idwh2vm6axfd",
-          "embedUrl": "https://www.mp4upload.com/embed-idwh2vm6axfd.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwUsW97re84CX7V3wTnLAMPGnKDyjoBr0QK-BonhQ4J5q7Lw1WU10A4hkwLAqsZJV4rH5XrDXLcL8PPxxuAqji757Er49GWjiigWCIOurE72f2irKRQdWk219SKZen9aOkfUtTD",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwUsW97re84CX7V3wTnLAMPGnKDyjoBr0QK-BonhQ4J5q7Lw1WU10A4hkwLAqsZJV4rH5XrDXLcL8PPxxuAqji757Er49GWjiigWCIOurE72f2irKRQdWk219SKZen9aOkfUtTD"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "7 Psyren Episode 7 Subtitle Indonesia Sub November 23, 2026",
-      "duration": "24m",
-      "synopsis": "Psyren — 7 Psyren Episode 7 Subtitle Indonesia Sub November 23, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/656/1640648.jpg",
-      "url": "https://www.mp4upload.com/embed-5rp322m2ekev.html",
-      "embedUrl": "https://www.mp4upload.com/embed-5rp322m2ekev.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5rp322m2ekev",
-          "embedUrl": "https://www.mp4upload.com/embed-5rp322m2ekev.html"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "8 Psyren Episode 8 Subtitle Indonesia Sub December 7, 2026",
-      "duration": "24m",
-      "synopsis": "Psyren — 8 Psyren Episode 8 Subtitle Indonesia Sub December 7, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/657/1644794.jpg",
-      "url": "https://www.mp4upload.com/embed-id0nh7klxo30.html",
-      "embedUrl": "https://www.mp4upload.com/embed-id0nh7klxo30.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/id0nh7klxo30",
-          "embedUrl": "https://www.mp4upload.com/embed-id0nh7klxo30.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "New Episode Episode 9",
-      "duration": "24m",
-      "synopsis": "Psyren — New Episode Episode 9",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/658/1647298.jpg",
-      "url": "https://www.mp4upload.com/embed-bol2hqt093ih.html",
-      "embedUrl": "https://www.mp4upload.com/embed-bol2hqt093ih.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bol2hqt093ih",
-          "embedUrl": "https://www.mp4upload.com/embed-bol2hqt093ih.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Episode 10",
-      "duration": "24m",
-      "synopsis": "Psyren — Episode 10.",
-      "thumbnail": "https://a3.mp4upload.com/i/03216/a9fphwnkfp3e.jpg",
-      "url": "https://www.mp4upload.com/embed-a9fphwnkfp3e.html",
-      "embedUrl": "https://www.mp4upload.com/embed-a9fphwnkfp3e.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/a9fphwnkfp3e",
-          "embedUrl": "https://www.mp4upload.com/embed-a9fphwnkfp3e.html"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwbyYiUkPyZdcxpRKvXJyWgaAHE2dbVYTILbmXjI4NYFmHFtp7RfYUC4AdrdRq3qkKsnIzRptsletkthQUROgbQKsWXaov70P4xV9OKsUFM1B7Rzx6IF4eInISQuAWHbk4lDDKt",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwbyYiUkPyZdcxpRKvXJyWgaAHE2dbVYTILbmXjI4NYFmHFtp7RfYUC4AdrdRq3qkKsnIzRptsletkthQUROgbQKsWXaov70P4xV9OKsUFM1B7Rzx6IF4eInISQuAWHbk4lDDKt"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Wow",
+   "duration": "24m",
+   "synopsis": "Permainan Psyren dimulai. Ageha harus melindungi Amamiya di dunia yang dikuasai monster.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qeu2JR5tDNq8tK82VkHhjIQPsrc.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf1cf317-9e8f-490b-97f5-aa43bd493f62%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf1cf317-9e8f-490b-97f5-aa43bd493f62%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/cf1cf317-9e8f-490b-97f5-aa43bd493f62/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf1cf317-9e8f-490b-97f5-aa43bd493f62%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7s9rmoxf4ybl",
+     "embedUrl": "https://www.mp4upload.com/embed-7s9rmoxf4ybl.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx6Idc3i_nqvc1uDQIrhOxyP94tm4HlnRVk9xKnwM9I30Y4vc0NFWYqrVDgwnVzQ5DdAjc6drpOzTrvTlQc70eMwHUZ9zaEGkY_s9MEQhPZD2lLF6Otw5JnpltUKIUWO-ljEKno",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx6Idc3i_nqvc1uDQIrhOxyP94tm4HlnRVk9xKnwM9I30Y4vc0NFWYqrVDgwnVzQ5DdAjc6drpOzTrvTlQc70eMwHUZ9zaEGkY_s9MEQhPZD2lLF6Otw5JnpltUKIUWO-ljEKno"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "PSI",
+   "duration": "24m",
+   "synopsis": "Ageha dan teman-temannya berakhir dalam permainan kematian. Saat menuju garis finis, sebelum mereka berhasil mencapai tempat aman, monster jahat yang disebut Tabu muncul di hadapan mereka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/dwbx24j019r1trCqZZX0aCt8P6S.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe9fea191-8ccd-4368-ac62-0b9c7c47db2d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe9fea191-8ccd-4368-ac62-0b9c7c47db2d%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/e9fea191-8ccd-4368-ac62-0b9c7c47db2d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe9fea191-8ccd-4368-ac62-0b9c7c47db2d%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zc0c5z7bdx5s",
+     "embedUrl": "https://www.mp4upload.com/embed-zc0c5z7bdx5s.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzN7Yx39t5sHnySU0u_ELw3foUVWPY5gJBzzZyM8mmIxd9FbQBUs0ULUOOB9R1lLy9ISRiDA8_6RTI_lEu6mBDQB9EJ9cqeJiHONVV1cg9gt9F1kQ5rVS0e1IWtuDzWvdrrTE8",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzN7Yx39t5sHnySU0u_ELw3foUVWPY5gJBzzZyM8mmIxd9FbQBUs0ULUOOB9R1lLy9ISRiDA8_6RTI_lEu6mBDQB9EJ9cqeJiHONVV1cg9gt9F1kQ5rVS0e1IWtuDzWvdrrTE8"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "4 Psyren Episode 4 Subtitle Indonesia Sub October 31, 2026",
+   "duration": "24m",
+   "synopsis": "Psyren — 4 Psyren Episode 4 Subtitle Indonesia Sub October 31, 2026",
+   "thumbnail": "https://i3.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375999-4049-160405.jpg?resize=247,350",
+   "url": "https://www.mp4upload.com/embed-vbpi3ta2ea07.html",
+   "embedUrl": "https://www.mp4upload.com/embed-vbpi3ta2ea07.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vbpi3ta2ea07",
+     "embedUrl": "https://www.mp4upload.com/embed-vbpi3ta2ea07.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxJbnO6RNxYX81kLFQDMuJGJ2WOY6jOxrJt4zwg_c0fkYMMdC1Ojj6lViDxcXSTAWazZ32Z7e66OQU9rCOseTUlAjZJQGpaSyoYJ4W1AUFBFVEYvpmAhNfMSTBy3KCSXGvy1Tc",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxJbnO6RNxYX81kLFQDMuJGJ2WOY6jOxrJt4zwg_c0fkYMMdC1Ojj6lViDxcXSTAWazZ32Z7e66OQU9rCOseTUlAjZJQGpaSyoYJ4W1AUFBFVEYvpmAhNfMSTBy3KCSXGvy1Tc"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "5 Psyren Episode 5 Subtitle Indonesia Sub November 9, 2026",
+   "duration": "24m",
+   "synopsis": "Psyren — 5 Psyren Episode 5 Subtitle Indonesia Sub November 9, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/650/1626250.jpg",
+   "url": "https://www.mp4upload.com/embed-la0wyf9p1osw.html",
+   "embedUrl": "https://www.mp4upload.com/embed-la0wyf9p1osw.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/la0wyf9p1osw",
+     "embedUrl": "https://www.mp4upload.com/embed-la0wyf9p1osw.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxPnZXSD47J_P8hl_oTQCzePYpyhoNaCjBKjTLogMJJkHFwCnLOxvSoqoGv6o9mj8u7skMsQsIKxpXXVGK9akF0Aa-bPY8u4kArL65tYyliJSgRToZMgnh_xub9qIOd17mZCI1m",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxPnZXSD47J_P8hl_oTQCzePYpyhoNaCjBKjTLogMJJkHFwCnLOxvSoqoGv6o9mj8u7skMsQsIKxpXXVGK9akF0Aa-bPY8u4kArL65tYyliJSgRToZMgnh_xub9qIOd17mZCI1m"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "6 Psyren Episode 6 Subtitle Indonesia Sub November 16, 2026",
+   "duration": "24m",
+   "synopsis": "Psyren — 6 Psyren Episode 6 Subtitle Indonesia Sub November 16, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/651/1629512.jpg",
+   "url": "https://www.mp4upload.com/embed-idwh2vm6axfd.html",
+   "embedUrl": "https://www.mp4upload.com/embed-idwh2vm6axfd.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/idwh2vm6axfd",
+     "embedUrl": "https://www.mp4upload.com/embed-idwh2vm6axfd.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwUsW97re84CX7V3wTnLAMPGnKDyjoBr0QK-BonhQ4J5q7Lw1WU10A4hkwLAqsZJV4rH5XrDXLcL8PPxxuAqji757Er49GWjiigWCIOurE72f2irKRQdWk219SKZen9aOkfUtTD",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwUsW97re84CX7V3wTnLAMPGnKDyjoBr0QK-BonhQ4J5q7Lw1WU10A4hkwLAqsZJV4rH5XrDXLcL8PPxxuAqji757Er49GWjiigWCIOurE72f2irKRQdWk219SKZen9aOkfUtTD"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "7 Psyren Episode 7 Subtitle Indonesia Sub November 23, 2026",
+   "duration": "24m",
+   "synopsis": "Psyren — 7 Psyren Episode 7 Subtitle Indonesia Sub November 23, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/656/1640648.jpg",
+   "url": "https://www.mp4upload.com/embed-5rp322m2ekev.html",
+   "embedUrl": "https://www.mp4upload.com/embed-5rp322m2ekev.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5rp322m2ekev",
+     "embedUrl": "https://www.mp4upload.com/embed-5rp322m2ekev.html"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "8 Psyren Episode 8 Subtitle Indonesia Sub December 7, 2026",
+   "duration": "24m",
+   "synopsis": "Psyren — 8 Psyren Episode 8 Subtitle Indonesia Sub December 7, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/657/1644794.jpg",
+   "url": "https://www.mp4upload.com/embed-id0nh7klxo30.html",
+   "embedUrl": "https://www.mp4upload.com/embed-id0nh7klxo30.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/id0nh7klxo30",
+     "embedUrl": "https://www.mp4upload.com/embed-id0nh7klxo30.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "New Episode Episode 9",
+   "duration": "24m",
+   "synopsis": "Psyren — New Episode Episode 9",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/658/1647298.jpg",
+   "url": "https://www.mp4upload.com/embed-bol2hqt093ih.html",
+   "embedUrl": "https://www.mp4upload.com/embed-bol2hqt093ih.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bol2hqt093ih",
+     "embedUrl": "https://www.mp4upload.com/embed-bol2hqt093ih.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Episode 10",
+   "duration": "24m",
+   "synopsis": "Psyren — Episode 10.",
+   "thumbnail": "https://a3.mp4upload.com/i/03216/a9fphwnkfp3e.jpg",
+   "url": "https://www.mp4upload.com/embed-a9fphwnkfp3e.html",
+   "embedUrl": "https://www.mp4upload.com/embed-a9fphwnkfp3e.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/a9fphwnkfp3e",
+     "embedUrl": "https://www.mp4upload.com/embed-a9fphwnkfp3e.html"
+    }
+   ]
+  }
+ ]
 }

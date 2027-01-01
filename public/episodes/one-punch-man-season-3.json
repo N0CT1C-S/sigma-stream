@@ -1,516 +1,499 @@
 {
-  "id": "one-punch-man-season-3",
-  "title": "One Punch Man Season 3",
-  "total": 13,
-  "episodes": [
+ "id": "one-punch-man-season-3",
+ "title": "One Punch Man Season 3",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Rapat Strategi",
+   "duration": "24m",
+   "synopsis": "Para pahlawan merencanakan penyelamatan seorang anak yang diculik monster, sementara Garou terbangun jauh di bawah tanah.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/vcyxcIh8GeQBFaFlyDxhbEMB2Ta.jpg",
+   "url": "https://www.mp4upload.com/embed-hgxm0bnsfcri.html",
+   "embedUrl": "https://www.mp4upload.com/embed-hgxm0bnsfcri.html",
+   "servers": [
     {
-      "number": 1.0,
-      "title": "Rapat Strategi",
-      "duration": "24m",
-      "synopsis": "Para pahlawan merencanakan penyelamatan seorang anak yang diculik monster, sementara Garou terbangun jauh di bawah tanah.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/vcyxcIh8GeQBFaFlyDxhbEMB2Ta.jpg",
-      "url": "https://www.mp4upload.com/embed-hgxm0bnsfcri.html",
-      "embedUrl": "https://www.mp4upload.com/embed-hgxm0bnsfcri.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/36d9-1760291138822.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/36d9-1760291138822.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/hgxm0bnsfcri",
-          "embedUrl": "https://www.mp4upload.com/embed-hgxm0bnsfcri.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/wcm3xo4hx75j",
-          "embedUrl": "https://www.mp4upload.com/embed-wcm3xo4hx75j.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/x4c1rew3q7p3",
-          "embedUrl": "https://www.mp4upload.com/embed-x4c1rew3q7p3.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwyuF7Dod5yc7ADrRrCtZg2yUEU3-kFJ6Vk_6uPH-ZUlgnaiM1GpWGK0VEXrxhLyr-eXhbVguAchV8I2_AD8m8fy3HD9lncD1ECAUZk7KefyHGlkL5DS_muuwN6ibCPZuPYc38",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwyuF7Dod5yc7ADrRrCtZg2yUEU3-kFJ6Vk_6uPH-ZUlgnaiM1GpWGK0VEXrxhLyr-eXhbVguAchV8I2_AD8m8fy3HD9lncD1ECAUZk7KefyHGlkL5DS_muuwN6ibCPZuPYc38"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/36d9-1760291138822.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/36d9-1760291138822.mp4"
     },
     {
-      "number": 2.0,
-      "title": "Ciri-ciri Monster",
-      "duration": "24m",
-      "synopsis": "Dalam perjalanannya berburu pahlawan, Garou makan dan berlari di sebuah restoran, namun dikejar oleh Saitama.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/eCY9QrCeDElIPruX90uROhbhSRi.jpg",
-      "url": "https://www.mp4upload.com/embed-w92vsbsuzded.html",
-      "embedUrl": "https://www.mp4upload.com/embed-w92vsbsuzded.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/3ef1-1760891243139.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/3ef1-1760891243139.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/w92vsbsuzded",
-          "embedUrl": "https://www.mp4upload.com/embed-w92vsbsuzded.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/byuxm9m1m600",
-          "embedUrl": "https://www.mp4upload.com/embed-byuxm9m1m600.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/9rk896bveo00",
-          "embedUrl": "https://www.mp4upload.com/embed-9rk896bveo00.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzrYELHgU6yORD9dZCDqUYYVRrBCFyN6tpXWFJBw2_aC-xDc3J_BASL5i76s3u635FnQZSinLfD9fCQrK7Tv-HfyB_RUov2ggjfDTzQhDW8S-4AAdN3G82YtVLrgAA5apTARjPR",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzrYELHgU6yORD9dZCDqUYYVRrBCFyN6tpXWFJBw2_aC-xDc3J_BASL5i76s3u635FnQZSinLfD9fCQrK7Tv-HfyB_RUov2ggjfDTzQhDW8S-4AAdN3G82YtVLrgAA5apTARjPR"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/hgxm0bnsfcri",
+     "embedUrl": "https://www.mp4upload.com/embed-hgxm0bnsfcri.html"
     },
     {
-      "number": 3.0,
-      "title": "Batas Organisme",
-      "duration": "24m",
-      "synopsis": "Garou melawan Dewa Serangga dan Raja Ripper, sementara Tareo diculik. Dr Kuseno mengunjungi Saitama.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/fibP3gymhfGFGpQSl4ShKKiwjy6.jpg",
-      "url": "https://www.mp4upload.com/embed-v32xd22vhex0.html",
-      "embedUrl": "https://www.mp4upload.com/embed-v32xd22vhex0.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/5ec1-1761324636512.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/5ec1-1761324636512.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/v32xd22vhex0",
-          "embedUrl": "https://www.mp4upload.com/embed-v32xd22vhex0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/xc8havlchus8",
-          "embedUrl": "https://www.mp4upload.com/embed-xc8havlchus8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/xylm8l3x8ycj",
-          "embedUrl": "https://www.mp4upload.com/embed-xylm8l3x8ycj.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyTF3s-V3mPNApyteF7rAzLwvIm0bJr7sW-GIvk6x88cwqw7lEZuEBeCTQaydhJQmLtTt4jmHasuoFkTh4fFrF06Lbmgh-Pv0hBRNyGcyMtK9hw4gNQitT9lgYTQcnI7afXH8yM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyTF3s-V3mPNApyteF7rAzLwvIm0bJr7sW-GIvk6x88cwqw7lEZuEBeCTQaydhJQmLtTt4jmHasuoFkTh4fFrF06Lbmgh-Pv0hBRNyGcyMtK9hw4gNQitT9lgYTQcnI7afXH8yM"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/wcm3xo4hx75j",
+     "embedUrl": "https://www.mp4upload.com/embed-wcm3xo4hx75j.html"
     },
     {
-      "number": 4.0,
-      "title": "Sinyal Serangan Balik",
-      "duration": "24m",
-      "synopsis": "Para pahlawan bersiap untuk bertempur tanpa Silverfang dan Genos. Garou menyerang Asosiasi Monster.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/igc9g4lPXA9LfJJq6ljMzZZBTr8.jpg",
-      "url": "https://www.mp4upload.com/embed-8jjz78tyajk5.html",
-      "embedUrl": "https://www.mp4upload.com/embed-8jjz78tyajk5.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/8cbf-1762099624450.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/8cbf-1762099624450.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/8jjz78tyajk5",
-          "embedUrl": "https://www.mp4upload.com/embed-8jjz78tyajk5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/qowj60u3n7pd",
-          "embedUrl": "https://www.mp4upload.com/embed-qowj60u3n7pd.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/rh5nbou07yar",
-          "embedUrl": "https://www.mp4upload.com/embed-rh5nbou07yar.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzn2v8NIuXEn4K2DAR1tg2Q8_drqUQFZKTenvgay20uZaZ2SXS7pyX-bFtBYmWqwjJtaGEUPMjoNprai0oREwrSa9yIUr5TYGphMKd_Vf_DQ7TjGIXSM_YSkNqSAt3CStGYzbW-",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzn2v8NIuXEn4K2DAR1tg2Q8_drqUQFZKTenvgay20uZaZ2SXS7pyX-bFtBYmWqwjJtaGEUPMjoNprai0oREwrSa9yIUr5TYGphMKd_Vf_DQ7TjGIXSM_YSkNqSAt3CStGYzbW-"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/x4c1rew3q7p3",
+     "embedUrl": "https://www.mp4upload.com/embed-x4c1rew3q7p3.html"
     },
     {
-      "number": 5.0,
-      "title": "Raja Monster",
-      "duration": "24m",
-      "synopsis": "Garou menyelamatkan Tareo tetapi diserang oleh Pochi yang Tumbuh Besar, jatuh ke tangan Orochi dan Gyoro-Gyoro.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/wH70Brocp4BYrGeXmIUkbm2JrU9.jpg",
-      "url": "https://www.mp4upload.com/embed-d8kcuhvblal5.html",
-      "embedUrl": "https://www.mp4upload.com/embed-d8kcuhvblal5.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/19f1-1762836826122.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/19f1-1762836826122.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/d8kcuhvblal5",
-          "embedUrl": "https://www.mp4upload.com/embed-d8kcuhvblal5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/5p3hl66iawm9",
-          "embedUrl": "https://www.mp4upload.com/embed-5p3hl66iawm9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/tfkwzczr9p14",
-          "embedUrl": "https://www.mp4upload.com/embed-tfkwzczr9p14.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxmh9joK1a2cL65zyQ0Zn45pXTGTxL7YnonOqsC0qOUe7HxM_dzMUZEZ04IjExERdyANCsK0jHC2e-fG9ug5uTUBwEXPpe3elcZhjwTjz9ixrz94GpdNSMfJZp6CyEoJyxbLOw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxmh9joK1a2cL65zyQ0Zn45pXTGTxL7YnonOqsC0qOUe7HxM_dzMUZEZ04IjExERdyANCsK0jHC2e-fG9ug5uTUBwEXPpe3elcZhjwTjz9ixrz94GpdNSMfJZp6CyEoJyxbLOw"
-        }
-      ]
-    },
-    {
-      "number": 6.0,
-      "title": "Pahlawan Beraneka Ragam",
-      "duration": "24m",
-      "synopsis": "Pahlawan Kelas-S merencanakan serangan Asosiasi Monster, tetapi Amai Mask datang dan bentrok dengan mereka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/kKSF9IqTMWdm4sGKCk47Lmt7UCl.jpg",
-      "url": "https://www.mp4upload.com/embed-9f9zjuwmi5bt.html",
-      "embedUrl": "https://www.mp4upload.com/embed-9f9zjuwmi5bt.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/1585-1763311080990.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/1585-1763311080990.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/9f9zjuwmi5bt",
-          "embedUrl": "https://www.mp4upload.com/embed-9f9zjuwmi5bt.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/u15a53vzjxx9",
-          "embedUrl": "https://www.mp4upload.com/embed-u15a53vzjxx9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/zrqjc1qy0zaa",
-          "embedUrl": "https://www.mp4upload.com/embed-zrqjc1qy0zaa.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyuEpaOiv_J8bBbxDOo_5m6BhIOb5OPGaXFVPAchtxfG-NsG-17IeQAqveFEi6v7UcaKHHBa9AFlbOiZGeyMixYfS_VacmG-vTypCWvRkt0bjcCtlXNzSzomux8uxZktiuuXC8",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyuEpaOiv_J8bBbxDOo_5m6BhIOb5OPGaXFVPAchtxfG-NsG-17IeQAqveFEi6v7UcaKHHBa9AFlbOiZGeyMixYfS_VacmG-vTypCWvRkt0bjcCtlXNzSzomux8uxZktiuuXC8"
-        }
-      ]
-    },
-    {
-      "number": 7.0,
-      "title": "Serangan balik",
-      "duration": "24m",
-      "synopsis": "Pahlawan tiba di Kota Z tetapi menghadapi penyergapan monster. Kelas A membantu sementara Gyoro-Gyoro menyaksikan pertarungan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/6nLWHeOz01N71TSoYqmzyYNBbxg.jpg",
-      "url": "https://www.mp4upload.com/embed-gew6brrm1rf1.html",
-      "embedUrl": "https://www.mp4upload.com/embed-gew6brrm1rf1.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/27fd-1763916019165.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/27fd-1763916019165.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/gew6brrm1rf1",
-          "embedUrl": "https://www.mp4upload.com/embed-gew6brrm1rf1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/j4dzxnfiuama",
-          "embedUrl": "https://www.mp4upload.com/embed-j4dzxnfiuama.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/3buh4y3qvggy",
-          "embedUrl": "https://www.mp4upload.com/embed-3buh4y3qvggy.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzXaISfgdz5tbEs-IYskDjYTgyNIiVu8N0Qkg-TLMxeMDHl-c7W1JrfOOOMaN87o7xY5JpjV0e48wPx-l7jlhRc1E0E10V03OsDL1iLhFffmHOVibgQksmuJFpSNyqCm_UHH2C7",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzXaISfgdz5tbEs-IYskDjYTgyNIiVu8N0Qkg-TLMxeMDHl-c7W1JrfOOOMaN87o7xY5JpjV0e48wPx-l7jlhRc1E0E10V03OsDL1iLhFffmHOVibgQksmuJFpSNyqCm_UHH2C7"
-        }
-      ]
-    },
-    {
-      "number": 8.0,
-      "title": "Kisah Ninja",
-      "duration": "24m",
-      "synopsis": "Tempest Wind dan Hellfire Flame, yang dulunya ninja tetapi sekarang menjadi monster, bertarung dengan Flashy Flash.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/3vCNftYMhm5kBCpp4InjgKkYVV1.jpg",
-      "url": "https://www.mp4upload.com/embed-pj8fanureph6.html",
-      "embedUrl": "https://www.mp4upload.com/embed-pj8fanureph6.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/b2b4-1764519024068.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/b2b4-1764519024068.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/pj8fanureph6",
-          "embedUrl": "https://www.mp4upload.com/embed-pj8fanureph6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/6bxi9mojcvhu",
-          "embedUrl": "https://www.mp4upload.com/embed-6bxi9mojcvhu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/s734xxayrq7l",
-          "embedUrl": "https://www.mp4upload.com/embed-s734xxayrq7l.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzvskBJnOp7aHE4KnMhmgs2igbtcE4Ahqt5jCNkHUEr0Qq_LBDpzB3hoHbHmCykZX1e3m0lsCdHHjI_AD9lFC04vPUfirfnc1Ex30PkHwm-9m4BFlByWwU2yvSUk2t-GmkV",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzvskBJnOp7aHE4KnMhmgs2igbtcE4Ahqt5jCNkHUEr0Qq_LBDpzB3hoHbHmCykZX1e3m0lsCdHHjI_AD9lFC04vPUfirfnc1Ex30PkHwm-9m4BFlByWwU2yvSUk2t-GmkV"
-        }
-      ]
-    },
-    {
-      "number": 9.0,
-      "title": "Anak Pemberani",
-      "duration": "24m",
-      "synopsis": "Kaisar Anak menemukan Waganma dan menghadapi Manusia Phoenix, menggunakan senjata pamungkasnya untuk melindunginya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5MlU6IV9rJFKXLdi8psKHmIVqLP.jpg",
-      "url": "https://www.mp4upload.com/embed-vbvpz9z13915.html",
-      "embedUrl": "https://www.mp4upload.com/embed-vbvpz9z13915.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/f745-1765131283721.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/f745-1765131283721.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/vbvpz9z13915",
-          "embedUrl": "https://www.mp4upload.com/embed-vbvpz9z13915.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/asqyrif5cf5e",
-          "embedUrl": "https://www.mp4upload.com/embed-asqyrif5cf5e.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/mmjerww6ytat",
-          "embedUrl": "https://www.mp4upload.com/embed-mmjerww6ytat.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwxYxdQn9GTm46_4s44PvUJWhXtQ4qUE9kRctvBwVV585Jdd8nxUy7nIRSz_5a0qD6R3m9qKa7okbAwbZcWTKQAa0GpoYbZRX-56XjZFyTfnnxh6ML7IvY_1SdiS5Xor-cm1oE",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwxYxdQn9GTm46_4s44PvUJWhXtQ4qUE9kRctvBwVV585Jdd8nxUy7nIRSz_5a0qD6R3m9qKa7okbAwbZcWTKQAa0GpoYbZRX-56XjZFyTfnnxh6ML7IvY_1SdiS5Xor-cm1oE"
-        }
-      ]
-    },
-    {
-      "number": 10.0,
-      "title": "Pertumpahan Darah Abadi",
-      "duration": "24m",
-      "synopsis": "Zombieman menghadapi Vampir, keturunan garis keturunan supernatural, dalam pertarungan brutal dan mematikan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ams5FvPo8vlbf7L76A9xcFMa91K.jpg",
-      "url": "https://www.mp4upload.com/embed-lnjd0z48acwa.html",
-      "embedUrl": "https://www.mp4upload.com/embed-lnjd0z48acwa.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/1379-1765822421087.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/1379-1765822421087.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/lnjd0z48acwa",
-          "embedUrl": "https://www.mp4upload.com/embed-lnjd0z48acwa.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/b59wela0plgc",
-          "embedUrl": "https://www.mp4upload.com/embed-b59wela0plgc.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/lppj0pyfucjb",
-          "embedUrl": "https://www.mp4upload.com/embed-lppj0pyfucjb.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw3geh7X9urEwpCNzDTT2fm_duFOIhSQk4ktxmdBp7WkLSSFlf7OgD9UzBPtUcEeKqfNrQoHdmllknjqcRk5nEHQMYgXEmokbIR9nXXuk4Zq7VHh63ttGBLLBYWfuZJ6frOEe_H",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw3geh7X9urEwpCNzDTT2fm_duFOIhSQk4ktxmdBp7WkLSSFlf7OgD9UzBPtUcEeKqfNrQoHdmllknjqcRk5nEHQMYgXEmokbIR9nXXuk4Zq7VHh63ttGBLLBYWfuZJ6frOEe_H"
-        }
-      ]
-    },
-    {
-      "number": 11.0,
-      "title": "Naga Teratas",
-      "duration": "24m",
-      "synopsis": "Kaisar Anak menyelamatkan Waganma. Para pahlawan menghadapi monster Naga tingkat ancaman dalam pertarungan mematikan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/iKDIfRto3cb6hgWvhdsNp7bxEKk.jpg",
-      "url": "https://www.mp4upload.com/embed-u839k7st2arh.html",
-      "embedUrl": "https://www.mp4upload.com/embed-u839k7st2arh.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/a139-1766341339961.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/a139-1766341339961.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/u839k7st2arh",
-          "embedUrl": "https://www.mp4upload.com/embed-u839k7st2arh.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/je8um895q6lw",
-          "embedUrl": "https://www.mp4upload.com/embed-je8um895q6lw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/h0zed4tsh30z",
-          "embedUrl": "https://www.mp4upload.com/embed-h0zed4tsh30z.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx2XDvNNUe-kl2zyorIxeUYd5KM7esV-F7Eaioj2Ooja9Td0ChXOvGJ4Txaa-8V8orD0LYGgq7xggJKdTOfdPzTaSNf4jJRfhoHPog1KluxLFXEYttxr-kIvW_LXudccX5aiNy6",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx2XDvNNUe-kl2zyorIxeUYd5KM7esV-F7Eaioj2Ooja9Td0ChXOvGJ4Txaa-8V8orD0LYGgq7xggJKdTOfdPzTaSNf4jJRfhoHPog1KluxLFXEYttxr-kIvW_LXudccX5aiNy6"
-        }
-      ]
-    },
-    {
-      "number": 12.0,
-      "title": "Bentuk Kehidupan Tertinggi",
-      "duration": "24m",
-      "synopsis": "Para pahlawan bertarung melawan monster sementara Tornado Mengerikan menghadapi Gyoro-Gyoro. Orochi muncul di hadapan Saitama.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/3CkzWbeQUXTxfIbNghEOZBfOhPY.jpg",
-      "url": "https://www.mp4upload.com/embed-powtxnafi2fu.html",
-      "embedUrl": "https://www.mp4upload.com/embed-powtxnafi2fu.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/ceef-1766946031561.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/ceef-1766946031561.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/powtxnafi2fu",
-          "embedUrl": "https://www.mp4upload.com/embed-powtxnafi2fu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/8dxy1lj640mt",
-          "embedUrl": "https://www.mp4upload.com/embed-8dxy1lj640mt.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/wcz6whg13njf",
-          "embedUrl": "https://www.mp4upload.com/embed-wcz6whg13njf.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxq32FbWLZ9gFLmabR8b1HSNK7h3FUs-Rl77lY4i9ZaXHLM3EN-dmPhPmEkGPXBNXd4eVTOugPpQvj-tJ5hQ6oKzjM-VyMd1N_buj3JhWNM3vifEmtHZuPNLy-ZwWxmlylHa6Y",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxq32FbWLZ9gFLmabR8b1HSNK7h3FUs-Rl77lY4i9ZaXHLM3EN-dmPhPmEkGPXBNXd4eVTOugPpQvj-tJ5hQ6oKzjM-VyMd1N_buj3JhWNM3vifEmtHZuPNLy-ZwWxmlylHa6Y"
-        }
-      ]
-    },
-    {
-      "number": 13.0,
-      "title": "13 Black Clover 2nd Season Episode 13 Subtitle Indonesia Sub December 26, 2026",
-      "duration": "24m",
-      "synopsis": "One Punch Man Season 3 — 13 Black Clover 2nd Season Episode 13 Subtitle Indonesia Sub December 26, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204747-INMrngH10Kwq.png",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv"
-        }
-      ]
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwyuF7Dod5yc7ADrRrCtZg2yUEU3-kFJ6Vk_6uPH-ZUlgnaiM1GpWGK0VEXrxhLyr-eXhbVguAchV8I2_AD8m8fy3HD9lncD1ECAUZk7KefyHGlkL5DS_muuwN6ibCPZuPYc38",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwyuF7Dod5yc7ADrRrCtZg2yUEU3-kFJ6Vk_6uPH-ZUlgnaiM1GpWGK0VEXrxhLyr-eXhbVguAchV8I2_AD8m8fy3HD9lncD1ECAUZk7KefyHGlkL5DS_muuwN6ibCPZuPYc38"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Ciri-ciri Monster",
+   "duration": "24m",
+   "synopsis": "Dalam perjalanannya berburu pahlawan, Garou makan dan berlari di sebuah restoran, namun dikejar oleh Saitama.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/eCY9QrCeDElIPruX90uROhbhSRi.jpg",
+   "url": "https://www.mp4upload.com/embed-w92vsbsuzded.html",
+   "embedUrl": "https://www.mp4upload.com/embed-w92vsbsuzded.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/3ef1-1760891243139.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/3ef1-1760891243139.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/w92vsbsuzded",
+     "embedUrl": "https://www.mp4upload.com/embed-w92vsbsuzded.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/byuxm9m1m600",
+     "embedUrl": "https://www.mp4upload.com/embed-byuxm9m1m600.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/9rk896bveo00",
+     "embedUrl": "https://www.mp4upload.com/embed-9rk896bveo00.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzrYELHgU6yORD9dZCDqUYYVRrBCFyN6tpXWFJBw2_aC-xDc3J_BASL5i76s3u635FnQZSinLfD9fCQrK7Tv-HfyB_RUov2ggjfDTzQhDW8S-4AAdN3G82YtVLrgAA5apTARjPR",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzrYELHgU6yORD9dZCDqUYYVRrBCFyN6tpXWFJBw2_aC-xDc3J_BASL5i76s3u635FnQZSinLfD9fCQrK7Tv-HfyB_RUov2ggjfDTzQhDW8S-4AAdN3G82YtVLrgAA5apTARjPR"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Batas Organisme",
+   "duration": "24m",
+   "synopsis": "Garou melawan Dewa Serangga dan Raja Ripper, sementara Tareo diculik. Dr Kuseno mengunjungi Saitama.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/fibP3gymhfGFGpQSl4ShKKiwjy6.jpg",
+   "url": "https://www.mp4upload.com/embed-v32xd22vhex0.html",
+   "embedUrl": "https://www.mp4upload.com/embed-v32xd22vhex0.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/5ec1-1761324636512.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/5ec1-1761324636512.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/v32xd22vhex0",
+     "embedUrl": "https://www.mp4upload.com/embed-v32xd22vhex0.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/xc8havlchus8",
+     "embedUrl": "https://www.mp4upload.com/embed-xc8havlchus8.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/xylm8l3x8ycj",
+     "embedUrl": "https://www.mp4upload.com/embed-xylm8l3x8ycj.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyTF3s-V3mPNApyteF7rAzLwvIm0bJr7sW-GIvk6x88cwqw7lEZuEBeCTQaydhJQmLtTt4jmHasuoFkTh4fFrF06Lbmgh-Pv0hBRNyGcyMtK9hw4gNQitT9lgYTQcnI7afXH8yM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyTF3s-V3mPNApyteF7rAzLwvIm0bJr7sW-GIvk6x88cwqw7lEZuEBeCTQaydhJQmLtTt4jmHasuoFkTh4fFrF06Lbmgh-Pv0hBRNyGcyMtK9hw4gNQitT9lgYTQcnI7afXH8yM"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Sinyal Serangan Balik",
+   "duration": "24m",
+   "synopsis": "Para pahlawan bersiap untuk bertempur tanpa Silverfang dan Genos. Garou menyerang Asosiasi Monster.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/igc9g4lPXA9LfJJq6ljMzZZBTr8.jpg",
+   "url": "https://www.mp4upload.com/embed-8jjz78tyajk5.html",
+   "embedUrl": "https://www.mp4upload.com/embed-8jjz78tyajk5.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/8cbf-1762099624450.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/8cbf-1762099624450.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/8jjz78tyajk5",
+     "embedUrl": "https://www.mp4upload.com/embed-8jjz78tyajk5.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/qowj60u3n7pd",
+     "embedUrl": "https://www.mp4upload.com/embed-qowj60u3n7pd.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/rh5nbou07yar",
+     "embedUrl": "https://www.mp4upload.com/embed-rh5nbou07yar.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzn2v8NIuXEn4K2DAR1tg2Q8_drqUQFZKTenvgay20uZaZ2SXS7pyX-bFtBYmWqwjJtaGEUPMjoNprai0oREwrSa9yIUr5TYGphMKd_Vf_DQ7TjGIXSM_YSkNqSAt3CStGYzbW-",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzn2v8NIuXEn4K2DAR1tg2Q8_drqUQFZKTenvgay20uZaZ2SXS7pyX-bFtBYmWqwjJtaGEUPMjoNprai0oREwrSa9yIUr5TYGphMKd_Vf_DQ7TjGIXSM_YSkNqSAt3CStGYzbW-"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Raja Monster",
+   "duration": "24m",
+   "synopsis": "Garou menyelamatkan Tareo tetapi diserang oleh Pochi yang Tumbuh Besar, jatuh ke tangan Orochi dan Gyoro-Gyoro.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/wH70Brocp4BYrGeXmIUkbm2JrU9.jpg",
+   "url": "https://www.mp4upload.com/embed-d8kcuhvblal5.html",
+   "embedUrl": "https://www.mp4upload.com/embed-d8kcuhvblal5.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/19f1-1762836826122.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/19f1-1762836826122.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/d8kcuhvblal5",
+     "embedUrl": "https://www.mp4upload.com/embed-d8kcuhvblal5.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/5p3hl66iawm9",
+     "embedUrl": "https://www.mp4upload.com/embed-5p3hl66iawm9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/tfkwzczr9p14",
+     "embedUrl": "https://www.mp4upload.com/embed-tfkwzczr9p14.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxmh9joK1a2cL65zyQ0Zn45pXTGTxL7YnonOqsC0qOUe7HxM_dzMUZEZ04IjExERdyANCsK0jHC2e-fG9ug5uTUBwEXPpe3elcZhjwTjz9ixrz94GpdNSMfJZp6CyEoJyxbLOw",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxmh9joK1a2cL65zyQ0Zn45pXTGTxL7YnonOqsC0qOUe7HxM_dzMUZEZ04IjExERdyANCsK0jHC2e-fG9ug5uTUBwEXPpe3elcZhjwTjz9ixrz94GpdNSMfJZp6CyEoJyxbLOw"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Pahlawan Beraneka Ragam",
+   "duration": "24m",
+   "synopsis": "Pahlawan Kelas-S merencanakan serangan Asosiasi Monster, tetapi Amai Mask datang dan bentrok dengan mereka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/kKSF9IqTMWdm4sGKCk47Lmt7UCl.jpg",
+   "url": "https://www.mp4upload.com/embed-9f9zjuwmi5bt.html",
+   "embedUrl": "https://www.mp4upload.com/embed-9f9zjuwmi5bt.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/1585-1763311080990.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/1585-1763311080990.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/9f9zjuwmi5bt",
+     "embedUrl": "https://www.mp4upload.com/embed-9f9zjuwmi5bt.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/u15a53vzjxx9",
+     "embedUrl": "https://www.mp4upload.com/embed-u15a53vzjxx9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/zrqjc1qy0zaa",
+     "embedUrl": "https://www.mp4upload.com/embed-zrqjc1qy0zaa.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyuEpaOiv_J8bBbxDOo_5m6BhIOb5OPGaXFVPAchtxfG-NsG-17IeQAqveFEi6v7UcaKHHBa9AFlbOiZGeyMixYfS_VacmG-vTypCWvRkt0bjcCtlXNzSzomux8uxZktiuuXC8",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyuEpaOiv_J8bBbxDOo_5m6BhIOb5OPGaXFVPAchtxfG-NsG-17IeQAqveFEi6v7UcaKHHBa9AFlbOiZGeyMixYfS_VacmG-vTypCWvRkt0bjcCtlXNzSzomux8uxZktiuuXC8"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Serangan balik",
+   "duration": "24m",
+   "synopsis": "Pahlawan tiba di Kota Z tetapi menghadapi penyergapan monster. Kelas A membantu sementara Gyoro-Gyoro menyaksikan pertarungan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/6nLWHeOz01N71TSoYqmzyYNBbxg.jpg",
+   "url": "https://www.mp4upload.com/embed-gew6brrm1rf1.html",
+   "embedUrl": "https://www.mp4upload.com/embed-gew6brrm1rf1.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/27fd-1763916019165.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/27fd-1763916019165.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/gew6brrm1rf1",
+     "embedUrl": "https://www.mp4upload.com/embed-gew6brrm1rf1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/j4dzxnfiuama",
+     "embedUrl": "https://www.mp4upload.com/embed-j4dzxnfiuama.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/3buh4y3qvggy",
+     "embedUrl": "https://www.mp4upload.com/embed-3buh4y3qvggy.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzXaISfgdz5tbEs-IYskDjYTgyNIiVu8N0Qkg-TLMxeMDHl-c7W1JrfOOOMaN87o7xY5JpjV0e48wPx-l7jlhRc1E0E10V03OsDL1iLhFffmHOVibgQksmuJFpSNyqCm_UHH2C7",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzXaISfgdz5tbEs-IYskDjYTgyNIiVu8N0Qkg-TLMxeMDHl-c7W1JrfOOOMaN87o7xY5JpjV0e48wPx-l7jlhRc1E0E10V03OsDL1iLhFffmHOVibgQksmuJFpSNyqCm_UHH2C7"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Kisah Ninja",
+   "duration": "24m",
+   "synopsis": "Tempest Wind dan Hellfire Flame, yang dulunya ninja tetapi sekarang menjadi monster, bertarung dengan Flashy Flash.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/3vCNftYMhm5kBCpp4InjgKkYVV1.jpg",
+   "url": "https://www.mp4upload.com/embed-pj8fanureph6.html",
+   "embedUrl": "https://www.mp4upload.com/embed-pj8fanureph6.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/b2b4-1764519024068.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/b2b4-1764519024068.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/pj8fanureph6",
+     "embedUrl": "https://www.mp4upload.com/embed-pj8fanureph6.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/6bxi9mojcvhu",
+     "embedUrl": "https://www.mp4upload.com/embed-6bxi9mojcvhu.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/s734xxayrq7l",
+     "embedUrl": "https://www.mp4upload.com/embed-s734xxayrq7l.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzvskBJnOp7aHE4KnMhmgs2igbtcE4Ahqt5jCNkHUEr0Qq_LBDpzB3hoHbHmCykZX1e3m0lsCdHHjI_AD9lFC04vPUfirfnc1Ex30PkHwm-9m4BFlByWwU2yvSUk2t-GmkV",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzvskBJnOp7aHE4KnMhmgs2igbtcE4Ahqt5jCNkHUEr0Qq_LBDpzB3hoHbHmCykZX1e3m0lsCdHHjI_AD9lFC04vPUfirfnc1Ex30PkHwm-9m4BFlByWwU2yvSUk2t-GmkV"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Anak Pemberani",
+   "duration": "24m",
+   "synopsis": "Kaisar Anak menemukan Waganma dan menghadapi Manusia Phoenix, menggunakan senjata pamungkasnya untuk melindunginya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5MlU6IV9rJFKXLdi8psKHmIVqLP.jpg",
+   "url": "https://www.mp4upload.com/embed-vbvpz9z13915.html",
+   "embedUrl": "https://www.mp4upload.com/embed-vbvpz9z13915.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/f745-1765131283721.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/f745-1765131283721.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/vbvpz9z13915",
+     "embedUrl": "https://www.mp4upload.com/embed-vbvpz9z13915.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/asqyrif5cf5e",
+     "embedUrl": "https://www.mp4upload.com/embed-asqyrif5cf5e.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/mmjerww6ytat",
+     "embedUrl": "https://www.mp4upload.com/embed-mmjerww6ytat.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwxYxdQn9GTm46_4s44PvUJWhXtQ4qUE9kRctvBwVV585Jdd8nxUy7nIRSz_5a0qD6R3m9qKa7okbAwbZcWTKQAa0GpoYbZRX-56XjZFyTfnnxh6ML7IvY_1SdiS5Xor-cm1oE",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwxYxdQn9GTm46_4s44PvUJWhXtQ4qUE9kRctvBwVV585Jdd8nxUy7nIRSz_5a0qD6R3m9qKa7okbAwbZcWTKQAa0GpoYbZRX-56XjZFyTfnnxh6ML7IvY_1SdiS5Xor-cm1oE"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Pertumpahan Darah Abadi",
+   "duration": "24m",
+   "synopsis": "Zombieman menghadapi Vampir, keturunan garis keturunan supernatural, dalam pertarungan brutal dan mematikan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ams5FvPo8vlbf7L76A9xcFMa91K.jpg",
+   "url": "https://www.mp4upload.com/embed-lnjd0z48acwa.html",
+   "embedUrl": "https://www.mp4upload.com/embed-lnjd0z48acwa.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/1379-1765822421087.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/1379-1765822421087.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/lnjd0z48acwa",
+     "embedUrl": "https://www.mp4upload.com/embed-lnjd0z48acwa.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/b59wela0plgc",
+     "embedUrl": "https://www.mp4upload.com/embed-b59wela0plgc.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/lppj0pyfucjb",
+     "embedUrl": "https://www.mp4upload.com/embed-lppj0pyfucjb.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw3geh7X9urEwpCNzDTT2fm_duFOIhSQk4ktxmdBp7WkLSSFlf7OgD9UzBPtUcEeKqfNrQoHdmllknjqcRk5nEHQMYgXEmokbIR9nXXuk4Zq7VHh63ttGBLLBYWfuZJ6frOEe_H",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw3geh7X9urEwpCNzDTT2fm_duFOIhSQk4ktxmdBp7WkLSSFlf7OgD9UzBPtUcEeKqfNrQoHdmllknjqcRk5nEHQMYgXEmokbIR9nXXuk4Zq7VHh63ttGBLLBYWfuZJ6frOEe_H"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Naga Teratas",
+   "duration": "24m",
+   "synopsis": "Kaisar Anak menyelamatkan Waganma. Para pahlawan menghadapi monster Naga tingkat ancaman dalam pertarungan mematikan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/iKDIfRto3cb6hgWvhdsNp7bxEKk.jpg",
+   "url": "https://www.mp4upload.com/embed-u839k7st2arh.html",
+   "embedUrl": "https://www.mp4upload.com/embed-u839k7st2arh.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/a139-1766341339961.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/a139-1766341339961.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/u839k7st2arh",
+     "embedUrl": "https://www.mp4upload.com/embed-u839k7st2arh.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/je8um895q6lw",
+     "embedUrl": "https://www.mp4upload.com/embed-je8um895q6lw.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/h0zed4tsh30z",
+     "embedUrl": "https://www.mp4upload.com/embed-h0zed4tsh30z.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx2XDvNNUe-kl2zyorIxeUYd5KM7esV-F7Eaioj2Ooja9Td0ChXOvGJ4Txaa-8V8orD0LYGgq7xggJKdTOfdPzTaSNf4jJRfhoHPog1KluxLFXEYttxr-kIvW_LXudccX5aiNy6",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx2XDvNNUe-kl2zyorIxeUYd5KM7esV-F7Eaioj2Ooja9Td0ChXOvGJ4Txaa-8V8orD0LYGgq7xggJKdTOfdPzTaSNf4jJRfhoHPog1KluxLFXEYttxr-kIvW_LXudccX5aiNy6"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Bentuk Kehidupan Tertinggi",
+   "duration": "24m",
+   "synopsis": "Para pahlawan bertarung melawan monster sementara Tornado Mengerikan menghadapi Gyoro-Gyoro. Orochi muncul di hadapan Saitama.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/3CkzWbeQUXTxfIbNghEOZBfOhPY.jpg",
+   "url": "https://www.mp4upload.com/embed-powtxnafi2fu.html",
+   "embedUrl": "https://www.mp4upload.com/embed-powtxnafi2fu.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/ceef-1766946031561.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/ceef-1766946031561.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/powtxnafi2fu",
+     "embedUrl": "https://www.mp4upload.com/embed-powtxnafi2fu.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/8dxy1lj640mt",
+     "embedUrl": "https://www.mp4upload.com/embed-8dxy1lj640mt.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/wcz6whg13njf",
+     "embedUrl": "https://www.mp4upload.com/embed-wcz6whg13njf.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxq32FbWLZ9gFLmabR8b1HSNK7h3FUs-Rl77lY4i9ZaXHLM3EN-dmPhPmEkGPXBNXd4eVTOugPpQvj-tJ5hQ6oKzjM-VyMd1N_buj3JhWNM3vifEmtHZuPNLy-ZwWxmlylHa6Y",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxq32FbWLZ9gFLmabR8b1HSNK7h3FUs-Rl77lY4i9ZaXHLM3EN-dmPhPmEkGPXBNXd4eVTOugPpQvj-tJ5hQ6oKzjM-VyMd1N_buj3JhWNM3vifEmtHZuPNLy-ZwWxmlylHa6Y"
+    }
+   ]
+  }
+ ]
 }

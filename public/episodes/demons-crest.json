@@ -1,10 +1,10 @@
 {
   "id": "demons-crest",
   "title": "Demons’ Crest",
-  "total": 9,
+  "total": 10,
   "episodes": [
     {
-      "number": 1.0,
+      "number": 1,
       "title": "Gangguan",
       "duration": "25m",
       "synopsis": "Actual Magic adalah VRMMORPG fulldive pertama di dunia, dan Kelas 6-1 SD Yukihana telah diundang untuk mengujinya. Yuma, Sawa, Konken, dan Nagi membentuk pesta dan menuju ke penjara bawah tanah untuk mengalahkan bosnya. Meskipun pertarungan berakhir dengan sukses, mereka menyadari bahwa tidak ada cara untuk keluar dari permainan. Garis antara permainan dan kenyataan mulai kabur. Apa yang Yuma lihat saat dia bangun?",
@@ -23,17 +23,11 @@
           "quality": "720p HD",
           "url": "https://player.abyssplayer.com/Ffsl7fVj08",
           "embedUrl": "https://player.abyssplayer.com/Ffsl7fVj08"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "url": "https://playernontonku.my.id/e/uzchudicjsce",
-          "embedUrl": "https://playernontonku.my.id/e/uzchudicjsce"
         }
       ]
     },
     {
-      "number": 2.0,
+      "number": 2,
       "title": "Transformasi",
       "duration": "25m",
       "synopsis": "Yuma terbangun di dunia nyata dan melihat teman sekelasnya Watamaki berubah dengan cara yang menentang kenyataan. Dia menyerang Yuma, tapi Konken dan Sawa datang membantunya. Sawa memberitahu Yuma untuk meluncurkan Sihir Aktual, dan dia menemukan bahwa statistik permainan mereka berlaku di dunia nyata. Mereka menggunakan sihir untuk menaklukkan Watamaki, tapi Yuma bertekad untuk tidak menyakiti teman sekelasnya.",
@@ -54,12 +48,6 @@
           "embedUrl": "https://player.abyssplayer.com/nTdINgQRB"
         },
         {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "url": "https://playernontonku.my.id/e/jqfepciynknd",
-          "embedUrl": "https://playernontonku.my.id/e/jqfepciynknd"
-        },
-        {
           "serverName": "Video",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzcrxVuGk3WupnkOEeJ8v-IuiOWIqBSvyKLudFpgPuZHWAlpnvF6u7fBjw9Q0SQuYggwn_5z5JDdlTT9KRlu60lAkpaDjcG-KUezoiPZrLXQUttjqGX9wa98tB-XIyqE9mKkN8",
@@ -68,7 +56,7 @@
       ]
     },
     {
-      "number": 3.0,
+      "number": 3,
       "title": "Bangun",
       "duration": "25m",
       "synopsis": "Setelah menangkap Watamaki, Yuma dan yang lainnya menuju ke lobi Altea di lantai pertama. Di sana, mereka menemukan anggota Kelas 6-1, yang telah terpojok oleh monster besar yang dikenal sebagai Conehead Bruiser. Ketiganya menghadapi makhluk itu untuk menyelamatkan teman sekelas mereka. Meskipun pada awalnya strategi mereka tampaknya berhasil, kemenangan mereka digagalkan, dan mereka harus menemukan cara untuk bertarung tanpa MP atau senjata.",
@@ -87,17 +75,11 @@
           "quality": "720p HD",
           "url": "https://player.abyssplayer.com/4_9ew3b9J",
           "embedUrl": "https://player.abyssplayer.com/4_9ew3b9J"
-        },
-        {
-          "serverName": "[NontonAnime] playernontonku.my.id 720p HD",
-          "quality": "720p HD",
-          "url": "https://playernontonku.my.id/e/5nokn0a1b9w0",
-          "embedUrl": "https://playernontonku.my.id/e/5nokn0a1b9w0"
         }
       ]
     },
     {
-      "number": 4.0,
+      "number": 4,
       "title": "Kecurigaan",
       "duration": "25m",
       "synopsis": "Yuma dan teman-temannya bertemu kembali dengan teman-teman sekelasnya, tetapi Sugamo, ketua kelas, mencurigai mereka sebagai monster. Penjelasan Yuma tentang kematian Beroshi, transformasi Watamaki, dan bagaimana mereka menetralisir Watamaki tanpa membunuhnya hanya semakin menambah kecurigaan Sugamo. Akhirnya, dia meyakinkan Ohno dan mengajari semua orang cara menggunakan Sihir Aktual, namun ancaman lain mendekat.",
@@ -126,7 +108,7 @@
       ]
     },
     {
-      "number": 5.0,
+      "number": 5,
       "title": "Iblis",
       "duration": "25m",
       "synopsis": "Moro terbunuh dalam serangan monster cacing, mengguncang semua orang, dan meninggalkan Shimizu dan Soga sebagai satu-satunya pendeta yang tersisa dengan sihir penyembuhan. Sugamo menyalahkan Yuma atas kematian Moro dan mengadilinya. Dia dinyatakan bersalah dan dipaksa mengamankan makanan untuk tempat penampungan sebagai hukuman. Sawa mengambil kesempatan itu untuk menyelidiki apa yang terjadi pada Nagi, namun mengungkap kebenaran mengerikan di balik dunia ini.",
@@ -155,7 +137,7 @@
       ]
     },
     {
-      "number": 6.0,
+      "number": 6,
       "title": "Bersatu kembali",
       "duration": "25m",
       "synopsis": "Mencari Nagi, Yuma dan kelompoknya terjun ke Sihir Aktual mengikuti saran Valac, iblis yang merasuki Sawa. Percaya Nagi mungkin meninggalkan petunjuk, Yuma menuju ke penjara bawah tanah hutan tempat mereka dipisahkan. Di sebuah kastil tua jauh di dalam hutan, mereka bertemu dengan Pembawa Kapak Varanian yang kuat. Yuma menemukan kelemahannya dan membalikkan keadaan, namun lawan tak terduga ikut bertarung.",
@@ -178,7 +160,7 @@
       ]
     },
     {
-      "number": 7.0,
+      "number": 7,
       "title": "7 Demons’ Crest Episode 7 Subtitle Indonesia Sub December 11, 2026",
       "duration": "24m",
       "synopsis": "Demons’ Crest — 7 Demons’ Crest Episode 7 Subtitle Indonesia Sub December 11, 2026",
@@ -195,7 +177,7 @@
       ]
     },
     {
-      "number": 8.0,
+      "number": 8,
       "title": "8 Demons’ Crest Episode 8 Subtitle Indonesia Sub December 18, 2026",
       "duration": "24m",
       "synopsis": "Demons’ Crest — 8 Demons’ Crest Episode 8 Subtitle Indonesia Sub December 18, 2026",
@@ -212,7 +194,7 @@
       ]
     },
     {
-      "number": 9.0,
+      "number": 9,
       "title": "9 Demons’ Crest Episode 9 Subtitle Indonesia Sub December 25, 2026",
       "duration": "24m",
       "synopsis": "Demons’ Crest — 9 Demons’ Crest Episode 9 Subtitle Indonesia Sub December 25, 2026",
@@ -225,6 +207,57 @@
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dwbL9UFBnXVxD9Y_7U1egPv7a4wOiE0OCIXdhjbMd2WBMWrnyhp4mK4rDp7T2Y4DsQ2G476bdpJ5yhQ-rEhfA9FNJiMU9uyPtgLdju3H6b9veX4rS8WqeDYPcgQcBL-TJm2Dpe6",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwbL9UFBnXVxD9Y_7U1egPv7a4wOiE0OCIXdhjbMd2WBMWrnyhp4mK4rDp7T2Y4DsQ2G476bdpJ5yhQ-rEhfA9FNJiMU9uyPtgLdju3H6b9veX4rS8WqeDYPcgQcBL-TJm2Dpe6"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Episode 10",
+      "duration": "24m",
+      "synopsis": "Demons’ Crest — Episode 10.",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
+      "url": "https://pixeldrain.com/api/file/A85LW1QM",
+      "embedUrl": "https://pixeldrain.com/api/file/A85LW1QM",
+      "servers": [
+        {
+          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/A85LW1QM",
+          "embedUrl": "https://pixeldrain.com/api/file/A85LW1QM"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/NBDMkVKA",
+          "embedUrl": "https://pixeldrain.com/api/file/NBDMkVKA"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxqytehRNiwqo6Udi-Ksm5XKXRe3YN2gs3hKhxuKT8paKjhdTM4Qk8ScGyd2WLwGsNCFsGOn_syouQohARjZAqUF5u4Tlz523lV-JALiAjsot-B-_dDchujdsfYzyHV8TdjRY2c",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqytehRNiwqo6Udi-Ksm5XKXRe3YN2gs3hKhxuKT8paKjhdTM4Qk8ScGyd2WLwGsNCFsGOn_syouQohARjZAqUF5u4Tlz523lV-JALiAjsot-B-_dDchujdsfYzyHV8TdjRY2c"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/FoandebV",
+          "embedUrl": "https://pixeldrain.com/api/file/FoandebV"
+        },
+        {
+          "serverName": "[Alqanime] Pixeldrain 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://pixeldrain.com/api/file/xa9xKwFM",
+          "embedUrl": "https://pixeldrain.com/api/file/xa9xKwFM"
         }
       ]
     }

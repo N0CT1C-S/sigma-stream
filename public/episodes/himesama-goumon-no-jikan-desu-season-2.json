@@ -1,40 +1,22 @@
 {
   "id": "himesama-goumon-no-jikan-desu-season-2",
   "title": "Himesama “Goumon” no Jikan desu Season 2",
-  "total": 13,
+  "total": 12,
   "episodes": [
     {
-      "number": 1.0,
+      "number": 1,
       "title": "Episode 1",
       "duration": "24m",
       "synopsis": "Himesama “Goumon” no Jikan desu Season 2 — Himesama “Goumon” no Jikan desu Season 2 Episode 1 Subtitle Indonesia",
       "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153326.jpg",
-      "url": "https://www.mp4upload.com/embed-o89ulalbnca5.html",
-      "embedUrl": "https://www.mp4upload.com/embed-o89ulalbnca5.html",
+      "url": "https://storage.animekita.org/ro/8cdd-1768970633442.mp4",
+      "embedUrl": "https://storage.animekita.org/ro/8cdd-1768970633442.mp4",
       "servers": [
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "url": "https://storage.animekita.org/ro/8cdd-1768970633442.mp4",
           "embedUrl": "https://storage.animekita.org/ro/8cdd-1768970633442.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/o89ulalbnca5",
-          "embedUrl": "https://www.mp4upload.com/embed-o89ulalbnca5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/s6utqt8roziu",
-          "embedUrl": "https://www.mp4upload.com/embed-s6utqt8roziu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/k0ap53fxh05g",
-          "embedUrl": "https://www.mp4upload.com/embed-k0ap53fxh05g.html"
         },
         {
           "serverName": "[Samehadaku] Server 1 720p",
@@ -45,37 +27,51 @@
       ]
     },
     {
-      "number": 2.0,
+      "number": 2,
       "title": "Episode 2",
       "duration": "24m",
       "synopsis": "Himesama “Goumon” no Jikan desu Season 2 — Himesama “Goumon” no Jikan desu Season 2 Episode 2 Subtitle Indonesia",
       "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/609/1523610.jpg",
-      "url": "https://www.mp4upload.com/embed-71t62hj75cdw.html",
-      "embedUrl": "https://www.mp4upload.com/embed-71t62hj75cdw.html",
+      "url": "https://www.mp4upload.com/embed-noyw0i1hvl3q.html",
+      "embedUrl": "https://www.mp4upload.com/embed-noyw0i1hvl3q.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/noyw0i1hvl3q",
+          "embedUrl": "https://www.mp4upload.com/embed-noyw0i1hvl3q.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4x2fd3tj5r1r",
+          "embedUrl": "https://www.mp4upload.com/embed-4x2fd3tj5r1r.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/bcef1o66m3o2",
+          "embedUrl": "https://www.mp4upload.com/embed-bcef1o66m3o2.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/em1ps3tq6jsx",
+          "embedUrl": "https://www.mp4upload.com/embed-em1ps3tq6jsx.html"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "url": "https://storage.animekita.org/ro/0f85-1768880479155.mp4",
           "embedUrl": "https://storage.animekita.org/ro/0f85-1768880479155.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/71t62hj75cdw",
-          "embedUrl": "https://www.mp4upload.com/embed-71t62hj75cdw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/h9y64txo4gyj",
-          "embedUrl": "https://www.mp4upload.com/embed-h9y64txo4gyj.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/4hun1d1xe3ji",
-          "embedUrl": "https://www.mp4upload.com/embed-4hun1d1xe3ji.html"
         },
         {
           "serverName": "[Samehadaku] Server 1 720p",
@@ -86,14 +82,46 @@
       ]
     },
     {
-      "number": 3.0,
+      "number": 3,
       "title": "Episode 3",
       "duration": "24m",
       "synopsis": "Himesama “Goumon” no Jikan desu Season 2 — Himesama “Goumon” no Jikan desu Season 2 Episode 3 Subtitle Indonesia",
       "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/610/1526579.jpg",
-      "url": "https://www.mp4upload.com/embed-ex899d9ze99f.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ex899d9ze99f.html",
+      "url": "https://www.mp4upload.com/embed-0mzsv46mjjag.html",
+      "embedUrl": "https://www.mp4upload.com/embed-0mzsv46mjjag.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0mzsv46mjjag",
+          "embedUrl": "https://www.mp4upload.com/embed-0mzsv46mjjag.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ub9gi0kvhwvy",
+          "embedUrl": "https://www.mp4upload.com/embed-ub9gi0kvhwvy.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zt96bai666qj",
+          "embedUrl": "https://www.mp4upload.com/embed-zt96bai666qj.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/rp3s9txs5v0x",
+          "embedUrl": "https://www.mp4upload.com/embed-rp3s9txs5v0x.html"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
@@ -107,24 +135,6 @@
           "embedUrl": "https://storage.animekita.org/ro/f2ae-1769494886697.mp4"
         },
         {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/ex899d9ze99f",
-          "embedUrl": "https://www.mp4upload.com/embed-ex899d9ze99f.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/jo6piw2guga9",
-          "embedUrl": "https://www.mp4upload.com/embed-jo6piw2guga9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/qt3ydbe766dm",
-          "embedUrl": "https://www.mp4upload.com/embed-qt3ydbe766dm.html"
-        },
-        {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dxnyDZu6L55c2SmXprnDjQmqcmagkviU5qJfkWHMkdKJCJl0WqSCxjLRlsK5riF7ORJZHJC1OiM-i0i7klIqcebMYrh5Rzzzr1QUTj-S-0ecmQWixedfnfoFsilF8GtWqPKn5VE",
@@ -133,37 +143,51 @@
       ]
     },
     {
-      "number": 4.0,
+      "number": 4,
       "title": "Episode 4",
       "duration": "24m",
       "synopsis": "Himesama “Goumon” no Jikan desu Season 2 — Himesama “Goumon” no Jikan desu Season 2 Episode 4 Subtitle Indonesia",
       "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/611/1529660.jpg",
-      "url": "https://www.mp4upload.com/embed-b71iwkc4db5o.html",
-      "embedUrl": "https://www.mp4upload.com/embed-b71iwkc4db5o.html",
+      "url": "https://www.mp4upload.com/embed-t05i0dh2achb.html",
+      "embedUrl": "https://www.mp4upload.com/embed-t05i0dh2achb.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/t05i0dh2achb",
+          "embedUrl": "https://www.mp4upload.com/embed-t05i0dh2achb.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/fvt9uccej5hh",
+          "embedUrl": "https://www.mp4upload.com/embed-fvt9uccej5hh.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/gfax8it11tqx",
+          "embedUrl": "https://www.mp4upload.com/embed-gfax8it11tqx.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/v8zcvc6cgh25",
+          "embedUrl": "https://www.mp4upload.com/embed-v8zcvc6cgh25.html"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "url": "https://storage.animekita.org/ro/f34b-1770054420464.mp4",
           "embedUrl": "https://storage.animekita.org/ro/f34b-1770054420464.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/b71iwkc4db5o",
-          "embedUrl": "https://www.mp4upload.com/embed-b71iwkc4db5o.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/yigfyrsbuwwk",
-          "embedUrl": "https://www.mp4upload.com/embed-yigfyrsbuwwk.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/8l0bqs579j9z",
-          "embedUrl": "https://www.mp4upload.com/embed-8l0bqs579j9z.html"
         },
         {
           "serverName": "[Samehadaku] Server 1 720p",
@@ -174,37 +198,51 @@
       ]
     },
     {
-      "number": 5.0,
+      "number": 5,
       "title": "Episode 5",
       "duration": "24m",
       "synopsis": "Himesama “Goumon” no Jikan desu Season 2 — Himesama “Goumon” no Jikan desu Season 2 Episode 5 Subtitle Indonesia",
       "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/613/1532922.jpg",
-      "url": "https://www.mp4upload.com/embed-l9uqob1ck9qg.html",
-      "embedUrl": "https://www.mp4upload.com/embed-l9uqob1ck9qg.html",
+      "url": "https://www.mp4upload.com/embed-md803ttkjhlk.html",
+      "embedUrl": "https://www.mp4upload.com/embed-md803ttkjhlk.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/md803ttkjhlk",
+          "embedUrl": "https://www.mp4upload.com/embed-md803ttkjhlk.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/e66ifq6kmmg8",
+          "embedUrl": "https://www.mp4upload.com/embed-e66ifq6kmmg8.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/073onkpnt4u0",
+          "embedUrl": "https://www.mp4upload.com/embed-073onkpnt4u0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/fltfxifj0ixh",
+          "embedUrl": "https://www.mp4upload.com/embed-fltfxifj0ixh.html"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "url": "https://storage.animekita.org/ro/ca02-1770660921396.mp4",
           "embedUrl": "https://storage.animekita.org/ro/ca02-1770660921396.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/l9uqob1ck9qg",
-          "embedUrl": "https://www.mp4upload.com/embed-l9uqob1ck9qg.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/jx08wr82f6zb",
-          "embedUrl": "https://www.mp4upload.com/embed-jx08wr82f6zb.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/z86phzahmfcv",
-          "embedUrl": "https://www.mp4upload.com/embed-z86phzahmfcv.html"
         },
         {
           "serverName": "[Samehadaku] Server 1 720p",
@@ -215,37 +253,51 @@
       ]
     },
     {
-      "number": 6.0,
+      "number": 6,
       "title": "episode 6",
       "duration": "24m",
       "synopsis": "Himesama “Goumon” no Jikan desu Season 2 — Himesama “Goumon” no Jikan desu Season 2 Episode 6 Subtitle Indonesia",
       "thumbnail": "https://image.tmdb.org/t/p/original/yGILcN7pl1PMaNWoHn3vGA4A3zR.jpg",
-      "url": "https://www.mp4upload.com/embed-50591uaiykt4.html",
-      "embedUrl": "https://www.mp4upload.com/embed-50591uaiykt4.html",
+      "url": "https://www.mp4upload.com/embed-v5ybj9ua7o17.html",
+      "embedUrl": "https://www.mp4upload.com/embed-v5ybj9ua7o17.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/v5ybj9ua7o17",
+          "embedUrl": "https://www.mp4upload.com/embed-v5ybj9ua7o17.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/jjm9itc996ny",
+          "embedUrl": "https://www.mp4upload.com/embed-jjm9itc996ny.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ffq2to5zfnpx",
+          "embedUrl": "https://www.mp4upload.com/embed-ffq2to5zfnpx.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/v4r92t3t5d0i",
+          "embedUrl": "https://www.mp4upload.com/embed-v4r92t3t5d0i.html"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "url": "https://storage.animekita.org/ro/8f96-1771281956730.mp4",
           "embedUrl": "https://storage.animekita.org/ro/8f96-1771281956730.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/50591uaiykt4",
-          "embedUrl": "https://www.mp4upload.com/embed-50591uaiykt4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/gxtppxwceukn",
-          "embedUrl": "https://www.mp4upload.com/embed-gxtppxwceukn.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/pajt6ok1dmnb",
-          "embedUrl": "https://www.mp4upload.com/embed-pajt6ok1dmnb.html"
         },
         {
           "serverName": "[Samehadaku] Server 1 720p",
@@ -256,37 +308,51 @@
       ]
     },
     {
-      "number": 7.0,
+      "number": 7,
       "title": "episode 7",
       "duration": "24m",
       "synopsis": "Sakura mengatasi penyiksaan pertamanya. Sang putri melihat pertunjukan penguin dan bertualang bersama Giant.",
       "thumbnail": "https://image.tmdb.org/t/p/original/nqed1jHmbYbjGXdfEE3ZrwMr8Y7.jpg",
-      "url": "https://www.mp4upload.com/embed-kvsco4vdp755.html",
-      "embedUrl": "https://www.mp4upload.com/embed-kvsco4vdp755.html",
+      "url": "https://www.mp4upload.com/embed-95o0uuav89fi.html",
+      "embedUrl": "https://www.mp4upload.com/embed-95o0uuav89fi.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/95o0uuav89fi",
+          "embedUrl": "https://www.mp4upload.com/embed-95o0uuav89fi.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xeursva80hj0",
+          "embedUrl": "https://www.mp4upload.com/embed-xeursva80hj0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/v1bzyr5hzx4n",
+          "embedUrl": "https://www.mp4upload.com/embed-v1bzyr5hzx4n.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/z64dkrpfw2s8",
+          "embedUrl": "https://www.mp4upload.com/embed-z64dkrpfw2s8.html"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "url": "https://storage.animekita.org/ro/bab7-1771867573862.mp4",
           "embedUrl": "https://storage.animekita.org/ro/bab7-1771867573862.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/kvsco4vdp755",
-          "embedUrl": "https://www.mp4upload.com/embed-kvsco4vdp755.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/ng98jd428p24",
-          "embedUrl": "https://www.mp4upload.com/embed-ng98jd428p24.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/spp9pupr3kqr",
-          "embedUrl": "https://www.mp4upload.com/embed-spp9pupr3kqr.html"
         },
         {
           "serverName": "[Samehadaku] Server 1 720p",
@@ -297,37 +363,51 @@
       ]
     },
     {
-      "number": 8.0,
+      "number": 8,
       "title": "episode 8",
       "duration": "24m",
       "synopsis": "Sang putri disiksa dengan lonceng tangan dan menghadapi Youki dalam permainan festival. Vanilla memberi nasihat kerja pada Sakura.",
       "thumbnail": "https://image.tmdb.org/t/p/original/hoDImXYhpDGlLFhDYXc1VD6sCWK.jpg",
-      "url": "https://www.mp4upload.com/embed-2egmqv1oy8f8.html",
-      "embedUrl": "https://www.mp4upload.com/embed-2egmqv1oy8f8.html",
+      "url": "https://www.mp4upload.com/embed-yfe41lgtnhtt.html",
+      "embedUrl": "https://www.mp4upload.com/embed-yfe41lgtnhtt.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/yfe41lgtnhtt",
+          "embedUrl": "https://www.mp4upload.com/embed-yfe41lgtnhtt.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/rh2ze4pj55pe",
+          "embedUrl": "https://www.mp4upload.com/embed-rh2ze4pj55pe.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zr6sglju3j7h",
+          "embedUrl": "https://www.mp4upload.com/embed-zr6sglju3j7h.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/q7c4m703zpeq",
+          "embedUrl": "https://www.mp4upload.com/embed-q7c4m703zpeq.html"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "url": "https://storage.animekita.org/ro/7701-1772471897331.mp4",
           "embedUrl": "https://storage.animekita.org/ro/7701-1772471897331.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/2egmqv1oy8f8",
-          "embedUrl": "https://www.mp4upload.com/embed-2egmqv1oy8f8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/zurrggrzloyh",
-          "embedUrl": "https://www.mp4upload.com/embed-zurrggrzloyh.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/ykfu7z0hfcna",
-          "embedUrl": "https://www.mp4upload.com/embed-ykfu7z0hfcna.html"
         },
         {
           "serverName": "[Samehadaku] Server 1 720p",
@@ -338,37 +418,51 @@
       ]
     },
     {
-      "number": 9.0,
+      "number": 9,
       "title": "episode 9",
       "duration": "24m",
       "synopsis": "Sang putri berurusan dengan ayam goreng, kue-kue murah, dan wajah tak terduga namun familiar dari masa lalunya.",
       "thumbnail": "https://image.tmdb.org/t/p/original/jwaknEPZqVhWm1uixuBgxKLNUZB.jpg",
-      "url": "https://www.mp4upload.com/embed-76rt4z4xvgm0.html",
-      "embedUrl": "https://www.mp4upload.com/embed-76rt4z4xvgm0.html",
+      "url": "https://www.mp4upload.com/embed-utsevmlzesns.html",
+      "embedUrl": "https://www.mp4upload.com/embed-utsevmlzesns.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/utsevmlzesns",
+          "embedUrl": "https://www.mp4upload.com/embed-utsevmlzesns.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/n35gc4lum1ir",
+          "embedUrl": "https://www.mp4upload.com/embed-n35gc4lum1ir.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/7ab731isr4sd",
+          "embedUrl": "https://www.mp4upload.com/embed-7ab731isr4sd.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/rn7scu766itz",
+          "embedUrl": "https://www.mp4upload.com/embed-rn7scu766itz.html"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "url": "https://storage.animekita.org/ro/ebf3-1773078069223.mp4",
           "embedUrl": "https://storage.animekita.org/ro/ebf3-1773078069223.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/76rt4z4xvgm0",
-          "embedUrl": "https://www.mp4upload.com/embed-76rt4z4xvgm0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/4oyy5dkvh9zw",
-          "embedUrl": "https://www.mp4upload.com/embed-4oyy5dkvh9zw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/yatwpe2yh3ww",
-          "embedUrl": "https://www.mp4upload.com/embed-yatwpe2yh3ww.html"
         },
         {
           "serverName": "[Samehadaku] Server 1 720p",
@@ -379,37 +473,51 @@
       ]
     },
     {
-      "number": 10.0,
+      "number": 10,
       "title": "episode 10",
       "duration": "24m",
       "synopsis": "Louch menjadi tidak terlihat. Penyiksaan mengunjungi orang tuanya. Vanila tersesat. Tuan Neraka memulai percakapan.",
       "thumbnail": "https://image.tmdb.org/t/p/original/7szSKX15jdN8h7266aVIbm7yyvf.jpg",
-      "url": "https://www.mp4upload.com/embed-mmskkb3mk3dh.html",
-      "embedUrl": "https://www.mp4upload.com/embed-mmskkb3mk3dh.html",
+      "url": "https://www.mp4upload.com/embed-2ayw0myi7pkw.html",
+      "embedUrl": "https://www.mp4upload.com/embed-2ayw0myi7pkw.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2ayw0myi7pkw",
+          "embedUrl": "https://www.mp4upload.com/embed-2ayw0myi7pkw.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pciskuy3xfnl",
+          "embedUrl": "https://www.mp4upload.com/embed-pciskuy3xfnl.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/8kloj6o0o9ne",
+          "embedUrl": "https://www.mp4upload.com/embed-8kloj6o0o9ne.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0y3saaqeoifd",
+          "embedUrl": "https://www.mp4upload.com/embed-0y3saaqeoifd.html"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "url": "https://storage.animekita.org/ro/e838-1773715351303.mp4",
           "embedUrl": "https://storage.animekita.org/ro/e838-1773715351303.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/mmskkb3mk3dh",
-          "embedUrl": "https://www.mp4upload.com/embed-mmskkb3mk3dh.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/tk85pfifgb1l",
-          "embedUrl": "https://www.mp4upload.com/embed-tk85pfifgb1l.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/lztgxe7tzabs",
-          "embedUrl": "https://www.mp4upload.com/embed-lztgxe7tzabs.html"
         },
         {
           "serverName": "[Samehadaku] Server 1 720p",
@@ -420,37 +528,43 @@
       ]
     },
     {
-      "number": 11.0,
+      "number": 11,
       "title": "episode 11",
       "duration": "24m",
       "synopsis": "Himesama “Goumon” no Jikan desu Season 2 — Himesama “Goumon” no Jikan desu Season 2 Episode 11 Subtitle Indonesia",
       "thumbnail": "https://image.tmdb.org/t/p/original/153326l.jpg",
-      "url": "https://www.mp4upload.com/embed-q85af8hk696j.html",
-      "embedUrl": "https://www.mp4upload.com/embed-q85af8hk696j.html",
+      "url": "https://www.mp4upload.com/embed-mbs1aiqin0tv.html",
+      "embedUrl": "https://www.mp4upload.com/embed-mbs1aiqin0tv.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mbs1aiqin0tv",
+          "embedUrl": "https://www.mp4upload.com/embed-mbs1aiqin0tv.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/7gjfqpofjg5u",
+          "embedUrl": "https://www.mp4upload.com/embed-7gjfqpofjg5u.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/tp9jbrnolzb4",
+          "embedUrl": "https://www.mp4upload.com/embed-tp9jbrnolzb4.html"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
           "url": "https://storage.animekita.org/ro/287b-1774440185211.mp4",
           "embedUrl": "https://storage.animekita.org/ro/287b-1774440185211.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/q85af8hk696j",
-          "embedUrl": "https://www.mp4upload.com/embed-q85af8hk696j.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/z6kk3uhw02rj",
-          "embedUrl": "https://www.mp4upload.com/embed-z6kk3uhw02rj.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/8rc30psowdvq",
-          "embedUrl": "https://www.mp4upload.com/embed-8rc30psowdvq.html"
         },
         {
           "serverName": "[Samehadaku] Server 1 720p",
@@ -461,14 +575,46 @@
       ]
     },
     {
-      "number": 12.0,
+      "number": 12,
       "title": "Episode 12",
       "duration": "24m",
       "synopsis": "Himesama “Goumon” no Jikan desu Season 2 — Himesama “Goumon” no Jikan desu Season 2 Episode 12 (End) Subtitle Indonesia",
       "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/619/1549775.jpg",
-      "url": "https://www.mp4upload.com/embed-rc5kd44mxn5z.html",
-      "embedUrl": "https://www.mp4upload.com/embed-rc5kd44mxn5z.html",
+      "url": "https://www.mp4upload.com/embed-l1e2u6w8gka7.html",
+      "embedUrl": "https://www.mp4upload.com/embed-l1e2u6w8gka7.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/l1e2u6w8gka7",
+          "embedUrl": "https://www.mp4upload.com/embed-l1e2u6w8gka7.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/hwtyhwedcagf",
+          "embedUrl": "https://www.mp4upload.com/embed-hwtyhwedcagf.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/6ya71cnzvspn",
+          "embedUrl": "https://www.mp4upload.com/embed-6ya71cnzvspn.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "label": "360p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/80rhuemrim1a",
+          "embedUrl": "https://www.mp4upload.com/embed-80rhuemrim1a.html"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",
@@ -476,45 +622,10 @@
           "embedUrl": "https://storage.animekita.org/ro/02e1-1774892704931.mp4"
         },
         {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/rc5kd44mxn5z",
-          "embedUrl": "https://www.mp4upload.com/embed-rc5kd44mxn5z.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/yh9d1tzftf6v",
-          "embedUrl": "https://www.mp4upload.com/embed-yh9d1tzftf6v.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/9on1kbk20myk",
-          "embedUrl": "https://www.mp4upload.com/embed-9on1kbk20myk.html"
-        },
-        {
           "serverName": "[Samehadaku] Server 1 720p",
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzT-yxBdRwHFVjQjDeEcNFS-Jqw5hl8Vyj9xoaFfN1N0-eOrMjS-zzolQhZgczdJCfgeojsBuTZC-KWMP1P6OdaKxs2Ekpo1_BQ2mQdmGcqJY365sv42js7zub0rDNFf4uSdxKe&origin=",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzT-yxBdRwHFVjQjDeEcNFS-Jqw5hl8Vyj9xoaFfN1N0-eOrMjS-zzolQhZgczdJCfgeojsBuTZC-KWMP1P6OdaKxs2Ekpo1_BQ2mQdmGcqJY365sv42js7zub0rDNFf4uSdxKe&origin="
-        }
-      ]
-    },
-    {
-      "number": 13.0,
-      "title": "13 Black Clover 2nd Season Episode 13 Subtitle Indonesia Sub December 26, 2026",
-      "duration": "24m",
-      "synopsis": "Himesama “Goumon” no Jikan desu Season 2 — 13 Black Clover 2nd Season Episode 13 Subtitle Indonesia Sub December 26, 2026",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/01/153326.jpg",
-      "url": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv",
-      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv"
         }
       ]
     }

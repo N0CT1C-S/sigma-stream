@@ -1,582 +1,582 @@
 {
-  "id": "shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen",
-  "title": "Shin Tennis no Oujisama: U-17 World Cup – Kesshou Member Ketteisen",
-  "total": 13,
-  "episodes": [
+ "id": "shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen",
+ "title": "Shin Tennis no Oujisama: U-17 World Cup – Kesshou Member Ketteisen",
+ "total": 13,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Tim AS, Ryoma Echizen",
+   "duration": "24m",
+   "synopsis": "Setelah Ryoma terpaksa mundur dari pemusatan latihan Jepang U-17, Ryoga mengajaknya bermain untuk tim AS.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qNcpNWWfbpIryxrdMxxczUYcwCi.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa47c65f3-65d3-41de-8370-12a05b33dfef%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa47c65f3-65d3-41de-8370-12a05b33dfef%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Tim AS, Ryoma Echizen",
-      "duration": "24m",
-      "synopsis": "Setelah Ryoma terpaksa mundur dari pemusatan latihan Jepang U-17, Ryoga mengajaknya bermain untuk tim AS.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qNcpNWWfbpIryxrdMxxczUYcwCi.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa47c65f3-65d3-41de-8370-12a05b33dfef%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa47c65f3-65d3-41de-8370-12a05b33dfef%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a47c65f3-65d3-41de-8370-12a05b33dfef/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa47c65f3-65d3-41de-8370-12a05b33dfef%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zsfgidlsg788",
-          "embedUrl": "https://www.mp4upload.com/embed-zsfgidlsg788.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1ft3b2b231cf",
-          "embedUrl": "https://www.mp4upload.com/embed-1ft3b2b231cf.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/i35uein0eovg",
-          "embedUrl": "https://www.mp4upload.com/embed-i35uein0eovg.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyQiWu6_AOMjcHb1usRSGU0XAxIXV2l2LEKlYpRhNgCSA6IUk6tHbfBXL-WEKCEfC1pzj8GIhSMFOU-t0fXGv5fjTpUiSU3KMWGdKVrqIKDR31vj28isAwAIGhJ5vjR1SVN9s4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyQiWu6_AOMjcHb1usRSGU0XAxIXV2l2LEKlYpRhNgCSA6IUk6tHbfBXL-WEKCEfC1pzj8GIhSMFOU-t0fXGv5fjTpUiSU3KMWGdKVrqIKDR31vj28isAwAIGhJ5vjR1SVN9s4"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a47c65f3-65d3-41de-8370-12a05b33dfef/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa47c65f3-65d3-41de-8370-12a05b33dfef%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Pertandingan Seleksi Dimulai!",
-      "duration": "24m",
-      "synopsis": "Pasangan yang bernostalgia dan rival yang berulang, setiap pemain berjuang untuk mengamankan tempat mereka di Tim. Bahkan...",
-      "thumbnail": "https://image.tmdb.org/t/p/original/vlAIF5rCrkbz26iZTK40BuM4EVD.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F731865b0-b4c5-462d-8979-e3d97b88f804%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F731865b0-b4c5-462d-8979-e3d97b88f804%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/731865b0-b4c5-462d-8979-e3d97b88f804/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F731865b0-b4c5-462d-8979-e3d97b88f804%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fdipsrf6dc94",
-          "embedUrl": "https://www.mp4upload.com/embed-fdipsrf6dc94.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/o4p79ktaf8u1",
-          "embedUrl": "https://www.mp4upload.com/embed-o4p79ktaf8u1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/305vi3kw0r5g",
-          "embedUrl": "https://www.mp4upload.com/embed-305vi3kw0r5g.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zsfgidlsg788",
+     "embedUrl": "https://www.mp4upload.com/embed-zsfgidlsg788.html"
     },
     {
-      "number": 3,
-      "title": "Pria Yang Pantang Menyerah",
-      "duration": "24m",
-      "synopsis": "Pertarungan sengit di setiap lapangan, Sanada dan Marui berusaha meningkatkan keterampilan mereka sambil memberikan segalanya!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/7Y3HxpZPCY1va52pi46Z3cPIpUe.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fee6b76ae-2730-46a1-8ce8-aa1320122f9c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fee6b76ae-2730-46a1-8ce8-aa1320122f9c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/ee6b76ae-2730-46a1-8ce8-aa1320122f9c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fee6b76ae-2730-46a1-8ce8-aa1320122f9c%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/j6d7a7orfc07",
-          "embedUrl": "https://www.mp4upload.com/embed-j6d7a7orfc07.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/50dcdfbn6l0q",
-          "embedUrl": "https://www.mp4upload.com/embed-50dcdfbn6l0q.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/iwrfp9fi0toc",
-          "embedUrl": "https://www.mp4upload.com/embed-iwrfp9fi0toc.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1ft3b2b231cf",
+     "embedUrl": "https://www.mp4upload.com/embed-1ft3b2b231cf.html"
     },
     {
-      "number": 4,
-      "title": "Bulan dan Matahari",
-      "duration": "24m",
-      "synopsis": "Atobe dan Oshitari beradu raket saat mereka merenungkan masa lalu dan mengutarakan pendapat mereka melalui tenis.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/x5p8rXEkQcmCzKk9DpXhhu4Tmuc.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d1129b1-0ba4-40ad-91f9-280a85d676da%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d1129b1-0ba4-40ad-91f9-280a85d676da%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/9d1129b1-0ba4-40ad-91f9-280a85d676da/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d1129b1-0ba4-40ad-91f9-280a85d676da%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mefb93jy48vw",
-          "embedUrl": "https://www.mp4upload.com/embed-mefb93jy48vw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ej7mpfsor05s",
-          "embedUrl": "https://www.mp4upload.com/embed-ej7mpfsor05s.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mevnwtn7xxfn",
-          "embedUrl": "https://www.mp4upload.com/embed-mevnwtn7xxfn.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/i35uein0eovg",
+     "embedUrl": "https://www.mp4upload.com/embed-i35uein0eovg.html"
     },
     {
-      "number": 5,
-      "title": "Sebuah Keputusan Bernama Ganda",
-      "duration": "24m",
-      "synopsis": "Potensi Nioh, Mori, dan Kintaro diuji di pertandingan kedua ini saat senior mereka berusaha sekuat tenaga.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/fb2IC7OG5XQXsT2JLuIDSORWmDX.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe2601343-f84a-471f-bcb9-6b2cd3b3ad4a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe2601343-f84a-471f-bcb9-6b2cd3b3ad4a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/e2601343-f84a-471f-bcb9-6b2cd3b3ad4a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe2601343-f84a-471f-bcb9-6b2cd3b3ad4a%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/w84u7plvotex",
-          "embedUrl": "https://www.mp4upload.com/embed-w84u7plvotex.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3dzeghcgj9hd",
-          "embedUrl": "https://www.mp4upload.com/embed-3dzeghcgj9hd.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/v82rx3pre0xb",
-          "embedUrl": "https://www.mp4upload.com/embed-v82rx3pre0xb.html"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Jika Anda Terkena, Pukul Kembali!",
-      "duration": "24m",
-      "synopsis": "Menyelami masa lalu Kintaro, pemenang pertandingan ganda terakhir putaran turnamen ke-2 ini akan ditentukan!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/8SiqQrpCQhQwpAg5sXMs4yhX3fB.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e66882f-e150-403b-bf2b-cab257e85e57%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e66882f-e150-403b-bf2b-cab257e85e57%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/7e66882f-e150-403b-bf2b-cab257e85e57/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e66882f-e150-403b-bf2b-cab257e85e57%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ho1g0z0ahanc",
-          "embedUrl": "https://www.mp4upload.com/embed-ho1g0z0ahanc.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qa79cygzx1z6",
-          "embedUrl": "https://www.mp4upload.com/embed-qa79cygzx1z6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3ec6bfn1a3pe",
-          "embedUrl": "https://www.mp4upload.com/embed-3ec6bfn1a3pe.html"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Chess King",
-      "duration": "24m",
-      "synopsis": "The Japan team plays with renewed vigor following Atobe’s cunning ruse. Finally figuring out Milman’s Tachyon serve, Fuji moves to break the deadlock.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/xpkI89VjJBFCNqLwB9FMIZZ5z1Q.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F80934945-0bd0-4826-bb2e-41ef95ae7ad8%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F80934945-0bd0-4826-bb2e-41ef95ae7ad8%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/80934945-0bd0-4826-bb2e-41ef95ae7ad8/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F80934945-0bd0-4826-bb2e-41ef95ae7ad8%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/Lv-i2lE_A",
-          "embedUrl": "https://player.abyssplayer.com/Lv-i2lE_A"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/q84sc3ub0q5z",
-          "embedUrl": "https://www.mp4upload.com/embed-q84sc3ub0q5z.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dczcqzj5subo",
-          "embedUrl": "https://www.mp4upload.com/embed-dczcqzj5subo.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/i6hf5z8n42s9",
-          "embedUrl": "https://www.mp4upload.com/embed-i6hf5z8n42s9.html"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Tekad Seseorang... Kondisi Seseorang",
-      "duration": "24m",
-      "synopsis": "Merasa kecewa karena dua kekalahan berturut-turut di ganda, tim Jepang menuju pertandingan tunggal. Akutsu melawan kapten Swiss yang mengancam, Amadeus.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/bjyDVd3eYdIIOCxdQoq9PTVwtev.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8368f6dc-201a-4b20-8eb7-93d03670ef1a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8368f6dc-201a-4b20-8eb7-93d03670ef1a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/8368f6dc-201a-4b20-8eb7-93d03670ef1a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8368f6dc-201a-4b20-8eb7-93d03670ef1a%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/lxP1l5AJQ",
-          "embedUrl": "https://player.abyssplayer.com/lxP1l5AJQ"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/82sf5gwmfgm5",
-          "embedUrl": "https://www.mp4upload.com/embed-82sf5gwmfgm5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3yn99gujrm7k",
-          "embedUrl": "https://www.mp4upload.com/embed-3yn99gujrm7k.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n48b4vv8bs0j",
-          "embedUrl": "https://www.mp4upload.com/embed-n48b4vv8bs0j.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Perasaan untuk Temanku",
-      "duration": "24m",
-      "synopsis": "Setelah melihat pertandingan Akutsu melawan Swiss, Ryoma sepertinya telah mengembangkan perasaan ragu dalam dirinya...",
-      "thumbnail": "https://image.tmdb.org/t/p/original/cLJlNUtcL4ms9GNHzMyKEW7iOJD.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6cfd2ab1-b940-4300-8b05-66210c091501%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6cfd2ab1-b940-4300-8b05-66210c091501%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6cfd2ab1-b940-4300-8b05-66210c091501/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6cfd2ab1-b940-4300-8b05-66210c091501%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/XzRssuKr4",
-          "embedUrl": "https://player.abyssplayer.com/XzRssuKr4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/47kzl6b05bml",
-          "embedUrl": "https://www.mp4upload.com/embed-47kzl6b05bml.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5hrhvryg6ftv",
-          "embedUrl": "https://www.mp4upload.com/embed-5hrhvryg6ftv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9rouqikbn1jz",
-          "embedUrl": "https://www.mp4upload.com/embed-9rouqikbn1jz.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwOlHbuOEyiUQpBSCaRPkqyM42Ka-NEOuWzgm2J8yYcAPVsSx1hmRwvCmQlc27MjOiluEPhpIKsNt_bAZ8IpieFm_WTNTd44ZWbx2VojFxzngs_VZpfjqd2jwLCd5OlQgqz4olT",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwOlHbuOEyiUQpBSCaRPkqyM42Ka-NEOuWzgm2J8yYcAPVsSx1hmRwvCmQlc27MjOiluEPhpIKsNt_bAZ8IpieFm_WTNTd44ZWbx2VojFxzngs_VZpfjqd2jwLCd5OlQgqz4olT"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "10 Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen Episode 10 Subtitle Indonesia Sub December 2, 2026",
-      "duration": "24m",
-      "synopsis": "Shin Tennis no Oujisama: U-17 World Cup – Kesshou Member Ketteisen — 10 Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen Episode 10 Subtitle Indonesia Sub December 2, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375594-7229-159518.jpg?resize=247,350",
-      "url": "https://www.mp4upload.com/embed-3uwf928cv979.html",
-      "embedUrl": "https://www.mp4upload.com/embed-3uwf928cv979.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3uwf928cv979",
-          "embedUrl": "https://www.mp4upload.com/embed-3uwf928cv979.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/51nl7t853i6t",
-          "embedUrl": "https://www.mp4upload.com/embed-51nl7t853i6t.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ofvom8jl7as2",
-          "embedUrl": "https://www.mp4upload.com/embed-ofvom8jl7as2.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwgEKNRrheqPR58lF2AKFW0FQjsfEBlKVUNlPdDTeyjqffkyd5QNOJQb1aAXSv4NtvTHTLEhr06FIF8q-msoZjI0zcNzSD0Hl0dxz5bXHeD4mHXkZYEGGfAwCL4Mr1nVxX5qsA-",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwgEKNRrheqPR58lF2AKFW0FQjsfEBlKVUNlPdDTeyjqffkyd5QNOJQb1aAXSv4NtvTHTLEhr06FIF8q-msoZjI0zcNzSD0Hl0dxz5bXHeD4mHXkZYEGGfAwCL4Mr1nVxX5qsA-"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "11 Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen Episode 11 Subtitle Indonesia Sub December 9, 2026",
-      "duration": "24m",
-      "synopsis": "Shin Tennis no Oujisama: U-17 World Cup – Kesshou Member Ketteisen — 11 Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen Episode 11 Subtitle Indonesia Sub December 9, 2026",
-      "thumbnail": "https://a2.mp4upload.com/i/03186/9imfe62j1n2l.jpg",
-      "url": "https://www.mp4upload.com/embed-2iggv98ji7ut.html",
-      "embedUrl": "https://www.mp4upload.com/embed-2iggv98ji7ut.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2iggv98ji7ut",
-          "embedUrl": "https://www.mp4upload.com/embed-2iggv98ji7ut.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/x96lib654v9c",
-          "embedUrl": "https://www.mp4upload.com/embed-x96lib654v9c.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/k1ha5wowx6f5",
-          "embedUrl": "https://www.mp4upload.com/embed-k1ha5wowx6f5.html"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "New Episode Episode 12",
-      "duration": "24m",
-      "synopsis": "Shin Tennis no Oujisama: U-17 World Cup – Kesshou Member Ketteisen — New Episode Episode 12",
-      "thumbnail": "https://a3.mp4upload.com/i/03197/wpdzp4chhyfl.jpg",
-      "url": "https://www.mp4upload.com/embed-cpo3e8uk0i3r.html",
-      "embedUrl": "https://www.mp4upload.com/embed-cpo3e8uk0i3r.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/cpo3e8uk0i3r",
-          "embedUrl": "https://www.mp4upload.com/embed-cpo3e8uk0i3r.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/39gmm1mf9igw",
-          "embedUrl": "https://www.mp4upload.com/embed-39gmm1mf9igw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/p3szi40l33lk",
-          "embedUrl": "https://www.mp4upload.com/embed-p3szi40l33lk.html"
-        }
-      ]
-    },
-    {
-      "number": 13,
-      "title": "13 Black Clover 2nd Season Episode 13 Subtitle Indonesia Sub December 26, 2026",
-      "duration": "24m",
-      "synopsis": "Shin Tennis no Oujisama: U-17 World Cup – Kesshou Member Ketteisen — 13 Black Clover 2nd Season Episode 13 Subtitle Indonesia Sub December 26, 2026",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/159518.jpg",
-      "url": "https://www.mp4upload.com/embed-es2zigjkkx0p.html",
-      "embedUrl": "https://www.mp4upload.com/embed-es2zigjkkx0p.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/es2zigjkkx0p",
-          "embedUrl": "https://www.mp4upload.com/embed-es2zigjkkx0p.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bnt3zl1inszy",
-          "embedUrl": "https://www.mp4upload.com/embed-bnt3zl1inszy.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lsa9z0iiwehl",
-          "embedUrl": "https://www.mp4upload.com/embed-lsa9z0iiwehl.html"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyQiWu6_AOMjcHb1usRSGU0XAxIXV2l2LEKlYpRhNgCSA6IUk6tHbfBXL-WEKCEfC1pzj8GIhSMFOU-t0fXGv5fjTpUiSU3KMWGdKVrqIKDR31vj28isAwAIGhJ5vjR1SVN9s4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyQiWu6_AOMjcHb1usRSGU0XAxIXV2l2LEKlYpRhNgCSA6IUk6tHbfBXL-WEKCEfC1pzj8GIhSMFOU-t0fXGv5fjTpUiSU3KMWGdKVrqIKDR31vj28isAwAIGhJ5vjR1SVN9s4"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Pertandingan Seleksi Dimulai!",
+   "duration": "24m",
+   "synopsis": "Pasangan yang bernostalgia dan rival yang berulang, setiap pemain berjuang untuk mengamankan tempat mereka di Tim. Bahkan...",
+   "thumbnail": "https://image.tmdb.org/t/p/original/vlAIF5rCrkbz26iZTK40BuM4EVD.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F731865b0-b4c5-462d-8979-e3d97b88f804%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F731865b0-b4c5-462d-8979-e3d97b88f804%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/731865b0-b4c5-462d-8979-e3d97b88f804/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F731865b0-b4c5-462d-8979-e3d97b88f804%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fdipsrf6dc94",
+     "embedUrl": "https://www.mp4upload.com/embed-fdipsrf6dc94.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/o4p79ktaf8u1",
+     "embedUrl": "https://www.mp4upload.com/embed-o4p79ktaf8u1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/305vi3kw0r5g",
+     "embedUrl": "https://www.mp4upload.com/embed-305vi3kw0r5g.html"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Pria Yang Pantang Menyerah",
+   "duration": "24m",
+   "synopsis": "Pertarungan sengit di setiap lapangan, Sanada dan Marui berusaha meningkatkan keterampilan mereka sambil memberikan segalanya!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/7Y3HxpZPCY1va52pi46Z3cPIpUe.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fee6b76ae-2730-46a1-8ce8-aa1320122f9c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fee6b76ae-2730-46a1-8ce8-aa1320122f9c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/ee6b76ae-2730-46a1-8ce8-aa1320122f9c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fee6b76ae-2730-46a1-8ce8-aa1320122f9c%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/j6d7a7orfc07",
+     "embedUrl": "https://www.mp4upload.com/embed-j6d7a7orfc07.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/50dcdfbn6l0q",
+     "embedUrl": "https://www.mp4upload.com/embed-50dcdfbn6l0q.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/iwrfp9fi0toc",
+     "embedUrl": "https://www.mp4upload.com/embed-iwrfp9fi0toc.html"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Bulan dan Matahari",
+   "duration": "24m",
+   "synopsis": "Atobe dan Oshitari beradu raket saat mereka merenungkan masa lalu dan mengutarakan pendapat mereka melalui tenis.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/x5p8rXEkQcmCzKk9DpXhhu4Tmuc.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d1129b1-0ba4-40ad-91f9-280a85d676da%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d1129b1-0ba4-40ad-91f9-280a85d676da%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/9d1129b1-0ba4-40ad-91f9-280a85d676da/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d1129b1-0ba4-40ad-91f9-280a85d676da%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/mefb93jy48vw",
+     "embedUrl": "https://www.mp4upload.com/embed-mefb93jy48vw.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ej7mpfsor05s",
+     "embedUrl": "https://www.mp4upload.com/embed-ej7mpfsor05s.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/mevnwtn7xxfn",
+     "embedUrl": "https://www.mp4upload.com/embed-mevnwtn7xxfn.html"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Sebuah Keputusan Bernama Ganda",
+   "duration": "24m",
+   "synopsis": "Potensi Nioh, Mori, dan Kintaro diuji di pertandingan kedua ini saat senior mereka berusaha sekuat tenaga.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/fb2IC7OG5XQXsT2JLuIDSORWmDX.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe2601343-f84a-471f-bcb9-6b2cd3b3ad4a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe2601343-f84a-471f-bcb9-6b2cd3b3ad4a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/e2601343-f84a-471f-bcb9-6b2cd3b3ad4a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe2601343-f84a-471f-bcb9-6b2cd3b3ad4a%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/w84u7plvotex",
+     "embedUrl": "https://www.mp4upload.com/embed-w84u7plvotex.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3dzeghcgj9hd",
+     "embedUrl": "https://www.mp4upload.com/embed-3dzeghcgj9hd.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/v82rx3pre0xb",
+     "embedUrl": "https://www.mp4upload.com/embed-v82rx3pre0xb.html"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Jika Anda Terkena, Pukul Kembali!",
+   "duration": "24m",
+   "synopsis": "Menyelami masa lalu Kintaro, pemenang pertandingan ganda terakhir putaran turnamen ke-2 ini akan ditentukan!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/8SiqQrpCQhQwpAg5sXMs4yhX3fB.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e66882f-e150-403b-bf2b-cab257e85e57%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e66882f-e150-403b-bf2b-cab257e85e57%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/7e66882f-e150-403b-bf2b-cab257e85e57/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e66882f-e150-403b-bf2b-cab257e85e57%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ho1g0z0ahanc",
+     "embedUrl": "https://www.mp4upload.com/embed-ho1g0z0ahanc.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qa79cygzx1z6",
+     "embedUrl": "https://www.mp4upload.com/embed-qa79cygzx1z6.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3ec6bfn1a3pe",
+     "embedUrl": "https://www.mp4upload.com/embed-3ec6bfn1a3pe.html"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Chess King",
+   "duration": "24m",
+   "synopsis": "The Japan team plays with renewed vigor following Atobe’s cunning ruse. Finally figuring out Milman’s Tachyon serve, Fuji moves to break the deadlock.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/xpkI89VjJBFCNqLwB9FMIZZ5z1Q.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F80934945-0bd0-4826-bb2e-41ef95ae7ad8%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F80934945-0bd0-4826-bb2e-41ef95ae7ad8%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/80934945-0bd0-4826-bb2e-41ef95ae7ad8/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F80934945-0bd0-4826-bb2e-41ef95ae7ad8%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/Lv-i2lE_A",
+     "embedUrl": "https://player.abyssplayer.com/Lv-i2lE_A"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/q84sc3ub0q5z",
+     "embedUrl": "https://www.mp4upload.com/embed-q84sc3ub0q5z.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/dczcqzj5subo",
+     "embedUrl": "https://www.mp4upload.com/embed-dczcqzj5subo.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/i6hf5z8n42s9",
+     "embedUrl": "https://www.mp4upload.com/embed-i6hf5z8n42s9.html"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Tekad Seseorang... Kondisi Seseorang",
+   "duration": "24m",
+   "synopsis": "Merasa kecewa karena dua kekalahan berturut-turut di ganda, tim Jepang menuju pertandingan tunggal. Akutsu melawan kapten Swiss yang mengancam, Amadeus.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/bjyDVd3eYdIIOCxdQoq9PTVwtev.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8368f6dc-201a-4b20-8eb7-93d03670ef1a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8368f6dc-201a-4b20-8eb7-93d03670ef1a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/8368f6dc-201a-4b20-8eb7-93d03670ef1a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8368f6dc-201a-4b20-8eb7-93d03670ef1a%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/lxP1l5AJQ",
+     "embedUrl": "https://player.abyssplayer.com/lxP1l5AJQ"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/82sf5gwmfgm5",
+     "embedUrl": "https://www.mp4upload.com/embed-82sf5gwmfgm5.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3yn99gujrm7k",
+     "embedUrl": "https://www.mp4upload.com/embed-3yn99gujrm7k.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n48b4vv8bs0j",
+     "embedUrl": "https://www.mp4upload.com/embed-n48b4vv8bs0j.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Perasaan untuk Temanku",
+   "duration": "24m",
+   "synopsis": "Setelah melihat pertandingan Akutsu melawan Swiss, Ryoma sepertinya telah mengembangkan perasaan ragu dalam dirinya...",
+   "thumbnail": "https://image.tmdb.org/t/p/original/cLJlNUtcL4ms9GNHzMyKEW7iOJD.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6cfd2ab1-b940-4300-8b05-66210c091501%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6cfd2ab1-b940-4300-8b05-66210c091501%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6cfd2ab1-b940-4300-8b05-66210c091501/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6cfd2ab1-b940-4300-8b05-66210c091501%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/XzRssuKr4",
+     "embedUrl": "https://player.abyssplayer.com/XzRssuKr4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/47kzl6b05bml",
+     "embedUrl": "https://www.mp4upload.com/embed-47kzl6b05bml.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5hrhvryg6ftv",
+     "embedUrl": "https://www.mp4upload.com/embed-5hrhvryg6ftv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9rouqikbn1jz",
+     "embedUrl": "https://www.mp4upload.com/embed-9rouqikbn1jz.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwOlHbuOEyiUQpBSCaRPkqyM42Ka-NEOuWzgm2J8yYcAPVsSx1hmRwvCmQlc27MjOiluEPhpIKsNt_bAZ8IpieFm_WTNTd44ZWbx2VojFxzngs_VZpfjqd2jwLCd5OlQgqz4olT",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwOlHbuOEyiUQpBSCaRPkqyM42Ka-NEOuWzgm2J8yYcAPVsSx1hmRwvCmQlc27MjOiluEPhpIKsNt_bAZ8IpieFm_WTNTd44ZWbx2VojFxzngs_VZpfjqd2jwLCd5OlQgqz4olT"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "10 Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen Episode 10 Subtitle Indonesia Sub December 2, 2026",
+   "duration": "24m",
+   "synopsis": "Shin Tennis no Oujisama: U-17 World Cup – Kesshou Member Ketteisen — 10 Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen Episode 10 Subtitle Indonesia Sub December 2, 2026",
+   "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375594-7229-159518.jpg?resize=247,350",
+   "url": "https://www.mp4upload.com/embed-3uwf928cv979.html",
+   "embedUrl": "https://www.mp4upload.com/embed-3uwf928cv979.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3uwf928cv979",
+     "embedUrl": "https://www.mp4upload.com/embed-3uwf928cv979.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/51nl7t853i6t",
+     "embedUrl": "https://www.mp4upload.com/embed-51nl7t853i6t.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ofvom8jl7as2",
+     "embedUrl": "https://www.mp4upload.com/embed-ofvom8jl7as2.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwgEKNRrheqPR58lF2AKFW0FQjsfEBlKVUNlPdDTeyjqffkyd5QNOJQb1aAXSv4NtvTHTLEhr06FIF8q-msoZjI0zcNzSD0Hl0dxz5bXHeD4mHXkZYEGGfAwCL4Mr1nVxX5qsA-",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwgEKNRrheqPR58lF2AKFW0FQjsfEBlKVUNlPdDTeyjqffkyd5QNOJQb1aAXSv4NtvTHTLEhr06FIF8q-msoZjI0zcNzSD0Hl0dxz5bXHeD4mHXkZYEGGfAwCL4Mr1nVxX5qsA-"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "11 Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen Episode 11 Subtitle Indonesia Sub December 9, 2026",
+   "duration": "24m",
+   "synopsis": "Shin Tennis no Oujisama: U-17 World Cup – Kesshou Member Ketteisen — 11 Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen Episode 11 Subtitle Indonesia Sub December 9, 2026",
+   "thumbnail": "https://a2.mp4upload.com/i/03186/9imfe62j1n2l.jpg",
+   "url": "https://www.mp4upload.com/embed-2iggv98ji7ut.html",
+   "embedUrl": "https://www.mp4upload.com/embed-2iggv98ji7ut.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2iggv98ji7ut",
+     "embedUrl": "https://www.mp4upload.com/embed-2iggv98ji7ut.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/x96lib654v9c",
+     "embedUrl": "https://www.mp4upload.com/embed-x96lib654v9c.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/k1ha5wowx6f5",
+     "embedUrl": "https://www.mp4upload.com/embed-k1ha5wowx6f5.html"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "New Episode Episode 12",
+   "duration": "24m",
+   "synopsis": "Shin Tennis no Oujisama: U-17 World Cup – Kesshou Member Ketteisen — New Episode Episode 12",
+   "thumbnail": "https://a3.mp4upload.com/i/03197/wpdzp4chhyfl.jpg",
+   "url": "https://www.mp4upload.com/embed-cpo3e8uk0i3r.html",
+   "embedUrl": "https://www.mp4upload.com/embed-cpo3e8uk0i3r.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/cpo3e8uk0i3r",
+     "embedUrl": "https://www.mp4upload.com/embed-cpo3e8uk0i3r.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/39gmm1mf9igw",
+     "embedUrl": "https://www.mp4upload.com/embed-39gmm1mf9igw.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/p3szi40l33lk",
+     "embedUrl": "https://www.mp4upload.com/embed-p3szi40l33lk.html"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "13 Black Clover 2nd Season Episode 13 Subtitle Indonesia Sub December 26, 2026",
+   "duration": "24m",
+   "synopsis": "Shin Tennis no Oujisama: U-17 World Cup – Kesshou Member Ketteisen — 13 Black Clover 2nd Season Episode 13 Subtitle Indonesia Sub December 26, 2026",
+   "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/159518.jpg",
+   "url": "https://www.mp4upload.com/embed-es2zigjkkx0p.html",
+   "embedUrl": "https://www.mp4upload.com/embed-es2zigjkkx0p.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/es2zigjkkx0p",
+     "embedUrl": "https://www.mp4upload.com/embed-es2zigjkkx0p.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bnt3zl1inszy",
+     "embedUrl": "https://www.mp4upload.com/embed-bnt3zl1inszy.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/lsa9z0iiwehl",
+     "embedUrl": "https://www.mp4upload.com/embed-lsa9z0iiwehl.html"
+    }
+   ]
+  }
+ ]
 }

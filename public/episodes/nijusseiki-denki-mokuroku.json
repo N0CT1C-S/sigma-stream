@@ -1,654 +1,654 @@
 {
-  "id": "nijusseiki-denki-mokuroku",
-  "title": "Nijusseiki Denki Mokuroku",
-  "total": 13,
-  "episodes": [
+ "id": "nijusseiki-denki-mokuroku",
+ "title": "Nijusseiki Denki Mokuroku",
+ "total": 13,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Bocah Listrik",
+   "duration": "24m",
+   "synopsis": "Kyoto awal abad ke-20. Kihachi menyaksikan keajaiban listrik bersama Seiroku. Empat tahun kemudian, sendirian dan sinis, dia bertemu dengan seorang gadis yang sedang berdoa.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ayf2wRte1LbYnnpRGSEKsPDiQMt.jpg",
+   "url": "https://www.mp4upload.com/embed-3jb4s65epobg.html",
+   "embedUrl": "https://www.mp4upload.com/embed-3jb4s65epobg.html",
+   "servers": [
     {
-      "number": 1.0,
-      "title": "Bocah Listrik",
-      "duration": "24m",
-      "synopsis": "Kyoto awal abad ke-20. Kihachi menyaksikan keajaiban listrik bersama Seiroku. Empat tahun kemudian, sendirian dan sinis, dia bertemu dengan seorang gadis yang sedang berdoa.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ayf2wRte1LbYnnpRGSEKsPDiQMt.jpg",
-      "url": "https://www.mp4upload.com/embed-3jb4s65epobg.html",
-      "embedUrl": "https://www.mp4upload.com/embed-3jb4s65epobg.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/w55ie25ol40g",
-          "embedUrl": "https://www.mp4upload.com/embed-w55ie25ol40g.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/6u6vsu5lz6md",
-          "embedUrl": "https://www.mp4upload.com/embed-6u6vsu5lz6md.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/3jb4s65epobg",
-          "embedUrl": "https://www.mp4upload.com/embed-3jb4s65epobg.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzupzhIreFDHdfUCJVbNjVI1sSNdJtNh6Tv-TYbgaNbc6nSA8SoHAN0lFRz0f0_tPqr67Ub-nCXWmZ1MUA2lfrjO_ExhqHXX-JWXwS1U4aqSS0ZknOdeAWNR-BEbPdcUMY2yUYe&origin=odgoingthree.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzupzhIreFDHdfUCJVbNjVI1sSNdJtNh6Tv-TYbgaNbc6nSA8SoHAN0lFRz0f0_tPqr67Ub-nCXWmZ1MUA2lfrjO_ExhqHXX-JWXwS1U4aqSS0ZknOdeAWNR-BEbPdcUMY2yUYe&origin=odgoingthree.blogspot.com",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/w55ie25ol40g",
+     "embedUrl": "https://www.mp4upload.com/embed-w55ie25ol40g.html",
+     "label": "1080p FHD",
+     "bitrate": ""
     },
     {
-      "number": 2.0,
-      "title": "Episode 2",
-      "duration": "24m",
-      "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/29a6d550-244f-4629-88fb-12bab3f581fc/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29a6d550-244f-4629-88fb-12bab3f581fc%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29a6d550-244f-4629-88fb-12bab3f581fc%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/29a6d550-244f-4629-88fb-12bab3f581fc/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29a6d550-244f-4629-88fb-12bab3f581fc%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/1luvl36ginlm",
-          "embedUrl": "https://www.mp4upload.com/embed-1luvl36ginlm.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/o862yqwhypd9",
-          "embedUrl": "https://www.mp4upload.com/embed-o862yqwhypd9.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/90pd3015wguy",
-          "embedUrl": "https://www.mp4upload.com/embed-90pd3015wguy.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwmccTBasnDmwUIwhNC8SA9Gtc22Hn-pCC9Gg-iWL-hfrkm6bXqbSBKxoQLc7nIE2tBplEQ8AWLbmTyMcKx0dVVfuYswENL361Pgy-JRe3pFUdwRJFga3Xq3fbwr-tBeLNSwkCl&origin=www.derederedesuondesu.club",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwmccTBasnDmwUIwhNC8SA9Gtc22Hn-pCC9Gg-iWL-hfrkm6bXqbSBKxoQLc7nIE2tBplEQ8AWLbmTyMcKx0dVVfuYswENL361Pgy-JRe3pFUdwRJFga3Xq3fbwr-tBeLNSwkCl&origin=www.derederedesuondesu.club",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/6u6vsu5lz6md",
+     "embedUrl": "https://www.mp4upload.com/embed-6u6vsu5lz6md.html",
+     "bitrate": "",
+     "label": "720p HD"
     },
     {
-      "number": 3.0,
-      "title": "Episode 3",
-      "duration": "24m",
-      "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/87f2f2e4-b80f-42e6-b953-e1bb5b98bf6f/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F87f2f2e4-b80f-42e6-b953-e1bb5b98bf6f%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F87f2f2e4-b80f-42e6-b953-e1bb5b98bf6f%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/87f2f2e4-b80f-42e6-b953-e1bb5b98bf6f/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F87f2f2e4-b80f-42e6-b953-e1bb5b98bf6f%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/x6gallxvcqy6",
-          "embedUrl": "https://www.mp4upload.com/embed-x6gallxvcqy6.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/ppe52yw5hpte",
-          "embedUrl": "https://www.mp4upload.com/embed-ppe52yw5hpte.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/vozchkxxl0ng",
-          "embedUrl": "https://www.mp4upload.com/embed-vozchkxxl0ng.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dykRRwrrjreUOjpZxusJWxTTZbockEx1SbMTf2qxVXetlIGkq1VW10rQBA7CGrgZFJGz0ZwHFLulMiFSUU6UXmS57Y53WnsBS_em0UCb9wxBH77Sho0571xmQ0nyVl7NUkNaE0M&origin=www.derederedesuondesu.club",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dykRRwrrjreUOjpZxusJWxTTZbockEx1SbMTf2qxVXetlIGkq1VW10rQBA7CGrgZFJGz0ZwHFLulMiFSUU6UXmS57Y53WnsBS_em0UCb9wxBH77Sho0571xmQ0nyVl7NUkNaE0M&origin=www.derederedesuondesu.club",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/3jb4s65epobg",
+     "embedUrl": "https://www.mp4upload.com/embed-3jb4s65epobg.html",
+     "label": "480p SD",
+     "bitrate": ""
     },
     {
-      "number": 4.0,
-      "title": "Episode 4",
-      "duration": "24m",
-      "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/3872d5d7-e55c-4c41-92c0-bff9dd9d7d69/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3872d5d7-e55c-4c41-92c0-bff9dd9d7d69%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3872d5d7-e55c-4c41-92c0-bff9dd9d7d69%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/3872d5d7-e55c-4c41-92c0-bff9dd9d7d69/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3872d5d7-e55c-4c41-92c0-bff9dd9d7d69%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/h4p6dlbtfi9a",
-          "embedUrl": "https://www.mp4upload.com/embed-h4p6dlbtfi9a.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/v9tyah1iy1kt",
-          "embedUrl": "https://www.mp4upload.com/embed-v9tyah1iy1kt.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/jgs052si2idy",
-          "embedUrl": "https://www.mp4upload.com/embed-jgs052si2idy.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyHbb9JTZl9hPRZHL7r4DIyTOvF7sLvB2QeQnhmYYMj6-tL0Meu-3iUxf9X0heVXQpZkQ9rVs9YuwNq94aeUfLEX1ABkqgfj-3SxjUnRa-h-XsSSEd3VZQzjIpbSKAf1TPAXECL&origin=www.derederedesuondesu.club",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyHbb9JTZl9hPRZHL7r4DIyTOvF7sLvB2QeQnhmYYMj6-tL0Meu-3iUxf9X0heVXQpZkQ9rVs9YuwNq94aeUfLEX1ABkqgfj-3SxjUnRa-h-XsSSEd3VZQzjIpbSKAf1TPAXECL&origin=www.derederedesuondesu.club",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 5.0,
-      "title": "Episode 5",
-      "duration": "24m",
-      "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/396eb084-811a-4a56-8101-983c6872217e/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3872d5d7-e55c-4c41-92c0-bff9dd9d7d69%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3872d5d7-e55c-4c41-92c0-bff9dd9d7d69%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/3872d5d7-e55c-4c41-92c0-bff9dd9d7d69/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3872d5d7-e55c-4c41-92c0-bff9dd9d7d69%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/02uz2yxf37dw",
-          "embedUrl": "https://www.mp4upload.com/embed-02uz2yxf37dw.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/q7knv24pficd",
-          "embedUrl": "https://www.mp4upload.com/embed-q7knv24pficd.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/9lsxeerlbg8r",
-          "embedUrl": "https://www.mp4upload.com/embed-9lsxeerlbg8r.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyScf56q8X3AC2aOKojq2nfsIhK2WjSONQHaLhqehYQJIYeSJmpSiRF7QSAJ7IDIQDaUZLl3RA7oI7jv9vcaY7aLfpdmflpzldAF1wEtuxbPrKGF-F6sVvX7sMivko_kulWhQ&origin=odgoingthree.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyScf56q8X3AC2aOKojq2nfsIhK2WjSONQHaLhqehYQJIYeSJmpSiRF7QSAJ7IDIQDaUZLl3RA7oI7jv9vcaY7aLfpdmflpzldAF1wEtuxbPrKGF-F6sVvX7sMivko_kulWhQ&origin=odgoingthree.blogspot.com",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 6.0,
-      "title": "Episode 6",
-      "duration": "24m",
-      "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/f5a49130-fcf6-4fcf-96f5-192e671d0e5c/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff5a49130-fcf6-4fcf-96f5-192e671d0e5c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff5a49130-fcf6-4fcf-96f5-192e671d0e5c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/f5a49130-fcf6-4fcf-96f5-192e671d0e5c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff5a49130-fcf6-4fcf-96f5-192e671d0e5c%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/pkbv1dbaxxz5",
-          "embedUrl": "https://www.mp4upload.com/embed-pkbv1dbaxxz5.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/1vim9k4lfplp",
-          "embedUrl": "https://www.mp4upload.com/embed-1vim9k4lfplp.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/5xt4j1jx7vjr",
-          "embedUrl": "https://www.mp4upload.com/embed-5xt4j1jx7vjr.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzZllbsMI2XUTG7sGDOrd35DDo6Z-DBuiw5D6jzxQUh6qio-Ka1Lc_i5jnNtxiRp44RRbTECTKhmVOu6eqJ642Geu1z5ZpRG3XDR41ySIc6hGsYAZIV_a98b9pP3xBg8NO1j6Hc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzZllbsMI2XUTG7sGDOrd35DDo6Z-DBuiw5D6jzxQUh6qio-Ka1Lc_i5jnNtxiRp44RRbTECTKhmVOu6eqJ642Geu1z5ZpRG3XDR41ySIc6hGsYAZIV_a98b9pP3xBg8NO1j6Hc",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 7.0,
-      "title": "Episode 7",
-      "duration": "24m",
-      "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/9b47480e-835c-4771-ae01-7abcf90647e1/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9b47480e-835c-4771-ae01-7abcf90647e1%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9b47480e-835c-4771-ae01-7abcf90647e1%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/9b47480e-835c-4771-ae01-7abcf90647e1/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9b47480e-835c-4771-ae01-7abcf90647e1%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/afmg1roeqxbj",
-          "embedUrl": "https://www.mp4upload.com/embed-afmg1roeqxbj.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/foqnbyklv0ep",
-          "embedUrl": "https://www.mp4upload.com/embed-foqnbyklv0ep.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/lbw6yizha64w",
-          "embedUrl": "https://www.mp4upload.com/embed-lbw6yizha64w.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxY59keCiOFUldLm7RB-3RzST2FaPTpQr780_goIJDrU_-pce0nMDhApuKO4b4CPAtmA4e59PStFCbwj6hvD8GPIk16J069sBOIE8wpOIvtVc66oMPA-yU4qTudJa9VjzP15Jme",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxY59keCiOFUldLm7RB-3RzST2FaPTpQr780_goIJDrU_-pce0nMDhApuKO4b4CPAtmA4e59PStFCbwj6hvD8GPIk16J069sBOIE8wpOIvtVc66oMPA-yU4qTudJa9VjzP15Jme",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 8.0,
-      "title": "Episode 8",
-      "duration": "24m",
-      "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158475.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcaf74636-ce82-4db1-aee4-058b23434607%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcaf74636-ce82-4db1-aee4-058b23434607%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/caf74636-ce82-4db1-aee4-058b23434607/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcaf74636-ce82-4db1-aee4-058b23434607%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/s189bxaxf9pw",
-          "embedUrl": "https://www.mp4upload.com/embed-s189bxaxf9pw.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/v68mbc5ldjnc",
-          "embedUrl": "https://www.mp4upload.com/embed-v68mbc5ldjnc.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/lyukjpdqnd4v",
-          "embedUrl": "https://www.mp4upload.com/embed-lyukjpdqnd4v.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyKsSV0PVHy1utGBk8tlIF4Nfk0DELKiZz5SKC2I7bv8hUgMQ0I-8C6fQN5pFAVfRsfUoHPIVUI_vpyCcajQh_nOrzDOfvAUSXwmaoucYy33aYI0zLQ3BE2s8TcYxvfCeMfXuwc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyKsSV0PVHy1utGBk8tlIF4Nfk0DELKiZz5SKC2I7bv8hUgMQ0I-8C6fQN5pFAVfRsfUoHPIVUI_vpyCcajQh_nOrzDOfvAUSXwmaoucYy33aYI0zLQ3BE2s8TcYxvfCeMfXuwc",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 9.0,
-      "title": "Episode 9",
-      "duration": "24m",
-      "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/639/1598067.jpg",
-      "url": "https://www.mp4upload.com/embed-5n8hzxquvqwb.html",
-      "embedUrl": "https://www.mp4upload.com/embed-5n8hzxquvqwb.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/ligkwez7sy9k",
-          "embedUrl": "https://www.mp4upload.com/embed-ligkwez7sy9k.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/u5yapqla51nt",
-          "embedUrl": "https://www.mp4upload.com/embed-u5yapqla51nt.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/5n8hzxquvqwb",
-          "embedUrl": "https://www.mp4upload.com/embed-5n8hzxquvqwb.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyiZQJhXB8q3bzkJUooXR9DaXuvUTn_ZzocJ4L3Kwywa2PoK7Upj35uiPvKCFHbgA0SKIf8KwgH3Y5dQO9PiLs0dKkoiW9SNwa7sv22d42jrfY_CGb_slHSYYbbf2Xhd63x1Ro",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyiZQJhXB8q3bzkJUooXR9DaXuvUTn_ZzocJ4L3Kwywa2PoK7Upj35uiPvKCFHbgA0SKIf8KwgH3Y5dQO9PiLs0dKkoiW9SNwa7sv22d42jrfY_CGb_slHSYYbbf2Xhd63x1Ro",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 10.0,
-      "title": "Episode 10",
-      "duration": "24m",
-      "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/ea5ec79d-cc49-4e53-8d77-694fe884eec6/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fea5ec79d-cc49-4e53-8d77-694fe884eec6%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fea5ec79d-cc49-4e53-8d77-694fe884eec6%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/ea5ec79d-cc49-4e53-8d77-694fe884eec6/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fea5ec79d-cc49-4e53-8d77-694fe884eec6%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/hy7dr8pm93oj",
-          "embedUrl": "https://www.mp4upload.com/embed-hy7dr8pm93oj.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/oyenub2rps4j",
-          "embedUrl": "https://www.mp4upload.com/embed-oyenub2rps4j.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/0ujr9eyxyvjt",
-          "embedUrl": "https://www.mp4upload.com/embed-0ujr9eyxyvjt.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwKqKIsN2Gj_aEkM2lfZoQEo6vG8ILBuwrIcK9lyXnC5rYpDBLouElWyXOA6X4jFylupIRP1yeSrdmjbMsVbLiZUOuGIVpVte4NU0omMtwGXgaJkNF0VRkd97sujwuovLXd6hhR",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwKqKIsN2Gj_aEkM2lfZoQEo6vG8ILBuwrIcK9lyXnC5rYpDBLouElWyXOA6X4jFylupIRP1yeSrdmjbMsVbLiZUOuGIVpVte4NU0omMtwGXgaJkNF0VRkd97sujwuovLXd6hhR",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 11.0,
-      "title": "Episode 11",
-      "duration": "24m",
-      "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/dfe7d381-a16e-4572-8ec9-b962fd7529ae/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdfe7d381-a16e-4572-8ec9-b962fd7529ae%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdfe7d381-a16e-4572-8ec9-b962fd7529ae%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/dfe7d381-a16e-4572-8ec9-b962fd7529ae/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdfe7d381-a16e-4572-8ec9-b962fd7529ae%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/zloxdwzjobfy",
-          "embedUrl": "https://www.mp4upload.com/embed-zloxdwzjobfy.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/2me0sota0htv",
-          "embedUrl": "https://www.mp4upload.com/embed-2me0sota0htv.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/33smvwcv34sx",
-          "embedUrl": "https://www.mp4upload.com/embed-33smvwcv34sx.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzuc7ztzJDn40TNFIiwhihq5Hux4sP9lMKrGWRTTZdaa7wQ2cDUFSZt9t94I1C3KH6qhTgADLlPKcEF628o3LCj3N4lxsxoiIE1PbtwoyKQrItHzv1v9DOSWBm3d-w-Zr9_q2Il",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzuc7ztzJDn40TNFIiwhihq5Hux4sP9lMKrGWRTTZdaa7wQ2cDUFSZt9t94I1C3KH6qhTgADLlPKcEF628o3LCj3N4lxsxoiIE1PbtwoyKQrItHzv1v9DOSWBm3d-w-Zr9_q2Il",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 12.0,
-      "title": "Episode 12",
-      "duration": "24m",
-      "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 12 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/bb37d876-5373-4df8-af20-b520d33c9230/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbb37d876-5373-4df8-af20-b520d33c9230%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbb37d876-5373-4df8-af20-b520d33c9230%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/bb37d876-5373-4df8-af20-b520d33c9230/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbb37d876-5373-4df8-af20-b520d33c9230%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/udnp5hmo9om5",
-          "embedUrl": "https://www.mp4upload.com/embed-udnp5hmo9om5.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/r8qzz8jo0duw",
-          "embedUrl": "https://www.mp4upload.com/embed-r8qzz8jo0duw.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/85g23cw5tgcf",
-          "embedUrl": "https://www.mp4upload.com/embed-85g23cw5tgcf.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyh9ngxSy2B2EQ4wBOOAB850EW9QoE0b0PdN4pmSLFhWRQWm8dYukHOuREh-waDr4RotzfzUKn1k63J1Mtw9kE6qKGQRzRkEZC81-DHU96MXVjtgqxtm9EnLePbHF754KLWy18",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyh9ngxSy2B2EQ4wBOOAB850EW9QoE0b0PdN4pmSLFhWRQWm8dYukHOuREh-waDr4RotzfzUKn1k63J1Mtw9kE6qKGQRzRkEZC81-DHU96MXVjtgqxtm9EnLePbHF754KLWy18",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 13.0,
-      "title": "Episode 13",
-      "duration": "24m",
-      "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 13 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/e9471d42-aaa0-419c-ace7-b287135244a6/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe9471d42-aaa0-419c-ace7-b287135244a6%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe9471d42-aaa0-419c-ace7-b287135244a6%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/e9471d42-aaa0-419c-ace7-b287135244a6/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe9471d42-aaa0-419c-ace7-b287135244a6%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/ie0e2sob4wj5",
-          "embedUrl": "https://www.mp4upload.com/embed-ie0e2sob4wj5.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/2fnadh1af3fz",
-          "embedUrl": "https://www.mp4upload.com/embed-2fnadh1af3fz.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/5845d7hzuymf",
-          "embedUrl": "https://www.mp4upload.com/embed-5845d7hzuymf.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzZU5gbeoy4BNUcW6cd1nCkVwokvGM9o6OxsEB1ajjjoUxayv3ZVX4sgUottEYy3hZxfQsBmDKPo9UNgQP1zxEiTrTYCzIi5tfNxVNvzXs1lUnxnxMtpWaWLleaeUind2BCiUU",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzZU5gbeoy4BNUcW6cd1nCkVwokvGM9o6OxsEB1ajjjoUxayv3ZVX4sgUottEYy3hZxfQsBmDKPo9UNgQP1zxEiTrTYCzIi5tfNxVNvzXs1lUnxnxMtpWaWLleaeUind2BCiUU",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzupzhIreFDHdfUCJVbNjVI1sSNdJtNh6Tv-TYbgaNbc6nSA8SoHAN0lFRz0f0_tPqr67Ub-nCXWmZ1MUA2lfrjO_ExhqHXX-JWXwS1U4aqSS0ZknOdeAWNR-BEbPdcUMY2yUYe&origin=odgoingthree.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzupzhIreFDHdfUCJVbNjVI1sSNdJtNh6Tv-TYbgaNbc6nSA8SoHAN0lFRz0f0_tPqr67Ub-nCXWmZ1MUA2lfrjO_ExhqHXX-JWXwS1U4aqSS0ZknOdeAWNR-BEbPdcUMY2yUYe&origin=odgoingthree.blogspot.com",
+     "bitrate": "",
+     "label": "720p HD"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Episode 2",
+   "duration": "24m",
+   "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 2 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/29a6d550-244f-4629-88fb-12bab3f581fc/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29a6d550-244f-4629-88fb-12bab3f581fc%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29a6d550-244f-4629-88fb-12bab3f581fc%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/29a6d550-244f-4629-88fb-12bab3f581fc/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F29a6d550-244f-4629-88fb-12bab3f581fc%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/1luvl36ginlm",
+     "embedUrl": "https://www.mp4upload.com/embed-1luvl36ginlm.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/o862yqwhypd9",
+     "embedUrl": "https://www.mp4upload.com/embed-o862yqwhypd9.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/90pd3015wguy",
+     "embedUrl": "https://www.mp4upload.com/embed-90pd3015wguy.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwmccTBasnDmwUIwhNC8SA9Gtc22Hn-pCC9Gg-iWL-hfrkm6bXqbSBKxoQLc7nIE2tBplEQ8AWLbmTyMcKx0dVVfuYswENL361Pgy-JRe3pFUdwRJFga3Xq3fbwr-tBeLNSwkCl&origin=www.derederedesuondesu.club",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwmccTBasnDmwUIwhNC8SA9Gtc22Hn-pCC9Gg-iWL-hfrkm6bXqbSBKxoQLc7nIE2tBplEQ8AWLbmTyMcKx0dVVfuYswENL361Pgy-JRe3pFUdwRJFga3Xq3fbwr-tBeLNSwkCl&origin=www.derederedesuondesu.club",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Episode 3",
+   "duration": "24m",
+   "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 3 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/87f2f2e4-b80f-42e6-b953-e1bb5b98bf6f/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F87f2f2e4-b80f-42e6-b953-e1bb5b98bf6f%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F87f2f2e4-b80f-42e6-b953-e1bb5b98bf6f%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/87f2f2e4-b80f-42e6-b953-e1bb5b98bf6f/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F87f2f2e4-b80f-42e6-b953-e1bb5b98bf6f%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/x6gallxvcqy6",
+     "embedUrl": "https://www.mp4upload.com/embed-x6gallxvcqy6.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/ppe52yw5hpte",
+     "embedUrl": "https://www.mp4upload.com/embed-ppe52yw5hpte.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/vozchkxxl0ng",
+     "embedUrl": "https://www.mp4upload.com/embed-vozchkxxl0ng.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dykRRwrrjreUOjpZxusJWxTTZbockEx1SbMTf2qxVXetlIGkq1VW10rQBA7CGrgZFJGz0ZwHFLulMiFSUU6UXmS57Y53WnsBS_em0UCb9wxBH77Sho0571xmQ0nyVl7NUkNaE0M&origin=www.derederedesuondesu.club",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dykRRwrrjreUOjpZxusJWxTTZbockEx1SbMTf2qxVXetlIGkq1VW10rQBA7CGrgZFJGz0ZwHFLulMiFSUU6UXmS57Y53WnsBS_em0UCb9wxBH77Sho0571xmQ0nyVl7NUkNaE0M&origin=www.derederedesuondesu.club",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Episode 4",
+   "duration": "24m",
+   "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 4 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/3872d5d7-e55c-4c41-92c0-bff9dd9d7d69/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3872d5d7-e55c-4c41-92c0-bff9dd9d7d69%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3872d5d7-e55c-4c41-92c0-bff9dd9d7d69%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/3872d5d7-e55c-4c41-92c0-bff9dd9d7d69/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3872d5d7-e55c-4c41-92c0-bff9dd9d7d69%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/h4p6dlbtfi9a",
+     "embedUrl": "https://www.mp4upload.com/embed-h4p6dlbtfi9a.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/v9tyah1iy1kt",
+     "embedUrl": "https://www.mp4upload.com/embed-v9tyah1iy1kt.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/jgs052si2idy",
+     "embedUrl": "https://www.mp4upload.com/embed-jgs052si2idy.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyHbb9JTZl9hPRZHL7r4DIyTOvF7sLvB2QeQnhmYYMj6-tL0Meu-3iUxf9X0heVXQpZkQ9rVs9YuwNq94aeUfLEX1ABkqgfj-3SxjUnRa-h-XsSSEd3VZQzjIpbSKAf1TPAXECL&origin=www.derederedesuondesu.club",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyHbb9JTZl9hPRZHL7r4DIyTOvF7sLvB2QeQnhmYYMj6-tL0Meu-3iUxf9X0heVXQpZkQ9rVs9YuwNq94aeUfLEX1ABkqgfj-3SxjUnRa-h-XsSSEd3VZQzjIpbSKAf1TPAXECL&origin=www.derederedesuondesu.club",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Episode 5",
+   "duration": "24m",
+   "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 5 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/396eb084-811a-4a56-8101-983c6872217e/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3872d5d7-e55c-4c41-92c0-bff9dd9d7d69%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3872d5d7-e55c-4c41-92c0-bff9dd9d7d69%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/3872d5d7-e55c-4c41-92c0-bff9dd9d7d69/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3872d5d7-e55c-4c41-92c0-bff9dd9d7d69%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/02uz2yxf37dw",
+     "embedUrl": "https://www.mp4upload.com/embed-02uz2yxf37dw.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/q7knv24pficd",
+     "embedUrl": "https://www.mp4upload.com/embed-q7knv24pficd.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/9lsxeerlbg8r",
+     "embedUrl": "https://www.mp4upload.com/embed-9lsxeerlbg8r.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyScf56q8X3AC2aOKojq2nfsIhK2WjSONQHaLhqehYQJIYeSJmpSiRF7QSAJ7IDIQDaUZLl3RA7oI7jv9vcaY7aLfpdmflpzldAF1wEtuxbPrKGF-F6sVvX7sMivko_kulWhQ&origin=odgoingthree.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyScf56q8X3AC2aOKojq2nfsIhK2WjSONQHaLhqehYQJIYeSJmpSiRF7QSAJ7IDIQDaUZLl3RA7oI7jv9vcaY7aLfpdmflpzldAF1wEtuxbPrKGF-F6sVvX7sMivko_kulWhQ&origin=odgoingthree.blogspot.com",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Episode 6",
+   "duration": "24m",
+   "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 6 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/f5a49130-fcf6-4fcf-96f5-192e671d0e5c/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff5a49130-fcf6-4fcf-96f5-192e671d0e5c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff5a49130-fcf6-4fcf-96f5-192e671d0e5c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/f5a49130-fcf6-4fcf-96f5-192e671d0e5c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff5a49130-fcf6-4fcf-96f5-192e671d0e5c%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/pkbv1dbaxxz5",
+     "embedUrl": "https://www.mp4upload.com/embed-pkbv1dbaxxz5.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/1vim9k4lfplp",
+     "embedUrl": "https://www.mp4upload.com/embed-1vim9k4lfplp.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/5xt4j1jx7vjr",
+     "embedUrl": "https://www.mp4upload.com/embed-5xt4j1jx7vjr.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzZllbsMI2XUTG7sGDOrd35DDo6Z-DBuiw5D6jzxQUh6qio-Ka1Lc_i5jnNtxiRp44RRbTECTKhmVOu6eqJ642Geu1z5ZpRG3XDR41ySIc6hGsYAZIV_a98b9pP3xBg8NO1j6Hc",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzZllbsMI2XUTG7sGDOrd35DDo6Z-DBuiw5D6jzxQUh6qio-Ka1Lc_i5jnNtxiRp44RRbTECTKhmVOu6eqJ642Geu1z5ZpRG3XDR41ySIc6hGsYAZIV_a98b9pP3xBg8NO1j6Hc",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Episode 7",
+   "duration": "24m",
+   "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 7 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/9b47480e-835c-4771-ae01-7abcf90647e1/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9b47480e-835c-4771-ae01-7abcf90647e1%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9b47480e-835c-4771-ae01-7abcf90647e1%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/9b47480e-835c-4771-ae01-7abcf90647e1/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9b47480e-835c-4771-ae01-7abcf90647e1%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/afmg1roeqxbj",
+     "embedUrl": "https://www.mp4upload.com/embed-afmg1roeqxbj.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/foqnbyklv0ep",
+     "embedUrl": "https://www.mp4upload.com/embed-foqnbyklv0ep.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/lbw6yizha64w",
+     "embedUrl": "https://www.mp4upload.com/embed-lbw6yizha64w.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxY59keCiOFUldLm7RB-3RzST2FaPTpQr780_goIJDrU_-pce0nMDhApuKO4b4CPAtmA4e59PStFCbwj6hvD8GPIk16J069sBOIE8wpOIvtVc66oMPA-yU4qTudJa9VjzP15Jme",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxY59keCiOFUldLm7RB-3RzST2FaPTpQr780_goIJDrU_-pce0nMDhApuKO4b4CPAtmA4e59PStFCbwj6hvD8GPIk16J069sBOIE8wpOIvtVc66oMPA-yU4qTudJa9VjzP15Jme",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Episode 8",
+   "duration": "24m",
+   "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 8 Subtitle Indonesia",
+   "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/07/158475.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcaf74636-ce82-4db1-aee4-058b23434607%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcaf74636-ce82-4db1-aee4-058b23434607%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/caf74636-ce82-4db1-aee4-058b23434607/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcaf74636-ce82-4db1-aee4-058b23434607%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/s189bxaxf9pw",
+     "embedUrl": "https://www.mp4upload.com/embed-s189bxaxf9pw.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/v68mbc5ldjnc",
+     "embedUrl": "https://www.mp4upload.com/embed-v68mbc5ldjnc.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/lyukjpdqnd4v",
+     "embedUrl": "https://www.mp4upload.com/embed-lyukjpdqnd4v.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyKsSV0PVHy1utGBk8tlIF4Nfk0DELKiZz5SKC2I7bv8hUgMQ0I-8C6fQN5pFAVfRsfUoHPIVUI_vpyCcajQh_nOrzDOfvAUSXwmaoucYy33aYI0zLQ3BE2s8TcYxvfCeMfXuwc",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyKsSV0PVHy1utGBk8tlIF4Nfk0DELKiZz5SKC2I7bv8hUgMQ0I-8C6fQN5pFAVfRsfUoHPIVUI_vpyCcajQh_nOrzDOfvAUSXwmaoucYy33aYI0zLQ3BE2s8TcYxvfCeMfXuwc",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Episode 9",
+   "duration": "24m",
+   "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 9 Subtitle Indonesia",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/639/1598067.jpg",
+   "url": "https://www.mp4upload.com/embed-5n8hzxquvqwb.html",
+   "embedUrl": "https://www.mp4upload.com/embed-5n8hzxquvqwb.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/ligkwez7sy9k",
+     "embedUrl": "https://www.mp4upload.com/embed-ligkwez7sy9k.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/u5yapqla51nt",
+     "embedUrl": "https://www.mp4upload.com/embed-u5yapqla51nt.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/5n8hzxquvqwb",
+     "embedUrl": "https://www.mp4upload.com/embed-5n8hzxquvqwb.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyiZQJhXB8q3bzkJUooXR9DaXuvUTn_ZzocJ4L3Kwywa2PoK7Upj35uiPvKCFHbgA0SKIf8KwgH3Y5dQO9PiLs0dKkoiW9SNwa7sv22d42jrfY_CGb_slHSYYbbf2Xhd63x1Ro",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyiZQJhXB8q3bzkJUooXR9DaXuvUTn_ZzocJ4L3Kwywa2PoK7Upj35uiPvKCFHbgA0SKIf8KwgH3Y5dQO9PiLs0dKkoiW9SNwa7sv22d42jrfY_CGb_slHSYYbbf2Xhd63x1Ro",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Episode 10",
+   "duration": "24m",
+   "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 10 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/ea5ec79d-cc49-4e53-8d77-694fe884eec6/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fea5ec79d-cc49-4e53-8d77-694fe884eec6%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fea5ec79d-cc49-4e53-8d77-694fe884eec6%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/ea5ec79d-cc49-4e53-8d77-694fe884eec6/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fea5ec79d-cc49-4e53-8d77-694fe884eec6%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/hy7dr8pm93oj",
+     "embedUrl": "https://www.mp4upload.com/embed-hy7dr8pm93oj.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/oyenub2rps4j",
+     "embedUrl": "https://www.mp4upload.com/embed-oyenub2rps4j.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/0ujr9eyxyvjt",
+     "embedUrl": "https://www.mp4upload.com/embed-0ujr9eyxyvjt.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwKqKIsN2Gj_aEkM2lfZoQEo6vG8ILBuwrIcK9lyXnC5rYpDBLouElWyXOA6X4jFylupIRP1yeSrdmjbMsVbLiZUOuGIVpVte4NU0omMtwGXgaJkNF0VRkd97sujwuovLXd6hhR",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwKqKIsN2Gj_aEkM2lfZoQEo6vG8ILBuwrIcK9lyXnC5rYpDBLouElWyXOA6X4jFylupIRP1yeSrdmjbMsVbLiZUOuGIVpVte4NU0omMtwGXgaJkNF0VRkd97sujwuovLXd6hhR",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Episode 11",
+   "duration": "24m",
+   "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 11 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/dfe7d381-a16e-4572-8ec9-b962fd7529ae/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdfe7d381-a16e-4572-8ec9-b962fd7529ae%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdfe7d381-a16e-4572-8ec9-b962fd7529ae%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/dfe7d381-a16e-4572-8ec9-b962fd7529ae/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdfe7d381-a16e-4572-8ec9-b962fd7529ae%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/zloxdwzjobfy",
+     "embedUrl": "https://www.mp4upload.com/embed-zloxdwzjobfy.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/2me0sota0htv",
+     "embedUrl": "https://www.mp4upload.com/embed-2me0sota0htv.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/33smvwcv34sx",
+     "embedUrl": "https://www.mp4upload.com/embed-33smvwcv34sx.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzuc7ztzJDn40TNFIiwhihq5Hux4sP9lMKrGWRTTZdaa7wQ2cDUFSZt9t94I1C3KH6qhTgADLlPKcEF628o3LCj3N4lxsxoiIE1PbtwoyKQrItHzv1v9DOSWBm3d-w-Zr9_q2Il",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzuc7ztzJDn40TNFIiwhihq5Hux4sP9lMKrGWRTTZdaa7wQ2cDUFSZt9t94I1C3KH6qhTgADLlPKcEF628o3LCj3N4lxsxoiIE1PbtwoyKQrItHzv1v9DOSWBm3d-w-Zr9_q2Il",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Episode 12",
+   "duration": "24m",
+   "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 12 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/bb37d876-5373-4df8-af20-b520d33c9230/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbb37d876-5373-4df8-af20-b520d33c9230%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbb37d876-5373-4df8-af20-b520d33c9230%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/bb37d876-5373-4df8-af20-b520d33c9230/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbb37d876-5373-4df8-af20-b520d33c9230%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/udnp5hmo9om5",
+     "embedUrl": "https://www.mp4upload.com/embed-udnp5hmo9om5.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/r8qzz8jo0duw",
+     "embedUrl": "https://www.mp4upload.com/embed-r8qzz8jo0duw.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/85g23cw5tgcf",
+     "embedUrl": "https://www.mp4upload.com/embed-85g23cw5tgcf.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyh9ngxSy2B2EQ4wBOOAB850EW9QoE0b0PdN4pmSLFhWRQWm8dYukHOuREh-waDr4RotzfzUKn1k63J1Mtw9kE6qKGQRzRkEZC81-DHU96MXVjtgqxtm9EnLePbHF754KLWy18",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyh9ngxSy2B2EQ4wBOOAB850EW9QoE0b0PdN4pmSLFhWRQWm8dYukHOuREh-waDr4RotzfzUKn1k63J1Mtw9kE6qKGQRzRkEZC81-DHU96MXVjtgqxtm9EnLePbHF754KLWy18",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Episode 13",
+   "duration": "24m",
+   "synopsis": "Nijusseiki Denki Mokuroku — Nijusseiki Denki Mokuroku Episode 13 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/e9471d42-aaa0-419c-ace7-b287135244a6/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe9471d42-aaa0-419c-ace7-b287135244a6%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe9471d42-aaa0-419c-ace7-b287135244a6%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/e9471d42-aaa0-419c-ace7-b287135244a6/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe9471d42-aaa0-419c-ace7-b287135244a6%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/ie0e2sob4wj5",
+     "embedUrl": "https://www.mp4upload.com/embed-ie0e2sob4wj5.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/2fnadh1af3fz",
+     "embedUrl": "https://www.mp4upload.com/embed-2fnadh1af3fz.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/5845d7hzuymf",
+     "embedUrl": "https://www.mp4upload.com/embed-5845d7hzuymf.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzZU5gbeoy4BNUcW6cd1nCkVwokvGM9o6OxsEB1ajjjoUxayv3ZVX4sgUottEYy3hZxfQsBmDKPo9UNgQP1zxEiTrTYCzIi5tfNxVNvzXs1lUnxnxMtpWaWLleaeUind2BCiUU",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzZU5gbeoy4BNUcW6cd1nCkVwokvGM9o6OxsEB1ajjjoUxayv3ZVX4sgUottEYy3hZxfQsBmDKPo9UNgQP1zxEiTrTYCzIi5tfNxVNvzXs1lUnxnxMtpWaWLleaeUind2BCiUU",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  }
+ ]
 }

@@ -1,611 +1,603 @@
 {
-  "id": "jigokuraku-season-2",
-  "title": "Jigokuraku Season 2",
-  "total": 12,
-  "episodes": [
+ "id": "jigokuraku-season-2",
+ "title": "Jigokuraku Season 2",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Fajar dan Kebingungan",
+   "duration": "25m",
+   "synopsis": "Shugen dan Jikka dikirim ke Shinsenkyo, sementara Gabimaru dan rekan-rekannya bertarung melawan Aza Chobe dan Toma.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/2wzISrFWV8d5rtjb9KhfdseK06Z.jpg",
+   "url": "https://www.mp4upload.com/embed-eg0r5pfk14j7.html",
+   "embedUrl": "https://www.mp4upload.com/embed-eg0r5pfk14j7.html",
+   "servers": [
     {
-      "number": 1,
-      "title": "Fajar dan Kebingungan",
-      "duration": "25m",
-      "synopsis": "Shugen dan Jikka dikirim ke Shinsenkyo, sementara Gabimaru dan rekan-rekannya bertarung melawan Aza Chobe dan Toma.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/2wzISrFWV8d5rtjb9KhfdseK06Z.jpg",
-      "url": "https://www.mp4upload.com/embed-eg0r5pfk14j7.html",
-      "embedUrl": "https://www.mp4upload.com/embed-eg0r5pfk14j7.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/7f59-1768177295738.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/7f59-1768177295738.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/eg0r5pfk14j7",
-          "embedUrl": "https://www.mp4upload.com/embed-eg0r5pfk14j7.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0er31ycise4y",
-          "embedUrl": "https://www.mp4upload.com/embed-0er31ycise4y.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/y1se9mm5411e",
-          "embedUrl": "https://www.mp4upload.com/embed-y1se9mm5411e.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyXxveGZqf2uhdM-aVeb2tigEvq4a_c7fwDFlGAdXCOcW_-ocHe3dzOEkb7mlL-7p8hDzG1w4Ykw5968222Mp2pY1KKkB59ww9vFU4302KpiekZ2XQvYZVHv38cGyb3zQLF6to",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyXxveGZqf2uhdM-aVeb2tigEvq4a_c7fwDFlGAdXCOcW_-ocHe3dzOEkb7mlL-7p8hDzG1w4Ykw5968222Mp2pY1KKkB59ww9vFU4302KpiekZ2XQvYZVHv38cGyb3zQLF6to"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/7f59-1768177295738.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/7f59-1768177295738.mp4"
     },
     {
-      "number": 2,
-      "title": "Realitas dan Fantasi",
-      "duration": "24m",
-      "synopsis": "Aza Chobe dan Gabimaru kalah dalam pertarungan, tapi Mei menghentikan pertarungan mereka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/zFqylZ9YjHeooe5J0K34ufr1yV9.jpg",
-      "url": "https://www.mp4upload.com/embed-hwvsyijbfv7b.html",
-      "embedUrl": "https://www.mp4upload.com/embed-hwvsyijbfv7b.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/eee0-1768812562404.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/eee0-1768812562404.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hwvsyijbfv7b",
-          "embedUrl": "https://www.mp4upload.com/embed-hwvsyijbfv7b.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/m358kdxpvkaj",
-          "embedUrl": "https://www.mp4upload.com/embed-m358kdxpvkaj.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rlpbfach1hri",
-          "embedUrl": "https://www.mp4upload.com/embed-rlpbfach1hri.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzIssbvyadFFtfVTz1W04evt4kMqjBSD4SAjPYYW-kzW_9v11v5_MdHufn8nu_igJPqRkNXnKuoS-HTinFnEwOeUi1KBteSv5kEgLIclbYNCNw2cMVIHZ58TGbQ6z8lZZoX0Ak",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzIssbvyadFFtfVTz1W04evt4kMqjBSD4SAjPYYW-kzW_9v11v5_MdHufn8nu_igJPqRkNXnKuoS-HTinFnEwOeUi1KBteSv5kEgLIclbYNCNw2cMVIHZ58TGbQ6z8lZZoX0Ak"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/eg0r5pfk14j7",
+     "embedUrl": "https://www.mp4upload.com/embed-eg0r5pfk14j7.html"
     },
     {
-      "number": 3,
-      "title": "Kekekalan dan Perubahan",
-      "duration": "24m",
-      "synopsis": "Saat Aza Chobe bertarung melawan Rien, Gabimaru mendapatkan kembali ingatannya dan mulai berlatih penggunaan tao.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/1iCVihRZNcSjuPEqX0tCCgrtMMG.jpg",
-      "url": "https://www.mp4upload.com/embed-q5v0oyrjhnnz.html",
-      "embedUrl": "https://www.mp4upload.com/embed-q5v0oyrjhnnz.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/3c0b-1769359470547.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/3c0b-1769359470547.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/q5v0oyrjhnnz",
-          "embedUrl": "https://www.mp4upload.com/embed-q5v0oyrjhnnz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/moscn1efvbr7",
-          "embedUrl": "https://www.mp4upload.com/embed-moscn1efvbr7.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8fx3tzg0nq5r",
-          "embedUrl": "https://www.mp4upload.com/embed-8fx3tzg0nq5r.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyjZqeMnR2JHv9TpbN5Tr7exa_eMF9we15eey0LB__IwPi2z8ndNhMMjDRyPWvBpAqZedRkR6Ml3ytpcCuYm3Z_tVOnKayC-kjvzlv7XLQclVdA3GDjoe4b2vizWIx1wame9Bk",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyjZqeMnR2JHv9TpbN5Tr7exa_eMF9we15eey0LB__IwPi2z8ndNhMMjDRyPWvBpAqZedRkR6Ml3ytpcCuYm3Z_tVOnKayC-kjvzlv7XLQclVdA3GDjoe4b2vizWIx1wame9Bk"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0er31ycise4y",
+     "embedUrl": "https://www.mp4upload.com/embed-0er31ycise4y.html"
     },
     {
-      "number": 4,
-      "title": "Kode Samurai dan Pembantaian",
-      "duration": "24m",
-      "synopsis": "Sagiri yakin Shugen akan menjadi sekutunya dan sangat menantikan kedatangan ekspedisi tersebut, namun Shion ragu.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/z9jGQEbyq3h4wK2lkJkkY0rfLvf.jpg",
-      "url": "https://www.mp4upload.com/embed-npe9qujjxsz6.html",
-      "embedUrl": "https://www.mp4upload.com/embed-npe9qujjxsz6.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/6d3d-1769963865782.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/6d3d-1769963865782.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/npe9qujjxsz6",
-          "embedUrl": "https://www.mp4upload.com/embed-npe9qujjxsz6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5dbeuruaxsuc",
-          "embedUrl": "https://www.mp4upload.com/embed-5dbeuruaxsuc.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/19vftpo551tf",
-          "embedUrl": "https://www.mp4upload.com/embed-19vftpo551tf.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxy5oEKdV-1PVyprYdWO8raJ1So5B8Ola0TltzkNCo_mTxdoN5A-t66OmKIfwOQs20PO97VLQ6WVDr5rmul1ihQKUdSMU-Xq3EaJmqjlg8e-0-JdrNgawkQqALaSOYv94djdvw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxy5oEKdV-1PVyprYdWO8raJ1So5B8Ola0TltzkNCo_mTxdoN5A-t66OmKIfwOQs20PO97VLQ6WVDr5rmul1ihQKUdSMU-Xq3EaJmqjlg8e-0-JdrNgawkQqALaSOYv94djdvw"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/y1se9mm5411e",
+     "embedUrl": "https://www.mp4upload.com/embed-y1se9mm5411e.html"
     },
     {
-      "number": 5,
-      "title": "Manusia dan Orang Bijak",
-      "duration": "24m",
-      "synopsis": "Saat para ekspedisi bersiap, Gabimaru bertanya pada Mei apakah dia yakin ingin meninggalkan pulau bersama mereka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/wnqaZvCNNk3A8pv7eAjk6TljRDF.jpg",
-      "url": "https://www.mp4upload.com/embed-7nhzvvj79m3q.html",
-      "embedUrl": "https://www.mp4upload.com/embed-7nhzvvj79m3q.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/b994-1770570670792.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/b994-1770570670792.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7nhzvvj79m3q",
-          "embedUrl": "https://www.mp4upload.com/embed-7nhzvvj79m3q.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7vnlwqslwxd5",
-          "embedUrl": "https://www.mp4upload.com/embed-7vnlwqslwxd5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5zsqkbdfa9v2",
-          "embedUrl": "https://www.mp4upload.com/embed-5zsqkbdfa9v2.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyFmWuVw0tQ7VY0DiXTK-PXNjH9WSyHrnZGV6L8Ea2BmeyLDlrISHHJfDlLmQoicW7-uPot2veqa2XM7noX5xKKrvfPWUhSQuouhkij7KSCHmnksPlo1nD09shdAUdG0CrBqZKL",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyFmWuVw0tQ7VY0DiXTK-PXNjH9WSyHrnZGV6L8Ea2BmeyLDlrISHHJfDlLmQoicW7-uPot2veqa2XM7noX5xKKrvfPWUhSQuouhkij7KSCHmnksPlo1nD09shdAUdG0CrBqZKL"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Penghalang dan Pemulihan",
-      "duration": "24m",
-      "synopsis": "Kelompok Gabimaru akhirnya memasuki gunung suci, namun Tensen dapat melihat semua yang mereka lakukan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/1mqcZ361jdMRD0jf9SC93vQJ7ht.jpg",
-      "url": "https://www.mp4upload.com/embed-59ndpjyj9qhn.html",
-      "embedUrl": "https://www.mp4upload.com/embed-59ndpjyj9qhn.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/3a6a-1771172982710.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/3a6a-1771172982710.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/59ndpjyj9qhn",
-          "embedUrl": "https://www.mp4upload.com/embed-59ndpjyj9qhn.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/v93mbu8fr8j4",
-          "embedUrl": "https://www.mp4upload.com/embed-v93mbu8fr8j4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0hruntckubrq",
-          "embedUrl": "https://www.mp4upload.com/embed-0hruntckubrq.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx4Go_-a4ivt9YhZLf9Q9G0il8oiFWwr8kdL3G0LkqzmpcyWu1tdqPvgVzrQnPXB8Mo1XXzF4w9yPPMlfc0RKyWzJbJZbumOh-ahWnFK2StG9R7pJntdqOYN4iU3R8Cl8ORUVAo",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx4Go_-a4ivt9YhZLf9Q9G0il8oiFWwr8kdL3G0LkqzmpcyWu1tdqPvgVzrQnPXB8Mo1XXzF4w9yPPMlfc0RKyWzJbJZbumOh-ahWnFK2StG9R7pJntdqOYN4iU3R8Cl8ORUVAo"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Dua Orang dan Satu Orang",
-      "duration": "24m",
-      "synopsis": "Gantetsusai dan Fuchi berjuang melawan Tao Fa, tapi mereka tampak bersenang-senang.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/6FIYLFojxuPtqBQTg4yPKiQdeUl.jpg",
-      "url": "https://www.mp4upload.com/embed-0rfs1svsz1uq.html",
-      "embedUrl": "https://www.mp4upload.com/embed-0rfs1svsz1uq.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] file.lotnok.id 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://file.lotnok.id/d28c-1771778354537.mp4",
-          "embedUrl": "https://file.lotnok.id/d28c-1771778354537.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0rfs1svsz1uq",
-          "embedUrl": "https://www.mp4upload.com/embed-0rfs1svsz1uq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/a8iy19n4lsv5",
-          "embedUrl": "https://www.mp4upload.com/embed-a8iy19n4lsv5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ehdm80vrjji1",
-          "embedUrl": "https://www.mp4upload.com/embed-ehdm80vrjji1.html"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Krisan dan Persik",
-      "duration": "24m",
-      "synopsis": "Saat Tao Fa meminta bantuan Ju Fa, Ju Fa teringat saat-saat mereka menghabiskan waktu bersama.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/x0ihmwPMql3SERh9Q13Lty9vqsC.jpg",
-      "url": "https://www.mp4upload.com/embed-radxkno9enh5.html",
-      "embedUrl": "https://www.mp4upload.com/embed-radxkno9enh5.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/2255-1772385725451.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/2255-1772385725451.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/radxkno9enh5",
-          "embedUrl": "https://www.mp4upload.com/embed-radxkno9enh5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/uzwf97h5kzyw",
-          "embedUrl": "https://www.mp4upload.com/embed-uzwf97h5kzyw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ay5118cirken",
-          "embedUrl": "https://www.mp4upload.com/embed-ay5118cirken.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwltZzOnG6mczY5kfxn7zylCXaC_iKhAcoz8SRsapnHVFdIJbOadWeN5Hg-COIuNmA6RRmNZ-ROlm0D6qmoKDQEcsDgxEd7MTHCF-2T_wn7rpyItL3DBawS4Gk23Po4ooJZZuSX",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwltZzOnG6mczY5kfxn7zylCXaC_iKhAcoz8SRsapnHVFdIJbOadWeN5Hg-COIuNmA6RRmNZ-ROlm0D6qmoKDQEcsDgxEd7MTHCF-2T_wn7rpyItL3DBawS4Gk23Po4ooJZZuSX"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Cinta dan Karma",
-      "duration": "24m",
-      "synopsis": "Para ekspedisi bekerja sama untuk menghadapi Tao Fa dan Ju Fa, yang telah mengalami transformasi Kishikai.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/naK0MmRAxo6kch2nZhLllxz4eHY.jpg",
-      "url": "https://www.mp4upload.com/embed-71cf9pp63cv8.html",
-      "embedUrl": "https://www.mp4upload.com/embed-71cf9pp63cv8.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/78c9-1772990167253.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/78c9-1772990167253.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/71cf9pp63cv8",
-          "embedUrl": "https://www.mp4upload.com/embed-71cf9pp63cv8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/w10vj3w6wpa9",
-          "embedUrl": "https://www.mp4upload.com/embed-w10vj3w6wpa9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hoj4i42r269v",
-          "embedUrl": "https://www.mp4upload.com/embed-hoj4i42r269v.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dz_jKvbJF4tQZ4ok69gFW2TgBadj3aOgEadYRmQHEpqVzHIgjW9yJ4h8BZ9v5H_Z8uRmL32abhz1zSqlZFnOnJKmMsr2ca4Hw0Yr5JSAMNG7WoH3CYRNplg0kOgbIMokMyO3OM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz_jKvbJF4tQZ4ok69gFW2TgBadj3aOgEadYRmQHEpqVzHIgjW9yJ4h8BZ9v5H_Z8uRmL32abhz1zSqlZFnOnJKmMsr2ca4Hw0Yr5JSAMNG7WoH3CYRNplg0kOgbIMokMyO3OM"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Guru dan Murid",
-      "duration": "24m",
-      "synopsis": "Shion dan Nurugai menghadapi Zhu Jin, namun kedua belah pihak tidak memiliki kemampuan untuk menghabisi satu sama lain.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/tWpF3Qr1YjefmGt9RlxribaRQMD.jpg",
-      "url": "https://www.mp4upload.com/embed-h1ao01x3um2c.html",
-      "embedUrl": "https://www.mp4upload.com/embed-h1ao01x3um2c.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/d5c0-1773592803420.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/d5c0-1773592803420.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/h1ao01x3um2c",
-          "embedUrl": "https://www.mp4upload.com/embed-h1ao01x3um2c.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/coipzq61q2kk",
-          "embedUrl": "https://www.mp4upload.com/embed-coipzq61q2kk.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/aoi5osmp44uo",
-          "embedUrl": "https://www.mp4upload.com/embed-aoi5osmp44uo.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxLF215kPsxjA-Zf6jhPWEHzvEt7oSdlfJybMQHwcZBFkUQOCHxd4bKCs6J87R3CpRq85BPLavhEN8x-DkP_Add-dT4TgSQo0JztISscBTulG2-HEDCAljNqnVwrPKsc4WKv7c",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxLF215kPsxjA-Zf6jhPWEHzvEt7oSdlfJybMQHwcZBFkUQOCHxd4bKCs6J87R3CpRq85BPLavhEN8x-DkP_Add-dT4TgSQo0JztISscBTulG2-HEDCAljNqnVwrPKsc4WKv7c"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Kefanaan dan Api",
-      "duration": "24m",
-      "synopsis": "Gabimaru mengingat hari-hari yang dia habiskan bersama Yui. Bagaimana pertarungannya melawan Rien akan berakhir?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/kmMbC5ApvlGsvFhGZV2bQwUKoko.jpg",
-      "url": "https://www.mp4upload.com/embed-d9cyiiv2c5m5.html",
-      "embedUrl": "https://www.mp4upload.com/embed-d9cyiiv2c5m5.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/a2de-1774197975772.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/a2de-1774197975772.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/d9cyiiv2c5m5",
-          "embedUrl": "https://www.mp4upload.com/embed-d9cyiiv2c5m5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/at0ilgk02b39",
-          "embedUrl": "https://www.mp4upload.com/embed-at0ilgk02b39.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/l1msjtgi51if",
-          "embedUrl": "https://www.mp4upload.com/embed-l1msjtgi51if.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyeST5jXUg1v0odt6brLD_5ib6eI90jcLjeIG3We7f-43HfzwuMVn_5njbD4bSRiZKGuOUaJm7cN1o5PNyMDH-94h7V_x7GJqfnNr0pNEAjGadsMBtuR2rJN6YuCmKLZos2vQ&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyeST5jXUg1v0odt6brLD_5ib6eI90jcLjeIG3We7f-43HfzwuMVn_5njbD4bSRiZKGuOUaJm7cN1o5PNyMDH-94h7V_x7GJqfnNr0pNEAjGadsMBtuR2rJN6YuCmKLZos2vQ&origin="
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Akhir dan Awal",
-      "duration": "24m",
-      "synopsis": "Saat Gabimaru dan rekan-rekannya menyelesaikan pertempuran mereka masing-masing, ekspedisi tambahan tiba.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/k0i6XHRvknsDvSc8759I0MlNKkg.jpg",
-      "url": "https://www.mp4upload.com/embed-cjderv5owyr7.html",
-      "embedUrl": "https://www.mp4upload.com/embed-cjderv5owyr7.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/3158-1774802599562.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/3158-1774802599562.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/cjderv5owyr7",
-          "embedUrl": "https://www.mp4upload.com/embed-cjderv5owyr7.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wu5uv16lr83d",
-          "embedUrl": "https://www.mp4upload.com/embed-wu5uv16lr83d.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vhrfwdm6y3s1",
-          "embedUrl": "https://www.mp4upload.com/embed-vhrfwdm6y3s1.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxX1zc2NioRElKILT1Gde-nZQtlE1nQC9S8Ur1njlVy-sJlqdhxONiQ9-l4EYOQIiEWMItmwQpq_wsJRwSxmAjVJz4aHPDl5hsZFZ6gpPFtGN1so3mqgjHzqWXc-qv3emR71XA&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxX1zc2NioRElKILT1Gde-nZQtlE1nQC9S8Ur1njlVy-sJlqdhxONiQ9-l4EYOQIiEWMItmwQpq_wsJRwSxmAjVJz4aHPDl5hsZFZ6gpPFtGN1so3mqgjHzqWXc-qv3emR71XA&origin="
-        }
-      ]
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyXxveGZqf2uhdM-aVeb2tigEvq4a_c7fwDFlGAdXCOcW_-ocHe3dzOEkb7mlL-7p8hDzG1w4Ykw5968222Mp2pY1KKkB59ww9vFU4302KpiekZ2XQvYZVHv38cGyb3zQLF6to",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyXxveGZqf2uhdM-aVeb2tigEvq4a_c7fwDFlGAdXCOcW_-ocHe3dzOEkb7mlL-7p8hDzG1w4Ykw5968222Mp2pY1KKkB59ww9vFU4302KpiekZ2XQvYZVHv38cGyb3zQLF6to"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Realitas dan Fantasi",
+   "duration": "24m",
+   "synopsis": "Aza Chobe dan Gabimaru kalah dalam pertarungan, tapi Mei menghentikan pertarungan mereka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/zFqylZ9YjHeooe5J0K34ufr1yV9.jpg",
+   "url": "https://www.mp4upload.com/embed-hwvsyijbfv7b.html",
+   "embedUrl": "https://www.mp4upload.com/embed-hwvsyijbfv7b.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/eee0-1768812562404.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/eee0-1768812562404.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hwvsyijbfv7b",
+     "embedUrl": "https://www.mp4upload.com/embed-hwvsyijbfv7b.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/m358kdxpvkaj",
+     "embedUrl": "https://www.mp4upload.com/embed-m358kdxpvkaj.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rlpbfach1hri",
+     "embedUrl": "https://www.mp4upload.com/embed-rlpbfach1hri.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzIssbvyadFFtfVTz1W04evt4kMqjBSD4SAjPYYW-kzW_9v11v5_MdHufn8nu_igJPqRkNXnKuoS-HTinFnEwOeUi1KBteSv5kEgLIclbYNCNw2cMVIHZ58TGbQ6z8lZZoX0Ak",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzIssbvyadFFtfVTz1W04evt4kMqjBSD4SAjPYYW-kzW_9v11v5_MdHufn8nu_igJPqRkNXnKuoS-HTinFnEwOeUi1KBteSv5kEgLIclbYNCNw2cMVIHZ58TGbQ6z8lZZoX0Ak"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Kekekalan dan Perubahan",
+   "duration": "24m",
+   "synopsis": "Saat Aza Chobe bertarung melawan Rien, Gabimaru mendapatkan kembali ingatannya dan mulai berlatih penggunaan tao.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/1iCVihRZNcSjuPEqX0tCCgrtMMG.jpg",
+   "url": "https://www.mp4upload.com/embed-q5v0oyrjhnnz.html",
+   "embedUrl": "https://www.mp4upload.com/embed-q5v0oyrjhnnz.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/3c0b-1769359470547.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/3c0b-1769359470547.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/q5v0oyrjhnnz",
+     "embedUrl": "https://www.mp4upload.com/embed-q5v0oyrjhnnz.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/moscn1efvbr7",
+     "embedUrl": "https://www.mp4upload.com/embed-moscn1efvbr7.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8fx3tzg0nq5r",
+     "embedUrl": "https://www.mp4upload.com/embed-8fx3tzg0nq5r.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyjZqeMnR2JHv9TpbN5Tr7exa_eMF9we15eey0LB__IwPi2z8ndNhMMjDRyPWvBpAqZedRkR6Ml3ytpcCuYm3Z_tVOnKayC-kjvzlv7XLQclVdA3GDjoe4b2vizWIx1wame9Bk",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyjZqeMnR2JHv9TpbN5Tr7exa_eMF9we15eey0LB__IwPi2z8ndNhMMjDRyPWvBpAqZedRkR6Ml3ytpcCuYm3Z_tVOnKayC-kjvzlv7XLQclVdA3GDjoe4b2vizWIx1wame9Bk"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Kode Samurai dan Pembantaian",
+   "duration": "24m",
+   "synopsis": "Sagiri yakin Shugen akan menjadi sekutunya dan sangat menantikan kedatangan ekspedisi tersebut, namun Shion ragu.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/z9jGQEbyq3h4wK2lkJkkY0rfLvf.jpg",
+   "url": "https://www.mp4upload.com/embed-npe9qujjxsz6.html",
+   "embedUrl": "https://www.mp4upload.com/embed-npe9qujjxsz6.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/6d3d-1769963865782.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/6d3d-1769963865782.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/npe9qujjxsz6",
+     "embedUrl": "https://www.mp4upload.com/embed-npe9qujjxsz6.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5dbeuruaxsuc",
+     "embedUrl": "https://www.mp4upload.com/embed-5dbeuruaxsuc.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/19vftpo551tf",
+     "embedUrl": "https://www.mp4upload.com/embed-19vftpo551tf.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxy5oEKdV-1PVyprYdWO8raJ1So5B8Ola0TltzkNCo_mTxdoN5A-t66OmKIfwOQs20PO97VLQ6WVDr5rmul1ihQKUdSMU-Xq3EaJmqjlg8e-0-JdrNgawkQqALaSOYv94djdvw",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxy5oEKdV-1PVyprYdWO8raJ1So5B8Ola0TltzkNCo_mTxdoN5A-t66OmKIfwOQs20PO97VLQ6WVDr5rmul1ihQKUdSMU-Xq3EaJmqjlg8e-0-JdrNgawkQqALaSOYv94djdvw"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Manusia dan Orang Bijak",
+   "duration": "24m",
+   "synopsis": "Saat para ekspedisi bersiap, Gabimaru bertanya pada Mei apakah dia yakin ingin meninggalkan pulau bersama mereka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/wnqaZvCNNk3A8pv7eAjk6TljRDF.jpg",
+   "url": "https://www.mp4upload.com/embed-7nhzvvj79m3q.html",
+   "embedUrl": "https://www.mp4upload.com/embed-7nhzvvj79m3q.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/b994-1770570670792.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/b994-1770570670792.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7nhzvvj79m3q",
+     "embedUrl": "https://www.mp4upload.com/embed-7nhzvvj79m3q.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7vnlwqslwxd5",
+     "embedUrl": "https://www.mp4upload.com/embed-7vnlwqslwxd5.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5zsqkbdfa9v2",
+     "embedUrl": "https://www.mp4upload.com/embed-5zsqkbdfa9v2.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyFmWuVw0tQ7VY0DiXTK-PXNjH9WSyHrnZGV6L8Ea2BmeyLDlrISHHJfDlLmQoicW7-uPot2veqa2XM7noX5xKKrvfPWUhSQuouhkij7KSCHmnksPlo1nD09shdAUdG0CrBqZKL",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyFmWuVw0tQ7VY0DiXTK-PXNjH9WSyHrnZGV6L8Ea2BmeyLDlrISHHJfDlLmQoicW7-uPot2veqa2XM7noX5xKKrvfPWUhSQuouhkij7KSCHmnksPlo1nD09shdAUdG0CrBqZKL"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Penghalang dan Pemulihan",
+   "duration": "24m",
+   "synopsis": "Kelompok Gabimaru akhirnya memasuki gunung suci, namun Tensen dapat melihat semua yang mereka lakukan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/1mqcZ361jdMRD0jf9SC93vQJ7ht.jpg",
+   "url": "https://www.mp4upload.com/embed-59ndpjyj9qhn.html",
+   "embedUrl": "https://www.mp4upload.com/embed-59ndpjyj9qhn.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/3a6a-1771172982710.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/3a6a-1771172982710.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/59ndpjyj9qhn",
+     "embedUrl": "https://www.mp4upload.com/embed-59ndpjyj9qhn.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/v93mbu8fr8j4",
+     "embedUrl": "https://www.mp4upload.com/embed-v93mbu8fr8j4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0hruntckubrq",
+     "embedUrl": "https://www.mp4upload.com/embed-0hruntckubrq.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx4Go_-a4ivt9YhZLf9Q9G0il8oiFWwr8kdL3G0LkqzmpcyWu1tdqPvgVzrQnPXB8Mo1XXzF4w9yPPMlfc0RKyWzJbJZbumOh-ahWnFK2StG9R7pJntdqOYN4iU3R8Cl8ORUVAo",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx4Go_-a4ivt9YhZLf9Q9G0il8oiFWwr8kdL3G0LkqzmpcyWu1tdqPvgVzrQnPXB8Mo1XXzF4w9yPPMlfc0RKyWzJbJZbumOh-ahWnFK2StG9R7pJntdqOYN4iU3R8Cl8ORUVAo"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Dua Orang dan Satu Orang",
+   "duration": "24m",
+   "synopsis": "Gantetsusai dan Fuchi berjuang melawan Tao Fa, tapi mereka tampak bersenang-senang.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/6FIYLFojxuPtqBQTg4yPKiQdeUl.jpg",
+   "url": "https://www.mp4upload.com/embed-0rfs1svsz1uq.html",
+   "embedUrl": "https://www.mp4upload.com/embed-0rfs1svsz1uq.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0rfs1svsz1uq",
+     "embedUrl": "https://www.mp4upload.com/embed-0rfs1svsz1uq.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/a8iy19n4lsv5",
+     "embedUrl": "https://www.mp4upload.com/embed-a8iy19n4lsv5.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ehdm80vrjji1",
+     "embedUrl": "https://www.mp4upload.com/embed-ehdm80vrjji1.html"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Krisan dan Persik",
+   "duration": "24m",
+   "synopsis": "Saat Tao Fa meminta bantuan Ju Fa, Ju Fa teringat saat-saat mereka menghabiskan waktu bersama.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/x0ihmwPMql3SERh9Q13Lty9vqsC.jpg",
+   "url": "https://www.mp4upload.com/embed-radxkno9enh5.html",
+   "embedUrl": "https://www.mp4upload.com/embed-radxkno9enh5.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/2255-1772385725451.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/2255-1772385725451.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/radxkno9enh5",
+     "embedUrl": "https://www.mp4upload.com/embed-radxkno9enh5.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/uzwf97h5kzyw",
+     "embedUrl": "https://www.mp4upload.com/embed-uzwf97h5kzyw.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ay5118cirken",
+     "embedUrl": "https://www.mp4upload.com/embed-ay5118cirken.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwltZzOnG6mczY5kfxn7zylCXaC_iKhAcoz8SRsapnHVFdIJbOadWeN5Hg-COIuNmA6RRmNZ-ROlm0D6qmoKDQEcsDgxEd7MTHCF-2T_wn7rpyItL3DBawS4Gk23Po4ooJZZuSX",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwltZzOnG6mczY5kfxn7zylCXaC_iKhAcoz8SRsapnHVFdIJbOadWeN5Hg-COIuNmA6RRmNZ-ROlm0D6qmoKDQEcsDgxEd7MTHCF-2T_wn7rpyItL3DBawS4Gk23Po4ooJZZuSX"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Cinta dan Karma",
+   "duration": "24m",
+   "synopsis": "Para ekspedisi bekerja sama untuk menghadapi Tao Fa dan Ju Fa, yang telah mengalami transformasi Kishikai.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/naK0MmRAxo6kch2nZhLllxz4eHY.jpg",
+   "url": "https://www.mp4upload.com/embed-71cf9pp63cv8.html",
+   "embedUrl": "https://www.mp4upload.com/embed-71cf9pp63cv8.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/78c9-1772990167253.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/78c9-1772990167253.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/71cf9pp63cv8",
+     "embedUrl": "https://www.mp4upload.com/embed-71cf9pp63cv8.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/w10vj3w6wpa9",
+     "embedUrl": "https://www.mp4upload.com/embed-w10vj3w6wpa9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hoj4i42r269v",
+     "embedUrl": "https://www.mp4upload.com/embed-hoj4i42r269v.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dz_jKvbJF4tQZ4ok69gFW2TgBadj3aOgEadYRmQHEpqVzHIgjW9yJ4h8BZ9v5H_Z8uRmL32abhz1zSqlZFnOnJKmMsr2ca4Hw0Yr5JSAMNG7WoH3CYRNplg0kOgbIMokMyO3OM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz_jKvbJF4tQZ4ok69gFW2TgBadj3aOgEadYRmQHEpqVzHIgjW9yJ4h8BZ9v5H_Z8uRmL32abhz1zSqlZFnOnJKmMsr2ca4Hw0Yr5JSAMNG7WoH3CYRNplg0kOgbIMokMyO3OM"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Guru dan Murid",
+   "duration": "24m",
+   "synopsis": "Shion dan Nurugai menghadapi Zhu Jin, namun kedua belah pihak tidak memiliki kemampuan untuk menghabisi satu sama lain.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/tWpF3Qr1YjefmGt9RlxribaRQMD.jpg",
+   "url": "https://www.mp4upload.com/embed-h1ao01x3um2c.html",
+   "embedUrl": "https://www.mp4upload.com/embed-h1ao01x3um2c.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/d5c0-1773592803420.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/d5c0-1773592803420.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/h1ao01x3um2c",
+     "embedUrl": "https://www.mp4upload.com/embed-h1ao01x3um2c.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/coipzq61q2kk",
+     "embedUrl": "https://www.mp4upload.com/embed-coipzq61q2kk.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/aoi5osmp44uo",
+     "embedUrl": "https://www.mp4upload.com/embed-aoi5osmp44uo.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxLF215kPsxjA-Zf6jhPWEHzvEt7oSdlfJybMQHwcZBFkUQOCHxd4bKCs6J87R3CpRq85BPLavhEN8x-DkP_Add-dT4TgSQo0JztISscBTulG2-HEDCAljNqnVwrPKsc4WKv7c",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxLF215kPsxjA-Zf6jhPWEHzvEt7oSdlfJybMQHwcZBFkUQOCHxd4bKCs6J87R3CpRq85BPLavhEN8x-DkP_Add-dT4TgSQo0JztISscBTulG2-HEDCAljNqnVwrPKsc4WKv7c"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Kefanaan dan Api",
+   "duration": "24m",
+   "synopsis": "Gabimaru mengingat hari-hari yang dia habiskan bersama Yui. Bagaimana pertarungannya melawan Rien akan berakhir?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/kmMbC5ApvlGsvFhGZV2bQwUKoko.jpg",
+   "url": "https://www.mp4upload.com/embed-d9cyiiv2c5m5.html",
+   "embedUrl": "https://www.mp4upload.com/embed-d9cyiiv2c5m5.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/a2de-1774197975772.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/a2de-1774197975772.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/d9cyiiv2c5m5",
+     "embedUrl": "https://www.mp4upload.com/embed-d9cyiiv2c5m5.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/at0ilgk02b39",
+     "embedUrl": "https://www.mp4upload.com/embed-at0ilgk02b39.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/l1msjtgi51if",
+     "embedUrl": "https://www.mp4upload.com/embed-l1msjtgi51if.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyeST5jXUg1v0odt6brLD_5ib6eI90jcLjeIG3We7f-43HfzwuMVn_5njbD4bSRiZKGuOUaJm7cN1o5PNyMDH-94h7V_x7GJqfnNr0pNEAjGadsMBtuR2rJN6YuCmKLZos2vQ&origin=",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyeST5jXUg1v0odt6brLD_5ib6eI90jcLjeIG3We7f-43HfzwuMVn_5njbD4bSRiZKGuOUaJm7cN1o5PNyMDH-94h7V_x7GJqfnNr0pNEAjGadsMBtuR2rJN6YuCmKLZos2vQ&origin="
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Akhir dan Awal",
+   "duration": "24m",
+   "synopsis": "Saat Gabimaru dan rekan-rekannya menyelesaikan pertempuran mereka masing-masing, ekspedisi tambahan tiba.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/k0i6XHRvknsDvSc8759I0MlNKkg.jpg",
+   "url": "https://www.mp4upload.com/embed-cjderv5owyr7.html",
+   "embedUrl": "https://www.mp4upload.com/embed-cjderv5owyr7.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/3158-1774802599562.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/3158-1774802599562.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/cjderv5owyr7",
+     "embedUrl": "https://www.mp4upload.com/embed-cjderv5owyr7.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wu5uv16lr83d",
+     "embedUrl": "https://www.mp4upload.com/embed-wu5uv16lr83d.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vhrfwdm6y3s1",
+     "embedUrl": "https://www.mp4upload.com/embed-vhrfwdm6y3s1.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxX1zc2NioRElKILT1Gde-nZQtlE1nQC9S8Ur1njlVy-sJlqdhxONiQ9-l4EYOQIiEWMItmwQpq_wsJRwSxmAjVJz4aHPDl5hsZFZ6gpPFtGN1so3mqgjHzqWXc-qv3emR71XA&origin=",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxX1zc2NioRElKILT1Gde-nZQtlE1nQC9S8Ur1njlVy-sJlqdhxONiQ9-l4EYOQIiEWMItmwQpq_wsJRwSxmAjVJz4aHPDl5hsZFZ6gpPFtGN1so3mqgjHzqWXc-qv3emR71XA&origin="
+    }
+   ]
+  }
+ ]
 }

@@ -1,611 +1,611 @@
 {
-  "id": "youjo-senki-season-2",
-  "title": "Youjo Senki Season 2",
-  "total": 12,
-  "episodes": [
+ "id": "youjo-senki-season-2",
+ "title": "Youjo Senki Season 2",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Episode 1",
+   "duration": "24m",
+   "synopsis": "Tanya ditugaskan untuk memimpin tim tempur yang bertarung di Front Timur.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/tVKEO0GgoW5F8X3jIVMHTjDjorV.jpg",
+   "url": "https://www.mp4upload.com/embed-p094ph53ns1l.html",
+   "embedUrl": "https://www.mp4upload.com/embed-p094ph53ns1l.html",
+   "servers": [
     {
-      "number": 1.0,
-      "title": "Episode 1",
-      "duration": "24m",
-      "synopsis": "Tanya ditugaskan untuk memimpin tim tempur yang bertarung di Front Timur.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/tVKEO0GgoW5F8X3jIVMHTjDjorV.jpg",
-      "url": "https://www.mp4upload.com/embed-p094ph53ns1l.html",
-      "embedUrl": "https://www.mp4upload.com/embed-p094ph53ns1l.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/269n8tajhxhu",
-          "embedUrl": "https://www.mp4upload.com/embed-269n8tajhxhu.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/qadhyc04o32i",
-          "embedUrl": "https://www.mp4upload.com/embed-qadhyc04o32i.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/p094ph53ns1l",
-          "embedUrl": "https://www.mp4upload.com/embed-p094ph53ns1l.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyz2UqgNDVEdezd2t6IiHEBucN_1v-JUs6YrvcR-q_c7rg76HTIn_fy-sVzS5RBPgEGDokc2wIUKiB1EpMxLBu28V2Fs1_FxLgKPprqSum7TorBsMysnQKdyLtZcsEfub-1DyGo",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyz2UqgNDVEdezd2t6IiHEBucN_1v-JUs6YrvcR-q_c7rg76HTIn_fy-sVzS5RBPgEGDokc2wIUKiB1EpMxLBu28V2Fs1_FxLgKPprqSum7TorBsMysnQKdyLtZcsEfub-1DyGo",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/269n8tajhxhu",
+     "embedUrl": "https://www.mp4upload.com/embed-269n8tajhxhu.html",
+     "bitrate": "",
+     "label": "1080p FHD"
     },
     {
-      "number": 2.0,
-      "title": "Episode 2",
-      "duration": "24m",
-      "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 2 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/11ca197c-910b-4a15-9250-0f497da9ecdc/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F11ca197c-910b-4a15-9250-0f497da9ecdc%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F11ca197c-910b-4a15-9250-0f497da9ecdc%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/11ca197c-910b-4a15-9250-0f497da9ecdc/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F11ca197c-910b-4a15-9250-0f497da9ecdc%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/aevcq95eff3k",
-          "embedUrl": "https://www.mp4upload.com/embed-aevcq95eff3k.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/mc2z1ktfflgo",
-          "embedUrl": "https://www.mp4upload.com/embed-mc2z1ktfflgo.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/blq01rjdoetr",
-          "embedUrl": "https://www.mp4upload.com/embed-blq01rjdoetr.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dz4m0xbxZ0evyEygr1CuoFSf4YfSIoAcOiiwBCcfB1Ma3vsA_Ro2vytIiV3amR7_3KLv7HaPXx7ykwO6XdyAA4DlTJRbOMORmJVFpSL_slVZ7etrLw0AfqrOOqf27DQ8W2EowhP",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz4m0xbxZ0evyEygr1CuoFSf4YfSIoAcOiiwBCcfB1Ma3vsA_Ro2vytIiV3amR7_3KLv7HaPXx7ykwO6XdyAA4DlTJRbOMORmJVFpSL_slVZ7etrLw0AfqrOOqf27DQ8W2EowhP",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/qadhyc04o32i",
+     "embedUrl": "https://www.mp4upload.com/embed-qadhyc04o32i.html",
+     "bitrate": "",
+     "label": "720p HD"
     },
     {
-      "number": 3.0,
-      "title": "Episode 3",
-      "duration": "24m",
-      "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 3 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/699b2684-3047-4787-b21d-707665dbc16e/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F699b2684-3047-4787-b21d-707665dbc16e%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F699b2684-3047-4787-b21d-707665dbc16e%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/699b2684-3047-4787-b21d-707665dbc16e/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F699b2684-3047-4787-b21d-707665dbc16e%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/hb72c3pviul5",
-          "embedUrl": "https://www.mp4upload.com/embed-hb72c3pviul5.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/k7vyxxogtxgx",
-          "embedUrl": "https://www.mp4upload.com/embed-k7vyxxogtxgx.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/n1oqe4j3x172",
-          "embedUrl": "https://www.mp4upload.com/embed-n1oqe4j3x172.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwqsA3__w7ibsa6qUWVqD2J8hDveHvBf1Q1xFgAYoIB_QlqrxnBYlt-htcx-c2jn9xVQAy3s-UxiNd--NkVBazzEUlPUCtRgA1q-p8UrsbW3nYSwVKN1V2CqURBx9wVcId3wA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwqsA3__w7ibsa6qUWVqD2J8hDveHvBf1Q1xFgAYoIB_QlqrxnBYlt-htcx-c2jn9xVQAy3s-UxiNd--NkVBazzEUlPUCtRgA1q-p8UrsbW3nYSwVKN1V2CqURBx9wVcId3wA",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/p094ph53ns1l",
+     "embedUrl": "https://www.mp4upload.com/embed-p094ph53ns1l.html",
+     "bitrate": "",
+     "label": "480p SD"
     },
     {
-      "number": 4.0,
-      "title": "Episode 4",
-      "duration": "24m",
-      "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 4 Subtitle Indonesia",
-      "thumbnail": "https://upld.zone.id/uploads/3pia3atiq/screenshot-2026-07-31-214040.webp",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fedcc767e-8f12-477c-b967-5a07bbc37bba%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fedcc767e-8f12-477c-b967-5a07bbc37bba%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/edcc767e-8f12-477c-b967-5a07bbc37bba/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fedcc767e-8f12-477c-b967-5a07bbc37bba%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/mi95ye6clgak",
-          "embedUrl": "https://www.mp4upload.com/embed-mi95ye6clgak.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/elv67wzthtva",
-          "embedUrl": "https://www.mp4upload.com/embed-elv67wzthtva.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/8s43fqrmctg5",
-          "embedUrl": "https://www.mp4upload.com/embed-8s43fqrmctg5.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwJF8lxwuc97CJKR3G96IQ0gdQRpv-J7Gy90bgvB1yrfQ0EPN0oRNBLW3lVupZWGw-v2tY33NUcfCg2PCTuEKcdRb6Z8UJrv3-tGbLp3_8xjQeQ4_pwkPgnfy0q6Xs3kEFLlJji",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwJF8lxwuc97CJKR3G96IQ0gdQRpv-J7Gy90bgvB1yrfQ0EPN0oRNBLW3lVupZWGw-v2tY33NUcfCg2PCTuEKcdRb6Z8UJrv3-tGbLp3_8xjQeQ4_pwkPgnfy0q6Xs3kEFLlJji",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 5.0,
-      "title": "Episode 5",
-      "duration": "24m",
-      "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 5 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/5da59fae-9066-4f00-81a8-aa6bf5fc1c46/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5da59fae-9066-4f00-81a8-aa6bf5fc1c46%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5da59fae-9066-4f00-81a8-aa6bf5fc1c46%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5da59fae-9066-4f00-81a8-aa6bf5fc1c46/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5da59fae-9066-4f00-81a8-aa6bf5fc1c46%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/uvkad8di9hp9",
-          "embedUrl": "https://www.mp4upload.com/embed-uvkad8di9hp9.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/uow1fu5z2vq6",
-          "embedUrl": "https://www.mp4upload.com/embed-uow1fu5z2vq6.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/q8vvrjro0he8",
-          "embedUrl": "https://www.mp4upload.com/embed-q8vvrjro0he8.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy7Llf-Ve5PC5knEobw_DyKRFzThxb6Eu_IcWbDI6jK1a_jWnFjhUqXy-LDi6D_49m6XI2MhkQfshn0ggJO3KFUBJjlvx835faU6GnXLgfFb_vp69wMlAAuVO2piGIwirAPjAU",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy7Llf-Ve5PC5knEobw_DyKRFzThxb6Eu_IcWbDI6jK1a_jWnFjhUqXy-LDi6D_49m6XI2MhkQfshn0ggJO3KFUBJjlvx835faU6GnXLgfFb_vp69wMlAAuVO2piGIwirAPjAU",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 6.0,
-      "title": "Episode 6",
-      "duration": "24m",
-      "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 6 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/48ca7821-a237-4d67-aeb6-46080efc33fa/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F48ca7821-a237-4d67-aeb6-46080efc33fa%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F48ca7821-a237-4d67-aeb6-46080efc33fa%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/48ca7821-a237-4d67-aeb6-46080efc33fa/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F48ca7821-a237-4d67-aeb6-46080efc33fa%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/r6b2phhz0dv7",
-          "embedUrl": "https://www.mp4upload.com/embed-r6b2phhz0dv7.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/2oenqkjcj0bs",
-          "embedUrl": "https://www.mp4upload.com/embed-2oenqkjcj0bs.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/3oo5w6sw4bqb",
-          "embedUrl": "https://www.mp4upload.com/embed-3oo5w6sw4bqb.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dypSRqsEzhmxOxXCRIo93orJTcPXB2qa7go2o-ShiNkM86pIV1GGnSEvNWpqd2n2ej7gVkgpY-jixjwrtybf51NsywIAyxcFCaJ_J8VXHT3Mq2_MG2Og_rDGFyzpfFaTtMXOUE",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dypSRqsEzhmxOxXCRIo93orJTcPXB2qa7go2o-ShiNkM86pIV1GGnSEvNWpqd2n2ej7gVkgpY-jixjwrtybf51NsywIAyxcFCaJ_J8VXHT3Mq2_MG2Og_rDGFyzpfFaTtMXOUE",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 7.0,
-      "title": "Episode 7",
-      "duration": "24m",
-      "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 7 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/e71b0d80-11ac-4b39-9b00-12725f511f4c/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe71b0d80-11ac-4b39-9b00-12725f511f4c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe71b0d80-11ac-4b39-9b00-12725f511f4c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/e71b0d80-11ac-4b39-9b00-12725f511f4c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe71b0d80-11ac-4b39-9b00-12725f511f4c%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/wn6h11jueu7o",
-          "embedUrl": "https://www.mp4upload.com/embed-wn6h11jueu7o.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/bo74rzhb9sxm",
-          "embedUrl": "https://www.mp4upload.com/embed-bo74rzhb9sxm.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/1yhs9hp6x66x",
-          "embedUrl": "https://www.mp4upload.com/embed-1yhs9hp6x66x.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx22GDTxg5RWDDDpYHFLjwNIe8YdpvEzU87qSuLe9MJgN4lLxO5rgU3Mj0DYd1cN-ytbXDnedebwzN0FX4gKWwmT9RXBkN5EpJEGaz41xuhL4UPgguzqHkCVOTqqXeEizNTzx0",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx22GDTxg5RWDDDpYHFLjwNIe8YdpvEzU87qSuLe9MJgN4lLxO5rgU3Mj0DYd1cN-ytbXDnedebwzN0FX4gKWwmT9RXBkN5EpJEGaz41xuhL4UPgguzqHkCVOTqqXeEizNTzx0",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 8.0,
-      "title": "Episode 8",
-      "duration": "24m",
-      "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 8 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/0a48fbc2-7ace-4de0-a0c1-b30f098f0e03/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0a48fbc2-7ace-4de0-a0c1-b30f098f0e03%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0a48fbc2-7ace-4de0-a0c1-b30f098f0e03%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/0a48fbc2-7ace-4de0-a0c1-b30f098f0e03/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0a48fbc2-7ace-4de0-a0c1-b30f098f0e03%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/63upssfxerqg",
-          "embedUrl": "https://www.mp4upload.com/embed-63upssfxerqg.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/rzq9dk0d4zs7",
-          "embedUrl": "https://www.mp4upload.com/embed-rzq9dk0d4zs7.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/k1w9rtqfbb1z",
-          "embedUrl": "https://www.mp4upload.com/embed-k1w9rtqfbb1z.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dz8mjCzf4QFrT4HdPMpZLzFAm8ZC_MlftzjU-JYshlINrs49Pc_NgbkJ5bIYBTGtRKJ5AEeM4j_PkCJ_LCXstN1Y4Zct0yAvAgzpsteQLXSL21C8zJua-HzDoTAEg2hIGRwOr8",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz8mjCzf4QFrT4HdPMpZLzFAm8ZC_MlftzjU-JYshlINrs49Pc_NgbkJ5bIYBTGtRKJ5AEeM4j_PkCJ_LCXstN1Y4Zct0yAvAgzpsteQLXSL21C8zJua-HzDoTAEg2hIGRwOr8",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 9.0,
-      "title": "Episode 9",
-      "duration": "24m",
-      "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 9 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/657d4676-fd90-4ae7-b845-07f8f70a402c/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F657d4676-fd90-4ae7-b845-07f8f70a402c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F657d4676-fd90-4ae7-b845-07f8f70a402c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/657d4676-fd90-4ae7-b845-07f8f70a402c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F657d4676-fd90-4ae7-b845-07f8f70a402c%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/e7pkv744csid",
-          "embedUrl": "https://www.mp4upload.com/embed-e7pkv744csid.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/wp3w429j8i35",
-          "embedUrl": "https://www.mp4upload.com/embed-wp3w429j8i35.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/y5e0i9wib1uy",
-          "embedUrl": "https://www.mp4upload.com/embed-y5e0i9wib1uy.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwW9DJP2lpt5WEaSlhJopV6X6nOoN2QJwbMJaiiO7wjxj9BXudQR3jNFtyRmLY6zqbpJVw6XIuXvDJ_wn3VscuYrvd7B5mQggwwBNTgaxv1OJ-_5hv8In72M-mED7kMmBjd5YsM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwW9DJP2lpt5WEaSlhJopV6X6nOoN2QJwbMJaiiO7wjxj9BXudQR3jNFtyRmLY6zqbpJVw6XIuXvDJ_wn3VscuYrvd7B5mQggwwBNTgaxv1OJ-_5hv8In72M-mED7kMmBjd5YsM",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 10.0,
-      "title": "Episode 10",
-      "duration": "24m",
-      "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 10 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/ac90174b-f42d-47fa-9cfd-137b8edafcad/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fac90174b-f42d-47fa-9cfd-137b8edafcad%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fac90174b-f42d-47fa-9cfd-137b8edafcad%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/ac90174b-f42d-47fa-9cfd-137b8edafcad/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fac90174b-f42d-47fa-9cfd-137b8edafcad%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/sdol3boltltu",
-          "embedUrl": "https://www.mp4upload.com/embed-sdol3boltltu.html",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/b0ohd36abg47",
-          "embedUrl": "https://www.mp4upload.com/embed-b0ohd36abg47.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/4d78007x6w4n",
-          "embedUrl": "https://www.mp4upload.com/embed-4d78007x6w4n.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxv5hBLxzNnULZK_mrPuUW0k_QEEEqhcgQC7Xucu7Jup66FwgMvADQJYQU0k8MDzvGftVMXKL-CCRTHkAsRGCKWod3_Vlmm8pkol9WtTBuldFEOff7swjrPkKvQ2rScN_jpdQY",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxv5hBLxzNnULZK_mrPuUW0k_QEEEqhcgQC7Xucu7Jup66FwgMvADQJYQU0k8MDzvGftVMXKL-CCRTHkAsRGCKWod3_Vlmm8pkol9WtTBuldFEOff7swjrPkKvQ2rScN_jpdQY",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 11.0,
-      "title": "Episode 11",
-      "duration": "24m",
-      "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 11 Subtitle Indonesia",
-      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/e5171e60-8724-4a51-a882-fb63302d27c2/thumbnail.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe5171e60-8724-4a51-a882-fb63302d27c2%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe5171e60-8724-4a51-a882-fb63302d27c2%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/e5171e60-8724-4a51-a882-fb63302d27c2/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe5171e60-8724-4a51-a882-fb63302d27c2%2Fplaylist.m3u8",
-          "bitrate": "",
-          "label": "1080p FHD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/h0woyrnod6t4",
-          "embedUrl": "https://www.mp4upload.com/embed-h0woyrnod6t4.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/38czxcb33m0f",
-          "embedUrl": "https://www.mp4upload.com/embed-38czxcb33m0f.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/barhond9pwxn",
-          "embedUrl": "https://www.mp4upload.com/embed-barhond9pwxn.html",
-          "bitrate": "",
-          "label": "480p SD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwGOESPj33igx9PDfgu_G9H4BdYnQM0PnVHvYPfiB7kv0B7GQKbyLGkdkbGGV9ktBke2VLOElg5pQYnXJtUo1qA-eTsfKRsEckvkJXj-H5EcvQkBEq5q-8qv9yJBxHZDrAVnbIL",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwGOESPj33igx9PDfgu_G9H4BdYnQM0PnVHvYPfiB7kv0B7GQKbyLGkdkbGGV9ktBke2VLOElg5pQYnXJtUo1qA-eTsfKRsEckvkJXj-H5EcvQkBEq5q-8qv9yJBxHZDrAVnbIL",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 12.0,
-      "title": "Episode 12",
-      "duration": "24m",
-      "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 12 (End) Subtitle Indonesia",
-      "thumbnail": "https://image.tmdb.org/t/p/original/owo9o094evty.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F463d4e3e-12c0-402e-ae51-2ce648c7c6b9%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F463d4e3e-12c0-402e-ae51-2ce648c7c6b9%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/463d4e3e-12c0-402e-ae51-2ce648c7c6b9/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F463d4e3e-12c0-402e-ae51-2ce648c7c6b9%2Fplaylist.m3u8",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/en09i0bdv1mn",
-          "embedUrl": "https://www.mp4upload.com/embed-en09i0bdv1mn.html",
-          "label": "1080p FHD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/vo9hya8b4hg3",
-          "embedUrl": "https://www.mp4upload.com/embed-vo9hya8b4hg3.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/ogl4td37ri0m",
-          "embedUrl": "https://www.mp4upload.com/embed-ogl4td37ri0m.html",
-          "label": "480p SD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwpTyt-mFWcaGnRezfjpXxd_VB1uZPbnij5TjWpPaGZ6D4Ug0ODePuh-SVvv3cdYfIQz_JLeC1AZvC_C3l-qIvwMGywmqfRY5Ll78HIrpgSCXVJYc4XxmP9SB8dNOdV6qPGG0eL",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpTyt-mFWcaGnRezfjpXxd_VB1uZPbnij5TjWpPaGZ6D4Ug0ODePuh-SVvv3cdYfIQz_JLeC1AZvC_C3l-qIvwMGywmqfRY5Ll78HIrpgSCXVJYc4XxmP9SB8dNOdV6qPGG0eL",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyz2UqgNDVEdezd2t6IiHEBucN_1v-JUs6YrvcR-q_c7rg76HTIn_fy-sVzS5RBPgEGDokc2wIUKiB1EpMxLBu28V2Fs1_FxLgKPprqSum7TorBsMysnQKdyLtZcsEfub-1DyGo",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyz2UqgNDVEdezd2t6IiHEBucN_1v-JUs6YrvcR-q_c7rg76HTIn_fy-sVzS5RBPgEGDokc2wIUKiB1EpMxLBu28V2Fs1_FxLgKPprqSum7TorBsMysnQKdyLtZcsEfub-1DyGo",
+     "bitrate": "",
+     "label": "720p HD"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Episode 2",
+   "duration": "24m",
+   "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 2 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/11ca197c-910b-4a15-9250-0f497da9ecdc/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F11ca197c-910b-4a15-9250-0f497da9ecdc%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F11ca197c-910b-4a15-9250-0f497da9ecdc%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/11ca197c-910b-4a15-9250-0f497da9ecdc/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F11ca197c-910b-4a15-9250-0f497da9ecdc%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/aevcq95eff3k",
+     "embedUrl": "https://www.mp4upload.com/embed-aevcq95eff3k.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/mc2z1ktfflgo",
+     "embedUrl": "https://www.mp4upload.com/embed-mc2z1ktfflgo.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/blq01rjdoetr",
+     "embedUrl": "https://www.mp4upload.com/embed-blq01rjdoetr.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dz4m0xbxZ0evyEygr1CuoFSf4YfSIoAcOiiwBCcfB1Ma3vsA_Ro2vytIiV3amR7_3KLv7HaPXx7ykwO6XdyAA4DlTJRbOMORmJVFpSL_slVZ7etrLw0AfqrOOqf27DQ8W2EowhP",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz4m0xbxZ0evyEygr1CuoFSf4YfSIoAcOiiwBCcfB1Ma3vsA_Ro2vytIiV3amR7_3KLv7HaPXx7ykwO6XdyAA4DlTJRbOMORmJVFpSL_slVZ7etrLw0AfqrOOqf27DQ8W2EowhP",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Episode 3",
+   "duration": "24m",
+   "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 3 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/699b2684-3047-4787-b21d-707665dbc16e/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F699b2684-3047-4787-b21d-707665dbc16e%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F699b2684-3047-4787-b21d-707665dbc16e%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/699b2684-3047-4787-b21d-707665dbc16e/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F699b2684-3047-4787-b21d-707665dbc16e%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/hb72c3pviul5",
+     "embedUrl": "https://www.mp4upload.com/embed-hb72c3pviul5.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/k7vyxxogtxgx",
+     "embedUrl": "https://www.mp4upload.com/embed-k7vyxxogtxgx.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/n1oqe4j3x172",
+     "embedUrl": "https://www.mp4upload.com/embed-n1oqe4j3x172.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwqsA3__w7ibsa6qUWVqD2J8hDveHvBf1Q1xFgAYoIB_QlqrxnBYlt-htcx-c2jn9xVQAy3s-UxiNd--NkVBazzEUlPUCtRgA1q-p8UrsbW3nYSwVKN1V2CqURBx9wVcId3wA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwqsA3__w7ibsa6qUWVqD2J8hDveHvBf1Q1xFgAYoIB_QlqrxnBYlt-htcx-c2jn9xVQAy3s-UxiNd--NkVBazzEUlPUCtRgA1q-p8UrsbW3nYSwVKN1V2CqURBx9wVcId3wA",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Episode 4",
+   "duration": "24m",
+   "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 4 Subtitle Indonesia",
+   "thumbnail": "https://upld.zone.id/uploads/3pia3atiq/screenshot-2026-07-31-214040.webp",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fedcc767e-8f12-477c-b967-5a07bbc37bba%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fedcc767e-8f12-477c-b967-5a07bbc37bba%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/edcc767e-8f12-477c-b967-5a07bbc37bba/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fedcc767e-8f12-477c-b967-5a07bbc37bba%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/mi95ye6clgak",
+     "embedUrl": "https://www.mp4upload.com/embed-mi95ye6clgak.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/elv67wzthtva",
+     "embedUrl": "https://www.mp4upload.com/embed-elv67wzthtva.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/8s43fqrmctg5",
+     "embedUrl": "https://www.mp4upload.com/embed-8s43fqrmctg5.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwJF8lxwuc97CJKR3G96IQ0gdQRpv-J7Gy90bgvB1yrfQ0EPN0oRNBLW3lVupZWGw-v2tY33NUcfCg2PCTuEKcdRb6Z8UJrv3-tGbLp3_8xjQeQ4_pwkPgnfy0q6Xs3kEFLlJji",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwJF8lxwuc97CJKR3G96IQ0gdQRpv-J7Gy90bgvB1yrfQ0EPN0oRNBLW3lVupZWGw-v2tY33NUcfCg2PCTuEKcdRb6Z8UJrv3-tGbLp3_8xjQeQ4_pwkPgnfy0q6Xs3kEFLlJji",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Episode 5",
+   "duration": "24m",
+   "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 5 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/5da59fae-9066-4f00-81a8-aa6bf5fc1c46/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5da59fae-9066-4f00-81a8-aa6bf5fc1c46%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5da59fae-9066-4f00-81a8-aa6bf5fc1c46%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5da59fae-9066-4f00-81a8-aa6bf5fc1c46/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5da59fae-9066-4f00-81a8-aa6bf5fc1c46%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/uvkad8di9hp9",
+     "embedUrl": "https://www.mp4upload.com/embed-uvkad8di9hp9.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/uow1fu5z2vq6",
+     "embedUrl": "https://www.mp4upload.com/embed-uow1fu5z2vq6.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/q8vvrjro0he8",
+     "embedUrl": "https://www.mp4upload.com/embed-q8vvrjro0he8.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy7Llf-Ve5PC5knEobw_DyKRFzThxb6Eu_IcWbDI6jK1a_jWnFjhUqXy-LDi6D_49m6XI2MhkQfshn0ggJO3KFUBJjlvx835faU6GnXLgfFb_vp69wMlAAuVO2piGIwirAPjAU",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy7Llf-Ve5PC5knEobw_DyKRFzThxb6Eu_IcWbDI6jK1a_jWnFjhUqXy-LDi6D_49m6XI2MhkQfshn0ggJO3KFUBJjlvx835faU6GnXLgfFb_vp69wMlAAuVO2piGIwirAPjAU",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Episode 6",
+   "duration": "24m",
+   "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 6 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/48ca7821-a237-4d67-aeb6-46080efc33fa/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F48ca7821-a237-4d67-aeb6-46080efc33fa%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F48ca7821-a237-4d67-aeb6-46080efc33fa%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/48ca7821-a237-4d67-aeb6-46080efc33fa/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F48ca7821-a237-4d67-aeb6-46080efc33fa%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/r6b2phhz0dv7",
+     "embedUrl": "https://www.mp4upload.com/embed-r6b2phhz0dv7.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/2oenqkjcj0bs",
+     "embedUrl": "https://www.mp4upload.com/embed-2oenqkjcj0bs.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/3oo5w6sw4bqb",
+     "embedUrl": "https://www.mp4upload.com/embed-3oo5w6sw4bqb.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dypSRqsEzhmxOxXCRIo93orJTcPXB2qa7go2o-ShiNkM86pIV1GGnSEvNWpqd2n2ej7gVkgpY-jixjwrtybf51NsywIAyxcFCaJ_J8VXHT3Mq2_MG2Og_rDGFyzpfFaTtMXOUE",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dypSRqsEzhmxOxXCRIo93orJTcPXB2qa7go2o-ShiNkM86pIV1GGnSEvNWpqd2n2ej7gVkgpY-jixjwrtybf51NsywIAyxcFCaJ_J8VXHT3Mq2_MG2Og_rDGFyzpfFaTtMXOUE",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Episode 7",
+   "duration": "24m",
+   "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 7 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/e71b0d80-11ac-4b39-9b00-12725f511f4c/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe71b0d80-11ac-4b39-9b00-12725f511f4c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe71b0d80-11ac-4b39-9b00-12725f511f4c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/e71b0d80-11ac-4b39-9b00-12725f511f4c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe71b0d80-11ac-4b39-9b00-12725f511f4c%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/wn6h11jueu7o",
+     "embedUrl": "https://www.mp4upload.com/embed-wn6h11jueu7o.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/bo74rzhb9sxm",
+     "embedUrl": "https://www.mp4upload.com/embed-bo74rzhb9sxm.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/1yhs9hp6x66x",
+     "embedUrl": "https://www.mp4upload.com/embed-1yhs9hp6x66x.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx22GDTxg5RWDDDpYHFLjwNIe8YdpvEzU87qSuLe9MJgN4lLxO5rgU3Mj0DYd1cN-ytbXDnedebwzN0FX4gKWwmT9RXBkN5EpJEGaz41xuhL4UPgguzqHkCVOTqqXeEizNTzx0",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx22GDTxg5RWDDDpYHFLjwNIe8YdpvEzU87qSuLe9MJgN4lLxO5rgU3Mj0DYd1cN-ytbXDnedebwzN0FX4gKWwmT9RXBkN5EpJEGaz41xuhL4UPgguzqHkCVOTqqXeEizNTzx0",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Episode 8",
+   "duration": "24m",
+   "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 8 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/0a48fbc2-7ace-4de0-a0c1-b30f098f0e03/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0a48fbc2-7ace-4de0-a0c1-b30f098f0e03%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0a48fbc2-7ace-4de0-a0c1-b30f098f0e03%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/0a48fbc2-7ace-4de0-a0c1-b30f098f0e03/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0a48fbc2-7ace-4de0-a0c1-b30f098f0e03%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/63upssfxerqg",
+     "embedUrl": "https://www.mp4upload.com/embed-63upssfxerqg.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/rzq9dk0d4zs7",
+     "embedUrl": "https://www.mp4upload.com/embed-rzq9dk0d4zs7.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/k1w9rtqfbb1z",
+     "embedUrl": "https://www.mp4upload.com/embed-k1w9rtqfbb1z.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dz8mjCzf4QFrT4HdPMpZLzFAm8ZC_MlftzjU-JYshlINrs49Pc_NgbkJ5bIYBTGtRKJ5AEeM4j_PkCJ_LCXstN1Y4Zct0yAvAgzpsteQLXSL21C8zJua-HzDoTAEg2hIGRwOr8",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz8mjCzf4QFrT4HdPMpZLzFAm8ZC_MlftzjU-JYshlINrs49Pc_NgbkJ5bIYBTGtRKJ5AEeM4j_PkCJ_LCXstN1Y4Zct0yAvAgzpsteQLXSL21C8zJua-HzDoTAEg2hIGRwOr8",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Episode 9",
+   "duration": "24m",
+   "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 9 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/657d4676-fd90-4ae7-b845-07f8f70a402c/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F657d4676-fd90-4ae7-b845-07f8f70a402c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F657d4676-fd90-4ae7-b845-07f8f70a402c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/657d4676-fd90-4ae7-b845-07f8f70a402c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F657d4676-fd90-4ae7-b845-07f8f70a402c%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/e7pkv744csid",
+     "embedUrl": "https://www.mp4upload.com/embed-e7pkv744csid.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/wp3w429j8i35",
+     "embedUrl": "https://www.mp4upload.com/embed-wp3w429j8i35.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/y5e0i9wib1uy",
+     "embedUrl": "https://www.mp4upload.com/embed-y5e0i9wib1uy.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwW9DJP2lpt5WEaSlhJopV6X6nOoN2QJwbMJaiiO7wjxj9BXudQR3jNFtyRmLY6zqbpJVw6XIuXvDJ_wn3VscuYrvd7B5mQggwwBNTgaxv1OJ-_5hv8In72M-mED7kMmBjd5YsM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwW9DJP2lpt5WEaSlhJopV6X6nOoN2QJwbMJaiiO7wjxj9BXudQR3jNFtyRmLY6zqbpJVw6XIuXvDJ_wn3VscuYrvd7B5mQggwwBNTgaxv1OJ-_5hv8In72M-mED7kMmBjd5YsM",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Episode 10",
+   "duration": "24m",
+   "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 10 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/ac90174b-f42d-47fa-9cfd-137b8edafcad/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fac90174b-f42d-47fa-9cfd-137b8edafcad%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fac90174b-f42d-47fa-9cfd-137b8edafcad%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/ac90174b-f42d-47fa-9cfd-137b8edafcad/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fac90174b-f42d-47fa-9cfd-137b8edafcad%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/sdol3boltltu",
+     "embedUrl": "https://www.mp4upload.com/embed-sdol3boltltu.html",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/b0ohd36abg47",
+     "embedUrl": "https://www.mp4upload.com/embed-b0ohd36abg47.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/4d78007x6w4n",
+     "embedUrl": "https://www.mp4upload.com/embed-4d78007x6w4n.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxv5hBLxzNnULZK_mrPuUW0k_QEEEqhcgQC7Xucu7Jup66FwgMvADQJYQU0k8MDzvGftVMXKL-CCRTHkAsRGCKWod3_Vlmm8pkol9WtTBuldFEOff7swjrPkKvQ2rScN_jpdQY",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxv5hBLxzNnULZK_mrPuUW0k_QEEEqhcgQC7Xucu7Jup66FwgMvADQJYQU0k8MDzvGftVMXKL-CCRTHkAsRGCKWod3_Vlmm8pkol9WtTBuldFEOff7swjrPkKvQ2rScN_jpdQY",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Episode 11",
+   "duration": "24m",
+   "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 11 Subtitle Indonesia",
+   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/e5171e60-8724-4a51-a882-fb63302d27c2/thumbnail.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe5171e60-8724-4a51-a882-fb63302d27c2%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe5171e60-8724-4a51-a882-fb63302d27c2%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/e5171e60-8724-4a51-a882-fb63302d27c2/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe5171e60-8724-4a51-a882-fb63302d27c2%2Fplaylist.m3u8",
+     "bitrate": "",
+     "label": "1080p FHD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/h0woyrnod6t4",
+     "embedUrl": "https://www.mp4upload.com/embed-h0woyrnod6t4.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/38czxcb33m0f",
+     "embedUrl": "https://www.mp4upload.com/embed-38czxcb33m0f.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/barhond9pwxn",
+     "embedUrl": "https://www.mp4upload.com/embed-barhond9pwxn.html",
+     "bitrate": "",
+     "label": "480p SD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwGOESPj33igx9PDfgu_G9H4BdYnQM0PnVHvYPfiB7kv0B7GQKbyLGkdkbGGV9ktBke2VLOElg5pQYnXJtUo1qA-eTsfKRsEckvkJXj-H5EcvQkBEq5q-8qv9yJBxHZDrAVnbIL",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwGOESPj33igx9PDfgu_G9H4BdYnQM0PnVHvYPfiB7kv0B7GQKbyLGkdkbGGV9ktBke2VLOElg5pQYnXJtUo1qA-eTsfKRsEckvkJXj-H5EcvQkBEq5q-8qv9yJBxHZDrAVnbIL",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Episode 12",
+   "duration": "24m",
+   "synopsis": "Youjo Senki Season 2 — Youjo Senki Season 2 Episode 12 (End) Subtitle Indonesia",
+   "thumbnail": "https://image.tmdb.org/t/p/original/owo9o094evty.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F463d4e3e-12c0-402e-ae51-2ce648c7c6b9%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F463d4e3e-12c0-402e-ae51-2ce648c7c6b9%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/463d4e3e-12c0-402e-ae51-2ce648c7c6b9/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F463d4e3e-12c0-402e-ae51-2ce648c7c6b9%2Fplaylist.m3u8",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/en09i0bdv1mn",
+     "embedUrl": "https://www.mp4upload.com/embed-en09i0bdv1mn.html",
+     "label": "1080p FHD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/vo9hya8b4hg3",
+     "embedUrl": "https://www.mp4upload.com/embed-vo9hya8b4hg3.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/ogl4td37ri0m",
+     "embedUrl": "https://www.mp4upload.com/embed-ogl4td37ri0m.html",
+     "label": "480p SD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwpTyt-mFWcaGnRezfjpXxd_VB1uZPbnij5TjWpPaGZ6D4Ug0ODePuh-SVvv3cdYfIQz_JLeC1AZvC_C3l-qIvwMGywmqfRY5Ll78HIrpgSCXVJYc4XxmP9SB8dNOdV6qPGG0eL",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpTyt-mFWcaGnRezfjpXxd_VB1uZPbnij5TjWpPaGZ6D4Ug0ODePuh-SVvv3cdYfIQz_JLeC1AZvC_C3l-qIvwMGywmqfRY5Ll78HIrpgSCXVJYc4XxmP9SB8dNOdV6qPGG0eL",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  }
+ ]
 }

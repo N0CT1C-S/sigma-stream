@@ -1,627 +1,499 @@
 {
-  "id": "dead-account",
-  "title": "Dead Account",
-  "total": 12,
-  "episodes": [
+ "id": "dead-account",
+ "title": "Dead Account",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Dia seorang Pengumpan Api",
+   "duration": "24m",
+   "synopsis": "Soji Enishiro mengalirkan konten yang menghasut untuk menghasilkan uang bagi keluarganya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/pmEqTJ6RtkIh0taDJgSUDrLkG7S.jpg",
+   "url": "https://www.mp4upload.com/embed-iu7pxdpo9sis.html",
+   "embedUrl": "https://www.mp4upload.com/embed-iu7pxdpo9sis.html",
+   "servers": [
     {
-      "number": 1,
-      "title": "Dia seorang Pengumpan Api",
-      "duration": "24m",
-      "synopsis": "Soji Enishiro mengalirkan konten yang menghasut untuk menghasilkan uang bagi keluarganya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/pmEqTJ6RtkIh0taDJgSUDrLkG7S.jpg",
-      "url": "https://www.mp4upload.com/embed-iu7pxdpo9sis.html",
-      "embedUrl": "https://www.mp4upload.com/embed-iu7pxdpo9sis.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/a727-1768065193977.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/a727-1768065193977.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/9a7d-1768065181565.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/9a7d-1768065181565.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/iu7pxdpo9sis",
-          "embedUrl": "https://www.mp4upload.com/embed-iu7pxdpo9sis.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ndtj7ekzoq5i",
-          "embedUrl": "https://www.mp4upload.com/embed-ndtj7ekzoq5i.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vv9mqhzpjnkq",
-          "embedUrl": "https://www.mp4upload.com/embed-vv9mqhzpjnkq.html"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/a727-1768065193977.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/a727-1768065193977.mp4"
     },
     {
-      "number": 2,
-      "title": "Akademi Miden",
-      "duration": "24m",
-      "synopsis": "Soji terbangun di Akademi Miden, sebuah fasilitas pelatihan pengusir setan yang ingin merekrutnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/4O17xa6HmE9c3onmcWUns0Q7lgJ.jpg",
-      "url": "https://www.mp4upload.com/embed-4w8zwmazmzj1.html",
-      "embedUrl": "https://www.mp4upload.com/embed-4w8zwmazmzj1.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/f57a-1768668192765.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/f57a-1768668192765.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/a2c7-1768668392294.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/a2c7-1768668392294.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4w8zwmazmzj1",
-          "embedUrl": "https://www.mp4upload.com/embed-4w8zwmazmzj1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0zgbrpdvfp36",
-          "embedUrl": "https://www.mp4upload.com/embed-0zgbrpdvfp36.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/q15mhzu27jh4",
-          "embedUrl": "https://www.mp4upload.com/embed-q15mhzu27jh4.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzol453CfV16-MBncCP4ud6xahOwTSavwMUHSEpUYDlBbY5EWHL47nC6nK9gBY5pIuUO51z8_qCcwrSn82apG3U6oIBPAw-zfUnbuePY4RgzB4cF0EBAjeYjiESMUZh03QsVdpK",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzol453CfV16-MBncCP4ud6xahOwTSavwMUHSEpUYDlBbY5EWHL47nC6nK9gBY5pIuUO51z8_qCcwrSn82apG3U6oIBPAw-zfUnbuePY4RgzB4cF0EBAjeYjiESMUZh03QsVdpK"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/9a7d-1768065181565.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/9a7d-1768065181565.mp4"
     },
     {
-      "number": 3,
-      "title": "Tes Keluaran Cyberkinesis",
-      "duration": "24m",
-      "synopsis": "Untuk bersekolah di Akademi Miden dan mencapai tujuannya, Soji harus belajar mengendalikan apinya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/x0H1BiYqSWzgYAVeKEt5Hz8nlxJ.jpg",
-      "url": "https://www.mp4upload.com/embed-pqrbux5eo21x.html",
-      "embedUrl": "https://www.mp4upload.com/embed-pqrbux5eo21x.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/902f-1769274086853.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/902f-1769274086853.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/pqrbux5eo21x",
-          "embedUrl": "https://www.mp4upload.com/embed-pqrbux5eo21x.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fe7jqtbpeg4m",
-          "embedUrl": "https://www.mp4upload.com/embed-fe7jqtbpeg4m.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qkgb43z0ucv8",
-          "embedUrl": "https://www.mp4upload.com/embed-qkgb43z0ucv8.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwJkalh05FhvgkJ00olbJLBj-AErV_ApuXgoAThSGycHw-IdDKolR7xw911cWZqjJayAl79TA-zZ2brNrKKQn2VHGDHHxxi8og14PlKbwk3ob_P_qX2DNJNyj6gjObQYUvNNKsH",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwJkalh05FhvgkJ00olbJLBj-AErV_ApuXgoAThSGycHw-IdDKolR7xw911cWZqjJayAl79TA-zZ2brNrKKQn2VHGDHHxxi8og14PlKbwk3ob_P_qX2DNJNyj6gjObQYUvNNKsH"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/iu7pxdpo9sis",
+     "embedUrl": "https://www.mp4upload.com/embed-iu7pxdpo9sis.html"
     },
     {
-      "number": 4,
-      "title": "Kemungkinan Trio Terburuk",
-      "duration": "24m",
-      "synopsis": "Misi pertama Soji bersama Kasubata dan Urusugawa yang bertengkar mengalami komplikasi tak terduga.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/rpT2SpmqFuVOLWhEav9NkFj1qgO.jpg",
-      "url": "https://www.mp4upload.com/embed-g8menhk7mjk8.html",
-      "embedUrl": "https://www.mp4upload.com/embed-g8menhk7mjk8.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/7739-1769881982787.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/7739-1769881982787.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/g8menhk7mjk8",
-          "embedUrl": "https://www.mp4upload.com/embed-g8menhk7mjk8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/trjsw0o169cw",
-          "embedUrl": "https://www.mp4upload.com/embed-trjsw0o169cw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/oowykzrpma4z",
-          "embedUrl": "https://www.mp4upload.com/embed-oowykzrpma4z.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx5zCFUKM7Gmqbtg1RuqZ9xTKzWzAKs8QzdVNWPJFzhPLd1nU5QLqGnjiMHTjq2imnZbqsvI8RnqGXyU4jpggBp2pJmdbjXibR3jt8hWCZcgqoffkgOojiudbGwp1MzaTREFhk",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx5zCFUKM7Gmqbtg1RuqZ9xTKzWzAKs8QzdVNWPJFzhPLd1nU5QLqGnjiMHTjq2imnZbqsvI8RnqGXyU4jpggBp2pJmdbjXibR3jt8hWCZcgqoffkgOojiudbGwp1MzaTREFhk"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "Pengusir Setan Anakronistik",
-      "duration": "24m",
-      "synopsis": "Penyergapan yang dilakukan oleh Sad Boy K membuat Soji berada dalam bahaya hingga ia bertemu dengan pengusir setan yang kuat.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qbeXoxL5JIH4NHG5BMLUC3yglw9.jpg",
-      "url": "https://www.mp4upload.com/embed-nwg307gea1c2.html",
-      "embedUrl": "https://www.mp4upload.com/embed-nwg307gea1c2.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/1b4b-1770486193865.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/1b4b-1770486193865.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nwg307gea1c2",
-          "embedUrl": "https://www.mp4upload.com/embed-nwg307gea1c2.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/doso5swkq8gp",
-          "embedUrl": "https://www.mp4upload.com/embed-doso5swkq8gp.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jalyk9kveeny",
-          "embedUrl": "https://www.mp4upload.com/embed-jalyk9kveeny.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzC-LEa2tDX74DiTY1pDx7szsWXSvZqw01Kc6damA8Ly7BmPN8dXQ7vkrCEvAaNjzUuVGrNzMd1i0Vyx7M6huyyYbZ64K0FSULoaPf7F7RH-pTCMpMP2D1MiBTqZDsBWPeD-TA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzC-LEa2tDX74DiTY1pDx7szsWXSvZqw01Kc6damA8Ly7BmPN8dXQ7vkrCEvAaNjzUuVGrNzMd1i0Vyx7M6huyyYbZ64K0FSULoaPf7F7RH-pTCMpMP2D1MiBTqZDsBWPeD-TA"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Pertemuan Di Pegunungan",
-      "duration": "24m",
-      "synopsis": "Soji mendapat pelatihan dari Haijima dan belajar lebih banyak tentang timnya dalam persiapan untuk kontes sekolah besar.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/bN8vXwKfH6al9egWqnQb8rXlSiY.jpg",
-      "url": "https://www.mp4upload.com/embed-tz5jk5mdez4n.html",
-      "embedUrl": "https://www.mp4upload.com/embed-tz5jk5mdez4n.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/47ed-1771088808724.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/47ed-1771088808724.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tz5jk5mdez4n",
-          "embedUrl": "https://www.mp4upload.com/embed-tz5jk5mdez4n.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rf65ipcqelcg",
-          "embedUrl": "https://www.mp4upload.com/embed-rf65ipcqelcg.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/blwp99esq1ji",
-          "embedUrl": "https://www.mp4upload.com/embed-blwp99esq1ji.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxs8H0CdUvrwCJGK6Xu0BZaceeR7pNMQR_jqGALq-g1cq-3meo4fuJK5XywKiDejQWmqwXxHOwuT6YVhcSy16-btASuQThWucLO2Ty-dTIm2XeeOaCjUO9IR2AEA8mL_LWRdmM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxs8H0CdUvrwCJGK6Xu0BZaceeR7pNMQR_jqGALq-g1cq-3meo4fuJK5XywKiDejQWmqwXxHOwuT6YVhcSy16-btASuQThWucLO2Ty-dTIm2XeeOaCjUO9IR2AEA8mL_LWRdmM"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Pertempuran A-B",
-      "duration": "24m",
-      "synopsis": "Pertandingan dendam antara, dengan Kelas 1-B berharap untuk menebus kekalahan sebelumnya yang menghancurkan dari Kelas 1-A.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/62cS9mM0hPsijlG5Z91IYyl3ImS.jpg",
-      "url": "https://www.mp4upload.com/embed-sb1kr4z8q41e.html",
-      "embedUrl": "https://www.mp4upload.com/embed-sb1kr4z8q41e.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/806b-1771695733087.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/806b-1771695733087.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sb1kr4z8q41e",
-          "embedUrl": "https://www.mp4upload.com/embed-sb1kr4z8q41e.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/43rj8141va3q",
-          "embedUrl": "https://www.mp4upload.com/embed-43rj8141va3q.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8fr2wfb0ea9f",
-          "embedUrl": "https://www.mp4upload.com/embed-8fr2wfb0ea9f.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxq6nzzuX-9QfuCUuLKdxQtVxfDuoUk9uItoEMK4RFdxeoNSAHTaob-Ro0yuR7wNjlB6xiqHxqVB9kmZTKiwZm_yUTR5JFl9VW4_BHilFo0RaNCvrSbWV5Zsr6Xj_0uwMbDql0",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxq6nzzuX-9QfuCUuLKdxQtVxfDuoUk9uItoEMK4RFdxeoNSAHTaob-Ro0yuR7wNjlB6xiqHxqVB9kmZTKiwZm_yUTR5JFl9VW4_BHilFo0RaNCvrSbWV5Zsr6Xj_0uwMbDql0"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Buka Jendela, dan...",
-      "duration": "24m",
-      "synopsis": "Ketika Kelas 1-B terpecah, Hasumi berjuang untuk bersatu kembali dengan Kasubata sebelum semua harapan hilang.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/nmLInlo2vE0tCeu3lLqmubYMrpR.jpg",
-      "url": "https://www.mp4upload.com/embed-d4p6ampyeupy.html",
-      "embedUrl": "https://www.mp4upload.com/embed-d4p6ampyeupy.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/30e2-1772302098383.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/30e2-1772302098383.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/d4p6ampyeupy",
-          "embedUrl": "https://www.mp4upload.com/embed-d4p6ampyeupy.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sqm2srv79ck1",
-          "embedUrl": "https://www.mp4upload.com/embed-sqm2srv79ck1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/96ensj2mn7h1",
-          "embedUrl": "https://www.mp4upload.com/embed-96ensj2mn7h1.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyg-JBJsBeQ16K0tz7G75rvW2JfNWcWCp6PXUHiYcpY-93xE_H8lcME6M2g3HLWbJYnjf7Jh5px7E23zKzUOaT_Iw9H2bHaR0MYGYqiU4X8p8A1kPSD-KfR9y1RKSxT2lY4ck0o",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyg-JBJsBeQ16K0tz7G75rvW2JfNWcWCp6PXUHiYcpY-93xE_H8lcME6M2g3HLWbJYnjf7Jh5px7E23zKzUOaT_Iw9H2bHaR0MYGYqiU4X8p8A1kPSD-KfR9y1RKSxT2lY4ck0o"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Pertempuran di Sainokawara",
-      "duration": "24m",
-      "synopsis": "Saat Hasumi berlomba menyelamatkan Kasubata, Soji dan Urusugawa berhadapan dengan rival mereka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/fQI0N9kMfU2KgTpj6a8iXJgg2ef.jpg",
-      "url": "https://www.mp4upload.com/embed-my3pyzkkcdbw.html",
-      "embedUrl": "https://www.mp4upload.com/embed-my3pyzkkcdbw.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/936c-1772902728827.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/936c-1772902728827.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/my3pyzkkcdbw",
-          "embedUrl": "https://www.mp4upload.com/embed-my3pyzkkcdbw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/v5abjx17k5r6",
-          "embedUrl": "https://www.mp4upload.com/embed-v5abjx17k5r6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2cbmlnntep72",
-          "embedUrl": "https://www.mp4upload.com/embed-2cbmlnntep72.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwnnYeDcWV6C8FkqrshnbERJXIrN7OnElrDB044epEvSIMC9weGfqCxd8YWjTcIUqQXcEhI1zqZCtQFnet-9rBqCbKUuIHKnzSgYuAo93IXHfkII1XYScODVI1qBdQGYMmd388",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwnnYeDcWV6C8FkqrshnbERJXIrN7OnElrDB044epEvSIMC9weGfqCxd8YWjTcIUqQXcEhI1zqZCtQFnet-9rBqCbKUuIHKnzSgYuAo93IXHfkII1XYScODVI1qBdQGYMmd388"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Dia tipe Freezer",
-      "duration": "24m",
-      "synopsis": "Pertarungan Soji dan Kasubata telah terselesaikan, namun musuh yang menakutkan masih menunggu pasukan yang melemah.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/dFZ3PjC7dFZ0zPtCw1YGqtYEP00.jpg",
-      "url": "https://www.mp4upload.com/embed-nzz7g3vgr9hs.html",
-      "embedUrl": "https://www.mp4upload.com/embed-nzz7g3vgr9hs.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/aa8c-1773508802310.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/aa8c-1773508802310.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nzz7g3vgr9hs",
-          "embedUrl": "https://www.mp4upload.com/embed-nzz7g3vgr9hs.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1bo8p74xdsib",
-          "embedUrl": "https://www.mp4upload.com/embed-1bo8p74xdsib.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/h5pc30w6tnoo",
-          "embedUrl": "https://www.mp4upload.com/embed-h5pc30w6tnoo.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwYWZZtj_7dTFGdwfx09OQ-2BCCBG7S3aOGhRJ4eJktrd7LNpcoXbbAotToX60gy2_ZFmP73jg2fW5MEAH0Gd4tBRCueC6357UwUkg2cwGLmbzNM72yGtc8He_4DyO6ljPQwVo",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwYWZZtj_7dTFGdwfx09OQ-2BCCBG7S3aOGhRJ4eJktrd7LNpcoXbbAotToX60gy2_ZFmP73jg2fW5MEAH0Gd4tBRCueC6357UwUkg2cwGLmbzNM72yGtc8He_4DyO6ljPQwVo"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Aliansi A-B",
-      "duration": "24m",
-      "synopsis": "Pilihan Soji semakin menyempit saat dia menghadapi mantan teman sekelasnya yang terjatuh.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/hedbg6ZJZHM8xiSF3guaG3ar8i.jpg",
-      "url": "https://www.mp4upload.com/embed-hixra097vyc3.html",
-      "embedUrl": "https://www.mp4upload.com/embed-hixra097vyc3.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/b57e-1774113044842.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/b57e-1774113044842.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hixra097vyc3",
-          "embedUrl": "https://www.mp4upload.com/embed-hixra097vyc3.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/q536tguhbsis",
-          "embedUrl": "https://www.mp4upload.com/embed-q536tguhbsis.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/pf3tnjqwepie",
-          "embedUrl": "https://www.mp4upload.com/embed-pf3tnjqwepie.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyDbxdVotjB1ZjY3Oa4H852wTsUCMzmjwxLA7Aud5om-Dik_rFGLs27eJyi3b1TvO3UzrYOjrmDkDxMoZr2_SYzkInd_XJz857zljV2Yp_Bic40gDNzAJVl6CCyIdIMKPgZQBg&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyDbxdVotjB1ZjY3Oa4H852wTsUCMzmjwxLA7Aud5om-Dik_rFGLs27eJyi3b1TvO3UzrYOjrmDkDxMoZr2_SYzkInd_XJz857zljV2Yp_Bic40gDNzAJVl6CCyIdIMKPgZQBg&origin="
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Kota Sumber Air Panas Setelah Pencairan",
-      "duration": "24m",
-      "synopsis": "Pertarungan dengan akun hantu mencapai klimaksnya, dan para penyintas menghadapi akibatnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/7ZvVoXSgnRR4c1SuHIx3JMGdcHS.jpg",
-      "url": "https://www.mp4upload.com/embed-2qb2y7qf9hrc.html",
-      "embedUrl": "https://www.mp4upload.com/embed-2qb2y7qf9hrc.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/3fdf-1774719306396.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/3fdf-1774719306396.mp4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2qb2y7qf9hrc",
-          "embedUrl": "https://www.mp4upload.com/embed-2qb2y7qf9hrc.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4reajde3xsgg",
-          "embedUrl": "https://www.mp4upload.com/embed-4reajde3xsgg.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ck07kyohw4xf",
-          "embedUrl": "https://www.mp4upload.com/embed-ck07kyohw4xf.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzaFgEQiRSbz_1qNhj57aCHKJj_51BREOVsraOmPKRrcme5fwVpa0hxWIRZ-Ffxcoj1yeTHCOz_6t66PtdsGMTKskUgMCRskqHqw_x7KsrQj2TY7VWf_7950u-aNJg8feu3PkNa&origin=k",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzaFgEQiRSbz_1qNhj57aCHKJj_51BREOVsraOmPKRrcme5fwVpa0hxWIRZ-Ffxcoj1yeTHCOz_6t66PtdsGMTKskUgMCRskqHqw_x7KsrQj2TY7VWf_7950u-aNJg8feu3PkNa&origin=k"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ndtj7ekzoq5i",
+     "embedUrl": "https://www.mp4upload.com/embed-ndtj7ekzoq5i.html"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Akademi Miden",
+   "duration": "24m",
+   "synopsis": "Soji terbangun di Akademi Miden, sebuah fasilitas pelatihan pengusir setan yang ingin merekrutnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/4O17xa6HmE9c3onmcWUns0Q7lgJ.jpg",
+   "url": "https://www.mp4upload.com/embed-4w8zwmazmzj1.html",
+   "embedUrl": "https://www.mp4upload.com/embed-4w8zwmazmzj1.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/f57a-1768668192765.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/f57a-1768668192765.mp4"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/a2c7-1768668392294.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/a2c7-1768668392294.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4w8zwmazmzj1",
+     "embedUrl": "https://www.mp4upload.com/embed-4w8zwmazmzj1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0zgbrpdvfp36",
+     "embedUrl": "https://www.mp4upload.com/embed-0zgbrpdvfp36.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzol453CfV16-MBncCP4ud6xahOwTSavwMUHSEpUYDlBbY5EWHL47nC6nK9gBY5pIuUO51z8_qCcwrSn82apG3U6oIBPAw-zfUnbuePY4RgzB4cF0EBAjeYjiESMUZh03QsVdpK",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzol453CfV16-MBncCP4ud6xahOwTSavwMUHSEpUYDlBbY5EWHL47nC6nK9gBY5pIuUO51z8_qCcwrSn82apG3U6oIBPAw-zfUnbuePY4RgzB4cF0EBAjeYjiESMUZh03QsVdpK"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Tes Keluaran Cyberkinesis",
+   "duration": "24m",
+   "synopsis": "Untuk bersekolah di Akademi Miden dan mencapai tujuannya, Soji harus belajar mengendalikan apinya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/x0H1BiYqSWzgYAVeKEt5Hz8nlxJ.jpg",
+   "url": "https://www.mp4upload.com/embed-pqrbux5eo21x.html",
+   "embedUrl": "https://www.mp4upload.com/embed-pqrbux5eo21x.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/902f-1769274086853.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/902f-1769274086853.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/pqrbux5eo21x",
+     "embedUrl": "https://www.mp4upload.com/embed-pqrbux5eo21x.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fe7jqtbpeg4m",
+     "embedUrl": "https://www.mp4upload.com/embed-fe7jqtbpeg4m.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwJkalh05FhvgkJ00olbJLBj-AErV_ApuXgoAThSGycHw-IdDKolR7xw911cWZqjJayAl79TA-zZ2brNrKKQn2VHGDHHxxi8og14PlKbwk3ob_P_qX2DNJNyj6gjObQYUvNNKsH",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwJkalh05FhvgkJ00olbJLBj-AErV_ApuXgoAThSGycHw-IdDKolR7xw911cWZqjJayAl79TA-zZ2brNrKKQn2VHGDHHxxi8og14PlKbwk3ob_P_qX2DNJNyj6gjObQYUvNNKsH"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Kemungkinan Trio Terburuk",
+   "duration": "24m",
+   "synopsis": "Misi pertama Soji bersama Kasubata dan Urusugawa yang bertengkar mengalami komplikasi tak terduga.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/rpT2SpmqFuVOLWhEav9NkFj1qgO.jpg",
+   "url": "https://www.mp4upload.com/embed-g8menhk7mjk8.html",
+   "embedUrl": "https://www.mp4upload.com/embed-g8menhk7mjk8.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/7739-1769881982787.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/7739-1769881982787.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/g8menhk7mjk8",
+     "embedUrl": "https://www.mp4upload.com/embed-g8menhk7mjk8.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/trjsw0o169cw",
+     "embedUrl": "https://www.mp4upload.com/embed-trjsw0o169cw.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx5zCFUKM7Gmqbtg1RuqZ9xTKzWzAKs8QzdVNWPJFzhPLd1nU5QLqGnjiMHTjq2imnZbqsvI8RnqGXyU4jpggBp2pJmdbjXibR3jt8hWCZcgqoffkgOojiudbGwp1MzaTREFhk",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx5zCFUKM7Gmqbtg1RuqZ9xTKzWzAKs8QzdVNWPJFzhPLd1nU5QLqGnjiMHTjq2imnZbqsvI8RnqGXyU4jpggBp2pJmdbjXibR3jt8hWCZcgqoffkgOojiudbGwp1MzaTREFhk"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Pengusir Setan Anakronistik",
+   "duration": "24m",
+   "synopsis": "Penyergapan yang dilakukan oleh Sad Boy K membuat Soji berada dalam bahaya hingga ia bertemu dengan pengusir setan yang kuat.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qbeXoxL5JIH4NHG5BMLUC3yglw9.jpg",
+   "url": "https://www.mp4upload.com/embed-nwg307gea1c2.html",
+   "embedUrl": "https://www.mp4upload.com/embed-nwg307gea1c2.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/1b4b-1770486193865.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/1b4b-1770486193865.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/nwg307gea1c2",
+     "embedUrl": "https://www.mp4upload.com/embed-nwg307gea1c2.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/doso5swkq8gp",
+     "embedUrl": "https://www.mp4upload.com/embed-doso5swkq8gp.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzC-LEa2tDX74DiTY1pDx7szsWXSvZqw01Kc6damA8Ly7BmPN8dXQ7vkrCEvAaNjzUuVGrNzMd1i0Vyx7M6huyyYbZ64K0FSULoaPf7F7RH-pTCMpMP2D1MiBTqZDsBWPeD-TA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzC-LEa2tDX74DiTY1pDx7szsWXSvZqw01Kc6damA8Ly7BmPN8dXQ7vkrCEvAaNjzUuVGrNzMd1i0Vyx7M6huyyYbZ64K0FSULoaPf7F7RH-pTCMpMP2D1MiBTqZDsBWPeD-TA"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Pertemuan Di Pegunungan",
+   "duration": "24m",
+   "synopsis": "Soji mendapat pelatihan dari Haijima dan belajar lebih banyak tentang timnya dalam persiapan untuk kontes sekolah besar.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/bN8vXwKfH6al9egWqnQb8rXlSiY.jpg",
+   "url": "https://www.mp4upload.com/embed-tz5jk5mdez4n.html",
+   "embedUrl": "https://www.mp4upload.com/embed-tz5jk5mdez4n.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/47ed-1771088808724.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/47ed-1771088808724.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rf65ipcqelcg",
+     "embedUrl": "https://www.mp4upload.com/embed-rf65ipcqelcg.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxs8H0CdUvrwCJGK6Xu0BZaceeR7pNMQR_jqGALq-g1cq-3meo4fuJK5XywKiDejQWmqwXxHOwuT6YVhcSy16-btASuQThWucLO2Ty-dTIm2XeeOaCjUO9IR2AEA8mL_LWRdmM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxs8H0CdUvrwCJGK6Xu0BZaceeR7pNMQR_jqGALq-g1cq-3meo4fuJK5XywKiDejQWmqwXxHOwuT6YVhcSy16-btASuQThWucLO2Ty-dTIm2XeeOaCjUO9IR2AEA8mL_LWRdmM"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Pertempuran A-B",
+   "duration": "24m",
+   "synopsis": "Pertandingan dendam antara, dengan Kelas 1-B berharap untuk menebus kekalahan sebelumnya yang menghancurkan dari Kelas 1-A.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/62cS9mM0hPsijlG5Z91IYyl3ImS.jpg",
+   "url": "https://www.mp4upload.com/embed-sb1kr4z8q41e.html",
+   "embedUrl": "https://www.mp4upload.com/embed-sb1kr4z8q41e.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/806b-1771695733087.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/806b-1771695733087.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/43rj8141va3q",
+     "embedUrl": "https://www.mp4upload.com/embed-43rj8141va3q.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxq6nzzuX-9QfuCUuLKdxQtVxfDuoUk9uItoEMK4RFdxeoNSAHTaob-Ro0yuR7wNjlB6xiqHxqVB9kmZTKiwZm_yUTR5JFl9VW4_BHilFo0RaNCvrSbWV5Zsr6Xj_0uwMbDql0",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxq6nzzuX-9QfuCUuLKdxQtVxfDuoUk9uItoEMK4RFdxeoNSAHTaob-Ro0yuR7wNjlB6xiqHxqVB9kmZTKiwZm_yUTR5JFl9VW4_BHilFo0RaNCvrSbWV5Zsr6Xj_0uwMbDql0"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Buka Jendela, dan...",
+   "duration": "24m",
+   "synopsis": "Ketika Kelas 1-B terpecah, Hasumi berjuang untuk bersatu kembali dengan Kasubata sebelum semua harapan hilang.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/nmLInlo2vE0tCeu3lLqmubYMrpR.jpg",
+   "url": "https://www.mp4upload.com/embed-d4p6ampyeupy.html",
+   "embedUrl": "https://www.mp4upload.com/embed-d4p6ampyeupy.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/30e2-1772302098383.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/30e2-1772302098383.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/sqm2srv79ck1",
+     "embedUrl": "https://www.mp4upload.com/embed-sqm2srv79ck1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/96ensj2mn7h1",
+     "embedUrl": "https://www.mp4upload.com/embed-96ensj2mn7h1.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyg-JBJsBeQ16K0tz7G75rvW2JfNWcWCp6PXUHiYcpY-93xE_H8lcME6M2g3HLWbJYnjf7Jh5px7E23zKzUOaT_Iw9H2bHaR0MYGYqiU4X8p8A1kPSD-KfR9y1RKSxT2lY4ck0o",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyg-JBJsBeQ16K0tz7G75rvW2JfNWcWCp6PXUHiYcpY-93xE_H8lcME6M2g3HLWbJYnjf7Jh5px7E23zKzUOaT_Iw9H2bHaR0MYGYqiU4X8p8A1kPSD-KfR9y1RKSxT2lY4ck0o"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Pertempuran di Sainokawara",
+   "duration": "24m",
+   "synopsis": "Saat Hasumi berlomba menyelamatkan Kasubata, Soji dan Urusugawa berhadapan dengan rival mereka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/fQI0N9kMfU2KgTpj6a8iXJgg2ef.jpg",
+   "url": "https://www.mp4upload.com/embed-my3pyzkkcdbw.html",
+   "embedUrl": "https://www.mp4upload.com/embed-my3pyzkkcdbw.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/936c-1772902728827.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/936c-1772902728827.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/v5abjx17k5r6",
+     "embedUrl": "https://www.mp4upload.com/embed-v5abjx17k5r6.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2cbmlnntep72",
+     "embedUrl": "https://www.mp4upload.com/embed-2cbmlnntep72.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwnnYeDcWV6C8FkqrshnbERJXIrN7OnElrDB044epEvSIMC9weGfqCxd8YWjTcIUqQXcEhI1zqZCtQFnet-9rBqCbKUuIHKnzSgYuAo93IXHfkII1XYScODVI1qBdQGYMmd388",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwnnYeDcWV6C8FkqrshnbERJXIrN7OnElrDB044epEvSIMC9weGfqCxd8YWjTcIUqQXcEhI1zqZCtQFnet-9rBqCbKUuIHKnzSgYuAo93IXHfkII1XYScODVI1qBdQGYMmd388"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Dia tipe Freezer",
+   "duration": "24m",
+   "synopsis": "Pertarungan Soji dan Kasubata telah terselesaikan, namun musuh yang menakutkan masih menunggu pasukan yang melemah.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/dFZ3PjC7dFZ0zPtCw1YGqtYEP00.jpg",
+   "url": "https://www.mp4upload.com/embed-nzz7g3vgr9hs.html",
+   "embedUrl": "https://www.mp4upload.com/embed-nzz7g3vgr9hs.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/aa8c-1773508802310.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/aa8c-1773508802310.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1bo8p74xdsib",
+     "embedUrl": "https://www.mp4upload.com/embed-1bo8p74xdsib.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwYWZZtj_7dTFGdwfx09OQ-2BCCBG7S3aOGhRJ4eJktrd7LNpcoXbbAotToX60gy2_ZFmP73jg2fW5MEAH0Gd4tBRCueC6357UwUkg2cwGLmbzNM72yGtc8He_4DyO6ljPQwVo",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwYWZZtj_7dTFGdwfx09OQ-2BCCBG7S3aOGhRJ4eJktrd7LNpcoXbbAotToX60gy2_ZFmP73jg2fW5MEAH0Gd4tBRCueC6357UwUkg2cwGLmbzNM72yGtc8He_4DyO6ljPQwVo"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Aliansi A-B",
+   "duration": "24m",
+   "synopsis": "Pilihan Soji semakin menyempit saat dia menghadapi mantan teman sekelasnya yang terjatuh.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/hedbg6ZJZHM8xiSF3guaG3ar8i.jpg",
+   "url": "https://www.mp4upload.com/embed-hixra097vyc3.html",
+   "embedUrl": "https://www.mp4upload.com/embed-hixra097vyc3.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/b57e-1774113044842.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/b57e-1774113044842.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/q536tguhbsis",
+     "embedUrl": "https://www.mp4upload.com/embed-q536tguhbsis.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyDbxdVotjB1ZjY3Oa4H852wTsUCMzmjwxLA7Aud5om-Dik_rFGLs27eJyi3b1TvO3UzrYOjrmDkDxMoZr2_SYzkInd_XJz857zljV2Yp_Bic40gDNzAJVl6CCyIdIMKPgZQBg&origin=",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyDbxdVotjB1ZjY3Oa4H852wTsUCMzmjwxLA7Aud5om-Dik_rFGLs27eJyi3b1TvO3UzrYOjrmDkDxMoZr2_SYzkInd_XJz857zljV2Yp_Bic40gDNzAJVl6CCyIdIMKPgZQBg&origin="
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Kota Sumber Air Panas Setelah Pencairan",
+   "duration": "24m",
+   "synopsis": "Pertarungan dengan akun hantu mencapai klimaksnya, dan para penyintas menghadapi akibatnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/7ZvVoXSgnRR4c1SuHIx3JMGdcHS.jpg",
+   "url": "https://www.mp4upload.com/embed-2qb2y7qf9hrc.html",
+   "embedUrl": "https://www.mp4upload.com/embed-2qb2y7qf9hrc.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/3fdf-1774719306396.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/3fdf-1774719306396.mp4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4reajde3xsgg",
+     "embedUrl": "https://www.mp4upload.com/embed-4reajde3xsgg.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ck07kyohw4xf",
+     "embedUrl": "https://www.mp4upload.com/embed-ck07kyohw4xf.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzaFgEQiRSbz_1qNhj57aCHKJj_51BREOVsraOmPKRrcme5fwVpa0hxWIRZ-Ffxcoj1yeTHCOz_6t66PtdsGMTKskUgMCRskqHqw_x7KsrQj2TY7VWf_7950u-aNJg8feu3PkNa&origin=k",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzaFgEQiRSbz_1qNhj57aCHKJj_51BREOVsraOmPKRrcme5fwVpa0hxWIRZ-Ffxcoj1yeTHCOz_6t66PtdsGMTKskUgMCRskqHqw_x7KsrQj2TY7VWf_7950u-aNJg8feu3PkNa&origin=k"
+    }
+   ]
+  }
+ ]
 }
