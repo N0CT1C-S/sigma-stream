@@ -1,457 +1,460 @@
 {
-  "id": "kashita-maryoku-wa-revo-barai-de-kyousei-choushuu",
-  "title": "Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu",
-  "total": 12,
-  "episodes": [
+ "id": "kashita-maryoku-wa-revo-barai-de-kyousei-choushuu",
+ "title": "Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Ditendang keluar",
+   "duration": "23m",
+   "synopsis": "Karena tidak berterima kasih atas kontribusinya, kelompok petualang Prapaskah dengan kejam mengusirnya karena menjadi beban.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/t7clNzFom2Frq63LkYZ7AdcCMl6.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a1ec741-6091-4e12-a47a-8ea1b6481db1%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a1ec741-6091-4e12-a47a-8ea1b6481db1%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Ditendang keluar",
-      "duration": "23m",
-      "synopsis": "Karena tidak berterima kasih atas kontribusinya, kelompok petualang Prapaskah dengan kejam mengusirnya karena menjadi beban.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/t7clNzFom2Frq63LkYZ7AdcCMl6.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a1ec741-6091-4e12-a47a-8ea1b6481db1%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a1ec741-6091-4e12-a47a-8ea1b6481db1%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/3a1ec741-6091-4e12-a47a-8ea1b6481db1/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a1ec741-6091-4e12-a47a-8ea1b6481db1%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/2zragklv207y",
-          "embedUrl": "https://www.mp4upload.com/embed-2zragklv207y.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/rth99e9btzx9",
-          "embedUrl": "https://www.mp4upload.com/embed-rth99e9btzx9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/s3k8rvyk5m28",
-          "embedUrl": "https://www.mp4upload.com/embed-s3k8rvyk5m28.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwqaa_bU2Dz7coekepCzbTHfl1vOF205JY5lGk00YO0RwxBY-eGHVVTExk54gDPiljmxJjlFApA0uHpQyAWDojtumnobrwwgd2HtRgcYTok7T50Os9X4H7zP72A2j2AB9w_lJ4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwqaa_bU2Dz7coekepCzbTHfl1vOF205JY5lGk00YO0RwxBY-eGHVVTExk54gDPiljmxJjlFApA0uHpQyAWDojtumnobrwwgd2HtRgcYTok7T50Os9X4H7zP72A2j2AB9w_lJ4"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/3a1ec741-6091-4e12-a47a-8ea1b6481db1/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3a1ec741-6091-4e12-a47a-8ea1b6481db1%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Kontrak",
-      "duration": "23m",
-      "synopsis": "Peri hadiah Prapaskah menjelaskan fitur dari hadiahnya yang baru berevolusi, Penyimpanan Ajaib Tak Terbatas.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/k7rI5wU5fCwLq5BFYj37jdXqPEW.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50b6a7a6-a9d5-4150-a297-983669f33f47%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50b6a7a6-a9d5-4150-a297-983669f33f47%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/50b6a7a6-a9d5-4150-a297-983669f33f47/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50b6a7a6-a9d5-4150-a297-983669f33f47%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/u0rms31hsqzs",
-          "embedUrl": "https://www.mp4upload.com/embed-u0rms31hsqzs.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/ia0nryfjk5w4",
-          "embedUrl": "https://www.mp4upload.com/embed-ia0nryfjk5w4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/hhgu2fdspczg",
-          "embedUrl": "https://www.mp4upload.com/embed-hhgu2fdspczg.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy1YZDWjKTIobuzH55cmZVsDz_OGdXZoQ58lPu4Xlyd13wKrGpqA5uvykJyO_POpWtzCpBhDAzGkxR6xrUrzohLx0oD9SFvGQHRIH7Be5DUMvkrTzIvMlKKjiYg4ouuIJbADaA&",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy1YZDWjKTIobuzH55cmZVsDz_OGdXZoQ58lPu4Xlyd13wKrGpqA5uvykJyO_POpWtzCpBhDAzGkxR6xrUrzohLx0oD9SFvGQHRIH7Be5DUMvkrTzIvMlKKjiYg4ouuIJbADaA&"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/2zragklv207y",
+     "embedUrl": "https://www.mp4upload.com/embed-2zragklv207y.html"
     },
     {
-      "number": 3,
-      "title": "Investasi",
-      "duration": "23m",
-      "synopsis": "Prapaskah pergi ke Melva untuk membangun kekuatannya dengan membunuh monster.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/cfqmbE73mIM0F8N3nKmk3TDRbiZ.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb95f36ec-6aab-4f46-aa90-bff1b038c61d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb95f36ec-6aab-4f46-aa90-bff1b038c61d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/b95f36ec-6aab-4f46-aa90-bff1b038c61d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb95f36ec-6aab-4f46-aa90-bff1b038c61d%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/w9pkpxiz0b2n",
-          "embedUrl": "https://www.mp4upload.com/embed-w9pkpxiz0b2n.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/tv1e72srmwct",
-          "embedUrl": "https://www.mp4upload.com/embed-tv1e72srmwct.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/gtyyaxgvpsbq",
-          "embedUrl": "https://www.mp4upload.com/embed-gtyyaxgvpsbq.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwS7TXcA__6MROI_pUBgLobe0XPraeMsiaBmdMRXKow1kwlrgxhly2RPv6sWwGfSG61Mrm8IUvevg9aVlbaIo4wXaaLlmtGF5IlqT-sXvJ37lnSOXsN68cGcp6Y40tVqgOCh24",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwS7TXcA__6MROI_pUBgLobe0XPraeMsiaBmdMRXKow1kwlrgxhly2RPv6sWwGfSG61Mrm8IUvevg9aVlbaIo4wXaaLlmtGF5IlqT-sXvJ37lnSOXsN68cGcp6Y40tVqgOCh24"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/rth99e9btzx9",
+     "embedUrl": "https://www.mp4upload.com/embed-rth99e9btzx9.html"
     },
     {
-      "number": 4,
-      "title": "Musuh yang Kuat",
-      "duration": "23m",
-      "synopsis": "Prapaskah menjelajahi Labirin Melva bersama Empee sementara para Skypiercer mati-matian mencarinya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/uq0OFfDNAguzmYetC33cuPQMb3g.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4ff65776-d9d1-48a5-b12d-c4861d1a3700%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4ff65776-d9d1-48a5-b12d-c4861d1a3700%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4ff65776-d9d1-48a5-b12d-c4861d1a3700/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4ff65776-d9d1-48a5-b12d-c4861d1a3700%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/l6ntf1d929ox",
-          "embedUrl": "https://www.mp4upload.com/embed-l6ntf1d929ox.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/lsyx7ixzvknh",
-          "embedUrl": "https://www.mp4upload.com/embed-lsyx7ixzvknh.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/m61dzqcihzw0",
-          "embedUrl": "https://www.mp4upload.com/embed-m61dzqcihzw0.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzjq7SQucEWkaDHBzXY7jURsF3LuoZaaaQ9D9jPmtUTccllIVBXZJbg9VWhuUJBIldZhyGY6b_74-3EChc-IJpoB6jYYlgscko_PxLoaptOkw_QrIPvaQsCt5V-oL0vhNetTWY",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzjq7SQucEWkaDHBzXY7jURsF3LuoZaaaQ9D9jPmtUTccllIVBXZJbg9VWhuUJBIldZhyGY6b_74-3EChc-IJpoB6jYYlgscko_PxLoaptOkw_QrIPvaQsCt5V-oL0vhNetTWY"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/s3k8rvyk5m28",
+     "embedUrl": "https://www.mp4upload.com/embed-s3k8rvyk5m28.html"
     },
     {
-      "number": 5,
-      "title": "Menyimpang",
-      "duration": "23m",
-      "synopsis": "Linka ditinggalkan oleh partainya, dan Lent menghadapi Quad Skeleton yang kuat untuk menyelamatkannya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/r96csfxvmvWqvUwKramVpbZm0XS.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0bde18b9-2201-4770-b84b-bf3af24d3f90%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0bde18b9-2201-4770-b84b-bf3af24d3f90%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/0bde18b9-2201-4770-b84b-bf3af24d3f90/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0bde18b9-2201-4770-b84b-bf3af24d3f90%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/r61whdf0fxk8",
-          "embedUrl": "https://www.mp4upload.com/embed-r61whdf0fxk8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/14vjld9iilz9",
-          "embedUrl": "https://www.mp4upload.com/embed-14vjld9iilz9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/5k3eydaoaejk",
-          "embedUrl": "https://www.mp4upload.com/embed-5k3eydaoaejk.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwtiwc3y3mh_GTP1LaoL3AZgM82XQM27Pc4CzxLMlT63s7ABoSdhjiQ-2I7j7eaZZE7rWtChg0suLgiPvnM1oNtq_bxwljbK3F7u74lG4NJEB83HlpDLYQcW_VLaVTAgydkAeVs",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwtiwc3y3mh_GTP1LaoL3AZgM82XQM27Pc4CzxLMlT63s7ABoSdhjiQ-2I7j7eaZZE7rWtChg0suLgiPvnM1oNtq_bxwljbK3F7u74lG4NJEB83HlpDLYQcW_VLaVTAgydkAeVs"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Menyumpahi",
-      "duration": "23m",
-      "synopsis": "Para Skypiercers berjuang melawan musuh yang lemah, sementara Lent dan Linka bertarung untuk pertama kalinya bersama.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/mgzqbFkjUEAyHccaOLDPH9flW14.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb93536e3-2326-486f-95f2-e8d6bae84484%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb93536e3-2326-486f-95f2-e8d6bae84484%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/b93536e3-2326-486f-95f2-e8d6bae84484/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb93536e3-2326-486f-95f2-e8d6bae84484%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/mqPLQHGS3",
-          "embedUrl": "https://player.abyssplayer.com/mqPLQHGS3"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/m9d8nff5ahu8",
-          "embedUrl": "https://www.mp4upload.com/embed-m9d8nff5ahu8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/d3gif5fz4d2y",
-          "embedUrl": "https://www.mp4upload.com/embed-d3gif5fz4d2y.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/vrfgwxyyxa9m",
-          "embedUrl": "https://www.mp4upload.com/embed-vrfgwxyyxa9m.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwZacjNvnV_cByxkWQmbFQYfufCzG8niYfRb8-hP6K4Aar6Gx0THOYkD7qS26y8gd2zydP_RtfmF_NXI0iAmPKbUkcf9ru2xchLUKXTv4SsGntgbgnyULdmJ49zgZwYw6EMznX2",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwZacjNvnV_cByxkWQmbFQYfufCzG8niYfRb8-hP6K4Aar6Gx0THOYkD7qS26y8gd2zydP_RtfmF_NXI0iAmPKbUkcf9ru2xchLUKXTv4SsGntgbgnyULdmJ49zgZwYw6EMznX2"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Reuni",
-      "duration": "23m",
-      "synopsis": "Prapaskah dan Hujan Meteor berkumpul sambil minum-minum dan meminta bantuan mereka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/b6kVGxi3VXBM11pzeQVjvXPiSnz.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F61b88062-affe-4bb2-8f9e-05b440346161%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F61b88062-affe-4bb2-8f9e-05b440346161%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/61b88062-affe-4bb2-8f9e-05b440346161/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F61b88062-affe-4bb2-8f9e-05b440346161%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/SOViG2ogy",
-          "embedUrl": "https://player.abyssplayer.com/SOViG2ogy"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/lo9rts8drfgv",
-          "embedUrl": "https://www.mp4upload.com/embed-lo9rts8drfgv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/6csguvvccfxw",
-          "embedUrl": "https://www.mp4upload.com/embed-6csguvvccfxw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/4lr4997q14a6",
-          "embedUrl": "https://www.mp4upload.com/embed-4lr4997q14a6.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxjPK5ziOB5pTeljsYxlkyJP4OGE4OID7lr_La9qA6V4t2eUxa3UMnvATdOTYP95bNO2hLEPQ6Apg-kEZULDF6Vn441ddTTVb2SmbKB-xDupa6e8hLS0RfAoNofeIlxzi3doJE",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxjPK5ziOB5pTeljsYxlkyJP4OGE4OID7lr_La9qA6V4t2eUxa3UMnvATdOTYP95bNO2hLEPQ6Apg-kEZULDF6Vn441ddTTVb2SmbKB-xDupa6e8hLS0RfAoNofeIlxzi3doJE"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "8 Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu Episode 8 Subtitle Indonesia Sub November 21, 2026",
-      "duration": "24m",
-      "synopsis": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu — 8 Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu Episode 8 Subtitle Indonesia Sub November 21, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376550-1852-159735.jpg",
-      "url": "https://www.mp4upload.com/embed-uguo5b42qsrz.html",
-      "embedUrl": "https://www.mp4upload.com/embed-uguo5b42qsrz.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/uguo5b42qsrz",
-          "embedUrl": "https://www.mp4upload.com/embed-uguo5b42qsrz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/qx6581kpzaoe",
-          "embedUrl": "https://www.mp4upload.com/embed-qx6581kpzaoe.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/gi08ax62zhhm",
-          "embedUrl": "https://www.mp4upload.com/embed-gi08ax62zhhm.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzJ8CnrWMrAYpm-injO9BenFasN8k8iHg5i06bDYXIwR1NYZ9gYEZ2jXp-giMJ7-fub2RfVAw1pM-ogvR5Xke_bmYwaeisl9J2c-JPgc_2Dw7o9nYkrGr_9IPHKZl00o-dGo_fZ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzJ8CnrWMrAYpm-injO9BenFasN8k8iHg5i06bDYXIwR1NYZ9gYEZ2jXp-giMJ7-fub2RfVAw1pM-ogvR5Xke_bmYwaeisl9J2c-JPgc_2Dw7o9nYkrGr_9IPHKZl00o-dGo_fZ"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "9 Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu Episode 9 Subtitle Indonesia Sub November 28, 2026",
-      "duration": "24m",
-      "synopsis": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu — 9 Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu Episode 9 Subtitle Indonesia Sub November 28, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/653/1634759.jpg",
-      "url": "https://www.mp4upload.com/embed-ebpsrf6u4yvs.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ebpsrf6u4yvs.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/ebpsrf6u4yvs",
-          "embedUrl": "https://www.mp4upload.com/embed-ebpsrf6u4yvs.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/491zwd7rzucd",
-          "embedUrl": "https://www.mp4upload.com/embed-491zwd7rzucd.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/4p53zytvluay",
-          "embedUrl": "https://www.mp4upload.com/embed-4p53zytvluay.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "10 Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu Episode 10 Subtitle Indonesia Sub December 5, 2026",
-      "duration": "24m",
-      "synopsis": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu — 10 Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu Episode 10 Subtitle Indonesia Sub December 5, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/655/1639672.jpg",
-      "url": "https://www.mp4upload.com/embed-2kej77zbexa3.html",
-      "embedUrl": "https://www.mp4upload.com/embed-2kej77zbexa3.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/2kej77zbexa3",
-          "embedUrl": "https://www.mp4upload.com/embed-2kej77zbexa3.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/qqk5fwwihist",
-          "embedUrl": "https://www.mp4upload.com/embed-qqk5fwwihist.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/jfdf8uzk4dwd",
-          "embedUrl": "https://www.mp4upload.com/embed-jfdf8uzk4dwd.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "New Episode Episode 11",
-      "duration": "24m",
-      "synopsis": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu — New Episode Episode 11",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644012.jpg",
-      "url": "https://www.mp4upload.com/embed-ihi51zpppnle.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ihi51zpppnle.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/ihi51zpppnle",
-          "embedUrl": "https://www.mp4upload.com/embed-ihi51zpppnle.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/2hke33lqnn04",
-          "embedUrl": "https://www.mp4upload.com/embed-2hke33lqnn04.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/74mov9vpdcpc",
-          "embedUrl": "https://www.mp4upload.com/embed-74mov9vpdcpc.html"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "12 Black Clover 2nd Season Episode 12 Subtitle Indonesia Sub December 19, 2026",
-      "duration": "24m",
-      "synopsis": "Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu Sub Indo — 12 Black Clover 2nd Season Episode 12 Subtitle Indonesia Sub December 19, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202250-mpm2cvr92Au2.jpg",
-      "url": "https://www.mp4upload.com/embed-bgow91owt55s.html",
-      "embedUrl": "https://www.mp4upload.com/embed-bgow91owt55s.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://www.mp4upload.com/bgow91owt55s",
-          "embedUrl": "https://www.mp4upload.com/embed-bgow91owt55s.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/a7ouh4waqzav",
-          "embedUrl": "https://www.mp4upload.com/embed-a7ouh4waqzav.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "url": "https://www.mp4upload.com/rijblvywxcyk",
-          "embedUrl": "https://www.mp4upload.com/embed-rijblvywxcyk.html"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwqaa_bU2Dz7coekepCzbTHfl1vOF205JY5lGk00YO0RwxBY-eGHVVTExk54gDPiljmxJjlFApA0uHpQyAWDojtumnobrwwgd2HtRgcYTok7T50Os9X4H7zP72A2j2AB9w_lJ4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwqaa_bU2Dz7coekepCzbTHfl1vOF205JY5lGk00YO0RwxBY-eGHVVTExk54gDPiljmxJjlFApA0uHpQyAWDojtumnobrwwgd2HtRgcYTok7T50Os9X4H7zP72A2j2AB9w_lJ4"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Kontrak",
+   "duration": "23m",
+   "synopsis": "Peri hadiah Prapaskah menjelaskan fitur dari hadiahnya yang baru berevolusi, Penyimpanan Ajaib Tak Terbatas.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/k7rI5wU5fCwLq5BFYj37jdXqPEW.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50b6a7a6-a9d5-4150-a297-983669f33f47%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50b6a7a6-a9d5-4150-a297-983669f33f47%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/50b6a7a6-a9d5-4150-a297-983669f33f47/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F50b6a7a6-a9d5-4150-a297-983669f33f47%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/u0rms31hsqzs",
+     "embedUrl": "https://www.mp4upload.com/embed-u0rms31hsqzs.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/ia0nryfjk5w4",
+     "embedUrl": "https://www.mp4upload.com/embed-ia0nryfjk5w4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/hhgu2fdspczg",
+     "embedUrl": "https://www.mp4upload.com/embed-hhgu2fdspczg.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy1YZDWjKTIobuzH55cmZVsDz_OGdXZoQ58lPu4Xlyd13wKrGpqA5uvykJyO_POpWtzCpBhDAzGkxR6xrUrzohLx0oD9SFvGQHRIH7Be5DUMvkrTzIvMlKKjiYg4ouuIJbADaA&",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy1YZDWjKTIobuzH55cmZVsDz_OGdXZoQ58lPu4Xlyd13wKrGpqA5uvykJyO_POpWtzCpBhDAzGkxR6xrUrzohLx0oD9SFvGQHRIH7Be5DUMvkrTzIvMlKKjiYg4ouuIJbADaA&"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Investasi",
+   "duration": "23m",
+   "synopsis": "Prapaskah pergi ke Melva untuk membangun kekuatannya dengan membunuh monster.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/cfqmbE73mIM0F8N3nKmk3TDRbiZ.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb95f36ec-6aab-4f46-aa90-bff1b038c61d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb95f36ec-6aab-4f46-aa90-bff1b038c61d%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/b95f36ec-6aab-4f46-aa90-bff1b038c61d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb95f36ec-6aab-4f46-aa90-bff1b038c61d%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/w9pkpxiz0b2n",
+     "embedUrl": "https://www.mp4upload.com/embed-w9pkpxiz0b2n.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/tv1e72srmwct",
+     "embedUrl": "https://www.mp4upload.com/embed-tv1e72srmwct.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/gtyyaxgvpsbq",
+     "embedUrl": "https://www.mp4upload.com/embed-gtyyaxgvpsbq.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwS7TXcA__6MROI_pUBgLobe0XPraeMsiaBmdMRXKow1kwlrgxhly2RPv6sWwGfSG61Mrm8IUvevg9aVlbaIo4wXaaLlmtGF5IlqT-sXvJ37lnSOXsN68cGcp6Y40tVqgOCh24",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwS7TXcA__6MROI_pUBgLobe0XPraeMsiaBmdMRXKow1kwlrgxhly2RPv6sWwGfSG61Mrm8IUvevg9aVlbaIo4wXaaLlmtGF5IlqT-sXvJ37lnSOXsN68cGcp6Y40tVqgOCh24"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Musuh yang Kuat",
+   "duration": "23m",
+   "synopsis": "Prapaskah menjelajahi Labirin Melva bersama Empee sementara para Skypiercer mati-matian mencarinya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/uq0OFfDNAguzmYetC33cuPQMb3g.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4ff65776-d9d1-48a5-b12d-c4861d1a3700%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4ff65776-d9d1-48a5-b12d-c4861d1a3700%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4ff65776-d9d1-48a5-b12d-c4861d1a3700/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4ff65776-d9d1-48a5-b12d-c4861d1a3700%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/l6ntf1d929ox",
+     "embedUrl": "https://www.mp4upload.com/embed-l6ntf1d929ox.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/lsyx7ixzvknh",
+     "embedUrl": "https://www.mp4upload.com/embed-lsyx7ixzvknh.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/m61dzqcihzw0",
+     "embedUrl": "https://www.mp4upload.com/embed-m61dzqcihzw0.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzjq7SQucEWkaDHBzXY7jURsF3LuoZaaaQ9D9jPmtUTccllIVBXZJbg9VWhuUJBIldZhyGY6b_74-3EChc-IJpoB6jYYlgscko_PxLoaptOkw_QrIPvaQsCt5V-oL0vhNetTWY",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzjq7SQucEWkaDHBzXY7jURsF3LuoZaaaQ9D9jPmtUTccllIVBXZJbg9VWhuUJBIldZhyGY6b_74-3EChc-IJpoB6jYYlgscko_PxLoaptOkw_QrIPvaQsCt5V-oL0vhNetTWY"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Menyimpang",
+   "duration": "23m",
+   "synopsis": "Linka ditinggalkan oleh partainya, dan Lent menghadapi Quad Skeleton yang kuat untuk menyelamatkannya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/r96csfxvmvWqvUwKramVpbZm0XS.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0bde18b9-2201-4770-b84b-bf3af24d3f90%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0bde18b9-2201-4770-b84b-bf3af24d3f90%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/0bde18b9-2201-4770-b84b-bf3af24d3f90/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0bde18b9-2201-4770-b84b-bf3af24d3f90%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/r61whdf0fxk8",
+     "embedUrl": "https://www.mp4upload.com/embed-r61whdf0fxk8.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/14vjld9iilz9",
+     "embedUrl": "https://www.mp4upload.com/embed-14vjld9iilz9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/5k3eydaoaejk",
+     "embedUrl": "https://www.mp4upload.com/embed-5k3eydaoaejk.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwtiwc3y3mh_GTP1LaoL3AZgM82XQM27Pc4CzxLMlT63s7ABoSdhjiQ-2I7j7eaZZE7rWtChg0suLgiPvnM1oNtq_bxwljbK3F7u74lG4NJEB83HlpDLYQcW_VLaVTAgydkAeVs",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwtiwc3y3mh_GTP1LaoL3AZgM82XQM27Pc4CzxLMlT63s7ABoSdhjiQ-2I7j7eaZZE7rWtChg0suLgiPvnM1oNtq_bxwljbK3F7u74lG4NJEB83HlpDLYQcW_VLaVTAgydkAeVs"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Menyumpahi",
+   "duration": "23m",
+   "synopsis": "Para Skypiercers berjuang melawan musuh yang lemah, sementara Lent dan Linka bertarung untuk pertama kalinya bersama.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/mgzqbFkjUEAyHccaOLDPH9flW14.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb93536e3-2326-486f-95f2-e8d6bae84484%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb93536e3-2326-486f-95f2-e8d6bae84484%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/b93536e3-2326-486f-95f2-e8d6bae84484/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb93536e3-2326-486f-95f2-e8d6bae84484%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/mqPLQHGS3",
+     "embedUrl": "https://player.abyssplayer.com/mqPLQHGS3"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/m9d8nff5ahu8",
+     "embedUrl": "https://www.mp4upload.com/embed-m9d8nff5ahu8.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/d3gif5fz4d2y",
+     "embedUrl": "https://www.mp4upload.com/embed-d3gif5fz4d2y.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/vrfgwxyyxa9m",
+     "embedUrl": "https://www.mp4upload.com/embed-vrfgwxyyxa9m.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwZacjNvnV_cByxkWQmbFQYfufCzG8niYfRb8-hP6K4Aar6Gx0THOYkD7qS26y8gd2zydP_RtfmF_NXI0iAmPKbUkcf9ru2xchLUKXTv4SsGntgbgnyULdmJ49zgZwYw6EMznX2",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwZacjNvnV_cByxkWQmbFQYfufCzG8niYfRb8-hP6K4Aar6Gx0THOYkD7qS26y8gd2zydP_RtfmF_NXI0iAmPKbUkcf9ru2xchLUKXTv4SsGntgbgnyULdmJ49zgZwYw6EMznX2"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Reuni",
+   "duration": "23m",
+   "synopsis": "Prapaskah dan Hujan Meteor berkumpul sambil minum-minum dan meminta bantuan mereka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/b6kVGxi3VXBM11pzeQVjvXPiSnz.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F61b88062-affe-4bb2-8f9e-05b440346161%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F61b88062-affe-4bb2-8f9e-05b440346161%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/61b88062-affe-4bb2-8f9e-05b440346161/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F61b88062-affe-4bb2-8f9e-05b440346161%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/SOViG2ogy",
+     "embedUrl": "https://player.abyssplayer.com/SOViG2ogy"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/lo9rts8drfgv",
+     "embedUrl": "https://www.mp4upload.com/embed-lo9rts8drfgv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/6csguvvccfxw",
+     "embedUrl": "https://www.mp4upload.com/embed-6csguvvccfxw.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/4lr4997q14a6",
+     "embedUrl": "https://www.mp4upload.com/embed-4lr4997q14a6.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxjPK5ziOB5pTeljsYxlkyJP4OGE4OID7lr_La9qA6V4t2eUxa3UMnvATdOTYP95bNO2hLEPQ6Apg-kEZULDF6Vn441ddTTVb2SmbKB-xDupa6e8hLS0RfAoNofeIlxzi3doJE",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxjPK5ziOB5pTeljsYxlkyJP4OGE4OID7lr_La9qA6V4t2eUxa3UMnvATdOTYP95bNO2hLEPQ6Apg-kEZULDF6Vn441ddTTVb2SmbKB-xDupa6e8hLS0RfAoNofeIlxzi3doJE"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "8 Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu Episode 8 Subtitle Indonesia Sub November 21, 2026",
+   "duration": "24m",
+   "synopsis": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu — 8 Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu Episode 8 Subtitle Indonesia Sub November 21, 2026",
+   "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376550-1852-159735.jpg",
+   "url": "https://www.mp4upload.com/embed-uguo5b42qsrz.html",
+   "embedUrl": "https://www.mp4upload.com/embed-uguo5b42qsrz.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/uguo5b42qsrz",
+     "embedUrl": "https://www.mp4upload.com/embed-uguo5b42qsrz.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/qx6581kpzaoe",
+     "embedUrl": "https://www.mp4upload.com/embed-qx6581kpzaoe.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/gi08ax62zhhm",
+     "embedUrl": "https://www.mp4upload.com/embed-gi08ax62zhhm.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzJ8CnrWMrAYpm-injO9BenFasN8k8iHg5i06bDYXIwR1NYZ9gYEZ2jXp-giMJ7-fub2RfVAw1pM-ogvR5Xke_bmYwaeisl9J2c-JPgc_2Dw7o9nYkrGr_9IPHKZl00o-dGo_fZ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzJ8CnrWMrAYpm-injO9BenFasN8k8iHg5i06bDYXIwR1NYZ9gYEZ2jXp-giMJ7-fub2RfVAw1pM-ogvR5Xke_bmYwaeisl9J2c-JPgc_2Dw7o9nYkrGr_9IPHKZl00o-dGo_fZ"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "9 Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu Episode 9 Subtitle Indonesia Sub November 28, 2026",
+   "duration": "24m",
+   "synopsis": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu — 9 Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu Episode 9 Subtitle Indonesia Sub November 28, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/653/1634759.jpg",
+   "url": "https://www.mp4upload.com/embed-ebpsrf6u4yvs.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ebpsrf6u4yvs.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/ebpsrf6u4yvs",
+     "embedUrl": "https://www.mp4upload.com/embed-ebpsrf6u4yvs.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/491zwd7rzucd",
+     "embedUrl": "https://www.mp4upload.com/embed-491zwd7rzucd.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/4p53zytvluay",
+     "embedUrl": "https://www.mp4upload.com/embed-4p53zytvluay.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "10 Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu Episode 10 Subtitle Indonesia Sub December 5, 2026",
+   "duration": "24m",
+   "synopsis": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu — 10 Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu Episode 10 Subtitle Indonesia Sub December 5, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/655/1639672.jpg",
+   "url": "https://www.mp4upload.com/embed-2kej77zbexa3.html",
+   "embedUrl": "https://www.mp4upload.com/embed-2kej77zbexa3.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/2kej77zbexa3",
+     "embedUrl": "https://www.mp4upload.com/embed-2kej77zbexa3.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/qqk5fwwihist",
+     "embedUrl": "https://www.mp4upload.com/embed-qqk5fwwihist.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/jfdf8uzk4dwd",
+     "embedUrl": "https://www.mp4upload.com/embed-jfdf8uzk4dwd.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "New Episode Episode 11",
+   "duration": "24m",
+   "synopsis": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu — New Episode Episode 11",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644012.jpg",
+   "url": "https://www.mp4upload.com/embed-ihi51zpppnle.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ihi51zpppnle.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/ihi51zpppnle",
+     "embedUrl": "https://www.mp4upload.com/embed-ihi51zpppnle.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/2hke33lqnn04",
+     "embedUrl": "https://www.mp4upload.com/embed-2hke33lqnn04.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/74mov9vpdcpc",
+     "embedUrl": "https://www.mp4upload.com/embed-74mov9vpdcpc.html"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "12 Black Clover 2nd Season Episode 12 Subtitle Indonesia Sub December 19, 2026",
+   "duration": "24m",
+   "synopsis": "Kashita Maryoku wa “Revo Barai” de Kyousei Choushuu Sub Indo — 12 Black Clover 2nd Season Episode 12 Subtitle Indonesia Sub December 19, 2026",
+   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202250-mpm2cvr92Au2.jpg",
+   "url": "https://www.mp4upload.com/embed-bgow91owt55s.html",
+   "embedUrl": "https://www.mp4upload.com/embed-bgow91owt55s.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://www.mp4upload.com/bgow91owt55s",
+     "embedUrl": "https://www.mp4upload.com/embed-bgow91owt55s.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/a7ouh4waqzav",
+     "embedUrl": "https://www.mp4upload.com/embed-a7ouh4waqzav.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "url": "https://www.mp4upload.com/rijblvywxcyk",
+     "embedUrl": "https://www.mp4upload.com/embed-rijblvywxcyk.html"
+    }
+   ]
+  }
+ ],
+ "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202250-mpm2cvr92Au2.jpg",
+ "anilistId": 202250,
+ "malId": 62922
 }

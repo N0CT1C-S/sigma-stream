@@ -1,536 +1,539 @@
 {
-  "id": "chitose-kun-wa-ramune-bin-no-naka-part-2",
-  "title": "Chitose-kun wa Ramune Bin no Naka Part 2",
-  "total": 11,
-  "episodes": [
+ "id": "chitose-kun-wa-ramune-bin-no-naka-part-2",
+ "title": "Chitose-kun wa Ramune Bin no Naka Part 2",
+ "total": 11,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Senpai yang melarikan diri dan Kamu",
+   "duration": "24m",
+   "synopsis": "Saku dan Asuka telah “kawin lari”, dan tujuan mereka adalah Tokyo.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/niyn0ERgXDnybyTsmVbiOSQBAkL.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a185e62-7510-43a5-97c1-af6a003d3b29%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a185e62-7510-43a5-97c1-af6a003d3b29%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Senpai yang melarikan diri dan Kamu",
-      "duration": "24m",
-      "synopsis": "Saku dan Asuka telah “kawin lari”, dan tujuan mereka adalah Tokyo.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/niyn0ERgXDnybyTsmVbiOSQBAkL.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a185e62-7510-43a5-97c1-af6a003d3b29%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a185e62-7510-43a5-97c1-af6a003d3b29%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5a185e62-7510-43a5-97c1-af6a003d3b29/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a185e62-7510-43a5-97c1-af6a003d3b29%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/yveb5gfigrku",
-          "embedUrl": "https://www.mp4upload.com/embed-yveb5gfigrku.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hl0uvkccc4md",
-          "embedUrl": "https://www.mp4upload.com/embed-hl0uvkccc4md.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qo59v3xszj40",
-          "embedUrl": "https://www.mp4upload.com/embed-qo59v3xszj40.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx94YcUaKZ75siStDySrjMBMSGAog7AtYSwCAyvcXq8YodfNCqq8w1hukMXKPGadvega8AZJV2tfcH9obpOsjCg3n07g7MakDs503bLUL6na1xJ6iYs2sx-zmQ_bAi5pZdtdZQT",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx94YcUaKZ75siStDySrjMBMSGAog7AtYSwCAyvcXq8YodfNCqq8w1hukMXKPGadvega8AZJV2tfcH9obpOsjCg3n07g7MakDs503bLUL6na1xJ6iYs2sx-zmQ_bAi5pZdtdZQT"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5a185e62-7510-43a5-97c1-af6a003d3b29/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a185e62-7510-43a5-97c1-af6a003d3b29%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Malam Indigo yang Jauh, Teringat",
-      "duration": "24m",
-      "synopsis": "Menghabiskan malam di Tokyo, Asuka dan Saku mengakhiri perjalanan mereka dengan bercerita.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/xqIiBLROlZXWxlLPzXOaibt7PXj.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1ef2fa97-2e85-4546-9cbe-61fabe4a5475%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1ef2fa97-2e85-4546-9cbe-61fabe4a5475%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/1ef2fa97-2e85-4546-9cbe-61fabe4a5475/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1ef2fa97-2e85-4546-9cbe-61fabe4a5475%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/88wqbvg41zxx",
-          "embedUrl": "https://www.mp4upload.com/embed-88wqbvg41zxx.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/iqbmxvjc103o",
-          "embedUrl": "https://www.mp4upload.com/embed-iqbmxvjc103o.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dd15obqv3g72",
-          "embedUrl": "https://www.mp4upload.com/embed-dd15obqv3g72.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy5NmSReOxANUUsnilKAs4XeDKIqMbML_byUzG1hXJUTyKEO4ZaehoTXkfCdSrmnEEPBjhTeb7Ehqdale3ko2uTRn73Il_h3H8YiydeOs_7PRxBOIgIs-PN14MN7U7htuA_IGmB",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy5NmSReOxANUUsnilKAs4XeDKIqMbML_byUzG1hXJUTyKEO4ZaehoTXkfCdSrmnEEPBjhTeb7Ehqdale3ko2uTRn73Il_h3H8YiydeOs_7PRxBOIgIs-PN14MN7U7htuA_IGmB"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/yveb5gfigrku",
+     "embedUrl": "https://www.mp4upload.com/embed-yveb5gfigrku.html"
     },
     {
-      "number": 3,
-      "title": "Angin Besok",
-      "duration": "24m",
-      "synopsis": "Chitose-kun wa Ramune Bin no Naka Part 2 — 3 Chitose-kun wa Ramune Bin no Naka Part 2 Episode 3 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://image.tmdb.org/t/p/original/4zm0nKzfAWMJYtFAG9hk9M9RM5O.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03046f57-c8ea-4db4-8cef-b137c51db054%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03046f57-c8ea-4db4-8cef-b137c51db054%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/03046f57-c8ea-4db4-8cef-b137c51db054/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03046f57-c8ea-4db4-8cef-b137c51db054%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bn53m5m2y119",
-          "embedUrl": "https://www.mp4upload.com/embed-bn53m5m2y119.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/e5kefde30c6z",
-          "embedUrl": "https://www.mp4upload.com/embed-e5kefde30c6z.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/h8737qasr9fr",
-          "embedUrl": "https://www.mp4upload.com/embed-h8737qasr9fr.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyy8dnREwzOK4xt31YvVqD80LRW3fLFBK7HzLxuOyAkHVauxeI1ERMS_sJhKx45SGHYzJMhq2Ic2Rb0wUM9A2tuVUTRMZFrXfPk9wRGT4jyPntEw9GYkZ0NKkndHVz19qBB8l4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyy8dnREwzOK4xt31YvVqD80LRW3fLFBK7HzLxuOyAkHVauxeI1ERMS_sJhKx45SGHYzJMhq2Ic2Rb0wUM9A2tuVUTRMZFrXfPk9wRGT4jyPntEw9GYkZ0NKkndHVz19qBB8l4"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hl0uvkccc4md",
+     "embedUrl": "https://www.mp4upload.com/embed-hl0uvkccc4md.html"
     },
     {
-      "number": 4,
-      "title": "Bulan Marmer dalam Botol Ramune",
-      "duration": "24m",
-      "synopsis": "Kenta ikut berperang saat periode tiga minggu hampir berakhir.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5tLjqqgc4RAPOe8ipakUtsUP3Rb.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f8b7f08-057a-431f-9a17-6d81d2a9f0ba%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f8b7f08-057a-431f-9a17-6d81d2a9f0ba%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/3f8b7f08-057a-431f-9a17-6d81d2a9f0ba/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f8b7f08-057a-431f-9a17-6d81d2a9f0ba%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/22eo44icxbey",
-          "embedUrl": "https://www.mp4upload.com/embed-22eo44icxbey.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/20xzu5l8ld6p",
-          "embedUrl": "https://www.mp4upload.com/embed-20xzu5l8ld6p.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/72hsfpia6ho9",
-          "embedUrl": "https://www.mp4upload.com/embed-72hsfpia6ho9.html"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qo59v3xszj40",
+     "embedUrl": "https://www.mp4upload.com/embed-qo59v3xszj40.html"
     },
     {
-      "number": 5,
-      "title": "After-School Pool and Barefoot Ponytail",
-      "duration": "24m",
-      "synopsis": "Haru and Saku are tasked with cleaning up the school pool, but they have something else to deal with first.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/mIkiIEGXBWgDXyMdkW3mo2FuH4G.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcde7362f-5191-4516-9d9d-e5799695842a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcde7362f-5191-4516-9d9d-e5799695842a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/cde7362f-5191-4516-9d9d-e5799695842a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcde7362f-5191-4516-9d9d-e5799695842a%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/um0sSyETX",
-          "embedUrl": "https://player.abyssplayer.com/um0sSyETX"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7o92ftbfroxa",
-          "embedUrl": "https://www.mp4upload.com/embed-7o92ftbfroxa.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/50mi8hpp66sr",
-          "embedUrl": "https://www.mp4upload.com/embed-50mi8hpp66sr.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bsqahcpkyrge",
-          "embedUrl": "https://www.mp4upload.com/embed-bsqahcpkyrge.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxaJ1V_a1acRa10zrnYINWI3kH-_zZRclTrZUiAmBO5CNhzLv4G_cp9BCoZDZBfYZCENKhlnR6D8b8HY5Oxdwh6j6VYTzRXhySeqwSRFHrkV_NeXlw4Ccorr61qFSVqYYIhbCs",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxaJ1V_a1acRa10zrnYINWI3kH-_zZRclTrZUiAmBO5CNhzLv4G_cp9BCoZDZBfYZCENKhlnR6D8b8HY5Oxdwh6j6VYTzRXhySeqwSRFHrkV_NeXlw4Ccorr61qFSVqYYIhbCs"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Ayunan Janji Di Bawah Langit Berbintang",
-      "duration": "24m",
-      "synopsis": "Haru menghadapi Mai satu lawan satu dan menghadapi kenyataan pahit persaingan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/zqj78eDis6b17wjv3TSGsw4f3iE.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F046654f1-743d-457d-8d4e-e6340392c002%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F046654f1-743d-457d-8d4e-e6340392c002%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/046654f1-743d-457d-8d4e-e6340392c002/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F046654f1-743d-457d-8d4e-e6340392c002%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/VP0oB4POX",
-          "embedUrl": "https://player.abyssplayer.com/VP0oB4POX"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4j229bo200f3",
-          "embedUrl": "https://www.mp4upload.com/embed-4j229bo200f3.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/r5qbwtzoxezr",
-          "embedUrl": "https://www.mp4upload.com/embed-r5qbwtzoxezr.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/t9vgtev41ymx",
-          "embedUrl": "https://www.mp4upload.com/embed-t9vgtev41ymx.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwaxlB7aikB6nZg7JypOv6BRKgQaIq2MoajjPbN7sWJdjYyNrbcYxIFO1ljW0dplFm8XtlbVxJlFthpb1Qo79KeOsOy5WmjBvEQMG4FwFmHZeywb703rDTspDsgl5-50X-sxms",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwaxlB7aikB6nZg7JypOv6BRKgQaIq2MoajjPbN7sWJdjYyNrbcYxIFO1ljW0dplFm8XtlbVxJlFthpb1Qo79KeOsOy5WmjBvEQMG4FwFmHZeywb703rDTspDsgl5-50X-sxms"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Orihime yang mengepul dan Hikoboshi yang murung",
-      "duration": "24m",
-      "synopsis": "Chitose akhirnya angkat bicara tentang apa yang terjadi dengan tim baseball tahun lalu.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/bSKa2HyRIbXlnGc3NprTRcDziz8.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F47897e9a-8c6b-4838-9951-53acff78bd25%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F47897e9a-8c6b-4838-9951-53acff78bd25%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/47897e9a-8c6b-4838-9951-53acff78bd25/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F47897e9a-8c6b-4838-9951-53acff78bd25%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/6ZrFfjbis",
-          "embedUrl": "https://player.abyssplayer.com/6ZrFfjbis"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5xmra67f6b0l",
-          "embedUrl": "https://www.mp4upload.com/embed-5xmra67f6b0l.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/befmtlfycb6e",
-          "embedUrl": "https://www.mp4upload.com/embed-befmtlfycb6e.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/c47u8q2ehok4",
-          "embedUrl": "https://www.mp4upload.com/embed-c47u8q2ehok4.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwTK9gL8H3WACyuVc6osco6IgyTgB8v6x_UpG-FuRCZI_HN_3G6ahZOrOgrllvLQ71NuR-ueUrVwZo63KDlLpsHHgzj_8RLVMQig3h4qDCKZM00GnFNiloUZbz8A_dQZSdkQo4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwTK9gL8H3WACyuVc6osco6IgyTgB8v6x_UpG-FuRCZI_HN_3G6ahZOrOgrllvLQ71NuR-ueUrVwZo63KDlLpsHHgzj_8RLVMQig3h4qDCKZM00GnFNiloUZbz8A_dQZSdkQo4"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "8 Chitose-kun wa Ramune Bin no Naka Part 2 Episode 8 Subtitle Indonesia Sub December 2, 2026",
-      "duration": "24m",
-      "synopsis": "Chitose-kun wa Ramune Bin no Naka Part 2 — 8 Chitose-kun wa Ramune Bin no Naka Part 2 Episode 8 Subtitle Indonesia Sub December 2, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793377177-4394-159669.jpg",
-      "url": "https://www.mp4upload.com/embed-nke03au70ddz.html",
-      "embedUrl": "https://www.mp4upload.com/embed-nke03au70ddz.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nke03au70ddz",
-          "embedUrl": "https://www.mp4upload.com/embed-nke03au70ddz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/eylh3vmcs30f",
-          "embedUrl": "https://www.mp4upload.com/embed-eylh3vmcs30f.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5fnjocbl8vuc",
-          "embedUrl": "https://www.mp4upload.com/embed-5fnjocbl8vuc.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwW3NhAB47E2O7kw66iFy6-ykJ8GtvkRlmk2l5w80UFMbYLHcPhxvDjATTG3-JXKshQ78gNa67f_Gy5WgY4ufkgtIDitl0UwQ8926sDlwKt0vxBHDJxm2-N8pu5Tn5hWwrAWWiC",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwW3NhAB47E2O7kw66iFy6-ykJ8GtvkRlmk2l5w80UFMbYLHcPhxvDjATTG3-JXKshQ78gNa67f_Gy5WgY4ufkgtIDitl0UwQ8926sDlwKt0vxBHDJxm2-N8pu5Tn5hWwrAWWiC"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "9 Chitose-kun wa Ramune Bin no Naka Part 2 Episode 9 Subtitle Indonesia Sub December 8, 2026",
-      "duration": "24m",
-      "synopsis": "Chitose-kun wa Ramune Bin no Naka Part 2 — 9 Chitose-kun wa Ramune Bin no Naka Part 2 Episode 9 Subtitle Indonesia Sub December 8, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/604/1512210.jpg",
-      "url": "https://www.mp4upload.com/embed-769zif1kenfj.html",
-      "embedUrl": "https://www.mp4upload.com/embed-769zif1kenfj.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/769zif1kenfj",
-          "embedUrl": "https://www.mp4upload.com/embed-769zif1kenfj.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/io9peuxhdakd",
-          "embedUrl": "https://www.mp4upload.com/embed-io9peuxhdakd.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/i2jekt2i3u1b",
-          "embedUrl": "https://www.mp4upload.com/embed-i2jekt2i3u1b.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "New Episode Episode 10",
-      "duration": "24m",
-      "synopsis": "Chitose-kun wa Ramune Bin no Naka Part 2 — New Episode Episode 10",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/605/1514949.jpg",
-      "url": "https://www.mp4upload.com/embed-o7hh2y4qgo54.html",
-      "embedUrl": "https://www.mp4upload.com/embed-o7hh2y4qgo54.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/o7hh2y4qgo54",
-          "embedUrl": "https://www.mp4upload.com/embed-o7hh2y4qgo54.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ky1bc9i6kz4b",
-          "embedUrl": "https://www.mp4upload.com/embed-ky1bc9i6kz4b.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1x42x8754g4s",
-          "embedUrl": "https://www.mp4upload.com/embed-1x42x8754g4s.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "11 Chitose-kun wa Ramune Bin no Naka Part 2 Episode 11 Subtitle Indonesia Sub December 22, 2026",
-      "duration": "24m",
-      "synopsis": "Chitose-kun wa Ramune Bin no Naka Part 2 — 11 Chitose-kun wa Ramune Bin no Naka Part 2 Episode 11 Subtitle Indonesia Sub December 22, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198727-BL0JTpg0G8tq.jpg",
-      "url": "https://www.mp4upload.com/embed-w625zanbg68t.html",
-      "embedUrl": "https://www.mp4upload.com/embed-w625zanbg68t.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/w625zanbg68t",
-          "embedUrl": "https://www.mp4upload.com/embed-w625zanbg68t.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/p6upskfqp64w",
-          "embedUrl": "https://www.mp4upload.com/embed-p6upskfqp64w.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gfs4vlrqhkbd",
-          "embedUrl": "https://www.mp4upload.com/embed-gfs4vlrqhkbd.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxc91Y5fluIessrsA53eAgCYRz1haC6c31cn-gGrGzOf6sswWRgTUWJxK-2VTNXGb5pKVdsrK0YZ1tRwcy1SLy9P6QRRBcYNfswWyhW20e993hYTYn7Un1bL8rNm5JiWbkLXAKc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxc91Y5fluIessrsA53eAgCYRz1haC6c31cn-gGrGzOf6sswWRgTUWJxK-2VTNXGb5pKVdsrK0YZ1tRwcy1SLy9P6QRRBcYNfswWyhW20e993hYTYn7Un1bL8rNm5JiWbkLXAKc"
-        }
-      ]
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx94YcUaKZ75siStDySrjMBMSGAog7AtYSwCAyvcXq8YodfNCqq8w1hukMXKPGadvega8AZJV2tfcH9obpOsjCg3n07g7MakDs503bLUL6na1xJ6iYs2sx-zmQ_bAi5pZdtdZQT",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx94YcUaKZ75siStDySrjMBMSGAog7AtYSwCAyvcXq8YodfNCqq8w1hukMXKPGadvega8AZJV2tfcH9obpOsjCg3n07g7MakDs503bLUL6na1xJ6iYs2sx-zmQ_bAi5pZdtdZQT"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Malam Indigo yang Jauh, Teringat",
+   "duration": "24m",
+   "synopsis": "Menghabiskan malam di Tokyo, Asuka dan Saku mengakhiri perjalanan mereka dengan bercerita.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/xqIiBLROlZXWxlLPzXOaibt7PXj.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1ef2fa97-2e85-4546-9cbe-61fabe4a5475%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1ef2fa97-2e85-4546-9cbe-61fabe4a5475%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/1ef2fa97-2e85-4546-9cbe-61fabe4a5475/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1ef2fa97-2e85-4546-9cbe-61fabe4a5475%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/88wqbvg41zxx",
+     "embedUrl": "https://www.mp4upload.com/embed-88wqbvg41zxx.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/iqbmxvjc103o",
+     "embedUrl": "https://www.mp4upload.com/embed-iqbmxvjc103o.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/dd15obqv3g72",
+     "embedUrl": "https://www.mp4upload.com/embed-dd15obqv3g72.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy5NmSReOxANUUsnilKAs4XeDKIqMbML_byUzG1hXJUTyKEO4ZaehoTXkfCdSrmnEEPBjhTeb7Ehqdale3ko2uTRn73Il_h3H8YiydeOs_7PRxBOIgIs-PN14MN7U7htuA_IGmB",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy5NmSReOxANUUsnilKAs4XeDKIqMbML_byUzG1hXJUTyKEO4ZaehoTXkfCdSrmnEEPBjhTeb7Ehqdale3ko2uTRn73Il_h3H8YiydeOs_7PRxBOIgIs-PN14MN7U7htuA_IGmB"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Angin Besok",
+   "duration": "24m",
+   "synopsis": "Chitose-kun wa Ramune Bin no Naka Part 2 — 3 Chitose-kun wa Ramune Bin no Naka Part 2 Episode 3 Subtitle Indonesia Sub October 31, 2026",
+   "thumbnail": "https://image.tmdb.org/t/p/original/4zm0nKzfAWMJYtFAG9hk9M9RM5O.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03046f57-c8ea-4db4-8cef-b137c51db054%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03046f57-c8ea-4db4-8cef-b137c51db054%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/03046f57-c8ea-4db4-8cef-b137c51db054/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03046f57-c8ea-4db4-8cef-b137c51db054%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bn53m5m2y119",
+     "embedUrl": "https://www.mp4upload.com/embed-bn53m5m2y119.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/e5kefde30c6z",
+     "embedUrl": "https://www.mp4upload.com/embed-e5kefde30c6z.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/h8737qasr9fr",
+     "embedUrl": "https://www.mp4upload.com/embed-h8737qasr9fr.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyy8dnREwzOK4xt31YvVqD80LRW3fLFBK7HzLxuOyAkHVauxeI1ERMS_sJhKx45SGHYzJMhq2Ic2Rb0wUM9A2tuVUTRMZFrXfPk9wRGT4jyPntEw9GYkZ0NKkndHVz19qBB8l4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyy8dnREwzOK4xt31YvVqD80LRW3fLFBK7HzLxuOyAkHVauxeI1ERMS_sJhKx45SGHYzJMhq2Ic2Rb0wUM9A2tuVUTRMZFrXfPk9wRGT4jyPntEw9GYkZ0NKkndHVz19qBB8l4"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Bulan Marmer dalam Botol Ramune",
+   "duration": "24m",
+   "synopsis": "Kenta ikut berperang saat periode tiga minggu hampir berakhir.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5tLjqqgc4RAPOe8ipakUtsUP3Rb.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f8b7f08-057a-431f-9a17-6d81d2a9f0ba%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f8b7f08-057a-431f-9a17-6d81d2a9f0ba%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/3f8b7f08-057a-431f-9a17-6d81d2a9f0ba/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f8b7f08-057a-431f-9a17-6d81d2a9f0ba%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/22eo44icxbey",
+     "embedUrl": "https://www.mp4upload.com/embed-22eo44icxbey.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/20xzu5l8ld6p",
+     "embedUrl": "https://www.mp4upload.com/embed-20xzu5l8ld6p.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/72hsfpia6ho9",
+     "embedUrl": "https://www.mp4upload.com/embed-72hsfpia6ho9.html"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "After-School Pool and Barefoot Ponytail",
+   "duration": "24m",
+   "synopsis": "Haru and Saku are tasked with cleaning up the school pool, but they have something else to deal with first.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/mIkiIEGXBWgDXyMdkW3mo2FuH4G.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcde7362f-5191-4516-9d9d-e5799695842a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcde7362f-5191-4516-9d9d-e5799695842a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/cde7362f-5191-4516-9d9d-e5799695842a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcde7362f-5191-4516-9d9d-e5799695842a%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/um0sSyETX",
+     "embedUrl": "https://player.abyssplayer.com/um0sSyETX"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7o92ftbfroxa",
+     "embedUrl": "https://www.mp4upload.com/embed-7o92ftbfroxa.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/50mi8hpp66sr",
+     "embedUrl": "https://www.mp4upload.com/embed-50mi8hpp66sr.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bsqahcpkyrge",
+     "embedUrl": "https://www.mp4upload.com/embed-bsqahcpkyrge.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxaJ1V_a1acRa10zrnYINWI3kH-_zZRclTrZUiAmBO5CNhzLv4G_cp9BCoZDZBfYZCENKhlnR6D8b8HY5Oxdwh6j6VYTzRXhySeqwSRFHrkV_NeXlw4Ccorr61qFSVqYYIhbCs",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxaJ1V_a1acRa10zrnYINWI3kH-_zZRclTrZUiAmBO5CNhzLv4G_cp9BCoZDZBfYZCENKhlnR6D8b8HY5Oxdwh6j6VYTzRXhySeqwSRFHrkV_NeXlw4Ccorr61qFSVqYYIhbCs"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Ayunan Janji Di Bawah Langit Berbintang",
+   "duration": "24m",
+   "synopsis": "Haru menghadapi Mai satu lawan satu dan menghadapi kenyataan pahit persaingan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/zqj78eDis6b17wjv3TSGsw4f3iE.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F046654f1-743d-457d-8d4e-e6340392c002%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F046654f1-743d-457d-8d4e-e6340392c002%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/046654f1-743d-457d-8d4e-e6340392c002/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F046654f1-743d-457d-8d4e-e6340392c002%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/VP0oB4POX",
+     "embedUrl": "https://player.abyssplayer.com/VP0oB4POX"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4j229bo200f3",
+     "embedUrl": "https://www.mp4upload.com/embed-4j229bo200f3.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/r5qbwtzoxezr",
+     "embedUrl": "https://www.mp4upload.com/embed-r5qbwtzoxezr.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/t9vgtev41ymx",
+     "embedUrl": "https://www.mp4upload.com/embed-t9vgtev41ymx.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwaxlB7aikB6nZg7JypOv6BRKgQaIq2MoajjPbN7sWJdjYyNrbcYxIFO1ljW0dplFm8XtlbVxJlFthpb1Qo79KeOsOy5WmjBvEQMG4FwFmHZeywb703rDTspDsgl5-50X-sxms",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwaxlB7aikB6nZg7JypOv6BRKgQaIq2MoajjPbN7sWJdjYyNrbcYxIFO1ljW0dplFm8XtlbVxJlFthpb1Qo79KeOsOy5WmjBvEQMG4FwFmHZeywb703rDTspDsgl5-50X-sxms"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Orihime yang mengepul dan Hikoboshi yang murung",
+   "duration": "24m",
+   "synopsis": "Chitose akhirnya angkat bicara tentang apa yang terjadi dengan tim baseball tahun lalu.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/bSKa2HyRIbXlnGc3NprTRcDziz8.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F47897e9a-8c6b-4838-9951-53acff78bd25%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F47897e9a-8c6b-4838-9951-53acff78bd25%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/47897e9a-8c6b-4838-9951-53acff78bd25/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F47897e9a-8c6b-4838-9951-53acff78bd25%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/6ZrFfjbis",
+     "embedUrl": "https://player.abyssplayer.com/6ZrFfjbis"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5xmra67f6b0l",
+     "embedUrl": "https://www.mp4upload.com/embed-5xmra67f6b0l.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/befmtlfycb6e",
+     "embedUrl": "https://www.mp4upload.com/embed-befmtlfycb6e.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/c47u8q2ehok4",
+     "embedUrl": "https://www.mp4upload.com/embed-c47u8q2ehok4.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwTK9gL8H3WACyuVc6osco6IgyTgB8v6x_UpG-FuRCZI_HN_3G6ahZOrOgrllvLQ71NuR-ueUrVwZo63KDlLpsHHgzj_8RLVMQig3h4qDCKZM00GnFNiloUZbz8A_dQZSdkQo4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwTK9gL8H3WACyuVc6osco6IgyTgB8v6x_UpG-FuRCZI_HN_3G6ahZOrOgrllvLQ71NuR-ueUrVwZo63KDlLpsHHgzj_8RLVMQig3h4qDCKZM00GnFNiloUZbz8A_dQZSdkQo4"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "8 Chitose-kun wa Ramune Bin no Naka Part 2 Episode 8 Subtitle Indonesia Sub December 2, 2026",
+   "duration": "24m",
+   "synopsis": "Chitose-kun wa Ramune Bin no Naka Part 2 — 8 Chitose-kun wa Ramune Bin no Naka Part 2 Episode 8 Subtitle Indonesia Sub December 2, 2026",
+   "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793377177-4394-159669.jpg",
+   "url": "https://www.mp4upload.com/embed-nke03au70ddz.html",
+   "embedUrl": "https://www.mp4upload.com/embed-nke03au70ddz.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/nke03au70ddz",
+     "embedUrl": "https://www.mp4upload.com/embed-nke03au70ddz.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/eylh3vmcs30f",
+     "embedUrl": "https://www.mp4upload.com/embed-eylh3vmcs30f.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5fnjocbl8vuc",
+     "embedUrl": "https://www.mp4upload.com/embed-5fnjocbl8vuc.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwW3NhAB47E2O7kw66iFy6-ykJ8GtvkRlmk2l5w80UFMbYLHcPhxvDjATTG3-JXKshQ78gNa67f_Gy5WgY4ufkgtIDitl0UwQ8926sDlwKt0vxBHDJxm2-N8pu5Tn5hWwrAWWiC",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwW3NhAB47E2O7kw66iFy6-ykJ8GtvkRlmk2l5w80UFMbYLHcPhxvDjATTG3-JXKshQ78gNa67f_Gy5WgY4ufkgtIDitl0UwQ8926sDlwKt0vxBHDJxm2-N8pu5Tn5hWwrAWWiC"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "9 Chitose-kun wa Ramune Bin no Naka Part 2 Episode 9 Subtitle Indonesia Sub December 8, 2026",
+   "duration": "24m",
+   "synopsis": "Chitose-kun wa Ramune Bin no Naka Part 2 — 9 Chitose-kun wa Ramune Bin no Naka Part 2 Episode 9 Subtitle Indonesia Sub December 8, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/604/1512210.jpg",
+   "url": "https://www.mp4upload.com/embed-769zif1kenfj.html",
+   "embedUrl": "https://www.mp4upload.com/embed-769zif1kenfj.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/769zif1kenfj",
+     "embedUrl": "https://www.mp4upload.com/embed-769zif1kenfj.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/io9peuxhdakd",
+     "embedUrl": "https://www.mp4upload.com/embed-io9peuxhdakd.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/i2jekt2i3u1b",
+     "embedUrl": "https://www.mp4upload.com/embed-i2jekt2i3u1b.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "New Episode Episode 10",
+   "duration": "24m",
+   "synopsis": "Chitose-kun wa Ramune Bin no Naka Part 2 — New Episode Episode 10",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/605/1514949.jpg",
+   "url": "https://www.mp4upload.com/embed-o7hh2y4qgo54.html",
+   "embedUrl": "https://www.mp4upload.com/embed-o7hh2y4qgo54.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/o7hh2y4qgo54",
+     "embedUrl": "https://www.mp4upload.com/embed-o7hh2y4qgo54.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ky1bc9i6kz4b",
+     "embedUrl": "https://www.mp4upload.com/embed-ky1bc9i6kz4b.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1x42x8754g4s",
+     "embedUrl": "https://www.mp4upload.com/embed-1x42x8754g4s.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "11 Chitose-kun wa Ramune Bin no Naka Part 2 Episode 11 Subtitle Indonesia Sub December 22, 2026",
+   "duration": "24m",
+   "synopsis": "Chitose-kun wa Ramune Bin no Naka Part 2 — 11 Chitose-kun wa Ramune Bin no Naka Part 2 Episode 11 Subtitle Indonesia Sub December 22, 2026",
+   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198727-BL0JTpg0G8tq.jpg",
+   "url": "https://www.mp4upload.com/embed-w625zanbg68t.html",
+   "embedUrl": "https://www.mp4upload.com/embed-w625zanbg68t.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/w625zanbg68t",
+     "embedUrl": "https://www.mp4upload.com/embed-w625zanbg68t.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/p6upskfqp64w",
+     "embedUrl": "https://www.mp4upload.com/embed-p6upskfqp64w.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gfs4vlrqhkbd",
+     "embedUrl": "https://www.mp4upload.com/embed-gfs4vlrqhkbd.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxc91Y5fluIessrsA53eAgCYRz1haC6c31cn-gGrGzOf6sswWRgTUWJxK-2VTNXGb5pKVdsrK0YZ1tRwcy1SLy9P6QRRBcYNfswWyhW20e993hYTYn7Un1bL8rNm5JiWbkLXAKc",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxc91Y5fluIessrsA53eAgCYRz1haC6c31cn-gGrGzOf6sswWRgTUWJxK-2VTNXGb5pKVdsrK0YZ1tRwcy1SLy9P6QRRBcYNfswWyhW20e993hYTYn7Un1bL8rNm5JiWbkLXAKc"
+    }
+   ]
+  }
+ ],
+ "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198727-BL0JTpg0G8tq.jpg",
+ "anilistId": 198727,
+ "malId": 62484
 }

@@ -1,559 +1,563 @@
 {
-  "id": "one-punch-man",
-  "title": "One Punch Man",
-  "total": 24,
-  "episodes": [
+ "id": "one-punch-man",
+ "title": "One Punch Man",
+ "total": 24,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Manusia Terkuat",
+   "duration": "24m",
+   "synopsis": "Saitama adalah pria yang menjadi pahlawan untuk bersenang-senang. Setelah menyelamatkan seorang anak dari kematian, dia memutuskan untuk menjadi pahlawan dan berlatih keras selama tiga tahun. Meskipun dia sekarang sangat kuat sehingga dia bisa mengalahkan lawan mana pun dengan satu pukulan, akhir-akhir ini dia merasa seolah-olah, sebagai imbalan atas kekuatannya yang luar biasa, dia kehilangan sesuatu yang lebih penting.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/r5LjUXSYANLC5f6X9qgvAjeEP2X.jpg",
+   "url": "https://www.mp4upload.com/embed-hgxm0bnsfcri.html",
+   "embedUrl": "https://www.mp4upload.com/embed-hgxm0bnsfcri.html",
+   "servers": [
     {
-      "number": 1,
-      "title": "Manusia Terkuat",
-      "duration": "24m",
-      "synopsis": "Saitama adalah pria yang menjadi pahlawan untuk bersenang-senang. Setelah menyelamatkan seorang anak dari kematian, dia memutuskan untuk menjadi pahlawan dan berlatih keras selama tiga tahun. Meskipun dia sekarang sangat kuat sehingga dia bisa mengalahkan lawan mana pun dengan satu pukulan, akhir-akhir ini dia merasa seolah-olah, sebagai imbalan atas kekuatannya yang luar biasa, dia kehilangan sesuatu yang lebih penting.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/r5LjUXSYANLC5f6X9qgvAjeEP2X.jpg",
-      "url": "https://www.mp4upload.com/embed-hgxm0bnsfcri.html",
-      "embedUrl": "https://www.mp4upload.com/embed-hgxm0bnsfcri.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_2793/Otakudesu_OPM--00_720p.mp4",
-          "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_2793/Otakudesu_OPM--00_720p.mp4"
-        },
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/3NL1OPmDg2g?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/3NL1OPmDg2g?rel=0"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_2793/Otakudesu_OPM--00_720p.mp4",
+     "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_2793/Otakudesu_OPM--00_720p.mp4"
     },
     {
-      "number": 2,
-      "title": "Cyborg yang Kesepian",
-      "duration": "24m",
-      "synopsis": "Monster sedang bergerak menuju Kota Z, kota yang diciptakan oleh organisasi misterius yang dikenal sebagai Rumah Evolusi.  Genos, seorang cyborg muda, mencoba menghentikannya, tetapi ia berhasil mengatasinya sebelum Saitama ikut serta.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/mps2UuPnmkxOco5oQePVlwioZKG.jpg",
-      "url": "https://www.mp4upload.com/embed-w92vsbsuzded.html",
-      "embedUrl": "https://www.mp4upload.com/embed-w92vsbsuzded.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_3704/Otakudesu_OPM--01_720p.mp4",
-          "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_3704/Otakudesu_OPM--01_720p.mp4"
-        },
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/RO-n2InEeWs?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/RO-n2InEeWs?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 3,
-      "title": "Ilmuwan Obsesif",
-      "duration": "24m",
-      "synopsis": "Saitama dan Genos mengumpulkan informasi tentang Rumah Evolusi dan pendirinya Dr. Genus, seorang ilmuwan dengan gagasan berbahaya tentang evolusi manusia buatan. Sementara itu, Dr. Genus mengetahui kekuatan luar biasa Saitama dan memiliki rencananya sendiri untuk One-Punch Man.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ywv8d7mCxSnmnS56LNUBjfPzFRd.jpg",
-      "url": "https://www.mp4upload.com/embed-v32xd22vhex0.html",
-      "embedUrl": "https://www.mp4upload.com/embed-v32xd22vhex0.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_3905/Otakudesu_OPM--02_720p.mp4",
-          "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_3905/Otakudesu_OPM--02_720p.mp4"
-        },
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/C0UfroWc5y0?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/C0UfroWc5y0?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 4,
-      "title": "Ninja Modern",
-      "duration": "24m",
-      "synopsis": "Sekelompok teroris berpakaian perang yang disebut “The Paradisers” muncul di Kota F, dipimpin oleh seorang pria bertubuh besar yang dikenal sebagai Hammerhead. Menyerukan redistribusi kekayaan, kelompok tersebut menargetkan si kucing gemuk Zeniru, yang kemudian mengirimkan pengawalnya untuk mengalahkan mereka. Sayangnya, Saitama mempunyai tugas yang sama.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/kHLdWCkIwT8tw7HPZaNXYoYMpeL.jpg",
-      "url": "https://www.mp4upload.com/embed-8jjz78tyajk5.html",
-      "embedUrl": "https://www.mp4upload.com/embed-8jjz78tyajk5.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_4003/Otakudesu_OPM--03_720p.mp4",
-          "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_4003/Otakudesu_OPM--03_720p.mp4"
-        },
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/SQlu2bq7QJk?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/SQlu2bq7QJk?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "Guru Tertinggi",
-      "duration": "24m",
-      "synopsis": "Meskipun dia telah melakukan pertunjukan pahlawan selama tiga tahun, Saitama menyadari bahwa masyarakat tidak tahu apa-apa tentang dirinya. Bertekad untuk mendapatkan sedikit pengakuan, dia memutuskan untuk menjadi pahlawan pro, tapi pertama-tama dia harus lulus tes Asosiasi Pahlawan dan menjadi anggota penuh.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5xdo0OwyWm9oNv2tX6aKj9Gr3Tw.jpg",
-      "url": "https://www.mp4upload.com/embed-d8kcuhvblal5.html",
-      "embedUrl": "https://www.mp4upload.com/embed-d8kcuhvblal5.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_4095/Otakudesu_OPM--04_720p.mp4",
-          "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_4095/Otakudesu_OPM--04_720p.mp4"
-        },
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/LghU3ol4D6Q?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/LghU3ol4D6Q?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Kota yang Menakutkan",
-      "duration": "24m",
-      "synopsis": "Sudah lima hari sejak Saitama menjadi pahlawan profesional dan dia belum melakukan tindakan heroik apa pun. Ketika Genos memberitahunya bahwa pahlawan kelas C yang tidak melawan orang jahat akan dikeluarkan dari daftar pahlawan setelah seminggu tidak bertindak, Saitama pergi berpatroli, namun tidak dapat menemukan penjahat atau monster untuk dihentikan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/oApEUMM4nfTqyXvaVozqCa3B5uQ.jpg",
-      "url": "https://www.mp4upload.com/embed-9f9zjuwmi5bt.html",
-      "embedUrl": "https://www.mp4upload.com/embed-9f9zjuwmi5bt.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_4894/Otakudesu_OPM--05_720p.mp4",
-          "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_4894/Otakudesu_OPM--05_720p.mp4"
-        },
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/BKLJ32QbwgM?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/BKLJ32QbwgM?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Murid Utama",
-      "duration": "24m",
-      "synopsis": "Sebuah meteor besar meluncur menuju Kota Z, memaksa Asosiasi Pahlawan meminta pahlawan Kelas S untuk merespons. Ketika semua usaha mereka sia-sia, Genos memutuskan bahwa dialah yang harus melindungi rumah tuannya dan menghentikan meteor tersebut, berapa pun risikonya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/z1Nxh00HGfLCHHPuJ1FcunsR6DY.jpg",
-      "url": "https://www.mp4upload.com/embed-gew6brrm1rf1.html",
-      "embedUrl": "https://www.mp4upload.com/embed-gew6brrm1rf1.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_4947/Otakudesu_OPM--06_720p.mp4",
-          "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_4947/Otakudesu_OPM--06_720p.mp4"
-        },
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/xOOuJmi6yHM?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/xOOuJmi6yHM?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Raja Laut Dalam",
-      "duration": "24m",
-      "synopsis": "Sekelompok monster yang menamakan diri mereka “Klan Para Seafolk” tiba di tepi Kota J dengan niat menyerang daratan.  Ketika pahlawan yang dikirim untuk melawan mereka dikalahkan dengan mudah oleh Raja Laut Dalam sendiri, Saitama dan Genos menuju kota untuk membantu.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/vFT8L7RU6U5Il9SvTS1oEU9nhj8.jpg",
-      "url": "https://www.mp4upload.com/embed-pj8fanureph6.html",
-      "embedUrl": "https://www.mp4upload.com/embed-pj8fanureph6.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_1093/Otakudesu_OPM--07_720p.mp4",
-          "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_1093/Otakudesu_OPM--07_720p.mp4"
-        },
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/BBQVj0DoCDs?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/BBQVj0DoCDs?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Keadilan yang Pantang Menyerah",
-      "duration": "24m",
-      "synopsis": "Saat pertempuran dengan Raja Laut Dalam mencapai klimaksnya, semakin banyak pahlawan yang terkena serangan brutal penguasa perairan yang lalim itu. Siapa di antara mereka yang mampu menjadi pahlawan sejati?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/d5h1EgV1xIjlioPnb0exwLYy1ev.jpg",
-      "url": "https://www.mp4upload.com/embed-vbvpz9z13915.html",
-      "embedUrl": "https://www.mp4upload.com/embed-vbvpz9z13915.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_5009/Otakudesu_OPM--08_720p.mp4",
-          "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_5009/Otakudesu_OPM--08_720p.mp4"
-        },
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/FVcMqdsgHZU?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/FVcMqdsgHZU?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Bahaya yang Tak Tertandingi",
-      "duration": "24m",
-      "synopsis": "Saitama ikut serta dalam pertemuan darurat para pahlawan Kelas S dan menemukan bahwa seorang peramal telah meramalkan bahaya serius yang mengancam Bumi. Meskipun krisis bisa terjadi kapan saja dalam enam bulan ke depan, para pahlawan terkejut mendengar deru ledakan pada saat itu juga!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/AbWf8PdF1stcXiOwQXCAP7qGo8u.jpg",
-      "url": "https://www.mp4upload.com/embed-lnjd0z48acwa.html",
-      "embedUrl": "https://www.mp4upload.com/embed-lnjd0z48acwa.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_5049/Otakudesu_OPM--09_720p.mp4",
-          "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_5049/Otakudesu_OPM--09_720p.mp4"
-        },
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/TYoV6a_Rcds?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/TYoV6a_Rcds?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Penguasa Alam Semesta",
-      "duration": "24m",
-      "synopsis": "Saat pesawat luar angkasa kolosal melayang di langit di atas Kota A, seorang anggota kru raksasanya bertempur di darat melawan sekelompok pahlawan Kelas S. Terlepas dari kekuatan mereka, mereka sepertinya tidak dapat menyelesaikannya. Sementara itu, Saitama telah menaiki kapal musuh sendirian.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5QqxkbKwSCQOW2XXaoyEpMaKtiZ.jpg",
-      "url": "https://www.mp4upload.com/embed-u839k7st2arh.html",
-      "embedUrl": "https://www.mp4upload.com/embed-u839k7st2arh.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_5071/Otakudesu_OPM--10_720p.mp4",
-          "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_5071/Otakudesu_OPM--10_720p.mp4"
-        },
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/Mv0NtPOfZwY?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/Mv0NtPOfZwY?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Pahlawan Terkuat",
-      "duration": "24m",
-      "synopsis": "Lord Boros yang sangat kuat telah menempuh jarak yang tak terhitung untuk mencari seseorang yang dapat menyembuhkan kebosanannya: Saitama! Dengan nasib umat manusia yang seimbang, akankah kedua juara ini pada akhirnya menemukan lawan yang layak yang selama ini mereka cari?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/31qHOAENzfEmYmtbhSahPez9MkZ.jpg",
-      "url": "https://www.mp4upload.com/embed-powtxnafi2fu.html",
-      "embedUrl": "https://www.mp4upload.com/embed-powtxnafi2fu.html",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_3350/Otakudesu_OPM--11_720p.mp4",
-          "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_3350/Otakudesu_OPM--11_720p.mp4"
-        },
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/0CSG8PGmcFE?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/0CSG8PGmcFE?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 13,
-      "title": "One Punch Man (Season 2) - Episode 13 [Bahasa Indonesia]",
-      "duration": "24m",
-      "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 13 [Bahasa Indonesia] (Official Muse Indonesia)",
-      "thumbnail": "https://i.ytimg.com/vi/o_GhkH1BUWA/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD-SB0AEHZ7RlmhaMARe8PaFmFZOA",
-      "url": "https://www.youtube-nocookie.com/embed/o_GhkH1BUWA?rel=0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/o_GhkH1BUWA?rel=0",
-      "servers": [
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/o_GhkH1BUWA?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/o_GhkH1BUWA?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 14,
-      "title": "One Punch Man (Season 2) - Episode 14 [Bahasa Indonesia]",
-      "duration": "24m",
-      "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 14 [Bahasa Indonesia] (Official Muse Indonesia)",
-      "thumbnail": "https://i.ytimg.com/vi/QEmzcqZV7cQ/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBMHaUR3iOsRn24qFOWJYw4MXDaEw",
-      "url": "https://www.youtube-nocookie.com/embed/QEmzcqZV7cQ?rel=0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/QEmzcqZV7cQ?rel=0",
-      "servers": [
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/QEmzcqZV7cQ?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/QEmzcqZV7cQ?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 15,
-      "title": "One Punch Man (Season 2) - Episode 15 [Bahasa Indonesia]",
-      "duration": "24m",
-      "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 15 [Bahasa Indonesia] (Official Muse Indonesia)",
-      "thumbnail": "https://i.ytimg.com/vi/tRrGgjWrZfk/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCBj19IWIY_rzoO62BIYPB35bRKVg",
-      "url": "https://www.youtube-nocookie.com/embed/tRrGgjWrZfk?rel=0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/tRrGgjWrZfk?rel=0",
-      "servers": [
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/tRrGgjWrZfk?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/tRrGgjWrZfk?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 16,
-      "title": "One Punch Man (Season 2) - Episode 16 [Bahasa Indonesia]",
-      "duration": "24m",
-      "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 16 [Bahasa Indonesia] (Official Muse Indonesia)",
-      "thumbnail": "https://i.ytimg.com/vi/H7FzI6psHcw/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAMr8PdxlckOBHiE4QZuugo2KD2xw",
-      "url": "https://www.youtube-nocookie.com/embed/H7FzI6psHcw?rel=0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/H7FzI6psHcw?rel=0",
-      "servers": [
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/H7FzI6psHcw?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/H7FzI6psHcw?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 17,
-      "title": "One Punch Man (Season 2) - Episode 17 [Bahasa Indonesia]",
-      "duration": "24m",
-      "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 17 [Bahasa Indonesia] (Official Muse Indonesia)",
-      "thumbnail": "https://i.ytimg.com/vi/sWfp7ox21z8/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD32AGz6lwFjm2i9b84Dt-FCHGRbw",
-      "url": "https://www.youtube-nocookie.com/embed/sWfp7ox21z8?rel=0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/sWfp7ox21z8?rel=0",
-      "servers": [
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/sWfp7ox21z8?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/sWfp7ox21z8?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 18,
-      "title": "One Punch Man (Season 2) - Episode 18 [Bahasa Indonesia]",
-      "duration": "24m",
-      "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 18 [Bahasa Indonesia] (Official Muse Indonesia)",
-      "thumbnail": "https://i.ytimg.com/vi/d-cpMW7_UMI/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCaiMMYnvvrql8so5S3H0dUPZ4Nyw",
-      "url": "https://www.youtube-nocookie.com/embed/d-cpMW7_UMI?rel=0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/d-cpMW7_UMI?rel=0",
-      "servers": [
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/d-cpMW7_UMI?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/d-cpMW7_UMI?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 19,
-      "title": "One Punch Man (Season 2) - Episode 19 [Bahasa Indonesia]",
-      "duration": "24m",
-      "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 19 [Bahasa Indonesia] (Official Muse Indonesia)",
-      "thumbnail": "https://i.ytimg.com/vi/6nEa3qVRBNU/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAtGX8FaAe1d9Hrv6caG5znZEoJvA",
-      "url": "https://www.youtube-nocookie.com/embed/6nEa3qVRBNU?rel=0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/6nEa3qVRBNU?rel=0",
-      "servers": [
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/6nEa3qVRBNU?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/6nEa3qVRBNU?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 20,
-      "title": "One Punch Man (Season 2) - Episode 20 [Bahasa Indonesia]",
-      "duration": "24m",
-      "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 20 [Bahasa Indonesia] (Official Muse Indonesia)",
-      "thumbnail": "https://i.ytimg.com/vi/jzz9tYMkVMg/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBadGb7zuurB9_3P7B_IQ2yCox6tQ",
-      "url": "https://www.youtube-nocookie.com/embed/jzz9tYMkVMg?rel=0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/jzz9tYMkVMg?rel=0",
-      "servers": [
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/jzz9tYMkVMg?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/jzz9tYMkVMg?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 21,
-      "title": "One Punch Man (Season 2) - Episode 21 [Bahasa Indonesia]",
-      "duration": "24m",
-      "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 21 [Bahasa Indonesia] (Official Muse Indonesia)",
-      "thumbnail": "https://i.ytimg.com/vi/GrXvEheLE2A/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC3AFsBbvlkL7nYUBZ1xckmq38hpw",
-      "url": "https://www.youtube-nocookie.com/embed/GrXvEheLE2A?rel=0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/GrXvEheLE2A?rel=0",
-      "servers": [
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/GrXvEheLE2A?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/GrXvEheLE2A?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 22,
-      "title": "One Punch Man (Season 2) - Episode 22 [Bahasa Indonesia]",
-      "duration": "24m",
-      "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 22 [Bahasa Indonesia] (Official Muse Indonesia)",
-      "thumbnail": "https://i.ytimg.com/vi/0Awx89NIKc0/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD2jYrVvX3-Y-ftU5NvaivVblSTWA",
-      "url": "https://www.youtube-nocookie.com/embed/0Awx89NIKc0?rel=0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/0Awx89NIKc0?rel=0",
-      "servers": [
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/0Awx89NIKc0?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/0Awx89NIKc0?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 23,
-      "title": "One Punch Man (Season 2) - Episode 23 [Bahasa Indonesia]",
-      "duration": "24m",
-      "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 23 [Bahasa Indonesia] (Official Muse Indonesia)",
-      "thumbnail": "https://i.ytimg.com/vi/tn4zDLqDhxI/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDvkE07EJXIjsFz3uV67gNp92OBHA",
-      "url": "https://www.youtube-nocookie.com/embed/tn4zDLqDhxI?rel=0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/tn4zDLqDhxI?rel=0",
-      "servers": [
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/tn4zDLqDhxI?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/tn4zDLqDhxI?rel=0"
-        }
-      ]
-    },
-    {
-      "number": 24,
-      "title": "One Punch Man (Season 2) - Episode 24 [Bahasa Indonesia]",
-      "duration": "24m",
-      "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 24 [Bahasa Indonesia] (Official Muse Indonesia)",
-      "thumbnail": "https://i.ytimg.com/vi/C_AbRQpXPBc/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC7E6Zuh5u0dAJjYcG2ejhI2OX9ng",
-      "url": "https://www.youtube-nocookie.com/embed/C_AbRQpXPBc?rel=0",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/C_AbRQpXPBc?rel=0",
-      "servers": [
-        {
-          "serverName": "Muse Indonesia (YouTube)",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.youtube-nocookie.com/embed/C_AbRQpXPBc?rel=0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/C_AbRQpXPBc?rel=0"
-        }
-      ]
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/3NL1OPmDg2g?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/3NL1OPmDg2g?rel=0"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Cyborg yang Kesepian",
+   "duration": "24m",
+   "synopsis": "Monster sedang bergerak menuju Kota Z, kota yang diciptakan oleh organisasi misterius yang dikenal sebagai Rumah Evolusi.  Genos, seorang cyborg muda, mencoba menghentikannya, tetapi ia berhasil mengatasinya sebelum Saitama ikut serta.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/mps2UuPnmkxOco5oQePVlwioZKG.jpg",
+   "url": "https://www.mp4upload.com/embed-w92vsbsuzded.html",
+   "embedUrl": "https://www.mp4upload.com/embed-w92vsbsuzded.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_3704/Otakudesu_OPM--01_720p.mp4",
+     "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_3704/Otakudesu_OPM--01_720p.mp4"
+    },
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/RO-n2InEeWs?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/RO-n2InEeWs?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Ilmuwan Obsesif",
+   "duration": "24m",
+   "synopsis": "Saitama dan Genos mengumpulkan informasi tentang Rumah Evolusi dan pendirinya Dr. Genus, seorang ilmuwan dengan gagasan berbahaya tentang evolusi manusia buatan. Sementara itu, Dr. Genus mengetahui kekuatan luar biasa Saitama dan memiliki rencananya sendiri untuk One-Punch Man.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ywv8d7mCxSnmnS56LNUBjfPzFRd.jpg",
+   "url": "https://www.mp4upload.com/embed-v32xd22vhex0.html",
+   "embedUrl": "https://www.mp4upload.com/embed-v32xd22vhex0.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_3905/Otakudesu_OPM--02_720p.mp4",
+     "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_3905/Otakudesu_OPM--02_720p.mp4"
+    },
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/C0UfroWc5y0?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/C0UfroWc5y0?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Ninja Modern",
+   "duration": "24m",
+   "synopsis": "Sekelompok teroris berpakaian perang yang disebut “The Paradisers” muncul di Kota F, dipimpin oleh seorang pria bertubuh besar yang dikenal sebagai Hammerhead. Menyerukan redistribusi kekayaan, kelompok tersebut menargetkan si kucing gemuk Zeniru, yang kemudian mengirimkan pengawalnya untuk mengalahkan mereka. Sayangnya, Saitama mempunyai tugas yang sama.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/kHLdWCkIwT8tw7HPZaNXYoYMpeL.jpg",
+   "url": "https://www.mp4upload.com/embed-8jjz78tyajk5.html",
+   "embedUrl": "https://www.mp4upload.com/embed-8jjz78tyajk5.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_4003/Otakudesu_OPM--03_720p.mp4",
+     "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_4003/Otakudesu_OPM--03_720p.mp4"
+    },
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/SQlu2bq7QJk?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/SQlu2bq7QJk?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Guru Tertinggi",
+   "duration": "24m",
+   "synopsis": "Meskipun dia telah melakukan pertunjukan pahlawan selama tiga tahun, Saitama menyadari bahwa masyarakat tidak tahu apa-apa tentang dirinya. Bertekad untuk mendapatkan sedikit pengakuan, dia memutuskan untuk menjadi pahlawan pro, tapi pertama-tama dia harus lulus tes Asosiasi Pahlawan dan menjadi anggota penuh.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5xdo0OwyWm9oNv2tX6aKj9Gr3Tw.jpg",
+   "url": "https://www.mp4upload.com/embed-d8kcuhvblal5.html",
+   "embedUrl": "https://www.mp4upload.com/embed-d8kcuhvblal5.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_4095/Otakudesu_OPM--04_720p.mp4",
+     "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_4095/Otakudesu_OPM--04_720p.mp4"
+    },
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/LghU3ol4D6Q?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/LghU3ol4D6Q?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Kota yang Menakutkan",
+   "duration": "24m",
+   "synopsis": "Sudah lima hari sejak Saitama menjadi pahlawan profesional dan dia belum melakukan tindakan heroik apa pun. Ketika Genos memberitahunya bahwa pahlawan kelas C yang tidak melawan orang jahat akan dikeluarkan dari daftar pahlawan setelah seminggu tidak bertindak, Saitama pergi berpatroli, namun tidak dapat menemukan penjahat atau monster untuk dihentikan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/oApEUMM4nfTqyXvaVozqCa3B5uQ.jpg",
+   "url": "https://www.mp4upload.com/embed-9f9zjuwmi5bt.html",
+   "embedUrl": "https://www.mp4upload.com/embed-9f9zjuwmi5bt.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_4894/Otakudesu_OPM--05_720p.mp4",
+     "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_4894/Otakudesu_OPM--05_720p.mp4"
+    },
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/BKLJ32QbwgM?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/BKLJ32QbwgM?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Murid Utama",
+   "duration": "24m",
+   "synopsis": "Sebuah meteor besar meluncur menuju Kota Z, memaksa Asosiasi Pahlawan meminta pahlawan Kelas S untuk merespons. Ketika semua usaha mereka sia-sia, Genos memutuskan bahwa dialah yang harus melindungi rumah tuannya dan menghentikan meteor tersebut, berapa pun risikonya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/z1Nxh00HGfLCHHPuJ1FcunsR6DY.jpg",
+   "url": "https://www.mp4upload.com/embed-gew6brrm1rf1.html",
+   "embedUrl": "https://www.mp4upload.com/embed-gew6brrm1rf1.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_4947/Otakudesu_OPM--06_720p.mp4",
+     "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_4947/Otakudesu_OPM--06_720p.mp4"
+    },
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/xOOuJmi6yHM?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/xOOuJmi6yHM?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Raja Laut Dalam",
+   "duration": "24m",
+   "synopsis": "Sekelompok monster yang menamakan diri mereka “Klan Para Seafolk” tiba di tepi Kota J dengan niat menyerang daratan.  Ketika pahlawan yang dikirim untuk melawan mereka dikalahkan dengan mudah oleh Raja Laut Dalam sendiri, Saitama dan Genos menuju kota untuk membantu.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/vFT8L7RU6U5Il9SvTS1oEU9nhj8.jpg",
+   "url": "https://www.mp4upload.com/embed-pj8fanureph6.html",
+   "embedUrl": "https://www.mp4upload.com/embed-pj8fanureph6.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_1093/Otakudesu_OPM--07_720p.mp4",
+     "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_1093/Otakudesu_OPM--07_720p.mp4"
+    },
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/BBQVj0DoCDs?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/BBQVj0DoCDs?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Keadilan yang Pantang Menyerah",
+   "duration": "24m",
+   "synopsis": "Saat pertempuran dengan Raja Laut Dalam mencapai klimaksnya, semakin banyak pahlawan yang terkena serangan brutal penguasa perairan yang lalim itu. Siapa di antara mereka yang mampu menjadi pahlawan sejati?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/d5h1EgV1xIjlioPnb0exwLYy1ev.jpg",
+   "url": "https://www.mp4upload.com/embed-vbvpz9z13915.html",
+   "embedUrl": "https://www.mp4upload.com/embed-vbvpz9z13915.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_5009/Otakudesu_OPM--08_720p.mp4",
+     "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_5009/Otakudesu_OPM--08_720p.mp4"
+    },
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/FVcMqdsgHZU?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/FVcMqdsgHZU?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Bahaya yang Tak Tertandingi",
+   "duration": "24m",
+   "synopsis": "Saitama ikut serta dalam pertemuan darurat para pahlawan Kelas S dan menemukan bahwa seorang peramal telah meramalkan bahaya serius yang mengancam Bumi. Meskipun krisis bisa terjadi kapan saja dalam enam bulan ke depan, para pahlawan terkejut mendengar deru ledakan pada saat itu juga!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/AbWf8PdF1stcXiOwQXCAP7qGo8u.jpg",
+   "url": "https://www.mp4upload.com/embed-lnjd0z48acwa.html",
+   "embedUrl": "https://www.mp4upload.com/embed-lnjd0z48acwa.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_5049/Otakudesu_OPM--09_720p.mp4",
+     "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_5049/Otakudesu_OPM--09_720p.mp4"
+    },
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/TYoV6a_Rcds?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/TYoV6a_Rcds?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Penguasa Alam Semesta",
+   "duration": "24m",
+   "synopsis": "Saat pesawat luar angkasa kolosal melayang di langit di atas Kota A, seorang anggota kru raksasanya bertempur di darat melawan sekelompok pahlawan Kelas S. Terlepas dari kekuatan mereka, mereka sepertinya tidak dapat menyelesaikannya. Sementara itu, Saitama telah menaiki kapal musuh sendirian.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5QqxkbKwSCQOW2XXaoyEpMaKtiZ.jpg",
+   "url": "https://www.mp4upload.com/embed-u839k7st2arh.html",
+   "embedUrl": "https://www.mp4upload.com/embed-u839k7st2arh.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_5071/Otakudesu_OPM--10_720p.mp4",
+     "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_5071/Otakudesu_OPM--10_720p.mp4"
+    },
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/Mv0NtPOfZwY?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/Mv0NtPOfZwY?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Pahlawan Terkuat",
+   "duration": "24m",
+   "synopsis": "Lord Boros yang sangat kuat telah menempuh jarak yang tak terhitung untuk mencari seseorang yang dapat menyembuhkan kebosanannya: Saitama! Dengan nasib umat manusia yang seimbang, akankah kedua juara ini pada akhirnya menemukan lawan yang layak yang selama ini mereka cari?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/31qHOAENzfEmYmtbhSahPez9MkZ.jpg",
+   "url": "https://www.mp4upload.com/embed-powtxnafi2fu.html",
+   "embedUrl": "https://www.mp4upload.com/embed-powtxnafi2fu.html",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/hardsub/series_111/720p/ep_3350/Otakudesu_OPM--11_720p.mp4",
+     "embedUrl": "https://storage.animekita.org/hardsub/series_111/720p/ep_3350/Otakudesu_OPM--11_720p.mp4"
+    },
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/0CSG8PGmcFE?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/0CSG8PGmcFE?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "One Punch Man (Season 2) - Episode 13 [Bahasa Indonesia]",
+   "duration": "24m",
+   "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 13 [Bahasa Indonesia] (Official Muse Indonesia)",
+   "thumbnail": "https://i.ytimg.com/vi/o_GhkH1BUWA/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD-SB0AEHZ7RlmhaMARe8PaFmFZOA",
+   "url": "https://www.youtube-nocookie.com/embed/o_GhkH1BUWA?rel=0",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/o_GhkH1BUWA?rel=0",
+   "servers": [
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/o_GhkH1BUWA?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/o_GhkH1BUWA?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "One Punch Man (Season 2) - Episode 14 [Bahasa Indonesia]",
+   "duration": "24m",
+   "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 14 [Bahasa Indonesia] (Official Muse Indonesia)",
+   "thumbnail": "https://i.ytimg.com/vi/QEmzcqZV7cQ/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBMHaUR3iOsRn24qFOWJYw4MXDaEw",
+   "url": "https://www.youtube-nocookie.com/embed/QEmzcqZV7cQ?rel=0",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/QEmzcqZV7cQ?rel=0",
+   "servers": [
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/QEmzcqZV7cQ?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/QEmzcqZV7cQ?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "One Punch Man (Season 2) - Episode 15 [Bahasa Indonesia]",
+   "duration": "24m",
+   "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 15 [Bahasa Indonesia] (Official Muse Indonesia)",
+   "thumbnail": "https://i.ytimg.com/vi/tRrGgjWrZfk/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCBj19IWIY_rzoO62BIYPB35bRKVg",
+   "url": "https://www.youtube-nocookie.com/embed/tRrGgjWrZfk?rel=0",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/tRrGgjWrZfk?rel=0",
+   "servers": [
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/tRrGgjWrZfk?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/tRrGgjWrZfk?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "One Punch Man (Season 2) - Episode 16 [Bahasa Indonesia]",
+   "duration": "24m",
+   "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 16 [Bahasa Indonesia] (Official Muse Indonesia)",
+   "thumbnail": "https://i.ytimg.com/vi/H7FzI6psHcw/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAMr8PdxlckOBHiE4QZuugo2KD2xw",
+   "url": "https://www.youtube-nocookie.com/embed/H7FzI6psHcw?rel=0",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/H7FzI6psHcw?rel=0",
+   "servers": [
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/H7FzI6psHcw?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/H7FzI6psHcw?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "One Punch Man (Season 2) - Episode 17 [Bahasa Indonesia]",
+   "duration": "24m",
+   "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 17 [Bahasa Indonesia] (Official Muse Indonesia)",
+   "thumbnail": "https://i.ytimg.com/vi/sWfp7ox21z8/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD32AGz6lwFjm2i9b84Dt-FCHGRbw",
+   "url": "https://www.youtube-nocookie.com/embed/sWfp7ox21z8?rel=0",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/sWfp7ox21z8?rel=0",
+   "servers": [
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/sWfp7ox21z8?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/sWfp7ox21z8?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "One Punch Man (Season 2) - Episode 18 [Bahasa Indonesia]",
+   "duration": "24m",
+   "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 18 [Bahasa Indonesia] (Official Muse Indonesia)",
+   "thumbnail": "https://i.ytimg.com/vi/d-cpMW7_UMI/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCaiMMYnvvrql8so5S3H0dUPZ4Nyw",
+   "url": "https://www.youtube-nocookie.com/embed/d-cpMW7_UMI?rel=0",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/d-cpMW7_UMI?rel=0",
+   "servers": [
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/d-cpMW7_UMI?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/d-cpMW7_UMI?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "One Punch Man (Season 2) - Episode 19 [Bahasa Indonesia]",
+   "duration": "24m",
+   "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 19 [Bahasa Indonesia] (Official Muse Indonesia)",
+   "thumbnail": "https://i.ytimg.com/vi/6nEa3qVRBNU/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAtGX8FaAe1d9Hrv6caG5znZEoJvA",
+   "url": "https://www.youtube-nocookie.com/embed/6nEa3qVRBNU?rel=0",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/6nEa3qVRBNU?rel=0",
+   "servers": [
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/6nEa3qVRBNU?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/6nEa3qVRBNU?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "One Punch Man (Season 2) - Episode 20 [Bahasa Indonesia]",
+   "duration": "24m",
+   "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 20 [Bahasa Indonesia] (Official Muse Indonesia)",
+   "thumbnail": "https://i.ytimg.com/vi/jzz9tYMkVMg/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBadGb7zuurB9_3P7B_IQ2yCox6tQ",
+   "url": "https://www.youtube-nocookie.com/embed/jzz9tYMkVMg?rel=0",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/jzz9tYMkVMg?rel=0",
+   "servers": [
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/jzz9tYMkVMg?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/jzz9tYMkVMg?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "title": "One Punch Man (Season 2) - Episode 21 [Bahasa Indonesia]",
+   "duration": "24m",
+   "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 21 [Bahasa Indonesia] (Official Muse Indonesia)",
+   "thumbnail": "https://i.ytimg.com/vi/GrXvEheLE2A/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC3AFsBbvlkL7nYUBZ1xckmq38hpw",
+   "url": "https://www.youtube-nocookie.com/embed/GrXvEheLE2A?rel=0",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/GrXvEheLE2A?rel=0",
+   "servers": [
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/GrXvEheLE2A?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/GrXvEheLE2A?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "title": "One Punch Man (Season 2) - Episode 22 [Bahasa Indonesia]",
+   "duration": "24m",
+   "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 22 [Bahasa Indonesia] (Official Muse Indonesia)",
+   "thumbnail": "https://i.ytimg.com/vi/0Awx89NIKc0/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD2jYrVvX3-Y-ftU5NvaivVblSTWA",
+   "url": "https://www.youtube-nocookie.com/embed/0Awx89NIKc0?rel=0",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/0Awx89NIKc0?rel=0",
+   "servers": [
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/0Awx89NIKc0?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/0Awx89NIKc0?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "title": "One Punch Man (Season 2) - Episode 23 [Bahasa Indonesia]",
+   "duration": "24m",
+   "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 23 [Bahasa Indonesia] (Official Muse Indonesia)",
+   "thumbnail": "https://i.ytimg.com/vi/tn4zDLqDhxI/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDvkE07EJXIjsFz3uV67gNp92OBHA",
+   "url": "https://www.youtube-nocookie.com/embed/tn4zDLqDhxI?rel=0",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/tn4zDLqDhxI?rel=0",
+   "servers": [
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/tn4zDLqDhxI?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/tn4zDLqDhxI?rel=0"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "title": "One Punch Man (Season 2) - Episode 24 [Bahasa Indonesia]",
+   "duration": "24m",
+   "synopsis": "One Punch Man — One Punch Man (Season 2) - Episode 24 [Bahasa Indonesia] (Official Muse Indonesia)",
+   "thumbnail": "https://i.ytimg.com/vi/C_AbRQpXPBc/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC7E6Zuh5u0dAJjYcG2ejhI2OX9ng",
+   "url": "https://www.youtube-nocookie.com/embed/C_AbRQpXPBc?rel=0",
+   "embedUrl": "https://www.youtube-nocookie.com/embed/C_AbRQpXPBc?rel=0",
+   "servers": [
+    {
+     "serverName": "Muse Indonesia (YouTube)",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.youtube-nocookie.com/embed/C_AbRQpXPBc?rel=0",
+     "embedUrl": "https://www.youtube-nocookie.com/embed/C_AbRQpXPBc?rel=0"
+    }
+   ]
+  }
+ ],
+ "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21087-B5DHjqZ3kW4b.jpg",
+ "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21087-sHb9zUZFsHe1.jpg",
+ "anilistId": 21087,
+ "malId": 30276
 }

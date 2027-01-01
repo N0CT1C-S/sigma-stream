@@ -1,635 +1,639 @@
 {
-  "id": "kizu-darake-seijo-yori-houfuku-wo-komete-season-2",
-  "title": "Kizu darake Seijo yori Houfuku wo Komete Season 2",
-  "total": 12,
-  "episodes": [
+ "id": "kizu-darake-seijo-yori-houfuku-wo-komete-season-2",
+ "title": "Kizu darake Seijo yori Houfuku wo Komete Season 2",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "episode 1",
+   "duration": "13m",
+   "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — 1 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 1 Subtitle Indonesia Sub October 31, 2026",
+   "thumbnail": "https://image.tmdb.org/t/p/original/yEyx70jLUkBMK6453XA5xDRLVqp.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa0ec5733-8275-4c79-9be8-31ef870cc851%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa0ec5733-8275-4c79-9be8-31ef870cc851%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "episode 1",
-      "duration": "13m",
-      "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — 1 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 1 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://image.tmdb.org/t/p/original/yEyx70jLUkBMK6453XA5xDRLVqp.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa0ec5733-8275-4c79-9be8-31ef870cc851%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa0ec5733-8275-4c79-9be8-31ef870cc851%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a0ec5733-8275-4c79-9be8-31ef870cc851/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa0ec5733-8275-4c79-9be8-31ef870cc851%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/XQQYWQOFr",
-          "embedUrl": "https://player.abyssplayer.com/XQQYWQOFr"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/suwiaq4so7y0",
-          "embedUrl": "https://www.mp4upload.com/embed-suwiaq4so7y0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/32n3320un5aq",
-          "embedUrl": "https://www.mp4upload.com/embed-32n3320un5aq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/s90wlzb3mect",
-          "embedUrl": "https://www.mp4upload.com/embed-s90wlzb3mect.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxvhZDaU-6MI0BnEN7EelU_RWQrgQ-fyyWj3Fo2WTW7QY9rWAISLrYHe_Z-ZKbHbiQw1bMNgOCcVm9Tkyrw1AcxORQiBig0XTIxbaKkOoYRUZumHsKwSAcjF-ShYqZkpkYPfMM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxvhZDaU-6MI0BnEN7EelU_RWQrgQ-fyyWj3Fo2WTW7QY9rWAISLrYHe_Z-ZKbHbiQw1bMNgOCcVm9Tkyrw1AcxORQiBig0XTIxbaKkOoYRUZumHsKwSAcjF-ShYqZkpkYPfMM"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a0ec5733-8275-4c79-9be8-31ef870cc851/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa0ec5733-8275-4c79-9be8-31ef870cc851%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "episode 2",
-      "duration": "13m",
-      "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — 2 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 2 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://image.tmdb.org/t/p/original/cme6emjH8CPBx2Eul6RI6toaMcm.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03b73824-1724-4eed-ab1b-0deee25a7be0%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03b73824-1724-4eed-ab1b-0deee25a7be0%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/03b73824-1724-4eed-ab1b-0deee25a7be0/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03b73824-1724-4eed-ab1b-0deee25a7be0%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/aP-vUcemi",
-          "embedUrl": "https://player.abyssplayer.com/aP-vUcemi"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/z5riorx1ayhg",
-          "embedUrl": "https://www.mp4upload.com/embed-z5riorx1ayhg.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lyw1lb8xzfi5",
-          "embedUrl": "https://www.mp4upload.com/embed-lyw1lb8xzfi5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dauj5mp20x2r",
-          "embedUrl": "https://www.mp4upload.com/embed-dauj5mp20x2r.html"
-        }
-      ]
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/XQQYWQOFr",
+     "embedUrl": "https://player.abyssplayer.com/XQQYWQOFr"
     },
     {
-      "number": 3,
-      "title": "episode 3",
-      "duration": "13m",
-      "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — 3 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 3 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://image.tmdb.org/t/p/original/g6YPlsiBtU7a80RnHWC2k0Xn1tr.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb79797c6-f5d0-41c1-9c7e-d30c5994eb2a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb79797c6-f5d0-41c1-9c7e-d30c5994eb2a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/b79797c6-f5d0-41c1-9c7e-d30c5994eb2a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb79797c6-f5d0-41c1-9c7e-d30c5994eb2a%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/t2YP122oJ",
-          "embedUrl": "https://player.abyssplayer.com/t2YP122oJ"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/iiaqsu6v0l4p",
-          "embedUrl": "https://www.mp4upload.com/embed-iiaqsu6v0l4p.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fktgl2tv9ih2",
-          "embedUrl": "https://www.mp4upload.com/embed-fktgl2tv9ih2.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/xwij60nz1lsi",
-          "embedUrl": "https://www.mp4upload.com/embed-xwij60nz1lsi.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzgqrqzK36HKY_yTHq9cz6mey1Hjq0tgNvU2aFPPc7nywucg02iAwIKgqpMlRurk_CXaLcoNRRb_iKr5RftfpauT4mhcvC1_Tm20L28Y6WAvaTEbGoqaeqlqKDMYKwV5d8fixg",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzgqrqzK36HKY_yTHq9cz6mey1Hjq0tgNvU2aFPPc7nywucg02iAwIKgqpMlRurk_CXaLcoNRRb_iKr5RftfpauT4mhcvC1_Tm20L28Y6WAvaTEbGoqaeqlqKDMYKwV5d8fixg"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/suwiaq4so7y0",
+     "embedUrl": "https://www.mp4upload.com/embed-suwiaq4so7y0.html"
     },
     {
-      "number": 4,
-      "title": "episode 4",
-      "duration": "13m",
-      "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — 4 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 4 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://image.tmdb.org/t/p/original/x25GOz2RCUejuBNwZDynCCQJMXl.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5472af98-3d4c-47ab-bdd8-adf81cf426c3%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5472af98-3d4c-47ab-bdd8-adf81cf426c3%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5472af98-3d4c-47ab-bdd8-adf81cf426c3/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5472af98-3d4c-47ab-bdd8-adf81cf426c3%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/MrM5T18qI",
-          "embedUrl": "https://player.abyssplayer.com/MrM5T18qI"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/h72361k3md0k",
-          "embedUrl": "https://www.mp4upload.com/embed-h72361k3md0k.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/suig59k2j6tj",
-          "embedUrl": "https://www.mp4upload.com/embed-suig59k2j6tj.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hicqnw7vinuj",
-          "embedUrl": "https://www.mp4upload.com/embed-hicqnw7vinuj.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx6odfmc2oqVPHLv56N9j1dDyKQPK8fmDcs-F3nyBofX0_0LZiD9Z46rn5FOEoQI85jeKwveuKoFF6UrraxElxjKBL7248EqfIUtOoEnEcTrk4gwgNQAuIsi8Pn-GUcdF5upPt7",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx6odfmc2oqVPHLv56N9j1dDyKQPK8fmDcs-F3nyBofX0_0LZiD9Z46rn5FOEoQI85jeKwveuKoFF6UrraxElxjKBL7248EqfIUtOoEnEcTrk4gwgNQAuIsi8Pn-GUcdF5upPt7"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/32n3320un5aq",
+     "embedUrl": "https://www.mp4upload.com/embed-32n3320un5aq.html"
     },
     {
-      "number": 5,
-      "title": "episode 5",
-      "duration": "13m",
-      "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — 5 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 5 Subtitle Indonesia Sub October 31, 2026",
-      "thumbnail": "https://image.tmdb.org/t/p/original/desDJQs631Kvixiune9jAGdQyEt.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6daf596b-6352-4928-a7d6-fa4d510eb927%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6daf596b-6352-4928-a7d6-fa4d510eb927%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6daf596b-6352-4928-a7d6-fa4d510eb927/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6daf596b-6352-4928-a7d6-fa4d510eb927%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/mr0ygROLR",
-          "embedUrl": "https://player.abyssplayer.com/mr0ygROLR"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/p7kfhzuftr02",
-          "embedUrl": "https://www.mp4upload.com/embed-p7kfhzuftr02.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ktkb5rxek43i",
-          "embedUrl": "https://www.mp4upload.com/embed-ktkb5rxek43i.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6d67zfjrvdym",
-          "embedUrl": "https://www.mp4upload.com/embed-6d67zfjrvdym.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy6tpJtCDby1R2iIG8A10HjnPCsPRKdwR_TkJymeJYRT--ejmr7yiR9UiW2DExPQnwnWNPQ1HbTDYTc-7Ahjasg9Nu_5HL2PuoEVWidBwR2sumiRYTo8srq5vsqkdjA-ObUNRgW",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy6tpJtCDby1R2iIG8A10HjnPCsPRKdwR_TkJymeJYRT--ejmr7yiR9UiW2DExPQnwnWNPQ1HbTDYTc-7Ahjasg9Nu_5HL2PuoEVWidBwR2sumiRYTo8srq5vsqkdjA-ObUNRgW"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/s90wlzb3mect",
+     "embedUrl": "https://www.mp4upload.com/embed-s90wlzb3mect.html"
     },
     {
-      "number": 6,
-      "title": "episode 6",
-      "duration": "13m",
-      "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — 6 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 6 Subtitle Indonesia Sub November 5, 2026",
-      "thumbnail": "https://image.tmdb.org/t/p/original/P3FiZHSzHLzwED02lv5EWlH1RD.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F77ef8a4e-984a-4626-b703-ca6d5f883dd3%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F77ef8a4e-984a-4626-b703-ca6d5f883dd3%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/77ef8a4e-984a-4626-b703-ca6d5f883dd3/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F77ef8a4e-984a-4626-b703-ca6d5f883dd3%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/2OKJNDI5p",
-          "embedUrl": "https://player.abyssplayer.com/2OKJNDI5p"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/d97qfdpzox1x",
-          "embedUrl": "https://www.mp4upload.com/embed-d97qfdpzox1x.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/q04507zcjx23",
-          "embedUrl": "https://www.mp4upload.com/embed-q04507zcjx23.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/uf8z5ryfynqe",
-          "embedUrl": "https://www.mp4upload.com/embed-uf8z5ryfynqe.html"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "episode 7",
-      "duration": "13m",
-      "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — 7 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 7 Subtitle Indonesia Sub November 12, 2026",
-      "thumbnail": "https://image.tmdb.org/t/p/original/oBOe84Jche3QInMJYRh9yc0oxF0.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4c30dc1e-42d3-4c47-a56c-2d7c9f099aec%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4c30dc1e-42d3-4c47-a56c-2d7c9f099aec%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4c30dc1e-42d3-4c47-a56c-2d7c9f099aec/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4c30dc1e-42d3-4c47-a56c-2d7c9f099aec%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/7Hnlkmny0",
-          "embedUrl": "https://player.abyssplayer.com/7Hnlkmny0"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tykpqw1sm2bj",
-          "embedUrl": "https://www.mp4upload.com/embed-tykpqw1sm2bj.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/r6ox4sosajci",
-          "embedUrl": "https://www.mp4upload.com/embed-r6ox4sosajci.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/yu15qcr23xq4",
-          "embedUrl": "https://www.mp4upload.com/embed-yu15qcr23xq4.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxHWO3lDGC7lEqejWfmerXAci08eFk9GwNBgdLMakvQKe0lnpX07nvMUmchYNyipZ1ozfrtFzku1xVV4oikOmOSTbPrKZ5dmXUwgMLmSMHKVOJVJTWCGL_BJ9aMc8EfmBIKQmqR",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxHWO3lDGC7lEqejWfmerXAci08eFk9GwNBgdLMakvQKe0lnpX07nvMUmchYNyipZ1ozfrtFzku1xVV4oikOmOSTbPrKZ5dmXUwgMLmSMHKVOJVJTWCGL_BJ9aMc8EfmBIKQmqR"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Cara Menggunakan Kekuatan Anda",
-      "duration": "13m",
-      "synopsis": "Lua dan Louise pergi ke rumah mantan baron untuk mengungkap kebenaran, namun menghadapi situasi tak terduga di hutan di sepanjang jalan. Menggunakan kekuatan dan pengetahuan mereka sendiri untuk menghindari bahaya, keduanya tiba dengan selamat di tujuan. Saat mereka menyelidiki rumah bobrok tersebut, mereka menemukan petunjuk yang dapat membawa mereka pada kebenaran.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/cdtFtLPXf5hE2ZCOnoaBvut34wG.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0e15c61b-ee4b-45a2-8c5d-f85d5881d6da%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0e15c61b-ee4b-45a2-8c5d-f85d5881d6da%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/0e15c61b-ee4b-45a2-8c5d-f85d5881d6da/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0e15c61b-ee4b-45a2-8c5d-f85d5881d6da%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/ZeRFHddtV",
-          "embedUrl": "https://player.abyssplayer.com/ZeRFHddtV"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/06oevzz57063",
-          "embedUrl": "https://www.mp4upload.com/embed-06oevzz57063.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jtpbkqmeb375",
-          "embedUrl": "https://www.mp4upload.com/embed-jtpbkqmeb375.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6t7iat6j4vcy",
-          "embedUrl": "https://www.mp4upload.com/embed-6t7iat6j4vcy.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwnY0o31FmQBoV7n7p6M6ecC_8MBBKHF30WH0K3tdn15oIdszWyqfUZ1dQG7tNjU8gcGZBQGPiKjUT_6L_CxqSdKCRiOLzzTk6z3Bv6DYNfarg4BPdUa-wirp7KkP3QP_bAhXdk",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwnY0o31FmQBoV7n7p6M6ecC_8MBBKHF30WH0K3tdn15oIdszWyqfUZ1dQG7tNjU8gcGZBQGPiKjUT_6L_CxqSdKCRiOLzzTk6z3Bv6DYNfarg4BPdUa-wirp7KkP3QP_bAhXdk"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Tepuk tangan di Siang Hari",
-      "duration": "13m",
-      "synopsis": "Setelah menemukan buku harian di dalam mekanisme kotak musik, Lua dan yang lainnya mengetahui bahwa ibu mereka pernah mencurigai para pendeta tinggi. Membaca tentang kebenaran di balik kematian mengerikan keluarganya dan penderitaan ibunya di buku harian, Lua memperbarui tekadnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/yGlmhuN0tNquwtmapeI6tKvANd.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc118f39a-3342-4886-a2c5-0aacf05b2fcf%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc118f39a-3342-4886-a2c5-0aacf05b2fcf%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/c118f39a-3342-4886-a2c5-0aacf05b2fcf/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc118f39a-3342-4886-a2c5-0aacf05b2fcf%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/2vW88U1DX",
-          "embedUrl": "https://player.abyssplayer.com/2vW88U1DX"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/u112v352h64s",
-          "embedUrl": "https://www.mp4upload.com/embed-u112v352h64s.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hzhmliyuucw9",
-          "embedUrl": "https://www.mp4upload.com/embed-hzhmliyuucw9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/o72ip1u5132r",
-          "embedUrl": "https://www.mp4upload.com/embed-o72ip1u5132r.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "episode 10",
-      "duration": "13m",
-      "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — 10 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 10 Subtitle Indonesia Sub December 3, 2026",
-      "thumbnail": "https://image.tmdb.org/t/p/original/5fOBrQiRoo6v2zKUHECH9kF1CHX.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F724ac0d4-9446-4a25-abf7-6ea1db0a430f%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F724ac0d4-9446-4a25-abf7-6ea1db0a430f%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/724ac0d4-9446-4a25-abf7-6ea1db0a430f/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F724ac0d4-9446-4a25-abf7-6ea1db0a430f%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/i0t2OzRsk",
-          "embedUrl": "https://player.abyssplayer.com/i0t2OzRsk"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/uthz0d6nlsob",
-          "embedUrl": "https://www.mp4upload.com/embed-uthz0d6nlsob.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/cwssrhtbpozu",
-          "embedUrl": "https://www.mp4upload.com/embed-cwssrhtbpozu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qn5b077o55ax",
-          "embedUrl": "https://www.mp4upload.com/embed-qn5b077o55ax.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "11 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 11 Subtitle Indonesia Sub December 10, 2026",
-      "duration": "24m",
-      "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — 11 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 11 Subtitle Indonesia Sub December 10, 2026",
-      "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376430-7157-158664.jpg",
-      "url": "https://www.mp4upload.com/embed-lv62r5635wrb.html",
-      "embedUrl": "https://www.mp4upload.com/embed-lv62r5635wrb.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lv62r5635wrb",
-          "embedUrl": "https://www.mp4upload.com/embed-lv62r5635wrb.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gks6e05hqznn",
-          "embedUrl": "https://www.mp4upload.com/embed-gks6e05hqznn.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ttgj26dopfft",
-          "embedUrl": "https://www.mp4upload.com/embed-ttgj26dopfft.html"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "New Episode Episode 12",
-      "duration": "24m",
-      "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — New Episode Episode 12",
-      "thumbnail": "https://a2.mp4upload.com/i/03197/z3usnidwtbnl.jpg",
-      "url": "https://www.mp4upload.com/embed-2mgsyr3iqk5e.html",
-      "embedUrl": "https://www.mp4upload.com/embed-2mgsyr3iqk5e.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2mgsyr3iqk5e",
-          "embedUrl": "https://www.mp4upload.com/embed-2mgsyr3iqk5e.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tp2r6jqjnz0i",
-          "embedUrl": "https://www.mp4upload.com/embed-tp2r6jqjnz0i.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/sxtq8h6pgdci",
-          "embedUrl": "https://www.mp4upload.com/embed-sxtq8h6pgdci.html"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxvhZDaU-6MI0BnEN7EelU_RWQrgQ-fyyWj3Fo2WTW7QY9rWAISLrYHe_Z-ZKbHbiQw1bMNgOCcVm9Tkyrw1AcxORQiBig0XTIxbaKkOoYRUZumHsKwSAcjF-ShYqZkpkYPfMM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxvhZDaU-6MI0BnEN7EelU_RWQrgQ-fyyWj3Fo2WTW7QY9rWAISLrYHe_Z-ZKbHbiQw1bMNgOCcVm9Tkyrw1AcxORQiBig0XTIxbaKkOoYRUZumHsKwSAcjF-ShYqZkpkYPfMM"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "episode 2",
+   "duration": "13m",
+   "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — 2 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 2 Subtitle Indonesia Sub October 31, 2026",
+   "thumbnail": "https://image.tmdb.org/t/p/original/cme6emjH8CPBx2Eul6RI6toaMcm.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03b73824-1724-4eed-ab1b-0deee25a7be0%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03b73824-1724-4eed-ab1b-0deee25a7be0%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/03b73824-1724-4eed-ab1b-0deee25a7be0/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F03b73824-1724-4eed-ab1b-0deee25a7be0%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/aP-vUcemi",
+     "embedUrl": "https://player.abyssplayer.com/aP-vUcemi"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/z5riorx1ayhg",
+     "embedUrl": "https://www.mp4upload.com/embed-z5riorx1ayhg.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/lyw1lb8xzfi5",
+     "embedUrl": "https://www.mp4upload.com/embed-lyw1lb8xzfi5.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/dauj5mp20x2r",
+     "embedUrl": "https://www.mp4upload.com/embed-dauj5mp20x2r.html"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "episode 3",
+   "duration": "13m",
+   "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — 3 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 3 Subtitle Indonesia Sub October 31, 2026",
+   "thumbnail": "https://image.tmdb.org/t/p/original/g6YPlsiBtU7a80RnHWC2k0Xn1tr.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb79797c6-f5d0-41c1-9c7e-d30c5994eb2a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb79797c6-f5d0-41c1-9c7e-d30c5994eb2a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/b79797c6-f5d0-41c1-9c7e-d30c5994eb2a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb79797c6-f5d0-41c1-9c7e-d30c5994eb2a%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/t2YP122oJ",
+     "embedUrl": "https://player.abyssplayer.com/t2YP122oJ"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/iiaqsu6v0l4p",
+     "embedUrl": "https://www.mp4upload.com/embed-iiaqsu6v0l4p.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fktgl2tv9ih2",
+     "embedUrl": "https://www.mp4upload.com/embed-fktgl2tv9ih2.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/xwij60nz1lsi",
+     "embedUrl": "https://www.mp4upload.com/embed-xwij60nz1lsi.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzgqrqzK36HKY_yTHq9cz6mey1Hjq0tgNvU2aFPPc7nywucg02iAwIKgqpMlRurk_CXaLcoNRRb_iKr5RftfpauT4mhcvC1_Tm20L28Y6WAvaTEbGoqaeqlqKDMYKwV5d8fixg",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzgqrqzK36HKY_yTHq9cz6mey1Hjq0tgNvU2aFPPc7nywucg02iAwIKgqpMlRurk_CXaLcoNRRb_iKr5RftfpauT4mhcvC1_Tm20L28Y6WAvaTEbGoqaeqlqKDMYKwV5d8fixg"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "episode 4",
+   "duration": "13m",
+   "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — 4 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 4 Subtitle Indonesia Sub October 31, 2026",
+   "thumbnail": "https://image.tmdb.org/t/p/original/x25GOz2RCUejuBNwZDynCCQJMXl.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5472af98-3d4c-47ab-bdd8-adf81cf426c3%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5472af98-3d4c-47ab-bdd8-adf81cf426c3%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5472af98-3d4c-47ab-bdd8-adf81cf426c3/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5472af98-3d4c-47ab-bdd8-adf81cf426c3%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/MrM5T18qI",
+     "embedUrl": "https://player.abyssplayer.com/MrM5T18qI"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/h72361k3md0k",
+     "embedUrl": "https://www.mp4upload.com/embed-h72361k3md0k.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/suig59k2j6tj",
+     "embedUrl": "https://www.mp4upload.com/embed-suig59k2j6tj.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hicqnw7vinuj",
+     "embedUrl": "https://www.mp4upload.com/embed-hicqnw7vinuj.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx6odfmc2oqVPHLv56N9j1dDyKQPK8fmDcs-F3nyBofX0_0LZiD9Z46rn5FOEoQI85jeKwveuKoFF6UrraxElxjKBL7248EqfIUtOoEnEcTrk4gwgNQAuIsi8Pn-GUcdF5upPt7",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx6odfmc2oqVPHLv56N9j1dDyKQPK8fmDcs-F3nyBofX0_0LZiD9Z46rn5FOEoQI85jeKwveuKoFF6UrraxElxjKBL7248EqfIUtOoEnEcTrk4gwgNQAuIsi8Pn-GUcdF5upPt7"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "episode 5",
+   "duration": "13m",
+   "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — 5 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 5 Subtitle Indonesia Sub October 31, 2026",
+   "thumbnail": "https://image.tmdb.org/t/p/original/desDJQs631Kvixiune9jAGdQyEt.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6daf596b-6352-4928-a7d6-fa4d510eb927%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6daf596b-6352-4928-a7d6-fa4d510eb927%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6daf596b-6352-4928-a7d6-fa4d510eb927/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6daf596b-6352-4928-a7d6-fa4d510eb927%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/mr0ygROLR",
+     "embedUrl": "https://player.abyssplayer.com/mr0ygROLR"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/p7kfhzuftr02",
+     "embedUrl": "https://www.mp4upload.com/embed-p7kfhzuftr02.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ktkb5rxek43i",
+     "embedUrl": "https://www.mp4upload.com/embed-ktkb5rxek43i.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/6d67zfjrvdym",
+     "embedUrl": "https://www.mp4upload.com/embed-6d67zfjrvdym.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy6tpJtCDby1R2iIG8A10HjnPCsPRKdwR_TkJymeJYRT--ejmr7yiR9UiW2DExPQnwnWNPQ1HbTDYTc-7Ahjasg9Nu_5HL2PuoEVWidBwR2sumiRYTo8srq5vsqkdjA-ObUNRgW",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy6tpJtCDby1R2iIG8A10HjnPCsPRKdwR_TkJymeJYRT--ejmr7yiR9UiW2DExPQnwnWNPQ1HbTDYTc-7Ahjasg9Nu_5HL2PuoEVWidBwR2sumiRYTo8srq5vsqkdjA-ObUNRgW"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "episode 6",
+   "duration": "13m",
+   "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — 6 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 6 Subtitle Indonesia Sub November 5, 2026",
+   "thumbnail": "https://image.tmdb.org/t/p/original/P3FiZHSzHLzwED02lv5EWlH1RD.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F77ef8a4e-984a-4626-b703-ca6d5f883dd3%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F77ef8a4e-984a-4626-b703-ca6d5f883dd3%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/77ef8a4e-984a-4626-b703-ca6d5f883dd3/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F77ef8a4e-984a-4626-b703-ca6d5f883dd3%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/2OKJNDI5p",
+     "embedUrl": "https://player.abyssplayer.com/2OKJNDI5p"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/d97qfdpzox1x",
+     "embedUrl": "https://www.mp4upload.com/embed-d97qfdpzox1x.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/q04507zcjx23",
+     "embedUrl": "https://www.mp4upload.com/embed-q04507zcjx23.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/uf8z5ryfynqe",
+     "embedUrl": "https://www.mp4upload.com/embed-uf8z5ryfynqe.html"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "episode 7",
+   "duration": "13m",
+   "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — 7 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 7 Subtitle Indonesia Sub November 12, 2026",
+   "thumbnail": "https://image.tmdb.org/t/p/original/oBOe84Jche3QInMJYRh9yc0oxF0.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4c30dc1e-42d3-4c47-a56c-2d7c9f099aec%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4c30dc1e-42d3-4c47-a56c-2d7c9f099aec%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4c30dc1e-42d3-4c47-a56c-2d7c9f099aec/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4c30dc1e-42d3-4c47-a56c-2d7c9f099aec%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/7Hnlkmny0",
+     "embedUrl": "https://player.abyssplayer.com/7Hnlkmny0"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/tykpqw1sm2bj",
+     "embedUrl": "https://www.mp4upload.com/embed-tykpqw1sm2bj.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/r6ox4sosajci",
+     "embedUrl": "https://www.mp4upload.com/embed-r6ox4sosajci.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/yu15qcr23xq4",
+     "embedUrl": "https://www.mp4upload.com/embed-yu15qcr23xq4.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxHWO3lDGC7lEqejWfmerXAci08eFk9GwNBgdLMakvQKe0lnpX07nvMUmchYNyipZ1ozfrtFzku1xVV4oikOmOSTbPrKZ5dmXUwgMLmSMHKVOJVJTWCGL_BJ9aMc8EfmBIKQmqR",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxHWO3lDGC7lEqejWfmerXAci08eFk9GwNBgdLMakvQKe0lnpX07nvMUmchYNyipZ1ozfrtFzku1xVV4oikOmOSTbPrKZ5dmXUwgMLmSMHKVOJVJTWCGL_BJ9aMc8EfmBIKQmqR"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Cara Menggunakan Kekuatan Anda",
+   "duration": "13m",
+   "synopsis": "Lua dan Louise pergi ke rumah mantan baron untuk mengungkap kebenaran, namun menghadapi situasi tak terduga di hutan di sepanjang jalan. Menggunakan kekuatan dan pengetahuan mereka sendiri untuk menghindari bahaya, keduanya tiba dengan selamat di tujuan. Saat mereka menyelidiki rumah bobrok tersebut, mereka menemukan petunjuk yang dapat membawa mereka pada kebenaran.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/cdtFtLPXf5hE2ZCOnoaBvut34wG.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0e15c61b-ee4b-45a2-8c5d-f85d5881d6da%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0e15c61b-ee4b-45a2-8c5d-f85d5881d6da%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/0e15c61b-ee4b-45a2-8c5d-f85d5881d6da/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0e15c61b-ee4b-45a2-8c5d-f85d5881d6da%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/ZeRFHddtV",
+     "embedUrl": "https://player.abyssplayer.com/ZeRFHddtV"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/06oevzz57063",
+     "embedUrl": "https://www.mp4upload.com/embed-06oevzz57063.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/jtpbkqmeb375",
+     "embedUrl": "https://www.mp4upload.com/embed-jtpbkqmeb375.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/6t7iat6j4vcy",
+     "embedUrl": "https://www.mp4upload.com/embed-6t7iat6j4vcy.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwnY0o31FmQBoV7n7p6M6ecC_8MBBKHF30WH0K3tdn15oIdszWyqfUZ1dQG7tNjU8gcGZBQGPiKjUT_6L_CxqSdKCRiOLzzTk6z3Bv6DYNfarg4BPdUa-wirp7KkP3QP_bAhXdk",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwnY0o31FmQBoV7n7p6M6ecC_8MBBKHF30WH0K3tdn15oIdszWyqfUZ1dQG7tNjU8gcGZBQGPiKjUT_6L_CxqSdKCRiOLzzTk6z3Bv6DYNfarg4BPdUa-wirp7KkP3QP_bAhXdk"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Tepuk tangan di Siang Hari",
+   "duration": "13m",
+   "synopsis": "Setelah menemukan buku harian di dalam mekanisme kotak musik, Lua dan yang lainnya mengetahui bahwa ibu mereka pernah mencurigai para pendeta tinggi. Membaca tentang kebenaran di balik kematian mengerikan keluarganya dan penderitaan ibunya di buku harian, Lua memperbarui tekadnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/yGlmhuN0tNquwtmapeI6tKvANd.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc118f39a-3342-4886-a2c5-0aacf05b2fcf%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc118f39a-3342-4886-a2c5-0aacf05b2fcf%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/c118f39a-3342-4886-a2c5-0aacf05b2fcf/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc118f39a-3342-4886-a2c5-0aacf05b2fcf%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/2vW88U1DX",
+     "embedUrl": "https://player.abyssplayer.com/2vW88U1DX"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/u112v352h64s",
+     "embedUrl": "https://www.mp4upload.com/embed-u112v352h64s.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hzhmliyuucw9",
+     "embedUrl": "https://www.mp4upload.com/embed-hzhmliyuucw9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/o72ip1u5132r",
+     "embedUrl": "https://www.mp4upload.com/embed-o72ip1u5132r.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "episode 10",
+   "duration": "13m",
+   "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — 10 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 10 Subtitle Indonesia Sub December 3, 2026",
+   "thumbnail": "https://image.tmdb.org/t/p/original/5fOBrQiRoo6v2zKUHECH9kF1CHX.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F724ac0d4-9446-4a25-abf7-6ea1db0a430f%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F724ac0d4-9446-4a25-abf7-6ea1db0a430f%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/724ac0d4-9446-4a25-abf7-6ea1db0a430f/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F724ac0d4-9446-4a25-abf7-6ea1db0a430f%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/i0t2OzRsk",
+     "embedUrl": "https://player.abyssplayer.com/i0t2OzRsk"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/uthz0d6nlsob",
+     "embedUrl": "https://www.mp4upload.com/embed-uthz0d6nlsob.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/cwssrhtbpozu",
+     "embedUrl": "https://www.mp4upload.com/embed-cwssrhtbpozu.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qn5b077o55ax",
+     "embedUrl": "https://www.mp4upload.com/embed-qn5b077o55ax.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "11 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 11 Subtitle Indonesia Sub December 10, 2026",
+   "duration": "24m",
+   "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — 11 Kizu darake Seijo yori Houfuku wo Komete Season 2 Episode 11 Subtitle Indonesia Sub December 10, 2026",
+   "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376430-7157-158664.jpg",
+   "url": "https://www.mp4upload.com/embed-lv62r5635wrb.html",
+   "embedUrl": "https://www.mp4upload.com/embed-lv62r5635wrb.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/lv62r5635wrb",
+     "embedUrl": "https://www.mp4upload.com/embed-lv62r5635wrb.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gks6e05hqznn",
+     "embedUrl": "https://www.mp4upload.com/embed-gks6e05hqznn.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ttgj26dopfft",
+     "embedUrl": "https://www.mp4upload.com/embed-ttgj26dopfft.html"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "New Episode Episode 12",
+   "duration": "24m",
+   "synopsis": "Kizu darake Seijo yori Houfuku wo Komete Season 2 — New Episode Episode 12",
+   "thumbnail": "https://a2.mp4upload.com/i/03197/z3usnidwtbnl.jpg",
+   "url": "https://www.mp4upload.com/embed-2mgsyr3iqk5e.html",
+   "embedUrl": "https://www.mp4upload.com/embed-2mgsyr3iqk5e.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2mgsyr3iqk5e",
+     "embedUrl": "https://www.mp4upload.com/embed-2mgsyr3iqk5e.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/tp2r6jqjnz0i",
+     "embedUrl": "https://www.mp4upload.com/embed-tp2r6jqjnz0i.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/sxtq8h6pgdci",
+     "embedUrl": "https://www.mp4upload.com/embed-sxtq8h6pgdci.html"
+    }
+   ]
+  }
+ ],
+ "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b212144-9qJMcEdy4Xbo.jpg",
+ "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/212144-yWQxEpmoIJCn.jpg",
+ "anilistId": 212144,
+ "malId": 64180
 }

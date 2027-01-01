@@ -1,395 +1,399 @@
 {
-  "id": "dragon-ball-super-beerus",
-  "title": "Dragon Ball Super: Beerus",
-  "total": 12,
-  "episodes": [
+ "id": "dragon-ball-super-beerus",
+ "title": "Dragon Ball Super: Beerus",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Tuhan Yang Menghancurkan",
+   "duration": "24m",
+   "synopsis": "Bertahun-tahun setelah pertempuran dengan musuh terbesar Bumi, Majin Buu, penyelamat planet Son Goku menghabiskan hari-harinya dengan damai. Sementara itu, di planet yang jauh, Dewa Penghancur Beerus terbangun dari tidur panjangnya!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/xxAiGiQVJqJtqSbdQIAGIFPIvSD.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb6c308fe-f8bd-4005-8514-cd3bef56bfc0%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb6c308fe-f8bd-4005-8514-cd3bef56bfc0%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Tuhan Yang Menghancurkan",
-      "duration": "24m",
-      "synopsis": "Bertahun-tahun setelah pertempuran dengan musuh terbesar Bumi, Majin Buu, penyelamat planet Son Goku menghabiskan hari-harinya dengan damai. Sementara itu, di planet yang jauh, Dewa Penghancur Beerus terbangun dari tidur panjangnya!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/xxAiGiQVJqJtqSbdQIAGIFPIvSD.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb6c308fe-f8bd-4005-8514-cd3bef56bfc0%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb6c308fe-f8bd-4005-8514-cd3bef56bfc0%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/b6c308fe-f8bd-4005-8514-cd3bef56bfc0/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb6c308fe-f8bd-4005-8514-cd3bef56bfc0%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lh0dtr0l24sm",
-          "embedUrl": "https://www.mp4upload.com/embed-lh0dtr0l24sm.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxZDujSRPbR1-QdKuHeO6pBfSrmvjsSIzqT5cjnajGMc3zORV0zlhXQUAsAXT7mRX84NQnqOlqF4cPlydgWL4NMaEBZEYylWEMC3BxczuzDDHG5zhz3CdVnRK9wckJA9XOG_vvc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxZDujSRPbR1-QdKuHeO6pBfSrmvjsSIzqT5cjnajGMc3zORV0zlhXQUAsAXT7mRX84NQnqOlqF4cPlydgWL4NMaEBZEYylWEMC3BxczuzDDHG5zhz3CdVnRK9wckJA9XOG_vvc"
-        },
-        {
-          "serverName": "LK21 P2P",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://videonode.de/iframe3/p2p/lLyuHlsFehVbFWvoWFSHVQ",
-          "embedUrl": "https://videonode.de/iframe3/p2p/lLyuHlsFehVbFWvoWFSHVQ"
-        },
-        {
-          "serverName": "LK21 CAST",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://videonode.de/iframe3/cast/mD3YAyQykizeAi4G7-sTZA",
-          "embedUrl": "https://videonode.de/iframe3/cast/mD3YAyQykizeAi4G7-sTZA"
-        },
-        {
-          "serverName": "LK21 HYDRAX",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://videonode.de/iframe3/hydrax/YaS-_GR2B7zzkiGPSPed-Q",
-          "embedUrl": "https://videonode.de/iframe3/hydrax/YaS-_GR2B7zzkiGPSPed-Q"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/b6c308fe-f8bd-4005-8514-cd3bef56bfc0/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb6c308fe-f8bd-4005-8514-cd3bef56bfc0%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Dewa Penghancur Menuju Planet Kai",
-      "duration": "24m",
-      "synopsis": "Penatua Kai Tertinggi dan Kai Tertinggi Kibito mengetahui kebangkitan Beerus yang maha kuasa. Sementara itu, Dewa Penghancur menuju ke Planet Kai untuk mencari tahu tentang \"Dewa Super Saiyan\" yang dia lihat dalam mimpi kenabian dan...?!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/9R8Y054E9rede6q7t4coUuIzwCv.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F210db0ba-330c-441b-842e-6a0f69a024c0%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F210db0ba-330c-441b-842e-6a0f69a024c0%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/210db0ba-330c-441b-842e-6a0f69a024c0/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F210db0ba-330c-441b-842e-6a0f69a024c0%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tnuxdsz40xq6",
-          "embedUrl": "https://www.mp4upload.com/embed-tnuxdsz40xq6.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwhPR-0BNpdu7KsVKI8XLq76cNbtI8jkmsFY4p2r1ECaUYV0uv6AseXC_9biXtLNkbXlRuYdhM4YLB4PS-CIjgj6_wBB71wOkjzWuh8btMWRVh1dvvjpZCaS_FlA38xMMXGK5c",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwhPR-0BNpdu7KsVKI8XLq76cNbtI8jkmsFY4p2r1ECaUYV0uv6AseXC_9biXtLNkbXlRuYdhM4YLB4PS-CIjgj6_wBB71wOkjzWuh8btMWRVh1dvvjpZCaS_FlA38xMMXGK5c"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/lh0dtr0l24sm",
+     "embedUrl": "https://www.mp4upload.com/embed-lh0dtr0l24sm.html"
     },
     {
-      "number": 3,
-      "title": "Dewa Penghancur Menuju Bumi",
-      "duration": "24m",
-      "synopsis": "Setelah berhadapan dengan Goku, Beerus pergi ke Bumi mencari Saiyan lainnya. Di Bumi, teman-teman Goku berkumpul untuk merayakan ulang tahun Bulma. Saat Vegeta melihat Beerus, teror Dewa Penghancur muncul kembali di benaknya...!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/lxXkbQpm3nRS7eQJqqhRl6Ypp1n.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F47ea95da-186e-4515-8f02-8d61e04512b6%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F47ea95da-186e-4515-8f02-8d61e04512b6%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/47ea95da-186e-4515-8f02-8d61e04512b6/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F47ea95da-186e-4515-8f02-8d61e04512b6%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4c71f0j5f0a4",
-          "embedUrl": "https://www.mp4upload.com/embed-4c71f0j5f0a4.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwskzyICmgyLxVu44uMAJ5uHBmn20bF3Jyg6pKrr-n83CU4ElGO5FF0lmW6UQsQ-a_kpJds_MhrOOWfcbHJCzqYjYvO2CRxKFvVgf5xYsGnQW79ya5ATIH5Cny9AnDL3xNNk7o",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwskzyICmgyLxVu44uMAJ5uHBmn20bF3Jyg6pKrr-n83CU4ElGO5FF0lmW6UQsQ-a_kpJds_MhrOOWfcbHJCzqYjYvO2CRxKFvVgf5xYsGnQW79ya5ATIH5Cny9AnDL3xNNk7o"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxZDujSRPbR1-QdKuHeO6pBfSrmvjsSIzqT5cjnajGMc3zORV0zlhXQUAsAXT7mRX84NQnqOlqF4cPlydgWL4NMaEBZEYylWEMC3BxczuzDDHG5zhz3CdVnRK9wckJA9XOG_vvc",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxZDujSRPbR1-QdKuHeO6pBfSrmvjsSIzqT5cjnajGMc3zORV0zlhXQUAsAXT7mRX84NQnqOlqF4cPlydgWL4NMaEBZEYylWEMC3BxczuzDDHG5zhz3CdVnRK9wckJA9XOG_vvc"
     },
     {
-      "number": 4,
-      "title": "Dewa Saiyan",
-      "duration": "24m",
-      "synopsis": "Karena masalah sepele, Beerus memutuskan untuk menghancurkan Bumi. Dalam situasi putus asa ini, Goku menyarankan untuk bertanya kepada Shenron tentang \"Dewa Super Saiyan\" yang dicari Beerus. Mungkinkah menciptakan prajurit ini, yang dianggap sebagai dewa mitos?!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ul49AO72NaVyBag1wGrKDLADkLT.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcec28a88-dd0a-472b-8842-1cde2a1fce19%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcec28a88-dd0a-472b-8842-1cde2a1fce19%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/cec28a88-dd0a-472b-8842-1cde2a1fce19/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcec28a88-dd0a-472b-8842-1cde2a1fce19%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/uhg8n6hgjh12",
-          "embedUrl": "https://www.mp4upload.com/embed-uhg8n6hgjh12.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzzCHl-KHv8y6G4iG2fFLeFceP1NI_tJRlT23to8VTt2nmzD5g7tQe64px-5g8fjcK9Tq4zX48DLiouQ711LpDk-yKIrzqhg2Oq-OefS82zkUIxkID7jUnOx93F4KQaLtnNUUzW",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzzCHl-KHv8y6G4iG2fFLeFceP1NI_tJRlT23to8VTt2nmzD5g7tQe64px-5g8fjcK9Tq4zX48DLiouQ711LpDk-yKIrzqhg2Oq-OefS82zkUIxkID7jUnOx93F4KQaLtnNUUzW"
-        }
-      ]
+     "serverName": "LK21 P2P",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://videonode.de/iframe3/p2p/lLyuHlsFehVbFWvoWFSHVQ",
+     "embedUrl": "https://videonode.de/iframe3/p2p/lLyuHlsFehVbFWvoWFSHVQ"
     },
     {
-      "number": 5,
-      "title": "Dewa Kehancuran dan Son Goku",
-      "duration": "24m",
-      "synopsis": "Dengan bantuan semua orang, Goku berubah menjadi \"Dewa Super Saiyan\"! Dengan nasib Bumi yang dipertaruhkan, pertempuran sengit antara Goku dengan kekuatan dewanya yang tidak diketahui dan Dewa Penghancur Beerus dimulai!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/k03YIUb6yTqCgA2YT0G2PP6w9oN.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19277ba2-9ae2-45f7-a190-9ca9b5ded960%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19277ba2-9ae2-45f7-a190-9ca9b5ded960%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/19277ba2-9ae2-45f7-a190-9ca9b5ded960/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19277ba2-9ae2-45f7-a190-9ca9b5ded960%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/0Ql-adCZB",
-          "embedUrl": "https://player.abyssplayer.com/0Ql-adCZB"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wi5luwtp446k",
-          "embedUrl": "https://www.mp4upload.com/embed-wi5luwtp446k.html"
-        }
-      ]
+     "serverName": "LK21 CAST",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://videonode.de/iframe3/cast/mD3YAyQykizeAi4G7-sTZA",
+     "embedUrl": "https://videonode.de/iframe3/cast/mD3YAyQykizeAi4G7-sTZA"
     },
     {
-      "number": 6,
-      "title": "Pertempuran Para Dewa",
-      "duration": "24m",
-      "synopsis": "Dalam \"Pertempuran Para Dewa\" antara Dewa Super Saiyan dan Dewa Penghancur, Goku kehilangan kekuatan dewanya. Melawan Beerus dan kekuatannya yang luar biasa, Goku menghadapi bahaya besar! Bagaimana pertarungan terakhir mengenai nasib Bumi ini akan berakhir...?!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/HRUpfmOQxRyJKKjFQQ2OI8piJp.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb0bdaf31-96cc-4433-80f6-ff820501c40b%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb0bdaf31-96cc-4433-80f6-ff820501c40b%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/b0bdaf31-96cc-4433-80f6-ff820501c40b/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb0bdaf31-96cc-4433-80f6-ff820501c40b%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/NTTQ-7YRW",
-          "embedUrl": "https://player.abyssplayer.com/NTTQ-7YRW"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/f80i7s928df9",
-          "embedUrl": "https://www.mp4upload.com/embed-f80i7s928df9.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwXAhR4RDFQo1s8kjx7yV0sh9iY7kYFc29R0U_SsjPoYBnV4hjLzKsL565qt2vCqg79dHWYRxrOeuMfixStVSjAgt0WIXkC3y7Icbhz96cvCTwmX131qGA8dse1acrJA91MJk4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwXAhR4RDFQo1s8kjx7yV0sh9iY7kYFc29R0U_SsjPoYBnV4hjLzKsL565qt2vCqg79dHWYRxrOeuMfixStVSjAgt0WIXkC3y7Icbhz96cvCTwmX131qGA8dse1acrJA91MJk4"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Kebangkitan 'F'",
-      "duration": "24m",
-      "synopsis": "Meskipun Bumi terhindar dari kehancuran Beerus berkat upaya Goku, ancaman baru mendekat...! Sisa-sisa Pasukan Frieza pergi ke Bumi untuk mencari Bola Naga dengan satu tujuan... untuk membangkitkan Frieza!",
-      "thumbnail": "https://image.tmdb.org/t/p/original/mtod3o0LMacYe8qUYYjWRsRN0Bl.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdfa12e9d-b4fc-45ef-a40f-5a832259e812%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdfa12e9d-b4fc-45ef-a40f-5a832259e812%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/dfa12e9d-b4fc-45ef-a40f-5a832259e812/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdfa12e9d-b4fc-45ef-a40f-5a832259e812%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/Byht6dkLV",
-          "embedUrl": "https://player.abyssplayer.com/Byht6dkLV"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/yckeufwp4xqz",
-          "embedUrl": "https://www.mp4upload.com/embed-yckeufwp4xqz.html"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "8 Dragon Ball Super: Beerus Episode 8 Subtitle Indonesia Sub November 29, 2026",
-      "duration": "24m",
-      "synopsis": "Dragon Ball Super: Beerus — 8 Dragon Ball Super: Beerus Episode 8 Subtitle Indonesia Sub November 29, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376950-7354-159991.jpg",
-      "url": "https://www.mp4upload.com/embed-9b4gpnx0nrq9.html",
-      "embedUrl": "https://www.mp4upload.com/embed-9b4gpnx0nrq9.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9b4gpnx0nrq9",
-          "embedUrl": "https://www.mp4upload.com/embed-9b4gpnx0nrq9.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "9 Dragon Ball Super: Beerus Episode 9 Subtitle Indonesia Sub December 6, 2026",
-      "duration": "24m",
-      "synopsis": "Dragon Ball Super: Beerus — 9 Dragon Ball Super: Beerus Episode 9 Subtitle Indonesia Sub December 6, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/655/1639893.jpg",
-      "url": "https://www.mp4upload.com/embed-juzu71jrixxe.html",
-      "embedUrl": "https://www.mp4upload.com/embed-juzu71jrixxe.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/juzu71jrixxe",
-          "embedUrl": "https://www.mp4upload.com/embed-juzu71jrixxe.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "New Episode Episode 10",
-      "duration": "24m",
-      "synopsis": "Dragon Ball Super: Beerus — New Episode Episode 10",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644758.jpg",
-      "url": "https://www.mp4upload.com/embed-hfc0w3rywu9s.html",
-      "embedUrl": "https://www.mp4upload.com/embed-hfc0w3rywu9s.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hfc0w3rywu9s",
-          "embedUrl": "https://www.mp4upload.com/embed-hfc0w3rywu9s.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "11 Dragon Ball Super: Beerus Episode 11 Subtitle Indonesia Sub December 20, 2026",
-      "duration": "24m",
-      "synopsis": "Dragon Ball Super: Beerus — 11 Dragon Ball Super: Beerus Episode 11 Subtitle Indonesia Sub December 20, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
-      "url": "https://www.mp4upload.com/embed-5nsyncjls3dt.html",
-      "embedUrl": "https://www.mp4upload.com/embed-5nsyncjls3dt.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5nsyncjls3dt",
-          "embedUrl": "https://www.mp4upload.com/embed-5nsyncjls3dt.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyvslYX4cWPlYxwAkiCRmX2x4OXpCNlPNh3yN24ctwMtjsAHJ_qvcUuLHDCmD-HmpkK8XTN_Z5JKGstY7KKuoovNC9UgBe95AD5laLqXIUaDFg8JBPJM2LfY1EyHb2omQqAACBX",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyvslYX4cWPlYxwAkiCRmX2x4OXpCNlPNh3yN24ctwMtjsAHJ_qvcUuLHDCmD-HmpkK8XTN_Z5JKGstY7KKuoovNC9UgBe95AD5laLqXIUaDFg8JBPJM2LfY1EyHb2omQqAACBX"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "12 Dragon Ball Super: Beerus Episode 12 Subtitle Indonesia Sub December 27, 2026",
-      "duration": "24m",
-      "synopsis": "Dragon Ball Super: Beerus — 12 Dragon Ball Super: Beerus Episode 12 Subtitle Indonesia Sub December 27, 2026",
-      "thumbnail": "https://a4.mp4upload.com/i/03213/13wmux3knnl8.jpg",
-      "url": "https://www.mp4upload.com/embed-13wmux3knnl8.html",
-      "embedUrl": "https://www.mp4upload.com/embed-13wmux3knnl8.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/13wmux3knnl8",
-          "embedUrl": "https://www.mp4upload.com/embed-13wmux3knnl8.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dywOzbZ3NolYc9KH4CZ5rmov6xRk1rD1DhbbDmKwn5KEvdw1IP8kh0UkaO06eNgRJBTkQ4jSkB8g8a-Rxi4OP6c1aZuUmuzHoZu_pzgPV_vRL70-9q98pf1X0u4F2Rrq408Ra3R",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dywOzbZ3NolYc9KH4CZ5rmov6xRk1rD1DhbbDmKwn5KEvdw1IP8kh0UkaO06eNgRJBTkQ4jSkB8g8a-Rxi4OP6c1aZuUmuzHoZu_pzgPV_vRL70-9q98pf1X0u4F2Rrq408Ra3R"
-        }
-      ]
+     "serverName": "LK21 HYDRAX",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://videonode.de/iframe3/hydrax/YaS-_GR2B7zzkiGPSPed-Q",
+     "embedUrl": "https://videonode.de/iframe3/hydrax/YaS-_GR2B7zzkiGPSPed-Q"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Dewa Penghancur Menuju Planet Kai",
+   "duration": "24m",
+   "synopsis": "Penatua Kai Tertinggi dan Kai Tertinggi Kibito mengetahui kebangkitan Beerus yang maha kuasa. Sementara itu, Dewa Penghancur menuju ke Planet Kai untuk mencari tahu tentang \"Dewa Super Saiyan\" yang dia lihat dalam mimpi kenabian dan...?!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/9R8Y054E9rede6q7t4coUuIzwCv.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F210db0ba-330c-441b-842e-6a0f69a024c0%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F210db0ba-330c-441b-842e-6a0f69a024c0%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/210db0ba-330c-441b-842e-6a0f69a024c0/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F210db0ba-330c-441b-842e-6a0f69a024c0%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/tnuxdsz40xq6",
+     "embedUrl": "https://www.mp4upload.com/embed-tnuxdsz40xq6.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwhPR-0BNpdu7KsVKI8XLq76cNbtI8jkmsFY4p2r1ECaUYV0uv6AseXC_9biXtLNkbXlRuYdhM4YLB4PS-CIjgj6_wBB71wOkjzWuh8btMWRVh1dvvjpZCaS_FlA38xMMXGK5c",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwhPR-0BNpdu7KsVKI8XLq76cNbtI8jkmsFY4p2r1ECaUYV0uv6AseXC_9biXtLNkbXlRuYdhM4YLB4PS-CIjgj6_wBB71wOkjzWuh8btMWRVh1dvvjpZCaS_FlA38xMMXGK5c"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Dewa Penghancur Menuju Bumi",
+   "duration": "24m",
+   "synopsis": "Setelah berhadapan dengan Goku, Beerus pergi ke Bumi mencari Saiyan lainnya. Di Bumi, teman-teman Goku berkumpul untuk merayakan ulang tahun Bulma. Saat Vegeta melihat Beerus, teror Dewa Penghancur muncul kembali di benaknya...!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/lxXkbQpm3nRS7eQJqqhRl6Ypp1n.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F47ea95da-186e-4515-8f02-8d61e04512b6%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F47ea95da-186e-4515-8f02-8d61e04512b6%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/47ea95da-186e-4515-8f02-8d61e04512b6/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F47ea95da-186e-4515-8f02-8d61e04512b6%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4c71f0j5f0a4",
+     "embedUrl": "https://www.mp4upload.com/embed-4c71f0j5f0a4.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwskzyICmgyLxVu44uMAJ5uHBmn20bF3Jyg6pKrr-n83CU4ElGO5FF0lmW6UQsQ-a_kpJds_MhrOOWfcbHJCzqYjYvO2CRxKFvVgf5xYsGnQW79ya5ATIH5Cny9AnDL3xNNk7o",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwskzyICmgyLxVu44uMAJ5uHBmn20bF3Jyg6pKrr-n83CU4ElGO5FF0lmW6UQsQ-a_kpJds_MhrOOWfcbHJCzqYjYvO2CRxKFvVgf5xYsGnQW79ya5ATIH5Cny9AnDL3xNNk7o"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Dewa Saiyan",
+   "duration": "24m",
+   "synopsis": "Karena masalah sepele, Beerus memutuskan untuk menghancurkan Bumi. Dalam situasi putus asa ini, Goku menyarankan untuk bertanya kepada Shenron tentang \"Dewa Super Saiyan\" yang dicari Beerus. Mungkinkah menciptakan prajurit ini, yang dianggap sebagai dewa mitos?!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ul49AO72NaVyBag1wGrKDLADkLT.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcec28a88-dd0a-472b-8842-1cde2a1fce19%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcec28a88-dd0a-472b-8842-1cde2a1fce19%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/cec28a88-dd0a-472b-8842-1cde2a1fce19/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcec28a88-dd0a-472b-8842-1cde2a1fce19%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/uhg8n6hgjh12",
+     "embedUrl": "https://www.mp4upload.com/embed-uhg8n6hgjh12.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzzCHl-KHv8y6G4iG2fFLeFceP1NI_tJRlT23to8VTt2nmzD5g7tQe64px-5g8fjcK9Tq4zX48DLiouQ711LpDk-yKIrzqhg2Oq-OefS82zkUIxkID7jUnOx93F4KQaLtnNUUzW",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzzCHl-KHv8y6G4iG2fFLeFceP1NI_tJRlT23to8VTt2nmzD5g7tQe64px-5g8fjcK9Tq4zX48DLiouQ711LpDk-yKIrzqhg2Oq-OefS82zkUIxkID7jUnOx93F4KQaLtnNUUzW"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Dewa Kehancuran dan Son Goku",
+   "duration": "24m",
+   "synopsis": "Dengan bantuan semua orang, Goku berubah menjadi \"Dewa Super Saiyan\"! Dengan nasib Bumi yang dipertaruhkan, pertempuran sengit antara Goku dengan kekuatan dewanya yang tidak diketahui dan Dewa Penghancur Beerus dimulai!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/k03YIUb6yTqCgA2YT0G2PP6w9oN.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19277ba2-9ae2-45f7-a190-9ca9b5ded960%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19277ba2-9ae2-45f7-a190-9ca9b5ded960%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/19277ba2-9ae2-45f7-a190-9ca9b5ded960/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19277ba2-9ae2-45f7-a190-9ca9b5ded960%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/0Ql-adCZB",
+     "embedUrl": "https://player.abyssplayer.com/0Ql-adCZB"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wi5luwtp446k",
+     "embedUrl": "https://www.mp4upload.com/embed-wi5luwtp446k.html"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Pertempuran Para Dewa",
+   "duration": "24m",
+   "synopsis": "Dalam \"Pertempuran Para Dewa\" antara Dewa Super Saiyan dan Dewa Penghancur, Goku kehilangan kekuatan dewanya. Melawan Beerus dan kekuatannya yang luar biasa, Goku menghadapi bahaya besar! Bagaimana pertarungan terakhir mengenai nasib Bumi ini akan berakhir...?!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/HRUpfmOQxRyJKKjFQQ2OI8piJp.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb0bdaf31-96cc-4433-80f6-ff820501c40b%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb0bdaf31-96cc-4433-80f6-ff820501c40b%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/b0bdaf31-96cc-4433-80f6-ff820501c40b/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb0bdaf31-96cc-4433-80f6-ff820501c40b%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/NTTQ-7YRW",
+     "embedUrl": "https://player.abyssplayer.com/NTTQ-7YRW"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/f80i7s928df9",
+     "embedUrl": "https://www.mp4upload.com/embed-f80i7s928df9.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwXAhR4RDFQo1s8kjx7yV0sh9iY7kYFc29R0U_SsjPoYBnV4hjLzKsL565qt2vCqg79dHWYRxrOeuMfixStVSjAgt0WIXkC3y7Icbhz96cvCTwmX131qGA8dse1acrJA91MJk4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwXAhR4RDFQo1s8kjx7yV0sh9iY7kYFc29R0U_SsjPoYBnV4hjLzKsL565qt2vCqg79dHWYRxrOeuMfixStVSjAgt0WIXkC3y7Icbhz96cvCTwmX131qGA8dse1acrJA91MJk4"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Kebangkitan 'F'",
+   "duration": "24m",
+   "synopsis": "Meskipun Bumi terhindar dari kehancuran Beerus berkat upaya Goku, ancaman baru mendekat...! Sisa-sisa Pasukan Frieza pergi ke Bumi untuk mencari Bola Naga dengan satu tujuan... untuk membangkitkan Frieza!",
+   "thumbnail": "https://image.tmdb.org/t/p/original/mtod3o0LMacYe8qUYYjWRsRN0Bl.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdfa12e9d-b4fc-45ef-a40f-5a832259e812%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdfa12e9d-b4fc-45ef-a40f-5a832259e812%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/dfa12e9d-b4fc-45ef-a40f-5a832259e812/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdfa12e9d-b4fc-45ef-a40f-5a832259e812%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/Byht6dkLV",
+     "embedUrl": "https://player.abyssplayer.com/Byht6dkLV"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/yckeufwp4xqz",
+     "embedUrl": "https://www.mp4upload.com/embed-yckeufwp4xqz.html"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "8 Dragon Ball Super: Beerus Episode 8 Subtitle Indonesia Sub November 29, 2026",
+   "duration": "24m",
+   "synopsis": "Dragon Ball Super: Beerus — 8 Dragon Ball Super: Beerus Episode 8 Subtitle Indonesia Sub November 29, 2026",
+   "thumbnail": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376950-7354-159991.jpg",
+   "url": "https://www.mp4upload.com/embed-9b4gpnx0nrq9.html",
+   "embedUrl": "https://www.mp4upload.com/embed-9b4gpnx0nrq9.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9b4gpnx0nrq9",
+     "embedUrl": "https://www.mp4upload.com/embed-9b4gpnx0nrq9.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "9 Dragon Ball Super: Beerus Episode 9 Subtitle Indonesia Sub December 6, 2026",
+   "duration": "24m",
+   "synopsis": "Dragon Ball Super: Beerus — 9 Dragon Ball Super: Beerus Episode 9 Subtitle Indonesia Sub December 6, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/655/1639893.jpg",
+   "url": "https://www.mp4upload.com/embed-juzu71jrixxe.html",
+   "embedUrl": "https://www.mp4upload.com/embed-juzu71jrixxe.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/juzu71jrixxe",
+     "embedUrl": "https://www.mp4upload.com/embed-juzu71jrixxe.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "New Episode Episode 10",
+   "duration": "24m",
+   "synopsis": "Dragon Ball Super: Beerus — New Episode Episode 10",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644758.jpg",
+   "url": "https://www.mp4upload.com/embed-hfc0w3rywu9s.html",
+   "embedUrl": "https://www.mp4upload.com/embed-hfc0w3rywu9s.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hfc0w3rywu9s",
+     "embedUrl": "https://www.mp4upload.com/embed-hfc0w3rywu9s.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "11 Dragon Ball Super: Beerus Episode 11 Subtitle Indonesia Sub December 20, 2026",
+   "duration": "24m",
+   "synopsis": "Dragon Ball Super: Beerus — 11 Dragon Ball Super: Beerus Episode 11 Subtitle Indonesia Sub December 20, 2026",
+   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
+   "url": "https://www.mp4upload.com/embed-5nsyncjls3dt.html",
+   "embedUrl": "https://www.mp4upload.com/embed-5nsyncjls3dt.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5nsyncjls3dt",
+     "embedUrl": "https://www.mp4upload.com/embed-5nsyncjls3dt.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyvslYX4cWPlYxwAkiCRmX2x4OXpCNlPNh3yN24ctwMtjsAHJ_qvcUuLHDCmD-HmpkK8XTN_Z5JKGstY7KKuoovNC9UgBe95AD5laLqXIUaDFg8JBPJM2LfY1EyHb2omQqAACBX",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyvslYX4cWPlYxwAkiCRmX2x4OXpCNlPNh3yN24ctwMtjsAHJ_qvcUuLHDCmD-HmpkK8XTN_Z5JKGstY7KKuoovNC9UgBe95AD5laLqXIUaDFg8JBPJM2LfY1EyHb2omQqAACBX"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "12 Dragon Ball Super: Beerus Episode 12 Subtitle Indonesia Sub December 27, 2026",
+   "duration": "24m",
+   "synopsis": "Dragon Ball Super: Beerus — 12 Dragon Ball Super: Beerus Episode 12 Subtitle Indonesia Sub December 27, 2026",
+   "thumbnail": "https://a4.mp4upload.com/i/03213/13wmux3knnl8.jpg",
+   "url": "https://www.mp4upload.com/embed-13wmux3knnl8.html",
+   "embedUrl": "https://www.mp4upload.com/embed-13wmux3knnl8.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/13wmux3knnl8",
+     "embedUrl": "https://www.mp4upload.com/embed-13wmux3knnl8.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dywOzbZ3NolYc9KH4CZ5rmov6xRk1rD1DhbbDmKwn5KEvdw1IP8kh0UkaO06eNgRJBTkQ4jSkB8g8a-Rxi4OP6c1aZuUmuzHoZu_pzgPV_vRL70-9q98pf1X0u4F2Rrq408Ra3R",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dywOzbZ3NolYc9KH4CZ5rmov6xRk1rD1DhbbDmKwn5KEvdw1IP8kh0UkaO06eNgRJBTkQ4jSkB8g8a-Rxi4OP6c1aZuUmuzHoZu_pzgPV_vRL70-9q98pf1X0u4F2Rrq408Ra3R"
+    }
+   ]
+  }
+ ],
+ "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
+ "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206814-ARuwrZJAGONN.jpg",
+ "anilistId": 206814,
+ "malId": 63367
 }

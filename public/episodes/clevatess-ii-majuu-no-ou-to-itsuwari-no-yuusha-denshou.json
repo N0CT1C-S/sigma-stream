@@ -569,7 +569,7 @@
    "title": "Kembalinya Raja",
    "duration": "23m",
    "synopsis": "Pertarungan Alicia dengan Drel berakhir saat Clevatess mempertanyakan apa yang telah dilakukannya.",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/b280af36-afec-4e5f-b9b0-0bc2e91b790a/thumbnail.jpg",
+   "thumbnail": "/thumbs/clevatess-ii-majuu-no-ou-to-itsuwari-no-yuusha-denshou/ep-12.jpg",
    "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb280af36-afec-4e5f-b9b0-0bc2e91b790a%2Fplaylist.m3u8",
    "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb280af36-afec-4e5f-b9b0-0bc2e91b790a%2Fplaylist.m3u8",
    "servers": [
@@ -620,7 +620,7 @@
    "title": "Tamat",
    "duration": "24m",
    "synopsis": "Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou — Clevatess Season 2 Episode 13 (End) Subtitle Indonesia",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/b96a7855-3b29-4484-a6f7-8fec36adf295/thumbnail.jpg",
+   "thumbnail": "/thumbs/clevatess-ii-majuu-no-ou-to-itsuwari-no-yuusha-denshou/ep-13.jpg",
    "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb96a7855-3b29-4484-a6f7-8fec36adf295%2Fplaylist.m3u8",
    "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb96a7855-3b29-4484-a6f7-8fec36adf295%2Fplaylist.m3u8",
    "servers": [
@@ -666,5 +666,9 @@
     }
    ]
   }
- ]
+ ],
+ "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198946-IGXmbqBEYRYD.jpg",
+ "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/198946-mtAaOmyKraEE.jpg",
+ "anilistId": 198946,
+ "malId": 62513
 }

@@ -1,379 +1,382 @@
 {
-  "id": "gensou-suikoden",
-  "title": "Gensou Suikoden",
-  "total": 12,
-  "episodes": [
+ "id": "gensou-suikoden",
+ "title": "Gensou Suikoden",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "kampung halaman",
+   "duration": "51m",
+   "synopsis": "Riliu dan Jowy, dua tentara muda dari Kerajaan Dataran Tinggi, diserang di malam hari saat melakukan ekspedisi di pegunungan. Saat melarikan diri, mereka melompat ke air terjun dan tersapu secara terpisah, masing-masing berakhir di wilayah Angkatan Darat Amerika — musuh mereka. Setelah bersatu kembali, keduanya berangkat ke kampung halaman.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/z25wpJFvh20PykW5K1LZoiSLbxs.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8bf963f2-ae04-4cab-867a-9c6269c091e6%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8bf963f2-ae04-4cab-867a-9c6269c091e6%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "kampung halaman",
-      "duration": "51m",
-      "synopsis": "Riliu dan Jowy, dua tentara muda dari Kerajaan Dataran Tinggi, diserang di malam hari saat melakukan ekspedisi di pegunungan. Saat melarikan diri, mereka melompat ke air terjun dan tersapu secara terpisah, masing-masing berakhir di wilayah Angkatan Darat Amerika — musuh mereka. Setelah bersatu kembali, keduanya berangkat ke kampung halaman.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/z25wpJFvh20PykW5K1LZoiSLbxs.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8bf963f2-ae04-4cab-867a-9c6269c091e6%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8bf963f2-ae04-4cab-867a-9c6269c091e6%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/8bf963f2-ae04-4cab-867a-9c6269c091e6/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8bf963f2-ae04-4cab-867a-9c6269c091e6%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rcem4proozoe",
-          "embedUrl": "https://www.mp4upload.com/embed-rcem4proozoe.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dykibDuPzkZmC1A5Hp_hpdm4losg_CLg8wHVfDjjJpdovs_yIsoYN-z_9KHLz0b4vtr9IYS3owfm68XwCHUw-NmvoNIGQISZ9XfLmzKSW1E7ADtRjxsdUv2HkLndsH2pxIRy_C5",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dykibDuPzkZmC1A5Hp_hpdm4losg_CLg8wHVfDjjJpdovs_yIsoYN-z_9KHLz0b4vtr9IYS3owfm68XwCHUw-NmvoNIGQISZ9XfLmzKSW1E7ADtRjxsdUv2HkLndsH2pxIRy_C5"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/8bf963f2-ae04-4cab-867a-9c6269c091e6/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8bf963f2-ae04-4cab-867a-9c6269c091e6%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Pangeran Gila Luca",
-      "duration": "24m",
-      "synopsis": "Tentara Dataran Tinggi, yang dipimpin oleh Luca Blight, mulai bergerak menuju Benteng Tentara Bayaran tempat Riliu dan teman-temannya berlindung. Riliu dan Jowy bertekad untuk bertarung. Setelah membakar Desa Toto, Luca akhirnya mencapai Benteng Mercenary, di mana pertempuran sengit pun terjadi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/sWYHg6T8DWcfYPb0i03DqseXcpU.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa1898b3c-edc3-41b9-97dd-b4deae3ba51a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa1898b3c-edc3-41b9-97dd-b4deae3ba51a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a1898b3c-edc3-41b9-97dd-b4deae3ba51a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa1898b3c-edc3-41b9-97dd-b4deae3ba51a%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/30b5exodt0xl",
-          "embedUrl": "https://www.mp4upload.com/embed-30b5exodt0xl.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw-GPa6-QfYJr-9Ay7cJYls3wxblpj9vrPMVOtwc8iYAb5SagxSQx8k_dcftNhd9kc8dTwrgLe39tuwHY5Y24lSGtyanJM6Ns9hmh4CRidbkVhVCfWaY39WeAU3BruN1TAZ5uze",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw-GPa6-QfYJr-9Ay7cJYls3wxblpj9vrPMVOtwc8iYAb5SagxSQx8k_dcftNhd9kc8dTwrgLe39tuwHY5Y24lSGtyanJM6Ns9hmh4CRidbkVhVCfWaY39WeAU3BruN1TAZ5uze"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rcem4proozoe",
+     "embedUrl": "https://www.mp4upload.com/embed-rcem4proozoe.html"
     },
     {
-      "number": 3,
-      "title": "Rune",
-      "duration": "24m",
-      "synopsis": "Riliu dan teman-temannya melarikan diri dari Benteng Tentara Bayaran dan berangkat ke Muse. Menghabiskan malam di kuil, Riliu dan Jowy menemukan cahaya misterius. Mereka menghidupkan kembali kenangan dari masa lalu dan membawa Rune Sejati masing-masing di tangan kanan mereka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/tXsFAlUp755gtLyUqBlVJiv2I85.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc152d3c8-8a13-41c3-98ae-455f377513fa%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc152d3c8-8a13-41c3-98ae-455f377513fa%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/c152d3c8-8a13-41c3-98ae-455f377513fa/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc152d3c8-8a13-41c3-98ae-455f377513fa%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1xy97aqmshvp",
-          "embedUrl": "https://www.mp4upload.com/embed-1xy97aqmshvp.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzBmzesq9ujwMkwGqanViYvKmt89EXE8Zt374U0GcvIQyo0qz6jYkaQkETM2FpI2YVJdfy3xzBw8J7CI5OKyxO9PsEd6DrRrQ4WeU7RD5aSwI3DzrlwXnoeCPjM63pWsbozwF6j",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzBmzesq9ujwMkwGqanViYvKmt89EXE8Zt374U0GcvIQyo0qz6jYkaQkETM2FpI2YVJdfy3xzBw8J7CI5OKyxO9PsEd6DrRrQ4WeU7RD5aSwI3DzrlwXnoeCPjM63pWsbozwF6j"
-        }
-      ]
-    },
-    {
-      "number": 4,
-      "title": "Titik Balik",
-      "duration": "24m",
-      "synopsis": "Setelah bersatu kembali di Muse, Riliu dan kawan-kawan menyaksikan situasi di Negara-Kota yang jauh dari persatuan. Saat Riliu dan Jowy menyamar untuk menyelidiki kamp Tentara Dataran Tinggi, identitas mereka terungkap, dan tentara Dataran Tinggi melakukan pengejaran.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/z4WnRAjALY7BmJgztgNu2VG50xh.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4444943f-687b-4389-adcf-9bb98c94034a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4444943f-687b-4389-adcf-9bb98c94034a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4444943f-687b-4389-adcf-9bb98c94034a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4444943f-687b-4389-adcf-9bb98c94034a%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ydtquuuy2awk",
-          "embedUrl": "https://www.mp4upload.com/embed-ydtquuuy2awk.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy-ODDr6U8KQBPOTD242VyOqKq7UHsfhNFAOkKN31ueD96FuJRUuTjyPwyuLAuNSDHRRT7s9JLazSVxi0zDX6FsL7vxuT-5oL0D2X8_aagFgJJrKZRNIpB2GApmOxjy1C6Hb5A",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy-ODDr6U8KQBPOTD242VyOqKq7UHsfhNFAOkKN31ueD96FuJRUuTjyPwyuLAuNSDHRRT7s9JLazSVxi0zDX6FsL7vxuT-5oL0D2X8_aagFgJJrKZRNIpB2GApmOxjy1C6Hb5A"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "Cara Berpisah",
-      "duration": "24m",
-      "synopsis": "Setelah ditangkap, Jowy mengetahui bahwa Tentara Dataran Tinggi merencanakan serangan malam terhadap Muse. Bertekad untuk menghentikannya, dia mengajukan proposal kepada Luca. Jowy kembali dengan selamat ke Muse. Riliu, Nanami, dan Pilika sangat senang melihatnya, tapi Jowy tampak gelisah. Riou mau tidak mau bertanya-tanya apa yang mengganggunya. Saat malam tiba, Riliu dan Nanami mengunjungi kantor Anabelle di Balai Kota untuk mendengar tentang Genkaku. Namun ketika mereka membuka pintu, mereka melihat pemandangan yang mengerikan. Pada saat yang sama, Tentara Dataran Tinggi melancarkan serangan mendadak terhadap Muse. Di tengah kekacauan, Riliu dan yang lainnya berusaha menerobos barisan musuh.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/AhSQBcUPmG5AYH0ZaVzLtYQmj4m.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0ebf531d-4809-460c-b2a2-cfe62cb233f5%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0ebf531d-4809-460c-b2a2-cfe62cb233f5%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/0ebf531d-4809-460c-b2a2-cfe62cb233f5/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0ebf531d-4809-460c-b2a2-cfe62cb233f5%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8a7u4il724cg",
-          "embedUrl": "https://www.mp4upload.com/embed-8a7u4il724cg.html"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Ahli Strategi Militer Shu",
-      "duration": "24m",
-      "synopsis": "Setelah melarikan diri dari Muse, Riliu dan teman-temannya berlindung di desa Jendela Utara yang hancur. Untuk mempersiapkan invasi Highland Army yang akan datang, Apple mengusulkan untuk merekrut ahli strategi yang cakap. Mereka berangkat ke kota Radat untuk bertemu Shu, seorang pria yang belajar di bawah bimbingan master yang sama dengan Apple.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/dqkDJ2NkWZUza8wNE91GLYtOyJu.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6605649-06e5-4956-b37b-9dd9525eacb9%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6605649-06e5-4956-b37b-9dd9525eacb9%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/f6605649-06e5-4956-b37b-9dd9525eacb9/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6605649-06e5-4956-b37b-9dd9525eacb9%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/6KWh5-GOz",
-          "embedUrl": "https://player.abyssplayer.com/6KWh5-GOz"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/grei559edz4p",
-          "embedUrl": "https://www.mp4upload.com/embed-grei559edz4p.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx1P1a0oeLRiXYi8bW-HxDnuMUyJeztf9JCfdPEcLhRflrjE_j2xCJLoRXl46vjj5vASiZHWLg86YUszNy-WJ-Fh422cqqLgFCHFthc_HI9GJyCP2bj7qmZzqNFSjVdcrFkK1xU",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx1P1a0oeLRiXYi8bW-HxDnuMUyJeztf9JCfdPEcLhRflrjE_j2xCJLoRXl46vjj5vASiZHWLg86YUszNy-WJ-Fh422cqqLgFCHFthc_HI9GJyCP2bj7qmZzqNFSjVdcrFkK1xU"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Awal",
-      "duration": "24m",
-      "synopsis": "Viktor dan kawan-kawan, bersama dengan ahli strategi Shu, melawan Tentara Dataran Tinggi yang dipimpin oleh Solon Jhee di Kastil Jendela Utara. Saat Tentara Dataran Tinggi menyerang dengan kekuatan yang luar biasa, unit penyergapan yang dipimpin oleh Riliu menyerang dari belakang. Diberdayakan oleh Bright Shield Rune, mereka memaksa Tentara Dataran Tinggi mundur.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/r9QVkdNfCblefWDzK9aEYVsWhGG.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2ff79600-1325-452a-80af-4b8a7343921d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2ff79600-1325-452a-80af-4b8a7343921d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/2ff79600-1325-452a-80af-4b8a7343921d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2ff79600-1325-452a-80af-4b8a7343921d%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/N5apMc8PR",
-          "embedUrl": "https://player.abyssplayer.com/N5apMc8PR"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1pc2jr2zecxg",
-          "embedUrl": "https://www.mp4upload.com/embed-1pc2jr2zecxg.html"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Dua Sungai (1)",
-      "duration": "24m",
-      "synopsis": "Setelah kunjungan Fitcher ke Kastil Dunan, Riliu dan rekan-rekannya menuju ke Kota Dua Sungai, tempat tiga ras hidup berdampingan. Di sana, mereka berharap bisa menjalin aliansi dengan kota.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qorvpMbttYe0j8QkIhvANMpMGNz.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F53a295d3-9da5-49c4-ae6b-f138d3fa5f19%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F53a295d3-9da5-49c4-ae6b-f138d3fa5f19%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/53a295d3-9da5-49c4-ae6b-f138d3fa5f19/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F53a295d3-9da5-49c4-ae6b-f138d3fa5f19%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/AfJ5Gy4eU",
-          "embedUrl": "https://player.abyssplayer.com/AfJ5Gy4eU"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/knowomn56te7",
-          "embedUrl": "https://www.mp4upload.com/embed-knowomn56te7.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "9 Gensou Suikoden Episode 9 Subtitle Indonesia Sub December 1, 2026",
-      "duration": "24m",
-      "synopsis": "Gensou Suikoden — 9 Gensou Suikoden Episode 9 Subtitle Indonesia Sub December 1, 2026",
-      "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376717-1286-160352.jpg",
-      "url": "https://www.mp4upload.com/embed-eng0xhmoq28j.html",
-      "embedUrl": "https://www.mp4upload.com/embed-eng0xhmoq28j.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/eng0xhmoq28j",
-          "embedUrl": "https://www.mp4upload.com/embed-eng0xhmoq28j.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyuuX5BRNij1qOEITPdoeCm18NdR_pqsJlvgP1WxQMqNMdwwQP9zIx2x-iY7OJ0m7-d9JlPwbR0-LtD9-7Gijf5DLRzZ3UOkjT89-VQ6vAPr4VMF7C6qhGM3TobU0i9F_RAqV0",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyuuX5BRNij1qOEITPdoeCm18NdR_pqsJlvgP1WxQMqNMdwwQP9zIx2x-iY7OJ0m7-d9JlPwbR0-LtD9-7Gijf5DLRzZ3UOkjT89-VQ6vAPr4VMF7C6qhGM3TobU0i9F_RAqV0"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "10 Gensou Suikoden Episode 10 Subtitle Indonesia Sub December 8, 2026",
-      "duration": "24m",
-      "synopsis": "Gensou Suikoden — 10 Gensou Suikoden Episode 10 Subtitle Indonesia Sub December 8, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641626.jpg",
-      "url": "https://www.mp4upload.com/embed-6ce0jxkb7f7a.html",
-      "embedUrl": "https://www.mp4upload.com/embed-6ce0jxkb7f7a.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6ce0jxkb7f7a",
-          "embedUrl": "https://www.mp4upload.com/embed-6ce0jxkb7f7a.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "New Episode Episode 11",
-      "duration": "24m",
-      "synopsis": "Gensou Suikoden — New Episode Episode 11",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/658/1645459.jpg",
-      "url": "https://www.mp4upload.com/embed-oq2rjmw0i79z.html",
-      "embedUrl": "https://www.mp4upload.com/embed-oq2rjmw0i79z.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/oq2rjmw0i79z",
-          "embedUrl": "https://www.mp4upload.com/embed-oq2rjmw0i79z.html"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "12 Gensou Suikoden Episode 12 Subtitle Indonesia Sub December 22, 2026",
-      "duration": "24m",
-      "synopsis": "Gensou Suikoden — 12 Gensou Suikoden Episode 12 Subtitle Indonesia Sub December 22, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187316-jucYCojVTjSY.jpg",
-      "url": "https://www.mp4upload.com/embed-gcb5u1jw1lr6.html",
-      "embedUrl": "https://www.mp4upload.com/embed-gcb5u1jw1lr6.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gcb5u1jw1lr6",
-          "embedUrl": "https://www.mp4upload.com/embed-gcb5u1jw1lr6.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwmPSlLXnYENrRtrknIiVo8HiEbbsBW4O10PezMtk0q7ZhQwv7RJ_oymCo-Mq53svJSleGjmYP49qJng8nizWQ-Xgf1ppckWj8DiI1lAT8szXk3VkoNOAu6dXzrYaqt30E4zSM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwmPSlLXnYENrRtrknIiVo8HiEbbsBW4O10PezMtk0q7ZhQwv7RJ_oymCo-Mq53svJSleGjmYP49qJng8nizWQ-Xgf1ppckWj8DiI1lAT8szXk3VkoNOAu6dXzrYaqt30E4zSM"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dykibDuPzkZmC1A5Hp_hpdm4losg_CLg8wHVfDjjJpdovs_yIsoYN-z_9KHLz0b4vtr9IYS3owfm68XwCHUw-NmvoNIGQISZ9XfLmzKSW1E7ADtRjxsdUv2HkLndsH2pxIRy_C5",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dykibDuPzkZmC1A5Hp_hpdm4losg_CLg8wHVfDjjJpdovs_yIsoYN-z_9KHLz0b4vtr9IYS3owfm68XwCHUw-NmvoNIGQISZ9XfLmzKSW1E7ADtRjxsdUv2HkLndsH2pxIRy_C5"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Pangeran Gila Luca",
+   "duration": "24m",
+   "synopsis": "Tentara Dataran Tinggi, yang dipimpin oleh Luca Blight, mulai bergerak menuju Benteng Tentara Bayaran tempat Riliu dan teman-temannya berlindung. Riliu dan Jowy bertekad untuk bertarung. Setelah membakar Desa Toto, Luca akhirnya mencapai Benteng Mercenary, di mana pertempuran sengit pun terjadi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/sWYHg6T8DWcfYPb0i03DqseXcpU.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa1898b3c-edc3-41b9-97dd-b4deae3ba51a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa1898b3c-edc3-41b9-97dd-b4deae3ba51a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a1898b3c-edc3-41b9-97dd-b4deae3ba51a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa1898b3c-edc3-41b9-97dd-b4deae3ba51a%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/30b5exodt0xl",
+     "embedUrl": "https://www.mp4upload.com/embed-30b5exodt0xl.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw-GPa6-QfYJr-9Ay7cJYls3wxblpj9vrPMVOtwc8iYAb5SagxSQx8k_dcftNhd9kc8dTwrgLe39tuwHY5Y24lSGtyanJM6Ns9hmh4CRidbkVhVCfWaY39WeAU3BruN1TAZ5uze",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw-GPa6-QfYJr-9Ay7cJYls3wxblpj9vrPMVOtwc8iYAb5SagxSQx8k_dcftNhd9kc8dTwrgLe39tuwHY5Y24lSGtyanJM6Ns9hmh4CRidbkVhVCfWaY39WeAU3BruN1TAZ5uze"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Rune",
+   "duration": "24m",
+   "synopsis": "Riliu dan teman-temannya melarikan diri dari Benteng Tentara Bayaran dan berangkat ke Muse. Menghabiskan malam di kuil, Riliu dan Jowy menemukan cahaya misterius. Mereka menghidupkan kembali kenangan dari masa lalu dan membawa Rune Sejati masing-masing di tangan kanan mereka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/tXsFAlUp755gtLyUqBlVJiv2I85.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc152d3c8-8a13-41c3-98ae-455f377513fa%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc152d3c8-8a13-41c3-98ae-455f377513fa%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/c152d3c8-8a13-41c3-98ae-455f377513fa/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc152d3c8-8a13-41c3-98ae-455f377513fa%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1xy97aqmshvp",
+     "embedUrl": "https://www.mp4upload.com/embed-1xy97aqmshvp.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzBmzesq9ujwMkwGqanViYvKmt89EXE8Zt374U0GcvIQyo0qz6jYkaQkETM2FpI2YVJdfy3xzBw8J7CI5OKyxO9PsEd6DrRrQ4WeU7RD5aSwI3DzrlwXnoeCPjM63pWsbozwF6j",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzBmzesq9ujwMkwGqanViYvKmt89EXE8Zt374U0GcvIQyo0qz6jYkaQkETM2FpI2YVJdfy3xzBw8J7CI5OKyxO9PsEd6DrRrQ4WeU7RD5aSwI3DzrlwXnoeCPjM63pWsbozwF6j"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Titik Balik",
+   "duration": "24m",
+   "synopsis": "Setelah bersatu kembali di Muse, Riliu dan kawan-kawan menyaksikan situasi di Negara-Kota yang jauh dari persatuan. Saat Riliu dan Jowy menyamar untuk menyelidiki kamp Tentara Dataran Tinggi, identitas mereka terungkap, dan tentara Dataran Tinggi melakukan pengejaran.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/z4WnRAjALY7BmJgztgNu2VG50xh.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4444943f-687b-4389-adcf-9bb98c94034a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4444943f-687b-4389-adcf-9bb98c94034a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4444943f-687b-4389-adcf-9bb98c94034a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4444943f-687b-4389-adcf-9bb98c94034a%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ydtquuuy2awk",
+     "embedUrl": "https://www.mp4upload.com/embed-ydtquuuy2awk.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy-ODDr6U8KQBPOTD242VyOqKq7UHsfhNFAOkKN31ueD96FuJRUuTjyPwyuLAuNSDHRRT7s9JLazSVxi0zDX6FsL7vxuT-5oL0D2X8_aagFgJJrKZRNIpB2GApmOxjy1C6Hb5A",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy-ODDr6U8KQBPOTD242VyOqKq7UHsfhNFAOkKN31ueD96FuJRUuTjyPwyuLAuNSDHRRT7s9JLazSVxi0zDX6FsL7vxuT-5oL0D2X8_aagFgJJrKZRNIpB2GApmOxjy1C6Hb5A"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Cara Berpisah",
+   "duration": "24m",
+   "synopsis": "Setelah ditangkap, Jowy mengetahui bahwa Tentara Dataran Tinggi merencanakan serangan malam terhadap Muse. Bertekad untuk menghentikannya, dia mengajukan proposal kepada Luca. Jowy kembali dengan selamat ke Muse. Riliu, Nanami, dan Pilika sangat senang melihatnya, tapi Jowy tampak gelisah. Riou mau tidak mau bertanya-tanya apa yang mengganggunya. Saat malam tiba, Riliu dan Nanami mengunjungi kantor Anabelle di Balai Kota untuk mendengar tentang Genkaku. Namun ketika mereka membuka pintu, mereka melihat pemandangan yang mengerikan. Pada saat yang sama, Tentara Dataran Tinggi melancarkan serangan mendadak terhadap Muse. Di tengah kekacauan, Riliu dan yang lainnya berusaha menerobos barisan musuh.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/AhSQBcUPmG5AYH0ZaVzLtYQmj4m.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0ebf531d-4809-460c-b2a2-cfe62cb233f5%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0ebf531d-4809-460c-b2a2-cfe62cb233f5%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/0ebf531d-4809-460c-b2a2-cfe62cb233f5/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0ebf531d-4809-460c-b2a2-cfe62cb233f5%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8a7u4il724cg",
+     "embedUrl": "https://www.mp4upload.com/embed-8a7u4il724cg.html"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Ahli Strategi Militer Shu",
+   "duration": "24m",
+   "synopsis": "Setelah melarikan diri dari Muse, Riliu dan teman-temannya berlindung di desa Jendela Utara yang hancur. Untuk mempersiapkan invasi Highland Army yang akan datang, Apple mengusulkan untuk merekrut ahli strategi yang cakap. Mereka berangkat ke kota Radat untuk bertemu Shu, seorang pria yang belajar di bawah bimbingan master yang sama dengan Apple.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/dqkDJ2NkWZUza8wNE91GLYtOyJu.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6605649-06e5-4956-b37b-9dd9525eacb9%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6605649-06e5-4956-b37b-9dd9525eacb9%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/f6605649-06e5-4956-b37b-9dd9525eacb9/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff6605649-06e5-4956-b37b-9dd9525eacb9%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/6KWh5-GOz",
+     "embedUrl": "https://player.abyssplayer.com/6KWh5-GOz"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/grei559edz4p",
+     "embedUrl": "https://www.mp4upload.com/embed-grei559edz4p.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx1P1a0oeLRiXYi8bW-HxDnuMUyJeztf9JCfdPEcLhRflrjE_j2xCJLoRXl46vjj5vASiZHWLg86YUszNy-WJ-Fh422cqqLgFCHFthc_HI9GJyCP2bj7qmZzqNFSjVdcrFkK1xU",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx1P1a0oeLRiXYi8bW-HxDnuMUyJeztf9JCfdPEcLhRflrjE_j2xCJLoRXl46vjj5vASiZHWLg86YUszNy-WJ-Fh422cqqLgFCHFthc_HI9GJyCP2bj7qmZzqNFSjVdcrFkK1xU"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Awal",
+   "duration": "24m",
+   "synopsis": "Viktor dan kawan-kawan, bersama dengan ahli strategi Shu, melawan Tentara Dataran Tinggi yang dipimpin oleh Solon Jhee di Kastil Jendela Utara. Saat Tentara Dataran Tinggi menyerang dengan kekuatan yang luar biasa, unit penyergapan yang dipimpin oleh Riliu menyerang dari belakang. Diberdayakan oleh Bright Shield Rune, mereka memaksa Tentara Dataran Tinggi mundur.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/r9QVkdNfCblefWDzK9aEYVsWhGG.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2ff79600-1325-452a-80af-4b8a7343921d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2ff79600-1325-452a-80af-4b8a7343921d%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/2ff79600-1325-452a-80af-4b8a7343921d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2ff79600-1325-452a-80af-4b8a7343921d%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/N5apMc8PR",
+     "embedUrl": "https://player.abyssplayer.com/N5apMc8PR"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1pc2jr2zecxg",
+     "embedUrl": "https://www.mp4upload.com/embed-1pc2jr2zecxg.html"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Dua Sungai (1)",
+   "duration": "24m",
+   "synopsis": "Setelah kunjungan Fitcher ke Kastil Dunan, Riliu dan rekan-rekannya menuju ke Kota Dua Sungai, tempat tiga ras hidup berdampingan. Di sana, mereka berharap bisa menjalin aliansi dengan kota.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qorvpMbttYe0j8QkIhvANMpMGNz.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F53a295d3-9da5-49c4-ae6b-f138d3fa5f19%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F53a295d3-9da5-49c4-ae6b-f138d3fa5f19%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/53a295d3-9da5-49c4-ae6b-f138d3fa5f19/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F53a295d3-9da5-49c4-ae6b-f138d3fa5f19%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/AfJ5Gy4eU",
+     "embedUrl": "https://player.abyssplayer.com/AfJ5Gy4eU"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/knowomn56te7",
+     "embedUrl": "https://www.mp4upload.com/embed-knowomn56te7.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "9 Gensou Suikoden Episode 9 Subtitle Indonesia Sub December 1, 2026",
+   "duration": "24m",
+   "synopsis": "Gensou Suikoden — 9 Gensou Suikoden Episode 9 Subtitle Indonesia Sub December 1, 2026",
+   "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376717-1286-160352.jpg",
+   "url": "https://www.mp4upload.com/embed-eng0xhmoq28j.html",
+   "embedUrl": "https://www.mp4upload.com/embed-eng0xhmoq28j.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/eng0xhmoq28j",
+     "embedUrl": "https://www.mp4upload.com/embed-eng0xhmoq28j.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyuuX5BRNij1qOEITPdoeCm18NdR_pqsJlvgP1WxQMqNMdwwQP9zIx2x-iY7OJ0m7-d9JlPwbR0-LtD9-7Gijf5DLRzZ3UOkjT89-VQ6vAPr4VMF7C6qhGM3TobU0i9F_RAqV0",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyuuX5BRNij1qOEITPdoeCm18NdR_pqsJlvgP1WxQMqNMdwwQP9zIx2x-iY7OJ0m7-d9JlPwbR0-LtD9-7Gijf5DLRzZ3UOkjT89-VQ6vAPr4VMF7C6qhGM3TobU0i9F_RAqV0"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "10 Gensou Suikoden Episode 10 Subtitle Indonesia Sub December 8, 2026",
+   "duration": "24m",
+   "synopsis": "Gensou Suikoden — 10 Gensou Suikoden Episode 10 Subtitle Indonesia Sub December 8, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641626.jpg",
+   "url": "https://www.mp4upload.com/embed-6ce0jxkb7f7a.html",
+   "embedUrl": "https://www.mp4upload.com/embed-6ce0jxkb7f7a.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/6ce0jxkb7f7a",
+     "embedUrl": "https://www.mp4upload.com/embed-6ce0jxkb7f7a.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "New Episode Episode 11",
+   "duration": "24m",
+   "synopsis": "Gensou Suikoden — New Episode Episode 11",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/658/1645459.jpg",
+   "url": "https://www.mp4upload.com/embed-oq2rjmw0i79z.html",
+   "embedUrl": "https://www.mp4upload.com/embed-oq2rjmw0i79z.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/oq2rjmw0i79z",
+     "embedUrl": "https://www.mp4upload.com/embed-oq2rjmw0i79z.html"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "12 Gensou Suikoden Episode 12 Subtitle Indonesia Sub December 22, 2026",
+   "duration": "24m",
+   "synopsis": "Gensou Suikoden — 12 Gensou Suikoden Episode 12 Subtitle Indonesia Sub December 22, 2026",
+   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187316-jucYCojVTjSY.jpg",
+   "url": "https://www.mp4upload.com/embed-gcb5u1jw1lr6.html",
+   "embedUrl": "https://www.mp4upload.com/embed-gcb5u1jw1lr6.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gcb5u1jw1lr6",
+     "embedUrl": "https://www.mp4upload.com/embed-gcb5u1jw1lr6.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwmPSlLXnYENrRtrknIiVo8HiEbbsBW4O10PezMtk0q7ZhQwv7RJ_oymCo-Mq53svJSleGjmYP49qJng8nizWQ-Xgf1ppckWj8DiI1lAT8szXk3VkoNOAu6dXzrYaqt30E4zSM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwmPSlLXnYENrRtrknIiVo8HiEbbsBW4O10PezMtk0q7ZhQwv7RJ_oymCo-Mq53svJSleGjmYP49qJng8nizWQ-Xgf1ppckWj8DiI1lAT8szXk3VkoNOAu6dXzrYaqt30E4zSM"
+    }
+   ]
+  }
+ ],
+ "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187316-jucYCojVTjSY.jpg",
+ "anilistId": 187316,
+ "malId": 61140
 }

@@ -1,587 +1,590 @@
 {
-  "id": "tensei-goblin-dakedo-shitsumon-aru",
-  "title": "Tensei Goblin dakedo Shitsumon Aru",
-  "total": 12,
-  "episodes": [
+ "id": "tensei-goblin-dakedo-shitsumon-aru",
+ "title": "Tensei Goblin dakedo Shitsumon Aru",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Jadi Apa Salahnya Terlahir Kembali sebagai Goblin?",
+   "duration": "24m",
+   "synopsis": "Setelah bereinkarnasi di dunia lain sebagai goblin belaka, keterampilan Akira dari kehidupan sebelumnya sangat berguna baginya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/gIPj1uS5N2v6dzPRRSe4Mfz9VhJ.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2203b6f3-9217-4144-b9dc-7ef8cd0cc3d1%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2203b6f3-9217-4144-b9dc-7ef8cd0cc3d1%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Jadi Apa Salahnya Terlahir Kembali sebagai Goblin?",
-      "duration": "24m",
-      "synopsis": "Setelah bereinkarnasi di dunia lain sebagai goblin belaka, keterampilan Akira dari kehidupan sebelumnya sangat berguna baginya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/gIPj1uS5N2v6dzPRRSe4Mfz9VhJ.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2203b6f3-9217-4144-b9dc-7ef8cd0cc3d1%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2203b6f3-9217-4144-b9dc-7ef8cd0cc3d1%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/2203b6f3-9217-4144-b9dc-7ef8cd0cc3d1/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2203b6f3-9217-4144-b9dc-7ef8cd0cc3d1%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hu936ftbzvbw",
-          "embedUrl": "https://www.mp4upload.com/embed-hu936ftbzvbw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/o58lf8uphn9t",
-          "embedUrl": "https://www.mp4upload.com/embed-o58lf8uphn9t.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n85v3y0gw2ku",
-          "embedUrl": "https://www.mp4upload.com/embed-n85v3y0gw2ku.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyzzptCUICJmzpKDgehkZpOhHxZH9MYQq2jpFcuWKQu8gu0bHNoYqONemNm83oLx3WfSh9Pa2EM-AWOdoqWSVLPBS-u6CnEySKhiNoufx8iI_9rKAVqWiqe2Qnuu9adlDRjjhM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyzzptCUICJmzpKDgehkZpOhHxZH9MYQq2jpFcuWKQu8gu0bHNoYqONemNm83oLx3WfSh9Pa2EM-AWOdoqWSVLPBS-u6CnEySKhiNoufx8iI_9rKAVqWiqe2Qnuu9adlDRjjhM"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/2203b6f3-9217-4144-b9dc-7ef8cd0cc3d1/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F2203b6f3-9217-4144-b9dc-7ef8cd0cc3d1%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Jadi Apa Salahnya Bertemu Rubah Tua yang Licik?",
-      "duration": "24m",
-      "synopsis": "Penghitungan perbatasan setempat ternyata di luar dugaan saat Akira berunding dengannya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/uBevjBmO6B4JGkPaxuVBY8Svvn5.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49f9d1e7-6cbd-48fd-9ecd-f0f42b2a3fa5%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49f9d1e7-6cbd-48fd-9ecd-f0f42b2a3fa5%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/49f9d1e7-6cbd-48fd-9ecd-f0f42b2a3fa5/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49f9d1e7-6cbd-48fd-9ecd-f0f42b2a3fa5%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8r7cfd1wctlh",
-          "embedUrl": "https://www.mp4upload.com/embed-8r7cfd1wctlh.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/65pgd23lblon",
-          "embedUrl": "https://www.mp4upload.com/embed-65pgd23lblon.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/cavtldfcl5kc",
-          "embedUrl": "https://www.mp4upload.com/embed-cavtldfcl5kc.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwKZzynzf9W6QMvQ5fu2H7e08SCEnaM1y2pH5n906eeXsHLEr53CRUU4cZWSIP1GDVG77FSGqEkp7iCqzW1QEbNot8cK-g34ktcmZC1dkDqUoyFmq-rIkVYggA_aWGtnqWJJKJv",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwKZzynzf9W6QMvQ5fu2H7e08SCEnaM1y2pH5n906eeXsHLEr53CRUU4cZWSIP1GDVG77FSGqEkp7iCqzW1QEbNot8cK-g34ktcmZC1dkDqUoyFmq-rIkVYggA_aWGtnqWJJKJv"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hu936ftbzvbw",
+     "embedUrl": "https://www.mp4upload.com/embed-hu936ftbzvbw.html"
     },
     {
-      "number": 3,
-      "title": "Lalu Apa Salahnya Bernegosiasi dengan Manusia?",
-      "duration": "24m",
-      "synopsis": "Para goblin semakin kuat, jadi Akira berusaha meningkatkan opini publik tentang mereka di antara manusia.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/eRGxK6qSOx6QvNLDCyCiOlzK0uR.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F12769228-fd74-4a11-a369-f5d8df6efd4b%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F12769228-fd74-4a11-a369-f5d8df6efd4b%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/12769228-fd74-4a11-a369-f5d8df6efd4b/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F12769228-fd74-4a11-a369-f5d8df6efd4b%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1srq4l8plxmn",
-          "embedUrl": "https://www.mp4upload.com/embed-1srq4l8plxmn.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/0ph4eqgya8pq",
-          "embedUrl": "https://www.mp4upload.com/embed-0ph4eqgya8pq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/oibd4uvesm07",
-          "embedUrl": "https://www.mp4upload.com/embed-oibd4uvesm07.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzvxed5cUfFT27cQqaRm3JJMY3y4C0mKcKdsvhkoX5Ohs6OIG_jfYdap9I87Sji8Me9ObZkXMsQfDlY6Iuza2RtsUza1TpSg2NW-iPh3vKjakfXwzXQXAifEexExLAJdmOikZg",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzvxed5cUfFT27cQqaRm3JJMY3y4C0mKcKdsvhkoX5Ohs6OIG_jfYdap9I87Sji8Me9ObZkXMsQfDlY6Iuza2RtsUza1TpSg2NW-iPh3vKjakfXwzXQXAifEexExLAJdmOikZg"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/o58lf8uphn9t",
+     "embedUrl": "https://www.mp4upload.com/embed-o58lf8uphn9t.html"
     },
     {
-      "number": 4,
-      "title": "Lalu Apa Salahnya Menjadi Sasaran Pembunuhan?",
-      "duration": "24m",
-      "synopsis": "Berbagai upaya dalam hidup Akira mendorongnya untuk mencapai pemahaman baru dengan Karen dan Simon.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/d1m5fWmG3LFopJ17sEaEZ7ob4Eo.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbfcf05ba-5ff0-4b6f-b6e6-2176de1e36ef%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbfcf05ba-5ff0-4b6f-b6e6-2176de1e36ef%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/bfcf05ba-5ff0-4b6f-b6e6-2176de1e36ef/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbfcf05ba-5ff0-4b6f-b6e6-2176de1e36ef%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4jdlt80646v5",
-          "embedUrl": "https://www.mp4upload.com/embed-4jdlt80646v5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/18nl8plo07hy",
-          "embedUrl": "https://www.mp4upload.com/embed-18nl8plo07hy.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qhnxhnhtwqbh",
-          "embedUrl": "https://www.mp4upload.com/embed-qhnxhnhtwqbh.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzIvcJEeHJA5KbVV7w8h4BhHmEBnFQc5aHwmrsDdFMvutmP-f_l29QF1NJOBCG4XpmpIb4G7WU5qabojTfqpD6qf16sHy0H3r28SAvQU7Zq8qSt6YIcg0EeHshJLtNEGlvqcg",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzIvcJEeHJA5KbVV7w8h4BhHmEBnFQc5aHwmrsDdFMvutmP-f_l29QF1NJOBCG4XpmpIb4G7WU5qabojTfqpD6qf16sHy0H3r28SAvQU7Zq8qSt6YIcg0EeHshJLtNEGlvqcg"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n85v3y0gw2ku",
+     "embedUrl": "https://www.mp4upload.com/embed-n85v3y0gw2ku.html"
     },
     {
-      "number": 5,
-      "title": "Jadi Apa Salahnya Tidak Disukai Remaja Elf?",
-      "duration": "24m",
-      "synopsis": "Ketika Eunomia cemburu pada adiknya Diké yang memberikan perhatian pada Akira, akankah ada yang membujuknya untuk melakukan hal sebaliknya?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/2QzgR4RmFIJ8mVmxk7PiMZUhLJg.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcb4a8f6e-fb7a-4a11-9aca-109ba14934cb%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcb4a8f6e-fb7a-4a11-9aca-109ba14934cb%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/cb4a8f6e-fb7a-4a11-9aca-109ba14934cb/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcb4a8f6e-fb7a-4a11-9aca-109ba14934cb%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mq883cqjcytg",
-          "embedUrl": "https://www.mp4upload.com/embed-mq883cqjcytg.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/us2dkujfn8gl",
-          "embedUrl": "https://www.mp4upload.com/embed-us2dkujfn8gl.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/iihz1ajnx5u5",
-          "embedUrl": "https://www.mp4upload.com/embed-iihz1ajnx5u5.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy77esRxD3zo7fhuUhkpX4z9DKQelRc4-hVhsjRmsStPGGH4gRNmvI73hXmHLfePwF0msH09etYNlU-IhmIdundZrspDtkVp1meqZkQXCkKlgSLteuTr53MmehQLpnCc_y6q-w",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy77esRxD3zo7fhuUhkpX4z9DKQelRc4-hVhsjRmsStPGGH4gRNmvI73hXmHLfePwF0msH09etYNlU-IhmIdundZrspDtkVp1meqZkQXCkKlgSLteuTr53MmehQLpnCc_y6q-w"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Jadi Apa Salahnya Mengobarkan Perang Lemari Pakaian?",
-      "duration": "24m",
-      "synopsis": "Echigoya diserang oleh manusia dengan dendam goblin, dan Akira merespons dengan menggunakan tindakan drastis.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/HW5bBtvWQO3cpKyjYLqVSOL8N5.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b73372b-fcf2-474c-9dcb-188e21b4f616%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b73372b-fcf2-474c-9dcb-188e21b4f616%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/6b73372b-fcf2-474c-9dcb-188e21b4f616/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b73372b-fcf2-474c-9dcb-188e21b4f616%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/mu49z8e619hk",
-          "embedUrl": "https://www.mp4upload.com/embed-mu49z8e619hk.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tlmie2olsyh3",
-          "embedUrl": "https://www.mp4upload.com/embed-tlmie2olsyh3.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qg8c8qxzxbh4",
-          "embedUrl": "https://www.mp4upload.com/embed-qg8c8qxzxbh4.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxV2WawwVafDO1z_gkEsCPHz8-8unnW2lh33987GU009tQbKnwKfap6BfDcK2X0Z9TPNXRzkU5Y-JuILuuHf0QKlCz-qt0v_1ORtJw4wp8J9VSJdaDT31zWnc2rc185dau9wyp3",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxV2WawwVafDO1z_gkEsCPHz8-8unnW2lh33987GU009tQbKnwKfap6BfDcK2X0Z9TPNXRzkU5Y-JuILuuHf0QKlCz-qt0v_1ORtJw4wp8J9VSJdaDT31zWnc2rc185dau9wyp3"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "So What's Wrong with Making Friends with a Dragon?",
-      "duration": "24m",
-      "synopsis": "The dragon Izyz comes calling, and Akira decides to alter his methods of influencing goblin evolution.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/wvHn7S3qds80ITx08zEfsb60uiB.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F848b1c6b-4050-424b-a73f-736f97893ba4%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F848b1c6b-4050-424b-a73f-736f97893ba4%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/848b1c6b-4050-424b-a73f-736f97893ba4/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F848b1c6b-4050-424b-a73f-736f97893ba4%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/RNcqV2Rmy",
-          "embedUrl": "https://player.abyssplayer.com/RNcqV2Rmy"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/s0nc91gbdrh9",
-          "embedUrl": "https://www.mp4upload.com/embed-s0nc91gbdrh9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/iask6o0li2xx",
-          "embedUrl": "https://www.mp4upload.com/embed-iask6o0li2xx.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/c29urjdom0fb",
-          "embedUrl": "https://www.mp4upload.com/embed-c29urjdom0fb.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyuGGCRsB4ffPDVS6ov0jCS-OcqWXvZLKWUttd22CX8s2I0dzRN1JRrQ4XLp6ekLXav8ZacWJbRk5FRl2h1pa12OGM612xqG1CJVNDay0jUAZqOchAp6C0h6veiLP5tO7H0sVc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyuGGCRsB4ffPDVS6ov0jCS-OcqWXvZLKWUttd22CX8s2I0dzRN1JRrQ4XLp6ekLXav8ZacWJbRk5FRl2h1pa12OGM612xqG1CJVNDay0jUAZqOchAp6C0h6veiLP5tO7H0sVc"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Jadi Apa Salahnya Ingin Maju di Dunia Demi Rakyatku?",
-      "duration": "24m",
-      "synopsis": "Akira berbicara panjang lebar dengan Simon tentang cara terbaik untuk memajukan posisinya dalam masyarakat manusia.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/i92gI17mMqso4zsHHkFb93sSxK1.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F42fcce36-890b-424b-b81e-c7686a3f0d7f%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F42fcce36-890b-424b-b81e-c7686a3f0d7f%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/42fcce36-890b-424b-b81e-c7686a3f0d7f/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F42fcce36-890b-424b-b81e-c7686a3f0d7f%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/MZ9E29tkt",
-          "embedUrl": "https://player.abyssplayer.com/MZ9E29tkt"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ebsgej7c3tjo",
-          "embedUrl": "https://www.mp4upload.com/embed-ebsgej7c3tjo.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8qmj7cqkaiq6",
-          "embedUrl": "https://www.mp4upload.com/embed-8qmj7cqkaiq6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ubawzunbxf2q",
-          "embedUrl": "https://www.mp4upload.com/embed-ubawzunbxf2q.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "9 Tensei Goblin dakedo Shitsumon Aru? Episode 9 Subtitle Indonesia Sub November 30, 2026",
-      "duration": "24m",
-      "synopsis": "Tensei Goblin dakedo Shitsumon Aru? — 9 Tensei Goblin dakedo Shitsumon Aru? Episode 9 Subtitle Indonesia Sub November 30, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793368640-1638-159941.jpg",
-      "url": "https://www.mp4upload.com/embed-wd5c5i551bg1.html",
-      "embedUrl": "https://www.mp4upload.com/embed-wd5c5i551bg1.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wd5c5i551bg1",
-          "embedUrl": "https://www.mp4upload.com/embed-wd5c5i551bg1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9dpwi866twkt",
-          "embedUrl": "https://www.mp4upload.com/embed-9dpwi866twkt.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/a2hyvcpd93nc",
-          "embedUrl": "https://www.mp4upload.com/embed-a2hyvcpd93nc.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw6tv8NPJjUeBrPZkEZHE0F-Vuuj9Qm-0lBmd4CrtqxyrsSMVljLTFfdvYJWcwozmrixcbyFAf-bLWAZhzkzWs-ripWsRyhRAEZBYHUWs85Ff2A9SgObaiVqymwf8xz8ztt6-91",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw6tv8NPJjUeBrPZkEZHE0F-Vuuj9Qm-0lBmd4CrtqxyrsSMVljLTFfdvYJWcwozmrixcbyFAf-bLWAZhzkzWs-ripWsRyhRAEZBYHUWs85Ff2A9SgObaiVqymwf8xz8ztt6-91"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "10 Tensei Goblin dakedo Shitsumon Aru? Episode 10 Subtitle Indonesia Sub December 7, 2026",
-      "duration": "24m",
-      "synopsis": "Tensei Goblin dakedo Shitsumon Aru? — 10 Tensei Goblin dakedo Shitsumon Aru? Episode 10 Subtitle Indonesia Sub December 7, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/656/1640317.jpg",
-      "url": "https://www.mp4upload.com/embed-koxufasfpi2f.html",
-      "embedUrl": "https://www.mp4upload.com/embed-koxufasfpi2f.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/koxufasfpi2f",
-          "embedUrl": "https://www.mp4upload.com/embed-koxufasfpi2f.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/upjhx1xuxgmv",
-          "embedUrl": "https://www.mp4upload.com/embed-upjhx1xuxgmv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zhzgsaf5i65r",
-          "embedUrl": "https://www.mp4upload.com/embed-zhzgsaf5i65r.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy3JdiIYKMT_z9mOyPTsmVfJYQB5JTlkquaoZDH8hjgBZM_TE47M5hd072J1fx1u5XJl5VhlNdLhtq9ggKii-YYhwG5UV7IPJ5c8HCkCzLJJsq_d0J9j8Lu_oQUagLcU9ZZy_k",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy3JdiIYKMT_z9mOyPTsmVfJYQB5JTlkquaoZDH8hjgBZM_TE47M5hd072J1fx1u5XJl5VhlNdLhtq9ggKii-YYhwG5UV7IPJ5c8HCkCzLJJsq_d0J9j8Lu_oQUagLcU9ZZy_k"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "New Episode Episode 11",
-      "duration": "24m",
-      "synopsis": "Tensei Goblin dakedo Shitsumon Aru? — New Episode Episode 11",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644760.jpg",
-      "url": "https://www.mp4upload.com/embed-s18tp4m9q1or.html",
-      "embedUrl": "https://www.mp4upload.com/embed-s18tp4m9q1or.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/s18tp4m9q1or",
-          "embedUrl": "https://www.mp4upload.com/embed-s18tp4m9q1or.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/siiuywr059lm",
-          "embedUrl": "https://www.mp4upload.com/embed-siiuywr059lm.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ow9m5km7d1vw",
-          "embedUrl": "https://www.mp4upload.com/embed-ow9m5km7d1vw.html"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "12 Tensei Goblin dakedo Shitsumon Aru? Episode 12 Subtitle Indonesia Sub December 21, 2026",
-      "duration": "24m",
-      "synopsis": "Tensei Goblin dakedo Shitsumon Aru — 12 Tensei Goblin dakedo Shitsumon Aru? Episode 12 Subtitle Indonesia Sub December 21, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
-      "url": "https://www.mp4upload.com/embed-f8qpaz3d9nv0.html",
-      "embedUrl": "https://www.mp4upload.com/embed-f8qpaz3d9nv0.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/f8qpaz3d9nv0",
-          "embedUrl": "https://www.mp4upload.com/embed-f8qpaz3d9nv0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/q769jebrzzx3",
-          "embedUrl": "https://www.mp4upload.com/embed-q769jebrzzx3.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dv2zpe21vrgm",
-          "embedUrl": "https://www.mp4upload.com/embed-dv2zpe21vrgm.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwjZ_HvaFbLnn4DL9xw_KGjq_J5yjXCTKqkJiGtaTmPMMQya3irhhWjP6HY4l5QKqTHFfiT5q56p2orCUyWXzPKsS71qToNNtm706RmqTdLqfsAqMuVIClDr4SndsfI4vjgkCY",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwjZ_HvaFbLnn4DL9xw_KGjq_J5yjXCTKqkJiGtaTmPMMQya3irhhWjP6HY4l5QKqTHFfiT5q56p2orCUyWXzPKsS71qToNNtm706RmqTdLqfsAqMuVIClDr4SndsfI4vjgkCY"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyzzptCUICJmzpKDgehkZpOhHxZH9MYQq2jpFcuWKQu8gu0bHNoYqONemNm83oLx3WfSh9Pa2EM-AWOdoqWSVLPBS-u6CnEySKhiNoufx8iI_9rKAVqWiqe2Qnuu9adlDRjjhM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyzzptCUICJmzpKDgehkZpOhHxZH9MYQq2jpFcuWKQu8gu0bHNoYqONemNm83oLx3WfSh9Pa2EM-AWOdoqWSVLPBS-u6CnEySKhiNoufx8iI_9rKAVqWiqe2Qnuu9adlDRjjhM"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Jadi Apa Salahnya Bertemu Rubah Tua yang Licik?",
+   "duration": "24m",
+   "synopsis": "Penghitungan perbatasan setempat ternyata di luar dugaan saat Akira berunding dengannya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/uBevjBmO6B4JGkPaxuVBY8Svvn5.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49f9d1e7-6cbd-48fd-9ecd-f0f42b2a3fa5%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49f9d1e7-6cbd-48fd-9ecd-f0f42b2a3fa5%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/49f9d1e7-6cbd-48fd-9ecd-f0f42b2a3fa5/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F49f9d1e7-6cbd-48fd-9ecd-f0f42b2a3fa5%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8r7cfd1wctlh",
+     "embedUrl": "https://www.mp4upload.com/embed-8r7cfd1wctlh.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/65pgd23lblon",
+     "embedUrl": "https://www.mp4upload.com/embed-65pgd23lblon.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/cavtldfcl5kc",
+     "embedUrl": "https://www.mp4upload.com/embed-cavtldfcl5kc.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwKZzynzf9W6QMvQ5fu2H7e08SCEnaM1y2pH5n906eeXsHLEr53CRUU4cZWSIP1GDVG77FSGqEkp7iCqzW1QEbNot8cK-g34ktcmZC1dkDqUoyFmq-rIkVYggA_aWGtnqWJJKJv",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwKZzynzf9W6QMvQ5fu2H7e08SCEnaM1y2pH5n906eeXsHLEr53CRUU4cZWSIP1GDVG77FSGqEkp7iCqzW1QEbNot8cK-g34ktcmZC1dkDqUoyFmq-rIkVYggA_aWGtnqWJJKJv"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Lalu Apa Salahnya Bernegosiasi dengan Manusia?",
+   "duration": "24m",
+   "synopsis": "Para goblin semakin kuat, jadi Akira berusaha meningkatkan opini publik tentang mereka di antara manusia.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/eRGxK6qSOx6QvNLDCyCiOlzK0uR.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F12769228-fd74-4a11-a369-f5d8df6efd4b%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F12769228-fd74-4a11-a369-f5d8df6efd4b%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/12769228-fd74-4a11-a369-f5d8df6efd4b/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F12769228-fd74-4a11-a369-f5d8df6efd4b%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1srq4l8plxmn",
+     "embedUrl": "https://www.mp4upload.com/embed-1srq4l8plxmn.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/0ph4eqgya8pq",
+     "embedUrl": "https://www.mp4upload.com/embed-0ph4eqgya8pq.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/oibd4uvesm07",
+     "embedUrl": "https://www.mp4upload.com/embed-oibd4uvesm07.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzvxed5cUfFT27cQqaRm3JJMY3y4C0mKcKdsvhkoX5Ohs6OIG_jfYdap9I87Sji8Me9ObZkXMsQfDlY6Iuza2RtsUza1TpSg2NW-iPh3vKjakfXwzXQXAifEexExLAJdmOikZg",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzvxed5cUfFT27cQqaRm3JJMY3y4C0mKcKdsvhkoX5Ohs6OIG_jfYdap9I87Sji8Me9ObZkXMsQfDlY6Iuza2RtsUza1TpSg2NW-iPh3vKjakfXwzXQXAifEexExLAJdmOikZg"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Lalu Apa Salahnya Menjadi Sasaran Pembunuhan?",
+   "duration": "24m",
+   "synopsis": "Berbagai upaya dalam hidup Akira mendorongnya untuk mencapai pemahaman baru dengan Karen dan Simon.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/d1m5fWmG3LFopJ17sEaEZ7ob4Eo.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbfcf05ba-5ff0-4b6f-b6e6-2176de1e36ef%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbfcf05ba-5ff0-4b6f-b6e6-2176de1e36ef%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/bfcf05ba-5ff0-4b6f-b6e6-2176de1e36ef/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fbfcf05ba-5ff0-4b6f-b6e6-2176de1e36ef%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4jdlt80646v5",
+     "embedUrl": "https://www.mp4upload.com/embed-4jdlt80646v5.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/18nl8plo07hy",
+     "embedUrl": "https://www.mp4upload.com/embed-18nl8plo07hy.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qhnxhnhtwqbh",
+     "embedUrl": "https://www.mp4upload.com/embed-qhnxhnhtwqbh.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzIvcJEeHJA5KbVV7w8h4BhHmEBnFQc5aHwmrsDdFMvutmP-f_l29QF1NJOBCG4XpmpIb4G7WU5qabojTfqpD6qf16sHy0H3r28SAvQU7Zq8qSt6YIcg0EeHshJLtNEGlvqcg",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzIvcJEeHJA5KbVV7w8h4BhHmEBnFQc5aHwmrsDdFMvutmP-f_l29QF1NJOBCG4XpmpIb4G7WU5qabojTfqpD6qf16sHy0H3r28SAvQU7Zq8qSt6YIcg0EeHshJLtNEGlvqcg"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Jadi Apa Salahnya Tidak Disukai Remaja Elf?",
+   "duration": "24m",
+   "synopsis": "Ketika Eunomia cemburu pada adiknya Diké yang memberikan perhatian pada Akira, akankah ada yang membujuknya untuk melakukan hal sebaliknya?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/2QzgR4RmFIJ8mVmxk7PiMZUhLJg.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcb4a8f6e-fb7a-4a11-9aca-109ba14934cb%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcb4a8f6e-fb7a-4a11-9aca-109ba14934cb%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/cb4a8f6e-fb7a-4a11-9aca-109ba14934cb/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcb4a8f6e-fb7a-4a11-9aca-109ba14934cb%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/mq883cqjcytg",
+     "embedUrl": "https://www.mp4upload.com/embed-mq883cqjcytg.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/us2dkujfn8gl",
+     "embedUrl": "https://www.mp4upload.com/embed-us2dkujfn8gl.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/iihz1ajnx5u5",
+     "embedUrl": "https://www.mp4upload.com/embed-iihz1ajnx5u5.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy77esRxD3zo7fhuUhkpX4z9DKQelRc4-hVhsjRmsStPGGH4gRNmvI73hXmHLfePwF0msH09etYNlU-IhmIdundZrspDtkVp1meqZkQXCkKlgSLteuTr53MmehQLpnCc_y6q-w",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy77esRxD3zo7fhuUhkpX4z9DKQelRc4-hVhsjRmsStPGGH4gRNmvI73hXmHLfePwF0msH09etYNlU-IhmIdundZrspDtkVp1meqZkQXCkKlgSLteuTr53MmehQLpnCc_y6q-w"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Jadi Apa Salahnya Mengobarkan Perang Lemari Pakaian?",
+   "duration": "24m",
+   "synopsis": "Echigoya diserang oleh manusia dengan dendam goblin, dan Akira merespons dengan menggunakan tindakan drastis.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/HW5bBtvWQO3cpKyjYLqVSOL8N5.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b73372b-fcf2-474c-9dcb-188e21b4f616%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b73372b-fcf2-474c-9dcb-188e21b4f616%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/6b73372b-fcf2-474c-9dcb-188e21b4f616/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b73372b-fcf2-474c-9dcb-188e21b4f616%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/mu49z8e619hk",
+     "embedUrl": "https://www.mp4upload.com/embed-mu49z8e619hk.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/tlmie2olsyh3",
+     "embedUrl": "https://www.mp4upload.com/embed-tlmie2olsyh3.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qg8c8qxzxbh4",
+     "embedUrl": "https://www.mp4upload.com/embed-qg8c8qxzxbh4.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxV2WawwVafDO1z_gkEsCPHz8-8unnW2lh33987GU009tQbKnwKfap6BfDcK2X0Z9TPNXRzkU5Y-JuILuuHf0QKlCz-qt0v_1ORtJw4wp8J9VSJdaDT31zWnc2rc185dau9wyp3",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxV2WawwVafDO1z_gkEsCPHz8-8unnW2lh33987GU009tQbKnwKfap6BfDcK2X0Z9TPNXRzkU5Y-JuILuuHf0QKlCz-qt0v_1ORtJw4wp8J9VSJdaDT31zWnc2rc185dau9wyp3"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "So What's Wrong with Making Friends with a Dragon?",
+   "duration": "24m",
+   "synopsis": "The dragon Izyz comes calling, and Akira decides to alter his methods of influencing goblin evolution.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/wvHn7S3qds80ITx08zEfsb60uiB.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F848b1c6b-4050-424b-a73f-736f97893ba4%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F848b1c6b-4050-424b-a73f-736f97893ba4%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/848b1c6b-4050-424b-a73f-736f97893ba4/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F848b1c6b-4050-424b-a73f-736f97893ba4%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/RNcqV2Rmy",
+     "embedUrl": "https://player.abyssplayer.com/RNcqV2Rmy"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/s0nc91gbdrh9",
+     "embedUrl": "https://www.mp4upload.com/embed-s0nc91gbdrh9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/iask6o0li2xx",
+     "embedUrl": "https://www.mp4upload.com/embed-iask6o0li2xx.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/c29urjdom0fb",
+     "embedUrl": "https://www.mp4upload.com/embed-c29urjdom0fb.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyuGGCRsB4ffPDVS6ov0jCS-OcqWXvZLKWUttd22CX8s2I0dzRN1JRrQ4XLp6ekLXav8ZacWJbRk5FRl2h1pa12OGM612xqG1CJVNDay0jUAZqOchAp6C0h6veiLP5tO7H0sVc",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyuGGCRsB4ffPDVS6ov0jCS-OcqWXvZLKWUttd22CX8s2I0dzRN1JRrQ4XLp6ekLXav8ZacWJbRk5FRl2h1pa12OGM612xqG1CJVNDay0jUAZqOchAp6C0h6veiLP5tO7H0sVc"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Jadi Apa Salahnya Ingin Maju di Dunia Demi Rakyatku?",
+   "duration": "24m",
+   "synopsis": "Akira berbicara panjang lebar dengan Simon tentang cara terbaik untuk memajukan posisinya dalam masyarakat manusia.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/i92gI17mMqso4zsHHkFb93sSxK1.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F42fcce36-890b-424b-b81e-c7686a3f0d7f%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F42fcce36-890b-424b-b81e-c7686a3f0d7f%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/42fcce36-890b-424b-b81e-c7686a3f0d7f/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F42fcce36-890b-424b-b81e-c7686a3f0d7f%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/MZ9E29tkt",
+     "embedUrl": "https://player.abyssplayer.com/MZ9E29tkt"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ebsgej7c3tjo",
+     "embedUrl": "https://www.mp4upload.com/embed-ebsgej7c3tjo.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8qmj7cqkaiq6",
+     "embedUrl": "https://www.mp4upload.com/embed-8qmj7cqkaiq6.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ubawzunbxf2q",
+     "embedUrl": "https://www.mp4upload.com/embed-ubawzunbxf2q.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "9 Tensei Goblin dakedo Shitsumon Aru? Episode 9 Subtitle Indonesia Sub November 30, 2026",
+   "duration": "24m",
+   "synopsis": "Tensei Goblin dakedo Shitsumon Aru? — 9 Tensei Goblin dakedo Shitsumon Aru? Episode 9 Subtitle Indonesia Sub November 30, 2026",
+   "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793368640-1638-159941.jpg",
+   "url": "https://www.mp4upload.com/embed-wd5c5i551bg1.html",
+   "embedUrl": "https://www.mp4upload.com/embed-wd5c5i551bg1.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wd5c5i551bg1",
+     "embedUrl": "https://www.mp4upload.com/embed-wd5c5i551bg1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9dpwi866twkt",
+     "embedUrl": "https://www.mp4upload.com/embed-9dpwi866twkt.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/a2hyvcpd93nc",
+     "embedUrl": "https://www.mp4upload.com/embed-a2hyvcpd93nc.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw6tv8NPJjUeBrPZkEZHE0F-Vuuj9Qm-0lBmd4CrtqxyrsSMVljLTFfdvYJWcwozmrixcbyFAf-bLWAZhzkzWs-ripWsRyhRAEZBYHUWs85Ff2A9SgObaiVqymwf8xz8ztt6-91",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw6tv8NPJjUeBrPZkEZHE0F-Vuuj9Qm-0lBmd4CrtqxyrsSMVljLTFfdvYJWcwozmrixcbyFAf-bLWAZhzkzWs-ripWsRyhRAEZBYHUWs85Ff2A9SgObaiVqymwf8xz8ztt6-91"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "10 Tensei Goblin dakedo Shitsumon Aru? Episode 10 Subtitle Indonesia Sub December 7, 2026",
+   "duration": "24m",
+   "synopsis": "Tensei Goblin dakedo Shitsumon Aru? — 10 Tensei Goblin dakedo Shitsumon Aru? Episode 10 Subtitle Indonesia Sub December 7, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/656/1640317.jpg",
+   "url": "https://www.mp4upload.com/embed-koxufasfpi2f.html",
+   "embedUrl": "https://www.mp4upload.com/embed-koxufasfpi2f.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/koxufasfpi2f",
+     "embedUrl": "https://www.mp4upload.com/embed-koxufasfpi2f.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/upjhx1xuxgmv",
+     "embedUrl": "https://www.mp4upload.com/embed-upjhx1xuxgmv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zhzgsaf5i65r",
+     "embedUrl": "https://www.mp4upload.com/embed-zhzgsaf5i65r.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy3JdiIYKMT_z9mOyPTsmVfJYQB5JTlkquaoZDH8hjgBZM_TE47M5hd072J1fx1u5XJl5VhlNdLhtq9ggKii-YYhwG5UV7IPJ5c8HCkCzLJJsq_d0J9j8Lu_oQUagLcU9ZZy_k",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy3JdiIYKMT_z9mOyPTsmVfJYQB5JTlkquaoZDH8hjgBZM_TE47M5hd072J1fx1u5XJl5VhlNdLhtq9ggKii-YYhwG5UV7IPJ5c8HCkCzLJJsq_d0J9j8Lu_oQUagLcU9ZZy_k"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "New Episode Episode 11",
+   "duration": "24m",
+   "synopsis": "Tensei Goblin dakedo Shitsumon Aru? — New Episode Episode 11",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644760.jpg",
+   "url": "https://www.mp4upload.com/embed-s18tp4m9q1or.html",
+   "embedUrl": "https://www.mp4upload.com/embed-s18tp4m9q1or.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/s18tp4m9q1or",
+     "embedUrl": "https://www.mp4upload.com/embed-s18tp4m9q1or.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/siiuywr059lm",
+     "embedUrl": "https://www.mp4upload.com/embed-siiuywr059lm.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ow9m5km7d1vw",
+     "embedUrl": "https://www.mp4upload.com/embed-ow9m5km7d1vw.html"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "12 Tensei Goblin dakedo Shitsumon Aru? Episode 12 Subtitle Indonesia Sub December 21, 2026",
+   "duration": "24m",
+   "synopsis": "Tensei Goblin dakedo Shitsumon Aru — 12 Tensei Goblin dakedo Shitsumon Aru? Episode 12 Subtitle Indonesia Sub December 21, 2026",
+   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
+   "url": "https://www.mp4upload.com/embed-f8qpaz3d9nv0.html",
+   "embedUrl": "https://www.mp4upload.com/embed-f8qpaz3d9nv0.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/f8qpaz3d9nv0",
+     "embedUrl": "https://www.mp4upload.com/embed-f8qpaz3d9nv0.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/q769jebrzzx3",
+     "embedUrl": "https://www.mp4upload.com/embed-q769jebrzzx3.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/dv2zpe21vrgm",
+     "embedUrl": "https://www.mp4upload.com/embed-dv2zpe21vrgm.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwjZ_HvaFbLnn4DL9xw_KGjq_J5yjXCTKqkJiGtaTmPMMQya3irhhWjP6HY4l5QKqTHFfiT5q56p2orCUyWXzPKsS71qToNNtm706RmqTdLqfsAqMuVIClDr4SndsfI4vjgkCY",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwjZ_HvaFbLnn4DL9xw_KGjq_J5yjXCTKqkJiGtaTmPMMQya3irhhWjP6HY4l5QKqTHFfiT5q56p2orCUyWXzPKsS71qToNNtm706RmqTdLqfsAqMuVIClDr4SndsfI4vjgkCY"
+    }
+   ]
+  }
+ ],
+ "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
+ "anilistId": 209219,
+ "malId": 63712
 }

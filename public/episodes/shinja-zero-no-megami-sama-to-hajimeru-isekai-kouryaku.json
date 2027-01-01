@@ -1,579 +1,582 @@
 {
-  "id": "shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku",
-  "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-  "total": 12,
-  "episodes": [
+ "id": "shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku",
+ "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Makoto Takatsuki Menjadi Orang Percaya",
+   "duration": "24m",
+   "synopsis": "Makoto terbangun dengan Statistik lemah & Keahlian Unik yang tampaknya tidak berguna, namun ia bertemu dengan seorang dewi setelah berkelana keluar.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/cdwzu0kaVpLVu8zULic8HRiNxdg.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc5ff9139-16de-4174-b1b6-45f134997193%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc5ff9139-16de-4174-b1b6-45f134997193%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Makoto Takatsuki Menjadi Orang Percaya",
-      "duration": "24m",
-      "synopsis": "Makoto terbangun dengan Statistik lemah & Keahlian Unik yang tampaknya tidak berguna, namun ia bertemu dengan seorang dewi setelah berkelana keluar.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/cdwzu0kaVpLVu8zULic8HRiNxdg.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc5ff9139-16de-4174-b1b6-45f134997193%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc5ff9139-16de-4174-b1b6-45f134997193%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/c5ff9139-16de-4174-b1b6-45f134997193/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc5ff9139-16de-4174-b1b6-45f134997193%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4e9u1wo855vc",
-          "embedUrl": "https://www.mp4upload.com/embed-4e9u1wo855vc.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8j3per3dzcvw",
-          "embedUrl": "https://www.mp4upload.com/embed-8j3per3dzcvw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/xcm3i7k0o82e",
-          "embedUrl": "https://www.mp4upload.com/embed-xcm3i7k0o82e.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyMs0lS_TgTCk9MuPJMM9faKvyoNNIzZXGZKtmSXDLevYgVUDI2FPvM9gZ-UOI5i9Ztu1_yKPCdZq_RbkAT2e-FluZidZRW-mIJ45q8qFo21yCAWNaqM-CMOHwQQOvxsRT99KE",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyMs0lS_TgTCk9MuPJMM9faKvyoNNIzZXGZKtmSXDLevYgVUDI2FPvM9gZ-UOI5i9Ztu1_yKPCdZq_RbkAT2e-FluZidZRW-mIJ45q8qFo21yCAWNaqM-CMOHwQQOvxsRT99KE"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/c5ff9139-16de-4174-b1b6-45f134997193/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc5ff9139-16de-4174-b1b6-45f134997193%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Makoto Takatsuki Memulai Pencarian",
-      "duration": "24m",
-      "synopsis": "Makoto mengunjungi Fujiyan untuk menilai belati sang dewi, lalu memulai hidupnya sebagai seorang petualang yang membunuh para goblin.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/57UZwd81NwvgQAos1Isv8DiNwUa.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fec887c74-e670-4bf8-bce5-fd57143434b4%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fec887c74-e670-4bf8-bce5-fd57143434b4%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/ec887c74-e670-4bf8-bce5-fd57143434b4/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fec887c74-e670-4bf8-bce5-fd57143434b4%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/avl6f8s4q6aj",
-          "embedUrl": "https://www.mp4upload.com/embed-avl6f8s4q6aj.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zdroboytsp5w",
-          "embedUrl": "https://www.mp4upload.com/embed-zdroboytsp5w.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/783i25snbdhc",
-          "embedUrl": "https://www.mp4upload.com/embed-783i25snbdhc.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzxJqpTXsJCLgQPKyv0V5StLKdU1W7TnYeVxJC3yGF1EKiU2UJERSCWJEO5r2K8nmi4e4FhAFHMQxoxcmBZQouihnZOBPVBxf6c5v8CsaTe-igvVptY4lTspCj7LmdoAz_mnF8",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzxJqpTXsJCLgQPKyv0V5StLKdU1W7TnYeVxJC3yGF1EKiU2UJERSCWJEO5r2K8nmi4e4FhAFHMQxoxcmBZQouihnZOBPVBxf6c5v8CsaTe-igvVptY4lTspCj7LmdoAz_mnF8"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4e9u1wo855vc",
+     "embedUrl": "https://www.mp4upload.com/embed-4e9u1wo855vc.html"
     },
     {
-      "number": 3,
-      "title": "Makoto Takatsuki Mendapat Anggota Partai",
-      "duration": "24m",
-      "synopsis": "Makoto mendapatkan anggota partai pertamanya. Mereka berburu goblin, berlatih, dan kemudian berburu bison bersama Jean dan Emily.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ejOCkuNJ4ofiaSC66YqwMfcIoDy.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7ba3c049-321c-44a0-8114-a6b0fb55863d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7ba3c049-321c-44a0-8114-a6b0fb55863d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/7ba3c049-321c-44a0-8114-a6b0fb55863d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7ba3c049-321c-44a0-8114-a6b0fb55863d%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1v2lijss85x5",
-          "embedUrl": "https://www.mp4upload.com/embed-1v2lijss85x5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9eftgc19d0di",
-          "embedUrl": "https://www.mp4upload.com/embed-9eftgc19d0di.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8mh4y405j56n",
-          "embedUrl": "https://www.mp4upload.com/embed-8mh4y405j56n.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyJLA-NfuL8ONqbaqQQlz2_3bM4MfHcUrqxHSMwCV0ooVc7wRnaUtvXDX8nQm2miWVTRzA9M3ZYI4hgDjaFzA51iKgo9ZfOA69fYxF2nfn4URn_rNL56d6sMXnf75c-zWryUVo",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyJLA-NfuL8ONqbaqQQlz2_3bM4MfHcUrqxHSMwCV0ooVc7wRnaUtvXDX8nQm2miWVTRzA9M3ZYI4hgDjaFzA51iKgo9ZfOA69fYxF2nfn4URn_rNL56d6sMXnf75c-zWryUVo"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8j3per3dzcvw",
+     "embedUrl": "https://www.mp4upload.com/embed-8j3per3dzcvw.html"
     },
     {
-      "number": 4,
-      "title": "Makoto Takatsuki Menyinkronkan",
-      "duration": "24m",
-      "synopsis": "Diserang oleh griffon, Makoto berani melakukan pengorbanan untuk melakukan sinkronisasi dengan Lucy untuk mengendalikan sihirnya dan mengalahkannya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/i8E0wFvKtp1fh3U4P3nsaJKLtdi.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1fa74402-5593-4a0c-bfeb-98a090730385%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1fa74402-5593-4a0c-bfeb-98a090730385%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/1fa74402-5593-4a0c-bfeb-98a090730385/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1fa74402-5593-4a0c-bfeb-98a090730385%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fj2e4x5xsi21",
-          "embedUrl": "https://www.mp4upload.com/embed-fj2e4x5xsi21.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nf75p2ov6znl",
-          "embedUrl": "https://www.mp4upload.com/embed-nf75p2ov6znl.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/teyywoyiq8a9",
-          "embedUrl": "https://www.mp4upload.com/embed-teyywoyiq8a9.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxp-xjzSy4p69O0lqmnExTjYqp6qXzU0hN-u6QuwK9cgM2mbUxnpCUs1F3QR357TPunGfVPdibQ24h5Si7oPD1OotipsE6G02TZg7cExjDj5Wgqj-dU9a3PAz9jtjfRva5In1V4",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxp-xjzSy4p69O0lqmnExTjYqp6qXzU0hN-u6QuwK9cgM2mbUxnpCUs1F3QR357TPunGfVPdibQ24h5Si7oPD1OotipsE6G02TZg7cExjDj5Wgqj-dU9a3PAz9jtjfRva5In1V4"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/xcm3i7k0o82e",
+     "embedUrl": "https://www.mp4upload.com/embed-xcm3i7k0o82e.html"
     },
     {
-      "number": 5,
-      "title": "Makoto Takatsuki Menjelajahi Penjara Bawah Tanah",
-      "duration": "24m",
-      "synopsis": "Rombongan Makoto menantang penjara bawah tanah langka yang ditemukan oleh Fujiyan dan secara tidak sengaja membangunkan Titanea kuno.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/f81IxXbXEJ2prUEnbU17M0QsHvU.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0732d176-b100-4ba9-9cc9-f27f63b99a61%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0732d176-b100-4ba9-9cc9-f27f63b99a61%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/0732d176-b100-4ba9-9cc9-f27f63b99a61/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0732d176-b100-4ba9-9cc9-f27f63b99a61%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/yiVMtOyHy",
-          "embedUrl": "https://player.abyssplayer.com/yiVMtOyHy"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/pdavdm8zj16u",
-          "embedUrl": "https://www.mp4upload.com/embed-pdavdm8zj16u.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/u38c42zzlj88",
-          "embedUrl": "https://www.mp4upload.com/embed-u38c42zzlj88.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7k5r3wtgu6hu",
-          "embedUrl": "https://www.mp4upload.com/embed-7k5r3wtgu6hu.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dy0iIiEXOL9jgQDKQG-ADP14kyNi5Oarj3dgyElhEJgRAmakkvdbnl2lLDw-fvyddRAtSBeCztFjcaP5AZyq5WUakBAEKBTL445LBj00pxEQzFmtEil7vCHfZoi2sUmcDZ6y-I",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy0iIiEXOL9jgQDKQG-ADP14kyNi5Oarj3dgyElhEJgRAmakkvdbnl2lLDw-fvyddRAtSBeCztFjcaP5AZyq5WUakBAEKBTL445LBj00pxEQzFmtEil7vCHfZoi2sUmcDZ6y-I"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Makoto Takatsuki Bertemu Naga",
-      "duration": "24m",
-      "synopsis": "Makoto bertemu dengan beberapa teman sekelas lama dan menantang Labirin bawah tanah, melawan pemburu pemula dan seekor naga.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/7upuVxKEnUszHJ28h7A506jrHuY.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0732d176-b100-4ba9-9cc9-f27f63b99a61%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0732d176-b100-4ba9-9cc9-f27f63b99a61%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/0732d176-b100-4ba9-9cc9-f27f63b99a61/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0732d176-b100-4ba9-9cc9-f27f63b99a61%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/X8veDNB4o",
-          "embedUrl": "https://player.abyssplayer.com/X8veDNB4o"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2ks1go13caom",
-          "embedUrl": "https://www.mp4upload.com/embed-2ks1go13caom.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vnfvdq7rb390",
-          "embedUrl": "https://www.mp4upload.com/embed-vnfvdq7rb390.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7m2tlx8ui31w",
-          "embedUrl": "https://www.mp4upload.com/embed-7m2tlx8ui31w.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyq6SXorTGDxQoC2eRMrAx47jG_JGa18w3pdLWMX3MFYJqJc15_Q6F_yil_zygNFXp5fwXes-pxnly16KjNfuhgs8RbrVz88Oai4p_utlZ3JHYctN6Mdt1NcAUadAKI0LB2yCNn",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyq6SXorTGDxQoC2eRMrAx47jG_JGa18w3pdLWMX3MFYJqJc15_Q6F_yil_zygNFXp5fwXes-pxnly16KjNfuhgs8RbrVz88Oai4p_utlZ3JHYctN6Mdt1NcAUadAKI0LB2yCNn"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Makoto Takatsuki Membantu Balas Dendamnya",
-      "duration": "24m",
-      "synopsis": "Rombongan Makoto membantu Aya membalas dendam pada kawanan harpy yang membunuh ibu lamianya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/24M6Pg1xWhW2OQimHZZ5AXmW7B3.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb8d7d789-eba0-4cbe-95db-fc2607bd8a72%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb8d7d789-eba0-4cbe-95db-fc2607bd8a72%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/b8d7d789-eba0-4cbe-95db-fc2607bd8a72/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb8d7d789-eba0-4cbe-95db-fc2607bd8a72%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/__T_wmC07",
-          "embedUrl": "https://player.abyssplayer.com/__T_wmC07"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/kphsk9dpaj5q",
-          "embedUrl": "https://www.mp4upload.com/embed-kphsk9dpaj5q.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ol4psaj8sanv",
-          "embedUrl": "https://www.mp4upload.com/embed-ol4psaj8sanv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rdgikhteb2qz",
-          "embedUrl": "https://www.mp4upload.com/embed-rdgikhteb2qz.html"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "8 Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 8 Subtitle Indonesia Sub November 29, 2026",
-      "duration": "24m",
-      "synopsis": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku — 8 Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 8 Subtitle Indonesia Sub November 29, 2026",
-      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375563-7759-159863.jpg",
-      "url": "https://www.mp4upload.com/embed-fqpwuunhd676.html",
-      "embedUrl": "https://www.mp4upload.com/embed-fqpwuunhd676.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/fqpwuunhd676",
-          "embedUrl": "https://www.mp4upload.com/embed-fqpwuunhd676.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4zdtwnej71dm",
-          "embedUrl": "https://www.mp4upload.com/embed-4zdtwnej71dm.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/yd77bt6wonb3",
-          "embedUrl": "https://www.mp4upload.com/embed-yd77bt6wonb3.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "9 Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 9 Subtitle Indonesia Sub December 6, 2026",
-      "duration": "24m",
-      "synopsis": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku — 9 Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 9 Subtitle Indonesia Sub December 6, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/655/1639868.jpg",
-      "url": "https://www.mp4upload.com/embed-vzsi4jhu9wvg.html",
-      "embedUrl": "https://www.mp4upload.com/embed-vzsi4jhu9wvg.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vzsi4jhu9wvg",
-          "embedUrl": "https://www.mp4upload.com/embed-vzsi4jhu9wvg.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/aykyn88gvu1f",
-          "embedUrl": "https://www.mp4upload.com/embed-aykyn88gvu1f.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/85evbcd87jnd",
-          "embedUrl": "https://www.mp4upload.com/embed-85evbcd87jnd.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzAEBZJorC2ujofaovv1bA6RtYZujescndizxLNfwAPXHmX3ziahUCrfkCMyAP-Y9RxZYHk_uTVP5w6Z5-JlioLoGpupXY6PWm1Ht49AEE93fSTUfKCL_TZQV2LK86nqP9CbBXK",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzAEBZJorC2ujofaovv1bA6RtYZujescndizxLNfwAPXHmX3ziahUCrfkCMyAP-Y9RxZYHk_uTVP5w6Z5-JlioLoGpupXY6PWm1Ht49AEE93fSTUfKCL_TZQV2LK86nqP9CbBXK"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "New Episode Episode 10",
-      "duration": "24m",
-      "synopsis": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku — New Episode Episode 10",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644421.jpg",
-      "url": "https://www.mp4upload.com/embed-x9vkrhn4o5wd.html",
-      "embedUrl": "https://www.mp4upload.com/embed-x9vkrhn4o5wd.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/x9vkrhn4o5wd",
-          "embedUrl": "https://www.mp4upload.com/embed-x9vkrhn4o5wd.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ddr89s7o4epg",
-          "embedUrl": "https://www.mp4upload.com/embed-ddr89s7o4epg.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ymr5as1c7tx4",
-          "embedUrl": "https://www.mp4upload.com/embed-ymr5as1c7tx4.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "11 Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 11 Subtitle Indonesia Sub December 20, 2026",
-      "duration": "24m",
-      "synopsis": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Sub Indo — 11 Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 11 Subtitle Indonesia Sub December 20, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
-      "url": "https://www.mp4upload.com/embed-bccl38glwyu3.html",
-      "embedUrl": "https://www.mp4upload.com/embed-bccl38glwyu3.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bccl38glwyu3",
-          "embedUrl": "https://www.mp4upload.com/embed-bccl38glwyu3.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/uezdl97ks2x3",
-          "embedUrl": "https://www.mp4upload.com/embed-uezdl97ks2x3.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/p3uc6t68q6uu",
-          "embedUrl": "https://www.mp4upload.com/embed-p3uc6t68q6uu.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwqIZqI0Z53Pxuo0uHfFFsyGNTYGIrhcHgnHp1EIPzC6OsbKtDjZsDft03tWb-av6ad1qLSfLvccVqIj6SWwxS2Tvi65K3Sakl_jS7-qUQHpt7o5g7AymM7Shoj2xNhIkPBGbU",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwqIZqI0Z53Pxuo0uHfFFsyGNTYGIrhcHgnHp1EIPzC6OsbKtDjZsDft03tWb-av6ad1qLSfLvccVqIj6SWwxS2Tvi65K3Sakl_jS7-qUQHpt7o5g7AymM7Shoj2xNhIkPBGbU"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "12 Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 12 Subtitle Indonesia Sub December 28, 2026",
-      "duration": "24m",
-      "synopsis": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku — 12 Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 12 Subtitle Indonesia Sub December 28, 2026",
-      "thumbnail": "https://a4.mp4upload.com/i/03213/6ol4vj5vtn7k.jpg",
-      "url": "https://www.mp4upload.com/embed-8eymmjn9b8o4.html",
-      "embedUrl": "https://www.mp4upload.com/embed-8eymmjn9b8o4.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8eymmjn9b8o4",
-          "embedUrl": "https://www.mp4upload.com/embed-8eymmjn9b8o4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/t9hjbmphizf2",
-          "embedUrl": "https://www.mp4upload.com/embed-t9hjbmphizf2.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zxshwkwuh4r2",
-          "embedUrl": "https://www.mp4upload.com/embed-zxshwkwuh4r2.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dz-Pv7RL1otn1HExB2vdD6h8svkUkqv969CFDSe9JYitRT1mxqiL2daA_xdxL2oske71XPuO94noSjZn3Bz_juXlAWoTgXrA5OyoF9s_LxShErm2inlIa9w5C19W_EwoDwYgho",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz-Pv7RL1otn1HExB2vdD6h8svkUkqv969CFDSe9JYitRT1mxqiL2daA_xdxL2oske71XPuO94noSjZn3Bz_juXlAWoTgXrA5OyoF9s_LxShErm2inlIa9w5C19W_EwoDwYgho"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyMs0lS_TgTCk9MuPJMM9faKvyoNNIzZXGZKtmSXDLevYgVUDI2FPvM9gZ-UOI5i9Ztu1_yKPCdZq_RbkAT2e-FluZidZRW-mIJ45q8qFo21yCAWNaqM-CMOHwQQOvxsRT99KE",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyMs0lS_TgTCk9MuPJMM9faKvyoNNIzZXGZKtmSXDLevYgVUDI2FPvM9gZ-UOI5i9Ztu1_yKPCdZq_RbkAT2e-FluZidZRW-mIJ45q8qFo21yCAWNaqM-CMOHwQQOvxsRT99KE"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Makoto Takatsuki Memulai Pencarian",
+   "duration": "24m",
+   "synopsis": "Makoto mengunjungi Fujiyan untuk menilai belati sang dewi, lalu memulai hidupnya sebagai seorang petualang yang membunuh para goblin.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/57UZwd81NwvgQAos1Isv8DiNwUa.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fec887c74-e670-4bf8-bce5-fd57143434b4%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fec887c74-e670-4bf8-bce5-fd57143434b4%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/ec887c74-e670-4bf8-bce5-fd57143434b4/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fec887c74-e670-4bf8-bce5-fd57143434b4%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/avl6f8s4q6aj",
+     "embedUrl": "https://www.mp4upload.com/embed-avl6f8s4q6aj.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zdroboytsp5w",
+     "embedUrl": "https://www.mp4upload.com/embed-zdroboytsp5w.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/783i25snbdhc",
+     "embedUrl": "https://www.mp4upload.com/embed-783i25snbdhc.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzxJqpTXsJCLgQPKyv0V5StLKdU1W7TnYeVxJC3yGF1EKiU2UJERSCWJEO5r2K8nmi4e4FhAFHMQxoxcmBZQouihnZOBPVBxf6c5v8CsaTe-igvVptY4lTspCj7LmdoAz_mnF8",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzxJqpTXsJCLgQPKyv0V5StLKdU1W7TnYeVxJC3yGF1EKiU2UJERSCWJEO5r2K8nmi4e4FhAFHMQxoxcmBZQouihnZOBPVBxf6c5v8CsaTe-igvVptY4lTspCj7LmdoAz_mnF8"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Makoto Takatsuki Mendapat Anggota Partai",
+   "duration": "24m",
+   "synopsis": "Makoto mendapatkan anggota partai pertamanya. Mereka berburu goblin, berlatih, dan kemudian berburu bison bersama Jean dan Emily.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ejOCkuNJ4ofiaSC66YqwMfcIoDy.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7ba3c049-321c-44a0-8114-a6b0fb55863d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7ba3c049-321c-44a0-8114-a6b0fb55863d%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/7ba3c049-321c-44a0-8114-a6b0fb55863d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7ba3c049-321c-44a0-8114-a6b0fb55863d%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1v2lijss85x5",
+     "embedUrl": "https://www.mp4upload.com/embed-1v2lijss85x5.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9eftgc19d0di",
+     "embedUrl": "https://www.mp4upload.com/embed-9eftgc19d0di.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8mh4y405j56n",
+     "embedUrl": "https://www.mp4upload.com/embed-8mh4y405j56n.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyJLA-NfuL8ONqbaqQQlz2_3bM4MfHcUrqxHSMwCV0ooVc7wRnaUtvXDX8nQm2miWVTRzA9M3ZYI4hgDjaFzA51iKgo9ZfOA69fYxF2nfn4URn_rNL56d6sMXnf75c-zWryUVo",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyJLA-NfuL8ONqbaqQQlz2_3bM4MfHcUrqxHSMwCV0ooVc7wRnaUtvXDX8nQm2miWVTRzA9M3ZYI4hgDjaFzA51iKgo9ZfOA69fYxF2nfn4URn_rNL56d6sMXnf75c-zWryUVo"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Makoto Takatsuki Menyinkronkan",
+   "duration": "24m",
+   "synopsis": "Diserang oleh griffon, Makoto berani melakukan pengorbanan untuk melakukan sinkronisasi dengan Lucy untuk mengendalikan sihirnya dan mengalahkannya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/i8E0wFvKtp1fh3U4P3nsaJKLtdi.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1fa74402-5593-4a0c-bfeb-98a090730385%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1fa74402-5593-4a0c-bfeb-98a090730385%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/1fa74402-5593-4a0c-bfeb-98a090730385/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1fa74402-5593-4a0c-bfeb-98a090730385%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fj2e4x5xsi21",
+     "embedUrl": "https://www.mp4upload.com/embed-fj2e4x5xsi21.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/nf75p2ov6znl",
+     "embedUrl": "https://www.mp4upload.com/embed-nf75p2ov6znl.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/teyywoyiq8a9",
+     "embedUrl": "https://www.mp4upload.com/embed-teyywoyiq8a9.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxp-xjzSy4p69O0lqmnExTjYqp6qXzU0hN-u6QuwK9cgM2mbUxnpCUs1F3QR357TPunGfVPdibQ24h5Si7oPD1OotipsE6G02TZg7cExjDj5Wgqj-dU9a3PAz9jtjfRva5In1V4",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxp-xjzSy4p69O0lqmnExTjYqp6qXzU0hN-u6QuwK9cgM2mbUxnpCUs1F3QR357TPunGfVPdibQ24h5Si7oPD1OotipsE6G02TZg7cExjDj5Wgqj-dU9a3PAz9jtjfRva5In1V4"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Makoto Takatsuki Menjelajahi Penjara Bawah Tanah",
+   "duration": "24m",
+   "synopsis": "Rombongan Makoto menantang penjara bawah tanah langka yang ditemukan oleh Fujiyan dan secara tidak sengaja membangunkan Titanea kuno.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/f81IxXbXEJ2prUEnbU17M0QsHvU.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0732d176-b100-4ba9-9cc9-f27f63b99a61%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0732d176-b100-4ba9-9cc9-f27f63b99a61%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/0732d176-b100-4ba9-9cc9-f27f63b99a61/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0732d176-b100-4ba9-9cc9-f27f63b99a61%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/yiVMtOyHy",
+     "embedUrl": "https://player.abyssplayer.com/yiVMtOyHy"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/pdavdm8zj16u",
+     "embedUrl": "https://www.mp4upload.com/embed-pdavdm8zj16u.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/u38c42zzlj88",
+     "embedUrl": "https://www.mp4upload.com/embed-u38c42zzlj88.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7k5r3wtgu6hu",
+     "embedUrl": "https://www.mp4upload.com/embed-7k5r3wtgu6hu.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dy0iIiEXOL9jgQDKQG-ADP14kyNi5Oarj3dgyElhEJgRAmakkvdbnl2lLDw-fvyddRAtSBeCztFjcaP5AZyq5WUakBAEKBTL445LBj00pxEQzFmtEil7vCHfZoi2sUmcDZ6y-I",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy0iIiEXOL9jgQDKQG-ADP14kyNi5Oarj3dgyElhEJgRAmakkvdbnl2lLDw-fvyddRAtSBeCztFjcaP5AZyq5WUakBAEKBTL445LBj00pxEQzFmtEil7vCHfZoi2sUmcDZ6y-I"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Makoto Takatsuki Bertemu Naga",
+   "duration": "24m",
+   "synopsis": "Makoto bertemu dengan beberapa teman sekelas lama dan menantang Labirin bawah tanah, melawan pemburu pemula dan seekor naga.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/7upuVxKEnUszHJ28h7A506jrHuY.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0732d176-b100-4ba9-9cc9-f27f63b99a61%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0732d176-b100-4ba9-9cc9-f27f63b99a61%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/0732d176-b100-4ba9-9cc9-f27f63b99a61/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0732d176-b100-4ba9-9cc9-f27f63b99a61%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/X8veDNB4o",
+     "embedUrl": "https://player.abyssplayer.com/X8veDNB4o"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2ks1go13caom",
+     "embedUrl": "https://www.mp4upload.com/embed-2ks1go13caom.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vnfvdq7rb390",
+     "embedUrl": "https://www.mp4upload.com/embed-vnfvdq7rb390.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7m2tlx8ui31w",
+     "embedUrl": "https://www.mp4upload.com/embed-7m2tlx8ui31w.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyq6SXorTGDxQoC2eRMrAx47jG_JGa18w3pdLWMX3MFYJqJc15_Q6F_yil_zygNFXp5fwXes-pxnly16KjNfuhgs8RbrVz88Oai4p_utlZ3JHYctN6Mdt1NcAUadAKI0LB2yCNn",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyq6SXorTGDxQoC2eRMrAx47jG_JGa18w3pdLWMX3MFYJqJc15_Q6F_yil_zygNFXp5fwXes-pxnly16KjNfuhgs8RbrVz88Oai4p_utlZ3JHYctN6Mdt1NcAUadAKI0LB2yCNn"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Makoto Takatsuki Membantu Balas Dendamnya",
+   "duration": "24m",
+   "synopsis": "Rombongan Makoto membantu Aya membalas dendam pada kawanan harpy yang membunuh ibu lamianya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/24M6Pg1xWhW2OQimHZZ5AXmW7B3.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb8d7d789-eba0-4cbe-95db-fc2607bd8a72%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb8d7d789-eba0-4cbe-95db-fc2607bd8a72%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/b8d7d789-eba0-4cbe-95db-fc2607bd8a72/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb8d7d789-eba0-4cbe-95db-fc2607bd8a72%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/__T_wmC07",
+     "embedUrl": "https://player.abyssplayer.com/__T_wmC07"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/kphsk9dpaj5q",
+     "embedUrl": "https://www.mp4upload.com/embed-kphsk9dpaj5q.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ol4psaj8sanv",
+     "embedUrl": "https://www.mp4upload.com/embed-ol4psaj8sanv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rdgikhteb2qz",
+     "embedUrl": "https://www.mp4upload.com/embed-rdgikhteb2qz.html"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "8 Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 8 Subtitle Indonesia Sub November 29, 2026",
+   "duration": "24m",
+   "synopsis": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku — 8 Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 8 Subtitle Indonesia Sub November 29, 2026",
+   "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375563-7759-159863.jpg",
+   "url": "https://www.mp4upload.com/embed-fqpwuunhd676.html",
+   "embedUrl": "https://www.mp4upload.com/embed-fqpwuunhd676.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/fqpwuunhd676",
+     "embedUrl": "https://www.mp4upload.com/embed-fqpwuunhd676.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4zdtwnej71dm",
+     "embedUrl": "https://www.mp4upload.com/embed-4zdtwnej71dm.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/yd77bt6wonb3",
+     "embedUrl": "https://www.mp4upload.com/embed-yd77bt6wonb3.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "9 Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 9 Subtitle Indonesia Sub December 6, 2026",
+   "duration": "24m",
+   "synopsis": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku — 9 Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 9 Subtitle Indonesia Sub December 6, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/655/1639868.jpg",
+   "url": "https://www.mp4upload.com/embed-vzsi4jhu9wvg.html",
+   "embedUrl": "https://www.mp4upload.com/embed-vzsi4jhu9wvg.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vzsi4jhu9wvg",
+     "embedUrl": "https://www.mp4upload.com/embed-vzsi4jhu9wvg.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/aykyn88gvu1f",
+     "embedUrl": "https://www.mp4upload.com/embed-aykyn88gvu1f.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/85evbcd87jnd",
+     "embedUrl": "https://www.mp4upload.com/embed-85evbcd87jnd.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzAEBZJorC2ujofaovv1bA6RtYZujescndizxLNfwAPXHmX3ziahUCrfkCMyAP-Y9RxZYHk_uTVP5w6Z5-JlioLoGpupXY6PWm1Ht49AEE93fSTUfKCL_TZQV2LK86nqP9CbBXK",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzAEBZJorC2ujofaovv1bA6RtYZujescndizxLNfwAPXHmX3ziahUCrfkCMyAP-Y9RxZYHk_uTVP5w6Z5-JlioLoGpupXY6PWm1Ht49AEE93fSTUfKCL_TZQV2LK86nqP9CbBXK"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "New Episode Episode 10",
+   "duration": "24m",
+   "synopsis": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku — New Episode Episode 10",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644421.jpg",
+   "url": "https://www.mp4upload.com/embed-x9vkrhn4o5wd.html",
+   "embedUrl": "https://www.mp4upload.com/embed-x9vkrhn4o5wd.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/x9vkrhn4o5wd",
+     "embedUrl": "https://www.mp4upload.com/embed-x9vkrhn4o5wd.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ddr89s7o4epg",
+     "embedUrl": "https://www.mp4upload.com/embed-ddr89s7o4epg.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ymr5as1c7tx4",
+     "embedUrl": "https://www.mp4upload.com/embed-ymr5as1c7tx4.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "11 Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 11 Subtitle Indonesia Sub December 20, 2026",
+   "duration": "24m",
+   "synopsis": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Sub Indo — 11 Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 11 Subtitle Indonesia Sub December 20, 2026",
+   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
+   "url": "https://www.mp4upload.com/embed-bccl38glwyu3.html",
+   "embedUrl": "https://www.mp4upload.com/embed-bccl38glwyu3.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bccl38glwyu3",
+     "embedUrl": "https://www.mp4upload.com/embed-bccl38glwyu3.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/uezdl97ks2x3",
+     "embedUrl": "https://www.mp4upload.com/embed-uezdl97ks2x3.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/p3uc6t68q6uu",
+     "embedUrl": "https://www.mp4upload.com/embed-p3uc6t68q6uu.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwqIZqI0Z53Pxuo0uHfFFsyGNTYGIrhcHgnHp1EIPzC6OsbKtDjZsDft03tWb-av6ad1qLSfLvccVqIj6SWwxS2Tvi65K3Sakl_jS7-qUQHpt7o5g7AymM7Shoj2xNhIkPBGbU",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwqIZqI0Z53Pxuo0uHfFFsyGNTYGIrhcHgnHp1EIPzC6OsbKtDjZsDft03tWb-av6ad1qLSfLvccVqIj6SWwxS2Tvi65K3Sakl_jS7-qUQHpt7o5g7AymM7Shoj2xNhIkPBGbU"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "12 Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 12 Subtitle Indonesia Sub December 28, 2026",
+   "duration": "24m",
+   "synopsis": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku — 12 Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku Episode 12 Subtitle Indonesia Sub December 28, 2026",
+   "thumbnail": "https://a4.mp4upload.com/i/03213/6ol4vj5vtn7k.jpg",
+   "url": "https://www.mp4upload.com/embed-8eymmjn9b8o4.html",
+   "embedUrl": "https://www.mp4upload.com/embed-8eymmjn9b8o4.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8eymmjn9b8o4",
+     "embedUrl": "https://www.mp4upload.com/embed-8eymmjn9b8o4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/t9hjbmphizf2",
+     "embedUrl": "https://www.mp4upload.com/embed-t9hjbmphizf2.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zxshwkwuh4r2",
+     "embedUrl": "https://www.mp4upload.com/embed-zxshwkwuh4r2.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dz-Pv7RL1otn1HExB2vdD6h8svkUkqv969CFDSe9JYitRT1mxqiL2daA_xdxL2oske71XPuO94noSjZn3Bz_juXlAWoTgXrA5OyoF9s_LxShErm2inlIa9w5C19W_EwoDwYgho",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz-Pv7RL1otn1HExB2vdD6h8svkUkqv969CFDSe9JYitRT1mxqiL2daA_xdxL2oske71XPuO94noSjZn3Bz_juXlAWoTgXrA5OyoF9s_LxShErm2inlIa9w5C19W_EwoDwYgho"
+    }
+   ]
+  }
+ ],
+ "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
+ "anilistId": 205896,
+ "malId": 63292
 }

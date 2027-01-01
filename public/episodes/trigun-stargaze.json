@@ -1,691 +1,695 @@
 {
-  "id": "trigun-stargaze",
-  "title": "Trigun Stargaze",
-  "total": 12,
-  "episodes": [
+ "id": "trigun-stargaze",
+ "title": "Trigun Stargaze",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "TANAH NOMAN",
+   "duration": "24m",
+   "synopsis": "Reporter veteran Roberto dan pendatang baru Meryl mendapati diri mereka membantu Vash the Stampede, seorang pencuri terkenal dengan hadiah enam juta dua dolar untuk kepalanya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/RFRXNyZISSAPnMw2jNaYrShk4a.jpg",
+   "url": "https://storage.animekita.org/ro/69b4-1768066068470.mp4",
+   "embedUrl": "https://storage.animekita.org/ro/69b4-1768066068470.mp4",
+   "servers": [
     {
-      "number": 1,
-      "title": "TANAH NOMAN",
-      "duration": "24m",
-      "synopsis": "Reporter veteran Roberto dan pendatang baru Meryl mendapati diri mereka membantu Vash the Stampede, seorang pencuri terkenal dengan hadiah enam juta dua dolar untuk kepalanya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/RFRXNyZISSAPnMw2jNaYrShk4a.jpg",
-      "url": "https://storage.animekita.org/ro/69b4-1768066068470.mp4",
-      "embedUrl": "https://storage.animekita.org/ro/69b4-1768066068470.mp4",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/69b4-1768066068470.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/69b4-1768066068470.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/1ad7-1768066106871.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/1ad7-1768066106871.mp4"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/69b4-1768066068470.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/69b4-1768066068470.mp4"
     },
     {
-      "number": 2,
-      "title": "Manusia Lari",
-      "duration": "24m",
-      "synopsis": "Vash berada dalam bahaya lagi sekarang karena penduduk kota biasa yang telah mendengar tentang hadiah tersebut mengejarnya.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/q2T2pdmYtfhdkZFvLkq1nZHeQtv.jpg",
-      "url": "https://www.mp4upload.com/embed-4663qulu72wg.html",
-      "embedUrl": "https://www.mp4upload.com/embed-4663qulu72wg.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4663qulu72wg",
-          "embedUrl": "https://www.mp4upload.com/embed-4663qulu72wg.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ws4a5qo19667",
-          "embedUrl": "https://www.mp4upload.com/embed-ws4a5qo19667.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/arnl6ijlfa0e",
-          "embedUrl": "https://www.mp4upload.com/embed-arnl6ijlfa0e.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bfasyahjsu4v",
-          "embedUrl": "https://www.mp4upload.com/embed-bfasyahjsu4v.html"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/a2ef-1768667157536.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/a2ef-1768667157536.mp4"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/8fba-1768667395232.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/8fba-1768667395232.mp4"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx_S2Ynmg3ekhF6j0XK_PAn-I0UlbpQy5A1TYJlkEG6LPX99ijccqI77b2AdRRn3X6Hoeg5tjWvhQ-DYzbmV3iQ_yxQ55jp10xHtXOAI8VZvo9EPbyEGuXRhJWjPLtTeZ5RpUc",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx_S2Ynmg3ekhF6j0XK_PAn-I0UlbpQy5A1TYJlkEG6LPX99ijccqI77b2AdRRn3X6Hoeg5tjWvhQ-DYzbmV3iQ_yxQ55jp10xHtXOAI8VZvo9EPbyEGuXRhJWjPLtTeZ5RpUc"
-        }
-      ]
-    },
-    {
-      "number": 3,
-      "title": "Cahaya Terang, Bersinar Melalui Kegelapan",
-      "duration": "24m",
-      "synopsis": "Vash, kota Jeneora Rock, dan Nebraska mencapai gencatan senjata tiga pihak, namun kedamaian singkat mereka dirusak oleh penyerang lain. Tampaknya dia juga mengincar tanaman itu, tapi sepertinya ada sesuatu yang lebih jahat yang sedang terjadi.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/tLw38Xk9YZBEAYJQXAq1aca4vwP.jpg",
-      "url": "https://www.mp4upload.com/embed-yhlkixttjvov.html",
-      "embedUrl": "https://www.mp4upload.com/embed-yhlkixttjvov.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/yhlkixttjvov",
-          "embedUrl": "https://www.mp4upload.com/embed-yhlkixttjvov.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/slqrum7g1x8p",
-          "embedUrl": "https://www.mp4upload.com/embed-slqrum7g1x8p.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/niatiyb51vgz",
-          "embedUrl": "https://www.mp4upload.com/embed-niatiyb51vgz.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/xcdp77r3ymtx",
-          "embedUrl": "https://www.mp4upload.com/embed-xcdp77r3ymtx.html"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/29ea-1769272805564.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/29ea-1769272805564.mp4"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxz-M72H6sdKq1i_DhdLscU5QnidNDJInCTeQbZoBm54kyvADxbTMogJ6KuN8paH5-OkB25ot_bvENCsMZ1woyu2Ve-ZQY0vUjP6fj8PaY2Fw7D70tavsI4t3dIwmSZ81Px0p0I",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxz-M72H6sdKq1i_DhdLscU5QnidNDJInCTeQbZoBm54kyvADxbTMogJ6KuN8paH5-OkB25ot_bvENCsMZ1woyu2Ve-ZQY0vUjP6fj8PaY2Fw7D70tavsI4t3dIwmSZ81Px0p0I"
-        }
-      ]
-    },
-    {
-      "number": 4,
-      "title": "LAPAR!",
-      "duration": "24m",
-      "synopsis": "Vash bertemu Nicholas, seorang pengurus rumah tangga mencurigakan yang memikul salib besar. Namun, sebelum mereka bisa mengenal satu sama lain, mereka diserang oleh cacing besar yang menelan mereka dan bangunan tempat mereka berada.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/8UI6gDi6QDzwXtQNzwUdg9TfAyw.jpg",
-      "url": "https://www.mp4upload.com/embed-9l2lg8j2gv0b.html",
-      "embedUrl": "https://www.mp4upload.com/embed-9l2lg8j2gv0b.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9l2lg8j2gv0b",
-          "embedUrl": "https://www.mp4upload.com/embed-9l2lg8j2gv0b.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n01nnxc17lc9",
-          "embedUrl": "https://www.mp4upload.com/embed-n01nnxc17lc9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ncsp5hv03no2",
-          "embedUrl": "https://www.mp4upload.com/embed-ncsp5hv03no2.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/okv1nkv3cb1b",
-          "embedUrl": "https://www.mp4upload.com/embed-okv1nkv3cb1b.html"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/079d-1769882854753.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/079d-1769882854753.mp4"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxmYRO9V6rXVYPiL8hqZCHGJAOtruFlfsagIHgA7TGCSRWSmciZ0YhOIiKnvfelKVo6nIX4K7g77l1cOMyIijttcpYkFbn6oPz5Ht5UBin69iu_XIHHgiRLsXno4eG3QPRCjHIo",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxmYRO9V6rXVYPiL8hqZCHGJAOtruFlfsagIHgA7TGCSRWSmciZ0YhOIiKnvfelKVo6nIX4K7g77l1cOMyIijttcpYkFbn6oPz5Ht5UBin69iu_XIHHgiRLsXno4eG3QPRCjHIo"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "Anak Berkah",
-      "duration": "24m",
-      "synopsis": "Vash tertarik pada desa yang tampaknya ditinggalkan dengan kincir angin raksasa, karena alasan yang hanya dia yang tahu. Di sana, kelompok tersebut diserang oleh badai tembakan yang dahsyat.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/gn2x4ozxa5sZRVigKGq2s1VH9Rb.jpg",
-      "url": "https://www.mp4upload.com/embed-bjuzu72jeo6l.html",
-      "embedUrl": "https://www.mp4upload.com/embed-bjuzu72jeo6l.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bjuzu72jeo6l",
-          "embedUrl": "https://www.mp4upload.com/embed-bjuzu72jeo6l.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zuh7ftbbggmp",
-          "embedUrl": "https://www.mp4upload.com/embed-zuh7ftbbggmp.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lkbk9t0isfp6",
-          "embedUrl": "https://www.mp4upload.com/embed-lkbk9t0isfp6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/kxzf6whgfqxa",
-          "embedUrl": "https://www.mp4upload.com/embed-kxzf6whgfqxa.html"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/8273-1770488307257.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/8273-1770488307257.mp4"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwJLUn1h2yumWtULHNmaS88clNbOWYd9qthFfWKqM1KCbYVpj3VV8anqx0huM80L_4eZBzPYOHK62wye7PZTTiOBlcJg7Sp-FH2EUkHM3-CBHxrJQalwDMlSOeGdzRzTbqka2Y",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwJLUn1h2yumWtULHNmaS88clNbOWYd9qthFfWKqM1KCbYVpj3VV8anqx0huM80L_4eZBzPYOHK62wye7PZTTiOBlcJg7Sp-FH2EUkHM3-CBHxrJQalwDMlSOeGdzRzTbqka2Y"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Suatu ketika di Hopeland",
-      "duration": "24m",
-      "synopsis": "Vash dan Wolfwood menaiki kapal besar Sandsteamer untuk melakukan perjalanan ke tujuan akhir mereka, JuLai. Sekali lagi, mereka disergap oleh hujan tembakan, tapi kali ini, seseorang yang Wolfwood kenal.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/9JRdLSjcGrC0hl33lxRNpcSjbxN.jpg",
-      "url": "https://www.mp4upload.com/embed-ki62x4piyzxw.html",
-      "embedUrl": "https://www.mp4upload.com/embed-ki62x4piyzxw.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ki62x4piyzxw",
-          "embedUrl": "https://www.mp4upload.com/embed-ki62x4piyzxw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/n85snpqe6hc7",
-          "embedUrl": "https://www.mp4upload.com/embed-n85snpqe6hc7.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/hv7dupqakjnq",
-          "embedUrl": "https://www.mp4upload.com/embed-hv7dupqakjnq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4oatoh6jyq8p",
-          "embedUrl": "https://www.mp4upload.com/embed-4oatoh6jyq8p.html"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/e17c-1771098336634.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/e17c-1771098336634.mp4"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxXJXIjkhhhjNwkZ9HVrErwxla0yP7mvQACxqIgrb-IoG18Fn8q537vef2iUnuPwK2hByEjlIkinXz3JeTugmTgKvFW-ZLBJL-i2brgxUIeCtNYM5kJYJfktMOgIhJvfKIS0Xoh",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxXJXIjkhhhjNwkZ9HVrErwxla0yP7mvQACxqIgrb-IoG18Fn8q537vef2iUnuPwK2hByEjlIkinXz3JeTugmTgKvFW-ZLBJL-i2brgxUIeCtNYM5kJYJfktMOgIhJvfKIS0Xoh"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "KAYU SERIGALA",
-      "duration": "24m",
-      "synopsis": "Vash dan Wolfwood bekerja sama untuk menghentikan Livio, seorang pembunuh yang kehilangan kesadaran dirinya. Kekacauan semakin dipercepat dengan serangan yang dilakukan oleh Geng Pemuda Jahat. Saat hal ini terjadi, seseorang menyabotase Sandsteamer, mengirimkannya ke kursus kilat di Hopeland, kota asal Wolfwood.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/i7VRMw4i0zI1kVPhgcvCBxPxLnd.jpg",
-      "url": "https://www.mp4upload.com/embed-rq9ht3g2g6z1.html",
-      "embedUrl": "https://www.mp4upload.com/embed-rq9ht3g2g6z1.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rq9ht3g2g6z1",
-          "embedUrl": "https://www.mp4upload.com/embed-rq9ht3g2g6z1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/m63ntxbp6msm",
-          "embedUrl": "https://www.mp4upload.com/embed-m63ntxbp6msm.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/vuwnlsv5ufc1",
-          "embedUrl": "https://www.mp4upload.com/embed-vuwnlsv5ufc1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ekea17blyfnq",
-          "embedUrl": "https://www.mp4upload.com/embed-ekea17blyfnq.html"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/02f1-1771694107326.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/02f1-1771694107326.mp4"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw24EzWTuo_TfsDwba9TeT9ROQlm5KRFAnqTC8DH7k9jo0kay99gt7QSFCPugXPPgIUU5yWXdq2GetvqWIY8ZKXWrrVKVwwV34-Q7ZUVVfpjI6s3YJzmNbNQM-Jwy80Ekoh2o8",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw24EzWTuo_TfsDwba9TeT9ROQlm5KRFAnqTC8DH7k9jo0kay99gt7QSFCPugXPPgIUU5yWXdq2GetvqWIY8ZKXWrrVKVwwV34-Q7ZUVVfpjI6s3YJzmNbNQM-Jwy80Ekoh2o8"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Rumah kami",
-      "duration": "24m",
-      "synopsis": "Bertahun-tahun yang lalu, sebuah kapal koloni yang melakukan perjalanan melintasi luar angkasa untuk mencari rumah baru bagi umat manusia tiba-tiba mengalami keadaan darurat. Vash dan Knives muda diselamatkan oleh Rem dan mendarat darurat di planet Tak Bertuan dengan pesawat pelarian.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/dPTMT3RuQqx8G8G80JeqRbBwdrW.jpg",
-      "url": "https://www.mp4upload.com/embed-efz7abk5tsb1.html",
-      "embedUrl": "https://www.mp4upload.com/embed-efz7abk5tsb1.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/efz7abk5tsb1",
-          "embedUrl": "https://www.mp4upload.com/embed-efz7abk5tsb1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4umf15elx4kf",
-          "embedUrl": "https://www.mp4upload.com/embed-4umf15elx4kf.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/dh1l9lnymvun",
-          "embedUrl": "https://www.mp4upload.com/embed-dh1l9lnymvun.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/g3b1u8w0u75u",
-          "embedUrl": "https://www.mp4upload.com/embed-g3b1u8w0u75u.html"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/c90c-1772298061708.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/c90c-1772298061708.mp4"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw32f_GAAA2fHtD2CR-YVFmlW2NU-w23f1Ql8iCq7G95TfGi5cG22wd_rMpqbhlE9b1aq0hHXyaeyY65ugLT3FN2Wn0ddDFSEwFjQ7B9kgDuOpRO9ooVwMUpx0ue5jaRkZ8dfI",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw32f_GAAA2fHtD2CR-YVFmlW2NU-w23f1Ql8iCq7G95TfGi5cG22wd_rMpqbhlE9b1aq0hHXyaeyY65ugLT3FN2Wn0ddDFSEwFjQ7B9kgDuOpRO9ooVwMUpx0ue5jaRkZ8dfI"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Jutaan Pisau",
-      "duration": "24m",
-      "synopsis": "Setelah selamat dari kecelakaan itu, Vash memulai hidup dengan Luida dan Brad, sementara Knives membentuk aliansi dengan Conrad, pemimpin kelompok penelitian bernama Sinners. Si kembar akhirnya bertemu lagi di depan sederetan tanaman yang memerah karena terlalu banyak bekerja.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ajNQHBkBWzSJtvPp5U0U37NXjzF.jpg",
-      "url": "https://www.mp4upload.com/embed-zlizrhmy7u9x.html",
-      "embedUrl": "https://www.mp4upload.com/embed-zlizrhmy7u9x.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zlizrhmy7u9x",
-          "embedUrl": "https://www.mp4upload.com/embed-zlizrhmy7u9x.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/tfpp4hxw1ouh",
-          "embedUrl": "https://www.mp4upload.com/embed-tfpp4hxw1ouh.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/viapk11zsg1w",
-          "embedUrl": "https://www.mp4upload.com/embed-viapk11zsg1w.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/srwvbu2wfaer",
-          "embedUrl": "https://www.mp4upload.com/embed-srwvbu2wfaer.html"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/2418-1772906817789.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/2418-1772906817789.mp4"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw76_8vHyBtRdntOdBVAdeRciAPBzes9lVPR_IGsXQ4BlX7ADGL5srJOHjNN44IttvOnIS0S1EoQlHWXRJmDe52Kg-A2VsIl5To3GiK0XgqJbYexu-D-45Z6qupiSl6KQ1tfqo_",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw76_8vHyBtRdntOdBVAdeRciAPBzes9lVPR_IGsXQ4BlX7ADGL5srJOHjNN44IttvOnIS0S1EoQlHWXRJmDe52Kg-A2VsIl5To3GiK0XgqJbYexu-D-45Z6qupiSl6KQ1tfqo_"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Kemanusiaan",
-      "duration": "24m",
-      "synopsis": "Meryl dan Roberto dibawa ke JuLai, Kota Ketiga, oleh Zazie. Di sana, mereka belajar mengapa dan bagaimana umat manusia berakhir di planet ini, Tanah Tak Bertuan. Mereka juga melihat Conrad, mantan pemimpin kelompok penelitian Sinners, yang menjelaskan tujuannya. Sementara itu, Vash dan Wolfwood mencapai lantai atas Menara JuLai, tempat Knives menunggu.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/ddO1NYKO6GkdG9SAov3E3JDoLXj.jpg",
-      "url": "https://www.mp4upload.com/embed-cbc9u965xhcy.html",
-      "embedUrl": "https://www.mp4upload.com/embed-cbc9u965xhcy.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/cbc9u965xhcy",
-          "embedUrl": "https://www.mp4upload.com/embed-cbc9u965xhcy.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/65ts0jlkpq6j",
-          "embedUrl": "https://www.mp4upload.com/embed-65ts0jlkpq6j.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/lg7y0fb7tgxi",
-          "embedUrl": "https://www.mp4upload.com/embed-lg7y0fb7tgxi.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rdaclwbq0um0",
-          "embedUrl": "https://www.mp4upload.com/embed-rdaclwbq0um0.html"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/44e3-1773509093259.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/44e3-1773509093259.mp4"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw5H3ecTYOiBxKey6eSSBvkxem2-JqLtFqzq5KcD9o-vYJeQWlMr4llI1zzcCrxbgnNb_npBO_nIdMqRcIMhraR8spXKMVRz1pcCLTo3u1Fw85Hx7-4Xk-tsXOnbI2PGEmG-rM2&origin=klapataru.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw5H3ecTYOiBxKey6eSSBvkxem2-JqLtFqzq5KcD9o-vYJeQWlMr4llI1zzcCrxbgnNb_npBO_nIdMqRcIMhraR8spXKMVRz1pcCLTo3u1Fw85Hx7-4Xk-tsXOnbI2PGEmG-rM2&origin=klapataru.blogspot.com"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Ke Dunia Baru",
-      "duration": "24m",
-      "synopsis": "Terperangkap dalam perangkap Knives, Vash dijatuhkan ke dalam kolam raksasa. Di sana, Knives menyerang kenangan berharga yang membantu Vash mempertahankan cintanya terhadap kemanusiaan. Saat Vash dan Knives berbenturan di alam metafisik ini, Meryl menyaksikan manifestasi fisik yang menakjubkan.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/kZ22uJgKh5hiWaY78j08m6iJUQJ.jpg",
-      "url": "https://www.mp4upload.com/embed-30cuh6a8v2li.html",
-      "embedUrl": "https://www.mp4upload.com/embed-30cuh6a8v2li.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/30cuh6a8v2li",
-          "embedUrl": "https://www.mp4upload.com/embed-30cuh6a8v2li.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qmmqa7z44qol",
-          "embedUrl": "https://www.mp4upload.com/embed-qmmqa7z44qol.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9sxxcbq0yj1q",
-          "embedUrl": "https://www.mp4upload.com/embed-9sxxcbq0yj1q.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nd1wy9ojb3eq",
-          "embedUrl": "https://www.mp4upload.com/embed-nd1wy9ojb3eq.html"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/d1fe-1774130431294.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/d1fe-1774130431294.mp4"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzzQAQWRc49xCD8GBJWetcn_RqfOxMCSmOqtejPuCBr2NSNWuPL-b6yTJ3JYSpXPEKBRydmhR5oNh23G3YPyZ0uPF87NwFWvuDCDhqT22eHpb8ZwOjDNnTWmQ49HLHuUA255MxR&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzzQAQWRc49xCD8GBJWetcn_RqfOxMCSmOqtejPuCBr2NSNWuPL-b6yTJ3JYSpXPEKBRydmhR5oNh23G3YPyZ0uPF87NwFWvuDCDhqT22eHpb8ZwOjDNnTWmQ49HLHuUA255MxR&origin="
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Kemana kamu pergi?",
-      "duration": "24m",
-      "synopsis": "Trigun Stargaze — Trigun Stargaze Episode 12 (End) Subtitle Indonesia",
-      "thumbnail": "https://image.tmdb.org/t/p/original/154541l.jpg",
-      "url": "https://www.mp4upload.com/embed-4osukcjck8nh.html",
-      "embedUrl": "https://www.mp4upload.com/embed-4osukcjck8nh.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/4osukcjck8nh",
-          "embedUrl": "https://www.mp4upload.com/embed-4osukcjck8nh.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wbqqigpdnlr1",
-          "embedUrl": "https://www.mp4upload.com/embed-wbqqigpdnlr1.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/url3gvysbse6",
-          "embedUrl": "https://www.mp4upload.com/embed-url3gvysbse6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/5ua9656i6a7p",
-          "embedUrl": "https://www.mp4upload.com/embed-5ua9656i6a7p.html"
-        },
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://storage.animekita.org/ro/5df5-1774718456130.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/5df5-1774718456130.mp4"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dypZsh7cg5l7-deLvA3Iny1KD7l5JT5I7rWCHvscu-5xlbcWtgVJonDJQlFskNGudiTiZrjPSSj_hB10K9FK8brkmwgH7lhzcVXJrXyKvoHiYQbX3UGgzYfqynQRFhD7mQ4oVVT&origin=",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dypZsh7cg5l7-deLvA3Iny1KD7l5JT5I7rWCHvscu-5xlbcWtgVJonDJQlFskNGudiTiZrjPSSj_hB10K9FK8brkmwgH7lhzcVXJrXyKvoHiYQbX3UGgzYfqynQRFhD7mQ4oVVT&origin="
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/1ad7-1768066106871.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/1ad7-1768066106871.mp4"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Manusia Lari",
+   "duration": "24m",
+   "synopsis": "Vash berada dalam bahaya lagi sekarang karena penduduk kota biasa yang telah mendengar tentang hadiah tersebut mengejarnya.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/q2T2pdmYtfhdkZFvLkq1nZHeQtv.jpg",
+   "url": "https://www.mp4upload.com/embed-4663qulu72wg.html",
+   "embedUrl": "https://www.mp4upload.com/embed-4663qulu72wg.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4663qulu72wg",
+     "embedUrl": "https://www.mp4upload.com/embed-4663qulu72wg.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ws4a5qo19667",
+     "embedUrl": "https://www.mp4upload.com/embed-ws4a5qo19667.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/arnl6ijlfa0e",
+     "embedUrl": "https://www.mp4upload.com/embed-arnl6ijlfa0e.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 360p SD",
+     "quality": "360p SD",
+     "label": "360p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bfasyahjsu4v",
+     "embedUrl": "https://www.mp4upload.com/embed-bfasyahjsu4v.html"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/a2ef-1768667157536.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/a2ef-1768667157536.mp4"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/8fba-1768667395232.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/8fba-1768667395232.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx_S2Ynmg3ekhF6j0XK_PAn-I0UlbpQy5A1TYJlkEG6LPX99ijccqI77b2AdRRn3X6Hoeg5tjWvhQ-DYzbmV3iQ_yxQ55jp10xHtXOAI8VZvo9EPbyEGuXRhJWjPLtTeZ5RpUc",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx_S2Ynmg3ekhF6j0XK_PAn-I0UlbpQy5A1TYJlkEG6LPX99ijccqI77b2AdRRn3X6Hoeg5tjWvhQ-DYzbmV3iQ_yxQ55jp10xHtXOAI8VZvo9EPbyEGuXRhJWjPLtTeZ5RpUc"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Cahaya Terang, Bersinar Melalui Kegelapan",
+   "duration": "24m",
+   "synopsis": "Vash, kota Jeneora Rock, dan Nebraska mencapai gencatan senjata tiga pihak, namun kedamaian singkat mereka dirusak oleh penyerang lain. Tampaknya dia juga mengincar tanaman itu, tapi sepertinya ada sesuatu yang lebih jahat yang sedang terjadi.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/tLw38Xk9YZBEAYJQXAq1aca4vwP.jpg",
+   "url": "https://www.mp4upload.com/embed-yhlkixttjvov.html",
+   "embedUrl": "https://www.mp4upload.com/embed-yhlkixttjvov.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/yhlkixttjvov",
+     "embedUrl": "https://www.mp4upload.com/embed-yhlkixttjvov.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/slqrum7g1x8p",
+     "embedUrl": "https://www.mp4upload.com/embed-slqrum7g1x8p.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/niatiyb51vgz",
+     "embedUrl": "https://www.mp4upload.com/embed-niatiyb51vgz.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 360p SD",
+     "quality": "360p SD",
+     "label": "360p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/xcdp77r3ymtx",
+     "embedUrl": "https://www.mp4upload.com/embed-xcdp77r3ymtx.html"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/29ea-1769272805564.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/29ea-1769272805564.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxz-M72H6sdKq1i_DhdLscU5QnidNDJInCTeQbZoBm54kyvADxbTMogJ6KuN8paH5-OkB25ot_bvENCsMZ1woyu2Ve-ZQY0vUjP6fj8PaY2Fw7D70tavsI4t3dIwmSZ81Px0p0I",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxz-M72H6sdKq1i_DhdLscU5QnidNDJInCTeQbZoBm54kyvADxbTMogJ6KuN8paH5-OkB25ot_bvENCsMZ1woyu2Ve-ZQY0vUjP6fj8PaY2Fw7D70tavsI4t3dIwmSZ81Px0p0I"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "LAPAR!",
+   "duration": "24m",
+   "synopsis": "Vash bertemu Nicholas, seorang pengurus rumah tangga mencurigakan yang memikul salib besar. Namun, sebelum mereka bisa mengenal satu sama lain, mereka diserang oleh cacing besar yang menelan mereka dan bangunan tempat mereka berada.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/8UI6gDi6QDzwXtQNzwUdg9TfAyw.jpg",
+   "url": "https://www.mp4upload.com/embed-9l2lg8j2gv0b.html",
+   "embedUrl": "https://www.mp4upload.com/embed-9l2lg8j2gv0b.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9l2lg8j2gv0b",
+     "embedUrl": "https://www.mp4upload.com/embed-9l2lg8j2gv0b.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n01nnxc17lc9",
+     "embedUrl": "https://www.mp4upload.com/embed-n01nnxc17lc9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ncsp5hv03no2",
+     "embedUrl": "https://www.mp4upload.com/embed-ncsp5hv03no2.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 360p SD",
+     "quality": "360p SD",
+     "label": "360p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/okv1nkv3cb1b",
+     "embedUrl": "https://www.mp4upload.com/embed-okv1nkv3cb1b.html"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/079d-1769882854753.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/079d-1769882854753.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxmYRO9V6rXVYPiL8hqZCHGJAOtruFlfsagIHgA7TGCSRWSmciZ0YhOIiKnvfelKVo6nIX4K7g77l1cOMyIijttcpYkFbn6oPz5Ht5UBin69iu_XIHHgiRLsXno4eG3QPRCjHIo",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxmYRO9V6rXVYPiL8hqZCHGJAOtruFlfsagIHgA7TGCSRWSmciZ0YhOIiKnvfelKVo6nIX4K7g77l1cOMyIijttcpYkFbn6oPz5Ht5UBin69iu_XIHHgiRLsXno4eG3QPRCjHIo"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Anak Berkah",
+   "duration": "24m",
+   "synopsis": "Vash tertarik pada desa yang tampaknya ditinggalkan dengan kincir angin raksasa, karena alasan yang hanya dia yang tahu. Di sana, kelompok tersebut diserang oleh badai tembakan yang dahsyat.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/gn2x4ozxa5sZRVigKGq2s1VH9Rb.jpg",
+   "url": "https://www.mp4upload.com/embed-bjuzu72jeo6l.html",
+   "embedUrl": "https://www.mp4upload.com/embed-bjuzu72jeo6l.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bjuzu72jeo6l",
+     "embedUrl": "https://www.mp4upload.com/embed-bjuzu72jeo6l.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zuh7ftbbggmp",
+     "embedUrl": "https://www.mp4upload.com/embed-zuh7ftbbggmp.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/lkbk9t0isfp6",
+     "embedUrl": "https://www.mp4upload.com/embed-lkbk9t0isfp6.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 360p SD",
+     "quality": "360p SD",
+     "label": "360p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/kxzf6whgfqxa",
+     "embedUrl": "https://www.mp4upload.com/embed-kxzf6whgfqxa.html"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/8273-1770488307257.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/8273-1770488307257.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwJLUn1h2yumWtULHNmaS88clNbOWYd9qthFfWKqM1KCbYVpj3VV8anqx0huM80L_4eZBzPYOHK62wye7PZTTiOBlcJg7Sp-FH2EUkHM3-CBHxrJQalwDMlSOeGdzRzTbqka2Y",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwJLUn1h2yumWtULHNmaS88clNbOWYd9qthFfWKqM1KCbYVpj3VV8anqx0huM80L_4eZBzPYOHK62wye7PZTTiOBlcJg7Sp-FH2EUkHM3-CBHxrJQalwDMlSOeGdzRzTbqka2Y"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Suatu ketika di Hopeland",
+   "duration": "24m",
+   "synopsis": "Vash dan Wolfwood menaiki kapal besar Sandsteamer untuk melakukan perjalanan ke tujuan akhir mereka, JuLai. Sekali lagi, mereka disergap oleh hujan tembakan, tapi kali ini, seseorang yang Wolfwood kenal.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/9JRdLSjcGrC0hl33lxRNpcSjbxN.jpg",
+   "url": "https://www.mp4upload.com/embed-ki62x4piyzxw.html",
+   "embedUrl": "https://www.mp4upload.com/embed-ki62x4piyzxw.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ki62x4piyzxw",
+     "embedUrl": "https://www.mp4upload.com/embed-ki62x4piyzxw.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/n85snpqe6hc7",
+     "embedUrl": "https://www.mp4upload.com/embed-n85snpqe6hc7.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/hv7dupqakjnq",
+     "embedUrl": "https://www.mp4upload.com/embed-hv7dupqakjnq.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 360p SD",
+     "quality": "360p SD",
+     "label": "360p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4oatoh6jyq8p",
+     "embedUrl": "https://www.mp4upload.com/embed-4oatoh6jyq8p.html"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/e17c-1771098336634.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/e17c-1771098336634.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxXJXIjkhhhjNwkZ9HVrErwxla0yP7mvQACxqIgrb-IoG18Fn8q537vef2iUnuPwK2hByEjlIkinXz3JeTugmTgKvFW-ZLBJL-i2brgxUIeCtNYM5kJYJfktMOgIhJvfKIS0Xoh",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxXJXIjkhhhjNwkZ9HVrErwxla0yP7mvQACxqIgrb-IoG18Fn8q537vef2iUnuPwK2hByEjlIkinXz3JeTugmTgKvFW-ZLBJL-i2brgxUIeCtNYM5kJYJfktMOgIhJvfKIS0Xoh"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "KAYU SERIGALA",
+   "duration": "24m",
+   "synopsis": "Vash dan Wolfwood bekerja sama untuk menghentikan Livio, seorang pembunuh yang kehilangan kesadaran dirinya. Kekacauan semakin dipercepat dengan serangan yang dilakukan oleh Geng Pemuda Jahat. Saat hal ini terjadi, seseorang menyabotase Sandsteamer, mengirimkannya ke kursus kilat di Hopeland, kota asal Wolfwood.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/i7VRMw4i0zI1kVPhgcvCBxPxLnd.jpg",
+   "url": "https://www.mp4upload.com/embed-rq9ht3g2g6z1.html",
+   "embedUrl": "https://www.mp4upload.com/embed-rq9ht3g2g6z1.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rq9ht3g2g6z1",
+     "embedUrl": "https://www.mp4upload.com/embed-rq9ht3g2g6z1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/m63ntxbp6msm",
+     "embedUrl": "https://www.mp4upload.com/embed-m63ntxbp6msm.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/vuwnlsv5ufc1",
+     "embedUrl": "https://www.mp4upload.com/embed-vuwnlsv5ufc1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 360p SD",
+     "quality": "360p SD",
+     "label": "360p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ekea17blyfnq",
+     "embedUrl": "https://www.mp4upload.com/embed-ekea17blyfnq.html"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/02f1-1771694107326.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/02f1-1771694107326.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw24EzWTuo_TfsDwba9TeT9ROQlm5KRFAnqTC8DH7k9jo0kay99gt7QSFCPugXPPgIUU5yWXdq2GetvqWIY8ZKXWrrVKVwwV34-Q7ZUVVfpjI6s3YJzmNbNQM-Jwy80Ekoh2o8",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw24EzWTuo_TfsDwba9TeT9ROQlm5KRFAnqTC8DH7k9jo0kay99gt7QSFCPugXPPgIUU5yWXdq2GetvqWIY8ZKXWrrVKVwwV34-Q7ZUVVfpjI6s3YJzmNbNQM-Jwy80Ekoh2o8"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Rumah kami",
+   "duration": "24m",
+   "synopsis": "Bertahun-tahun yang lalu, sebuah kapal koloni yang melakukan perjalanan melintasi luar angkasa untuk mencari rumah baru bagi umat manusia tiba-tiba mengalami keadaan darurat. Vash dan Knives muda diselamatkan oleh Rem dan mendarat darurat di planet Tak Bertuan dengan pesawat pelarian.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/dPTMT3RuQqx8G8G80JeqRbBwdrW.jpg",
+   "url": "https://www.mp4upload.com/embed-efz7abk5tsb1.html",
+   "embedUrl": "https://www.mp4upload.com/embed-efz7abk5tsb1.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/efz7abk5tsb1",
+     "embedUrl": "https://www.mp4upload.com/embed-efz7abk5tsb1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4umf15elx4kf",
+     "embedUrl": "https://www.mp4upload.com/embed-4umf15elx4kf.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/dh1l9lnymvun",
+     "embedUrl": "https://www.mp4upload.com/embed-dh1l9lnymvun.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 360p SD",
+     "quality": "360p SD",
+     "label": "360p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/g3b1u8w0u75u",
+     "embedUrl": "https://www.mp4upload.com/embed-g3b1u8w0u75u.html"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/c90c-1772298061708.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/c90c-1772298061708.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw32f_GAAA2fHtD2CR-YVFmlW2NU-w23f1Ql8iCq7G95TfGi5cG22wd_rMpqbhlE9b1aq0hHXyaeyY65ugLT3FN2Wn0ddDFSEwFjQ7B9kgDuOpRO9ooVwMUpx0ue5jaRkZ8dfI",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw32f_GAAA2fHtD2CR-YVFmlW2NU-w23f1Ql8iCq7G95TfGi5cG22wd_rMpqbhlE9b1aq0hHXyaeyY65ugLT3FN2Wn0ddDFSEwFjQ7B9kgDuOpRO9ooVwMUpx0ue5jaRkZ8dfI"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Jutaan Pisau",
+   "duration": "24m",
+   "synopsis": "Setelah selamat dari kecelakaan itu, Vash memulai hidup dengan Luida dan Brad, sementara Knives membentuk aliansi dengan Conrad, pemimpin kelompok penelitian bernama Sinners. Si kembar akhirnya bertemu lagi di depan sederetan tanaman yang memerah karena terlalu banyak bekerja.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ajNQHBkBWzSJtvPp5U0U37NXjzF.jpg",
+   "url": "https://www.mp4upload.com/embed-zlizrhmy7u9x.html",
+   "embedUrl": "https://www.mp4upload.com/embed-zlizrhmy7u9x.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zlizrhmy7u9x",
+     "embedUrl": "https://www.mp4upload.com/embed-zlizrhmy7u9x.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/tfpp4hxw1ouh",
+     "embedUrl": "https://www.mp4upload.com/embed-tfpp4hxw1ouh.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/viapk11zsg1w",
+     "embedUrl": "https://www.mp4upload.com/embed-viapk11zsg1w.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 360p SD",
+     "quality": "360p SD",
+     "label": "360p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/srwvbu2wfaer",
+     "embedUrl": "https://www.mp4upload.com/embed-srwvbu2wfaer.html"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/2418-1772906817789.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/2418-1772906817789.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw76_8vHyBtRdntOdBVAdeRciAPBzes9lVPR_IGsXQ4BlX7ADGL5srJOHjNN44IttvOnIS0S1EoQlHWXRJmDe52Kg-A2VsIl5To3GiK0XgqJbYexu-D-45Z6qupiSl6KQ1tfqo_",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw76_8vHyBtRdntOdBVAdeRciAPBzes9lVPR_IGsXQ4BlX7ADGL5srJOHjNN44IttvOnIS0S1EoQlHWXRJmDe52Kg-A2VsIl5To3GiK0XgqJbYexu-D-45Z6qupiSl6KQ1tfqo_"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Kemanusiaan",
+   "duration": "24m",
+   "synopsis": "Meryl dan Roberto dibawa ke JuLai, Kota Ketiga, oleh Zazie. Di sana, mereka belajar mengapa dan bagaimana umat manusia berakhir di planet ini, Tanah Tak Bertuan. Mereka juga melihat Conrad, mantan pemimpin kelompok penelitian Sinners, yang menjelaskan tujuannya. Sementara itu, Vash dan Wolfwood mencapai lantai atas Menara JuLai, tempat Knives menunggu.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/ddO1NYKO6GkdG9SAov3E3JDoLXj.jpg",
+   "url": "https://www.mp4upload.com/embed-cbc9u965xhcy.html",
+   "embedUrl": "https://www.mp4upload.com/embed-cbc9u965xhcy.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/cbc9u965xhcy",
+     "embedUrl": "https://www.mp4upload.com/embed-cbc9u965xhcy.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/65ts0jlkpq6j",
+     "embedUrl": "https://www.mp4upload.com/embed-65ts0jlkpq6j.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/lg7y0fb7tgxi",
+     "embedUrl": "https://www.mp4upload.com/embed-lg7y0fb7tgxi.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 360p SD",
+     "quality": "360p SD",
+     "label": "360p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rdaclwbq0um0",
+     "embedUrl": "https://www.mp4upload.com/embed-rdaclwbq0um0.html"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/44e3-1773509093259.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/44e3-1773509093259.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw5H3ecTYOiBxKey6eSSBvkxem2-JqLtFqzq5KcD9o-vYJeQWlMr4llI1zzcCrxbgnNb_npBO_nIdMqRcIMhraR8spXKMVRz1pcCLTo3u1Fw85Hx7-4Xk-tsXOnbI2PGEmG-rM2&origin=klapataru.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw5H3ecTYOiBxKey6eSSBvkxem2-JqLtFqzq5KcD9o-vYJeQWlMr4llI1zzcCrxbgnNb_npBO_nIdMqRcIMhraR8spXKMVRz1pcCLTo3u1Fw85Hx7-4Xk-tsXOnbI2PGEmG-rM2&origin=klapataru.blogspot.com"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Ke Dunia Baru",
+   "duration": "24m",
+   "synopsis": "Terperangkap dalam perangkap Knives, Vash dijatuhkan ke dalam kolam raksasa. Di sana, Knives menyerang kenangan berharga yang membantu Vash mempertahankan cintanya terhadap kemanusiaan. Saat Vash dan Knives berbenturan di alam metafisik ini, Meryl menyaksikan manifestasi fisik yang menakjubkan.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/kZ22uJgKh5hiWaY78j08m6iJUQJ.jpg",
+   "url": "https://www.mp4upload.com/embed-30cuh6a8v2li.html",
+   "embedUrl": "https://www.mp4upload.com/embed-30cuh6a8v2li.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/30cuh6a8v2li",
+     "embedUrl": "https://www.mp4upload.com/embed-30cuh6a8v2li.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qmmqa7z44qol",
+     "embedUrl": "https://www.mp4upload.com/embed-qmmqa7z44qol.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9sxxcbq0yj1q",
+     "embedUrl": "https://www.mp4upload.com/embed-9sxxcbq0yj1q.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 360p SD",
+     "quality": "360p SD",
+     "label": "360p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/nd1wy9ojb3eq",
+     "embedUrl": "https://www.mp4upload.com/embed-nd1wy9ojb3eq.html"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/d1fe-1774130431294.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/d1fe-1774130431294.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzzQAQWRc49xCD8GBJWetcn_RqfOxMCSmOqtejPuCBr2NSNWuPL-b6yTJ3JYSpXPEKBRydmhR5oNh23G3YPyZ0uPF87NwFWvuDCDhqT22eHpb8ZwOjDNnTWmQ49HLHuUA255MxR&origin=",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzzQAQWRc49xCD8GBJWetcn_RqfOxMCSmOqtejPuCBr2NSNWuPL-b6yTJ3JYSpXPEKBRydmhR5oNh23G3YPyZ0uPF87NwFWvuDCDhqT22eHpb8ZwOjDNnTWmQ49HLHuUA255MxR&origin="
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Kemana kamu pergi?",
+   "duration": "24m",
+   "synopsis": "Trigun Stargaze — Trigun Stargaze Episode 12 (End) Subtitle Indonesia",
+   "thumbnail": "https://image.tmdb.org/t/p/original/154541l.jpg",
+   "url": "https://www.mp4upload.com/embed-4osukcjck8nh.html",
+   "embedUrl": "https://www.mp4upload.com/embed-4osukcjck8nh.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/4osukcjck8nh",
+     "embedUrl": "https://www.mp4upload.com/embed-4osukcjck8nh.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wbqqigpdnlr1",
+     "embedUrl": "https://www.mp4upload.com/embed-wbqqigpdnlr1.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/url3gvysbse6",
+     "embedUrl": "https://www.mp4upload.com/embed-url3gvysbse6.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 360p SD",
+     "quality": "360p SD",
+     "label": "360p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/5ua9656i6a7p",
+     "embedUrl": "https://www.mp4upload.com/embed-5ua9656i6a7p.html"
+    },
+    {
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://storage.animekita.org/ro/5df5-1774718456130.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/5df5-1774718456130.mp4"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dypZsh7cg5l7-deLvA3Iny1KD7l5JT5I7rWCHvscu-5xlbcWtgVJonDJQlFskNGudiTiZrjPSSj_hB10K9FK8brkmwgH7lhzcVXJrXyKvoHiYQbX3UGgzYfqynQRFhD7mQ4oVVT&origin=",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dypZsh7cg5l7-deLvA3Iny1KD7l5JT5I7rWCHvscu-5xlbcWtgVJonDJQlFskNGudiTiZrjPSSj_hB10K9FK8brkmwgH7lhzcVXJrXyKvoHiYQbX3UGgzYfqynQRFhD7mQ4oVVT&origin="
+    }
+   ]
+  }
+ ],
+ "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx163144-XdVwFRxPGY6j.jpg",
+ "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/163144-EyR6TQyQVbx5.jpg",
+ "anilistId": 163144,
+ "malId": 54863
 }

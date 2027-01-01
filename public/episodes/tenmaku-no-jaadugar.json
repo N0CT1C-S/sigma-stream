@@ -550,10 +550,10 @@
   },
   {
    "number": 12,
-   "title": "Episode 12",
+   "title": "The Steppe, Ever Unchanging",
    "duration": "24m",
    "synopsis": "Tenmaku no Jaadugar — Tenmaku no Jaadugar Episode 12 (End) Subtitle Indonesia",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/95e53e68-f853-4168-8628-b71dece49170/thumbnail.jpg",
+   "thumbnail": "https://media.kitsu.app/episode/381733/thumbnail/61eee33d042f0ffc0903853140a1112e.jpg",
    "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F95e53e68-f853-4168-8628-b71dece49170%2Fplaylist.m3u8",
    "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F95e53e68-f853-4168-8628-b71dece49170%2Fplaylist.m3u8",
    "servers": [
@@ -599,5 +599,9 @@
     }
    ]
   }
- ]
+ ],
+ "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx190569-KnCQLI3Z8hPX.jpg",
+ "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/190569-fQrApHKs9PIz.jpg",
+ "anilistId": 190569,
+ "malId": 61483
 }

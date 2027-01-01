@@ -1,635 +1,639 @@
 {
-  "id": "fx-senshi-kurumi-chan",
-  "title": "FX Senshi Kurumi-chan",
-  "total": 12,
-  "episodes": [
+ "id": "fx-senshi-kurumi-chan",
+ "title": "FX Senshi Kurumi-chan",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Apa itu Valas?",
+   "duration": "24m",
+   "synopsis": "Kurumi memasuki dunia forex untuk membuktikan bahwa dia bisa sukses dimana ibunya pernah gagal.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/9SnAPMswGzC6OsBO6mGUrlPdBBB.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe768d0fe-6564-4c1a-99ee-9737603092ea%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe768d0fe-6564-4c1a-99ee-9737603092ea%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "Apa itu Valas?",
-      "duration": "24m",
-      "synopsis": "Kurumi memasuki dunia forex untuk membuktikan bahwa dia bisa sukses dimana ibunya pernah gagal.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/9SnAPMswGzC6OsBO6mGUrlPdBBB.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe768d0fe-6564-4c1a-99ee-9737603092ea%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe768d0fe-6564-4c1a-99ee-9737603092ea%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/e768d0fe-6564-4c1a-99ee-9737603092ea/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe768d0fe-6564-4c1a-99ee-9737603092ea%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/x7zaCJi7q",
-          "embedUrl": "https://player.abyssplayer.com/x7zaCJi7q"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3vwu9c4qln54",
-          "embedUrl": "https://www.mp4upload.com/embed-3vwu9c4qln54.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7t72kixu2gtu",
-          "embedUrl": "https://www.mp4upload.com/embed-7t72kixu2gtu.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/51cu1tuwp41k",
-          "embedUrl": "https://www.mp4upload.com/embed-51cu1tuwp41k.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw7hUJdbonhGWdwZx2nMPG7Vy-G8SM33g3HtgiK0oqin3AvskofMoPyfH2Enesl-4KBeqGjMv4pPhiLHC5ZQ-J-TjlzmNiuaOF9moxuc4w4ERJ6X95SSYgqbG5jhbfMmQFyBLI8",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw7hUJdbonhGWdwZx2nMPG7Vy-G8SM33g3HtgiK0oqin3AvskofMoPyfH2Enesl-4KBeqGjMv4pPhiLHC5ZQ-J-TjlzmNiuaOF9moxuc4w4ERJ6X95SSYgqbG5jhbfMmQFyBLI8"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/e768d0fe-6564-4c1a-99ee-9737603092ea/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe768d0fe-6564-4c1a-99ee-9737603092ea%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Tidak apa-apa, Saya Punya Leverage",
-      "duration": "24m",
-      "synopsis": "Setelah mendapat nasihat dari temannya Mochiko, Kurumi mengambil posisi berisiko dalam memperdagangkan dolar Australia.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/wKhoqnH9KIKcZ68f7DnRoKiqgg0.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0a3776ef-e9af-463e-8812-c1b31964a184%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0a3776ef-e9af-463e-8812-c1b31964a184%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/0a3776ef-e9af-463e-8812-c1b31964a184/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0a3776ef-e9af-463e-8812-c1b31964a184%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/90QwsYkW-",
-          "embedUrl": "https://player.abyssplayer.com/90QwsYkW-"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nxbxlrg2nca6",
-          "embedUrl": "https://www.mp4upload.com/embed-nxbxlrg2nca6.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7bpeetqydf5p",
-          "embedUrl": "https://www.mp4upload.com/embed-7bpeetqydf5p.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/acsrq5ir3m1t",
-          "embedUrl": "https://www.mp4upload.com/embed-acsrq5ir3m1t.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzctf3gwc_8tfDts5PE6e-uRJD0xGG8Dd0xVoRmmih2cRyDYzipSEHLZwi_vq2wqk-xvB_zYsDdHPK1xLagEL0PmLPfeYuVVDPx2q6_bBeY2gbUTHblRhC7mjiiWk3DbAG6rQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzctf3gwc_8tfDts5PE6e-uRJD0xGG8Dd0xVoRmmih2cRyDYzipSEHLZwi_vq2wqk-xvB_zYsDdHPK1xLagEL0PmLPfeYuVVDPx2q6_bBeY2gbUTHblRhC7mjiiWk3DbAG6rQ"
-        }
-      ]
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/x7zaCJi7q",
+     "embedUrl": "https://player.abyssplayer.com/x7zaCJi7q"
     },
     {
-      "number": 3,
-      "title": "Apakah Saya Harus Mengurangi Kerugian Saya…?",
-      "duration": "24m",
-      "synopsis": "AUD/JPY membawa Kurumi dalam perjalanan yang liar, dan dia mendapati dirinya berisiko kehilangan semua uang yang \"dipinjamnya\".",
-      "thumbnail": "https://image.tmdb.org/t/p/original/gT7ZnGdRn75OE79Xa71PZTkRd4K.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F83c32f79-50b7-48c6-bff9-de81c8a9b75b%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F83c32f79-50b7-48c6-bff9-de81c8a9b75b%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/83c32f79-50b7-48c6-bff9-de81c8a9b75b/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F83c32f79-50b7-48c6-bff9-de81c8a9b75b%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/j9Y_yPi1c",
-          "embedUrl": "https://player.abyssplayer.com/j9Y_yPi1c"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/d6ub0japmn44",
-          "embedUrl": "https://www.mp4upload.com/embed-d6ub0japmn44.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/q74pq6jayv0x",
-          "embedUrl": "https://www.mp4upload.com/embed-q74pq6jayv0x.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/k3b9f52v5y1n",
-          "embedUrl": "https://www.mp4upload.com/embed-k3b9f52v5y1n.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzmStK36qKSzmq12DVpe6rSo2lAr0l4buHrgUTEvgnerU81TPx50vsumyxfeHKToC4YL8dKoED5ldaeG3qdqq3sRtGOYfO_I1Ew2Xw7OC5LYj_vPSHiz8Gh6vzr_4wpmA6CyGA",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzmStK36qKSzmq12DVpe6rSo2lAr0l4buHrgUTEvgnerU81TPx50vsumyxfeHKToC4YL8dKoED5ldaeG3qdqq3sRtGOYfO_I1Ew2Xw7OC5LYj_vPSHiz8Gh6vzr_4wpmA6CyGA"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3vwu9c4qln54",
+     "embedUrl": "https://www.mp4upload.com/embed-3vwu9c4qln54.html"
     },
     {
-      "number": 4,
-      "title": "Tidak Memiliki Kerugian yang Belum Direalisasi Adalah Yang Terbaik",
-      "duration": "24m",
-      "synopsis": "Kurumi mengalami konfrontasi yang canggung dengan ayahnya, dan kemudian terikat untuk mengajar forex kepada investor baru.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/nRHdbmHPae6TMT8CGP1hRqcuEbz.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F338c46ec-9232-4739-8606-8346f5a90f5d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F338c46ec-9232-4739-8606-8346f5a90f5d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/338c46ec-9232-4739-8606-8346f5a90f5d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F338c46ec-9232-4739-8606-8346f5a90f5d%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/IdF_B6xV4",
-          "embedUrl": "https://player.abyssplayer.com/IdF_B6xV4"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/375t0651yb6e",
-          "embedUrl": "https://www.mp4upload.com/embed-375t0651yb6e.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8f0rx7l2d0rq",
-          "embedUrl": "https://www.mp4upload.com/embed-8f0rx7l2d0rq.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/o0pi0blvbyjs",
-          "embedUrl": "https://www.mp4upload.com/embed-o0pi0blvbyjs.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzhJaiFA_7Ko0Dj5HoosvrUWKsm04SUfB0EYXCvtP9g8FmkjnuG0W1AaNeQHpsfLeIvPA8h9vaCZMrJ2-d63l1M6Az8tL0kVOnrvcFoj66XgdHVh2AXUwG-cvZBA-4rm788bJyo",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzhJaiFA_7Ko0Dj5HoosvrUWKsm04SUfB0EYXCvtP9g8FmkjnuG0W1AaNeQHpsfLeIvPA8h9vaCZMrJ2-d63l1M6Az8tL0kVOnrvcFoj66XgdHVh2AXUwG-cvZBA-4rm788bJyo"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7t72kixu2gtu",
+     "embedUrl": "https://www.mp4upload.com/embed-7t72kixu2gtu.html"
     },
     {
-      "number": 5,
-      "title": "Panjang? Pendek? Mana yang Saya Pilih?",
-      "duration": "24m",
-      "synopsis": "Kurumi berhenti dari forex dan berusaha keras mencari hobi baru, namun godaan untuk memulai trading lagi sangat kuat.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/rHmV7XdwLQ5MjcmBf9dRTKcVesp.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4807369a-3b26-43a8-8c47-0b7180b67617%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4807369a-3b26-43a8-8c47-0b7180b67617%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4807369a-3b26-43a8-8c47-0b7180b67617/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4807369a-3b26-43a8-8c47-0b7180b67617%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/xoi73ygYE",
-          "embedUrl": "https://player.abyssplayer.com/xoi73ygYE"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/icvt352ific4",
-          "embedUrl": "https://www.mp4upload.com/embed-icvt352ific4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ckyn2endbnfn",
-          "embedUrl": "https://www.mp4upload.com/embed-ckyn2endbnfn.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/d72pwkgcybax",
-          "embedUrl": "https://www.mp4upload.com/embed-d72pwkgcybax.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dw239s3PrjcehBgoaSvM-c0LcVw0EoinL6ehvQfFNSTWYGxKp5jdMw0nLyV_uRF0Tmr4cMAX-wezgFpxtsgbgWKYkOjS5VvbaL6k3T2A9T9JSxwgyzjAIMZ0yOejV0IRhRGXir-",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw239s3PrjcehBgoaSvM-c0LcVw0EoinL6ehvQfFNSTWYGxKp5jdMw0nLyV_uRF0Tmr4cMAX-wezgFpxtsgbgWKYkOjS5VvbaL6k3T2A9T9JSxwgyzjAIMZ0yOejV0IRhRGXir-"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/51cu1tuwp41k",
+     "embedUrl": "https://www.mp4upload.com/embed-51cu1tuwp41k.html"
     },
     {
-      "number": 6,
-      "title": "Perhatikan Indikator Ekonomi!",
-      "duration": "24m",
-      "synopsis": "Mebuki mencoba berdagang valas tanpa bantuan Kurumi, tapi apakah dia cukup tahu tentang cara kerja pasar?",
-      "thumbnail": "https://image.tmdb.org/t/p/original/xC2anGa65mQ6C6K8pw0DGU92w2i.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F17ac9bd4-60e7-458a-a6b3-47320713197c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F17ac9bd4-60e7-458a-a6b3-47320713197c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/17ac9bd4-60e7-458a-a6b3-47320713197c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F17ac9bd4-60e7-458a-a6b3-47320713197c%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/GA_pA1Sta",
-          "embedUrl": "https://player.abyssplayer.com/GA_pA1Sta"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gfcqzmyh37g4",
-          "embedUrl": "https://www.mp4upload.com/embed-gfcqzmyh37g4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/f7hxryce094m",
-          "embedUrl": "https://www.mp4upload.com/embed-f7hxryce094m.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qloz0gn2bjp5",
-          "embedUrl": "https://www.mp4upload.com/embed-qloz0gn2bjp5.html"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Saya Tidak Ingin Likuidasi Paksa...",
-      "duration": "24m",
-      "synopsis": "FX Senshi Kurumi-chan — 7 FX Senshi Kurumi-chan Episode 7 Subtitle Indonesia Sub November 12, 2026",
-      "thumbnail": "https://image.tmdb.org/t/p/original/1ahZNDIOWYw0urgUuPe2u3f0FV4.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4a4bc485-ec68-4b64-9c2d-9565f878dc7d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4a4bc485-ec68-4b64-9c2d-9565f878dc7d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4a4bc485-ec68-4b64-9c2d-9565f878dc7d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4a4bc485-ec68-4b64-9c2d-9565f878dc7d%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/B3LtyyCDI",
-          "embedUrl": "https://player.abyssplayer.com/B3LtyyCDI"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/r16jo9dfhspv",
-          "embedUrl": "https://www.mp4upload.com/embed-r16jo9dfhspv.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/r64fve8ge2bg",
-          "embedUrl": "https://www.mp4upload.com/embed-r64fve8ge2bg.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/q5guyoaghcfm",
-          "embedUrl": "https://www.mp4upload.com/embed-q5guyoaghcfm.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxGJRLFhVIEKHkT2QxUlsslcfxUl31fH4qDTI6QcyUmdtpTyYKPwR-utwWHe7maXmvRtXwliTphAqsmD7BdBiskHWW_7d6tjMxowlKkXDJkK3CiuEyTf0qjxocoasWvq6IREqn1",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxGJRLFhVIEKHkT2QxUlsslcfxUl31fH4qDTI6QcyUmdtpTyYKPwR-utwWHe7maXmvRtXwliTphAqsmD7BdBiskHWW_7d6tjMxowlKkXDJkK3CiuEyTf0qjxocoasWvq6IREqn1"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Pelonggaran Moneter Adalah Pesta yang Liar",
-      "duration": "24m",
-      "synopsis": "Setelah kehilangan seluruh dana awalnya, Mebuki terpaksa meminjam uang untuk mempertahankan posisi short pada USD/JPY.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/wyWZ0wvpgJEG1iDYgWT2sTc8RHx.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5194f342-dbaa-481b-b82d-91b8dc618895%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5194f342-dbaa-481b-b82d-91b8dc618895%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/5194f342-dbaa-481b-b82d-91b8dc618895/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5194f342-dbaa-481b-b82d-91b8dc618895%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/wvi-XC_G8",
-          "embedUrl": "https://player.abyssplayer.com/wvi-XC_G8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7hk9o2sinn5t",
-          "embedUrl": "https://www.mp4upload.com/embed-7hk9o2sinn5t.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/pxiw1ewkixcs",
-          "embedUrl": "https://www.mp4upload.com/embed-pxiw1ewkixcs.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nj5heqne6noi",
-          "embedUrl": "https://www.mp4upload.com/embed-nj5heqne6noi.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Harap Batasi Suku Bunga❤︎",
-      "duration": "24m",
-      "synopsis": "Mebuki meminta Mochiko untuk meminjamkan dana tambahannya, dan Mochiko bersikeras dengan beberapa persyaratan ketat.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/Aut7wayrJ5yZcr18jyaNrz2SsOG.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb5917681-58df-496f-b190-e81d358037ad%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb5917681-58df-496f-b190-e81d358037ad%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/b5917681-58df-496f-b190-e81d358037ad/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb5917681-58df-496f-b190-e81d358037ad%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/02BtIcd5r",
-          "embedUrl": "https://player.abyssplayer.com/02BtIcd5r"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bhwqg8m4nt97",
-          "embedUrl": "https://www.mp4upload.com/embed-bhwqg8m4nt97.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/xu3mmdl5gvpa",
-          "embedUrl": "https://www.mp4upload.com/embed-xu3mmdl5gvpa.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/r48srgjqc5i7",
-          "embedUrl": "https://www.mp4upload.com/embed-r48srgjqc5i7.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyn36m-G8t3R7M9p0WpDKej7SOTaCrkIgc0NGzi3mQeK-REUKG53L3J9Z9fet3uY5JmaptEJlILAIb1Dn3rn1WtbzoUIYdCbgtqnj0S0PSMtay6SS-tauVQKLd4YIZEE9M7kcs",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyn36m-G8t3R7M9p0WpDKej7SOTaCrkIgc0NGzi3mQeK-REUKG53L3J9Z9fet3uY5JmaptEJlILAIb1Dn3rn1WtbzoUIYdCbgtqnj0S0PSMtay6SS-tauVQKLd4YIZEE9M7kcs"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "10 FX Senshi Kurumi-chan Episode 10 Subtitle Indonesia Sub December 3, 2026",
-      "duration": "24m",
-      "synopsis": "FX Senshi Kurumi-chan — 10 FX Senshi Kurumi-chan Episode 10 Subtitle Indonesia Sub December 3, 2026",
-      "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376763-1451-160253.jpg",
-      "url": "https://www.mp4upload.com/embed-6idchdl0lhmd.html",
-      "embedUrl": "https://www.mp4upload.com/embed-6idchdl0lhmd.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6idchdl0lhmd",
-          "embedUrl": "https://www.mp4upload.com/embed-6idchdl0lhmd.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bumwe9x7pbfw",
-          "embedUrl": "https://www.mp4upload.com/embed-bumwe9x7pbfw.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/jrart0uwt3qv",
-          "embedUrl": "https://www.mp4upload.com/embed-jrart0uwt3qv.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzk1xOzkMeXsfZ33J7R7JYn4Hje-YeNysZf52yZJquTbhbCvG0RcXSEyC4u7x_d2QxQCVlhyYAw3rO8LjjCkjfpc4I1g-hKGxR2Qaxjdepk8WF5U2rLWD6q-mNTFrbgEjhwiW1W",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzk1xOzkMeXsfZ33J7R7JYn4Hje-YeNysZf52yZJquTbhbCvG0RcXSEyC4u7x_d2QxQCVlhyYAw3rO8LjjCkjfpc4I1g-hKGxR2Qaxjdepk8WF5U2rLWD6q-mNTFrbgEjhwiW1W"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "11 FX Senshi Kurumi-chan Episode 11 Subtitle Indonesia Sub December 10, 2026",
-      "duration": "24m",
-      "synopsis": "FX Senshi Kurumi-chan — 11 FX Senshi Kurumi-chan Episode 11 Subtitle Indonesia Sub December 10, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/657/1642522.jpg",
-      "url": "https://www.mp4upload.com/embed-bnc907rbg4f5.html",
-      "embedUrl": "https://www.mp4upload.com/embed-bnc907rbg4f5.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bnc907rbg4f5",
-          "embedUrl": "https://www.mp4upload.com/embed-bnc907rbg4f5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/i6fnh9637tq5",
-          "embedUrl": "https://www.mp4upload.com/embed-i6fnh9637tq5.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/i1jltrj0892z",
-          "embedUrl": "https://www.mp4upload.com/embed-i1jltrj0892z.html"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "New Episode Episode 12",
-      "duration": "24m",
-      "synopsis": "FX Senshi Kurumi-chan — New Episode Episode 12",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646091.jpg",
-      "url": "https://www.mp4upload.com/embed-8lfixm58sdc4.html",
-      "embedUrl": "https://www.mp4upload.com/embed-8lfixm58sdc4.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8lfixm58sdc4",
-          "embedUrl": "https://www.mp4upload.com/embed-8lfixm58sdc4.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/9x6d893ixbhc",
-          "embedUrl": "https://www.mp4upload.com/embed-9x6d893ixbhc.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8ndrduc2j9o2",
-          "embedUrl": "https://www.mp4upload.com/embed-8ndrduc2j9o2.html"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw7hUJdbonhGWdwZx2nMPG7Vy-G8SM33g3HtgiK0oqin3AvskofMoPyfH2Enesl-4KBeqGjMv4pPhiLHC5ZQ-J-TjlzmNiuaOF9moxuc4w4ERJ6X95SSYgqbG5jhbfMmQFyBLI8",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw7hUJdbonhGWdwZx2nMPG7Vy-G8SM33g3HtgiK0oqin3AvskofMoPyfH2Enesl-4KBeqGjMv4pPhiLHC5ZQ-J-TjlzmNiuaOF9moxuc4w4ERJ6X95SSYgqbG5jhbfMmQFyBLI8"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Tidak apa-apa, Saya Punya Leverage",
+   "duration": "24m",
+   "synopsis": "Setelah mendapat nasihat dari temannya Mochiko, Kurumi mengambil posisi berisiko dalam memperdagangkan dolar Australia.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/wKhoqnH9KIKcZ68f7DnRoKiqgg0.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0a3776ef-e9af-463e-8812-c1b31964a184%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0a3776ef-e9af-463e-8812-c1b31964a184%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/0a3776ef-e9af-463e-8812-c1b31964a184/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0a3776ef-e9af-463e-8812-c1b31964a184%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/90QwsYkW-",
+     "embedUrl": "https://player.abyssplayer.com/90QwsYkW-"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/nxbxlrg2nca6",
+     "embedUrl": "https://www.mp4upload.com/embed-nxbxlrg2nca6.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7bpeetqydf5p",
+     "embedUrl": "https://www.mp4upload.com/embed-7bpeetqydf5p.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/acsrq5ir3m1t",
+     "embedUrl": "https://www.mp4upload.com/embed-acsrq5ir3m1t.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzctf3gwc_8tfDts5PE6e-uRJD0xGG8Dd0xVoRmmih2cRyDYzipSEHLZwi_vq2wqk-xvB_zYsDdHPK1xLagEL0PmLPfeYuVVDPx2q6_bBeY2gbUTHblRhC7mjiiWk3DbAG6rQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzctf3gwc_8tfDts5PE6e-uRJD0xGG8Dd0xVoRmmih2cRyDYzipSEHLZwi_vq2wqk-xvB_zYsDdHPK1xLagEL0PmLPfeYuVVDPx2q6_bBeY2gbUTHblRhC7mjiiWk3DbAG6rQ"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Apakah Saya Harus Mengurangi Kerugian Saya…?",
+   "duration": "24m",
+   "synopsis": "AUD/JPY membawa Kurumi dalam perjalanan yang liar, dan dia mendapati dirinya berisiko kehilangan semua uang yang \"dipinjamnya\".",
+   "thumbnail": "https://image.tmdb.org/t/p/original/gT7ZnGdRn75OE79Xa71PZTkRd4K.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F83c32f79-50b7-48c6-bff9-de81c8a9b75b%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F83c32f79-50b7-48c6-bff9-de81c8a9b75b%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/83c32f79-50b7-48c6-bff9-de81c8a9b75b/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F83c32f79-50b7-48c6-bff9-de81c8a9b75b%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/j9Y_yPi1c",
+     "embedUrl": "https://player.abyssplayer.com/j9Y_yPi1c"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/d6ub0japmn44",
+     "embedUrl": "https://www.mp4upload.com/embed-d6ub0japmn44.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/q74pq6jayv0x",
+     "embedUrl": "https://www.mp4upload.com/embed-q74pq6jayv0x.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/k3b9f52v5y1n",
+     "embedUrl": "https://www.mp4upload.com/embed-k3b9f52v5y1n.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzmStK36qKSzmq12DVpe6rSo2lAr0l4buHrgUTEvgnerU81TPx50vsumyxfeHKToC4YL8dKoED5ldaeG3qdqq3sRtGOYfO_I1Ew2Xw7OC5LYj_vPSHiz8Gh6vzr_4wpmA6CyGA",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzmStK36qKSzmq12DVpe6rSo2lAr0l4buHrgUTEvgnerU81TPx50vsumyxfeHKToC4YL8dKoED5ldaeG3qdqq3sRtGOYfO_I1Ew2Xw7OC5LYj_vPSHiz8Gh6vzr_4wpmA6CyGA"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Tidak Memiliki Kerugian yang Belum Direalisasi Adalah Yang Terbaik",
+   "duration": "24m",
+   "synopsis": "Kurumi mengalami konfrontasi yang canggung dengan ayahnya, dan kemudian terikat untuk mengajar forex kepada investor baru.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/nRHdbmHPae6TMT8CGP1hRqcuEbz.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F338c46ec-9232-4739-8606-8346f5a90f5d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F338c46ec-9232-4739-8606-8346f5a90f5d%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/338c46ec-9232-4739-8606-8346f5a90f5d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F338c46ec-9232-4739-8606-8346f5a90f5d%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/IdF_B6xV4",
+     "embedUrl": "https://player.abyssplayer.com/IdF_B6xV4"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/375t0651yb6e",
+     "embedUrl": "https://www.mp4upload.com/embed-375t0651yb6e.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8f0rx7l2d0rq",
+     "embedUrl": "https://www.mp4upload.com/embed-8f0rx7l2d0rq.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/o0pi0blvbyjs",
+     "embedUrl": "https://www.mp4upload.com/embed-o0pi0blvbyjs.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzhJaiFA_7Ko0Dj5HoosvrUWKsm04SUfB0EYXCvtP9g8FmkjnuG0W1AaNeQHpsfLeIvPA8h9vaCZMrJ2-d63l1M6Az8tL0kVOnrvcFoj66XgdHVh2AXUwG-cvZBA-4rm788bJyo",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzhJaiFA_7Ko0Dj5HoosvrUWKsm04SUfB0EYXCvtP9g8FmkjnuG0W1AaNeQHpsfLeIvPA8h9vaCZMrJ2-d63l1M6Az8tL0kVOnrvcFoj66XgdHVh2AXUwG-cvZBA-4rm788bJyo"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Panjang? Pendek? Mana yang Saya Pilih?",
+   "duration": "24m",
+   "synopsis": "Kurumi berhenti dari forex dan berusaha keras mencari hobi baru, namun godaan untuk memulai trading lagi sangat kuat.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/rHmV7XdwLQ5MjcmBf9dRTKcVesp.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4807369a-3b26-43a8-8c47-0b7180b67617%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4807369a-3b26-43a8-8c47-0b7180b67617%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4807369a-3b26-43a8-8c47-0b7180b67617/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4807369a-3b26-43a8-8c47-0b7180b67617%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/xoi73ygYE",
+     "embedUrl": "https://player.abyssplayer.com/xoi73ygYE"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/icvt352ific4",
+     "embedUrl": "https://www.mp4upload.com/embed-icvt352ific4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ckyn2endbnfn",
+     "embedUrl": "https://www.mp4upload.com/embed-ckyn2endbnfn.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/d72pwkgcybax",
+     "embedUrl": "https://www.mp4upload.com/embed-d72pwkgcybax.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dw239s3PrjcehBgoaSvM-c0LcVw0EoinL6ehvQfFNSTWYGxKp5jdMw0nLyV_uRF0Tmr4cMAX-wezgFpxtsgbgWKYkOjS5VvbaL6k3T2A9T9JSxwgyzjAIMZ0yOejV0IRhRGXir-",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw239s3PrjcehBgoaSvM-c0LcVw0EoinL6ehvQfFNSTWYGxKp5jdMw0nLyV_uRF0Tmr4cMAX-wezgFpxtsgbgWKYkOjS5VvbaL6k3T2A9T9JSxwgyzjAIMZ0yOejV0IRhRGXir-"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Perhatikan Indikator Ekonomi!",
+   "duration": "24m",
+   "synopsis": "Mebuki mencoba berdagang valas tanpa bantuan Kurumi, tapi apakah dia cukup tahu tentang cara kerja pasar?",
+   "thumbnail": "https://image.tmdb.org/t/p/original/xC2anGa65mQ6C6K8pw0DGU92w2i.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F17ac9bd4-60e7-458a-a6b3-47320713197c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F17ac9bd4-60e7-458a-a6b3-47320713197c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/17ac9bd4-60e7-458a-a6b3-47320713197c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F17ac9bd4-60e7-458a-a6b3-47320713197c%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/GA_pA1Sta",
+     "embedUrl": "https://player.abyssplayer.com/GA_pA1Sta"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gfcqzmyh37g4",
+     "embedUrl": "https://www.mp4upload.com/embed-gfcqzmyh37g4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/f7hxryce094m",
+     "embedUrl": "https://www.mp4upload.com/embed-f7hxryce094m.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qloz0gn2bjp5",
+     "embedUrl": "https://www.mp4upload.com/embed-qloz0gn2bjp5.html"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Saya Tidak Ingin Likuidasi Paksa...",
+   "duration": "24m",
+   "synopsis": "FX Senshi Kurumi-chan — 7 FX Senshi Kurumi-chan Episode 7 Subtitle Indonesia Sub November 12, 2026",
+   "thumbnail": "https://image.tmdb.org/t/p/original/1ahZNDIOWYw0urgUuPe2u3f0FV4.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4a4bc485-ec68-4b64-9c2d-9565f878dc7d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4a4bc485-ec68-4b64-9c2d-9565f878dc7d%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4a4bc485-ec68-4b64-9c2d-9565f878dc7d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4a4bc485-ec68-4b64-9c2d-9565f878dc7d%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/B3LtyyCDI",
+     "embedUrl": "https://player.abyssplayer.com/B3LtyyCDI"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/r16jo9dfhspv",
+     "embedUrl": "https://www.mp4upload.com/embed-r16jo9dfhspv.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/r64fve8ge2bg",
+     "embedUrl": "https://www.mp4upload.com/embed-r64fve8ge2bg.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/q5guyoaghcfm",
+     "embedUrl": "https://www.mp4upload.com/embed-q5guyoaghcfm.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxGJRLFhVIEKHkT2QxUlsslcfxUl31fH4qDTI6QcyUmdtpTyYKPwR-utwWHe7maXmvRtXwliTphAqsmD7BdBiskHWW_7d6tjMxowlKkXDJkK3CiuEyTf0qjxocoasWvq6IREqn1",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxGJRLFhVIEKHkT2QxUlsslcfxUl31fH4qDTI6QcyUmdtpTyYKPwR-utwWHe7maXmvRtXwliTphAqsmD7BdBiskHWW_7d6tjMxowlKkXDJkK3CiuEyTf0qjxocoasWvq6IREqn1"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Pelonggaran Moneter Adalah Pesta yang Liar",
+   "duration": "24m",
+   "synopsis": "Setelah kehilangan seluruh dana awalnya, Mebuki terpaksa meminjam uang untuk mempertahankan posisi short pada USD/JPY.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/wyWZ0wvpgJEG1iDYgWT2sTc8RHx.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5194f342-dbaa-481b-b82d-91b8dc618895%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5194f342-dbaa-481b-b82d-91b8dc618895%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/5194f342-dbaa-481b-b82d-91b8dc618895/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5194f342-dbaa-481b-b82d-91b8dc618895%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/wvi-XC_G8",
+     "embedUrl": "https://player.abyssplayer.com/wvi-XC_G8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7hk9o2sinn5t",
+     "embedUrl": "https://www.mp4upload.com/embed-7hk9o2sinn5t.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/pxiw1ewkixcs",
+     "embedUrl": "https://www.mp4upload.com/embed-pxiw1ewkixcs.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/nj5heqne6noi",
+     "embedUrl": "https://www.mp4upload.com/embed-nj5heqne6noi.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Harap Batasi Suku Bunga❤︎",
+   "duration": "24m",
+   "synopsis": "Mebuki meminta Mochiko untuk meminjamkan dana tambahannya, dan Mochiko bersikeras dengan beberapa persyaratan ketat.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/Aut7wayrJ5yZcr18jyaNrz2SsOG.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb5917681-58df-496f-b190-e81d358037ad%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb5917681-58df-496f-b190-e81d358037ad%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/b5917681-58df-496f-b190-e81d358037ad/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb5917681-58df-496f-b190-e81d358037ad%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/02BtIcd5r",
+     "embedUrl": "https://player.abyssplayer.com/02BtIcd5r"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bhwqg8m4nt97",
+     "embedUrl": "https://www.mp4upload.com/embed-bhwqg8m4nt97.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/xu3mmdl5gvpa",
+     "embedUrl": "https://www.mp4upload.com/embed-xu3mmdl5gvpa.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/r48srgjqc5i7",
+     "embedUrl": "https://www.mp4upload.com/embed-r48srgjqc5i7.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyn36m-G8t3R7M9p0WpDKej7SOTaCrkIgc0NGzi3mQeK-REUKG53L3J9Z9fet3uY5JmaptEJlILAIb1Dn3rn1WtbzoUIYdCbgtqnj0S0PSMtay6SS-tauVQKLd4YIZEE9M7kcs",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyn36m-G8t3R7M9p0WpDKej7SOTaCrkIgc0NGzi3mQeK-REUKG53L3J9Z9fet3uY5JmaptEJlILAIb1Dn3rn1WtbzoUIYdCbgtqnj0S0PSMtay6SS-tauVQKLd4YIZEE9M7kcs"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "10 FX Senshi Kurumi-chan Episode 10 Subtitle Indonesia Sub December 3, 2026",
+   "duration": "24m",
+   "synopsis": "FX Senshi Kurumi-chan — 10 FX Senshi Kurumi-chan Episode 10 Subtitle Indonesia Sub December 3, 2026",
+   "thumbnail": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376763-1451-160253.jpg",
+   "url": "https://www.mp4upload.com/embed-6idchdl0lhmd.html",
+   "embedUrl": "https://www.mp4upload.com/embed-6idchdl0lhmd.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/6idchdl0lhmd",
+     "embedUrl": "https://www.mp4upload.com/embed-6idchdl0lhmd.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bumwe9x7pbfw",
+     "embedUrl": "https://www.mp4upload.com/embed-bumwe9x7pbfw.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/jrart0uwt3qv",
+     "embedUrl": "https://www.mp4upload.com/embed-jrart0uwt3qv.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzk1xOzkMeXsfZ33J7R7JYn4Hje-YeNysZf52yZJquTbhbCvG0RcXSEyC4u7x_d2QxQCVlhyYAw3rO8LjjCkjfpc4I1g-hKGxR2Qaxjdepk8WF5U2rLWD6q-mNTFrbgEjhwiW1W",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzk1xOzkMeXsfZ33J7R7JYn4Hje-YeNysZf52yZJquTbhbCvG0RcXSEyC4u7x_d2QxQCVlhyYAw3rO8LjjCkjfpc4I1g-hKGxR2Qaxjdepk8WF5U2rLWD6q-mNTFrbgEjhwiW1W"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "11 FX Senshi Kurumi-chan Episode 11 Subtitle Indonesia Sub December 10, 2026",
+   "duration": "24m",
+   "synopsis": "FX Senshi Kurumi-chan — 11 FX Senshi Kurumi-chan Episode 11 Subtitle Indonesia Sub December 10, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/657/1642522.jpg",
+   "url": "https://www.mp4upload.com/embed-bnc907rbg4f5.html",
+   "embedUrl": "https://www.mp4upload.com/embed-bnc907rbg4f5.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bnc907rbg4f5",
+     "embedUrl": "https://www.mp4upload.com/embed-bnc907rbg4f5.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/i6fnh9637tq5",
+     "embedUrl": "https://www.mp4upload.com/embed-i6fnh9637tq5.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/i1jltrj0892z",
+     "embedUrl": "https://www.mp4upload.com/embed-i1jltrj0892z.html"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "New Episode Episode 12",
+   "duration": "24m",
+   "synopsis": "FX Senshi Kurumi-chan — New Episode Episode 12",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646091.jpg",
+   "url": "https://www.mp4upload.com/embed-8lfixm58sdc4.html",
+   "embedUrl": "https://www.mp4upload.com/embed-8lfixm58sdc4.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8lfixm58sdc4",
+     "embedUrl": "https://www.mp4upload.com/embed-8lfixm58sdc4.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/9x6d893ixbhc",
+     "embedUrl": "https://www.mp4upload.com/embed-9x6d893ixbhc.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8ndrduc2j9o2",
+     "embedUrl": "https://www.mp4upload.com/embed-8ndrduc2j9o2.html"
+    }
+   ]
+  }
+ ],
+ "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206401-8cAebkI0i8BA.png",
+ "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206401-sKPZQks8FxNL.jpg",
+ "anilistId": 206401,
+ "malId": 63337
 }

@@ -1149,7 +1149,7 @@
    "title": "Episode 24",
    "duration": "24m",
    "synopsis": "Mairimashita! Iruma-kun Season 4 — Mairimashita! Iruma-kun Season 4 Episode 24 (End) Subtitle Indonesia",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/96020919-1c38-491a-babd-d959d0d2cd26/thumbnail.jpg",
+   "thumbnail": "/thumbs/mairimashita-iruma-kun-season-4/ep-24.jpg",
    "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F96020919-1c38-491a-babd-d959d0d2cd26%2Fplaylist.m3u8",
    "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F96020919-1c38-491a-babd-d959d0d2cd26%2Fplaylist.m3u8",
    "servers": [
@@ -1195,5 +1195,9 @@
     }
    ]
   }
- ]
+ ],
+ "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx184492-KUVFGieuMaOx.jpg",
+ "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/184492-JsZazzn4Acqf.jpg",
+ "anilistId": 184492,
+ "malId": 60310
 }

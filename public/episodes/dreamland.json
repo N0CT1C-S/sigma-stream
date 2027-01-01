@@ -1,341 +1,345 @@
 {
-  "id": "dreamland",
-  "title": "Dreamland",
-  "total": 10,
-  "episodes": [
+ "id": "dreamland",
+ "title": "Dreamland",
+ "total": 10,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "1 Dreamland Episode 1 Subtitle Indonesia Sub October 18, 2026",
+   "duration": "24m",
+   "synopsis": "Dreamland — 1 Dreamland Episode 1 Subtitle Indonesia Sub October 18, 2026",
+   "thumbnail": "https://i1.wp.com/samehadaku.li/wp-content/uploads/2026/12/zFvcNLgYHGkgWwjt3UNM6.jpg",
+   "url": "https://player.abyssplayer.com/LCycI7tIg",
+   "embedUrl": "https://player.abyssplayer.com/LCycI7tIg",
+   "servers": [
     {
-      "number": 1,
-      "title": "1 Dreamland Episode 1 Subtitle Indonesia Sub October 18, 2026",
-      "duration": "24m",
-      "synopsis": "Dreamland — 1 Dreamland Episode 1 Subtitle Indonesia Sub October 18, 2026",
-      "thumbnail": "https://i1.wp.com/samehadaku.li/wp-content/uploads/2026/12/zFvcNLgYHGkgWwjt3UNM6.jpg",
-      "url": "https://player.abyssplayer.com/LCycI7tIg",
-      "embedUrl": "https://player.abyssplayer.com/LCycI7tIg",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] HD Hemat 2 720p",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/LCycI7tIg",
-          "embedUrl": "https://player.abyssplayer.com/LCycI7tIg",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyWDnZTCwYhR3ld0cDFfk1r5kKvHP8oB8HOkGH9LI3_P5y1nsDp8WwRKYu7Yg7XIMyi93UR-LbYUWSchav9RCbJxWbIICdp4rNdGoqhuMil75JO9addhtt9i78T0nt6FQ8JskK2",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyWDnZTCwYhR3ld0cDFfk1r5kKvHP8oB8HOkGH9LI3_P5y1nsDp8WwRKYu7Yg7XIMyi93UR-LbYUWSchav9RCbJxWbIICdp4rNdGoqhuMil75JO9addhtt9i78T0nt6FQ8JskK2",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Samehadaku] HD Hemat 2 720p",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/LCycI7tIg",
+     "embedUrl": "https://player.abyssplayer.com/LCycI7tIg",
+     "label": "720p HD",
+     "bitrate": ""
     },
     {
-      "number": 2,
-      "title": "2 Dreamland Episode 2 Subtitle Indonesia Sub October 25, 2026",
-      "duration": "24m",
-      "synopsis": "Dreamland — 2 Dreamland Episode 2 Subtitle Indonesia Sub October 25, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/455/1139442.jpg",
-      "url": "https://player.abyssplayer.com/rIJFOX03t",
-      "embedUrl": "https://player.abyssplayer.com/rIJFOX03t",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] HD Pahe 720p",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/rIJFOX03t",
-          "embedUrl": "https://player.abyssplayer.com/rIJFOX03t",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyvG36tG5Rwl8zFnMsR8iag5kkPwL_ZaGIrZsQ2HspJv1ayOlFU-VzfQpCPqGmEet1YJEo9UvPYEBHGNv1DWSNWmBxfTQjuECJ5r4VjkMj8gumPKnaGLsyshLavDlVJflRizS6d",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyvG36tG5Rwl8zFnMsR8iag5kkPwL_ZaGIrZsQ2HspJv1ayOlFU-VzfQpCPqGmEet1YJEo9UvPYEBHGNv1DWSNWmBxfTQjuECJ5r4VjkMj8gumPKnaGLsyshLavDlVJflRizS6d",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 3,
-      "title": "3 Dreamland Episode 3 Subtitle Indonesia Sub November 1, 2026",
-      "duration": "24m",
-      "synopsis": "Dreamland — 3 Dreamland Episode 3 Subtitle Indonesia Sub November 1, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/455/1139443.jpg",
-      "url": "https://www.mp4upload.com/embed-2oao1g2y8zhp.html",
-      "embedUrl": "https://www.mp4upload.com/embed-2oao1g2y8zhp.html",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] HD Pahe 720p",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/XjA3oGDqR",
-          "embedUrl": "https://player.abyssplayer.com/XjA3oGDqR",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Samehadaku] Server Mp4upload 720p",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/embed-2oao1g2y8zhp.html",
-          "embedUrl": "https://www.mp4upload.com/embed-2oao1g2y8zhp.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwc2AHV2o7FXmvEA01LgiCD6-bMksWENh2Japecnz_AFk2xk9xJ-4ePkuOt2p1cX8iFYBtTaTAZEo7DxhCJDZG_tdYN8ndFupSWXRJ9i3uk8arvWFax3b6rVSs5yKyPpTKnWHTn",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwc2AHV2o7FXmvEA01LgiCD6-bMksWENh2Japecnz_AFk2xk9xJ-4ePkuOt2p1cX8iFYBtTaTAZEo7DxhCJDZG_tdYN8ndFupSWXRJ9i3uk8arvWFax3b6rVSs5yKyPpTKnWHTn",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 4,
-      "title": "4 Dreamland Episode 4 Subtitle Indonesia Sub November 8, 2026",
-      "duration": "24m",
-      "synopsis": "Dreamland — 4 Dreamland Episode 4 Subtitle Indonesia Sub November 8, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/455/1139444.jpg",
-      "url": "https://www.mp4upload.com/embed-uj14e1258eyj.html",
-      "embedUrl": "https://www.mp4upload.com/embed-uj14e1258eyj.html",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] HD Pahe 720p",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/xSZrDZqaz",
-          "embedUrl": "https://player.abyssplayer.com/xSZrDZqaz",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Samehadaku] Server Mp4upload 720p",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/embed-uj14e1258eyj.html",
-          "embedUrl": "https://www.mp4upload.com/embed-uj14e1258eyj.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyOe-VaIdMHL2Nfl5B4bY8XUqkU8l3eH0EgXceWmLvhUOC9JqckDBao8evL6U-1H-yJsTUHMVWPmtHLRRERR3OOlq8i3WpZcQ1712fSMgJ1LsrciUDF4w3PMOt86GVLPRVQ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyOe-VaIdMHL2Nfl5B4bY8XUqkU8l3eH0EgXceWmLvhUOC9JqckDBao8evL6U-1H-yJsTUHMVWPmtHLRRERR3OOlq8i3WpZcQ1712fSMgJ1LsrciUDF4w3PMOt86GVLPRVQ",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "5 Dreamland Episode 5 Subtitle Indonesia Sub November 15, 2026",
-      "duration": "24m",
-      "synopsis": "Dreamland — 5 Dreamland Episode 5 Subtitle Indonesia Sub November 15, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/455/1139445.jpg",
-      "url": "https://www.mp4upload.com/embed-stwk9gblruf6.html",
-      "embedUrl": "https://www.mp4upload.com/embed-stwk9gblruf6.html",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] HD Pahe 720p",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/XU2-hB4Sx",
-          "embedUrl": "https://player.abyssplayer.com/XU2-hB4Sx",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Samehadaku] Server Mp4upload 720p",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/embed-stwk9gblruf6.html",
-          "embedUrl": "https://www.mp4upload.com/embed-stwk9gblruf6.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://draft.blogger.com/video.g?token=AD6v5dxuqKaMHRXj0Nlzo9Bidz6deEtcrm231Jb6TS24HW7tYr97OUjVDq9KxgRJsu5VWEdK2uEXbeX2ZxfQ3Uv0xxWeb0Ed4ffuZ9foay4qMRRiPxjYwlSPLiI9d44XeTscJ3usiIc",
-          "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dxuqKaMHRXj0Nlzo9Bidz6deEtcrm231Jb6TS24HW7tYr97OUjVDq9KxgRJsu5VWEdK2uEXbeX2ZxfQ3Uv0xxWeb0Ed4ffuZ9foay4qMRRiPxjYwlSPLiI9d44XeTscJ3usiIc",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "6 Dreamland Episode 6 Subtitle Indonesia Sub November 22, 2026",
-      "duration": "24m",
-      "synopsis": "Dreamland — 6 Dreamland Episode 6 Subtitle Indonesia Sub November 22, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/455/1139446.jpg",
-      "url": "https://www.mp4upload.com/embed-gg8lw1guv4ro.html",
-      "embedUrl": "https://www.mp4upload.com/embed-gg8lw1guv4ro.html",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] HD Pahe 720p",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/t-Y2_oeIL",
-          "embedUrl": "https://player.abyssplayer.com/t-Y2_oeIL",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Samehadaku] Server Mp4upload 720p",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/embed-gg8lw1guv4ro.html",
-          "embedUrl": "https://www.mp4upload.com/embed-gg8lw1guv4ro.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyZsnA2cc66UbVhxeZNv76Bbrcs2c7_fNTcRLwbXfh-qUxvqHyFJy71RhnfCbGqe1GSmszIHL8YU-chNgsq3hGfQ1fRHzyWJuKPZibK7PUvS-hlXvXmWPKgEKRMSjjEltG33llJ",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyZsnA2cc66UbVhxeZNv76Bbrcs2c7_fNTcRLwbXfh-qUxvqHyFJy71RhnfCbGqe1GSmszIHL8YU-chNgsq3hGfQ1fRHzyWJuKPZibK7PUvS-hlXvXmWPKgEKRMSjjEltG33llJ",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "7 Dreamland Episode 7 Subtitle Indonesia Sub November 29, 2026",
-      "duration": "24m",
-      "synopsis": "Dreamland — 7 Dreamland Episode 7 Subtitle Indonesia Sub November 29, 2026",
-      "thumbnail": "https://a3.mp4upload.com/i/03171/w4qyrmp1h0k4.jpg",
-      "url": "https://www.mp4upload.com/embed-w4qyrmp1h0k4.html",
-      "embedUrl": "https://www.mp4upload.com/embed-w4qyrmp1h0k4.html",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] HD Pahe 720p",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/CsFVWjf3O",
-          "embedUrl": "https://player.abyssplayer.com/CsFVWjf3O",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Samehadaku] Server Mp4upload 720p",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/embed-w4qyrmp1h0k4.html",
-          "embedUrl": "https://www.mp4upload.com/embed-w4qyrmp1h0k4.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx2U-5VjYDKUWsUWu-5lKNIyFFy0IN9CZXBbZa38X_eG1yuIvfb3gYCKIRL2x_o00SFlqJ-fL9vn0tErdwacnQIIf0sqzHg2Mwt2EphV_k2E4q34Knner6ZCmEis3GVNjw6Ais",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx2U-5VjYDKUWsUWu-5lKNIyFFy0IN9CZXBbZa38X_eG1yuIvfb3gYCKIRL2x_o00SFlqJ-fL9vn0tErdwacnQIIf0sqzHg2Mwt2EphV_k2E4q34Knner6ZCmEis3GVNjw6Ais",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "8 Dreamland Episode 8 Subtitle Indonesia Sub December 6, 2026",
-      "duration": "24m",
-      "synopsis": "Dreamland — 8 Dreamland Episode 8 Subtitle Indonesia Sub December 6, 2026",
-      "thumbnail": "https://a4.mp4upload.com/i/03177/kfhr6lszdzpi.jpg",
-      "url": "https://www.mp4upload.com/embed-kfhr6lszdzpi.html",
-      "embedUrl": "https://www.mp4upload.com/embed-kfhr6lszdzpi.html",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] HD Pahe 720p",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/rIAOFrFRF",
-          "embedUrl": "https://player.abyssplayer.com/rIAOFrFRF",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server Mp4upload 720p",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/embed-kfhr6lszdzpi.html",
-          "embedUrl": "https://www.mp4upload.com/embed-kfhr6lszdzpi.html",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwbWylxxIqD7K8s1UbNzbtHKIdAgIRzIVad31o2jrlzbCflh0Gdm0kXHGgjsD3Yz-w_7iBR2r6sLVcHV2ymPxdAv5AQtu7vGZkhwu2G8uj-fZM28oSEc4vpUlSVCyQDk2XpK7o",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwbWylxxIqD7K8s1UbNzbtHKIdAgIRzIVad31o2jrlzbCflh0Gdm0kXHGgjsD3Yz-w_7iBR2r6sLVcHV2ymPxdAv5AQtu7vGZkhwu2G8uj-fZM28oSEc4vpUlSVCyQDk2XpK7o",
-          "label": "720p HD",
-          "bitrate": ""
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "9 Dreamland Episode 9 Subtitle Indonesia Sub December 13, 2026",
-      "duration": "24m",
-      "synopsis": "Dreamland — 9 Dreamland Episode 9 Subtitle Indonesia Sub December 13, 2026",
-      "thumbnail": "https://a2.mp4upload.com/i/03190/pf7782aqpm97.jpg",
-      "url": "https://www.mp4upload.com/embed-pf7782aqpm97.html",
-      "embedUrl": "https://www.mp4upload.com/embed-pf7782aqpm97.html",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] HD Pahe 720p",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/_faaAG6dk",
-          "embedUrl": "https://player.abyssplayer.com/_faaAG6dk",
-          "label": "720p HD",
-          "bitrate": ""
-        },
-        {
-          "serverName": "[Samehadaku] Server Mp4upload 720p",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/embed-pf7782aqpm97.html",
-          "embedUrl": "https://www.mp4upload.com/embed-pf7782aqpm97.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwVilstwu3fpk51uj6RnH2UrGrHxlR_PZPCKjfG0g-1AC8cPrwvEIgv_jC79Wol58JElONx8zRSoIAgdMs9bs4GyZMP46TzjTPVQuGiRMdxvJwmb-xPMvD7Ky1u9SCwdusWlY-i",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwVilstwu3fpk51uj6RnH2UrGrHxlR_PZPCKjfG0g-1AC8cPrwvEIgv_jC79Wol58JElONx8zRSoIAgdMs9bs4GyZMP46TzjTPVQuGiRMdxvJwmb-xPMvD7Ky1u9SCwdusWlY-i",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "New Episode Episode 10",
-      "duration": "24m",
-      "synopsis": "Dreamland — New Episode Episode 10",
-      "thumbnail": "https://a2.mp4upload.com/i/03201/7twz1ld1imb3.jpg",
-      "url": "https://www.mp4upload.com/embed-7twz1ld1imb3.html",
-      "embedUrl": "https://www.mp4upload.com/embed-7twz1ld1imb3.html",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] HD Pahe 720p",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/FLsiseBthW",
-          "embedUrl": "https://player.abyssplayer.com/FLsiseBthW",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Samehadaku] Server Mp4upload 720p",
-          "quality": "720p HD",
-          "url": "https://www.mp4upload.com/embed-7twz1ld1imb3.html",
-          "embedUrl": "https://www.mp4upload.com/embed-7twz1ld1imb3.html",
-          "bitrate": "",
-          "label": "720p HD"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyPEIfb89muQN40V5vuKcotWHFY6fqCMA-qUL6LVjQKFtSgyqnpspKrvHZH4CKg2i5uNDwf1qMAswnTF1iRz54MHoXmYm63Qb-_HcbE4MYSg2GANytt8vyswW0_qJJ79gr4qjw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyPEIfb89muQN40V5vuKcotWHFY6fqCMA-qUL6LVjQKFtSgyqnpspKrvHZH4CKg2i5uNDwf1qMAswnTF1iRz54MHoXmYm63Qb-_HcbE4MYSg2GANytt8vyswW0_qJJ79gr4qjw",
-          "bitrate": "",
-          "label": "720p HD"
-        }
-      ]
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyWDnZTCwYhR3ld0cDFfk1r5kKvHP8oB8HOkGH9LI3_P5y1nsDp8WwRKYu7Yg7XIMyi93UR-LbYUWSchav9RCbJxWbIICdp4rNdGoqhuMil75JO9addhtt9i78T0nt6FQ8JskK2",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyWDnZTCwYhR3ld0cDFfk1r5kKvHP8oB8HOkGH9LI3_P5y1nsDp8WwRKYu7Yg7XIMyi93UR-LbYUWSchav9RCbJxWbIICdp4rNdGoqhuMil75JO9addhtt9i78T0nt6FQ8JskK2",
+     "bitrate": "",
+     "label": "720p HD"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "2 Dreamland Episode 2 Subtitle Indonesia Sub October 25, 2026",
+   "duration": "24m",
+   "synopsis": "Dreamland — 2 Dreamland Episode 2 Subtitle Indonesia Sub October 25, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/455/1139442.jpg",
+   "url": "https://player.abyssplayer.com/rIJFOX03t",
+   "embedUrl": "https://player.abyssplayer.com/rIJFOX03t",
+   "servers": [
+    {
+     "serverName": "[Samehadaku] HD Pahe 720p",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/rIJFOX03t",
+     "embedUrl": "https://player.abyssplayer.com/rIJFOX03t",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyvG36tG5Rwl8zFnMsR8iag5kkPwL_ZaGIrZsQ2HspJv1ayOlFU-VzfQpCPqGmEet1YJEo9UvPYEBHGNv1DWSNWmBxfTQjuECJ5r4VjkMj8gumPKnaGLsyshLavDlVJflRizS6d",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyvG36tG5Rwl8zFnMsR8iag5kkPwL_ZaGIrZsQ2HspJv1ayOlFU-VzfQpCPqGmEet1YJEo9UvPYEBHGNv1DWSNWmBxfTQjuECJ5r4VjkMj8gumPKnaGLsyshLavDlVJflRizS6d",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "3 Dreamland Episode 3 Subtitle Indonesia Sub November 1, 2026",
+   "duration": "24m",
+   "synopsis": "Dreamland — 3 Dreamland Episode 3 Subtitle Indonesia Sub November 1, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/455/1139443.jpg",
+   "url": "https://www.mp4upload.com/embed-2oao1g2y8zhp.html",
+   "embedUrl": "https://www.mp4upload.com/embed-2oao1g2y8zhp.html",
+   "servers": [
+    {
+     "serverName": "[Samehadaku] HD Pahe 720p",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/XjA3oGDqR",
+     "embedUrl": "https://player.abyssplayer.com/XjA3oGDqR",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Samehadaku] Server Mp4upload 720p",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/embed-2oao1g2y8zhp.html",
+     "embedUrl": "https://www.mp4upload.com/embed-2oao1g2y8zhp.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwc2AHV2o7FXmvEA01LgiCD6-bMksWENh2Japecnz_AFk2xk9xJ-4ePkuOt2p1cX8iFYBtTaTAZEo7DxhCJDZG_tdYN8ndFupSWXRJ9i3uk8arvWFax3b6rVSs5yKyPpTKnWHTn",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwc2AHV2o7FXmvEA01LgiCD6-bMksWENh2Japecnz_AFk2xk9xJ-4ePkuOt2p1cX8iFYBtTaTAZEo7DxhCJDZG_tdYN8ndFupSWXRJ9i3uk8arvWFax3b6rVSs5yKyPpTKnWHTn",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "4 Dreamland Episode 4 Subtitle Indonesia Sub November 8, 2026",
+   "duration": "24m",
+   "synopsis": "Dreamland — 4 Dreamland Episode 4 Subtitle Indonesia Sub November 8, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/455/1139444.jpg",
+   "url": "https://www.mp4upload.com/embed-uj14e1258eyj.html",
+   "embedUrl": "https://www.mp4upload.com/embed-uj14e1258eyj.html",
+   "servers": [
+    {
+     "serverName": "[Samehadaku] HD Pahe 720p",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/xSZrDZqaz",
+     "embedUrl": "https://player.abyssplayer.com/xSZrDZqaz",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Samehadaku] Server Mp4upload 720p",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/embed-uj14e1258eyj.html",
+     "embedUrl": "https://www.mp4upload.com/embed-uj14e1258eyj.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyOe-VaIdMHL2Nfl5B4bY8XUqkU8l3eH0EgXceWmLvhUOC9JqckDBao8evL6U-1H-yJsTUHMVWPmtHLRRERR3OOlq8i3WpZcQ1712fSMgJ1LsrciUDF4w3PMOt86GVLPRVQ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyOe-VaIdMHL2Nfl5B4bY8XUqkU8l3eH0EgXceWmLvhUOC9JqckDBao8evL6U-1H-yJsTUHMVWPmtHLRRERR3OOlq8i3WpZcQ1712fSMgJ1LsrciUDF4w3PMOt86GVLPRVQ",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "5 Dreamland Episode 5 Subtitle Indonesia Sub November 15, 2026",
+   "duration": "24m",
+   "synopsis": "Dreamland — 5 Dreamland Episode 5 Subtitle Indonesia Sub November 15, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/455/1139445.jpg",
+   "url": "https://www.mp4upload.com/embed-stwk9gblruf6.html",
+   "embedUrl": "https://www.mp4upload.com/embed-stwk9gblruf6.html",
+   "servers": [
+    {
+     "serverName": "[Samehadaku] HD Pahe 720p",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/XU2-hB4Sx",
+     "embedUrl": "https://player.abyssplayer.com/XU2-hB4Sx",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Samehadaku] Server Mp4upload 720p",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/embed-stwk9gblruf6.html",
+     "embedUrl": "https://www.mp4upload.com/embed-stwk9gblruf6.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://draft.blogger.com/video.g?token=AD6v5dxuqKaMHRXj0Nlzo9Bidz6deEtcrm231Jb6TS24HW7tYr97OUjVDq9KxgRJsu5VWEdK2uEXbeX2ZxfQ3Uv0xxWeb0Ed4ffuZ9foay4qMRRiPxjYwlSPLiI9d44XeTscJ3usiIc",
+     "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dxuqKaMHRXj0Nlzo9Bidz6deEtcrm231Jb6TS24HW7tYr97OUjVDq9KxgRJsu5VWEdK2uEXbeX2ZxfQ3Uv0xxWeb0Ed4ffuZ9foay4qMRRiPxjYwlSPLiI9d44XeTscJ3usiIc",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "6 Dreamland Episode 6 Subtitle Indonesia Sub November 22, 2026",
+   "duration": "24m",
+   "synopsis": "Dreamland — 6 Dreamland Episode 6 Subtitle Indonesia Sub November 22, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/455/1139446.jpg",
+   "url": "https://www.mp4upload.com/embed-gg8lw1guv4ro.html",
+   "embedUrl": "https://www.mp4upload.com/embed-gg8lw1guv4ro.html",
+   "servers": [
+    {
+     "serverName": "[Samehadaku] HD Pahe 720p",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/t-Y2_oeIL",
+     "embedUrl": "https://player.abyssplayer.com/t-Y2_oeIL",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Samehadaku] Server Mp4upload 720p",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/embed-gg8lw1guv4ro.html",
+     "embedUrl": "https://www.mp4upload.com/embed-gg8lw1guv4ro.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyZsnA2cc66UbVhxeZNv76Bbrcs2c7_fNTcRLwbXfh-qUxvqHyFJy71RhnfCbGqe1GSmszIHL8YU-chNgsq3hGfQ1fRHzyWJuKPZibK7PUvS-hlXvXmWPKgEKRMSjjEltG33llJ",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyZsnA2cc66UbVhxeZNv76Bbrcs2c7_fNTcRLwbXfh-qUxvqHyFJy71RhnfCbGqe1GSmszIHL8YU-chNgsq3hGfQ1fRHzyWJuKPZibK7PUvS-hlXvXmWPKgEKRMSjjEltG33llJ",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "7 Dreamland Episode 7 Subtitle Indonesia Sub November 29, 2026",
+   "duration": "24m",
+   "synopsis": "Dreamland — 7 Dreamland Episode 7 Subtitle Indonesia Sub November 29, 2026",
+   "thumbnail": "https://a3.mp4upload.com/i/03171/w4qyrmp1h0k4.jpg",
+   "url": "https://www.mp4upload.com/embed-w4qyrmp1h0k4.html",
+   "embedUrl": "https://www.mp4upload.com/embed-w4qyrmp1h0k4.html",
+   "servers": [
+    {
+     "serverName": "[Samehadaku] HD Pahe 720p",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/CsFVWjf3O",
+     "embedUrl": "https://player.abyssplayer.com/CsFVWjf3O",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Samehadaku] Server Mp4upload 720p",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/embed-w4qyrmp1h0k4.html",
+     "embedUrl": "https://www.mp4upload.com/embed-w4qyrmp1h0k4.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx2U-5VjYDKUWsUWu-5lKNIyFFy0IN9CZXBbZa38X_eG1yuIvfb3gYCKIRL2x_o00SFlqJ-fL9vn0tErdwacnQIIf0sqzHg2Mwt2EphV_k2E4q34Knner6ZCmEis3GVNjw6Ais",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx2U-5VjYDKUWsUWu-5lKNIyFFy0IN9CZXBbZa38X_eG1yuIvfb3gYCKIRL2x_o00SFlqJ-fL9vn0tErdwacnQIIf0sqzHg2Mwt2EphV_k2E4q34Knner6ZCmEis3GVNjw6Ais",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "8 Dreamland Episode 8 Subtitle Indonesia Sub December 6, 2026",
+   "duration": "24m",
+   "synopsis": "Dreamland — 8 Dreamland Episode 8 Subtitle Indonesia Sub December 6, 2026",
+   "thumbnail": "https://a4.mp4upload.com/i/03177/kfhr6lszdzpi.jpg",
+   "url": "https://www.mp4upload.com/embed-kfhr6lszdzpi.html",
+   "embedUrl": "https://www.mp4upload.com/embed-kfhr6lszdzpi.html",
+   "servers": [
+    {
+     "serverName": "[Samehadaku] HD Pahe 720p",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/rIAOFrFRF",
+     "embedUrl": "https://player.abyssplayer.com/rIAOFrFRF",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server Mp4upload 720p",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/embed-kfhr6lszdzpi.html",
+     "embedUrl": "https://www.mp4upload.com/embed-kfhr6lszdzpi.html",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwbWylxxIqD7K8s1UbNzbtHKIdAgIRzIVad31o2jrlzbCflh0Gdm0kXHGgjsD3Yz-w_7iBR2r6sLVcHV2ymPxdAv5AQtu7vGZkhwu2G8uj-fZM28oSEc4vpUlSVCyQDk2XpK7o",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwbWylxxIqD7K8s1UbNzbtHKIdAgIRzIVad31o2jrlzbCflh0Gdm0kXHGgjsD3Yz-w_7iBR2r6sLVcHV2ymPxdAv5AQtu7vGZkhwu2G8uj-fZM28oSEc4vpUlSVCyQDk2XpK7o",
+     "label": "720p HD",
+     "bitrate": ""
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "9 Dreamland Episode 9 Subtitle Indonesia Sub December 13, 2026",
+   "duration": "24m",
+   "synopsis": "Dreamland — 9 Dreamland Episode 9 Subtitle Indonesia Sub December 13, 2026",
+   "thumbnail": "https://a2.mp4upload.com/i/03190/pf7782aqpm97.jpg",
+   "url": "https://www.mp4upload.com/embed-pf7782aqpm97.html",
+   "embedUrl": "https://www.mp4upload.com/embed-pf7782aqpm97.html",
+   "servers": [
+    {
+     "serverName": "[Samehadaku] HD Pahe 720p",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/_faaAG6dk",
+     "embedUrl": "https://player.abyssplayer.com/_faaAG6dk",
+     "label": "720p HD",
+     "bitrate": ""
+    },
+    {
+     "serverName": "[Samehadaku] Server Mp4upload 720p",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/embed-pf7782aqpm97.html",
+     "embedUrl": "https://www.mp4upload.com/embed-pf7782aqpm97.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwVilstwu3fpk51uj6RnH2UrGrHxlR_PZPCKjfG0g-1AC8cPrwvEIgv_jC79Wol58JElONx8zRSoIAgdMs9bs4GyZMP46TzjTPVQuGiRMdxvJwmb-xPMvD7Ky1u9SCwdusWlY-i",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwVilstwu3fpk51uj6RnH2UrGrHxlR_PZPCKjfG0g-1AC8cPrwvEIgv_jC79Wol58JElONx8zRSoIAgdMs9bs4GyZMP46TzjTPVQuGiRMdxvJwmb-xPMvD7Ky1u9SCwdusWlY-i",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "New Episode Episode 10",
+   "duration": "24m",
+   "synopsis": "Dreamland — New Episode Episode 10",
+   "thumbnail": "https://a2.mp4upload.com/i/03201/7twz1ld1imb3.jpg",
+   "url": "https://www.mp4upload.com/embed-7twz1ld1imb3.html",
+   "embedUrl": "https://www.mp4upload.com/embed-7twz1ld1imb3.html",
+   "servers": [
+    {
+     "serverName": "[Samehadaku] HD Pahe 720p",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/FLsiseBthW",
+     "embedUrl": "https://player.abyssplayer.com/FLsiseBthW",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Samehadaku] Server Mp4upload 720p",
+     "quality": "720p HD",
+     "url": "https://www.mp4upload.com/embed-7twz1ld1imb3.html",
+     "embedUrl": "https://www.mp4upload.com/embed-7twz1ld1imb3.html",
+     "bitrate": "",
+     "label": "720p HD"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyPEIfb89muQN40V5vuKcotWHFY6fqCMA-qUL6LVjQKFtSgyqnpspKrvHZH4CKg2i5uNDwf1qMAswnTF1iRz54MHoXmYm63Qb-_HcbE4MYSg2GANytt8vyswW0_qJJ79gr4qjw",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyPEIfb89muQN40V5vuKcotWHFY6fqCMA-qUL6LVjQKFtSgyqnpspKrvHZH4CKg2i5uNDwf1qMAswnTF1iRz54MHoXmYm63Qb-_HcbE4MYSg2GANytt8vyswW0_qJJ79gr4qjw",
+     "bitrate": "",
+     "label": "720p HD"
+    }
+   ]
+  }
+ ],
+ "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b114466-Em9HW2bfLpBm.png",
+ "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/114466-b7gWJOZxyPyB.jpg",
+ "anilistId": 114466,
+ "malId": 51051
 }

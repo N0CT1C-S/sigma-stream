@@ -1,495 +1,498 @@
 {
-  "id": "sora-wa-akai-kawa-no-hotori",
-  "title": "Sora wa Akai Kawa no Hotori",
-  "total": 24,
-  "episodes": [
+ "id": "sora-wa-akai-kawa-no-hotori",
+ "title": "Sora wa Akai Kawa no Hotori",
+ "total": 24,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Ciuman Selamat Tinggal, Ciuman Halo",
+   "duration": "23m",
+   "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 1 Subtitle Indonesia",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/634/1586344.jpg",
+   "url": "https://storage.animekita.org/ro/abfd-1783464677920.mp4",
+   "embedUrl": "https://storage.animekita.org/ro/abfd-1783464677920.mp4",
+   "servers": [
     {
-      "number": 1,
-      "title": "Ciuman Selamat Tinggal, Ciuman Halo",
-      "duration": "23m",
-      "synopsis": "Sora wa Akai Kawa no Hotori — Sora wa Akai Kawa no Hotori Episode 1 Subtitle Indonesia",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/634/1586344.jpg",
-      "url": "https://storage.animekita.org/ro/abfd-1783464677920.mp4",
-      "embedUrl": "https://storage.animekita.org/ro/abfd-1783464677920.mp4",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-          "quality": "720p HD",
-          "url": "https://storage.animekita.org/ro/abfd-1783464677920.mp4",
-          "embedUrl": "https://storage.animekita.org/ro/abfd-1783464677920.mp4"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwv6hNVC6LdoRq7-6hc1rjusQ4D1KW7XHA4c_F_Aw7lbxRX1EQghDV6XvhHVGHdswHe8_eFVxngn-XpwMdtBObimqg9YcVyt8mAXuLJ_kqR6p0CrQ7ex0HKiW1e8DyQUaU1Gv8",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwv6hNVC6LdoRq7-6hc1rjusQ4D1KW7XHA4c_F_Aw7lbxRX1EQghDV6XvhHVGHdswHe8_eFVxngn-XpwMdtBObimqg9YcVyt8mAXuLJ_kqR6p0CrQ7ex0HKiW1e8DyQUaU1Gv8"
-        }
-      ]
+     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+     "quality": "720p HD",
+     "url": "https://storage.animekita.org/ro/abfd-1783464677920.mp4",
+     "embedUrl": "https://storage.animekita.org/ro/abfd-1783464677920.mp4"
     },
     {
-      "number": 2,
-      "title": "Air Hitam",
-      "duration": "23m",
-      "synopsis": "Yuri mengetahui bahwa satu-satunya cara untuk kembali ke rumah adalah dengan mempertaruhkan nyawanya dan mengambil pakaian lamanya dari Nakia.",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/632/1581280.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4d648304-240c-4a9d-b222-605f110abf35%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4d648304-240c-4a9d-b222-605f110abf35%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4d648304-240c-4a9d-b222-605f110abf35/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4d648304-240c-4a9d-b222-605f110abf35%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dx6Ao4KUEpl31tKU04u9ARZoo9KU-Apoqm-Lb_43ttUKnb03YWZdC1lsGCzAep4Hj6b6Y_acHmc0DWC-vkekz7hi9ySofT1djWk0IT1X1T1Qy-UVGX8j5ayvOKxwJQkjjshLSpo",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx6Ao4KUEpl31tKU04u9ARZoo9KU-Apoqm-Lb_43ttUKnb03YWZdC1lsGCzAep4Hj6b6Y_acHmc0DWC-vkekz7hi9ySofT1djWk0IT1X1T1Qy-UVGX8j5ayvOKxwJQkjjshLSpo"
-        }
-      ]
-    },
-    {
-      "number": 3,
-      "title": "Saya Tidak Bisa Kembali, Saya Tidak Akan Kembali",
-      "duration": "23m",
-      "synopsis": "Yuri akhirnya memiliki semua yang dia butuhkan untuk pulang. Namun nasib Tito mengubah semua yang diperjuangkannya.",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/633/1583552.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19bca0df-b4cd-4f60-8fb7-11b9512bcfca%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19bca0df-b4cd-4f60-8fb7-11b9512bcfca%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/19bca0df-b4cd-4f60-8fb7-11b9512bcfca/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19bca0df-b4cd-4f60-8fb7-11b9512bcfca%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwKd5_f5PU_d9bPZujgBDgfxkr16k5w-VOOG5KRWtGIJaqe4PnpnSt8eP_6cNra8gYcOEC_PoF8HShVw42B3H6cSW9EC7rWMotFgTgb_R7Wi5Xi76wmF1shrZAdTOaVluLlHcu_&origin=odongoing2deredesu.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwKd5_f5PU_d9bPZujgBDgfxkr16k5w-VOOG5KRWtGIJaqe4PnpnSt8eP_6cNra8gYcOEC_PoF8HShVw42B3H6cSW9EC7rWMotFgTgb_R7Wi5Xi76wmF1shrZAdTOaVluLlHcu_&origin=odongoing2deredesu.blogspot.com"
-        }
-      ]
-    },
-    {
-      "number": 4,
-      "title": "Ishtar Menjelma",
-      "duration": "23m",
-      "synopsis": "Yuri menemani Kail bertempur di Alinna, di mana dia menghadapi bahaya dari musuh dan teman-temannya!",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/634/1586046.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F72390b49-fcfe-44c4-bf73-1b266da44fc8%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F72390b49-fcfe-44c4-bf73-1b266da44fc8%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/72390b49-fcfe-44c4-bf73-1b266da44fc8/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F72390b49-fcfe-44c4-bf73-1b266da44fc8%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzTo2V6uOiHGTTcGOMmDciSawnVsQOPOiQ7N5xzbBiJTljxPAVdc8uf6PEDYTtpXppUN-R0kNGTcU5Bt9qn65vxHhG1GSBBQnfYdM_uxvW9ZT4llenCPgYI9lGE-qIJc_Lke_BI&origin=odongoing2deredesu.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzTo2V6uOiHGTTcGOMmDciSawnVsQOPOiQ7N5xzbBiJTljxPAVdc8uf6PEDYTtpXppUN-R0kNGTcU5Bt9qn65vxHhG1GSBBQnfYdM_uxvW9ZT4llenCPgYI9lGE-qIJc_Lke_BI&origin=odongoing2deredesu.blogspot.com"
-        }
-      ]
-    },
-    {
-      "number": 5,
-      "title": "Pedang untuk Dilawan",
-      "duration": "23m",
-      "synopsis": "Seorang lelaki tua misterius memaksa Yuri untuk melawan pejuang kejam Zuwa, dengan senjata pilihannya.",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/635/1588435.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F39f5232e-e69f-4700-948d-69a1c414bf65%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F39f5232e-e69f-4700-948d-69a1c414bf65%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/39f5232e-e69f-4700-948d-69a1c414bf65/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F39f5232e-e69f-4700-948d-69a1c414bf65%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyvC0Rbbj0Y_VwIMDZCc4tOhTPSbl4Ao9F_r5gx-XFeGJLs6Iqwo97E7Q5lMHicue7UbjfSR_VupaCnEfaDAPf5fxQvHjGGsAfH8P2pa7bPgB8gcGCdBuxavJhvlEopKiLPYXIJ&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyvC0Rbbj0Y_VwIMDZCc4tOhTPSbl4Ao9F_r5gx-XFeGJLs6Iqwo97E7Q5lMHicue7UbjfSR_VupaCnEfaDAPf5fxQvHjGGsAfH8P2pa7bPgB8gcGCdBuxavJhvlEopKiLPYXIJ&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Yang Tidak Bisa Aku Cintai",
-      "duration": "23m",
-      "synopsis": "Pangeran Zannanza terkena mantra dari Nakia yang mendorongnya untuk bertindak berdasarkan keinginan tergelapnya.",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/636/1590960.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd891956b-98e3-408b-bffd-05a0545c6090%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd891956b-98e3-408b-bffd-05a0545c6090%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/d891956b-98e3-408b-bffd-05a0545c6090/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd891956b-98e3-408b-bffd-05a0545c6090%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Otakudesu] Default 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzBmjLxUvZfqDErwaFiwYnn4adlMWWLj-2Y7yyw5lGfcc6ESjmxRG51WGUGQYthQkFYgwpXRDC_OLDKuqsRZ7u0v-sUxK63IdYfF8lAL-C6gn94cH2_VqAKNYxVfkItFHrHL5k0&origin=odongoing2deredesu.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzBmjLxUvZfqDErwaFiwYnn4adlMWWLj-2Y7yyw5lGfcc6ESjmxRG51WGUGQYthQkFYgwpXRDC_OLDKuqsRZ7u0v-sUxK63IdYfF8lAL-C6gn94cH2_VqAKNYxVfkItFHrHL5k0&origin=odongoing2deredesu.blogspot.com"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Bibir Dingin",
-      "duration": "23m",
-      "synopsis": "Disergap oleh Pangeran Kegelapan, Yuri harus menembus garis musuh untuk menyelamatkan kerajaan Kizzuwatna.",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/637/1593499.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F16dbc2a1-338d-496c-ab04-d88d47ceb361%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F16dbc2a1-338d-496c-ab04-d88d47ceb361%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/16dbc2a1-338d-496c-ab04-d88d47ceb361/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F16dbc2a1-338d-496c-ab04-d88d47ceb361%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Di bawah Pohon Apel",
-      "duration": "23m",
-      "synopsis": "Kail diperintahkan untuk menghancurkan Mitanni, tapi dia menolak membiarkan Yuri bergabung dengannya sampai Zannanza turun tangan.",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/638/1596084.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1cfd2eb9-56e6-40a3-bd6a-54cec2e081f1%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1cfd2eb9-56e6-40a3-bd6a-54cec2e081f1%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/1cfd2eb9-56e6-40a3-bd6a-54cec2e081f1/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1cfd2eb9-56e6-40a3-bd6a-54cec2e081f1%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxKFdjJc3SQeTr_Y3lCszfDFv1prCxbm0DzKulXyKqu-OW8qXihsrL4b_kU34WtSEC4WHgn7FrXKrocOfxCeH2_ZUzpIyFQ7aTczAEfq1zTV4s7CrO1JE2famAth5Q-l3VV3S7c&origin=jkjjl.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxKFdjJc3SQeTr_Y3lCszfDFv1prCxbm0DzKulXyKqu-OW8qXihsrL4b_kU34WtSEC4WHgn7FrXKrocOfxCeH2_ZUzpIyFQ7aTczAEfq1zTV4s7CrO1JE2famAth5Q-l3VV3S7c&origin=jkjjl.blogspot.com"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Tanda di Telapak Tangan",
-      "duration": "23m",
-      "synopsis": "Pangeran Kegelapan telah menduduki Malatya, namun Kail dan Yuri menyelinap ke dalam kota untuk menjatuhkannya.",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/639/1598721.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3ef18559-ccf0-4cd9-b182-f49d3707660d%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3ef18559-ccf0-4cd9-b182-f49d3707660d%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/3ef18559-ccf0-4cd9-b182-f49d3707660d/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3ef18559-ccf0-4cd9-b182-f49d3707660d%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwHUUo7lWwNrlv3lGuwPUB73G0ujrGyBIaC-JvosPzxnvVWwcUUlHJ0X8ilx8pBBqmq9DDvzyVpDGAC7wFMm6sMW2QyAQDGBMoorLvCB1vVRcefpdiET9Jb-rr2dBYyKla7JCJM&origin=jkjlljl.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwHUUo7lWwNrlv3lGuwPUB73G0ujrGyBIaC-JvosPzxnvVWwcUUlHJ0X8ilx8pBBqmq9DDvzyVpDGAC7wFMm6sMW2QyAQDGBMoorLvCB1vVRcefpdiET9Jb-rr2dBYyKla7JCJM&origin=jkjlljl.blogspot.com"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "Ishtar Dicuri",
-      "duration": "23m",
-      "synopsis": "Pangeran Kegelapan menangkap Yuri, dan dia menghukum mati Yuri di sebuah koloseum untuk membuktikan bahwa dia bukan Ishtar.",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/640/1601307.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3175c75b-9857-44e3-ae9a-5e51215d6f7a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3175c75b-9857-44e3-ae9a-5e51215d6f7a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/3175c75b-9857-44e3-ae9a-5e51215d6f7a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3175c75b-9857-44e3-ae9a-5e51215d6f7a%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "Dimana Hatiku Berada",
-      "duration": "23m",
-      "synopsis": "Ditawan di harem Pangeran Kegelapan, Yuri merencanakan pelariannya sementara selir teratas merencanakan pembunuhannya.",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/641/1604029.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fde83fc3c-30cf-4a5d-ae6e-794dc4d500c1%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fde83fc3c-30cf-4a5d-ae6e-794dc4d500c1%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/de83fc3c-30cf-4a5d-ae6e-794dc4d500c1/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fde83fc3c-30cf-4a5d-ae6e-794dc4d500c1%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzI6REQOqI3EPynK45RcaMxoWsz5jKs_s6RDeKd6uW1NkrMi2uZb9Gp3nv3rV5NGuJDdrZ-L_9LznH9hlGKnHICDNbsb3cyu2cYyuXRJorohZ0-DIvs23vZOAI3SuHcECS46cRl&origin=jkjkljl.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzI6REQOqI3EPynK45RcaMxoWsz5jKs_s6RDeKd6uW1NkrMi2uZb9Gp3nv3rV5NGuJDdrZ-L_9LznH9hlGKnHICDNbsb3cyu2cYyuXRJorohZ0-DIvs23vZOAI3SuHcECS46cRl&origin=jkjkljl.blogspot.com"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "Waktu yang Ditetapkan",
-      "duration": "23m",
-      "synopsis": "Pangeran Kegelapan menyandera Yuri untuk menyelamatkan dirinya sendiri. Akankah Kail menyelamatkan Yuri tepat waktu dan mengirimnya pulang?",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/642/1606462.jpg",
-      "url": "https://playernontonku.my.id/e/5aoxsk005m2z",
-      "embedUrl": "https://playernontonku.my.id/e/5aoxsk005m2z",
-      "servers": [
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dwpPN3bRK7kdyeH7brNdgEPJm_V9jtNdnsTx4aew-7qkzmzZfGgsloiASmNA6W7sk2OM4XccgUj17RBendewspn2YszRHFRqpxFbzt-30j_Jyu79OO1aKVX6vlR7Sg3-0I8qYQ&origin=jkjlkljl.blogspot.com",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpPN3bRK7kdyeH7brNdgEPJm_V9jtNdnsTx4aew-7qkzmzZfGgsloiASmNA6W7sk2OM4XccgUj17RBendewspn2YszRHFRqpxFbzt-30j_Jyu79OO1aKVX6vlR7Sg3-0I8qYQ&origin=jkjlkljl.blogspot.com"
-        }
-      ]
-    },
-    {
-      "number": 13,
-      "title": "Surat Dari Mesir",
-      "duration": "23m",
-      "synopsis": "Ratu Mesir yang menjanda berupaya menikahi seorang pangeran Het, dan pengantin prianya akan dipilih melalui perlombaan kereta!",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/643/1609033.jpg",
-      "url": "https://playernontonku.my.id/e/4gigkfi3qpow",
-      "embedUrl": "https://playernontonku.my.id/e/4gigkfi3qpow",
-      "servers": [
-        {
-          "serverName": "[Auto] Server 1 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://playernontonku.my.id/e/4gigkfi3qpow",
-          "embedUrl": "https://playernontonku.my.id/e/4gigkfi3qpow"
-        }
-      ]
-    },
-    {
-      "number": 14,
-      "title": "Luka Panah Duka",
-      "duration": "23m",
-      "synopsis": "Bangsa Het akan berperang dengan Mesir atas kematian Zannanza, dan Yuri harus menghentikannya!",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/644/1611728.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd42a36d5-298c-41b9-bdf7-c4e44dfaa335%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd42a36d5-298c-41b9-bdf7-c4e44dfaa335%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/d42a36d5-298c-41b9-bdf7-c4e44dfaa335/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd42a36d5-298c-41b9-bdf7-c4e44dfaa335%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 15,
-      "title": "Ishtar Palsu",
-      "duration": "23m",
-      "synopsis": "Setelah epidemi mematikan merenggut nyawa raja, Ishtar palsu muncul untuk mencoreng reputasi Kail.",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/645/1614907.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe8cea01b-b5bf-49c0-af05-bd2a25b9e244%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe8cea01b-b5bf-49c0-af05-bd2a25b9e244%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/e8cea01b-b5bf-49c0-af05-bd2a25b9e244/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe8cea01b-b5bf-49c0-af05-bd2a25b9e244%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 16,
-      "title": "Sumpah di Kuburan",
-      "duration": "23m",
-      "synopsis": "Seorang wanita dari masa lalu Kail datang dengan seorang putra dan sebuah rahasia yang mengejutkan istana—dan Yuri.",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/646/1617222.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F847e6b92-5c4d-4fa0-a0c4-8c425088ff3e%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F847e6b92-5c4d-4fa0-a0c4-8c425088ff3e%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/847e6b92-5c4d-4fa0-a0c4-8c425088ff3e/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F847e6b92-5c4d-4fa0-a0c4-8c425088ff3e%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 17,
-      "title": "Konspirasi Baru",
-      "duration": "23m",
-      "synopsis": "Ursula mengungkap rencana jahat yang dipimpin oleh Ratu Nakia, namun upaya Yuri untuk menghentikannya gagal.",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/648/1620535.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf9070dc-0947-461f-b73b-379f0f13f738%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf9070dc-0947-461f-b73b-379f0f13f738%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/cf9070dc-0947-461f-b73b-379f0f13f738/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf9070dc-0947-461f-b73b-379f0f13f738%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 18,
-      "title": "Bukti Tidak Bersalah",
-      "duration": "23m",
-      "synopsis": "Dituduh membunuh raja, Yuri melarikan diri ke Alinna saat Kail berusaha membuktikan bahwa dia tidak bersalah.",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/649/1624154.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F379e91f3-a210-4a66-8c6b-fcc8cd2453ec%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F379e91f3-a210-4a66-8c6b-fcc8cd2453ec%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/379e91f3-a210-4a66-8c6b-fcc8cd2453ec/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F379e91f3-a210-4a66-8c6b-fcc8cd2453ec%2Fplaylist.m3u8"
-        }
-      ]
-    },
-    {
-      "number": 19,
-      "title": "Mimpi tentang Hari yang Indah Itu",
-      "duration": "23m",
-      "synopsis": "Perebutan kekuasaan Kail dengan Nakia menemui jalan buntu, dan Yuri tiba-tiba diculik oleh Ramses.",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626887.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F69653749-6b5e-4098-98ac-5e0a30d333fd%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F69653749-6b5e-4098-98ac-5e0a30d333fd%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/69653749-6b5e-4098-98ac-5e0a30d333fd/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F69653749-6b5e-4098-98ac-5e0a30d333fd%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/5wLjYOXFU",
-          "embedUrl": "https://player.abyssplayer.com/5wLjYOXFU"
-        }
-      ]
-    },
-    {
-      "number": 20,
-      "title": "Divisi",
-      "duration": "23m",
-      "synopsis": "Yuri sangat gembira saat Kail menyelamatkannya dari Ramses, sampai dia mengetahui nasib Ursula.",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630306.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F201e935d-3d73-4d0e-8e43-3f5bba0aa495%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F201e935d-3d73-4d0e-8e43-3f5bba0aa495%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/201e935d-3d73-4d0e-8e43-3f5bba0aa495/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F201e935d-3d73-4d0e-8e43-3f5bba0aa495%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/peE9MqzA2",
-          "embedUrl": "https://player.abyssplayer.com/peE9MqzA2"
-        }
-      ]
-    },
-    {
-      "number": 21,
-      "title": "Keputusan untuk Pergi",
-      "duration": "23m",
-      "synopsis": "Kail akan dinobatkan sebagai raja baru, tetapi Yuri menolak menghadiri penobatan karena kesedihannya terhadap Ursula.",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633180.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F039f120b-c166-4d00-acc9-f582b0e03ccf%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F039f120b-c166-4d00-acc9-f582b0e03ccf%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/039f120b-c166-4d00-acc9-f582b0e03ccf/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F039f120b-c166-4d00-acc9-f582b0e03ccf%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "url": "https://player.abyssplayer.com/IEo8EPrnx",
-          "embedUrl": "https://player.abyssplayer.com/IEo8EPrnx"
-        }
-      ]
-    },
-    {
-      "number": 22,
-      "title": "22 Sora wa Akai Kawa no Hotori Episode 22 Subtitle Indonesia Sub December 8, 2026",
-      "duration": "24m",
-      "synopsis": "Sora wa Akai Kawa no Hotori — 22 Sora wa Akai Kawa no Hotori Episode 22 Subtitle Indonesia Sub December 8, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635655.jpg",
-      "url": "https://upbolt.to/e/wz747as3cp4m",
-      "embedUrl": "https://upbolt.to/e/wz747as3cp4m",
-      "servers": [
-        {
-          "serverName": "[Auto] Server 1 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://upbolt.to/e/wz747as3cp4m",
-          "embedUrl": "https://upbolt.to/e/wz747as3cp4m"
-        }
-      ]
-    },
-    {
-      "number": 23,
-      "title": "23 Sora wa Akai Kawa no Hotori Episode 23 Subtitle Indonesia Sub December 8, 2026",
-      "duration": "24m",
-      "synopsis": "Sora wa Akai Kawa no Hotori — 23 Sora wa Akai Kawa no Hotori Episode 23 Subtitle Indonesia Sub December 8, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641798.jpg",
-      "url": "https://upbolt.to/e/nodg42rs1jqz",
-      "embedUrl": "https://upbolt.to/e/nodg42rs1jqz",
-      "servers": [
-        {
-          "serverName": "[Auto] Server 1 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://upbolt.to/e/nodg42rs1jqz",
-          "embedUrl": "https://upbolt.to/e/nodg42rs1jqz"
-        }
-      ]
-    },
-    {
-      "number": 24,
-      "title": "24 Sora wa Akai Kawa no Hotori Episode 24 Subtitle Indonesia Sub December 15, 2026",
-      "duration": "24m",
-      "synopsis": "Sora wa Akai Kawa no Hotori — 24 Sora wa Akai Kawa no Hotori Episode 24 Subtitle Indonesia Sub December 15, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/658/1645557.jpg",
-      "url": "https://upbolt.to/e/cmc6tb7b7ws1",
-      "embedUrl": "https://upbolt.to/e/cmc6tb7b7ws1",
-      "servers": [
-        {
-          "serverName": "[Auto] Server 1 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://upbolt.to/e/cmc6tb7b7ws1",
-          "embedUrl": "https://upbolt.to/e/cmc6tb7b7ws1"
-        }
-      ]
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwv6hNVC6LdoRq7-6hc1rjusQ4D1KW7XHA4c_F_Aw7lbxRX1EQghDV6XvhHVGHdswHe8_eFVxngn-XpwMdtBObimqg9YcVyt8mAXuLJ_kqR6p0CrQ7ex0HKiW1e8DyQUaU1Gv8",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwv6hNVC6LdoRq7-6hc1rjusQ4D1KW7XHA4c_F_Aw7lbxRX1EQghDV6XvhHVGHdswHe8_eFVxngn-XpwMdtBObimqg9YcVyt8mAXuLJ_kqR6p0CrQ7ex0HKiW1e8DyQUaU1Gv8"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Air Hitam",
+   "duration": "23m",
+   "synopsis": "Yuri mengetahui bahwa satu-satunya cara untuk kembali ke rumah adalah dengan mempertaruhkan nyawanya dan mengambil pakaian lamanya dari Nakia.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/632/1581280.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4d648304-240c-4a9d-b222-605f110abf35%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4d648304-240c-4a9d-b222-605f110abf35%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4d648304-240c-4a9d-b222-605f110abf35/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4d648304-240c-4a9d-b222-605f110abf35%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dx6Ao4KUEpl31tKU04u9ARZoo9KU-Apoqm-Lb_43ttUKnb03YWZdC1lsGCzAep4Hj6b6Y_acHmc0DWC-vkekz7hi9ySofT1djWk0IT1X1T1Qy-UVGX8j5ayvOKxwJQkjjshLSpo",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx6Ao4KUEpl31tKU04u9ARZoo9KU-Apoqm-Lb_43ttUKnb03YWZdC1lsGCzAep4Hj6b6Y_acHmc0DWC-vkekz7hi9ySofT1djWk0IT1X1T1Qy-UVGX8j5ayvOKxwJQkjjshLSpo"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Saya Tidak Bisa Kembali, Saya Tidak Akan Kembali",
+   "duration": "23m",
+   "synopsis": "Yuri akhirnya memiliki semua yang dia butuhkan untuk pulang. Namun nasib Tito mengubah semua yang diperjuangkannya.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/633/1583552.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19bca0df-b4cd-4f60-8fb7-11b9512bcfca%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19bca0df-b4cd-4f60-8fb7-11b9512bcfca%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/19bca0df-b4cd-4f60-8fb7-11b9512bcfca/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F19bca0df-b4cd-4f60-8fb7-11b9512bcfca%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwKd5_f5PU_d9bPZujgBDgfxkr16k5w-VOOG5KRWtGIJaqe4PnpnSt8eP_6cNra8gYcOEC_PoF8HShVw42B3H6cSW9EC7rWMotFgTgb_R7Wi5Xi76wmF1shrZAdTOaVluLlHcu_&origin=odongoing2deredesu.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwKd5_f5PU_d9bPZujgBDgfxkr16k5w-VOOG5KRWtGIJaqe4PnpnSt8eP_6cNra8gYcOEC_PoF8HShVw42B3H6cSW9EC7rWMotFgTgb_R7Wi5Xi76wmF1shrZAdTOaVluLlHcu_&origin=odongoing2deredesu.blogspot.com"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Ishtar Menjelma",
+   "duration": "23m",
+   "synopsis": "Yuri menemani Kail bertempur di Alinna, di mana dia menghadapi bahaya dari musuh dan teman-temannya!",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/634/1586046.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F72390b49-fcfe-44c4-bf73-1b266da44fc8%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F72390b49-fcfe-44c4-bf73-1b266da44fc8%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/72390b49-fcfe-44c4-bf73-1b266da44fc8/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F72390b49-fcfe-44c4-bf73-1b266da44fc8%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzTo2V6uOiHGTTcGOMmDciSawnVsQOPOiQ7N5xzbBiJTljxPAVdc8uf6PEDYTtpXppUN-R0kNGTcU5Bt9qn65vxHhG1GSBBQnfYdM_uxvW9ZT4llenCPgYI9lGE-qIJc_Lke_BI&origin=odongoing2deredesu.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzTo2V6uOiHGTTcGOMmDciSawnVsQOPOiQ7N5xzbBiJTljxPAVdc8uf6PEDYTtpXppUN-R0kNGTcU5Bt9qn65vxHhG1GSBBQnfYdM_uxvW9ZT4llenCPgYI9lGE-qIJc_Lke_BI&origin=odongoing2deredesu.blogspot.com"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Pedang untuk Dilawan",
+   "duration": "23m",
+   "synopsis": "Seorang lelaki tua misterius memaksa Yuri untuk melawan pejuang kejam Zuwa, dengan senjata pilihannya.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/635/1588435.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F39f5232e-e69f-4700-948d-69a1c414bf65%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F39f5232e-e69f-4700-948d-69a1c414bf65%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/39f5232e-e69f-4700-948d-69a1c414bf65/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F39f5232e-e69f-4700-948d-69a1c414bf65%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyvC0Rbbj0Y_VwIMDZCc4tOhTPSbl4Ao9F_r5gx-XFeGJLs6Iqwo97E7Q5lMHicue7UbjfSR_VupaCnEfaDAPf5fxQvHjGGsAfH8P2pa7bPgB8gcGCdBuxavJhvlEopKiLPYXIJ&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyvC0Rbbj0Y_VwIMDZCc4tOhTPSbl4Ao9F_r5gx-XFeGJLs6Iqwo97E7Q5lMHicue7UbjfSR_VupaCnEfaDAPf5fxQvHjGGsAfH8P2pa7bPgB8gcGCdBuxavJhvlEopKiLPYXIJ&origin=kcnwnuewnuwiwniejiscnwdesugoing.blogspot.com"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Yang Tidak Bisa Aku Cintai",
+   "duration": "23m",
+   "synopsis": "Pangeran Zannanza terkena mantra dari Nakia yang mendorongnya untuk bertindak berdasarkan keinginan tergelapnya.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/636/1590960.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd891956b-98e3-408b-bffd-05a0545c6090%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd891956b-98e3-408b-bffd-05a0545c6090%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/d891956b-98e3-408b-bffd-05a0545c6090/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd891956b-98e3-408b-bffd-05a0545c6090%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Otakudesu] Default 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzBmjLxUvZfqDErwaFiwYnn4adlMWWLj-2Y7yyw5lGfcc6ESjmxRG51WGUGQYthQkFYgwpXRDC_OLDKuqsRZ7u0v-sUxK63IdYfF8lAL-C6gn94cH2_VqAKNYxVfkItFHrHL5k0&origin=odongoing2deredesu.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzBmjLxUvZfqDErwaFiwYnn4adlMWWLj-2Y7yyw5lGfcc6ESjmxRG51WGUGQYthQkFYgwpXRDC_OLDKuqsRZ7u0v-sUxK63IdYfF8lAL-C6gn94cH2_VqAKNYxVfkItFHrHL5k0&origin=odongoing2deredesu.blogspot.com"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Bibir Dingin",
+   "duration": "23m",
+   "synopsis": "Disergap oleh Pangeran Kegelapan, Yuri harus menembus garis musuh untuk menyelamatkan kerajaan Kizzuwatna.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/637/1593499.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F16dbc2a1-338d-496c-ab04-d88d47ceb361%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F16dbc2a1-338d-496c-ab04-d88d47ceb361%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/16dbc2a1-338d-496c-ab04-d88d47ceb361/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F16dbc2a1-338d-496c-ab04-d88d47ceb361%2Fplaylist.m3u8"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Di bawah Pohon Apel",
+   "duration": "23m",
+   "synopsis": "Kail diperintahkan untuk menghancurkan Mitanni, tapi dia menolak membiarkan Yuri bergabung dengannya sampai Zannanza turun tangan.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/638/1596084.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1cfd2eb9-56e6-40a3-bd6a-54cec2e081f1%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1cfd2eb9-56e6-40a3-bd6a-54cec2e081f1%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/1cfd2eb9-56e6-40a3-bd6a-54cec2e081f1/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F1cfd2eb9-56e6-40a3-bd6a-54cec2e081f1%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxKFdjJc3SQeTr_Y3lCszfDFv1prCxbm0DzKulXyKqu-OW8qXihsrL4b_kU34WtSEC4WHgn7FrXKrocOfxCeH2_ZUzpIyFQ7aTczAEfq1zTV4s7CrO1JE2famAth5Q-l3VV3S7c&origin=jkjjl.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxKFdjJc3SQeTr_Y3lCszfDFv1prCxbm0DzKulXyKqu-OW8qXihsrL4b_kU34WtSEC4WHgn7FrXKrocOfxCeH2_ZUzpIyFQ7aTczAEfq1zTV4s7CrO1JE2famAth5Q-l3VV3S7c&origin=jkjjl.blogspot.com"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Tanda di Telapak Tangan",
+   "duration": "23m",
+   "synopsis": "Pangeran Kegelapan telah menduduki Malatya, namun Kail dan Yuri menyelinap ke dalam kota untuk menjatuhkannya.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/639/1598721.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3ef18559-ccf0-4cd9-b182-f49d3707660d%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3ef18559-ccf0-4cd9-b182-f49d3707660d%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/3ef18559-ccf0-4cd9-b182-f49d3707660d/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3ef18559-ccf0-4cd9-b182-f49d3707660d%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwHUUo7lWwNrlv3lGuwPUB73G0ujrGyBIaC-JvosPzxnvVWwcUUlHJ0X8ilx8pBBqmq9DDvzyVpDGAC7wFMm6sMW2QyAQDGBMoorLvCB1vVRcefpdiET9Jb-rr2dBYyKla7JCJM&origin=jkjlljl.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwHUUo7lWwNrlv3lGuwPUB73G0ujrGyBIaC-JvosPzxnvVWwcUUlHJ0X8ilx8pBBqmq9DDvzyVpDGAC7wFMm6sMW2QyAQDGBMoorLvCB1vVRcefpdiET9Jb-rr2dBYyKla7JCJM&origin=jkjlljl.blogspot.com"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Ishtar Dicuri",
+   "duration": "23m",
+   "synopsis": "Pangeran Kegelapan menangkap Yuri, dan dia menghukum mati Yuri di sebuah koloseum untuk membuktikan bahwa dia bukan Ishtar.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/640/1601307.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3175c75b-9857-44e3-ae9a-5e51215d6f7a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3175c75b-9857-44e3-ae9a-5e51215d6f7a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/3175c75b-9857-44e3-ae9a-5e51215d6f7a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3175c75b-9857-44e3-ae9a-5e51215d6f7a%2Fplaylist.m3u8"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Dimana Hatiku Berada",
+   "duration": "23m",
+   "synopsis": "Ditawan di harem Pangeran Kegelapan, Yuri merencanakan pelariannya sementara selir teratas merencanakan pembunuhannya.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/641/1604029.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fde83fc3c-30cf-4a5d-ae6e-794dc4d500c1%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fde83fc3c-30cf-4a5d-ae6e-794dc4d500c1%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/de83fc3c-30cf-4a5d-ae6e-794dc4d500c1/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fde83fc3c-30cf-4a5d-ae6e-794dc4d500c1%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzI6REQOqI3EPynK45RcaMxoWsz5jKs_s6RDeKd6uW1NkrMi2uZb9Gp3nv3rV5NGuJDdrZ-L_9LznH9hlGKnHICDNbsb3cyu2cYyuXRJorohZ0-DIvs23vZOAI3SuHcECS46cRl&origin=jkjkljl.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzI6REQOqI3EPynK45RcaMxoWsz5jKs_s6RDeKd6uW1NkrMi2uZb9Gp3nv3rV5NGuJDdrZ-L_9LznH9hlGKnHICDNbsb3cyu2cYyuXRJorohZ0-DIvs23vZOAI3SuHcECS46cRl&origin=jkjkljl.blogspot.com"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Waktu yang Ditetapkan",
+   "duration": "23m",
+   "synopsis": "Pangeran Kegelapan menyandera Yuri untuk menyelamatkan dirinya sendiri. Akankah Kail menyelamatkan Yuri tepat waktu dan mengirimnya pulang?",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/642/1606462.jpg",
+   "url": "https://playernontonku.my.id/e/5aoxsk005m2z",
+   "embedUrl": "https://playernontonku.my.id/e/5aoxsk005m2z",
+   "servers": [
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwpPN3bRK7kdyeH7brNdgEPJm_V9jtNdnsTx4aew-7qkzmzZfGgsloiASmNA6W7sk2OM4XccgUj17RBendewspn2YszRHFRqpxFbzt-30j_Jyu79OO1aKVX6vlR7Sg3-0I8qYQ&origin=jkjlkljl.blogspot.com",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpPN3bRK7kdyeH7brNdgEPJm_V9jtNdnsTx4aew-7qkzmzZfGgsloiASmNA6W7sk2OM4XccgUj17RBendewspn2YszRHFRqpxFbzt-30j_Jyu79OO1aKVX6vlR7Sg3-0I8qYQ&origin=jkjlkljl.blogspot.com"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "Surat Dari Mesir",
+   "duration": "23m",
+   "synopsis": "Ratu Mesir yang menjanda berupaya menikahi seorang pangeran Het, dan pengantin prianya akan dipilih melalui perlombaan kereta!",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/643/1609033.jpg",
+   "url": "https://playernontonku.my.id/e/4gigkfi3qpow",
+   "embedUrl": "https://playernontonku.my.id/e/4gigkfi3qpow",
+   "servers": [
+    {
+     "serverName": "[Auto] Server 1 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://playernontonku.my.id/e/4gigkfi3qpow",
+     "embedUrl": "https://playernontonku.my.id/e/4gigkfi3qpow"
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "title": "Luka Panah Duka",
+   "duration": "23m",
+   "synopsis": "Bangsa Het akan berperang dengan Mesir atas kematian Zannanza, dan Yuri harus menghentikannya!",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/644/1611728.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd42a36d5-298c-41b9-bdf7-c4e44dfaa335%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd42a36d5-298c-41b9-bdf7-c4e44dfaa335%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/d42a36d5-298c-41b9-bdf7-c4e44dfaa335/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd42a36d5-298c-41b9-bdf7-c4e44dfaa335%2Fplaylist.m3u8"
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "title": "Ishtar Palsu",
+   "duration": "23m",
+   "synopsis": "Setelah epidemi mematikan merenggut nyawa raja, Ishtar palsu muncul untuk mencoreng reputasi Kail.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/645/1614907.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe8cea01b-b5bf-49c0-af05-bd2a25b9e244%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe8cea01b-b5bf-49c0-af05-bd2a25b9e244%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/e8cea01b-b5bf-49c0-af05-bd2a25b9e244/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe8cea01b-b5bf-49c0-af05-bd2a25b9e244%2Fplaylist.m3u8"
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "title": "Sumpah di Kuburan",
+   "duration": "23m",
+   "synopsis": "Seorang wanita dari masa lalu Kail datang dengan seorang putra dan sebuah rahasia yang mengejutkan istana—dan Yuri.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/646/1617222.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F847e6b92-5c4d-4fa0-a0c4-8c425088ff3e%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F847e6b92-5c4d-4fa0-a0c4-8c425088ff3e%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/847e6b92-5c4d-4fa0-a0c4-8c425088ff3e/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F847e6b92-5c4d-4fa0-a0c4-8c425088ff3e%2Fplaylist.m3u8"
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "title": "Konspirasi Baru",
+   "duration": "23m",
+   "synopsis": "Ursula mengungkap rencana jahat yang dipimpin oleh Ratu Nakia, namun upaya Yuri untuk menghentikannya gagal.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/648/1620535.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf9070dc-0947-461f-b73b-379f0f13f738%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf9070dc-0947-461f-b73b-379f0f13f738%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/cf9070dc-0947-461f-b73b-379f0f13f738/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcf9070dc-0947-461f-b73b-379f0f13f738%2Fplaylist.m3u8"
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "title": "Bukti Tidak Bersalah",
+   "duration": "23m",
+   "synopsis": "Dituduh membunuh raja, Yuri melarikan diri ke Alinna saat Kail berusaha membuktikan bahwa dia tidak bersalah.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/649/1624154.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F379e91f3-a210-4a66-8c6b-fcc8cd2453ec%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F379e91f3-a210-4a66-8c6b-fcc8cd2453ec%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/379e91f3-a210-4a66-8c6b-fcc8cd2453ec/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F379e91f3-a210-4a66-8c6b-fcc8cd2453ec%2Fplaylist.m3u8"
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "title": "Mimpi tentang Hari yang Indah Itu",
+   "duration": "23m",
+   "synopsis": "Perebutan kekuasaan Kail dengan Nakia menemui jalan buntu, dan Yuri tiba-tiba diculik oleh Ramses.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626887.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F69653749-6b5e-4098-98ac-5e0a30d333fd%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F69653749-6b5e-4098-98ac-5e0a30d333fd%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/69653749-6b5e-4098-98ac-5e0a30d333fd/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F69653749-6b5e-4098-98ac-5e0a30d333fd%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/5wLjYOXFU",
+     "embedUrl": "https://player.abyssplayer.com/5wLjYOXFU"
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "title": "Divisi",
+   "duration": "23m",
+   "synopsis": "Yuri sangat gembira saat Kail menyelamatkannya dari Ramses, sampai dia mengetahui nasib Ursula.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630306.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F201e935d-3d73-4d0e-8e43-3f5bba0aa495%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F201e935d-3d73-4d0e-8e43-3f5bba0aa495%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/201e935d-3d73-4d0e-8e43-3f5bba0aa495/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F201e935d-3d73-4d0e-8e43-3f5bba0aa495%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/peE9MqzA2",
+     "embedUrl": "https://player.abyssplayer.com/peE9MqzA2"
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "title": "Keputusan untuk Pergi",
+   "duration": "23m",
+   "synopsis": "Kail akan dinobatkan sebagai raja baru, tetapi Yuri menolak menghadiri penobatan karena kesedihannya terhadap Ursula.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633180.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F039f120b-c166-4d00-acc9-f582b0e03ccf%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F039f120b-c166-4d00-acc9-f582b0e03ccf%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/039f120b-c166-4d00-acc9-f582b0e03ccf/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F039f120b-c166-4d00-acc9-f582b0e03ccf%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "url": "https://player.abyssplayer.com/IEo8EPrnx",
+     "embedUrl": "https://player.abyssplayer.com/IEo8EPrnx"
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "title": "22 Sora wa Akai Kawa no Hotori Episode 22 Subtitle Indonesia Sub December 8, 2026",
+   "duration": "24m",
+   "synopsis": "Sora wa Akai Kawa no Hotori — 22 Sora wa Akai Kawa no Hotori Episode 22 Subtitle Indonesia Sub December 8, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635655.jpg",
+   "url": "https://upbolt.to/e/wz747as3cp4m",
+   "embedUrl": "https://upbolt.to/e/wz747as3cp4m",
+   "servers": [
+    {
+     "serverName": "[Auto] Server 1 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://upbolt.to/e/wz747as3cp4m",
+     "embedUrl": "https://upbolt.to/e/wz747as3cp4m"
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "title": "23 Sora wa Akai Kawa no Hotori Episode 23 Subtitle Indonesia Sub December 8, 2026",
+   "duration": "24m",
+   "synopsis": "Sora wa Akai Kawa no Hotori — 23 Sora wa Akai Kawa no Hotori Episode 23 Subtitle Indonesia Sub December 8, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641798.jpg",
+   "url": "https://upbolt.to/e/nodg42rs1jqz",
+   "embedUrl": "https://upbolt.to/e/nodg42rs1jqz",
+   "servers": [
+    {
+     "serverName": "[Auto] Server 1 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://upbolt.to/e/nodg42rs1jqz",
+     "embedUrl": "https://upbolt.to/e/nodg42rs1jqz"
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "title": "24 Sora wa Akai Kawa no Hotori Episode 24 Subtitle Indonesia Sub December 15, 2026",
+   "duration": "24m",
+   "synopsis": "Sora wa Akai Kawa no Hotori — 24 Sora wa Akai Kawa no Hotori Episode 24 Subtitle Indonesia Sub December 15, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/658/1645557.jpg",
+   "url": "https://upbolt.to/e/cmc6tb7b7ws1",
+   "embedUrl": "https://upbolt.to/e/cmc6tb7b7ws1",
+   "servers": [
+    {
+     "serverName": "[Auto] Server 1 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://upbolt.to/e/cmc6tb7b7ws1",
+     "embedUrl": "https://upbolt.to/e/cmc6tb7b7ws1"
+    }
+   ]
+  }
+ ],
+ "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207809-cpS7CAyjN7iP.jpg",
+ "anilistId": 207809,
+ "malId": 63489
 }

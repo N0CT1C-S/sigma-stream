@@ -8,7 +8,7 @@
    "title": "Episode 1",
    "duration": "24m",
    "synopsis": "Ao Ashi Season 2 — Episode 1.",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/9d5db918-080a-4aea-91c4-86e3ba000f85/thumbnail.jpg",
+   "thumbnail": "/thumbs/ao-ashi-season-2/ep-1.jpg",
    "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d5db918-080a-4aea-91c4-86e3ba000f85%2Fplaylist.m3u8",
    "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9d5db918-080a-4aea-91c4-86e3ba000f85%2Fplaylist.m3u8",
    "servers": [
@@ -59,7 +59,7 @@
    "title": "Episode 2",
    "duration": "24m",
    "synopsis": "Ao Ashi Season 2 — Episode 2.",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/a683a370-becc-4d95-949f-53a2c44d3627/thumbnail.jpg",
+   "thumbnail": "/thumbs/ao-ashi-season-2/ep-2.jpg",
    "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa683a370-becc-4d95-949f-53a2c44d3627%2Fplaylist.m3u8",
    "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa683a370-becc-4d95-949f-53a2c44d3627%2Fplaylist.m3u8",
    "servers": [
@@ -110,7 +110,7 @@
    "title": "Episode 3",
    "duration": "24m",
    "synopsis": "Ao Ashi Season 2 — Episode 3.",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/0b06b4cf-b422-49c8-a913-520503dbf00c/thumbnail.jpg",
+   "thumbnail": "/thumbs/ao-ashi-season-2/ep-3.jpg",
    "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0b06b4cf-b422-49c8-a913-520503dbf00c%2Fplaylist.m3u8",
    "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0b06b4cf-b422-49c8-a913-520503dbf00c%2Fplaylist.m3u8",
    "servers": [
@@ -161,7 +161,7 @@
    "title": "Episode 4",
    "duration": "24m",
    "synopsis": "Ao Ashi Season 2 — Episode 4.",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/b9c23bb1-3da2-44e8-9c2b-e3b3f4eab817/thumbnail.jpg",
+   "thumbnail": "/thumbs/ao-ashi-season-2/ep-4.jpg",
    "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb9c23bb1-3da2-44e8-9c2b-e3b3f4eab817%2Fplaylist.m3u8",
    "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fb9c23bb1-3da2-44e8-9c2b-e3b3f4eab817%2Fplaylist.m3u8",
    "servers": [
@@ -212,7 +212,7 @@
    "title": "Episode 5",
    "duration": "24m",
    "synopsis": "Ao Ashi Season 2 — Episode 5.",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/7a75d5fb-3f4b-423d-958e-3e261d2bcf54/thumbnail.jpg",
+   "thumbnail": "/thumbs/ao-ashi-season-2/ep-5.jpg",
    "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7a75d5fb-3f4b-423d-958e-3e261d2bcf54%2Fplaylist.m3u8",
    "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7a75d5fb-3f4b-423d-958e-3e261d2bcf54%2Fplaylist.m3u8",
    "servers": [
@@ -255,7 +255,7 @@
    "title": "Episode 6",
    "duration": "24m",
    "synopsis": "Ao Ashi Season 2 — Episode 6.",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/db2d40c8-3f9e-4cb6-83bf-a91667be6280/thumbnail.jpg",
+   "thumbnail": "/thumbs/ao-ashi-season-2/ep-6.jpg",
    "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdb2d40c8-3f9e-4cb6-83bf-a91667be6280%2Fplaylist.m3u8",
    "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdb2d40c8-3f9e-4cb6-83bf-a91667be6280%2Fplaylist.m3u8",
    "servers": [
@@ -322,7 +322,7 @@
    "title": "Episode 7",
    "duration": "24m",
    "synopsis": "Ao Ashi Season 2 — Episode 7.",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/348f6962-0541-46c3-b5d6-873b1f34e649/thumbnail.jpg",
+   "thumbnail": "/thumbs/ao-ashi-season-2/ep-7.jpg",
    "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F348f6962-0541-46c3-b5d6-873b1f34e649%2Fplaylist.m3u8",
    "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F348f6962-0541-46c3-b5d6-873b1f34e649%2Fplaylist.m3u8",
    "servers": [
@@ -381,7 +381,7 @@
    "title": "Episode 8",
    "duration": "24m",
    "synopsis": "Ao Ashi Season 2 — Episode 8.",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/73a6b128-f4ae-4e94-8ef7-83dff817c81b/thumbnail.jpg",
+   "thumbnail": "/thumbs/ao-ashi-season-2/ep-8.jpg",
    "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F73a6b128-f4ae-4e94-8ef7-83dff817c81b%2Fplaylist.m3u8",
    "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F73a6b128-f4ae-4e94-8ef7-83dff817c81b%2Fplaylist.m3u8",
    "servers": [
@@ -432,7 +432,7 @@
    "title": "Episode 9",
    "duration": "24m",
    "synopsis": "Ao Ashi Season 2 — Episode 9.",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/56a23856-edb7-4886-8a68-a1a12e48b6b7/thumbnail.jpg",
+   "thumbnail": "/thumbs/ao-ashi-season-2/ep-9.jpg",
    "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F56a23856-edb7-4886-8a68-a1a12e48b6b7%2Fplaylist.m3u8",
    "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F56a23856-edb7-4886-8a68-a1a12e48b6b7%2Fplaylist.m3u8",
    "servers": [
@@ -483,7 +483,7 @@
    "title": "Episode 10",
    "duration": "24m",
    "synopsis": "Ao Ashi Season 2 — Episode 10.",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/5548eae1-cdfc-4d88-9def-0e73577cc971/thumbnail.jpg",
+   "thumbnail": "/thumbs/ao-ashi-season-2/ep-10.jpg",
    "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5548eae1-cdfc-4d88-9def-0e73577cc971%2Fplaylist.m3u8",
    "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5548eae1-cdfc-4d88-9def-0e73577cc971%2Fplaylist.m3u8",
    "servers": [
@@ -526,7 +526,7 @@
    "title": "Episode 11",
    "duration": "24m",
    "synopsis": "Ao Ashi Season 2 — Episode 11.",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/00caae65-fda8-446e-9641-d9f7782cc882/thumbnail.jpg",
+   "thumbnail": "/thumbs/ao-ashi-season-2/ep-11.jpg",
    "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00caae65-fda8-446e-9641-d9f7782cc882%2Fplaylist.m3u8",
    "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00caae65-fda8-446e-9641-d9f7782cc882%2Fplaylist.m3u8",
    "servers": [
@@ -569,7 +569,7 @@
    "title": "Episode 12",
    "duration": "24m",
    "synopsis": "Ao Ashi Season 2 — 12 Ao Ashi Season 2 Episode 12 Subtitle Indonesia Sub December 20, 2026",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/23aa3418-0688-44dd-8ef7-a7853d08b5a5/thumbnail.jpg",
+   "thumbnail": "/thumbs/ao-ashi-season-2/ep-12.jpg",
    "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F23aa3418-0688-44dd-8ef7-a7853d08b5a5%2Fplaylist.m3u8",
    "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F23aa3418-0688-44dd-8ef7-a7853d08b5a5%2Fplaylist.m3u8",
    "servers": [

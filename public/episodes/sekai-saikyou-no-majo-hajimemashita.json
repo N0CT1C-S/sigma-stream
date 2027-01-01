@@ -1,579 +1,583 @@
 {
-  "id": "sekai-saikyou-no-majo-hajimemashita",
-  "title": "Sekai Saikyou no Majo, Hajimemashita",
-  "total": 12,
-  "episodes": [
+ "id": "sekai-saikyou-no-majo-hajimemashita",
+ "title": "Sekai Saikyou no Majo, Hajimemashita",
+ "total": 12,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "I Tried Using the Internet!",
+   "duration": "24m",
+   "synopsis": "Lorna goes on an adventure with her skill, the Internet, which grants her access to near infinite knowledge.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qTblrDpbYGvX4UdCL4mqtAnb3ir.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa4ece47a-b61a-48cf-8dae-6bac89e91c90%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa4ece47a-b61a-48cf-8dae-6bac89e91c90%2Fplaylist.m3u8",
+   "servers": [
     {
-      "number": 1,
-      "title": "I Tried Using the Internet!",
-      "duration": "24m",
-      "synopsis": "Lorna goes on an adventure with her skill, the Internet, which grants her access to near infinite knowledge.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qTblrDpbYGvX4UdCL4mqtAnb3ir.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa4ece47a-b61a-48cf-8dae-6bac89e91c90%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa4ece47a-b61a-48cf-8dae-6bac89e91c90%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/a4ece47a-b61a-48cf-8dae-6bac89e91c90/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa4ece47a-b61a-48cf-8dae-6bac89e91c90%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6f4a9n25rk9w",
-          "embedUrl": "https://www.mp4upload.com/embed-6f4a9n25rk9w.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7lotgx20dnyn",
-          "embedUrl": "https://www.mp4upload.com/embed-7lotgx20dnyn.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rsoy1pvpz0ll",
-          "embedUrl": "https://www.mp4upload.com/embed-rsoy1pvpz0ll.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzZsGlVXguwJ3v-I-ONAWKX940nNxz8N_j4NM5noXX-PfQyaa0yjawkqYGBBi51vmAiZ6ru2ohCMEg0ytLEyLs_PW54I5yP_GZ6d8UwIu28jfBJndfWDy1qKO7tkEZCQh7eNEU",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzZsGlVXguwJ3v-I-ONAWKX940nNxz8N_j4NM5noXX-PfQyaa0yjawkqYGBBi51vmAiZ6ru2ohCMEg0ytLEyLs_PW54I5yP_GZ6d8UwIu28jfBJndfWDy1qKO7tkEZCQh7eNEU"
-        }
-      ]
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/a4ece47a-b61a-48cf-8dae-6bac89e91c90/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fa4ece47a-b61a-48cf-8dae-6bac89e91c90%2Fplaylist.m3u8"
     },
     {
-      "number": 2,
-      "title": "Saya Mencoba Menjadi Petualang!",
-      "duration": "24m",
-      "synopsis": "Lorna tiba di Aiphoné dan mendaftar ke guild petualang.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/86d4P88zjGku5LNGWvFOLJEHLPg.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F567c62fa-bd7c-4930-ae8a-be8640dd5a5b%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F567c62fa-bd7c-4930-ae8a-be8640dd5a5b%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/567c62fa-bd7c-4930-ae8a-be8640dd5a5b/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F567c62fa-bd7c-4930-ae8a-be8640dd5a5b%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/74dc3orkkf7o",
-          "embedUrl": "https://www.mp4upload.com/embed-74dc3orkkf7o.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/qukqhzdng3ns",
-          "embedUrl": "https://www.mp4upload.com/embed-qukqhzdng3ns.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/xnsykk8a7kp0",
-          "embedUrl": "https://www.mp4upload.com/embed-xnsykk8a7kp0.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyex9oys2XERcUpRbKpjSJ9LP0FKJpv6TxOj9RnRTxoZ6I6imdtgvjHTlL12q310weDGGi2qiGSt3TnEWdBQAxbcVmzzz4sBQYJHKG1Wkd0T5WHMIa2LEV2PSNX1XVRw9aa-3k",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyex9oys2XERcUpRbKpjSJ9LP0FKJpv6TxOj9RnRTxoZ6I6imdtgvjHTlL12q310weDGGi2qiGSt3TnEWdBQAxbcVmzzz4sBQYJHKG1Wkd0T5WHMIa2LEV2PSNX1XVRw9aa-3k"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/6f4a9n25rk9w",
+     "embedUrl": "https://www.mp4upload.com/embed-6f4a9n25rk9w.html"
     },
     {
-      "number": 3,
-      "title": "Saya Mencoba Melihat Papan Pesan!",
-      "duration": "24m",
-      "synopsis": "Lorna harus mengatasi penjara bawah tanah yang dianggap mustahil untuk diselesaikan jika ingin lulus ujian.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/vPmL2aNh7ryiHKM6Gy4z3wKTBPO.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F45db9316-014e-49d5-84c6-851c500c6d58%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F45db9316-014e-49d5-84c6-851c500c6d58%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/45db9316-014e-49d5-84c6-851c500c6d58/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F45db9316-014e-49d5-84c6-851c500c6d58%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/m4qp3rnjl4p9",
-          "embedUrl": "https://www.mp4upload.com/embed-m4qp3rnjl4p9.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/2dkfwlzusito",
-          "embedUrl": "https://www.mp4upload.com/embed-2dkfwlzusito.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1hke9ydm8h78",
-          "embedUrl": "https://www.mp4upload.com/embed-1hke9ydm8h78.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dxU0cI6Wj33Sy4mSPMu1VHQQRij2wrTVF6H7-BxmPHuXd6TcR73neKzhFbMljuPzF2dUDc7ZphPUBxGIBCm6Mw_8f5qy8aBlVMItA8UOdq3HH8XkRXEhZ9X8gv6Q4ZD_A2P6QJx",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxU0cI6Wj33Sy4mSPMu1VHQQRij2wrTVF6H7-BxmPHuXd6TcR73neKzhFbMljuPzF2dUDc7ZphPUBxGIBCm6Mw_8f5qy8aBlVMItA8UOdq3HH8XkRXEhZ9X8gv6Q4ZD_A2P6QJx"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7lotgx20dnyn",
+     "embedUrl": "https://www.mp4upload.com/embed-7lotgx20dnyn.html"
     },
     {
-      "number": 4,
-      "title": "Saya Mencoba Menghentikan Ambisi Seseorang!",
-      "duration": "24m",
-      "synopsis": "Lorna tiba-tiba menyelamatkan seorang elf dan dibawa ke desa elf tersembunyi yang terserang penyakit aneh.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/uUF9YiiPfTmvL8orZwiqch1MTVS.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9250ebaa-a243-4896-9001-b34e0783fb16%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9250ebaa-a243-4896-9001-b34e0783fb16%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/9250ebaa-a243-4896-9001-b34e0783fb16/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9250ebaa-a243-4896-9001-b34e0783fb16%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/k32vgnmik67c",
-          "embedUrl": "https://www.mp4upload.com/embed-k32vgnmik67c.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/f52vmc9dnqdt",
-          "embedUrl": "https://www.mp4upload.com/embed-f52vmc9dnqdt.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/1go1q99tbqvo",
-          "embedUrl": "https://www.mp4upload.com/embed-1go1q99tbqvo.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzi8o5LSKprBLWJWMO36x0D34_FFreSq3wsY-tHVxKYD4PrOMIor4HY4cdSV1KV4MAFDqMamhHKpRlqqNvONfmt1huY6NZQVPCsVdEepkuGN-sN-IKyxb95dPBgzkeHe_6LKb7B",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzi8o5LSKprBLWJWMO36x0D34_FFreSq3wsY-tHVxKYD4PrOMIor4HY4cdSV1KV4MAFDqMamhHKpRlqqNvONfmt1huY6NZQVPCsVdEepkuGN-sN-IKyxb95dPBgzkeHe_6LKb7B"
-        }
-      ]
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rsoy1pvpz0ll",
+     "embedUrl": "https://www.mp4upload.com/embed-rsoy1pvpz0ll.html"
     },
     {
-      "number": 5,
-      "title": "Saya Mencoba Berhenti Menjadi Juru Selamat!",
-      "duration": "24m",
-      "synopsis": "Saat para elf merayakan berakhirnya wabah, Lorna merasa bersalah karena dihormati sebagai Juruselamat mereka.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/qMBSTIzFF1Nstag7pFs7mq0cwB5.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4e14a63c-c8e0-4d0a-83dd-6cf2da5c49e9%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4e14a63c-c8e0-4d0a-83dd-6cf2da5c49e9%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/4e14a63c-c8e0-4d0a-83dd-6cf2da5c49e9/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4e14a63c-c8e0-4d0a-83dd-6cf2da5c49e9%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/ml9mhtqyscwa",
-          "embedUrl": "https://www.mp4upload.com/embed-ml9mhtqyscwa.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/y9eehgbwlc9l",
-          "embedUrl": "https://www.mp4upload.com/embed-y9eehgbwlc9l.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rg74a9itnvca",
-          "embedUrl": "https://www.mp4upload.com/embed-rg74a9itnvca.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyiufF6Z-aGo0gACeeDN7gzh4urVCbSM9U97mbq4Qoc-_zuHA_ZT4T5HN10N5r6E9uOpjek-zB5kWj7SLaXkdaOx3d0y7XdWWPs8n9x_bf-XexJBROtYQnfF7CFrMpS8f4t-Q",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyiufF6Z-aGo0gACeeDN7gzh4urVCbSM9U97mbq4Qoc-_zuHA_ZT4T5HN10N5r6E9uOpjek-zB5kWj7SLaXkdaOx3d0y7XdWWPs8n9x_bf-XexJBROtYQnfF7CFrMpS8f4t-Q"
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Saya Mencoba Menjadi Dewa!",
-      "duration": "24m",
-      "synopsis": "Lorna mengunjungi kota pelabuhan Aquas dan mengetahui alasan penduduk kota takut pada hari Rabu.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/9s8k0JpUfBuvL0vJepE5O1RdFw0.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faadeb6b4-81e2-4cf4-9b65-53d40eaffc3a%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faadeb6b4-81e2-4cf4-9b65-53d40eaffc3a%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/aadeb6b4-81e2-4cf4-9b65-53d40eaffc3a/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faadeb6b4-81e2-4cf4-9b65-53d40eaffc3a%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/gAIce47hU",
-          "embedUrl": "https://player.abyssplayer.com/gAIce47hU"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/gk8n90ys4u4i",
-          "embedUrl": "https://www.mp4upload.com/embed-gk8n90ys4u4i.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/uto9ninbc53u",
-          "embedUrl": "https://www.mp4upload.com/embed-uto9ninbc53u.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/bidj3wspa9jl",
-          "embedUrl": "https://www.mp4upload.com/embed-bidj3wspa9jl.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dzGbrTEBFGU9UUOkvLvs-1LUGDnL7Y4bCoKJvzzaK51AKSjlGaTNi4nQYd7m7grDCJcw2lYJTEF0h2XT5cZp8zWvWipmFZa4x3dNC0ZLTtIG78KdyPOAS-5P-h8xV99qF_4RDw",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzGbrTEBFGU9UUOkvLvs-1LUGDnL7Y4bCoKJvzzaK51AKSjlGaTNi4nQYd7m7grDCJcw2lYJTEF0h2XT5cZp8zWvWipmFZa4x3dNC0ZLTtIG78KdyPOAS-5P-h8xV99qF_4RDw"
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Saya Mencoba Membuat Senjata Rahasia!",
-      "duration": "24m",
-      "synopsis": "Lorna membantu Aries menyelesaikan misi mingguan Rabu.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/4lEJsb5xxgWSFESv6LrfaQGtxgf.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff7c4d8c2-08a9-4aae-a9e7-663c99cc2aa6%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff7c4d8c2-08a9-4aae-a9e7-663c99cc2aa6%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/f7c4d8c2-08a9-4aae-a9e7-663c99cc2aa6/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff7c4d8c2-08a9-4aae-a9e7-663c99cc2aa6%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/sFyQCrx_c",
-          "embedUrl": "https://player.abyssplayer.com/sFyQCrx_c"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8do9vwwvkt2g",
-          "embedUrl": "https://www.mp4upload.com/embed-8do9vwwvkt2g.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7b36hqrfxl0l",
-          "embedUrl": "https://www.mp4upload.com/embed-7b36hqrfxl0l.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/uupzsryk10e5",
-          "embedUrl": "https://www.mp4upload.com/embed-uupzsryk10e5.html"
-        },
-        {
-          "serverName": "Server Default 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dz6jl4PFsw6Eff5SuVF1QqC4q2dJeubDss8TCQnqqUSY-BEK8mP65gsbE6S3E-fDFJS2ROZGD2GXKEKEgB4VPgur78nRsGXH5ouEqlD-0A6FeyNV5tPTHnFgQn_daspAiPREGM",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz6jl4PFsw6Eff5SuVF1QqC4q2dJeubDss8TCQnqqUSY-BEK8mP65gsbE6S3E-fDFJS2ROZGD2GXKEKEgB4VPgur78nRsGXH5ouEqlD-0A6FeyNV5tPTHnFgQn_daspAiPREGM"
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Saya Mencoba Teleportasi!",
-      "duration": "24m",
-      "synopsis": "Lorna menggunakan keterampilan Fast Travel barunya untuk kembali ke Aiphoné, yang sedang diserang oleh iblis yang kuat.",
-      "thumbnail": "https://image.tmdb.org/t/p/original/91q9Eh0EieL09LfPNw5NqAnbvgC.jpg",
-      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3d44f240-640c-41f8-b4b6-dcd88308644c%2Fplaylist.m3u8",
-      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3d44f240-640c-41f8-b4b6-dcd88308644c%2Fplaylist.m3u8",
-      "servers": [
-        {
-          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://vz-cdaa3112-e48.b-cdn.net/3d44f240-640c-41f8-b4b6-dcd88308644c/playlist.m3u8",
-          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3d44f240-640c-41f8-b4b6-dcd88308644c%2Fplaylist.m3u8"
-        },
-        {
-          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://player.abyssplayer.com/9wgFkn39l",
-          "embedUrl": "https://player.abyssplayer.com/9wgFkn39l"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/nefasl7drv0a",
-          "embedUrl": "https://www.mp4upload.com/embed-nefasl7drv0a.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/6gtbmopqcqbr",
-          "embedUrl": "https://www.mp4upload.com/embed-6gtbmopqcqbr.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/zyvmcudvadtt",
-          "embedUrl": "https://www.mp4upload.com/embed-zyvmcudvadtt.html"
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "9 Sekai Saikyou no Majo, Hajimemashita Episode 9 Subtitle Indonesia Sub November 2, 2026",
-      "duration": "24m",
-      "synopsis": "Sekai Saikyou no Majo, Hajimemashita — 9 Sekai Saikyou no Majo, Hajimemashita Episode 9 Subtitle Indonesia Sub November 2, 2026",
-      "thumbnail": "https://i3.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375650-2455-159753.jpg",
-      "url": "https://www.mp4upload.com/embed-75a0iw7maowi.html",
-      "embedUrl": "https://www.mp4upload.com/embed-75a0iw7maowi.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/75a0iw7maowi",
-          "embedUrl": "https://www.mp4upload.com/embed-75a0iw7maowi.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/i7auj3apigi0",
-          "embedUrl": "https://www.mp4upload.com/embed-i7auj3apigi0.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/45u60cc0fno0",
-          "embedUrl": "https://www.mp4upload.com/embed-45u60cc0fno0.html"
-        }
-      ]
-    },
-    {
-      "number": 10,
-      "title": "10 Sekai Saikyou no Majo, Hajimemashita Episode 10 Subtitle Indonesia Sub December 9, 2026",
-      "duration": "24m",
-      "synopsis": "Sekai Saikyou no Majo, Hajimemashita — 10 Sekai Saikyou no Majo, Hajimemashita Episode 10 Subtitle Indonesia Sub December 9, 2026",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/656/1642182.jpg",
-      "url": "https://www.mp4upload.com/embed-o5up1oclia64.html",
-      "embedUrl": "https://www.mp4upload.com/embed-o5up1oclia64.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/o5up1oclia64",
-          "embedUrl": "https://www.mp4upload.com/embed-o5up1oclia64.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/wsfzzbnrfm5u",
-          "embedUrl": "https://www.mp4upload.com/embed-wsfzzbnrfm5u.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/td98rtk3fkd5",
-          "embedUrl": "https://www.mp4upload.com/embed-td98rtk3fkd5.html"
-        }
-      ]
-    },
-    {
-      "number": 11,
-      "title": "New Episode Episode 11",
-      "duration": "24m",
-      "synopsis": "Sekai Saikyou no Majo, Hajimemashita — New Episode Episode 11",
-      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/658/1645742.jpg",
-      "url": "https://www.mp4upload.com/embed-irzu3jjd07wj.html",
-      "embedUrl": "https://www.mp4upload.com/embed-irzu3jjd07wj.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/irzu3jjd07wj",
-          "embedUrl": "https://www.mp4upload.com/embed-irzu3jjd07wj.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/rjl532urs8zn",
-          "embedUrl": "https://www.mp4upload.com/embed-rjl532urs8zn.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/uo7j3jq4ce4g",
-          "embedUrl": "https://www.mp4upload.com/embed-uo7j3jq4ce4g.html"
-        }
-      ]
-    },
-    {
-      "number": 12,
-      "title": "12 Sekai Saikyou no Majo, Hajimemashita Episode 12 Subtitle Indonesia Sub December 23, 2026",
-      "duration": "24m",
-      "synopsis": "Sekai Saikyou no Majo, Hajimemashita — 12 Sekai Saikyou no Majo, Hajimemashita Episode 12 Subtitle Indonesia Sub December 23, 2026",
-      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
-      "url": "https://www.mp4upload.com/embed-8pt38oakhcm8.html",
-      "embedUrl": "https://www.mp4upload.com/embed-8pt38oakhcm8.html",
-      "servers": [
-        {
-          "serverName": "[Anoboy] MP4Upload 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/8pt38oakhcm8",
-          "embedUrl": "https://www.mp4upload.com/embed-8pt38oakhcm8.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/7qwa7t5ep6dd",
-          "embedUrl": "https://www.mp4upload.com/embed-7qwa7t5ep6dd.html"
-        },
-        {
-          "serverName": "[Anoboy] MP4Upload 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://www.mp4upload.com/3n8y7u1bt2fx",
-          "embedUrl": "https://www.mp4upload.com/embed-3n8y7u1bt2fx.html"
-        },
-        {
-          "serverName": "[Samehadaku] Server 1 720p",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://www.blogger.com/video.g?token=AD6v5dyl3KF6_sFHrjQb9dxpso0K6rrnDLmrMi00eUXU1AndBaYuc566R1k8yeLwNt0UVvRpb1b9uByOQE5_5y3S3Nclq0IQPX0oq3YhkJAz_qWsUkigIaWyx4Zdl00lA8LhH9eHgT0",
-          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyl3KF6_sFHrjQb9dxpso0K6rrnDLmrMi00eUXU1AndBaYuc566R1k8yeLwNt0UVvRpb1b9uByOQE5_5y3S3Nclq0IQPX0oq3YhkJAz_qWsUkigIaWyx4Zdl00lA8LhH9eHgT0"
-        }
-      ]
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzZsGlVXguwJ3v-I-ONAWKX940nNxz8N_j4NM5noXX-PfQyaa0yjawkqYGBBi51vmAiZ6ru2ohCMEg0ytLEyLs_PW54I5yP_GZ6d8UwIu28jfBJndfWDy1qKO7tkEZCQh7eNEU",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzZsGlVXguwJ3v-I-ONAWKX940nNxz8N_j4NM5noXX-PfQyaa0yjawkqYGBBi51vmAiZ6ru2ohCMEg0ytLEyLs_PW54I5yP_GZ6d8UwIu28jfBJndfWDy1qKO7tkEZCQh7eNEU"
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Saya Mencoba Menjadi Petualang!",
+   "duration": "24m",
+   "synopsis": "Lorna tiba di Aiphoné dan mendaftar ke guild petualang.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/86d4P88zjGku5LNGWvFOLJEHLPg.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F567c62fa-bd7c-4930-ae8a-be8640dd5a5b%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F567c62fa-bd7c-4930-ae8a-be8640dd5a5b%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/567c62fa-bd7c-4930-ae8a-be8640dd5a5b/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F567c62fa-bd7c-4930-ae8a-be8640dd5a5b%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/74dc3orkkf7o",
+     "embedUrl": "https://www.mp4upload.com/embed-74dc3orkkf7o.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/qukqhzdng3ns",
+     "embedUrl": "https://www.mp4upload.com/embed-qukqhzdng3ns.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/xnsykk8a7kp0",
+     "embedUrl": "https://www.mp4upload.com/embed-xnsykk8a7kp0.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyex9oys2XERcUpRbKpjSJ9LP0FKJpv6TxOj9RnRTxoZ6I6imdtgvjHTlL12q310weDGGi2qiGSt3TnEWdBQAxbcVmzzz4sBQYJHKG1Wkd0T5WHMIa2LEV2PSNX1XVRw9aa-3k",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyex9oys2XERcUpRbKpjSJ9LP0FKJpv6TxOj9RnRTxoZ6I6imdtgvjHTlL12q310weDGGi2qiGSt3TnEWdBQAxbcVmzzz4sBQYJHKG1Wkd0T5WHMIa2LEV2PSNX1XVRw9aa-3k"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Saya Mencoba Melihat Papan Pesan!",
+   "duration": "24m",
+   "synopsis": "Lorna harus mengatasi penjara bawah tanah yang dianggap mustahil untuk diselesaikan jika ingin lulus ujian.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/vPmL2aNh7ryiHKM6Gy4z3wKTBPO.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F45db9316-014e-49d5-84c6-851c500c6d58%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F45db9316-014e-49d5-84c6-851c500c6d58%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/45db9316-014e-49d5-84c6-851c500c6d58/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F45db9316-014e-49d5-84c6-851c500c6d58%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/m4qp3rnjl4p9",
+     "embedUrl": "https://www.mp4upload.com/embed-m4qp3rnjl4p9.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/2dkfwlzusito",
+     "embedUrl": "https://www.mp4upload.com/embed-2dkfwlzusito.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1hke9ydm8h78",
+     "embedUrl": "https://www.mp4upload.com/embed-1hke9ydm8h78.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dxU0cI6Wj33Sy4mSPMu1VHQQRij2wrTVF6H7-BxmPHuXd6TcR73neKzhFbMljuPzF2dUDc7ZphPUBxGIBCm6Mw_8f5qy8aBlVMItA8UOdq3HH8XkRXEhZ9X8gv6Q4ZD_A2P6QJx",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxU0cI6Wj33Sy4mSPMu1VHQQRij2wrTVF6H7-BxmPHuXd6TcR73neKzhFbMljuPzF2dUDc7ZphPUBxGIBCm6Mw_8f5qy8aBlVMItA8UOdq3HH8XkRXEhZ9X8gv6Q4ZD_A2P6QJx"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Saya Mencoba Menghentikan Ambisi Seseorang!",
+   "duration": "24m",
+   "synopsis": "Lorna tiba-tiba menyelamatkan seorang elf dan dibawa ke desa elf tersembunyi yang terserang penyakit aneh.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/uUF9YiiPfTmvL8orZwiqch1MTVS.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9250ebaa-a243-4896-9001-b34e0783fb16%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9250ebaa-a243-4896-9001-b34e0783fb16%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/9250ebaa-a243-4896-9001-b34e0783fb16/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F9250ebaa-a243-4896-9001-b34e0783fb16%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/k32vgnmik67c",
+     "embedUrl": "https://www.mp4upload.com/embed-k32vgnmik67c.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/f52vmc9dnqdt",
+     "embedUrl": "https://www.mp4upload.com/embed-f52vmc9dnqdt.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/1go1q99tbqvo",
+     "embedUrl": "https://www.mp4upload.com/embed-1go1q99tbqvo.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzi8o5LSKprBLWJWMO36x0D34_FFreSq3wsY-tHVxKYD4PrOMIor4HY4cdSV1KV4MAFDqMamhHKpRlqqNvONfmt1huY6NZQVPCsVdEepkuGN-sN-IKyxb95dPBgzkeHe_6LKb7B",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzi8o5LSKprBLWJWMO36x0D34_FFreSq3wsY-tHVxKYD4PrOMIor4HY4cdSV1KV4MAFDqMamhHKpRlqqNvONfmt1huY6NZQVPCsVdEepkuGN-sN-IKyxb95dPBgzkeHe_6LKb7B"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Saya Mencoba Berhenti Menjadi Juru Selamat!",
+   "duration": "24m",
+   "synopsis": "Saat para elf merayakan berakhirnya wabah, Lorna merasa bersalah karena dihormati sebagai Juruselamat mereka.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/qMBSTIzFF1Nstag7pFs7mq0cwB5.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4e14a63c-c8e0-4d0a-83dd-6cf2da5c49e9%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4e14a63c-c8e0-4d0a-83dd-6cf2da5c49e9%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/4e14a63c-c8e0-4d0a-83dd-6cf2da5c49e9/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4e14a63c-c8e0-4d0a-83dd-6cf2da5c49e9%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/ml9mhtqyscwa",
+     "embedUrl": "https://www.mp4upload.com/embed-ml9mhtqyscwa.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/y9eehgbwlc9l",
+     "embedUrl": "https://www.mp4upload.com/embed-y9eehgbwlc9l.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rg74a9itnvca",
+     "embedUrl": "https://www.mp4upload.com/embed-rg74a9itnvca.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyiufF6Z-aGo0gACeeDN7gzh4urVCbSM9U97mbq4Qoc-_zuHA_ZT4T5HN10N5r6E9uOpjek-zB5kWj7SLaXkdaOx3d0y7XdWWPs8n9x_bf-XexJBROtYQnfF7CFrMpS8f4t-Q",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyiufF6Z-aGo0gACeeDN7gzh4urVCbSM9U97mbq4Qoc-_zuHA_ZT4T5HN10N5r6E9uOpjek-zB5kWj7SLaXkdaOx3d0y7XdWWPs8n9x_bf-XexJBROtYQnfF7CFrMpS8f4t-Q"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Saya Mencoba Menjadi Dewa!",
+   "duration": "24m",
+   "synopsis": "Lorna mengunjungi kota pelabuhan Aquas dan mengetahui alasan penduduk kota takut pada hari Rabu.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/9s8k0JpUfBuvL0vJepE5O1RdFw0.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faadeb6b4-81e2-4cf4-9b65-53d40eaffc3a%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faadeb6b4-81e2-4cf4-9b65-53d40eaffc3a%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/aadeb6b4-81e2-4cf4-9b65-53d40eaffc3a/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faadeb6b4-81e2-4cf4-9b65-53d40eaffc3a%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/gAIce47hU",
+     "embedUrl": "https://player.abyssplayer.com/gAIce47hU"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/gk8n90ys4u4i",
+     "embedUrl": "https://www.mp4upload.com/embed-gk8n90ys4u4i.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/uto9ninbc53u",
+     "embedUrl": "https://www.mp4upload.com/embed-uto9ninbc53u.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/bidj3wspa9jl",
+     "embedUrl": "https://www.mp4upload.com/embed-bidj3wspa9jl.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzGbrTEBFGU9UUOkvLvs-1LUGDnL7Y4bCoKJvzzaK51AKSjlGaTNi4nQYd7m7grDCJcw2lYJTEF0h2XT5cZp8zWvWipmFZa4x3dNC0ZLTtIG78KdyPOAS-5P-h8xV99qF_4RDw",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzGbrTEBFGU9UUOkvLvs-1LUGDnL7Y4bCoKJvzzaK51AKSjlGaTNi4nQYd7m7grDCJcw2lYJTEF0h2XT5cZp8zWvWipmFZa4x3dNC0ZLTtIG78KdyPOAS-5P-h8xV99qF_4RDw"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Saya Mencoba Membuat Senjata Rahasia!",
+   "duration": "24m",
+   "synopsis": "Lorna membantu Aries menyelesaikan misi mingguan Rabu.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/4lEJsb5xxgWSFESv6LrfaQGtxgf.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff7c4d8c2-08a9-4aae-a9e7-663c99cc2aa6%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff7c4d8c2-08a9-4aae-a9e7-663c99cc2aa6%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/f7c4d8c2-08a9-4aae-a9e7-663c99cc2aa6/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff7c4d8c2-08a9-4aae-a9e7-663c99cc2aa6%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/sFyQCrx_c",
+     "embedUrl": "https://player.abyssplayer.com/sFyQCrx_c"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8do9vwwvkt2g",
+     "embedUrl": "https://www.mp4upload.com/embed-8do9vwwvkt2g.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7b36hqrfxl0l",
+     "embedUrl": "https://www.mp4upload.com/embed-7b36hqrfxl0l.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/uupzsryk10e5",
+     "embedUrl": "https://www.mp4upload.com/embed-uupzsryk10e5.html"
+    },
+    {
+     "serverName": "Server Default 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dz6jl4PFsw6Eff5SuVF1QqC4q2dJeubDss8TCQnqqUSY-BEK8mP65gsbE6S3E-fDFJS2ROZGD2GXKEKEgB4VPgur78nRsGXH5ouEqlD-0A6FeyNV5tPTHnFgQn_daspAiPREGM",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz6jl4PFsw6Eff5SuVF1QqC4q2dJeubDss8TCQnqqUSY-BEK8mP65gsbE6S3E-fDFJS2ROZGD2GXKEKEgB4VPgur78nRsGXH5ouEqlD-0A6FeyNV5tPTHnFgQn_daspAiPREGM"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Saya Mencoba Teleportasi!",
+   "duration": "24m",
+   "synopsis": "Lorna menggunakan keterampilan Fast Travel barunya untuk kembali ke Aiphoné, yang sedang diserang oleh iblis yang kuat.",
+   "thumbnail": "https://image.tmdb.org/t/p/original/91q9Eh0EieL09LfPNw5NqAnbvgC.jpg",
+   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3d44f240-640c-41f8-b4b6-dcd88308644c%2Fplaylist.m3u8",
+   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3d44f240-640c-41f8-b4b6-dcd88308644c%2Fplaylist.m3u8",
+   "servers": [
+    {
+     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://vz-cdaa3112-e48.b-cdn.net/3d44f240-640c-41f8-b4b6-dcd88308644c/playlist.m3u8",
+     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3d44f240-640c-41f8-b4b6-dcd88308644c%2Fplaylist.m3u8"
+    },
+    {
+     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://player.abyssplayer.com/9wgFkn39l",
+     "embedUrl": "https://player.abyssplayer.com/9wgFkn39l"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/nefasl7drv0a",
+     "embedUrl": "https://www.mp4upload.com/embed-nefasl7drv0a.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/6gtbmopqcqbr",
+     "embedUrl": "https://www.mp4upload.com/embed-6gtbmopqcqbr.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/zyvmcudvadtt",
+     "embedUrl": "https://www.mp4upload.com/embed-zyvmcudvadtt.html"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "9 Sekai Saikyou no Majo, Hajimemashita Episode 9 Subtitle Indonesia Sub November 2, 2026",
+   "duration": "24m",
+   "synopsis": "Sekai Saikyou no Majo, Hajimemashita — 9 Sekai Saikyou no Majo, Hajimemashita Episode 9 Subtitle Indonesia Sub November 2, 2026",
+   "thumbnail": "https://i3.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793375650-2455-159753.jpg",
+   "url": "https://www.mp4upload.com/embed-75a0iw7maowi.html",
+   "embedUrl": "https://www.mp4upload.com/embed-75a0iw7maowi.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/75a0iw7maowi",
+     "embedUrl": "https://www.mp4upload.com/embed-75a0iw7maowi.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/i7auj3apigi0",
+     "embedUrl": "https://www.mp4upload.com/embed-i7auj3apigi0.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/45u60cc0fno0",
+     "embedUrl": "https://www.mp4upload.com/embed-45u60cc0fno0.html"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "10 Sekai Saikyou no Majo, Hajimemashita Episode 10 Subtitle Indonesia Sub December 9, 2026",
+   "duration": "24m",
+   "synopsis": "Sekai Saikyou no Majo, Hajimemashita — 10 Sekai Saikyou no Majo, Hajimemashita Episode 10 Subtitle Indonesia Sub December 9, 2026",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/656/1642182.jpg",
+   "url": "https://www.mp4upload.com/embed-o5up1oclia64.html",
+   "embedUrl": "https://www.mp4upload.com/embed-o5up1oclia64.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/o5up1oclia64",
+     "embedUrl": "https://www.mp4upload.com/embed-o5up1oclia64.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/wsfzzbnrfm5u",
+     "embedUrl": "https://www.mp4upload.com/embed-wsfzzbnrfm5u.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/td98rtk3fkd5",
+     "embedUrl": "https://www.mp4upload.com/embed-td98rtk3fkd5.html"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "New Episode Episode 11",
+   "duration": "24m",
+   "synopsis": "Sekai Saikyou no Majo, Hajimemashita — New Episode Episode 11",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/658/1645742.jpg",
+   "url": "https://www.mp4upload.com/embed-irzu3jjd07wj.html",
+   "embedUrl": "https://www.mp4upload.com/embed-irzu3jjd07wj.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/irzu3jjd07wj",
+     "embedUrl": "https://www.mp4upload.com/embed-irzu3jjd07wj.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/rjl532urs8zn",
+     "embedUrl": "https://www.mp4upload.com/embed-rjl532urs8zn.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/uo7j3jq4ce4g",
+     "embedUrl": "https://www.mp4upload.com/embed-uo7j3jq4ce4g.html"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "12 Sekai Saikyou no Majo, Hajimemashita Episode 12 Subtitle Indonesia Sub December 23, 2026",
+   "duration": "24m",
+   "synopsis": "Sekai Saikyou no Majo, Hajimemashita — 12 Sekai Saikyou no Majo, Hajimemashita Episode 12 Subtitle Indonesia Sub December 23, 2026",
+   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
+   "url": "https://www.mp4upload.com/embed-8pt38oakhcm8.html",
+   "embedUrl": "https://www.mp4upload.com/embed-8pt38oakhcm8.html",
+   "servers": [
+    {
+     "serverName": "[Anoboy] MP4Upload 1080p FHD",
+     "quality": "1080p FHD",
+     "label": "1080p FHD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/8pt38oakhcm8",
+     "embedUrl": "https://www.mp4upload.com/embed-8pt38oakhcm8.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 720p HD",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/7qwa7t5ep6dd",
+     "embedUrl": "https://www.mp4upload.com/embed-7qwa7t5ep6dd.html"
+    },
+    {
+     "serverName": "[Anoboy] MP4Upload 480p SD",
+     "quality": "480p SD",
+     "label": "480p SD",
+     "bitrate": "",
+     "url": "https://www.mp4upload.com/3n8y7u1bt2fx",
+     "embedUrl": "https://www.mp4upload.com/embed-3n8y7u1bt2fx.html"
+    },
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "label": "720p HD",
+     "bitrate": "",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dyl3KF6_sFHrjQb9dxpso0K6rrnDLmrMi00eUXU1AndBaYuc566R1k8yeLwNt0UVvRpb1b9uByOQE5_5y3S3Nclq0IQPX0oq3YhkJAz_qWsUkigIaWyx4Zdl00lA8LhH9eHgT0",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyl3KF6_sFHrjQb9dxpso0K6rrnDLmrMi00eUXU1AndBaYuc566R1k8yeLwNt0UVvRpb1b9uByOQE5_5y3S3Nclq0IQPX0oq3YhkJAz_qWsUkigIaWyx4Zdl00lA8LhH9eHgT0"
+    }
+   ]
+  }
+ ],
+ "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
+ "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/211778-ZbXEhqfFkj62.jpg",
+ "anilistId": 211778,
+ "malId": 64084
 }

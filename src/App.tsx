@@ -633,7 +633,7 @@ function mergeExternalEpisodesIntoMedia(
             (jsonEp?.synopsis || '').trim() ||
             baseEp?.synopsis ||
             `${item.title} — Episode ${epNum}.`,
-          thumbnail: (jsonEp?.thumbnail || '').trim() || baseEp?.thumbnail || item.banner || '',
+          thumbnail: ((jsonEp?.thumbnail || '').includes('/thumbnail.jpg') ? '' : (jsonEp?.thumbnail || '').trim()) || baseEp?.thumbnail || item.banner || '',
           sources,
         });
       }
@@ -1153,7 +1153,7 @@ function applyArtworkMap(
         ...s,
         episodes: s.episodes.map((ep) => ({
           ...ep,
-          thumbnail: realBanner || ep.thumbnail,
+          thumbnail: ep.thumbnail || realBanner,
         })),
       })),
     };
@@ -1208,15 +1208,17 @@ async function hydrateColoredAnimeArtwork(
           }
         }
       `;
-      const res = await fetch('https://graphql.anilist.co', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Accept: 'application/json',
-        },
-        body: JSON.stringify({ query: alQuery, variables: { ids: alIds } }),
-      });
-      if (res.ok) {
+      for (let idx = 0; idx < alIds.length; idx += 50) {
+        const chunk = alIds.slice(idx, idx + 50);
+        const res = await fetch('https://graphql.anilist.co', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json',
+          },
+          body: JSON.stringify({ query: alQuery, variables: { ids: chunk } }),
+        });
+        if (!res.ok) continue;
         const json = await res.json();
         const mediaList: Array<{
           id: number;
@@ -1226,13 +1228,13 @@ async function hydrateColoredAnimeArtwork(
         }> = json?.data?.Page?.media || [];
         for (const m of mediaList) {
           const poster = m.coverImage?.extraLarge || m.coverImage?.large || '';
-          const banner = m.bannerImage || poster;
+          const banner = m.bannerImage || '';
           const trailerUrl =
             m.trailer?.site?.toLowerCase() === 'youtube' && m.trailer?.id
               ? `https://www.youtube.com/watch?v=${m.trailer.id}`
               : undefined;
           if (poster || banner || trailerUrl) {
-            artMap[`al:${m.id}`] = { poster, banner, trailerUrl };
+            artMap[`al:${m.id}`] = { poster, banner: banner || poster, trailerUrl };
             updated = true;
           }
         }
