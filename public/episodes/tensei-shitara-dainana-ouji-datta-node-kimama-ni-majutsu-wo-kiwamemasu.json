@@ -250,9 +250,25 @@
       "duration": "24m",
       "synopsis": "Dipandu oleh keinginan Jade, Lloyd menguraikan mantra untuk teleportasi. Terdorong ke tepi jurang, Guisarme melancarkan serangan yang cukup kuat untuk membuat segalanya terlupakan, Mortal Dark Sphere. Akhirnya, pertarungan sihir klimaks ini berakhir.",
       "thumbnail": "https://image.tmdb.org/t/p/original/mgkwK3nxtT7YuBmHqb6dQigI1ez.jpg",
-      "url": "https://www.mp4upload.com/embed-jeejizu84e5c.html",
-      "embedUrl": "https://www.mp4upload.com/embed-jeejizu84e5c.html",
+      "url": "https://www.mp4upload.com/embed-pov06fi0opw5.html",
+      "embedUrl": "https://www.mp4upload.com/embed-pov06fi0opw5.html",
       "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pov06fi0opw5",
+          "embedUrl": "https://www.mp4upload.com/embed-pov06fi0opw5.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/34nrc17yi3l2",
+          "embedUrl": "https://www.mp4upload.com/embed-34nrc17yi3l2.html"
+        },
         {
           "serverName": "[NontonAnime] storage.animekita.org 720p HD",
           "quality": "720p HD",

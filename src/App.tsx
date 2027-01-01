@@ -103,12 +103,16 @@ export interface MediaItem {
   anilistId?: number;
   title: string;
   japaneseTitle: string;
+  englishTitle?: string;
   type: 'Series' | 'Movie';
   rating: string;
   maturity: '13+' | '16+' | '18+';
   year: number;
   studio: string;
   status: 'Ongoing' | 'Completed';
+  airingSchedule?: string;
+  nextEpisodeNumber?: number;
+  nextAiringAt?: number;
   rank?: number;
   isSigmaOriginal?: boolean;
   genres: string[];
@@ -140,12 +144,16 @@ interface ExternalCatalogEntry {
   anilistId?: number;
   title: string;
   japaneseTitle?: string;
+  englishTitle?: string;
   type?: 'Series' | 'Movie' | string;
   rating?: string | number;
   maturity?: '13+' | '16+' | '18+';
   year?: number;
   studio?: string;
   status?: 'Ongoing' | 'Completed' | string;
+  airingSchedule?: string;
+  nextEpisodeNumber?: number;
+  nextAiringAt?: number;
   rank?: number;
   isSigmaOriginal?: boolean;
   genres?: string[];
@@ -463,12 +471,16 @@ function normalizeExternalCatalogEntry(entry: ExternalCatalogEntry): MediaItem {
     anilistId: isBcS2 ? 195604 : Number(entry.anilistId) || undefined,
     title: entry.title,
     japaneseTitle: entry.japaneseTitle || entry.title,
+    englishTitle: entry.englishTitle,
     type: safeType,
     rating: String(entry.rating || '8.5'),
     maturity: entry.maturity || '13+',
     year,
     studio: entry.studio || 'Unknown Studio',
     status: safeStatus,
+    airingSchedule: entry.airingSchedule,
+    nextEpisodeNumber: entry.nextEpisodeNumber,
+    nextAiringAt: entry.nextAiringAt,
     rank: entry.rank,
     isSigmaOriginal: entry.isSigmaOriginal ?? true,
     genres:
@@ -1710,9 +1722,14 @@ function NetflixCarouselRow({
                           {item.type === 'Movie' ? 'Movie' : `${totalEpisodes} Eps`}
                         </span>
                       </div>
-                      <p className="text-[10px] text-zinc-400 truncate mt-0.5">
-                        {item.genres.slice(0, 2).join(' • ')}
+                    {item.status === 'Ongoing' && item.airingSchedule && (
+                      <p className="text-[10px] font-semibold text-emerald-300 truncate mt-0.5">
+                        Update: {item.airingSchedule}
                       </p>
+                    )}
+                    <p className="text-[10px] text-zinc-400 truncate mt-0.5">
+                      {item.genres.slice(0, 2).join(' • ')}
+                    </p>
                     </div>
                   </div>
                 </div>
@@ -2812,6 +2829,8 @@ export default function App() {
       (item) =>
         item.title.toLowerCase().includes(q) ||
         item.japaneseTitle.toLowerCase().includes(q) ||
+        (item.englishTitle || '').toLowerCase().includes(q) ||
+        item.id.toLowerCase().includes(q.replace(/\s+/g, '-')) ||
         item.studio.toLowerCase().includes(q) ||
         item.genres.some((g) => g.toLowerCase().includes(q))
     );
@@ -2819,7 +2838,11 @@ export default function App() {
 
   const heroSlides = useMemo(() => {
     const isWideHdBanner = (url?: string) =>
-      Boolean(url && (url.includes("/banner/") || url.includes("bannerImage")));
+      Boolean(
+        url &&
+          (url.includes("/banner/") || url.includes("bannerImage")) &&
+          !/resize=\d+|\/medium\//i.test(url)
+      );
 
     const byPopularity = [...catalog].sort((a, b) => {
       const scoreA = getRecommendationScore(a, viewCounts[a.id] || 0);
@@ -2832,8 +2855,8 @@ export default function App() {
     const hdWithTrailer = byPopularity.filter(
       (c) => isWideHdBanner(c.banner) && Boolean(c.trailerUrl)
     );
-    if (hdWithTrailer.length >= 4) {
-      return hdWithTrailer.slice(0, 6);
+    if (hdWithTrailer.length >= 10) {
+      return hdWithTrailer.slice(0, 10);
     }
 
     const withTrailer = byPopularity.filter((c) => Boolean(c.trailerUrl));
@@ -2841,12 +2864,17 @@ export default function App() {
       const merged = [...hdWithTrailer];
       for (const item of withTrailer) {
         if (!merged.some((m) => m.id === item.id)) merged.push(item);
-        if (merged.length >= 6) break;
+        if (merged.length >= 10) break;
       }
-      return merged;
+      if (merged.length >= 10) return merged.slice(0, 10);
+      for (const item of byPopularity) {
+        if (!merged.some((m) => m.id === item.id)) merged.push(item);
+        if (merged.length >= 10) break;
+      }
+      return merged.slice(0, 10);
     }
 
-    return byPopularity.slice(0, 6);
+    return byPopularity.slice(0, 10);
   }, [catalog, viewCounts]);
 
   const activeHero = heroSlides[heroSlideIdx % heroSlides.length] || catalog[0];
@@ -3053,7 +3081,7 @@ export default function App() {
   const elitisItems = useMemo(
     () =>
       [...filteredCatalog]
-        .filter((i) => Number.parseFloat(i.rating) >= 8.8)
+        .filter((i) => Number.parseFloat(i.rating) >= 8.5)
         .sort((a, b) => {
           const yearDiff = parseReleaseYear(b) - parseReleaseYear(a);
           if (yearDiff !== 0) return yearDiff;
@@ -4381,6 +4409,11 @@ export default function App() {
                       ★ {detailItem.rating}
                     </span>
                     <span className={detailItem.status === "Ongoing" ? "inline-flex items-center gap-1.5 rounded-md border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-xs font-medium text-emerald-400" : "inline-flex items-center gap-1.5 rounded-md border border-zinc-700 bg-zinc-800/80 px-2 py-0.5 text-xs font-medium text-zinc-300"}>{detailItem.status === "Ongoing" ? <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" /> : null}{detailItem.status === "Ongoing" ? "Ongoing" : "Tamat"}</span>
+                    {detailItem.status === "Ongoing" && detailItem.airingSchedule && (
+                      <span className="inline-flex items-center gap-1.5 rounded-md border border-sky-500/30 bg-sky-500/10 px-2 py-0.5 text-xs font-medium text-sky-300">
+                        Update tiap {detailItem.airingSchedule}{detailItem.nextEpisodeNumber ? ` • Ep ${detailItem.nextEpisodeNumber}` : ''}
+                      </span>
+                    )}
                   </div>
                   <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
                     {detailItem.synopsis}

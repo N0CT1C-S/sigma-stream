@@ -1,323 +1,323 @@
 {
- "id": "chii-fuyo",
- "title": "Chii Fuyo",
- "total": 12,
- "episodes": [
-  {
-   "number": 1,
-   "title": "Semua Orang Tahu Bagaimana Rasanya Ketika Tidak Ada Yang Berjalan Benar, Tapi Apa yang Harus Saya Lakukan Saat Itu Terjadi? Wah, Itu Jelas! Aku Berlari dan Menjerit!",
-   "duration": "24m",
-   "synopsis": "Rein tanpa basa-basi diusir dari Taring Binatang, jadi dia memutuskan untuk menjadi seorang petualang.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/2gfGd9W8C9f2Uuf2KK2T4Ave6pa.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F220bbba8-a5a4-46e9-b2e8-48cf11b0263f%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F220bbba8-a5a4-46e9-b2e8-48cf11b0263f%2Fplaylist.m3u8",
-   "servers": [
+  "id": "chii-fuyo",
+  "title": "Chii Fuyo",
+  "total": 12,
+  "episodes": [
     {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/220bbba8-a5a4-46e9-b2e8-48cf11b0263f/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F220bbba8-a5a4-46e9-b2e8-48cf11b0263f%2Fplaylist.m3u8"
+      "number": 1,
+      "title": "Semua Orang Tahu Bagaimana Rasanya Ketika Tidak Ada Yang Berjalan Benar, Tapi Apa yang Harus Saya Lakukan Saat Itu Terjadi? Wah, Itu Jelas! Aku Berlari dan Menjerit!",
+      "duration": "24m",
+      "synopsis": "Rein tanpa basa-basi diusir dari Taring Binatang, jadi dia memutuskan untuk menjadi seorang petualang.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/2gfGd9W8C9f2Uuf2KK2T4Ave6pa.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F220bbba8-a5a4-46e9-b2e8-48cf11b0263f%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F220bbba8-a5a4-46e9-b2e8-48cf11b0263f%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/220bbba8-a5a4-46e9-b2e8-48cf11b0263f/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F220bbba8-a5a4-46e9-b2e8-48cf11b0263f%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/nrgg8fwuoo9h",
+          "embedUrl": "https://www.mp4upload.com/embed-nrgg8fwuoo9h.html"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/nrgg8fwuoo9h",
-     "embedUrl": "https://www.mp4upload.com/embed-nrgg8fwuoo9h.html"
-    }
-   ]
-  },
-  {
-   "number": 2,
-   "title": "Pakaian Canggih yang Aku Kenakan Hancur karena Pukulan yang Menghancurkan, dan Seorang Gadis yang Trauma dengan Pakaian Kasual Memukulku Dengan Segenap Kekuatannya.",
-   "duration": "24m",
-   "synopsis": "Dengan bantuan petualang legendaris Lily Flambert, Rein mengalahkan naga tingkat menengah.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/9nd5vh6Lome9Vkyki9L5Swsrft7.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe7b53481-f45d-4461-a69c-09f7c954776b%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe7b53481-f45d-4461-a69c-09f7c954776b%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/e7b53481-f45d-4461-a69c-09f7c954776b/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe7b53481-f45d-4461-a69c-09f7c954776b%2Fplaylist.m3u8"
+      "number": 2,
+      "title": "Pakaian Canggih yang Aku Kenakan Hancur karena Pukulan yang Menghancurkan, dan Seorang Gadis yang Trauma dengan Pakaian Kasual Memukulku Dengan Segenap Kekuatannya.",
+      "duration": "24m",
+      "synopsis": "Dengan bantuan petualang legendaris Lily Flambert, Rein mengalahkan naga tingkat menengah.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/9nd5vh6Lome9Vkyki9L5Swsrft7.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe7b53481-f45d-4461-a69c-09f7c954776b%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe7b53481-f45d-4461-a69c-09f7c954776b%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/e7b53481-f45d-4461-a69c-09f7c954776b/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe7b53481-f45d-4461-a69c-09f7c954776b%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/7r0pimwyay6y",
+          "embedUrl": "https://www.mp4upload.com/embed-7r0pimwyay6y.html"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/7r0pimwyay6y",
-     "embedUrl": "https://www.mp4upload.com/embed-7r0pimwyay6y.html"
-    }
-   ]
-  },
-  {
-   "number": 3,
-   "title": "Ketika Saya Meminta Maaf kepada Teman yang Terkurung Selama Dua Tahun, Kami Tiba-tiba Dilayani Kelinci Apel, Jadi Saya Pikir Dia Sudah Dimaafkan.",
-   "duration": "24m",
-   "synopsis": "Ketika Rein dan Lily kembali ke kota, mereka bertemu Margaret, yang saudara perempuannya pernah berpetualang bersama Lily.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/wvo2oDC48Xg9rdGPOfVnZ9gJa8S.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F14232fa6-db91-464e-837b-b9dd7497f840%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F14232fa6-db91-464e-837b-b9dd7497f840%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/14232fa6-db91-464e-837b-b9dd7497f840/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F14232fa6-db91-464e-837b-b9dd7497f840%2Fplaylist.m3u8"
+      "number": 3,
+      "title": "Ketika Saya Meminta Maaf kepada Teman yang Terkurung Selama Dua Tahun, Kami Tiba-tiba Dilayani Kelinci Apel, Jadi Saya Pikir Dia Sudah Dimaafkan.",
+      "duration": "24m",
+      "synopsis": "Ketika Rein dan Lily kembali ke kota, mereka bertemu Margaret, yang saudara perempuannya pernah berpetualang bersama Lily.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/wvo2oDC48Xg9rdGPOfVnZ9gJa8S.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F14232fa6-db91-464e-837b-b9dd7497f840%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F14232fa6-db91-464e-837b-b9dd7497f840%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/14232fa6-db91-464e-837b-b9dd7497f840/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F14232fa6-db91-464e-837b-b9dd7497f840%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/l1t4vy9bn3k5",
+          "embedUrl": "https://www.mp4upload.com/embed-l1t4vy9bn3k5.html"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/l1t4vy9bn3k5",
-     "embedUrl": "https://www.mp4upload.com/embed-l1t4vy9bn3k5.html"
-    }
-   ]
-  },
-  {
-   "number": 4,
-   "title": "Episode 4",
-   "duration": "24m",
-   "synopsis": "Chii Fuyo — Chii Fuyo Episode 4 Subtitle Indonesia",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/db97e1d8-bacc-4fde-8f99-2b8e34378d62/thumbnail.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdb97e1d8-bacc-4fde-8f99-2b8e34378d62%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdb97e1d8-bacc-4fde-8f99-2b8e34378d62%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/db97e1d8-bacc-4fde-8f99-2b8e34378d62/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdb97e1d8-bacc-4fde-8f99-2b8e34378d62%2Fplaylist.m3u8"
+      "number": 4,
+      "title": "Episode 4",
+      "duration": "24m",
+      "synopsis": "Chii Fuyo — Chii Fuyo Episode 4 Subtitle Indonesia",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/db97e1d8-bacc-4fde-8f99-2b8e34378d62/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdb97e1d8-bacc-4fde-8f99-2b8e34378d62%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdb97e1d8-bacc-4fde-8f99-2b8e34378d62%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/db97e1d8-bacc-4fde-8f99-2b8e34378d62/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fdb97e1d8-bacc-4fde-8f99-2b8e34378d62%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/j2gfiauebip0",
+          "embedUrl": "https://www.mp4upload.com/embed-j2gfiauebip0.html"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/j2gfiauebip0",
-     "embedUrl": "https://www.mp4upload.com/embed-j2gfiauebip0.html"
-    }
-   ]
-  },
-  {
-   "number": 5,
-   "title": "Seorang Gadis yang Ingin Anda Tahu Dia Benar-Benar Bisa Memasak Meskipun Kurangnya Adegan Memasak Menarik dan Mengikat Pedangnya dengan Api.",
-   "duration": "24m",
-   "synopsis": "Margaret kehilangan akal sehatnya setelah membaca catatan yang berbunyi, \"Lily Flambert membunuh kita.\"",
-   "thumbnail": "https://image.tmdb.org/t/p/original/rLYIMKTuBdSC4bwzoPuCkAD8lVG.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F637a8fa2-bbcb-4216-a022-2fff1698b6e1%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F637a8fa2-bbcb-4216-a022-2fff1698b6e1%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/637a8fa2-bbcb-4216-a022-2fff1698b6e1/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F637a8fa2-bbcb-4216-a022-2fff1698b6e1%2Fplaylist.m3u8"
+      "number": 5,
+      "title": "Seorang Gadis yang Ingin Anda Tahu Dia Benar-Benar Bisa Memasak Meskipun Kurangnya Adegan Memasak Menarik dan Mengikat Pedangnya dengan Api.",
+      "duration": "24m",
+      "synopsis": "Margaret kehilangan akal sehatnya setelah membaca catatan yang berbunyi, \"Lily Flambert membunuh kita.\"",
+      "thumbnail": "https://image.tmdb.org/t/p/original/rLYIMKTuBdSC4bwzoPuCkAD8lVG.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F637a8fa2-bbcb-4216-a022-2fff1698b6e1%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F637a8fa2-bbcb-4216-a022-2fff1698b6e1%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/637a8fa2-bbcb-4216-a022-2fff1698b6e1/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F637a8fa2-bbcb-4216-a022-2fff1698b6e1%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/syd7r94atc7z",
+          "embedUrl": "https://www.mp4upload.com/embed-syd7r94atc7z.html"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/syd7r94atc7z",
-     "embedUrl": "https://www.mp4upload.com/embed-syd7r94atc7z.html"
-    }
-   ]
-  },
-  {
-   "number": 6,
-   "title": "Kamu Gigih, Nak... Kamu Belum Berubah Sama Sekali, dan Kamu Tidak Berdaya untuk Melakukan Apa Pun Lagi... Tapi Tetap saja, Aku Lily Flambert!",
-   "duration": "24m",
-   "synopsis": "Lily mengatasi rasa takutnya berkelahi, sementara Mirabelle berjuang mengatasi perubahan hatinya.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/ylmU3nCrFdmaPV39Y1Qngx6DuBM.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4dea7593-b875-4382-a371-27f513f1974a%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4dea7593-b875-4382-a371-27f513f1974a%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/4dea7593-b875-4382-a371-27f513f1974a/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4dea7593-b875-4382-a371-27f513f1974a%2Fplaylist.m3u8"
+      "number": 6,
+      "title": "Kamu Gigih, Nak... Kamu Belum Berubah Sama Sekali, dan Kamu Tidak Berdaya untuk Melakukan Apa Pun Lagi... Tapi Tetap saja, Aku Lily Flambert!",
+      "duration": "24m",
+      "synopsis": "Lily mengatasi rasa takutnya berkelahi, sementara Mirabelle berjuang mengatasi perubahan hatinya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/ylmU3nCrFdmaPV39Y1Qngx6DuBM.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4dea7593-b875-4382-a371-27f513f1974a%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4dea7593-b875-4382-a371-27f513f1974a%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/4dea7593-b875-4382-a371-27f513f1974a/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4dea7593-b875-4382-a371-27f513f1974a%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/fO1RSqx0I",
+          "embedUrl": "https://player.abyssplayer.com/fO1RSqx0I"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/qekdow7pmmk5",
+          "embedUrl": "https://www.mp4upload.com/embed-qekdow7pmmk5.html"
+        }
+      ]
     },
     {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/fO1RSqx0I",
-     "embedUrl": "https://player.abyssplayer.com/fO1RSqx0I"
+      "number": 7,
+      "title": "Aku Belum Pernah ke Toko Roti Itu, Jadi Aku Akan Mengambil Kesempatan Ini untuk Mengisi Wajahku Dengan Roti Melon dan Berjalan-jalan dengan Anjing, Wahoo.",
+      "duration": "24m",
+      "synopsis": "Margaret sangat bersemangat untuk bergabung dengan Blue Crystals, namun dia menutup diri lagi karena yakin dirinya telah disesatkan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/yHVJcUpFFLJNqcrmc3Xavpz75fX.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F34da2c88-7fb6-4814-8128-02ba0ccab1ed%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F34da2c88-7fb6-4814-8128-02ba0ccab1ed%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/34da2c88-7fb6-4814-8128-02ba0ccab1ed/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F34da2c88-7fb6-4814-8128-02ba0ccab1ed%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/LZF2qV_S2",
+          "embedUrl": "https://player.abyssplayer.com/LZF2qV_S2"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0k11nsi1sfx1",
+          "embedUrl": "https://www.mp4upload.com/embed-0k11nsi1sfx1.html"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/qekdow7pmmk5",
-     "embedUrl": "https://www.mp4upload.com/embed-qekdow7pmmk5.html"
-    }
-   ]
-  },
-  {
-   "number": 7,
-   "title": "Aku Belum Pernah ke Toko Roti Itu, Jadi Aku Akan Mengambil Kesempatan Ini untuk Mengisi Wajahku Dengan Roti Melon dan Berjalan-jalan dengan Anjing, Wahoo.",
-   "duration": "24m",
-   "synopsis": "Margaret sangat bersemangat untuk bergabung dengan Blue Crystals, namun dia menutup diri lagi karena yakin dirinya telah disesatkan.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/yHVJcUpFFLJNqcrmc3Xavpz75fX.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F34da2c88-7fb6-4814-8128-02ba0ccab1ed%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F34da2c88-7fb6-4814-8128-02ba0ccab1ed%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/34da2c88-7fb6-4814-8128-02ba0ccab1ed/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F34da2c88-7fb6-4814-8128-02ba0ccab1ed%2Fplaylist.m3u8"
+      "number": 8,
+      "title": "Itu Candu! Tidak Ada yang Akan Berdebat Dengan Anda, dan Saya Yakin Anda Merasa Menjadi Lebih Kuat! Tapi Itu Bukan Steroid... Anda Sebenarnya Tidak Sedikit Lebih Kuat!",
+      "duration": "24m",
+      "synopsis": "Rein dan Lily mengunjungi rumah Mirabelle untuk merekrutnya untuk misi bergaji tinggi.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/dtAbDf3z7UsS1PHarRtW1tOlcae.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a3422bb-4ef3-48d7-b0de-a31555d0ba85%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a3422bb-4ef3-48d7-b0de-a31555d0ba85%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/5a3422bb-4ef3-48d7-b0de-a31555d0ba85/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a3422bb-4ef3-48d7-b0de-a31555d0ba85%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/7PSUlCiyD",
+          "embedUrl": "https://player.abyssplayer.com/7PSUlCiyD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/rvxdvdcv14tk",
+          "embedUrl": "https://www.mp4upload.com/embed-rvxdvdcv14tk.html"
+        }
+      ]
     },
     {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/LZF2qV_S2",
-     "embedUrl": "https://player.abyssplayer.com/LZF2qV_S2"
+      "number": 9,
+      "title": "Chii Fuyo Episode 9 Subtitle Indonesia",
+      "duration": "24m",
+      "synopsis": "Chii Fuyo — Chii Fuyo Episode 9 Subtitle Indonesia",
+      "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/160339.jpg",
+      "url": "https://www.mp4upload.com/embed-g9jpmiy1r16r.html",
+      "embedUrl": "https://www.mp4upload.com/embed-g9jpmiy1r16r.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/g9jpmiy1r16r",
+          "embedUrl": "https://www.mp4upload.com/embed-g9jpmiy1r16r.html"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/0k11nsi1sfx1",
-     "embedUrl": "https://www.mp4upload.com/embed-0k11nsi1sfx1.html"
-    }
-   ]
-  },
-  {
-   "number": 8,
-   "title": "Itu Candu! Tidak Ada yang Akan Berdebat Dengan Anda, dan Saya Yakin Anda Merasa Menjadi Lebih Kuat! Tapi Itu Bukan Steroid... Anda Sebenarnya Tidak Sedikit Lebih Kuat!",
-   "duration": "24m",
-   "synopsis": "Rein dan Lily mengunjungi rumah Mirabelle untuk merekrutnya untuk misi bergaji tinggi.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/dtAbDf3z7UsS1PHarRtW1tOlcae.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a3422bb-4ef3-48d7-b0de-a31555d0ba85%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a3422bb-4ef3-48d7-b0de-a31555d0ba85%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/5a3422bb-4ef3-48d7-b0de-a31555d0ba85/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5a3422bb-4ef3-48d7-b0de-a31555d0ba85%2Fplaylist.m3u8"
+      "number": 10,
+      "title": "Chii Fuyo Episode 10 Subtitle Indonesia",
+      "duration": "24m",
+      "synopsis": "Chii Fuyo — Chii Fuyo Episode 10 Subtitle Indonesia",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641644.jpg",
+      "url": "https://www.mp4upload.com/embed-y6j4eff4p342.html",
+      "embedUrl": "https://www.mp4upload.com/embed-y6j4eff4p342.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/y6j4eff4p342",
+          "embedUrl": "https://www.mp4upload.com/embed-y6j4eff4p342.html"
+        }
+      ]
     },
     {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/7PSUlCiyD",
-     "embedUrl": "https://player.abyssplayer.com/7PSUlCiyD"
+      "number": 11,
+      "title": "Episode 11",
+      "duration": "24m",
+      "synopsis": "Chii Fuyo — Episode 11.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/658/1645461.jpg",
+      "url": "https://www.mp4upload.com/embed-9vnrekkkkbmw.html",
+      "embedUrl": "https://www.mp4upload.com/embed-9vnrekkkkbmw.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9vnrekkkkbmw",
+          "embedUrl": "https://www.mp4upload.com/embed-9vnrekkkkbmw.html"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/rvxdvdcv14tk",
-     "embedUrl": "https://www.mp4upload.com/embed-rvxdvdcv14tk.html"
+      "number": 12,
+      "title": "Episode 12",
+      "duration": "24m",
+      "synopsis": "Chii Fuyo — Episode 12.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/659/1647528.jpg",
+      "url": "https://www.mp4upload.com/embed-991k3nhg7cr4.html",
+      "embedUrl": "https://www.mp4upload.com/embed-991k3nhg7cr4.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/991k3nhg7cr4",
+          "embedUrl": "https://www.mp4upload.com/embed-991k3nhg7cr4.html"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "number": 9,
-   "title": "Chii Fuyo Episode 9 Subtitle Indonesia",
-   "duration": "24m",
-   "synopsis": "Chii Fuyo — Chii Fuyo Episode 9 Subtitle Indonesia",
-   "thumbnail": "https://otakudesu.blog/wp-content/uploads/2026/10/160339.jpg",
-   "url": "https://www.mp4upload.com/embed-g9jpmiy1r16r.html",
-   "embedUrl": "https://www.mp4upload.com/embed-g9jpmiy1r16r.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/g9jpmiy1r16r",
-     "embedUrl": "https://www.mp4upload.com/embed-g9jpmiy1r16r.html"
-    }
-   ]
-  },
-  {
-   "number": 10,
-   "title": "Chii Fuyo Episode 10 Subtitle Indonesia",
-   "duration": "24m",
-   "synopsis": "Chii Fuyo — Chii Fuyo Episode 10 Subtitle Indonesia",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/656/1641644.jpg",
-   "url": "https://www.mp4upload.com/embed-y6j4eff4p342.html",
-   "embedUrl": "https://www.mp4upload.com/embed-y6j4eff4p342.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/y6j4eff4p342",
-     "embedUrl": "https://www.mp4upload.com/embed-y6j4eff4p342.html"
-    }
-   ]
-  },
-  {
-   "number": 11,
-   "title": "Episode 11",
-   "duration": "24m",
-   "synopsis": "Chii Fuyo — Episode 11.",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/658/1645461.jpg",
-   "url": "https://www.mp4upload.com/embed-9vnrekkkkbmw.html",
-   "embedUrl": "https://www.mp4upload.com/embed-9vnrekkkkbmw.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/9vnrekkkkbmw",
-     "embedUrl": "https://www.mp4upload.com/embed-9vnrekkkkbmw.html"
-    }
-   ]
-  },
-  {
-   "number": 12,
-   "title": "Episode 12",
-   "duration": "24m",
-   "synopsis": "Chii Fuyo — Episode 12.",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/659/1647528.jpg",
-   "url": "https://www.mp4upload.com/embed-991k3nhg7cr4.html",
-   "embedUrl": "https://www.mp4upload.com/embed-991k3nhg7cr4.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/991k3nhg7cr4",
-     "embedUrl": "https://www.mp4upload.com/embed-991k3nhg7cr4.html"
-    }
-   ]
-  }
- ]
+  ]
 }

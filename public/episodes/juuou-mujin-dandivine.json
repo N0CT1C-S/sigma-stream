@@ -1,579 +1,579 @@
 {
- "id": "juuou-mujin-dandivine",
- "title": "Juuou Mujin Dandivine",
- "total": 12,
- "episodes": [
-  {
-   "number": 1,
-   "title": "Episode 1",
-   "duration": "24m",
-   "synopsis": "Juuou Mujin Dandivine — 1 Juuou Mujin Dandivine Episode 1 Subtitle Indonesia Sub October 31, 2026",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/f08d379f-b93a-4e14-8453-23a07868ee1a/thumbnail.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff08d379f-b93a-4e14-8453-23a07868ee1a%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff08d379f-b93a-4e14-8453-23a07868ee1a%2Fplaylist.m3u8",
-   "servers": [
+  "id": "juuou-mujin-dandivine",
+  "title": "Juuou Mujin Dandivine",
+  "total": 12,
+  "episodes": [
     {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/f08d379f-b93a-4e14-8453-23a07868ee1a/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff08d379f-b93a-4e14-8453-23a07868ee1a%2Fplaylist.m3u8"
+      "number": 1,
+      "title": "Episode 1",
+      "duration": "24m",
+      "synopsis": "Juuou Mujin Dandivine — 1 Juuou Mujin Dandivine Episode 1 Subtitle Indonesia Sub October 31, 2026",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/f08d379f-b93a-4e14-8453-23a07868ee1a/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff08d379f-b93a-4e14-8453-23a07868ee1a%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff08d379f-b93a-4e14-8453-23a07868ee1a%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/f08d379f-b93a-4e14-8453-23a07868ee1a/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff08d379f-b93a-4e14-8453-23a07868ee1a%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/3dnv8l81nbqv",
+          "embedUrl": "https://www.mp4upload.com/embed-3dnv8l81nbqv.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/w6t8s2xps6w8",
+          "embedUrl": "https://www.mp4upload.com/embed-w6t8s2xps6w8.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/sty0ap8nkh11",
+          "embedUrl": "https://www.mp4upload.com/embed-sty0ap8nkh11.html"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/3dnv8l81nbqv",
-     "embedUrl": "https://www.mp4upload.com/embed-3dnv8l81nbqv.html"
+      "number": 2,
+      "title": "Episode 2",
+      "duration": "24m",
+      "synopsis": "Juuou Mujin Dandivine — 2 Juuou Mujin Dandivine Episode 2 Subtitle Indonesia Sub October 31, 2026",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/3eb8484f-dfe0-42ca-9489-a255259255fb/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3eb8484f-dfe0-42ca-9489-a255259255fb%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3eb8484f-dfe0-42ca-9489-a255259255fb%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/3eb8484f-dfe0-42ca-9489-a255259255fb/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3eb8484f-dfe0-42ca-9489-a255259255fb%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/3tnai6xc4zw4",
+          "embedUrl": "https://www.mp4upload.com/embed-3tnai6xc4zw4.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pv662xxbkc0b",
+          "embedUrl": "https://www.mp4upload.com/embed-pv662xxbkc0b.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/k7weanrt2opw",
+          "embedUrl": "https://www.mp4upload.com/embed-k7weanrt2opw.html"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/w6t8s2xps6w8",
-     "embedUrl": "https://www.mp4upload.com/embed-w6t8s2xps6w8.html"
+      "number": 3,
+      "title": "Episode 3",
+      "duration": "24m",
+      "synopsis": "Juuou Mujin Dandivine — 3 Juuou Mujin Dandivine Episode 3 Subtitle Indonesia Sub October 31, 2026",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/82455c84-31c5-4880-b6a0-b3166a770808/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F82455c84-31c5-4880-b6a0-b3166a770808%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F82455c84-31c5-4880-b6a0-b3166a770808%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/82455c84-31c5-4880-b6a0-b3166a770808/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F82455c84-31c5-4880-b6a0-b3166a770808%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ascejpwu9pxi",
+          "embedUrl": "https://www.mp4upload.com/embed-ascejpwu9pxi.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2ajjnuy2stts",
+          "embedUrl": "https://www.mp4upload.com/embed-2ajjnuy2stts.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/m0o9ze2t0dn5",
+          "embedUrl": "https://www.mp4upload.com/embed-m0o9ze2t0dn5.html"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/sty0ap8nkh11",
-     "embedUrl": "https://www.mp4upload.com/embed-sty0ap8nkh11.html"
+      "number": 4,
+      "title": "Episode 4",
+      "duration": "24m",
+      "synopsis": "Juuou Mujin Dandivine — New Episode Episode 4",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/aefeaeb3-ff01-4be5-bb7c-b1f4b173ee9f/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faefeaeb3-ff01-4be5-bb7c-b1f4b173ee9f%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faefeaeb3-ff01-4be5-bb7c-b1f4b173ee9f%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/aefeaeb3-ff01-4be5-bb7c-b1f4b173ee9f/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faefeaeb3-ff01-4be5-bb7c-b1f4b173ee9f%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/635kdw80kwht",
+          "embedUrl": "https://www.mp4upload.com/embed-635kdw80kwht.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0rqadii83786",
+          "embedUrl": "https://www.mp4upload.com/embed-0rqadii83786.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/5f7ibff4mo5h",
+          "embedUrl": "https://www.mp4upload.com/embed-5f7ibff4mo5h.html"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Episode 5",
+      "duration": "24m",
+      "synopsis": "Juuou Mujin Dandivine — 5 Juuou Mujin Dandivine Episode 5 Subtitle Indonesia Sub December 16, 2026",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/46694c76-8a4c-47c3-b7c1-dd90f2097199/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F46694c76-8a4c-47c3-b7c1-dd90f2097199%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F46694c76-8a4c-47c3-b7c1-dd90f2097199%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/46694c76-8a4c-47c3-b7c1-dd90f2097199/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F46694c76-8a4c-47c3-b7c1-dd90f2097199%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/pz87qogn3tt0",
+          "embedUrl": "https://www.mp4upload.com/embed-pz87qogn3tt0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/hpwiqx0vqf2c",
+          "embedUrl": "https://www.mp4upload.com/embed-hpwiqx0vqf2c.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/h89otr5xpqek",
+          "embedUrl": "https://www.mp4upload.com/embed-h89otr5xpqek.html"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwm07VM0q6tH4c1D19oauHaBZhSSw0Uk3sTF_A9fqeDkGmfGy2RwXm-GpHCDFu91JGVxqpv_wgubFqXMg7IR3ZOlNXoi5Ft-A-YTihw57Y2XrdSEKSDCJdCykSgn_ia-Yth0jQ",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwm07VM0q6tH4c1D19oauHaBZhSSw0Uk3sTF_A9fqeDkGmfGy2RwXm-GpHCDFu91JGVxqpv_wgubFqXMg7IR3ZOlNXoi5Ft-A-YTihw57Y2XrdSEKSDCJdCykSgn_ia-Yth0jQ"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Episode 6",
+      "duration": "24m",
+      "synopsis": "Juuou Mujin Dandivine — 6 Juuou Mujin Dandivine Episode 6 Subtitle Indonesia Sub December 16, 2026",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/31d6f27c-c410-4351-802b-91825da8ab00/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F31d6f27c-c410-4351-802b-91825da8ab00%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F31d6f27c-c410-4351-802b-91825da8ab00%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/31d6f27c-c410-4351-802b-91825da8ab00/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F31d6f27c-c410-4351-802b-91825da8ab00%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/NGqTUeTpb",
+          "embedUrl": "https://player.abyssplayer.com/NGqTUeTpb"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xoic1rejq0vn",
+          "embedUrl": "https://www.mp4upload.com/embed-xoic1rejq0vn.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/yiiau11wr8vd",
+          "embedUrl": "https://www.mp4upload.com/embed-yiiau11wr8vd.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/36gk6m6qa5or",
+          "embedUrl": "https://www.mp4upload.com/embed-36gk6m6qa5or.html"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwBc7YiV-HUtjFXZ328QPFxPyXw4JZYV3MzrSTyZT37_kP70K6POCrAtTzN5-EroTG5pi9UZTdSdKHTpIyBEW1lyTs2duEZMFwWioRl2k0enFhMb3a4dk31gowOdMk5Baa_BA",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwBc7YiV-HUtjFXZ328QPFxPyXw4JZYV3MzrSTyZT37_kP70K6POCrAtTzN5-EroTG5pi9UZTdSdKHTpIyBEW1lyTs2duEZMFwWioRl2k0enFhMb3a4dk31gowOdMk5Baa_BA"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Episode 7",
+      "duration": "24m",
+      "synopsis": "Juuou Mujin Dandivine — 7 Juuou Mujin Dandivine Episode 7 Subtitle Indonesia Sub December 16, 2026",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/e57f3927-ae11-4449-9625-2a269bc4bd8c/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe57f3927-ae11-4449-9625-2a269bc4bd8c%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe57f3927-ae11-4449-9625-2a269bc4bd8c%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/e57f3927-ae11-4449-9625-2a269bc4bd8c/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe57f3927-ae11-4449-9625-2a269bc4bd8c%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/-DqTjdhUM",
+          "embedUrl": "https://player.abyssplayer.com/-DqTjdhUM"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/x4pdijg9ynyw",
+          "embedUrl": "https://www.mp4upload.com/embed-x4pdijg9ynyw.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/65x5kzqae8t3",
+          "embedUrl": "https://www.mp4upload.com/embed-65x5kzqae8t3.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/1ajgj9r53e0d",
+          "embedUrl": "https://www.mp4upload.com/embed-1ajgj9r53e0d.html"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyE4RVw-Yg64w3cE3chyVZs3hVkiJC6zUzGSoh-AAfGXwZQCCXZdZDXlQSbd5GEGjssZD_s9qTexKYfvCPxrmX12BWlwCSnk3cgFDo2KA0BZcwMPUdPDuKqyXQS4m2EJDiIn0pX",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyE4RVw-Yg64w3cE3chyVZs3hVkiJC6zUzGSoh-AAfGXwZQCCXZdZDXlQSbd5GEGjssZD_s9qTexKYfvCPxrmX12BWlwCSnk3cgFDo2KA0BZcwMPUdPDuKqyXQS4m2EJDiIn0pX"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Episode 8",
+      "duration": "24m",
+      "synopsis": "Juuou Mujin Dandivine — 8 Juuou Mujin Dandivine Episode 8 Subtitle Indonesia Sub December 16, 2026",
+      "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/e2955482-f916-4c92-b540-d717107dc8f3/thumbnail.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe2955482-f916-4c92-b540-d717107dc8f3%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe2955482-f916-4c92-b540-d717107dc8f3%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/e2955482-f916-4c92-b540-d717107dc8f3/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe2955482-f916-4c92-b540-d717107dc8f3%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/mX5CCVJ02",
+          "embedUrl": "https://player.abyssplayer.com/mX5CCVJ02"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0uywca36cvc3",
+          "embedUrl": "https://www.mp4upload.com/embed-0uywca36cvc3.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/kc01wffz0wto",
+          "embedUrl": "https://www.mp4upload.com/embed-kc01wffz0wto.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/sgpgasv7xmy7",
+          "embedUrl": "https://www.mp4upload.com/embed-sgpgasv7xmy7.html"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxwS5I5TxkTPnxzwHhrdQ9Cn1tcH1wIpcHsLM_Qr2DI_z15BhpbeWTZvnh3dK4sKgzQDXnofpXxTfZ3BB8lo9ny9DGL-8WBDIJyoEJsERdqx0v_G2LBnqA4dr25c9hn1SS3HryA",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxwS5I5TxkTPnxzwHhrdQ9Cn1tcH1wIpcHsLM_Qr2DI_z15BhpbeWTZvnh3dK4sKgzQDXnofpXxTfZ3BB8lo9ny9DGL-8WBDIJyoEJsERdqx0v_G2LBnqA4dr25c9hn1SS3HryA"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "9 Juuou Mujin Dandivine Episode 9 Subtitle Indonesia Sub December 16, 2026",
+      "duration": "24m",
+      "synopsis": "Juuou Mujin Dandivine — 9 Juuou Mujin Dandivine Episode 9 Subtitle Indonesia Sub December 16, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213068-aFSedkY5bQ4m.png",
+      "url": "https://www.mp4upload.com/embed-lo7o0b9jt5js.html",
+      "embedUrl": "https://www.mp4upload.com/embed-lo7o0b9jt5js.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/lo7o0b9jt5js",
+          "embedUrl": "https://www.mp4upload.com/embed-lo7o0b9jt5js.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/nx9z4lb2q09b",
+          "embedUrl": "https://www.mp4upload.com/embed-nx9z4lb2q09b.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/xbs94ije0xz3",
+          "embedUrl": "https://www.mp4upload.com/embed-xbs94ije0xz3.html"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzfn9rhGAxToNSFMyu9Qrzbea3W581uem14H06lBJJkruPMzFAbxcnmVgi3TEymdYrvbbo3aatYgBuOGTmlC7noWLhLgBC0QPll7pPRRnGoY2BDEYekZeB3362aM-ZMgVFfhHLv",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzfn9rhGAxToNSFMyu9Qrzbea3W581uem14H06lBJJkruPMzFAbxcnmVgi3TEymdYrvbbo3aatYgBuOGTmlC7noWLhLgBC0QPll7pPRRnGoY2BDEYekZeB3362aM-ZMgVFfhHLv"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "10 Juuou Mujin Dandivine Episode 10 Subtitle Indonesia Sub December 16, 2026",
+      "duration": "24m",
+      "synopsis": "Juuou Mujin Dandivine — 10 Juuou Mujin Dandivine Episode 10 Subtitle Indonesia Sub December 16, 2026",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/656/1642378.jpg",
+      "url": "https://www.mp4upload.com/embed-5yhmwpuey61n.html",
+      "embedUrl": "https://www.mp4upload.com/embed-5yhmwpuey61n.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/5yhmwpuey61n",
+          "embedUrl": "https://www.mp4upload.com/embed-5yhmwpuey61n.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/szj1mdo6yr0q",
+          "embedUrl": "https://www.mp4upload.com/embed-szj1mdo6yr0q.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4bduh56frrad",
+          "embedUrl": "https://www.mp4upload.com/embed-4bduh56frrad.html"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwBLZJw4tnmNgSWHaRKIQtpQwFGfnkyXehp_De9FYBhtOKRlz8GSbZAF0T6jjIDjc6IQvAlNNrvycxKMOdVOI7k2qjTPAGdRTwr-eRXI6Kkby0IkplcPJG1qa6lOkNKzX5MeVE",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwBLZJw4tnmNgSWHaRKIQtpQwFGfnkyXehp_De9FYBhtOKRlz8GSbZAF0T6jjIDjc6IQvAlNNrvycxKMOdVOI7k2qjTPAGdRTwr-eRXI6Kkby0IkplcPJG1qa6lOkNKzX5MeVE"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "11 Juuou Mujin Dandivine Episode 11 Subtitle Indonesia Sub December 16, 2026",
+      "duration": "24m",
+      "synopsis": "Juuou Mujin Dandivine — 11 Juuou Mujin Dandivine Episode 11 Subtitle Indonesia Sub December 16, 2026",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/658/1645857.jpg",
+      "url": "https://www.mp4upload.com/embed-up0hjsglmly1.html",
+      "embedUrl": "https://www.mp4upload.com/embed-up0hjsglmly1.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/up0hjsglmly1",
+          "embedUrl": "https://www.mp4upload.com/embed-up0hjsglmly1.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/k3gioi2za2wq",
+          "embedUrl": "https://www.mp4upload.com/embed-k3gioi2za2wq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/q4nm7e84p2uc",
+          "embedUrl": "https://www.mp4upload.com/embed-q4nm7e84p2uc.html"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwMcLRz7KoKFlwtkZeytqlkSroM64zFF6KedT--6mqX-pHjpHJOgH11R2KKv0UMg7a2-yk-o9MZSMmMdAyW4rrK0YdfwPmqKdSqYVu9JL7A70VM5nO_m2JSqiJ9JTk7IYFk_o8",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwMcLRz7KoKFlwtkZeytqlkSroM64zFF6KedT--6mqX-pHjpHJOgH11R2KKv0UMg7a2-yk-o9MZSMmMdAyW4rrK0YdfwPmqKdSqYVu9JL7A70VM5nO_m2JSqiJ9JTk7IYFk_o8"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "12 Juuou Mujin Dandivine Episode 12 Subtitle Indonesia Sub December 23, 2026",
+      "duration": "24m",
+      "synopsis": "Juuou Mujin Dandivine — 12 Juuou Mujin Dandivine Episode 12 Subtitle Indonesia Sub December 23, 2026",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/659/1647980.jpg",
+      "url": "https://www.mp4upload.com/embed-az3ciuv5953n.html",
+      "embedUrl": "https://www.mp4upload.com/embed-az3ciuv5953n.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/az3ciuv5953n",
+          "embedUrl": "https://www.mp4upload.com/embed-az3ciuv5953n.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/33fl3m2qmb9k",
+          "embedUrl": "https://www.mp4upload.com/embed-33fl3m2qmb9k.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/m24iguefbnj6",
+          "embedUrl": "https://www.mp4upload.com/embed-m24iguefbnj6.html"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxk_MISrWpctlnphuvPkNvFiA9GGyiXnTMpEhmW6hFZ4UZs7b_Z8O9DRCx_dnIRAoLn9FAXHzl4WFIK2V5lmu9cAeyqTLZH1EQVUaIIREB9yhfIdTr9YyqcolcYE2dJnOkaNvA",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxk_MISrWpctlnphuvPkNvFiA9GGyiXnTMpEhmW6hFZ4UZs7b_Z8O9DRCx_dnIRAoLn9FAXHzl4WFIK2V5lmu9cAeyqTLZH1EQVUaIIREB9yhfIdTr9YyqcolcYE2dJnOkaNvA"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "number": 2,
-   "title": "Episode 2",
-   "duration": "24m",
-   "synopsis": "Juuou Mujin Dandivine — 2 Juuou Mujin Dandivine Episode 2 Subtitle Indonesia Sub October 31, 2026",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/3eb8484f-dfe0-42ca-9489-a255259255fb/thumbnail.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3eb8484f-dfe0-42ca-9489-a255259255fb%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3eb8484f-dfe0-42ca-9489-a255259255fb%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/3eb8484f-dfe0-42ca-9489-a255259255fb/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3eb8484f-dfe0-42ca-9489-a255259255fb%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/3tnai6xc4zw4",
-     "embedUrl": "https://www.mp4upload.com/embed-3tnai6xc4zw4.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/pv662xxbkc0b",
-     "embedUrl": "https://www.mp4upload.com/embed-pv662xxbkc0b.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/k7weanrt2opw",
-     "embedUrl": "https://www.mp4upload.com/embed-k7weanrt2opw.html"
-    }
-   ]
-  },
-  {
-   "number": 3,
-   "title": "Episode 3",
-   "duration": "24m",
-   "synopsis": "Juuou Mujin Dandivine — 3 Juuou Mujin Dandivine Episode 3 Subtitle Indonesia Sub October 31, 2026",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/82455c84-31c5-4880-b6a0-b3166a770808/thumbnail.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F82455c84-31c5-4880-b6a0-b3166a770808%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F82455c84-31c5-4880-b6a0-b3166a770808%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/82455c84-31c5-4880-b6a0-b3166a770808/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F82455c84-31c5-4880-b6a0-b3166a770808%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/ascejpwu9pxi",
-     "embedUrl": "https://www.mp4upload.com/embed-ascejpwu9pxi.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/2ajjnuy2stts",
-     "embedUrl": "https://www.mp4upload.com/embed-2ajjnuy2stts.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/m0o9ze2t0dn5",
-     "embedUrl": "https://www.mp4upload.com/embed-m0o9ze2t0dn5.html"
-    }
-   ]
-  },
-  {
-   "number": 4,
-   "title": "Episode 4",
-   "duration": "24m",
-   "synopsis": "Juuou Mujin Dandivine — New Episode Episode 4",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/aefeaeb3-ff01-4be5-bb7c-b1f4b173ee9f/thumbnail.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faefeaeb3-ff01-4be5-bb7c-b1f4b173ee9f%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faefeaeb3-ff01-4be5-bb7c-b1f4b173ee9f%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/aefeaeb3-ff01-4be5-bb7c-b1f4b173ee9f/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Faefeaeb3-ff01-4be5-bb7c-b1f4b173ee9f%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/635kdw80kwht",
-     "embedUrl": "https://www.mp4upload.com/embed-635kdw80kwht.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/0rqadii83786",
-     "embedUrl": "https://www.mp4upload.com/embed-0rqadii83786.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/5f7ibff4mo5h",
-     "embedUrl": "https://www.mp4upload.com/embed-5f7ibff4mo5h.html"
-    }
-   ]
-  },
-  {
-   "number": 5,
-   "title": "Episode 5",
-   "duration": "24m",
-   "synopsis": "Juuou Mujin Dandivine — 5 Juuou Mujin Dandivine Episode 5 Subtitle Indonesia Sub December 16, 2026",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/46694c76-8a4c-47c3-b7c1-dd90f2097199/thumbnail.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F46694c76-8a4c-47c3-b7c1-dd90f2097199%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F46694c76-8a4c-47c3-b7c1-dd90f2097199%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/46694c76-8a4c-47c3-b7c1-dd90f2097199/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F46694c76-8a4c-47c3-b7c1-dd90f2097199%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/pz87qogn3tt0",
-     "embedUrl": "https://www.mp4upload.com/embed-pz87qogn3tt0.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/hpwiqx0vqf2c",
-     "embedUrl": "https://www.mp4upload.com/embed-hpwiqx0vqf2c.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/h89otr5xpqek",
-     "embedUrl": "https://www.mp4upload.com/embed-h89otr5xpqek.html"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dwm07VM0q6tH4c1D19oauHaBZhSSw0Uk3sTF_A9fqeDkGmfGy2RwXm-GpHCDFu91JGVxqpv_wgubFqXMg7IR3ZOlNXoi5Ft-A-YTihw57Y2XrdSEKSDCJdCykSgn_ia-Yth0jQ",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwm07VM0q6tH4c1D19oauHaBZhSSw0Uk3sTF_A9fqeDkGmfGy2RwXm-GpHCDFu91JGVxqpv_wgubFqXMg7IR3ZOlNXoi5Ft-A-YTihw57Y2XrdSEKSDCJdCykSgn_ia-Yth0jQ"
-    }
-   ]
-  },
-  {
-   "number": 6,
-   "title": "Episode 6",
-   "duration": "24m",
-   "synopsis": "Juuou Mujin Dandivine — 6 Juuou Mujin Dandivine Episode 6 Subtitle Indonesia Sub December 16, 2026",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/31d6f27c-c410-4351-802b-91825da8ab00/thumbnail.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F31d6f27c-c410-4351-802b-91825da8ab00%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F31d6f27c-c410-4351-802b-91825da8ab00%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/31d6f27c-c410-4351-802b-91825da8ab00/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F31d6f27c-c410-4351-802b-91825da8ab00%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/NGqTUeTpb",
-     "embedUrl": "https://player.abyssplayer.com/NGqTUeTpb"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/xoic1rejq0vn",
-     "embedUrl": "https://www.mp4upload.com/embed-xoic1rejq0vn.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/yiiau11wr8vd",
-     "embedUrl": "https://www.mp4upload.com/embed-yiiau11wr8vd.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/36gk6m6qa5or",
-     "embedUrl": "https://www.mp4upload.com/embed-36gk6m6qa5or.html"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dwBc7YiV-HUtjFXZ328QPFxPyXw4JZYV3MzrSTyZT37_kP70K6POCrAtTzN5-EroTG5pi9UZTdSdKHTpIyBEW1lyTs2duEZMFwWioRl2k0enFhMb3a4dk31gowOdMk5Baa_BA",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwBc7YiV-HUtjFXZ328QPFxPyXw4JZYV3MzrSTyZT37_kP70K6POCrAtTzN5-EroTG5pi9UZTdSdKHTpIyBEW1lyTs2duEZMFwWioRl2k0enFhMb3a4dk31gowOdMk5Baa_BA"
-    }
-   ]
-  },
-  {
-   "number": 7,
-   "title": "Episode 7",
-   "duration": "24m",
-   "synopsis": "Juuou Mujin Dandivine — 7 Juuou Mujin Dandivine Episode 7 Subtitle Indonesia Sub December 16, 2026",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/e57f3927-ae11-4449-9625-2a269bc4bd8c/thumbnail.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe57f3927-ae11-4449-9625-2a269bc4bd8c%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe57f3927-ae11-4449-9625-2a269bc4bd8c%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/e57f3927-ae11-4449-9625-2a269bc4bd8c/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe57f3927-ae11-4449-9625-2a269bc4bd8c%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/-DqTjdhUM",
-     "embedUrl": "https://player.abyssplayer.com/-DqTjdhUM"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/x4pdijg9ynyw",
-     "embedUrl": "https://www.mp4upload.com/embed-x4pdijg9ynyw.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/65x5kzqae8t3",
-     "embedUrl": "https://www.mp4upload.com/embed-65x5kzqae8t3.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/1ajgj9r53e0d",
-     "embedUrl": "https://www.mp4upload.com/embed-1ajgj9r53e0d.html"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dyE4RVw-Yg64w3cE3chyVZs3hVkiJC6zUzGSoh-AAfGXwZQCCXZdZDXlQSbd5GEGjssZD_s9qTexKYfvCPxrmX12BWlwCSnk3cgFDo2KA0BZcwMPUdPDuKqyXQS4m2EJDiIn0pX",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyE4RVw-Yg64w3cE3chyVZs3hVkiJC6zUzGSoh-AAfGXwZQCCXZdZDXlQSbd5GEGjssZD_s9qTexKYfvCPxrmX12BWlwCSnk3cgFDo2KA0BZcwMPUdPDuKqyXQS4m2EJDiIn0pX"
-    }
-   ]
-  },
-  {
-   "number": 8,
-   "title": "Episode 8",
-   "duration": "24m",
-   "synopsis": "Juuou Mujin Dandivine — 8 Juuou Mujin Dandivine Episode 8 Subtitle Indonesia Sub December 16, 2026",
-   "thumbnail": "https://vz-cdaa3112-e48.b-cdn.net/e2955482-f916-4c92-b540-d717107dc8f3/thumbnail.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe2955482-f916-4c92-b540-d717107dc8f3%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe2955482-f916-4c92-b540-d717107dc8f3%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/e2955482-f916-4c92-b540-d717107dc8f3/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe2955482-f916-4c92-b540-d717107dc8f3%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/mX5CCVJ02",
-     "embedUrl": "https://player.abyssplayer.com/mX5CCVJ02"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/0uywca36cvc3",
-     "embedUrl": "https://www.mp4upload.com/embed-0uywca36cvc3.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/kc01wffz0wto",
-     "embedUrl": "https://www.mp4upload.com/embed-kc01wffz0wto.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/sgpgasv7xmy7",
-     "embedUrl": "https://www.mp4upload.com/embed-sgpgasv7xmy7.html"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dxwS5I5TxkTPnxzwHhrdQ9Cn1tcH1wIpcHsLM_Qr2DI_z15BhpbeWTZvnh3dK4sKgzQDXnofpXxTfZ3BB8lo9ny9DGL-8WBDIJyoEJsERdqx0v_G2LBnqA4dr25c9hn1SS3HryA",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxwS5I5TxkTPnxzwHhrdQ9Cn1tcH1wIpcHsLM_Qr2DI_z15BhpbeWTZvnh3dK4sKgzQDXnofpXxTfZ3BB8lo9ny9DGL-8WBDIJyoEJsERdqx0v_G2LBnqA4dr25c9hn1SS3HryA"
-    }
-   ]
-  },
-  {
-   "number": 9,
-   "title": "9 Juuou Mujin Dandivine Episode 9 Subtitle Indonesia Sub December 16, 2026",
-   "duration": "24m",
-   "synopsis": "Juuou Mujin Dandivine — 9 Juuou Mujin Dandivine Episode 9 Subtitle Indonesia Sub December 16, 2026",
-   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213068-aFSedkY5bQ4m.png",
-   "url": "https://www.mp4upload.com/embed-lo7o0b9jt5js.html",
-   "embedUrl": "https://www.mp4upload.com/embed-lo7o0b9jt5js.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/lo7o0b9jt5js",
-     "embedUrl": "https://www.mp4upload.com/embed-lo7o0b9jt5js.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/nx9z4lb2q09b",
-     "embedUrl": "https://www.mp4upload.com/embed-nx9z4lb2q09b.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/xbs94ije0xz3",
-     "embedUrl": "https://www.mp4upload.com/embed-xbs94ije0xz3.html"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dzfn9rhGAxToNSFMyu9Qrzbea3W581uem14H06lBJJkruPMzFAbxcnmVgi3TEymdYrvbbo3aatYgBuOGTmlC7noWLhLgBC0QPll7pPRRnGoY2BDEYekZeB3362aM-ZMgVFfhHLv",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzfn9rhGAxToNSFMyu9Qrzbea3W581uem14H06lBJJkruPMzFAbxcnmVgi3TEymdYrvbbo3aatYgBuOGTmlC7noWLhLgBC0QPll7pPRRnGoY2BDEYekZeB3362aM-ZMgVFfhHLv"
-    }
-   ]
-  },
-  {
-   "number": 10,
-   "title": "10 Juuou Mujin Dandivine Episode 10 Subtitle Indonesia Sub December 16, 2026",
-   "duration": "24m",
-   "synopsis": "Juuou Mujin Dandivine — 10 Juuou Mujin Dandivine Episode 10 Subtitle Indonesia Sub December 16, 2026",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/656/1642378.jpg",
-   "url": "https://www.mp4upload.com/embed-5yhmwpuey61n.html",
-   "embedUrl": "https://www.mp4upload.com/embed-5yhmwpuey61n.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/5yhmwpuey61n",
-     "embedUrl": "https://www.mp4upload.com/embed-5yhmwpuey61n.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/szj1mdo6yr0q",
-     "embedUrl": "https://www.mp4upload.com/embed-szj1mdo6yr0q.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/4bduh56frrad",
-     "embedUrl": "https://www.mp4upload.com/embed-4bduh56frrad.html"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dwBLZJw4tnmNgSWHaRKIQtpQwFGfnkyXehp_De9FYBhtOKRlz8GSbZAF0T6jjIDjc6IQvAlNNrvycxKMOdVOI7k2qjTPAGdRTwr-eRXI6Kkby0IkplcPJG1qa6lOkNKzX5MeVE",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwBLZJw4tnmNgSWHaRKIQtpQwFGfnkyXehp_De9FYBhtOKRlz8GSbZAF0T6jjIDjc6IQvAlNNrvycxKMOdVOI7k2qjTPAGdRTwr-eRXI6Kkby0IkplcPJG1qa6lOkNKzX5MeVE"
-    }
-   ]
-  },
-  {
-   "number": 11,
-   "title": "11 Juuou Mujin Dandivine Episode 11 Subtitle Indonesia Sub December 16, 2026",
-   "duration": "24m",
-   "synopsis": "Juuou Mujin Dandivine — 11 Juuou Mujin Dandivine Episode 11 Subtitle Indonesia Sub December 16, 2026",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/658/1645857.jpg",
-   "url": "https://www.mp4upload.com/embed-up0hjsglmly1.html",
-   "embedUrl": "https://www.mp4upload.com/embed-up0hjsglmly1.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/up0hjsglmly1",
-     "embedUrl": "https://www.mp4upload.com/embed-up0hjsglmly1.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/k3gioi2za2wq",
-     "embedUrl": "https://www.mp4upload.com/embed-k3gioi2za2wq.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/q4nm7e84p2uc",
-     "embedUrl": "https://www.mp4upload.com/embed-q4nm7e84p2uc.html"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dwMcLRz7KoKFlwtkZeytqlkSroM64zFF6KedT--6mqX-pHjpHJOgH11R2KKv0UMg7a2-yk-o9MZSMmMdAyW4rrK0YdfwPmqKdSqYVu9JL7A70VM5nO_m2JSqiJ9JTk7IYFk_o8",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwMcLRz7KoKFlwtkZeytqlkSroM64zFF6KedT--6mqX-pHjpHJOgH11R2KKv0UMg7a2-yk-o9MZSMmMdAyW4rrK0YdfwPmqKdSqYVu9JL7A70VM5nO_m2JSqiJ9JTk7IYFk_o8"
-    }
-   ]
-  },
-  {
-   "number": 12,
-   "title": "12 Juuou Mujin Dandivine Episode 12 Subtitle Indonesia Sub December 23, 2026",
-   "duration": "24m",
-   "synopsis": "Juuou Mujin Dandivine — 12 Juuou Mujin Dandivine Episode 12 Subtitle Indonesia Sub December 23, 2026",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/659/1647980.jpg",
-   "url": "https://www.mp4upload.com/embed-az3ciuv5953n.html",
-   "embedUrl": "https://www.mp4upload.com/embed-az3ciuv5953n.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/az3ciuv5953n",
-     "embedUrl": "https://www.mp4upload.com/embed-az3ciuv5953n.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/33fl3m2qmb9k",
-     "embedUrl": "https://www.mp4upload.com/embed-33fl3m2qmb9k.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/m24iguefbnj6",
-     "embedUrl": "https://www.mp4upload.com/embed-m24iguefbnj6.html"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dxk_MISrWpctlnphuvPkNvFiA9GGyiXnTMpEhmW6hFZ4UZs7b_Z8O9DRCx_dnIRAoLn9FAXHzl4WFIK2V5lmu9cAeyqTLZH1EQVUaIIREB9yhfIdTr9YyqcolcYE2dJnOkaNvA",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxk_MISrWpctlnphuvPkNvFiA9GGyiXnTMpEhmW6hFZ4UZs7b_Z8O9DRCx_dnIRAoLn9FAXHzl4WFIK2V5lmu9cAeyqTLZH1EQVUaIIREB9yhfIdTr9YyqcolcYE2dJnOkaNvA"
-    }
-   ]
-  }
- ]
+  ]
 }

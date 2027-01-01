@@ -1,563 +1,563 @@
 {
- "id": "hyouken-no-majutsushi-ga-sekai-wo-suberu-ii",
- "title": "Hyouken no Majutsushi ga Sekai wo Suberu II",
- "total": 12,
- "episodes": [
-  {
-   "number": 1,
-   "title": "Anak Laki-Laki yang Menjadi Penyihir Terkuat di Dunia Masuk Akademi Sihir",
-   "duration": "24m",
-   "synopsis": "Ray White mewarisi gelar \"Penyihir Pedang Es\", yang dikatakan sebagai yang terkuat di dunia. Tiga tahun lalu, dia menderita luka yang dalam di hatinya dan meninggalkan medan perang. Namun, karena dia berasal dari satu-satunya keluarga biasa di sekolah (biasa), dia dipandang rendah oleh seorang magus dari latar belakang bangsawan, dan segera mulai menjadi terisolasi begitu dia memasuki sekolah. Saat itu, ia bertemu Amelia Rose, putri dari keluarga Rose, yang merupakan kepala dari tiga bangsawan besar, dan Elisa Griffith, seorang setengah elf, dan memulai kehidupan sekolah dengan teman-teman baru.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/adjfww8KtZj59vWC0HYzsrSYW85.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7f111243-e015-4ac1-ac5a-7068302791df%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7f111243-e015-4ac1-ac5a-7068302791df%2Fplaylist.m3u8",
-   "servers": [
+  "id": "hyouken-no-majutsushi-ga-sekai-wo-suberu-ii",
+  "title": "Hyouken no Majutsushi ga Sekai wo Suberu II",
+  "total": 12,
+  "episodes": [
     {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/7f111243-e015-4ac1-ac5a-7068302791df/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7f111243-e015-4ac1-ac5a-7068302791df%2Fplaylist.m3u8"
+      "number": 1,
+      "title": "Anak Laki-Laki yang Menjadi Penyihir Terkuat di Dunia Masuk Akademi Sihir",
+      "duration": "24m",
+      "synopsis": "Ray White mewarisi gelar \"Penyihir Pedang Es\", yang dikatakan sebagai yang terkuat di dunia. Tiga tahun lalu, dia menderita luka yang dalam di hatinya dan meninggalkan medan perang. Namun, karena dia berasal dari satu-satunya keluarga biasa di sekolah (biasa), dia dipandang rendah oleh seorang magus dari latar belakang bangsawan, dan segera mulai menjadi terisolasi begitu dia memasuki sekolah. Saat itu, ia bertemu Amelia Rose, putri dari keluarga Rose, yang merupakan kepala dari tiga bangsawan besar, dan Elisa Griffith, seorang setengah elf, dan memulai kehidupan sekolah dengan teman-teman baru.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/adjfww8KtZj59vWC0HYzsrSYW85.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7f111243-e015-4ac1-ac5a-7068302791df%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7f111243-e015-4ac1-ac5a-7068302791df%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/7f111243-e015-4ac1-ac5a-7068302791df/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7f111243-e015-4ac1-ac5a-7068302791df%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mec6gms3l89e",
+          "embedUrl": "https://www.mp4upload.com/embed-mec6gms3l89e.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2n0qn969s330",
+          "embedUrl": "https://www.mp4upload.com/embed-2n0qn969s330.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/njb0cpw0mpez",
+          "embedUrl": "https://www.mp4upload.com/embed-njb0cpw0mpez.html"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/mec6gms3l89e",
-     "embedUrl": "https://www.mp4upload.com/embed-mec6gms3l89e.html"
+      "number": 2,
+      "title": "Anak Laki-Laki Penyihir Terkuat di Dunia Mengenakan Topeng... Lagi",
+      "duration": "25m",
+      "synopsis": "Ray melatih Ariane, sedangkan Lieselotte melatih Amelia. Ibu Ray juga ingin Ariane maju dalam cinta?!",
+      "thumbnail": "https://image.tmdb.org/t/p/original/5hFMVLllVFnRIWP8QFnKLY6avkv.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e152a9c-7c6d-4feb-ae1e-822651e2654b%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e152a9c-7c6d-4feb-ae1e-822651e2654b%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/7e152a9c-7c6d-4feb-ae1e-822651e2654b/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e152a9c-7c6d-4feb-ae1e-822651e2654b%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/4dzBL7LTE",
+          "embedUrl": "https://player.abyssplayer.com/4dzBL7LTE"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/q82uunn4ps30",
+          "embedUrl": "https://www.mp4upload.com/embed-q82uunn4ps30.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/snx4xbridg0q",
+          "embedUrl": "https://www.mp4upload.com/embed-snx4xbridg0q.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/on6mq5ocqcik",
+          "embedUrl": "https://www.mp4upload.com/embed-on6mq5ocqcik.html"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/2n0qn969s330",
-     "embedUrl": "https://www.mp4upload.com/embed-2n0qn969s330.html"
+      "number": 3,
+      "title": "Bocah Penyihir Terkuat di Dunia Ini Terus Menang Bersama Timnya",
+      "duration": "25m",
+      "synopsis": "Tim Ray berhasil mencapai final Magicks War, di mana mereka harus menghadapi Evi, Albert, dan Lucas.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/ggmwwOPvC9YrRfy3D1hM2uCnnHf.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe6cd4a5f-cc40-4bf1-beea-d19e49f67f8c%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe6cd4a5f-cc40-4bf1-beea-d19e49f67f8c%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/e6cd4a5f-cc40-4bf1-beea-d19e49f67f8c/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe6cd4a5f-cc40-4bf1-beea-d19e49f67f8c%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/6yguLDcZS",
+          "embedUrl": "https://player.abyssplayer.com/6yguLDcZS"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/fzbssjt7hn5m",
+          "embedUrl": "https://www.mp4upload.com/embed-fzbssjt7hn5m.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/azk83hd3l8jr",
+          "embedUrl": "https://www.mp4upload.com/embed-azk83hd3l8jr.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/th84vorkei3q",
+          "embedUrl": "https://www.mp4upload.com/embed-th84vorkei3q.html"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/njb0cpw0mpez",
-     "embedUrl": "https://www.mp4upload.com/embed-njb0cpw0mpez.html"
+      "number": 4,
+      "title": "Anak Laki-Laki Penyihir Terkuat di Dunia dan Teman-temannya Berbicara Dengan Tinjunya",
+      "duration": "25m",
+      "synopsis": "Itu Lucas vs Ariane dan Amelia, dan Ray vs Evi dan Albert! Tidak ada pihak yang mundur, siapa yang akan menang?",
+      "thumbnail": "https://image.tmdb.org/t/p/original/1eBH3kE1AqXWgN1cjTG7Tj7EDM6.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F59dcde45-fb9a-4d3f-9d53-7b02eb83e445%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F59dcde45-fb9a-4d3f-9d53-7b02eb83e445%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/59dcde45-fb9a-4d3f-9d53-7b02eb83e445/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F59dcde45-fb9a-4d3f-9d53-7b02eb83e445%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/Rxr3RezS8",
+          "embedUrl": "https://player.abyssplayer.com/Rxr3RezS8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/0t420vhdawqe",
+          "embedUrl": "https://www.mp4upload.com/embed-0t420vhdawqe.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/5wtavghjy1lv",
+          "embedUrl": "https://www.mp4upload.com/embed-5wtavghjy1lv.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/6hbergox4vre",
+          "embedUrl": "https://www.mp4upload.com/embed-6hbergox4vre.html"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Anak Laki-Laki Penyihir Terkuat di Dunia Berkencan dengan Gadis Itu di Negeri Asing",
+      "duration": "25m",
+      "synopsis": "Elisa adalah putri mahkota ke-4 Alpheria, dan Ray harus berperan sebagai pacarnya?!",
+      "thumbnail": "https://image.tmdb.org/t/p/original/sJ2FqHQ6dC6B2OXtYanqxrduOO6.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcd809ac5-bdfe-41fa-8dcf-77d310f569da%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcd809ac5-bdfe-41fa-8dcf-77d310f569da%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/cd809ac5-bdfe-41fa-8dcf-77d310f569da/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcd809ac5-bdfe-41fa-8dcf-77d310f569da%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/Om_3nUZVj",
+          "embedUrl": "https://player.abyssplayer.com/Om_3nUZVj"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/5q3qgt0b8ut9",
+          "embedUrl": "https://www.mp4upload.com/embed-5q3qgt0b8ut9.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/98v2701gb9dh",
+          "embedUrl": "https://www.mp4upload.com/embed-98v2701gb9dh.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/uqvtdh4q6xmv",
+          "embedUrl": "https://www.mp4upload.com/embed-uqvtdh4q6xmv.html"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Anak Laki-Laki Penyihir Terkuat di Dunia Menghadapi Cobaan yang Akan Datang",
+      "duration": "24m",
+      "synopsis": "Hyouken no Majutsushi ga Sekai wo Suberu II — 6 Hyouken no Majutsushi ga Sekai wo Suberu II Episode 6 Subtitle Indonesia Sub November 12, 2026",
+      "thumbnail": "https://image.tmdb.org/t/p/original/r9WAGT36PEj65mHuiEzU9OOwl1b.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F74be4e6d-aee4-432a-b581-74c87a098e29%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F74be4e6d-aee4-432a-b581-74c87a098e29%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/74be4e6d-aee4-432a-b581-74c87a098e29/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F74be4e6d-aee4-432a-b581-74c87a098e29%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/3_mW4Plgr",
+          "embedUrl": "https://player.abyssplayer.com/3_mW4Plgr"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/eczmev7z075n",
+          "embedUrl": "https://www.mp4upload.com/embed-eczmev7z075n.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/c84ieeuhdu43",
+          "embedUrl": "https://www.mp4upload.com/embed-c84ieeuhdu43.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/a8rfmyhmiw5l",
+          "embedUrl": "https://www.mp4upload.com/embed-a8rfmyhmiw5l.html"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Anak Laki-Laki Penyihir Terkuat di Dunia Memiliki Kekuatan Terbelakang",
+      "duration": "25m",
+      "synopsis": "Ray menyarankan Cyril mundur, tapi dia punya rahasia besar yang memungkinkan dia bertarung melawan Ray...",
+      "thumbnail": "https://image.tmdb.org/t/p/original/hy1gnLqOfqX0i4kUTqYNyh1hrnX.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0bfa928c-3b38-4b91-b92c-e5219ca450c4%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0bfa928c-3b38-4b91-b92c-e5219ca450c4%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/0bfa928c-3b38-4b91-b92c-e5219ca450c4/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0bfa928c-3b38-4b91-b92c-e5219ca450c4%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/v2f9l0htyja6",
+          "embedUrl": "https://www.mp4upload.com/embed-v2f9l0htyja6.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/lgmpk7hiryxo",
+          "embedUrl": "https://www.mp4upload.com/embed-lgmpk7hiryxo.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mr3j3g84emch",
+          "embedUrl": "https://www.mp4upload.com/embed-mr3j3g84emch.html"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Anak Laki-Laki Penyihir Terkuat di Dunia Menghadapi Siswa Baru",
+      "duration": "25m",
+      "synopsis": "Siswa baru telah tiba di Arnold Academy. Namun salah satunya, Nate Hoskins punya dendam terhadap Ray?",
+      "thumbnail": "https://image.tmdb.org/t/p/original/4wVEdKVZNbvmqncixwhFvosdGUC.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a2b5720-1725-43c5-923e-e55198dcba4b%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a2b5720-1725-43c5-923e-e55198dcba4b%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/8a2b5720-1725-43c5-923e-e55198dcba4b/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a2b5720-1725-43c5-923e-e55198dcba4b%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/7LcRKorKgF",
+          "embedUrl": "https://player.abyssplayer.com/7LcRKorKgF"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mbio8h1n4l96",
+          "embedUrl": "https://www.mp4upload.com/embed-mbio8h1n4l96.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mkpeigt4et1z",
+          "embedUrl": "https://www.mp4upload.com/embed-mkpeigt4et1z.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/04cs6wjxrex3",
+          "embedUrl": "https://www.mp4upload.com/embed-04cs6wjxrex3.html"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Gadis Penyihir Terkuat di Dunia Mengawal Sang Putri!",
+      "duration": "25m",
+      "synopsis": "Olivia membutuhkan pengawal karena aktivitas Eugenics. Ray tidak terlalu sering terlihat bersamanya, jadi Lily turun tangan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/duxxrUiYtKgAJaUeJJNy5jjcQ2j.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc8763b43-1882-4920-a489-69e81873a77b%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc8763b43-1882-4920-a489-69e81873a77b%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/c8763b43-1882-4920-a489-69e81873a77b/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc8763b43-1882-4920-a489-69e81873a77b%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/hqiUF9r18",
+          "embedUrl": "https://player.abyssplayer.com/hqiUF9r18"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/020gi3r97qi6",
+          "embedUrl": "https://www.mp4upload.com/embed-020gi3r97qi6.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/kegwaranvzal",
+          "embedUrl": "https://www.mp4upload.com/embed-kegwaranvzal.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/vk74oed4ai6l",
+          "embedUrl": "https://www.mp4upload.com/embed-vk74oed4ai6l.html"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "10 Hyouken no Majutsushi ga Sekai wo Suberu II Episode 10 Subtitle Indonesia Sub December 11, 2026",
+      "duration": "24m",
+      "synopsis": "Hyouken no Majutsushi ga Sekai wo Suberu II — 10 Hyouken no Majutsushi ga Sekai wo Suberu II Episode 10 Subtitle Indonesia Sub December 11, 2026",
+      "thumbnail": "https://i3.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1793970212-2484-159644.jpg",
+      "url": "https://www.mp4upload.com/embed-md8gi1h4ntlm.html",
+      "embedUrl": "https://www.mp4upload.com/embed-md8gi1h4ntlm.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/md8gi1h4ntlm",
+          "embedUrl": "https://www.mp4upload.com/embed-md8gi1h4ntlm.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/czgekxw05zor",
+          "embedUrl": "https://www.mp4upload.com/embed-czgekxw05zor.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/prh4axp50k7w",
+          "embedUrl": "https://www.mp4upload.com/embed-prh4axp50k7w.html"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "New Episode Episode 11",
+      "duration": "24m",
+      "synopsis": "Hyouken no Majutsushi ga Sekai wo Suberu II — New Episode Episode 11",
+      "thumbnail": "https://a2.mp4upload.com/i/03197/9fduq2p9re3o.jpg",
+      "url": "https://www.mp4upload.com/embed-mwdeyrwdalg0.html",
+      "embedUrl": "https://www.mp4upload.com/embed-mwdeyrwdalg0.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mwdeyrwdalg0",
+          "embedUrl": "https://www.mp4upload.com/embed-mwdeyrwdalg0.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9fuk5zxkrlz4",
+          "embedUrl": "https://www.mp4upload.com/embed-9fuk5zxkrlz4.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/hyomjyfbt74s",
+          "embedUrl": "https://www.mp4upload.com/embed-hyomjyfbt74s.html"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "12 Hyouken no Majutsushi ga Sekai wo Suberu II Episode 12 Subtitle Indonesia Sub December 25, 2026",
+      "duration": "24m",
+      "synopsis": "Hyouken no Majutsushi ga Sekai wo Suberu II — 12 Hyouken no Majutsushi ga Sekai wo Suberu II Episode 12 Subtitle Indonesia Sub December 25, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
+      "url": "https://www.mp4upload.com/embed-23jhsyh16djr.html",
+      "embedUrl": "https://www.mp4upload.com/embed-23jhsyh16djr.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/23jhsyh16djr",
+          "embedUrl": "https://www.mp4upload.com/embed-23jhsyh16djr.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/vaft3xo557df",
+          "embedUrl": "https://www.mp4upload.com/embed-vaft3xo557df.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/bnzwg4f2ffbf",
+          "embedUrl": "https://www.mp4upload.com/embed-bnzwg4f2ffbf.html"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dziGR3CxAGJX21k_vdlOz6WWtXGQtM6VeHw1VpjM50kXGrhI4l4pRx8GApxR6N1CQmE0IkPAOzxcwXyqp1qpcpm2UUuV0pV41txswXgE4SiC0XeAtcpPHmc6WTMFlkFyd3NhyJP",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dziGR3CxAGJX21k_vdlOz6WWtXGQtM6VeHw1VpjM50kXGrhI4l4pRx8GApxR6N1CQmE0IkPAOzxcwXyqp1qpcpm2UUuV0pV41txswXgE4SiC0XeAtcpPHmc6WTMFlkFyd3NhyJP"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "number": 2,
-   "title": "Anak Laki-Laki Penyihir Terkuat di Dunia Mengenakan Topeng... Lagi",
-   "duration": "25m",
-   "synopsis": "Ray melatih Ariane, sedangkan Lieselotte melatih Amelia. Ibu Ray juga ingin Ariane maju dalam cinta?!",
-   "thumbnail": "https://image.tmdb.org/t/p/original/5hFMVLllVFnRIWP8QFnKLY6avkv.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e152a9c-7c6d-4feb-ae1e-822651e2654b%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e152a9c-7c6d-4feb-ae1e-822651e2654b%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/7e152a9c-7c6d-4feb-ae1e-822651e2654b/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F7e152a9c-7c6d-4feb-ae1e-822651e2654b%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/4dzBL7LTE",
-     "embedUrl": "https://player.abyssplayer.com/4dzBL7LTE"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/q82uunn4ps30",
-     "embedUrl": "https://www.mp4upload.com/embed-q82uunn4ps30.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/snx4xbridg0q",
-     "embedUrl": "https://www.mp4upload.com/embed-snx4xbridg0q.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/on6mq5ocqcik",
-     "embedUrl": "https://www.mp4upload.com/embed-on6mq5ocqcik.html"
-    }
-   ]
-  },
-  {
-   "number": 3,
-   "title": "Bocah Penyihir Terkuat di Dunia Ini Terus Menang Bersama Timnya",
-   "duration": "25m",
-   "synopsis": "Tim Ray berhasil mencapai final Magicks War, di mana mereka harus menghadapi Evi, Albert, dan Lucas.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/ggmwwOPvC9YrRfy3D1hM2uCnnHf.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe6cd4a5f-cc40-4bf1-beea-d19e49f67f8c%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe6cd4a5f-cc40-4bf1-beea-d19e49f67f8c%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/e6cd4a5f-cc40-4bf1-beea-d19e49f67f8c/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe6cd4a5f-cc40-4bf1-beea-d19e49f67f8c%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/6yguLDcZS",
-     "embedUrl": "https://player.abyssplayer.com/6yguLDcZS"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/fzbssjt7hn5m",
-     "embedUrl": "https://www.mp4upload.com/embed-fzbssjt7hn5m.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/azk83hd3l8jr",
-     "embedUrl": "https://www.mp4upload.com/embed-azk83hd3l8jr.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/th84vorkei3q",
-     "embedUrl": "https://www.mp4upload.com/embed-th84vorkei3q.html"
-    }
-   ]
-  },
-  {
-   "number": 4,
-   "title": "Anak Laki-Laki Penyihir Terkuat di Dunia dan Teman-temannya Berbicara Dengan Tinjunya",
-   "duration": "25m",
-   "synopsis": "Itu Lucas vs Ariane dan Amelia, dan Ray vs Evi dan Albert! Tidak ada pihak yang mundur, siapa yang akan menang?",
-   "thumbnail": "https://image.tmdb.org/t/p/original/1eBH3kE1AqXWgN1cjTG7Tj7EDM6.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F59dcde45-fb9a-4d3f-9d53-7b02eb83e445%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F59dcde45-fb9a-4d3f-9d53-7b02eb83e445%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/59dcde45-fb9a-4d3f-9d53-7b02eb83e445/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F59dcde45-fb9a-4d3f-9d53-7b02eb83e445%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/Rxr3RezS8",
-     "embedUrl": "https://player.abyssplayer.com/Rxr3RezS8"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/0t420vhdawqe",
-     "embedUrl": "https://www.mp4upload.com/embed-0t420vhdawqe.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/5wtavghjy1lv",
-     "embedUrl": "https://www.mp4upload.com/embed-5wtavghjy1lv.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/6hbergox4vre",
-     "embedUrl": "https://www.mp4upload.com/embed-6hbergox4vre.html"
-    }
-   ]
-  },
-  {
-   "number": 5,
-   "title": "Anak Laki-Laki Penyihir Terkuat di Dunia Berkencan dengan Gadis Itu di Negeri Asing",
-   "duration": "25m",
-   "synopsis": "Elisa adalah putri mahkota ke-4 Alpheria, dan Ray harus berperan sebagai pacarnya?!",
-   "thumbnail": "https://image.tmdb.org/t/p/original/sJ2FqHQ6dC6B2OXtYanqxrduOO6.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcd809ac5-bdfe-41fa-8dcf-77d310f569da%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcd809ac5-bdfe-41fa-8dcf-77d310f569da%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/cd809ac5-bdfe-41fa-8dcf-77d310f569da/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fcd809ac5-bdfe-41fa-8dcf-77d310f569da%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/Om_3nUZVj",
-     "embedUrl": "https://player.abyssplayer.com/Om_3nUZVj"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/5q3qgt0b8ut9",
-     "embedUrl": "https://www.mp4upload.com/embed-5q3qgt0b8ut9.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/98v2701gb9dh",
-     "embedUrl": "https://www.mp4upload.com/embed-98v2701gb9dh.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/uqvtdh4q6xmv",
-     "embedUrl": "https://www.mp4upload.com/embed-uqvtdh4q6xmv.html"
-    }
-   ]
-  },
-  {
-   "number": 6,
-   "title": "Anak Laki-Laki Penyihir Terkuat di Dunia Menghadapi Cobaan yang Akan Datang",
-   "duration": "24m",
-   "synopsis": "Hyouken no Majutsushi ga Sekai wo Suberu II — 6 Hyouken no Majutsushi ga Sekai wo Suberu II Episode 6 Subtitle Indonesia Sub November 12, 2026",
-   "thumbnail": "https://image.tmdb.org/t/p/original/r9WAGT36PEj65mHuiEzU9OOwl1b.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F74be4e6d-aee4-432a-b581-74c87a098e29%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F74be4e6d-aee4-432a-b581-74c87a098e29%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/74be4e6d-aee4-432a-b581-74c87a098e29/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F74be4e6d-aee4-432a-b581-74c87a098e29%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/3_mW4Plgr",
-     "embedUrl": "https://player.abyssplayer.com/3_mW4Plgr"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/eczmev7z075n",
-     "embedUrl": "https://www.mp4upload.com/embed-eczmev7z075n.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/c84ieeuhdu43",
-     "embedUrl": "https://www.mp4upload.com/embed-c84ieeuhdu43.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/a8rfmyhmiw5l",
-     "embedUrl": "https://www.mp4upload.com/embed-a8rfmyhmiw5l.html"
-    }
-   ]
-  },
-  {
-   "number": 7,
-   "title": "Anak Laki-Laki Penyihir Terkuat di Dunia Memiliki Kekuatan Terbelakang",
-   "duration": "25m",
-   "synopsis": "Ray menyarankan Cyril mundur, tapi dia punya rahasia besar yang memungkinkan dia bertarung melawan Ray...",
-   "thumbnail": "https://image.tmdb.org/t/p/original/hy1gnLqOfqX0i4kUTqYNyh1hrnX.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0bfa928c-3b38-4b91-b92c-e5219ca450c4%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0bfa928c-3b38-4b91-b92c-e5219ca450c4%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/0bfa928c-3b38-4b91-b92c-e5219ca450c4/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0bfa928c-3b38-4b91-b92c-e5219ca450c4%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/v2f9l0htyja6",
-     "embedUrl": "https://www.mp4upload.com/embed-v2f9l0htyja6.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/lgmpk7hiryxo",
-     "embedUrl": "https://www.mp4upload.com/embed-lgmpk7hiryxo.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/mr3j3g84emch",
-     "embedUrl": "https://www.mp4upload.com/embed-mr3j3g84emch.html"
-    }
-   ]
-  },
-  {
-   "number": 8,
-   "title": "Anak Laki-Laki Penyihir Terkuat di Dunia Menghadapi Siswa Baru",
-   "duration": "25m",
-   "synopsis": "Siswa baru telah tiba di Arnold Academy. Namun salah satunya, Nate Hoskins punya dendam terhadap Ray?",
-   "thumbnail": "https://image.tmdb.org/t/p/original/4wVEdKVZNbvmqncixwhFvosdGUC.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a2b5720-1725-43c5-923e-e55198dcba4b%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a2b5720-1725-43c5-923e-e55198dcba4b%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/8a2b5720-1725-43c5-923e-e55198dcba4b/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a2b5720-1725-43c5-923e-e55198dcba4b%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/7LcRKorKgF",
-     "embedUrl": "https://player.abyssplayer.com/7LcRKorKgF"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/mbio8h1n4l96",
-     "embedUrl": "https://www.mp4upload.com/embed-mbio8h1n4l96.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/mkpeigt4et1z",
-     "embedUrl": "https://www.mp4upload.com/embed-mkpeigt4et1z.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/04cs6wjxrex3",
-     "embedUrl": "https://www.mp4upload.com/embed-04cs6wjxrex3.html"
-    }
-   ]
-  },
-  {
-   "number": 9,
-   "title": "Gadis Penyihir Terkuat di Dunia Mengawal Sang Putri!",
-   "duration": "25m",
-   "synopsis": "Olivia membutuhkan pengawal karena aktivitas Eugenics. Ray tidak terlalu sering terlihat bersamanya, jadi Lily turun tangan.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/duxxrUiYtKgAJaUeJJNy5jjcQ2j.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc8763b43-1882-4920-a489-69e81873a77b%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc8763b43-1882-4920-a489-69e81873a77b%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/c8763b43-1882-4920-a489-69e81873a77b/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fc8763b43-1882-4920-a489-69e81873a77b%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/hqiUF9r18",
-     "embedUrl": "https://player.abyssplayer.com/hqiUF9r18"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/020gi3r97qi6",
-     "embedUrl": "https://www.mp4upload.com/embed-020gi3r97qi6.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/kegwaranvzal",
-     "embedUrl": "https://www.mp4upload.com/embed-kegwaranvzal.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/vk74oed4ai6l",
-     "embedUrl": "https://www.mp4upload.com/embed-vk74oed4ai6l.html"
-    }
-   ]
-  },
-  {
-   "number": 10,
-   "title": "10 Hyouken no Majutsushi ga Sekai wo Suberu II Episode 10 Subtitle Indonesia Sub December 11, 2026",
-   "duration": "24m",
-   "synopsis": "Hyouken no Majutsushi ga Sekai wo Suberu II — 10 Hyouken no Majutsushi ga Sekai wo Suberu II Episode 10 Subtitle Indonesia Sub December 11, 2026",
-   "thumbnail": "https://i3.wp.com/samehadaku.or.at/wp-content/uploads/2026/11/1793970212-2484-159644.jpg?resize=247,350",
-   "url": "https://www.mp4upload.com/embed-md8gi1h4ntlm.html",
-   "embedUrl": "https://www.mp4upload.com/embed-md8gi1h4ntlm.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/md8gi1h4ntlm",
-     "embedUrl": "https://www.mp4upload.com/embed-md8gi1h4ntlm.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/czgekxw05zor",
-     "embedUrl": "https://www.mp4upload.com/embed-czgekxw05zor.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/prh4axp50k7w",
-     "embedUrl": "https://www.mp4upload.com/embed-prh4axp50k7w.html"
-    }
-   ]
-  },
-  {
-   "number": 11,
-   "title": "New Episode Episode 11",
-   "duration": "24m",
-   "synopsis": "Hyouken no Majutsushi ga Sekai wo Suberu II — New Episode Episode 11",
-   "thumbnail": "https://a2.mp4upload.com/i/03197/9fduq2p9re3o.jpg",
-   "url": "https://www.mp4upload.com/embed-mwdeyrwdalg0.html",
-   "embedUrl": "https://www.mp4upload.com/embed-mwdeyrwdalg0.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/mwdeyrwdalg0",
-     "embedUrl": "https://www.mp4upload.com/embed-mwdeyrwdalg0.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/9fuk5zxkrlz4",
-     "embedUrl": "https://www.mp4upload.com/embed-9fuk5zxkrlz4.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/hyomjyfbt74s",
-     "embedUrl": "https://www.mp4upload.com/embed-hyomjyfbt74s.html"
-    }
-   ]
-  },
-  {
-   "number": 12,
-   "title": "12 Hyouken no Majutsushi ga Sekai wo Suberu II Episode 12 Subtitle Indonesia Sub December 25, 2026",
-   "duration": "24m",
-   "synopsis": "Hyouken no Majutsushi ga Sekai wo Suberu II — 12 Hyouken no Majutsushi ga Sekai wo Suberu II Episode 12 Subtitle Indonesia Sub December 25, 2026",
-   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
-   "url": "https://www.mp4upload.com/embed-23jhsyh16djr.html",
-   "embedUrl": "https://www.mp4upload.com/embed-23jhsyh16djr.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/23jhsyh16djr",
-     "embedUrl": "https://www.mp4upload.com/embed-23jhsyh16djr.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/vaft3xo557df",
-     "embedUrl": "https://www.mp4upload.com/embed-vaft3xo557df.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/bnzwg4f2ffbf",
-     "embedUrl": "https://www.mp4upload.com/embed-bnzwg4f2ffbf.html"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dziGR3CxAGJX21k_vdlOz6WWtXGQtM6VeHw1VpjM50kXGrhI4l4pRx8GApxR6N1CQmE0IkPAOzxcwXyqp1qpcpm2UUuV0pV41txswXgE4SiC0XeAtcpPHmc6WTMFlkFyd3NhyJP",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dziGR3CxAGJX21k_vdlOz6WWtXGQtM6VeHw1VpjM50kXGrhI4l4pRx8GApxR6N1CQmE0IkPAOzxcwXyqp1qpcpm2UUuV0pV41txswXgE4SiC0XeAtcpPHmc6WTMFlkFyd3NhyJP"
-    }
-   ]
-  }
- ]
+  ]
 }

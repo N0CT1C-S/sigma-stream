@@ -1,611 +1,611 @@
 {
- "id": "tetsuryou-meet-with-tetsudou-musume",
- "title": "Tetsuryou! Meet with Tetsudou Musume",
- "total": 12,
- "episodes": [
-  {
-   "number": 1,
-   "title": "Kemana Saya Harus Pergi?",
-   "duration": "24m",
-   "synopsis": "Misaki tidak yakin tentang masa depannya.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/qdZa29qSzMpffOFnJM3jQcZJxBE.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff7cff039-72ac-4cfe-aa96-e401bd3041d4%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff7cff039-72ac-4cfe-aa96-e401bd3041d4%2Fplaylist.m3u8",
-   "servers": [
+  "id": "tetsuryou-meet-with-tetsudou-musume",
+  "title": "Tetsuryou! Meet with Tetsudou Musume",
+  "total": 12,
+  "episodes": [
     {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/f7cff039-72ac-4cfe-aa96-e401bd3041d4/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff7cff039-72ac-4cfe-aa96-e401bd3041d4%2Fplaylist.m3u8"
+      "number": 1,
+      "title": "Kemana Saya Harus Pergi?",
+      "duration": "24m",
+      "synopsis": "Misaki tidak yakin tentang masa depannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/qdZa29qSzMpffOFnJM3jQcZJxBE.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff7cff039-72ac-4cfe-aa96-e401bd3041d4%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff7cff039-72ac-4cfe-aa96-e401bd3041d4%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/f7cff039-72ac-4cfe-aa96-e401bd3041d4/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Ff7cff039-72ac-4cfe-aa96-e401bd3041d4%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/4hesCDJ_k",
+          "embedUrl": "https://player.abyssplayer.com/4hesCDJ_k"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/f2phesjjlhs3",
+          "embedUrl": "https://www.mp4upload.com/embed-f2phesjjlhs3.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/bsr2wys9rsp2",
+          "embedUrl": "https://www.mp4upload.com/embed-bsr2wys9rsp2.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/kgzd8wx4k12b",
+          "embedUrl": "https://www.mp4upload.com/embed-kgzd8wx4k12b.html"
+        },
+        {
+          "serverName": "Server Default 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwnaJAsFdj6hRHH05IeQkhGMHxY6hXU9bTiX5tXO5_cDTX4278vY-KPhSDqFJW8jcgDAZLFo_wOtG4LQbuUas9nvG7gkPlpryGHLlEsrmqO6TfGL4U3d7UBy8VAhxc8ZjDKUEY",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwnaJAsFdj6hRHH05IeQkhGMHxY6hXU9bTiX5tXO5_cDTX4278vY-KPhSDqFJW8jcgDAZLFo_wOtG4LQbuUas9nvG7gkPlpryGHLlEsrmqO6TfGL4U3d7UBy8VAhxc8ZjDKUEY"
+        }
+      ]
     },
     {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/4hesCDJ_k",
-     "embedUrl": "https://player.abyssplayer.com/4hesCDJ_k"
+      "number": 2,
+      "title": "Apa Itu Klub Tetsuryo?",
+      "duration": "24m",
+      "synopsis": "Misaki sekarang menjadi anggota Klub Tetsuryo, tapi dia tidak tahu apa yang harus dia lakukan selanjutnya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/acXPMX6K0kQFCytMqZjMp8orYQy.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8ea6f7d7-5bec-4d80-ba43-e8f1cb1d28b5%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8ea6f7d7-5bec-4d80-ba43-e8f1cb1d28b5%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/8ea6f7d7-5bec-4d80-ba43-e8f1cb1d28b5/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8ea6f7d7-5bec-4d80-ba43-e8f1cb1d28b5%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/0C5ST1OUb",
+          "embedUrl": "https://player.abyssplayer.com/0C5ST1OUb"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/gkas66d02vpn",
+          "embedUrl": "https://www.mp4upload.com/embed-gkas66d02vpn.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ztxft0ya7pml",
+          "embedUrl": "https://www.mp4upload.com/embed-ztxft0ya7pml.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/o6oebnnsfzgy",
+          "embedUrl": "https://www.mp4upload.com/embed-o6oebnnsfzgy.html"
+        },
+        {
+          "serverName": "Server Default 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzitX_ielsy2lu7c3K1VzZWyypOJd5tCPgMoYSyjxFssugeQnPTAoBxrZhVgP-EKEt5-Amb__Yby_aoiv8A2ObLehm2_3X3r8TNms1o0pBpQ5XPBVbwp_iNBU8wpGXgoS6qnS03",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzitX_ielsy2lu7c3K1VzZWyypOJd5tCPgMoYSyjxFssugeQnPTAoBxrZhVgP-EKEt5-Amb__Yby_aoiv8A2ObLehm2_3X3r8TNms1o0pBpQ5XPBVbwp_iNBU8wpGXgoS6qnS03"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/f2phesjjlhs3",
-     "embedUrl": "https://www.mp4upload.com/embed-f2phesjjlhs3.html"
+      "number": 3,
+      "title": "Bekerja Adalah... Kerja Keras.",
+      "duration": "24m",
+      "synopsis": "Mendapatkan pekerjaan paruh waktu adalah hal yang dibutuhkan Misaki. Sayangnya, hal itu lebih mudah diucapkan daripada dilakukan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/f4330Bxhqsx5bn7XG82vPnYJib0.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd8dd4c88-a5b1-44ae-a500-3839fa10a8b1%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd8dd4c88-a5b1-44ae-a500-3839fa10a8b1%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/d8dd4c88-a5b1-44ae-a500-3839fa10a8b1/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd8dd4c88-a5b1-44ae-a500-3839fa10a8b1%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/683Fsm2aj",
+          "embedUrl": "https://player.abyssplayer.com/683Fsm2aj"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/v2r9lbj8z3if",
+          "embedUrl": "https://www.mp4upload.com/embed-v2r9lbj8z3if.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/y94bgx3qqjuc",
+          "embedUrl": "https://www.mp4upload.com/embed-y94bgx3qqjuc.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/2zto18w5xz1c",
+          "embedUrl": "https://www.mp4upload.com/embed-2zto18w5xz1c.html"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/bsr2wys9rsp2",
-     "embedUrl": "https://www.mp4upload.com/embed-bsr2wys9rsp2.html"
+      "number": 4,
+      "title": "How's the Weather Over There?",
+      "duration": "24m",
+      "synopsis": "Ushio berusaha sekuat tenaga untuk merayakan ulang tahun Kodama namun terus gagal.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/yvpCPKRxaTS0Oo44NLAiig6n1iv.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe6971f51-c085-4307-80ed-f01aea750d4c%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe6971f51-c085-4307-80ed-f01aea750d4c%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/e6971f51-c085-4307-80ed-f01aea750d4c/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe6971f51-c085-4307-80ed-f01aea750d4c%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/ODmvJa-6J",
+          "embedUrl": "https://player.abyssplayer.com/ODmvJa-6J"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/vff6p9c2s3ct",
+          "embedUrl": "https://www.mp4upload.com/embed-vff6p9c2s3ct.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/oeesadmltu7y",
+          "embedUrl": "https://www.mp4upload.com/embed-oeesadmltu7y.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9cjxnrvjbw14",
+          "embedUrl": "https://www.mp4upload.com/embed-9cjxnrvjbw14.html"
+        },
+        {
+          "serverName": "Server Default 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxWwixE6A_ORu9LF9jHy34dglD0_FStEsukKbFphGB-EYZMt6frw9c3ryBJE1McX2gWo4xrjCbbxAzqRQLTTSpq6eXb9kYLOmvBZdFMMXDnhZcyrqbSWYxlMdcmH8-XB-SuWoM",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxWwixE6A_ORu9LF9jHy34dglD0_FStEsukKbFphGB-EYZMt6frw9c3ryBJE1McX2gWo4xrjCbbxAzqRQLTTSpq6eXb9kYLOmvBZdFMMXDnhZcyrqbSWYxlMdcmH8-XB-SuWoM"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/kgzd8wx4k12b",
-     "embedUrl": "https://www.mp4upload.com/embed-kgzd8wx4k12b.html"
+      "number": 5,
+      "title": "Saya Tidak Ingin Segalanya Tetap Canggung, Jadi…",
+      "duration": "24m",
+      "synopsis": "Misaki bergumul dengan keheningan yang canggung antara dia dan Usa.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/nG8ux17RnmxQj6CAyPLK7ZXLuxa.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F05dc0380-ff40-4634-95d6-1abbbbc9043c%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F05dc0380-ff40-4634-95d6-1abbbbc9043c%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/05dc0380-ff40-4634-95d6-1abbbbc9043c/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F05dc0380-ff40-4634-95d6-1abbbbc9043c%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/c4aV8_s0s",
+          "embedUrl": "https://player.abyssplayer.com/c4aV8_s0s"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zy2z1333f6e4",
+          "embedUrl": "https://www.mp4upload.com/embed-zy2z1333f6e4.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/yd9ki22jkkvd",
+          "embedUrl": "https://www.mp4upload.com/embed-yd9ki22jkkvd.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4840mizndbq9",
+          "embedUrl": "https://www.mp4upload.com/embed-4840mizndbq9.html"
+        }
+      ]
     },
     {
-     "serverName": "Server Default 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dwnaJAsFdj6hRHH05IeQkhGMHxY6hXU9bTiX5tXO5_cDTX4278vY-KPhSDqFJW8jcgDAZLFo_wOtG4LQbuUas9nvG7gkPlpryGHLlEsrmqO6TfGL4U3d7UBy8VAhxc8ZjDKUEY",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwnaJAsFdj6hRHH05IeQkhGMHxY6hXU9bTiX5tXO5_cDTX4278vY-KPhSDqFJW8jcgDAZLFo_wOtG4LQbuUas9nvG7gkPlpryGHLlEsrmqO6TfGL4U3d7UBy8VAhxc8ZjDKUEY"
+      "number": 6,
+      "title": "Terkadang, Misaki Harus Mencoba Yang Terbaik Sendirian!",
+      "duration": "24m",
+      "synopsis": "Misaki ingin mengunjungi stasiun yang belum pernah dia kunjungi sebelumnya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/cFoAU7WpMGEzrcwOaK2CqH4r9Is.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F444c0a9c-72a6-494b-8e97-d0b6516b0fc3%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F444c0a9c-72a6-494b-8e97-d0b6516b0fc3%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/444c0a9c-72a6-494b-8e97-d0b6516b0fc3/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F444c0a9c-72a6-494b-8e97-d0b6516b0fc3%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/bY7Lv3yG5",
+          "embedUrl": "https://player.abyssplayer.com/bY7Lv3yG5"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/3t9hlzsckj15",
+          "embedUrl": "https://www.mp4upload.com/embed-3t9hlzsckj15.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/q583290c27tt",
+          "embedUrl": "https://www.mp4upload.com/embed-q583290c27tt.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/isltp9k7oxdx",
+          "embedUrl": "https://www.mp4upload.com/embed-isltp9k7oxdx.html"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Saya Ingin Membuat Banyak Kenangan!",
+      "duration": "24m",
+      "synopsis": "Kelompok ini mengikuti undian untuk perjalanan onsen sehari.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/zU93Bf67KfKZaOxkT1wnAtgXXt8.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6eaf3f39-2742-40fd-b9e3-0db53dd27f64%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6eaf3f39-2742-40fd-b9e3-0db53dd27f64%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/6eaf3f39-2742-40fd-b9e3-0db53dd27f64/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6eaf3f39-2742-40fd-b9e3-0db53dd27f64%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/wJpUtopJmu",
+          "embedUrl": "https://player.abyssplayer.com/wJpUtopJmu"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/25c1tmgqejob",
+          "embedUrl": "https://www.mp4upload.com/embed-25c1tmgqejob.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/qrnb0koj2hgr",
+          "embedUrl": "https://www.mp4upload.com/embed-qrnb0koj2hgr.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/qgzjpda0n1a7",
+          "embedUrl": "https://www.mp4upload.com/embed-qgzjpda0n1a7.html"
+        },
+        {
+          "serverName": "Server Default 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyT3ebTON9d33bZ_0NZlEWV6RaFgI0DtcQkFBVfFRM3UOeTkCEFUW51vMXH3tTt5Q31oGyoW3DBn8Zt9liV4LPJNEgL-ks8DFiGhN8APIeaWdEBBfAnCsUb3xm_1A7ycnKATvI",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyT3ebTON9d33bZ_0NZlEWV6RaFgI0DtcQkFBVfFRM3UOeTkCEFUW51vMXH3tTt5Q31oGyoW3DBn8Zt9liV4LPJNEgL-ks8DFiGhN8APIeaWdEBBfAnCsUb3xm_1A7ycnKATvI"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Liburan Musim Panas Telah Tiba!",
+      "duration": "24m",
+      "synopsis": "Mereka selamat dari ujian mereka. Sekarang waktunya liburan musim panas.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/ihNtsmj0lENypnw1YjWA2ix4A4K.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0609e0b3-0e7f-408d-9610-4bc86b58bfd0%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0609e0b3-0e7f-408d-9610-4bc86b58bfd0%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/0609e0b3-0e7f-408d-9610-4bc86b58bfd0/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0609e0b3-0e7f-408d-9610-4bc86b58bfd0%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/hcpmoM5N0",
+          "embedUrl": "https://player.abyssplayer.com/hcpmoM5N0"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/wobrx63wgmi6",
+          "embedUrl": "https://www.mp4upload.com/embed-wobrx63wgmi6.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/p7gag8vp3kbq",
+          "embedUrl": "https://www.mp4upload.com/embed-p7gag8vp3kbq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/wwzvgyvjbo75",
+          "embedUrl": "https://www.mp4upload.com/embed-wwzvgyvjbo75.html"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Bolehkah Kalau Selalu Hanya Aku?",
+      "duration": "24m",
+      "synopsis": "Misaki khawatir ini mungkin satu-satunya liburan musim panas mereka.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/6ROqHBZOS0orpNcQD417TVkufst.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5550547b-0142-4383-821e-be82826d17ec%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5550547b-0142-4383-821e-be82826d17ec%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/5550547b-0142-4383-821e-be82826d17ec/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5550547b-0142-4383-821e-be82826d17ec%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/wBzuILsTX",
+          "embedUrl": "https://player.abyssplayer.com/wBzuILsTX"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/b81gabd7n1hq",
+          "embedUrl": "https://www.mp4upload.com/embed-b81gabd7n1hq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/nvqdgatktoa5",
+          "embedUrl": "https://www.mp4upload.com/embed-nvqdgatktoa5.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/4qyyxb5d38jm",
+          "embedUrl": "https://www.mp4upload.com/embed-4qyyxb5d38jm.html"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "10 Tetsuryou! Meet with Tetsudou Musume Episode 10 Subtitle Indonesia Sub December 10, 2026",
+      "duration": "24m",
+      "synopsis": "Tetsuryou! Meet with Tetsudou Musume — 10 Tetsuryou! Meet with Tetsudou Musume Episode 10 Subtitle Indonesia Sub December 10, 2026",
+      "thumbnail": "https://i3.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793368406-1749-160107.jpg",
+      "url": "https://www.mp4upload.com/embed-hziqjextpklp.html",
+      "embedUrl": "https://www.mp4upload.com/embed-hziqjextpklp.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/hziqjextpklp",
+          "embedUrl": "https://www.mp4upload.com/embed-hziqjextpklp.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/3hjbhhxiygzi",
+          "embedUrl": "https://www.mp4upload.com/embed-3hjbhhxiygzi.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/5ksp2tncuo7l",
+          "embedUrl": "https://www.mp4upload.com/embed-5ksp2tncuo7l.html"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "New Episode Episode 11",
+      "duration": "24m",
+      "synopsis": "Tetsuryou! Meet with Tetsudou Musume — New Episode Episode 11",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646092.jpg",
+      "url": "https://www.mp4upload.com/embed-ajttgnyw32ef.html",
+      "embedUrl": "https://www.mp4upload.com/embed-ajttgnyw32ef.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/ajttgnyw32ef",
+          "embedUrl": "https://www.mp4upload.com/embed-ajttgnyw32ef.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9xsymm3zycrz",
+          "embedUrl": "https://www.mp4upload.com/embed-9xsymm3zycrz.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/sxx5swbd47ur",
+          "embedUrl": "https://www.mp4upload.com/embed-sxx5swbd47ur.html"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "12 Tetsuryou! Meet with Tetsudou Musume Episode 12 Subtitle Indonesia Sub December 24, 2026",
+      "duration": "24m",
+      "synopsis": "Tetsuryou! Meet with Tetsudou Musume — 12 Tetsuryou! Meet with Tetsudou Musume Episode 12 Subtitle Indonesia Sub December 24, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199594-moYKzlfIH03U.jpg",
+      "url": "https://www.mp4upload.com/embed-zuxkjp0ortow.html",
+      "embedUrl": "https://www.mp4upload.com/embed-zuxkjp0ortow.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/zuxkjp0ortow",
+          "embedUrl": "https://www.mp4upload.com/embed-zuxkjp0ortow.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/9kuy6bzrbkgq",
+          "embedUrl": "https://www.mp4upload.com/embed-9kuy6bzrbkgq.html"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "label": "480p SD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/brrmup49xkbh",
+          "embedUrl": "https://www.mp4upload.com/embed-brrmup49xkbh.html"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxJSUFr10VGkJ0brGlGlJrdS7VNf4QD8klwjAdfTQBnqo7Wt1cnBjRgIKXIvmz5ZlAjbVny7_wPiN88o7XP-puma9LAj_C8piOnTh9H0hVKdgWgokBqAeKzx1NF-sZKNLgHaxnh",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxJSUFr10VGkJ0brGlGlJrdS7VNf4QD8klwjAdfTQBnqo7Wt1cnBjRgIKXIvmz5ZlAjbVny7_wPiN88o7XP-puma9LAj_C8piOnTh9H0hVKdgWgokBqAeKzx1NF-sZKNLgHaxnh"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "number": 2,
-   "title": "Apa Itu Klub Tetsuryo?",
-   "duration": "24m",
-   "synopsis": "Misaki sekarang menjadi anggota Klub Tetsuryo, tapi dia tidak tahu apa yang harus dia lakukan selanjutnya.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/acXPMX6K0kQFCytMqZjMp8orYQy.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8ea6f7d7-5bec-4d80-ba43-e8f1cb1d28b5%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8ea6f7d7-5bec-4d80-ba43-e8f1cb1d28b5%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/8ea6f7d7-5bec-4d80-ba43-e8f1cb1d28b5/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8ea6f7d7-5bec-4d80-ba43-e8f1cb1d28b5%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/0C5ST1OUb",
-     "embedUrl": "https://player.abyssplayer.com/0C5ST1OUb"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/gkas66d02vpn",
-     "embedUrl": "https://www.mp4upload.com/embed-gkas66d02vpn.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/ztxft0ya7pml",
-     "embedUrl": "https://www.mp4upload.com/embed-ztxft0ya7pml.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/o6oebnnsfzgy",
-     "embedUrl": "https://www.mp4upload.com/embed-o6oebnnsfzgy.html"
-    },
-    {
-     "serverName": "Server Default 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dzitX_ielsy2lu7c3K1VzZWyypOJd5tCPgMoYSyjxFssugeQnPTAoBxrZhVgP-EKEt5-Amb__Yby_aoiv8A2ObLehm2_3X3r8TNms1o0pBpQ5XPBVbwp_iNBU8wpGXgoS6qnS03",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzitX_ielsy2lu7c3K1VzZWyypOJd5tCPgMoYSyjxFssugeQnPTAoBxrZhVgP-EKEt5-Amb__Yby_aoiv8A2ObLehm2_3X3r8TNms1o0pBpQ5XPBVbwp_iNBU8wpGXgoS6qnS03"
-    }
-   ]
-  },
-  {
-   "number": 3,
-   "title": "Bekerja Adalah... Kerja Keras.",
-   "duration": "24m",
-   "synopsis": "Mendapatkan pekerjaan paruh waktu adalah hal yang dibutuhkan Misaki. Sayangnya, hal itu lebih mudah diucapkan daripada dilakukan.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/f4330Bxhqsx5bn7XG82vPnYJib0.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd8dd4c88-a5b1-44ae-a500-3839fa10a8b1%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd8dd4c88-a5b1-44ae-a500-3839fa10a8b1%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/d8dd4c88-a5b1-44ae-a500-3839fa10a8b1/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fd8dd4c88-a5b1-44ae-a500-3839fa10a8b1%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/683Fsm2aj",
-     "embedUrl": "https://player.abyssplayer.com/683Fsm2aj"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/v2r9lbj8z3if",
-     "embedUrl": "https://www.mp4upload.com/embed-v2r9lbj8z3if.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/y94bgx3qqjuc",
-     "embedUrl": "https://www.mp4upload.com/embed-y94bgx3qqjuc.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/2zto18w5xz1c",
-     "embedUrl": "https://www.mp4upload.com/embed-2zto18w5xz1c.html"
-    }
-   ]
-  },
-  {
-   "number": 4,
-   "title": "How's the Weather Over There?",
-   "duration": "24m",
-   "synopsis": "Ushio berusaha sekuat tenaga untuk merayakan ulang tahun Kodama namun terus gagal.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/yvpCPKRxaTS0Oo44NLAiig6n1iv.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe6971f51-c085-4307-80ed-f01aea750d4c%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe6971f51-c085-4307-80ed-f01aea750d4c%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/e6971f51-c085-4307-80ed-f01aea750d4c/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2Fe6971f51-c085-4307-80ed-f01aea750d4c%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/ODmvJa-6J",
-     "embedUrl": "https://player.abyssplayer.com/ODmvJa-6J"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/vff6p9c2s3ct",
-     "embedUrl": "https://www.mp4upload.com/embed-vff6p9c2s3ct.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/oeesadmltu7y",
-     "embedUrl": "https://www.mp4upload.com/embed-oeesadmltu7y.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/9cjxnrvjbw14",
-     "embedUrl": "https://www.mp4upload.com/embed-9cjxnrvjbw14.html"
-    },
-    {
-     "serverName": "Server Default 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dxWwixE6A_ORu9LF9jHy34dglD0_FStEsukKbFphGB-EYZMt6frw9c3ryBJE1McX2gWo4xrjCbbxAzqRQLTTSpq6eXb9kYLOmvBZdFMMXDnhZcyrqbSWYxlMdcmH8-XB-SuWoM",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxWwixE6A_ORu9LF9jHy34dglD0_FStEsukKbFphGB-EYZMt6frw9c3ryBJE1McX2gWo4xrjCbbxAzqRQLTTSpq6eXb9kYLOmvBZdFMMXDnhZcyrqbSWYxlMdcmH8-XB-SuWoM"
-    }
-   ]
-  },
-  {
-   "number": 5,
-   "title": "Saya Tidak Ingin Segalanya Tetap Canggung, Jadi…",
-   "duration": "24m",
-   "synopsis": "Misaki bergumul dengan keheningan yang canggung antara dia dan Usa.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/nG8ux17RnmxQj6CAyPLK7ZXLuxa.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F05dc0380-ff40-4634-95d6-1abbbbc9043c%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F05dc0380-ff40-4634-95d6-1abbbbc9043c%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/05dc0380-ff40-4634-95d6-1abbbbc9043c/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F05dc0380-ff40-4634-95d6-1abbbbc9043c%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/c4aV8_s0s",
-     "embedUrl": "https://player.abyssplayer.com/c4aV8_s0s"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/zy2z1333f6e4",
-     "embedUrl": "https://www.mp4upload.com/embed-zy2z1333f6e4.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/yd9ki22jkkvd",
-     "embedUrl": "https://www.mp4upload.com/embed-yd9ki22jkkvd.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/4840mizndbq9",
-     "embedUrl": "https://www.mp4upload.com/embed-4840mizndbq9.html"
-    }
-   ]
-  },
-  {
-   "number": 6,
-   "title": "Terkadang, Misaki Harus Mencoba Yang Terbaik Sendirian!",
-   "duration": "24m",
-   "synopsis": "Misaki ingin mengunjungi stasiun yang belum pernah dia kunjungi sebelumnya.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/cFoAU7WpMGEzrcwOaK2CqH4r9Is.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F444c0a9c-72a6-494b-8e97-d0b6516b0fc3%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F444c0a9c-72a6-494b-8e97-d0b6516b0fc3%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/444c0a9c-72a6-494b-8e97-d0b6516b0fc3/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F444c0a9c-72a6-494b-8e97-d0b6516b0fc3%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/bY7Lv3yG5",
-     "embedUrl": "https://player.abyssplayer.com/bY7Lv3yG5"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/3t9hlzsckj15",
-     "embedUrl": "https://www.mp4upload.com/embed-3t9hlzsckj15.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/q583290c27tt",
-     "embedUrl": "https://www.mp4upload.com/embed-q583290c27tt.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/isltp9k7oxdx",
-     "embedUrl": "https://www.mp4upload.com/embed-isltp9k7oxdx.html"
-    }
-   ]
-  },
-  {
-   "number": 7,
-   "title": "Saya Ingin Membuat Banyak Kenangan!",
-   "duration": "24m",
-   "synopsis": "Kelompok ini mengikuti undian untuk perjalanan onsen sehari.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/zU93Bf67KfKZaOxkT1wnAtgXXt8.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6eaf3f39-2742-40fd-b9e3-0db53dd27f64%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6eaf3f39-2742-40fd-b9e3-0db53dd27f64%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/6eaf3f39-2742-40fd-b9e3-0db53dd27f64/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6eaf3f39-2742-40fd-b9e3-0db53dd27f64%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/wJpUtopJmu",
-     "embedUrl": "https://player.abyssplayer.com/wJpUtopJmu"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/25c1tmgqejob",
-     "embedUrl": "https://www.mp4upload.com/embed-25c1tmgqejob.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/qrnb0koj2hgr",
-     "embedUrl": "https://www.mp4upload.com/embed-qrnb0koj2hgr.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/qgzjpda0n1a7",
-     "embedUrl": "https://www.mp4upload.com/embed-qgzjpda0n1a7.html"
-    },
-    {
-     "serverName": "Server Default 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dyT3ebTON9d33bZ_0NZlEWV6RaFgI0DtcQkFBVfFRM3UOeTkCEFUW51vMXH3tTt5Q31oGyoW3DBn8Zt9liV4LPJNEgL-ks8DFiGhN8APIeaWdEBBfAnCsUb3xm_1A7ycnKATvI",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyT3ebTON9d33bZ_0NZlEWV6RaFgI0DtcQkFBVfFRM3UOeTkCEFUW51vMXH3tTt5Q31oGyoW3DBn8Zt9liV4LPJNEgL-ks8DFiGhN8APIeaWdEBBfAnCsUb3xm_1A7ycnKATvI"
-    }
-   ]
-  },
-  {
-   "number": 8,
-   "title": "Liburan Musim Panas Telah Tiba!",
-   "duration": "24m",
-   "synopsis": "Mereka selamat dari ujian mereka. Sekarang waktunya liburan musim panas.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/ihNtsmj0lENypnw1YjWA2ix4A4K.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0609e0b3-0e7f-408d-9610-4bc86b58bfd0%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0609e0b3-0e7f-408d-9610-4bc86b58bfd0%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/0609e0b3-0e7f-408d-9610-4bc86b58bfd0/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0609e0b3-0e7f-408d-9610-4bc86b58bfd0%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/hcpmoM5N0",
-     "embedUrl": "https://player.abyssplayer.com/hcpmoM5N0"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/wobrx63wgmi6",
-     "embedUrl": "https://www.mp4upload.com/embed-wobrx63wgmi6.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/p7gag8vp3kbq",
-     "embedUrl": "https://www.mp4upload.com/embed-p7gag8vp3kbq.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/wwzvgyvjbo75",
-     "embedUrl": "https://www.mp4upload.com/embed-wwzvgyvjbo75.html"
-    }
-   ]
-  },
-  {
-   "number": 9,
-   "title": "Bolehkah Kalau Selalu Hanya Aku?",
-   "duration": "24m",
-   "synopsis": "Misaki khawatir ini mungkin satu-satunya liburan musim panas mereka.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/6ROqHBZOS0orpNcQD417TVkufst.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5550547b-0142-4383-821e-be82826d17ec%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5550547b-0142-4383-821e-be82826d17ec%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/5550547b-0142-4383-821e-be82826d17ec/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5550547b-0142-4383-821e-be82826d17ec%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/wBzuILsTX",
-     "embedUrl": "https://player.abyssplayer.com/wBzuILsTX"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/b81gabd7n1hq",
-     "embedUrl": "https://www.mp4upload.com/embed-b81gabd7n1hq.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/nvqdgatktoa5",
-     "embedUrl": "https://www.mp4upload.com/embed-nvqdgatktoa5.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/4qyyxb5d38jm",
-     "embedUrl": "https://www.mp4upload.com/embed-4qyyxb5d38jm.html"
-    }
-   ]
-  },
-  {
-   "number": 10,
-   "title": "10 Tetsuryou! Meet with Tetsudou Musume Episode 10 Subtitle Indonesia Sub December 10, 2026",
-   "duration": "24m",
-   "synopsis": "Tetsuryou! Meet with Tetsudou Musume — 10 Tetsuryou! Meet with Tetsudou Musume Episode 10 Subtitle Indonesia Sub December 10, 2026",
-   "thumbnail": "https://i3.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793368406-1749-160107.jpg?resize=247,350",
-   "url": "https://www.mp4upload.com/embed-hziqjextpklp.html",
-   "embedUrl": "https://www.mp4upload.com/embed-hziqjextpklp.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/hziqjextpklp",
-     "embedUrl": "https://www.mp4upload.com/embed-hziqjextpklp.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/3hjbhhxiygzi",
-     "embedUrl": "https://www.mp4upload.com/embed-3hjbhhxiygzi.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/5ksp2tncuo7l",
-     "embedUrl": "https://www.mp4upload.com/embed-5ksp2tncuo7l.html"
-    }
-   ]
-  },
-  {
-   "number": 11,
-   "title": "New Episode Episode 11",
-   "duration": "24m",
-   "synopsis": "Tetsuryou! Meet with Tetsudou Musume — New Episode Episode 11",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/medium_landscape/658/1646092.jpg",
-   "url": "https://www.mp4upload.com/embed-ajttgnyw32ef.html",
-   "embedUrl": "https://www.mp4upload.com/embed-ajttgnyw32ef.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/ajttgnyw32ef",
-     "embedUrl": "https://www.mp4upload.com/embed-ajttgnyw32ef.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/9xsymm3zycrz",
-     "embedUrl": "https://www.mp4upload.com/embed-9xsymm3zycrz.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/sxx5swbd47ur",
-     "embedUrl": "https://www.mp4upload.com/embed-sxx5swbd47ur.html"
-    }
-   ]
-  },
-  {
-   "number": 12,
-   "title": "12 Tetsuryou! Meet with Tetsudou Musume Episode 12 Subtitle Indonesia Sub December 24, 2026",
-   "duration": "24m",
-   "synopsis": "Tetsuryou! Meet with Tetsudou Musume — 12 Tetsuryou! Meet with Tetsudou Musume Episode 12 Subtitle Indonesia Sub December 24, 2026",
-   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199594-moYKzlfIH03U.jpg",
-   "url": "https://www.mp4upload.com/embed-zuxkjp0ortow.html",
-   "embedUrl": "https://www.mp4upload.com/embed-zuxkjp0ortow.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/zuxkjp0ortow",
-     "embedUrl": "https://www.mp4upload.com/embed-zuxkjp0ortow.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/9kuy6bzrbkgq",
-     "embedUrl": "https://www.mp4upload.com/embed-9kuy6bzrbkgq.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/brrmup49xkbh",
-     "embedUrl": "https://www.mp4upload.com/embed-brrmup49xkbh.html"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dxJSUFr10VGkJ0brGlGlJrdS7VNf4QD8klwjAdfTQBnqo7Wt1cnBjRgIKXIvmz5ZlAjbVny7_wPiN88o7XP-puma9LAj_C8piOnTh9H0hVKdgWgokBqAeKzx1NF-sZKNLgHaxnh",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxJSUFr10VGkJ0brGlGlJrdS7VNf4QD8klwjAdfTQBnqo7Wt1cnBjRgIKXIvmz5ZlAjbVny7_wPiN88o7XP-puma9LAj_C8piOnTh9H0hVKdgWgokBqAeKzx1NF-sZKNLgHaxnh"
-    }
-   ]
-  }
- ]
+  ]
 }

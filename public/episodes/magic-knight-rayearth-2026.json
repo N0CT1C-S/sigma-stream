@@ -1,325 +1,325 @@
 {
- "id": "magic-knight-rayearth-2026",
- "title": "Magic Knight Rayearth (2026)",
- "total": 10,
- "episodes": [
-  {
-   "number": 1,
-   "title": "Dari Dunia Lain",
-   "duration": "23m",
-   "synopsis": "Tiga gadis bertemu dalam perjalanan sekolah dan menemukan diri mereka dipindahkan ke dunia monster dan sihir.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/KJgzniF7wPLDRecKMBrKhKjtuk.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0b137c2b-85e0-4ec4-bd88-506a343f961f%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0b137c2b-85e0-4ec4-bd88-506a343f961f%2Fplaylist.m3u8",
-   "servers": [
+  "id": "magic-knight-rayearth-2026",
+  "title": "Magic Knight Rayearth (2026)",
+  "total": 10,
+  "episodes": [
     {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/0b137c2b-85e0-4ec4-bd88-506a343f961f/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0b137c2b-85e0-4ec4-bd88-506a343f961f%2Fplaylist.m3u8"
+      "number": 1,
+      "title": "Dari Dunia Lain",
+      "duration": "23m",
+      "synopsis": "Tiga gadis bertemu dalam perjalanan sekolah dan menemukan diri mereka dipindahkan ke dunia monster dan sihir.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/KJgzniF7wPLDRecKMBrKhKjtuk.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0b137c2b-85e0-4ec4-bd88-506a343f961f%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0b137c2b-85e0-4ec4-bd88-506a343f961f%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/0b137c2b-85e0-4ec4-bd88-506a343f961f/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F0b137c2b-85e0-4ec4-bd88-506a343f961f%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/61l0ci5aslij",
+          "embedUrl": "https://www.mp4upload.com/embed-61l0ci5aslij.html"
+        },
+        {
+          "serverName": "Server Default 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzR9ySRBAcl3sk2YEwAMlGaPBPSjhinv8PGY2N0toH-yS0t_l_XqhNDQAoF_1pkzlPv6Emy__Uhd8cnVXuxagXTUlpGido1EfHoEhTKXhcsKCF2BHSnZLSSDKvyHBkDoY-jNN0",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzR9ySRBAcl3sk2YEwAMlGaPBPSjhinv8PGY2N0toH-yS0t_l_XqhNDQAoF_1pkzlPv6Emy__Uhd8cnVXuxagXTUlpGido1EfHoEhTKXhcsKCF2BHSnZLSSDKvyHBkDoY-jNN0"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/61l0ci5aslij",
-     "embedUrl": "https://www.mp4upload.com/embed-61l0ci5aslij.html"
+      "number": 2,
+      "title": "Legenda Dimulai",
+      "duration": "23m",
+      "synopsis": "Gadis-gadis itu melarikan diri dari seorang penyihir yang bertekad untuk melenyapkan mereka sebelum mereka mendapatkan kekuatan untuk melawan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/sf7P9AZyLC4ehgK1Ctb2iFCpRhl.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5f8091b9-6cbf-4aad-8cae-2c85979d6379%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5f8091b9-6cbf-4aad-8cae-2c85979d6379%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/5f8091b9-6cbf-4aad-8cae-2c85979d6379/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5f8091b9-6cbf-4aad-8cae-2c85979d6379%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/oi4ph4eh0xqt",
+          "embedUrl": "https://www.mp4upload.com/embed-oi4ph4eh0xqt.html"
+        },
+        {
+          "serverName": "Server Default 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwquZHhvHG4QzV1-tVcxJIZsT2eJJ7FS-D-xepPBbx1i_cNAgbWHskkEnVyguicqhWYNuQWvfWfTd9C8nDPohALzGPx4MXfbUGB0ksIQjJTni_jkaBfuPmhcWnLhaVzKvdeqj4",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwquZHhvHG4QzV1-tVcxJIZsT2eJJ7FS-D-xepPBbx1i_cNAgbWHskkEnVyguicqhWYNuQWvfWfTd9C8nDPohALzGPx4MXfbUGB0ksIQjJTni_jkaBfuPmhcWnLhaVzKvdeqj4"
+        }
+      ]
     },
     {
-     "serverName": "Server Default 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dzR9ySRBAcl3sk2YEwAMlGaPBPSjhinv8PGY2N0toH-yS0t_l_XqhNDQAoF_1pkzlPv6Emy__Uhd8cnVXuxagXTUlpGido1EfHoEhTKXhcsKCF2BHSnZLSSDKvyHBkDoY-jNN0",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzR9ySRBAcl3sk2YEwAMlGaPBPSjhinv8PGY2N0toH-yS0t_l_XqhNDQAoF_1pkzlPv6Emy__Uhd8cnVXuxagXTUlpGido1EfHoEhTKXhcsKCF2BHSnZLSSDKvyHBkDoY-jNN0"
+      "number": 3,
+      "title": "Semua di Perahu yang Sama",
+      "duration": "23m",
+      "synopsis": "Ditemani oleh makhluk aneh, gadis-gadis itu berangkat mencari bijih untuk menempa senjata bagi diri mereka sendiri.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/hcQKlIxHOql86Lm9ZLEDvrweAqt.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F88f31c2b-822b-4efb-b79c-11454091d900%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F88f31c2b-822b-4efb-b79c-11454091d900%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/88f31c2b-822b-4efb-b79c-11454091d900/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F88f31c2b-822b-4efb-b79c-11454091d900%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/guywe0w8ka60",
+          "embedUrl": "https://www.mp4upload.com/embed-guywe0w8ka60.html"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Pertempuran kita",
+      "duration": "23m",
+      "synopsis": "Seorang pendekar pedang menyelamatkan gadis-gadis itu dari monster. Dia mengaku memiliki tujuan yang sama, tapi bisakah dia dipercaya?",
+      "thumbnail": "https://image.tmdb.org/t/p/original/2E24OLuDDsF7aFmSwyfrPxOJrQW.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00c3cde5-68ba-445d-86b7-93ab2e232498%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00c3cde5-68ba-445d-86b7-93ab2e232498%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/00c3cde5-68ba-445d-86b7-93ab2e232498/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00c3cde5-68ba-445d-86b7-93ab2e232498%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/mayr87ec9ocj",
+          "embedUrl": "https://www.mp4upload.com/embed-mayr87ec9ocj.html"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Senjata Unik",
+      "duration": "23m",
+      "synopsis": "Gadis-gadis itu akhirnya mencapai mata air legendaris, namun ujian lain menanti mereka sebelum mereka dapat mengambil bijihnya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/oAOVciwbO71PCbOrAN4cjUhkQsm.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f87f15d-57cb-4d0b-9f58-7de243f84bdc%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f87f15d-57cb-4d0b-9f58-7de243f84bdc%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/3f87f15d-57cb-4d0b-9f58-7de243f84bdc/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f87f15d-57cb-4d0b-9f58-7de243f84bdc%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/5rctn129mv9e",
+          "embedUrl": "https://www.mp4upload.com/embed-5rctn129mv9e.html"
+        },
+        {
+          "serverName": "Server Default 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxbPWxrfc_woNFvfsGE-Siwk5uCyV7DDSJLSulfBPMM4FHTyT7JTt5nILwbkgsJ2WKaZ__ndu62yaW6-ImZf16zkp1eu4j1BfBqQDkkbUV_jaJXp_lHUF_Gnwz_yRBu2GYcyJU",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxbPWxrfc_woNFvfsGE-Siwk5uCyV7DDSJLSulfBPMM4FHTyT7JTt5nILwbkgsJ2WKaZ__ndu62yaW6-ImZf16zkp1eu4j1BfBqQDkkbUV_jaJXp_lHUF_Gnwz_yRBu2GYcyJU"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Dewa Rune",
+      "duration": "24m",
+      "synopsis": "Berbekal senjata baru, gadis-gadis itu berangkat lagi untuk menjadi Ksatria Sihir sejati.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/zfb9FsND6WtqTGAF4QdzAlw1Ul0.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4bc7b63a-6d38-4f0d-86d3-2cfa783d11ac%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4bc7b63a-6d38-4f0d-86d3-2cfa783d11ac%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/4bc7b63a-6d38-4f0d-86d3-2cfa783d11ac/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4bc7b63a-6d38-4f0d-86d3-2cfa783d11ac%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/mz0GdWAF8",
+          "embedUrl": "https://player.abyssplayer.com/mz0GdWAF8"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/7d0fxifcb8zx",
+          "embedUrl": "https://www.mp4upload.com/embed-7d0fxifcb8zx.html"
+        },
+        {
+          "serverName": "Server Default 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyz8NIvmmMAmN2ICUVH_wPOzr-0U9Y8Nnd4XoP1JElKwLZ5MA6fg8m4MIOmitsUCvaR-_h9-AnVIKBFqt5vUsy9RIzDx47y3sD9mmnwDbhtTKC5LzSC2pyXrkNlA4nsxbqeS37I",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyz8NIvmmMAmN2ICUVH_wPOzr-0U9Y8Nnd4XoP1JElKwLZ5MA6fg8m4MIOmitsUCvaR-_h9-AnVIKBFqt5vUsy9RIzDx47y3sD9mmnwDbhtTKC5LzSC2pyXrkNlA4nsxbqeS37I"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Sesuatu yang Lebih Berharga dari Cefiro",
+      "duration": "24m",
+      "synopsis": "Pencarian kuil Rune God kedua membawa gadis-gadis itu ke sebuah gunung di langit.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/oGLY1K1DXfjAp0qQvwS024eqZpJ.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a7b36d8-4241-49d6-bfd4-0148efe75ef4%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a7b36d8-4241-49d6-bfd4-0148efe75ef4%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/8a7b36d8-4241-49d6-bfd4-0148efe75ef4/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a7b36d8-4241-49d6-bfd4-0148efe75ef4%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/hFBleJtY5",
+          "embedUrl": "https://player.abyssplayer.com/hFBleJtY5"
+        },
+        {
+          "serverName": "Server Default 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dz0iHe_qkkvEryglvy6UTJiz79Zi_hb3gRjAHtWcC7d0GpvRXpvWFCHlB0mm7omm6-cbPkyJJB6r5SgGipDagzqJn8Tx7e6hI0QfvRi5gyubpnUgCH6CXtX-mvVA5i-ur7JIK6H",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz0iHe_qkkvEryglvy6UTJiz79Zi_hb3gRjAHtWcC7d0GpvRXpvWFCHlB0mm7omm6-cbPkyJJB6r5SgGipDagzqJn8Tx7e6hI0QfvRi5gyubpnUgCH6CXtX-mvVA5i-ur7JIK6H"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Ksatria Sihir Sejati",
+      "duration": "24m",
+      "synopsis": "Zagato mengirimkan pendekar pedang terkuat Cefiro untuk membunuh gadis-gadis dalam perjalanan mereka ke kuil terakhir.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/9ZW85NMil0nDzdaSRaFu6sy83hl.jpg",
+      "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b4010e9-72e8-41cb-8a7a-4115ed26d7e4%2Fplaylist.m3u8",
+      "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b4010e9-72e8-41cb-8a7a-4115ed26d7e4%2Fplaylist.m3u8",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://vz-cdaa3112-e48.b-cdn.net/6b4010e9-72e8-41cb-8a7a-4115ed26d7e4/playlist.m3u8",
+          "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b4010e9-72e8-41cb-8a7a-4115ed26d7e4%2Fplaylist.m3u8"
+        },
+        {
+          "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://player.abyssplayer.com/W0F0ssN6_",
+          "embedUrl": "https://player.abyssplayer.com/W0F0ssN6_"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/idijpk62pcnf",
+          "embedUrl": "https://www.mp4upload.com/embed-idijpk62pcnf.html"
+        },
+        {
+          "serverName": "Server Default 720p",
+          "quality": "720p HD",
+          "label": "720p HD",
+          "bitrate": "",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dy76qSvS02tN7CsNbetIBU5PtDoAUJR3FLu0NoOGDCnL8BEatFHgrW-dzdgkFAxh5ML8s-V1l-uOMZh5aD5hSSC6g4bLK2lrx33NNIOOoelLvUylNpbe6nRiknypWl4qtZwWHxB",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy76qSvS02tN7CsNbetIBU5PtDoAUJR3FLu0NoOGDCnL8BEatFHgrW-dzdgkFAxh5ML8s-V1l-uOMZh5aD5hSSC6g4bLK2lrx33NNIOOoelLvUylNpbe6nRiknypWl4qtZwWHxB"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "9 Magic Knight Rayearth (2026) Episode 9 Subtitle Indonesia Sub December 2, 2026",
+      "duration": "24m",
+      "synopsis": "Magic Knight Rayearth (2026) — 9 Magic Knight Rayearth (2026) Episode 9 Subtitle Indonesia Sub December 2, 2026",
+      "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376203-4485-160268.jpg",
+      "url": "https://www.mp4upload.com/embed-yd1ogwxudsju.html",
+      "embedUrl": "https://www.mp4upload.com/embed-yd1ogwxudsju.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/yd1ogwxudsju",
+          "embedUrl": "https://www.mp4upload.com/embed-yd1ogwxudsju.html"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "New Episode Episode 10",
+      "duration": "24m",
+      "synopsis": "Magic Knight Rayearth (2026) — New Episode Episode 10",
+      "thumbnail": "https://a2.mp4upload.com/i/03184/efruoij4c5l6.jpg",
+      "url": "https://www.mp4upload.com/embed-efruoij4c5l6.html",
+      "embedUrl": "https://www.mp4upload.com/embed-efruoij4c5l6.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "label": "1080p FHD",
+          "bitrate": "",
+          "url": "https://www.mp4upload.com/efruoij4c5l6",
+          "embedUrl": "https://www.mp4upload.com/embed-efruoij4c5l6.html"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "number": 2,
-   "title": "Legenda Dimulai",
-   "duration": "23m",
-   "synopsis": "Gadis-gadis itu melarikan diri dari seorang penyihir yang bertekad untuk melenyapkan mereka sebelum mereka mendapatkan kekuatan untuk melawan.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/sf7P9AZyLC4ehgK1Ctb2iFCpRhl.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5f8091b9-6cbf-4aad-8cae-2c85979d6379%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5f8091b9-6cbf-4aad-8cae-2c85979d6379%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/5f8091b9-6cbf-4aad-8cae-2c85979d6379/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F5f8091b9-6cbf-4aad-8cae-2c85979d6379%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/oi4ph4eh0xqt",
-     "embedUrl": "https://www.mp4upload.com/embed-oi4ph4eh0xqt.html"
-    },
-    {
-     "serverName": "Server Default 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dwquZHhvHG4QzV1-tVcxJIZsT2eJJ7FS-D-xepPBbx1i_cNAgbWHskkEnVyguicqhWYNuQWvfWfTd9C8nDPohALzGPx4MXfbUGB0ksIQjJTni_jkaBfuPmhcWnLhaVzKvdeqj4",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwquZHhvHG4QzV1-tVcxJIZsT2eJJ7FS-D-xepPBbx1i_cNAgbWHskkEnVyguicqhWYNuQWvfWfTd9C8nDPohALzGPx4MXfbUGB0ksIQjJTni_jkaBfuPmhcWnLhaVzKvdeqj4"
-    }
-   ]
-  },
-  {
-   "number": 3,
-   "title": "Semua di Perahu yang Sama",
-   "duration": "23m",
-   "synopsis": "Ditemani oleh makhluk aneh, gadis-gadis itu berangkat mencari bijih untuk menempa senjata bagi diri mereka sendiri.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/hcQKlIxHOql86Lm9ZLEDvrweAqt.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F88f31c2b-822b-4efb-b79c-11454091d900%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F88f31c2b-822b-4efb-b79c-11454091d900%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/88f31c2b-822b-4efb-b79c-11454091d900/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F88f31c2b-822b-4efb-b79c-11454091d900%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/guywe0w8ka60",
-     "embedUrl": "https://www.mp4upload.com/embed-guywe0w8ka60.html"
-    }
-   ]
-  },
-  {
-   "number": 4,
-   "title": "Pertempuran kita",
-   "duration": "23m",
-   "synopsis": "Seorang pendekar pedang menyelamatkan gadis-gadis itu dari monster. Dia mengaku memiliki tujuan yang sama, tapi bisakah dia dipercaya?",
-   "thumbnail": "https://image.tmdb.org/t/p/original/2E24OLuDDsF7aFmSwyfrPxOJrQW.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00c3cde5-68ba-445d-86b7-93ab2e232498%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00c3cde5-68ba-445d-86b7-93ab2e232498%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/00c3cde5-68ba-445d-86b7-93ab2e232498/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F00c3cde5-68ba-445d-86b7-93ab2e232498%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/mayr87ec9ocj",
-     "embedUrl": "https://www.mp4upload.com/embed-mayr87ec9ocj.html"
-    }
-   ]
-  },
-  {
-   "number": 5,
-   "title": "Senjata Unik",
-   "duration": "23m",
-   "synopsis": "Gadis-gadis itu akhirnya mencapai mata air legendaris, namun ujian lain menanti mereka sebelum mereka dapat mengambil bijihnya.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/oAOVciwbO71PCbOrAN4cjUhkQsm.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f87f15d-57cb-4d0b-9f58-7de243f84bdc%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f87f15d-57cb-4d0b-9f58-7de243f84bdc%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/3f87f15d-57cb-4d0b-9f58-7de243f84bdc/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F3f87f15d-57cb-4d0b-9f58-7de243f84bdc%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/5rctn129mv9e",
-     "embedUrl": "https://www.mp4upload.com/embed-5rctn129mv9e.html"
-    },
-    {
-     "serverName": "Server Default 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dxbPWxrfc_woNFvfsGE-Siwk5uCyV7DDSJLSulfBPMM4FHTyT7JTt5nILwbkgsJ2WKaZ__ndu62yaW6-ImZf16zkp1eu4j1BfBqQDkkbUV_jaJXp_lHUF_Gnwz_yRBu2GYcyJU",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxbPWxrfc_woNFvfsGE-Siwk5uCyV7DDSJLSulfBPMM4FHTyT7JTt5nILwbkgsJ2WKaZ__ndu62yaW6-ImZf16zkp1eu4j1BfBqQDkkbUV_jaJXp_lHUF_Gnwz_yRBu2GYcyJU"
-    }
-   ]
-  },
-  {
-   "number": 6,
-   "title": "Dewa Rune",
-   "duration": "24m",
-   "synopsis": "Berbekal senjata baru, gadis-gadis itu berangkat lagi untuk menjadi Ksatria Sihir sejati.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/zfb9FsND6WtqTGAF4QdzAlw1Ul0.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4bc7b63a-6d38-4f0d-86d3-2cfa783d11ac%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4bc7b63a-6d38-4f0d-86d3-2cfa783d11ac%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/4bc7b63a-6d38-4f0d-86d3-2cfa783d11ac/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F4bc7b63a-6d38-4f0d-86d3-2cfa783d11ac%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/mz0GdWAF8",
-     "embedUrl": "https://player.abyssplayer.com/mz0GdWAF8"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/7d0fxifcb8zx",
-     "embedUrl": "https://www.mp4upload.com/embed-7d0fxifcb8zx.html"
-    },
-    {
-     "serverName": "Server Default 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dyz8NIvmmMAmN2ICUVH_wPOzr-0U9Y8Nnd4XoP1JElKwLZ5MA6fg8m4MIOmitsUCvaR-_h9-AnVIKBFqt5vUsy9RIzDx47y3sD9mmnwDbhtTKC5LzSC2pyXrkNlA4nsxbqeS37I",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyz8NIvmmMAmN2ICUVH_wPOzr-0U9Y8Nnd4XoP1JElKwLZ5MA6fg8m4MIOmitsUCvaR-_h9-AnVIKBFqt5vUsy9RIzDx47y3sD9mmnwDbhtTKC5LzSC2pyXrkNlA4nsxbqeS37I"
-    }
-   ]
-  },
-  {
-   "number": 7,
-   "title": "Sesuatu yang Lebih Berharga dari Cefiro",
-   "duration": "24m",
-   "synopsis": "Pencarian kuil Rune God kedua membawa gadis-gadis itu ke sebuah gunung di langit.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/oGLY1K1DXfjAp0qQvwS024eqZpJ.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a7b36d8-4241-49d6-bfd4-0148efe75ef4%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a7b36d8-4241-49d6-bfd4-0148efe75ef4%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/8a7b36d8-4241-49d6-bfd4-0148efe75ef4/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F8a7b36d8-4241-49d6-bfd4-0148efe75ef4%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/hFBleJtY5",
-     "embedUrl": "https://player.abyssplayer.com/hFBleJtY5"
-    },
-    {
-     "serverName": "Server Default 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dz0iHe_qkkvEryglvy6UTJiz79Zi_hb3gRjAHtWcC7d0GpvRXpvWFCHlB0mm7omm6-cbPkyJJB6r5SgGipDagzqJn8Tx7e6hI0QfvRi5gyubpnUgCH6CXtX-mvVA5i-ur7JIK6H",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz0iHe_qkkvEryglvy6UTJiz79Zi_hb3gRjAHtWcC7d0GpvRXpvWFCHlB0mm7omm6-cbPkyJJB6r5SgGipDagzqJn8Tx7e6hI0QfvRi5gyubpnUgCH6CXtX-mvVA5i-ur7JIK6H"
-    }
-   ]
-  },
-  {
-   "number": 8,
-   "title": "Ksatria Sihir Sejati",
-   "duration": "24m",
-   "synopsis": "Zagato mengirimkan pendekar pedang terkuat Cefiro untuk membunuh gadis-gadis dalam perjalanan mereka ke kuil terakhir.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/9ZW85NMil0nDzdaSRaFu6sy83hl.jpg",
-   "url": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b4010e9-72e8-41cb-8a7a-4115ed26d7e4%2Fplaylist.m3u8",
-   "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b4010e9-72e8-41cb-8a7a-4115ed26d7e4%2Fplaylist.m3u8",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] vz-cdaa3112-e48.b-cdn.net 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://vz-cdaa3112-e48.b-cdn.net/6b4010e9-72e8-41cb-8a7a-4115ed26d7e4/playlist.m3u8",
-     "embedUrl": "/api/proxy?url=https%3A%2F%2Fvz-cdaa3112-e48.b-cdn.net%2F6b4010e9-72e8-41cb-8a7a-4115ed26d7e4%2Fplaylist.m3u8"
-    },
-    {
-     "serverName": "[NontonAnime] player.abyssplayer.com 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://player.abyssplayer.com/W0F0ssN6_",
-     "embedUrl": "https://player.abyssplayer.com/W0F0ssN6_"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/idijpk62pcnf",
-     "embedUrl": "https://www.mp4upload.com/embed-idijpk62pcnf.html"
-    },
-    {
-     "serverName": "Server Default 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dy76qSvS02tN7CsNbetIBU5PtDoAUJR3FLu0NoOGDCnL8BEatFHgrW-dzdgkFAxh5ML8s-V1l-uOMZh5aD5hSSC6g4bLK2lrx33NNIOOoelLvUylNpbe6nRiknypWl4qtZwWHxB",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy76qSvS02tN7CsNbetIBU5PtDoAUJR3FLu0NoOGDCnL8BEatFHgrW-dzdgkFAxh5ML8s-V1l-uOMZh5aD5hSSC6g4bLK2lrx33NNIOOoelLvUylNpbe6nRiknypWl4qtZwWHxB"
-    }
-   ]
-  },
-  {
-   "number": 9,
-   "title": "9 Magic Knight Rayearth (2026) Episode 9 Subtitle Indonesia Sub December 2, 2026",
-   "duration": "24m",
-   "synopsis": "Magic Knight Rayearth (2026) — 9 Magic Knight Rayearth (2026) Episode 9 Subtitle Indonesia Sub December 2, 2026",
-   "thumbnail": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376203-4485-160268.jpg?resize=247,350",
-   "url": "https://www.mp4upload.com/embed-yd1ogwxudsju.html",
-   "embedUrl": "https://www.mp4upload.com/embed-yd1ogwxudsju.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/yd1ogwxudsju",
-     "embedUrl": "https://www.mp4upload.com/embed-yd1ogwxudsju.html"
-    }
-   ]
-  },
-  {
-   "number": 10,
-   "title": "New Episode Episode 10",
-   "duration": "24m",
-   "synopsis": "Magic Knight Rayearth (2026) — New Episode Episode 10",
-   "thumbnail": "https://a2.mp4upload.com/i/03184/efruoij4c5l6.jpg",
-   "url": "https://www.mp4upload.com/embed-efruoij4c5l6.html",
-   "embedUrl": "https://www.mp4upload.com/embed-efruoij4c5l6.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/efruoij4c5l6",
-     "embedUrl": "https://www.mp4upload.com/embed-efruoij4c5l6.html"
-    }
-   ]
-  }
- ]
+  ]
 }
