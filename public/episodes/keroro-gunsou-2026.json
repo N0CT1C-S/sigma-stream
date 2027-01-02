@@ -1,483 +1,120 @@
 {
   "id": "keroro-gunsou-2026",
   "title": "Keroro Gunsou☆ (2026)",
-  "total": 12,
+  "total": 13,
   "episodes": [
     {
-      "number": 1,
+      "number": 1.0,
       "title": "Keroro Gunsou☆ (2026) Episode 1 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Keroro Gunsou☆ (2026) — Keroro Gunsou☆ (2026) Episode 1 Subtitle Indonesia",
       "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/644/1610409.jpg",
-      "url": "https://pixeldrain.com/api/file/f3Q39g5C",
-      "embedUrl": "https://pixeldrain.com/api/file/f3Q39g5C",
-      "servers": [
-        {
-          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/f3Q39g5C",
-          "embedUrl": "https://pixeldrain.com/api/file/f3Q39g5C"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/UmxS5mib",
-          "embedUrl": "https://pixeldrain.com/api/file/UmxS5mib"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/My8Po7Bw",
-          "embedUrl": "https://pixeldrain.com/api/file/My8Po7Bw"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/eDPyxzAF",
-          "embedUrl": "https://pixeldrain.com/api/file/eDPyxzAF"
-        }
-      ]
+      "url": "",
+      "embedUrl": "",
+      "servers": []
     },
     {
-      "number": 2,
+      "number": 2.0,
       "title": "Keroro Gunsou☆ (2026) Episode 2 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Keroro Gunsou☆ (2026) — Keroro Gunsou☆ (2026) Episode 2 Subtitle Indonesia",
       "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/645/1613380.jpg",
-      "url": "https://pixeldrain.com/api/file/ZFLfd4v3",
-      "embedUrl": "https://pixeldrain.com/api/file/ZFLfd4v3",
-      "servers": [
-        {
-          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/ZFLfd4v3",
-          "embedUrl": "https://pixeldrain.com/api/file/ZFLfd4v3"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/J7xkW1NQ",
-          "embedUrl": "https://pixeldrain.com/api/file/J7xkW1NQ"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/TvT9bLhb",
-          "embedUrl": "https://pixeldrain.com/api/file/TvT9bLhb"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/55eqf9T2",
-          "embedUrl": "https://pixeldrain.com/api/file/55eqf9T2"
-        }
-      ]
+      "url": "",
+      "embedUrl": "",
+      "servers": []
     },
     {
-      "number": 3,
+      "number": 3.0,
       "title": "Keroro Gunsou☆ (2026) Episode 3 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Keroro Gunsou☆ (2026) — Keroro Gunsou☆ (2026) Episode 3 Subtitle Indonesia",
       "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/646/1616138.jpg",
-      "url": "https://pixeldrain.com/api/file/BUMy4KQ4",
-      "embedUrl": "https://pixeldrain.com/api/file/BUMy4KQ4",
-      "servers": [
-        {
-          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/BUMy4KQ4",
-          "embedUrl": "https://pixeldrain.com/api/file/BUMy4KQ4"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/CUoFRE9q",
-          "embedUrl": "https://pixeldrain.com/api/file/CUoFRE9q"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/m8FyyfSf",
-          "embedUrl": "https://pixeldrain.com/api/file/m8FyyfSf"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/m1uzbpvy",
-          "embedUrl": "https://pixeldrain.com/api/file/m1uzbpvy"
-        }
-      ]
+      "url": "",
+      "embedUrl": "",
+      "servers": []
     },
     {
-      "number": 4,
+      "number": 4.0,
       "title": "Keroro Gunsou☆ (2026) Episode 4 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Keroro Gunsou☆ (2026) — Keroro Gunsou☆ (2026) Episode 4 Subtitle Indonesia",
       "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/647/1618996.jpg",
-      "url": "https://pixeldrain.com/api/file/REUKFPVv",
-      "embedUrl": "https://pixeldrain.com/api/file/REUKFPVv",
-      "servers": [
-        {
-          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/REUKFPVv",
-          "embedUrl": "https://pixeldrain.com/api/file/REUKFPVv"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/dbGz6sDm",
-          "embedUrl": "https://pixeldrain.com/api/file/dbGz6sDm"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/wJxdorbh",
-          "embedUrl": "https://pixeldrain.com/api/file/wJxdorbh"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/SGHQxDvg",
-          "embedUrl": "https://pixeldrain.com/api/file/SGHQxDvg"
-        }
-      ]
+      "url": "",
+      "embedUrl": "",
+      "servers": []
     },
     {
-      "number": 5,
+      "number": 5.0,
       "title": "Keroro Gunsou☆ (2026) Episode 5 Subtitle Indonesia",
       "duration": "24m",
       "synopsis": "Keroro Gunsou☆ (2026) — Keroro Gunsou☆ (2026) Episode 5 Subtitle Indonesia",
       "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/648/1622161.jpg",
-      "url": "https://pixeldrain.com/api/file/DuXjZbcL",
-      "embedUrl": "https://pixeldrain.com/api/file/DuXjZbcL",
-      "servers": [
-        {
-          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/DuXjZbcL",
-          "embedUrl": "https://pixeldrain.com/api/file/DuXjZbcL"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/jiRGMQb2",
-          "embedUrl": "https://pixeldrain.com/api/file/jiRGMQb2"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/M5ru9sHH",
-          "embedUrl": "https://pixeldrain.com/api/file/M5ru9sHH"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/vRRHHzbL",
-          "embedUrl": "https://pixeldrain.com/api/file/vRRHHzbL"
-        }
-      ]
+      "url": "",
+      "embedUrl": "",
+      "servers": []
     },
     {
-      "number": 6,
+      "number": 6.0,
       "title": "6 Black Clover 2nd Season Episode 6 Subtitle Indonesia Sub November 7, 2026",
       "duration": "24m",
       "synopsis": "Keroro Gunsou☆ (2026) — 6 Black Clover 2nd Season Episode 6 Subtitle Indonesia Sub November 7, 2026",
       "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/650/1625453.jpg",
-      "url": "https://pixeldrain.com/api/file/reLEeok5",
-      "embedUrl": "https://pixeldrain.com/api/file/reLEeok5",
-      "servers": [
-        {
-          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/reLEeok5",
-          "embedUrl": "https://pixeldrain.com/api/file/reLEeok5"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/EzgkSjAw",
-          "embedUrl": "https://pixeldrain.com/api/file/EzgkSjAw"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/BPGR88Zd",
-          "embedUrl": "https://pixeldrain.com/api/file/BPGR88Zd"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/TbAsya4V",
-          "embedUrl": "https://pixeldrain.com/api/file/TbAsya4V"
-        }
-      ]
+      "url": "",
+      "embedUrl": "",
+      "servers": []
     },
     {
-      "number": 7,
+      "number": 7.0,
       "title": "7 Black Clover 2nd Season Episode 7 Subtitle Indonesia Sub November 14, 2026",
       "duration": "24m",
       "synopsis": "Keroro Gunsou☆ (2026) — 7 Black Clover 2nd Season Episode 7 Subtitle Indonesia Sub November 14, 2026",
       "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/651/1628508.jpg",
-      "url": "https://pixeldrain.com/api/file/JPc3q4kJ",
-      "embedUrl": "https://pixeldrain.com/api/file/JPc3q4kJ",
-      "servers": [
-        {
-          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/JPc3q4kJ",
-          "embedUrl": "https://pixeldrain.com/api/file/JPc3q4kJ"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/g3LaLr9R",
-          "embedUrl": "https://pixeldrain.com/api/file/g3LaLr9R"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/X5MvP2Fk",
-          "embedUrl": "https://pixeldrain.com/api/file/X5MvP2Fk"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/C5Zd16aS",
-          "embedUrl": "https://pixeldrain.com/api/file/C5Zd16aS"
-        }
-      ]
+      "url": "",
+      "embedUrl": "",
+      "servers": []
     },
     {
-      "number": 8,
+      "number": 8.0,
       "title": "8 Black Clover 2nd Season Episode 8 Subtitle Indonesia Sub November 21, 2026",
       "duration": "24m",
       "synopsis": "Keroro Gunsou☆ (2026) — 8 Black Clover 2nd Season Episode 8 Subtitle Indonesia Sub November 21, 2026",
       "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/652/1631583.jpg",
-      "url": "https://pixeldrain.com/api/file/jMhTvMsH",
-      "embedUrl": "https://pixeldrain.com/api/file/jMhTvMsH",
-      "servers": [
-        {
-          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/jMhTvMsH",
-          "embedUrl": "https://pixeldrain.com/api/file/jMhTvMsH"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/gzgK55KF",
-          "embedUrl": "https://pixeldrain.com/api/file/gzgK55KF"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/CdxDSyoN",
-          "embedUrl": "https://pixeldrain.com/api/file/CdxDSyoN"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/Zee92zrK",
-          "embedUrl": "https://pixeldrain.com/api/file/Zee92zrK"
-        }
-      ]
+      "url": "",
+      "embedUrl": "",
+      "servers": []
     },
     {
-      "number": 9,
+      "number": 9.0,
       "title": "9 Black Clover 2nd Season Episode 9 Subtitle Indonesia Sub November 22, 2026",
       "duration": "24m",
       "synopsis": "Keroro Gunsou☆ (2026) — 9 Black Clover 2nd Season Episode 9 Subtitle Indonesia Sub November 22, 2026",
       "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/653/1634589.jpg",
-      "url": "https://pixeldrain.com/api/file/qfTD89na",
-      "embedUrl": "https://pixeldrain.com/api/file/qfTD89na",
-      "servers": [
-        {
-          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/qfTD89na",
-          "embedUrl": "https://pixeldrain.com/api/file/qfTD89na"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/r8Gz6c9g",
-          "embedUrl": "https://pixeldrain.com/api/file/r8Gz6c9g"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/xJCMSesc",
-          "embedUrl": "https://pixeldrain.com/api/file/xJCMSesc"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/qRy1S7uP",
-          "embedUrl": "https://pixeldrain.com/api/file/qRy1S7uP"
-        }
-      ]
+      "url": "",
+      "embedUrl": "",
+      "servers": []
     },
     {
-      "number": 10,
+      "number": 10.0,
       "title": "10 Black Clover 2nd Season Episode 10 Subtitle Indonesia Sub December 5, 2026",
       "duration": "24m",
       "synopsis": "Keroro Gunsou☆ (2026) — 10 Black Clover 2nd Season Episode 10 Subtitle Indonesia Sub December 5, 2026",
       "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/655/1639492.jpg",
-      "url": "https://pixeldrain.com/api/file/WTKDhbjB",
-      "embedUrl": "https://pixeldrain.com/api/file/WTKDhbjB",
-      "servers": [
-        {
-          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/WTKDhbjB",
-          "embedUrl": "https://pixeldrain.com/api/file/WTKDhbjB"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/ZXeYCopK",
-          "embedUrl": "https://pixeldrain.com/api/file/ZXeYCopK"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/btC5YH9B",
-          "embedUrl": "https://pixeldrain.com/api/file/btC5YH9B"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/rTvEYTjf",
-          "embedUrl": "https://pixeldrain.com/api/file/rTvEYTjf"
-        }
-      ]
+      "url": "",
+      "embedUrl": "",
+      "servers": []
     },
     {
-      "number": 11,
+      "number": 11.0,
       "title": "11 Black Clover 2nd Season Episode 11 Subtitle Indonesia Sub December 12, 2026",
       "duration": "24m",
       "synopsis": "Keroro Gunsou☆ (2026) — 11 Black Clover 2nd Season Episode 11 Subtitle Indonesia Sub December 12, 2026",
       "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/657/1643883.jpg",
-      "url": "https://pixeldrain.com/api/file/jY6yVQti",
-      "embedUrl": "https://pixeldrain.com/api/file/jY6yVQti",
-      "servers": [
-        {
-          "serverName": "[Alqanime] Pixeldrain 1080p FHD",
-          "quality": "1080p FHD",
-          "label": "1080p FHD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/jY6yVQti",
-          "embedUrl": "https://pixeldrain.com/api/file/jY6yVQti"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 720p HD",
-          "quality": "720p HD",
-          "label": "720p HD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/LWsWHz1g",
-          "embedUrl": "https://pixeldrain.com/api/file/LWsWHz1g"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 480p SD",
-          "quality": "480p SD",
-          "label": "480p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/VnKDZi7k",
-          "embedUrl": "https://pixeldrain.com/api/file/VnKDZi7k"
-        },
-        {
-          "serverName": "[Alqanime] Pixeldrain 360p SD",
-          "quality": "360p SD",
-          "label": "360p SD",
-          "bitrate": "",
-          "url": "https://pixeldrain.com/api/file/F24BUzUA",
-          "embedUrl": "https://pixeldrain.com/api/file/F24BUzUA"
-        }
-      ]
+      "url": "",
+      "embedUrl": "",
+      "servers": []
     },
     {
-      "number": 12,
+      "number": 12.0,
       "title": "12 Black Clover 2nd Season Episode 12 Subtitle Indonesia Sub December 19, 2026",
       "duration": "24m",
       "synopsis": "Keroro Gunsou☆ (2026) — 12 Black Clover 2nd Season Episode 12 Subtitle Indonesia Sub December 19, 2026",
@@ -490,6 +127,23 @@
           "quality": "720p HD",
           "url": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF",
           "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF"
+        }
+      ]
+    },
+    {
+      "number": 13.0,
+      "title": "13 Black Clover 2nd Season Episode 13 Subtitle Indonesia Sub December 26, 2026",
+      "duration": "24m",
+      "synopsis": "Keroro Gunsou☆ (2026) — 13 Black Clover 2nd Season Episode 13 Subtitle Indonesia Sub December 26, 2026",
+      "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216557-b72dAqbVEDO7.jpg",
+      "url": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv",
+      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv",
+      "servers": [
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv"
         }
       ]
     }

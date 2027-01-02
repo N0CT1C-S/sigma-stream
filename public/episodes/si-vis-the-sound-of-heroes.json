@@ -1,1235 +1,1067 @@
 {
- "id": "si-vis-the-sound-of-heroes",
- "title": "SI-VIS: The Sound of Heroes",
- "total": 24,
- "episodes": [
-  {
-   "number": 1,
-   "title": "Kota Fatamorgana",
-   "duration": "24m",
-   "synopsis": "Minami Kyoya bercita-cita untuk bergabung dengan SI-VIS, sebuah grup musik. Namun dia terjebak dalam kekuatan misterius, Mirage.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/pcdaaPAyiuezmCkrGracjiLvKy1.jpg",
-   "url": "https://www.mp4upload.com/embed-rgftptjeblyo.html",
-   "embedUrl": "https://www.mp4upload.com/embed-rgftptjeblyo.html",
-   "servers": [
+  "id": "si-vis-the-sound-of-heroes",
+  "title": "SI-VIS: The Sound of Heroes",
+  "total": 24,
+  "episodes": [
     {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/a356-1759665040426.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/a356-1759665040426.mp4"
+      "number": 1.0,
+      "title": "Kota Fatamorgana",
+      "duration": "24m",
+      "synopsis": "Minami Kyoya bercita-cita untuk bergabung dengan SI-VIS, sebuah grup musik. Namun dia terjebak dalam kekuatan misterius, Mirage.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/pcdaaPAyiuezmCkrGracjiLvKy1.jpg",
+      "url": "https://www.mp4upload.com/embed-rgftptjeblyo.html",
+      "embedUrl": "https://www.mp4upload.com/embed-rgftptjeblyo.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/a356-1759665040426.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/a356-1759665040426.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyDjtWtsQ3iYMU8bBn7Bv_tinfvCw6ZQPM7B_xk0I_8T8TLIhriXYf9hOAwEYUPTUOhTyn_OgjVlsuv_hkqCxB7wDIDKDhZm3FMbDVVLcsd3-F2bYbGo7l3nO0RBBoOYTbovbE",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyDjtWtsQ3iYMU8bBn7Bv_tinfvCw6ZQPM7B_xk0I_8T8TLIhriXYf9hOAwEYUPTUOhTyn_OgjVlsuv_hkqCxB7wDIDKDhZm3FMbDVVLcsd3-F2bYbGo7l3nO0RBBoOYTbovbE",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
     },
     {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dyDjtWtsQ3iYMU8bBn7Bv_tinfvCw6ZQPM7B_xk0I_8T8TLIhriXYf9hOAwEYUPTUOhTyn_OgjVlsuv_hkqCxB7wDIDKDhZm3FMbDVVLcsd3-F2bYbGo7l3nO0RBBoOYTbovbE",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyDjtWtsQ3iYMU8bBn7Bv_tinfvCw6ZQPM7B_xk0I_8T8TLIhriXYf9hOAwEYUPTUOhTyn_OgjVlsuv_hkqCxB7wDIDKDhZm3FMbDVVLcsd3-F2bYbGo7l3nO0RBBoOYTbovbE"
+      "number": 2.0,
+      "title": "Bintang yang Dimakan Sepenuhnya",
+      "duration": "24m",
+      "synopsis": "Yosuke tewas dalam pertempuran dengan Mirage, dan Kyoya hancur. Soji menyuruhnya kembali ke kampung halamannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/lbraPv7NKGTryozZYOheV6UecUQ.jpg",
+      "url": "https://www.mp4upload.com/embed-0ubiil1v1qmg.html",
+      "embedUrl": "https://www.mp4upload.com/embed-0ubiil1v1qmg.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/f2f9-1760279403605.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/f2f9-1760279403605.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dx15N8J8B6njqdDuhy4LfmVndQVNpgbFhbg8PVvxtwqWiFTEYqjkgfMM20LCT7Iu57aKa0ExjM8KKuzNJQNwDEefS8Oif9LAdtF-gaPtQ-fzcjjLsj7dUW3_A98pYGddcVcXTmv",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx15N8J8B6njqdDuhy4LfmVndQVNpgbFhbg8PVvxtwqWiFTEYqjkgfMM20LCT7Iu57aKa0ExjM8KKuzNJQNwDEefS8Oif9LAdtF-gaPtQ-fzcjjLsj7dUW3_A98pYGddcVcXTmv",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 3.0,
+      "title": "Selamat datang di Surga Neraka",
+      "duration": "24m",
+      "synopsis": "Kyoya berjuang untuk mencapai level anggota lainnya. Saat panggung debutnya akan dimulai, Mirage muncul.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/7kt3I6qeAjSnkz1OHOzPHD2SLsa.jpg",
+      "url": "https://www.mp4upload.com/embed-shhkokchkn33.html",
+      "embedUrl": "https://www.mp4upload.com/embed-shhkokchkn33.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/4ce0-1760858870217.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/4ce0-1760858870217.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        }
+      ]
+    },
+    {
+      "number": 4.0,
+      "title": "Tim Baru dengan Jalan Berbatu di Depan",
+      "duration": "24m",
+      "synopsis": "Terlepas dari segalanya, Kyoya menjalani kehidupan sekolah yang memuaskan. Suatu hari, Rui mendekati Kyoya dengan permohonan putus asa.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/5XQSNnEM5GjLOGihcwSPdRhTnMg.jpg",
+      "url": "https://www.mp4upload.com/embed-vfqqigjuav5r.html",
+      "embedUrl": "https://www.mp4upload.com/embed-vfqqigjuav5r.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/98a0-1761469796845.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/98a0-1761469796845.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxPQEb2QHvdpxnxzQTYKo8Kw_7ximJwfYpQMytcCc2wiRHswbA6OtRSlhEFMDl-omI-bDAI0oj33vFgHMJx5DNdGsmASdRpUh-wrqbibbojcSruF6DXJ8GpXYFL3J0NNEzweHpW",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxPQEb2QHvdpxnxzQTYKo8Kw_7ximJwfYpQMytcCc2wiRHswbA6OtRSlhEFMDl-omI-bDAI0oj33vFgHMJx5DNdGsmASdRpUh-wrqbibbojcSruF6DXJ8GpXYFL3J0NNEzweHpW",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 5.0,
+      "title": "Hari Ketika Lima Menjadi Satu",
+      "duration": "24m",
+      "synopsis": "Perkemahan SI-VIS awalnya canggung, namun akhirnya, mereka mulai terbuka. Lalu, Siren memberi mereka tantangan.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/32bmi9tkHTsBi9ZfyAqj9czglZe.jpg",
+      "url": "https://www.mp4upload.com/embed-4ov2bdp9b52s.html",
+      "embedUrl": "https://www.mp4upload.com/embed-4ov2bdp9b52s.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/296b-1762064641185.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/296b-1762064641185.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwOYvsiATqB4Gk6sRaBiXBlaDIscb8wCvM86rvnJl21hvJtUrAsv1TUjMxYRSgg6g6Ks0DeyzIfXSXevSCf5Q1QCnc9tiWz___Fes5X449rm_lFXk3RBmvtFzwqcv-nun4rwFGv",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwOYvsiATqB4Gk6sRaBiXBlaDIscb8wCvM86rvnJl21hvJtUrAsv1TUjMxYRSgg6g6Ks0DeyzIfXSXevSCf5Q1QCnc9tiWz___Fes5X449rm_lFXk3RBmvtFzwqcv-nun4rwFGv",
+          "bitrate": "",
+          "label": "720p HD"
+        }
+      ]
+    },
+    {
+      "number": 6.0,
+      "title": "Memegang Lagu Ini dan Keberanian di Hatiku",
+      "duration": "24m",
+      "synopsis": "SI-VIS berencana untuk melawan Mirage dalam skala yang belum pernah terjadi sebelumnya dengan konser perilisan album baru.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/dTwEUOY4WnWFFo7KaUQ91eISfNX.jpg",
+      "url": "https://www.mp4upload.com/embed-i81qfylbx95e.html",
+      "embedUrl": "https://www.mp4upload.com/embed-i81qfylbx95e.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/0ea7-1762669124927.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/0ea7-1762669124927.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dw4Hh9kz0SbyqusNrYTb0eeBC5_UK5myS04_Mw185_XKBRdtgBiNV_R9cfUH5yx0Lsr_uGfaHUFMf9XnB5XEberAkTY7JAxrbFSMv395pqHXOpNUj00j96zLc_pgu0zOwspUyE",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw4Hh9kz0SbyqusNrYTb0eeBC5_UK5myS04_Mw185_XKBRdtgBiNV_R9cfUH5yx0Lsr_uGfaHUFMf9XnB5XEberAkTY7JAxrbFSMv395pqHXOpNUj00j96zLc_pgu0zOwspUyE",
+          "bitrate": "",
+          "label": "720p HD"
+        }
+      ]
+    },
+    {
+      "number": 7.0,
+      "title": "Pertemuan Irasional",
+      "duration": "24m",
+      "synopsis": "Kyoya mengundang Nagi ke festival sekolah saat berkencan. Lalu, kita mengetahui tentang adik laki-laki June.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/rfq440Bp29QfJfoqx6wtv8Gfsde.jpg",
+      "url": "https://www.mp4upload.com/embed-pkzcrdt33t15.html",
+      "embedUrl": "https://www.mp4upload.com/embed-pkzcrdt33t15.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/aed3-1763273949012.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/aed3-1763273949012.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwyu10dtL2ViLPzuGFoD4TAxQTBDz0l6-PHE3Ll6zCWwReqbyf0BU3-bgDfcRIHqUj7BvILS87VYWC3kALx0TBU5OBR0rzktoI1qV4xqWApP_Imrdeei6B5OBhIXux6FjXuacWv",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwyu10dtL2ViLPzuGFoD4TAxQTBDz0l6-PHE3Ll6zCWwReqbyf0BU3-bgDfcRIHqUj7BvILS87VYWC3kALx0TBU5OBR0rzktoI1qV4xqWApP_Imrdeei6B5OBhIXux6FjXuacWv",
+          "bitrate": "",
+          "label": "720p HD"
+        }
+      ]
+    },
+    {
+      "number": 8.0,
+      "title": "Terang dan Gelap Setelah Festival",
+      "duration": "24m",
+      "synopsis": "Kyoya, μ, dan Soji bersaing memperebutkan poin di festival tersebut. Tergerak oleh suara June, Krios mempertanyakan tindakannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/p6o91qRbndivEvwBD7vGMKHHnMV.jpg",
+      "url": "https://www.mp4upload.com/embed-0ovoirjd5n44.html",
+      "embedUrl": "https://www.mp4upload.com/embed-0ovoirjd5n44.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/9589-1763878068279.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/9589-1763878068279.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyxK4PbxClrbYrEgxFX5ttuATLji0DGGCrBuFsAt8f3AYTeUuK0hP3ImQKE80cnJhqmBPwqzU4NYdKK5T08vjkJ1tVHoNt9kZsub-8SgiC9e6MXd84f5d-fnSLILDnmYCz3IMw",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyxK4PbxClrbYrEgxFX5ttuATLji0DGGCrBuFsAt8f3AYTeUuK0hP3ImQKE80cnJhqmBPwqzU4NYdKK5T08vjkJ1tVHoNt9kZsub-8SgiC9e6MXd84f5d-fnSLILDnmYCz3IMw",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 9.0,
+      "title": "Aku Ingin Melihat Senyuman Lembutmu Lagi",
+      "duration": "24m",
+      "synopsis": "Mirage telah muncul di Akademi Saegusa! Namun saat mengetahui identitas XENOS, June diliputi kebencian.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/pEtZiznbaetHGkJJEHEBeayi2O6.jpg",
+      "url": "https://www.mp4upload.com/embed-4fboqc8ivvdv.html",
+      "embedUrl": "https://www.mp4upload.com/embed-4fboqc8ivvdv.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/5ff5-1764501811072.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/5ff5-1764501811072.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxJ2C5CtlLRcTVR3PrO1chL5u6rn32l5_TjBM8lT6p7_JMslTlQwf3xdpAZWZ7CeAE-bSbOMFqkle-oRB2YtDzFwDHjSRJpcfXnuX6f8QlGtCl1uDJ9WwUWaBI-0bMojjugBDo",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxJ2C5CtlLRcTVR3PrO1chL5u6rn32l5_TjBM8lT6p7_JMslTlQwf3xdpAZWZ7CeAE-bSbOMFqkle-oRB2YtDzFwDHjSRJpcfXnuX6f8QlGtCl1uDJ9WwUWaBI-0bMojjugBDo",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 10.0,
+      "title": "SI-VIS Keenam",
+      "duration": "24m",
+      "synopsis": "Rui mulai melatih Nagi, tapi Kyoya kesal saat mengetahui Nagi dijadwalkan menjadi anggota SI-VIS baru.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/nppOvBqK5T7PHjiD62KRGMbrX40.jpg",
+      "url": "https://www.mp4upload.com/embed-e3uapr7dgby9.html",
+      "embedUrl": "https://www.mp4upload.com/embed-e3uapr7dgby9.html",
+      "servers": [
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/30fb-1765096815834.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/30fb-1765096815834.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        }
+      ]
+    },
+    {
+      "number": 11.0,
+      "title": "Seorang Diva dan Ksatria",
+      "duration": "24m",
+      "synopsis": "SI-VIS pergi berlibur ke pulau milik Seina. Di sana, Kyoya menemukan teks yang mengingatkannya pada Yosuke.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/iHzgC5bE0VLEOQIqNfBDXbzh68K.jpg",
+      "url": "https://www.mp4upload.com/embed-3srvpnx2p2mh.html",
+      "embedUrl": "https://www.mp4upload.com/embed-3srvpnx2p2mh.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/3srvpnx2p2mh",
+          "embedUrl": "https://www.mp4upload.com/embed-3srvpnx2p2mh.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/eoe3wodt10ub",
+          "embedUrl": "https://www.mp4upload.com/embed-eoe3wodt10ub.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/e6t372dc52yp",
+          "embedUrl": "https://www.mp4upload.com/embed-e6t372dc52yp.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/urpwpem9np1i",
+          "embedUrl": "https://www.mp4upload.com/embed-urpwpem9np1i.html",
+          "bitrate": "",
+          "label": "360p SD"
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/be5f-1765822623290.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/be5f-1765822623290.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        }
+      ]
+    },
+    {
+      "number": 12.0,
+      "title": "Keputusasaan Terakhir yang Tersisa",
+      "duration": "24m",
+      "synopsis": "Mirage muncul di kampung halaman Kyoya, dan serangan Lukos membuat SI-VIS terpojok.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/eRQoiv4wEIAKh3edkbG3bOls14P.jpg",
+      "url": "https://www.mp4upload.com/embed-4bavqgzhc73v.html",
+      "embedUrl": "https://www.mp4upload.com/embed-4bavqgzhc73v.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/4bavqgzhc73v",
+          "embedUrl": "https://www.mp4upload.com/embed-4bavqgzhc73v.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/w743hxan8q7l",
+          "embedUrl": "https://www.mp4upload.com/embed-w743hxan8q7l.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/o9qfw5y3bvwb",
+          "embedUrl": "https://www.mp4upload.com/embed-o9qfw5y3bvwb.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/4o26ob49jn4f",
+          "embedUrl": "https://www.mp4upload.com/embed-4o26ob49jn4f.html",
+          "bitrate": "",
+          "label": "360p SD"
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/f5e2-1766297446116.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/f5e2-1766297446116.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dznMF3diZzLedLcHTeWWZBs3vPLl8HBMnvoU5pvJKimpFDvcix5h8RZJhU-NF1O6yZd7G_2aP_LcrRE-Vrj4qU06OTRXiHEGvrrKdJIs5I97WpCwwK5wX8tDaRgazLduy-BnJv_",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dznMF3diZzLedLcHTeWWZBs3vPLl8HBMnvoU5pvJKimpFDvcix5h8RZJhU-NF1O6yZd7G_2aP_LcrRE-Vrj4qU06OTRXiHEGvrrKdJIs5I97WpCwwK5wX8tDaRgazLduy-BnJv_",
+          "bitrate": "",
+          "label": "720p HD"
+        }
+      ]
+    },
+    {
+      "number": 13.0,
+      "title": "Kekecewaan dan Tekad",
+      "duration": "24m",
+      "synopsis": "SI-VIS mulai berlatih selama Sirene tidak ada. Sementara itu, sesosok misterius mengawasi dari jauh.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/t684Fus9ttB606inHcgQetwZVh.jpg",
+      "url": "https://www.mp4upload.com/embed-7qay3fpvw4ze.html",
+      "embedUrl": "https://www.mp4upload.com/embed-7qay3fpvw4ze.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/7qay3fpvw4ze",
+          "embedUrl": "https://www.mp4upload.com/embed-7qay3fpvw4ze.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/a51w4uht9mur",
+          "embedUrl": "https://www.mp4upload.com/embed-a51w4uht9mur.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/lfzbrhx0856t",
+          "embedUrl": "https://www.mp4upload.com/embed-lfzbrhx0856t.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/o8gla8nd3cw2",
+          "embedUrl": "https://www.mp4upload.com/embed-o8gla8nd3cw2.html",
+          "label": "360p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/4afb-1767508043764.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/4afb-1767508043764.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dw8sjLm_QBD0x0Ss20GqzRsjlb1mvAIWcIz_eHJLWa7QZkPlTuO82D1O3TZZT92-9ldrh0QpehA9-rLSC1hCdzTyettNn5nVUakJIzNN0XMnqmpEa_x3q3lkX3dS_kT4dpToa0",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw8sjLm_QBD0x0Ss20GqzRsjlb1mvAIWcIz_eHJLWa7QZkPlTuO82D1O3TZZT92-9ldrh0QpehA9-rLSC1hCdzTyettNn5nVUakJIzNN0XMnqmpEa_x3q3lkX3dS_kT4dpToa0",
+          "bitrate": "",
+          "label": "720p HD"
+        }
+      ]
+    },
+    {
+      "number": 14.0,
+      "title": "Hidup Kembali, Temanku",
+      "duration": "24m",
+      "synopsis": "Soji mengunjungi Kyoya di kampung halamannya untuk membawanya kembali. Sementara itu, Krios bersemangat untuk membalaskan dendam Lukos.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/h535VccOmtRBdhK26eOwtepBpa.jpg",
+      "url": "https://www.mp4upload.com/embed-zjhydy7uoq6b.html",
+      "embedUrl": "https://www.mp4upload.com/embed-zjhydy7uoq6b.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/zjhydy7uoq6b",
+          "embedUrl": "https://www.mp4upload.com/embed-zjhydy7uoq6b.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/jq7gaktpoqjp",
+          "embedUrl": "https://www.mp4upload.com/embed-jq7gaktpoqjp.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/vzdhin1ew1sk",
+          "embedUrl": "https://www.mp4upload.com/embed-vzdhin1ew1sk.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/9cndpdxcuffg",
+          "embedUrl": "https://www.mp4upload.com/embed-9cndpdxcuffg.html",
+          "label": "360p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/3f75-1768126326105.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/3f75-1768126326105.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        }
+      ]
+    },
+    {
+      "number": 15.0,
+      "title": "Karena saya SI-VIS",
+      "duration": "24m",
+      "synopsis": "Mirage tiba-tiba muncul di Tokyo. Tanpa Kyoya dan Soji, SI-VIS melakukan serangan balik dengan konser gerilya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/7lWNW08qaoet0Lk1aaQI1Mg8K4Q.jpg",
+      "url": "https://www.mp4upload.com/embed-f48h1euujfy7.html",
+      "embedUrl": "https://www.mp4upload.com/embed-f48h1euujfy7.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/f48h1euujfy7",
+          "embedUrl": "https://www.mp4upload.com/embed-f48h1euujfy7.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/9q8ucj53ygux",
+          "embedUrl": "https://www.mp4upload.com/embed-9q8ucj53ygux.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/zdq7m81hbtth",
+          "embedUrl": "https://www.mp4upload.com/embed-zdq7m81hbtth.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/dpqt5sna1qh7",
+          "embedUrl": "https://www.mp4upload.com/embed-dpqt5sna1qh7.html",
+          "label": "360p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/0139-1769322945311.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/0139-1769322945311.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxtG-HZoZEsO5lSUrsXKmeHBVwbKn2pwA7CxFZ6DUSQKLsghOoQ83Qdixrbe58z1z1vvP1V9kbXkHmiXSycYxEvWLmGLm5twCEgnJoYbRlCGi9BhqWvAxpOdArh4uWFEO7tTKuK",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxtG-HZoZEsO5lSUrsXKmeHBVwbKn2pwA7CxFZ6DUSQKLsghOoQ83Qdixrbe58z1z1vvP1V9kbXkHmiXSycYxEvWLmGLm5twCEgnJoYbRlCGi9BhqWvAxpOdArh4uWFEO7tTKuK",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 16.0,
+      "title": "Selamat datang di Labirin",
+      "duration": "24m",
+      "synopsis": "Kyoya mencoba membantu Siren, dan Nagi berlatih keras untuk maju. Kemudian, rahasia mengejutkan terungkap di Harmonia.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/1pOn3wNyh5h0xHHRX8h6hrALX6U.jpg",
+      "url": "https://www.mp4upload.com/embed-4qnanyz29b2j.html",
+      "embedUrl": "https://www.mp4upload.com/embed-4qnanyz29b2j.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/4qnanyz29b2j",
+          "embedUrl": "https://www.mp4upload.com/embed-4qnanyz29b2j.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/vw004g72nc6y",
+          "embedUrl": "https://www.mp4upload.com/embed-vw004g72nc6y.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/7qcvbuntp8t8",
+          "embedUrl": "https://www.mp4upload.com/embed-7qcvbuntp8t8.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/j7olg13vb8h9",
+          "embedUrl": "https://www.mp4upload.com/embed-j7olg13vb8h9.html",
+          "bitrate": "",
+          "label": "360p SD"
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/6d33-1769322737489.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/6d33-1769322737489.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxh4bb6tq-P8Tnp--m75s3j-6v_fnwrM7W26SHsF91EWjehpkhfJtGoA5qUWoH3HqP79PO6Ca06LdvlbNrcZVl4OkhHmm8feBJaXl6DoXEf22ywmIh5KCYD2DuhndhDMsIbMCW3",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxh4bb6tq-P8Tnp--m75s3j-6v_fnwrM7W26SHsF91EWjehpkhfJtGoA5qUWoH3HqP79PO6Ca06LdvlbNrcZVl4OkhHmm8feBJaXl6DoXEf22ywmIh5KCYD2DuhndhDMsIbMCW3",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 17.0,
+      "title": "Keinginan dan Lagu Akan Didengar",
+      "duration": "24m",
+      "synopsis": "Nagi dan μ terjebak dalam labirin misterius. Anggota SI-VIS yang terpisah berjuang keras satu sama lain.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/t0FaiSyflaF2IcAoH7TxA5jV9f3.jpg",
+      "url": "https://www.mp4upload.com/embed-rrbtm0grmt5h.html",
+      "embedUrl": "https://www.mp4upload.com/embed-rrbtm0grmt5h.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/xr62w8yrpz32",
+          "embedUrl": "https://www.mp4upload.com/embed-xr62w8yrpz32.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/bu3n0ycq824n",
+          "embedUrl": "https://www.mp4upload.com/embed-bu3n0ycq824n.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/tupllyuz44vf",
+          "embedUrl": "https://www.mp4upload.com/embed-tupllyuz44vf.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/rrbtm0grmt5h",
+          "embedUrl": "https://www.mp4upload.com/embed-rrbtm0grmt5h.html",
+          "label": "360p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/4163-1769926045065.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/4163-1769926045065.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dx91ZmVNj_BlxzbI8dMLtq02er7MFizJU1SfBo7P5S_IarEdQOLa4tWG_Ps5My3_sZE_XfomAbpE-cJrn6LTBJSTH8YBBohyntGQcSXdyl1D8Q-NupQgWTLJwcTWjuW-91LfIY",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx91ZmVNj_BlxzbI8dMLtq02er7MFizJU1SfBo7P5S_IarEdQOLa4tWG_Ps5My3_sZE_XfomAbpE-cJrn6LTBJSTH8YBBohyntGQcSXdyl1D8Q-NupQgWTLJwcTWjuW-91LfIY",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 18.0,
+      "title": "Membawa Keputusasaan ke Bumi, dan…",
+      "duration": "24m",
+      "synopsis": "Musuh paling tangguh, Apollo, dan SI-VIS memulai pertempuran yang akan menentukan nasib mereka.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/pytaz0METAb8mHPYeslhcXJjT93.jpg",
+      "url": "https://www.mp4upload.com/embed-3mionmf8p36o.html",
+      "embedUrl": "https://www.mp4upload.com/embed-3mionmf8p36o.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/x2j5jqusazsq",
+          "embedUrl": "https://www.mp4upload.com/embed-x2j5jqusazsq.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/uza701epj3lz",
+          "embedUrl": "https://www.mp4upload.com/embed-uza701epj3lz.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/pk8xoy3g0ojv",
+          "embedUrl": "https://www.mp4upload.com/embed-pk8xoy3g0ojv.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/3mionmf8p36o",
+          "embedUrl": "https://www.mp4upload.com/embed-3mionmf8p36o.html",
+          "label": "360p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/3337-1770538085203.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/3337-1770538085203.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dz9J9QNPGh_R8kvtl0PLa-oFunHAWuCvbEQplzPr0e7cSqFsQIjaNJJwbEDm0KRXNaP73DRyAP8_rHuoJBDiAeXrmW2byAu1J_3OKvVw-4mIZHBaJRT7PZcLwrE0E4jpSkV0SEw",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz9J9QNPGh_R8kvtl0PLa-oFunHAWuCvbEQplzPr0e7cSqFsQIjaNJJwbEDm0KRXNaP73DRyAP8_rHuoJBDiAeXrmW2byAu1J_3OKvVw-4mIZHBaJRT7PZcLwrE0E4jpSkV0SEw",
+          "bitrate": "",
+          "label": "720p HD"
+        }
+      ]
+    },
+    {
+      "number": 19.0,
+      "title": "Mempercepat Keruntuhan",
+      "duration": "24m",
+      "synopsis": "Di tengah kekacauan tersebut, SI-VIS mencoba berkumpul kembali. Sementara itu, perubahan besar sedang terjadi di dalam XENOS.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/pVpOrrLhJdH7fFXywzYxfabOVE1.jpg",
+      "url": "https://www.mp4upload.com/embed-0p07wqpeqypi.html",
+      "embedUrl": "https://www.mp4upload.com/embed-0p07wqpeqypi.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/hxxghunv9qd9",
+          "embedUrl": "https://www.mp4upload.com/embed-hxxghunv9qd9.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/o2kr6vwyoq86",
+          "embedUrl": "https://www.mp4upload.com/embed-o2kr6vwyoq86.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/csa5lmts4oev",
+          "embedUrl": "https://www.mp4upload.com/embed-csa5lmts4oev.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/0p07wqpeqypi",
+          "embedUrl": "https://www.mp4upload.com/embed-0p07wqpeqypi.html",
+          "label": "360p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/cf83-1771135946912.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/cf83-1771135946912.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyN1bITzXtuvmy77ugmvIDQdv4dDADO_gEqk4GqsUmMl0yGavtsAtQd0oywn45tplsOVqCdBNc7NIdp8wueIzthJQAOMtTvK7krtoXfeZAA8Y8YLbKgbiMGLAVmyi4UYbn7Ce0",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyN1bITzXtuvmy77ugmvIDQdv4dDADO_gEqk4GqsUmMl0yGavtsAtQd0oywn45tplsOVqCdBNc7NIdp8wueIzthJQAOMtTvK7krtoXfeZAA8Y8YLbKgbiMGLAVmyi4UYbn7Ce0",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 20.0,
+      "title": "Masa Depan Setelah Balas Dendam",
+      "duration": "24m",
+      "synopsis": "SI-VIS bersiap meninggalkan Bumi untuk mengambil Nagi kembali. Sementara itu, Nagi mengetahui tentang sang diva.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/8mj3Otg6RDENNCs1lcpS6Ka5vAU.jpg",
+      "url": "https://www.mp4upload.com/embed-ld7nh0p8q4i9.html",
+      "embedUrl": "https://www.mp4upload.com/embed-ld7nh0p8q4i9.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/z80vx1yv4jk5",
+          "embedUrl": "https://www.mp4upload.com/embed-z80vx1yv4jk5.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/cmkojn782eic",
+          "embedUrl": "https://www.mp4upload.com/embed-cmkojn782eic.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/oirc36nlzwsy",
+          "embedUrl": "https://www.mp4upload.com/embed-oirc36nlzwsy.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/ld7nh0p8q4i9",
+          "embedUrl": "https://www.mp4upload.com/embed-ld7nh0p8q4i9.html",
+          "label": "360p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/2d02-1771742356080.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/2d02-1771742356080.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dy5MMg5_rSVoTVi3-BaHAff7pwtXMB2AevAN9WWSw8N56ZzsLNgB50H5hAxNQ-uyUAm2WzXmQ69_srRlpFhPuUFASWO_v68p5GJeKYTtybfrecDwa189391tyTrzkduA4AGtio",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy5MMg5_rSVoTVi3-BaHAff7pwtXMB2AevAN9WWSw8N56ZzsLNgB50H5hAxNQ-uyUAm2WzXmQ69_srRlpFhPuUFASWO_v68p5GJeKYTtybfrecDwa189391tyTrzkduA4AGtio",
+          "bitrate": "",
+          "label": "720p HD"
+        }
+      ]
+    },
+    {
+      "number": 21.0,
+      "title": "Terkuat Karena Ketidaksempurnaan",
+      "duration": "24m",
+      "synopsis": "Samael menantang SI-VIS untuk bertarung memperebutkan Nagi dan beberapa Mirage di bumi.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/chA9xv4FghJ6PU09oMLRnKBWZXj.jpg",
+      "url": "https://www.mp4upload.com/embed-aiijw1bcdevr.html",
+      "embedUrl": "https://www.mp4upload.com/embed-aiijw1bcdevr.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/e87kx3ci6dku",
+          "embedUrl": "https://www.mp4upload.com/embed-e87kx3ci6dku.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/nsnzrc8peces",
+          "embedUrl": "https://www.mp4upload.com/embed-nsnzrc8peces.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/aiijw1bcdevr",
+          "embedUrl": "https://www.mp4upload.com/embed-aiijw1bcdevr.html",
+          "label": "360p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/3980-1772345355497.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/3980-1772345355497.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dy437t2WEXJEmpLZcPBmLqkLGv26Ctig9GykaNBo9m9LYz2bsKxne6PxEe6NyHBhwIbT2Ix3aDCbAaMaJXMBXoeezeORVABRh5qgOiYBnK1KQjQfPe_8py76ZSPyMkh_1eWL3wM",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy437t2WEXJEmpLZcPBmLqkLGv26Ctig9GykaNBo9m9LYz2bsKxne6PxEe6NyHBhwIbT2Ix3aDCbAaMaJXMBXoeezeORVABRh5qgOiYBnK1KQjQfPe_8py76ZSPyMkh_1eWL3wM",
+          "bitrate": "",
+          "label": "720p HD"
+        }
+      ]
+    },
+    {
+      "number": 22.0,
+      "title": "Seorang Diva di dalam Sangkar",
+      "duration": "24m",
+      "synopsis": "Apollo melancarkan serangan terakhir ke Bumi menggunakan Nagi. Kyoya berdiri untuk menyelamatkannya.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/8DO0xjXyoij2ssHgxWMUyH36UUx.jpg",
+      "url": "https://www.mp4upload.com/embed-pk42j30pn03m.html",
+      "embedUrl": "https://www.mp4upload.com/embed-pk42j30pn03m.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/jit14xt4x9l7",
+          "embedUrl": "https://www.mp4upload.com/embed-jit14xt4x9l7.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/9zxmlenn9tw2",
+          "embedUrl": "https://www.mp4upload.com/embed-9zxmlenn9tw2.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/367rmzwh7q6z",
+          "embedUrl": "https://www.mp4upload.com/embed-367rmzwh7q6z.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/pk42j30pn03m",
+          "embedUrl": "https://www.mp4upload.com/embed-pk42j30pn03m.html",
+          "label": "360p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/5902-1773557006600.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/5902-1773557006600.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyZaRb9QtjOt3JZawOTyDPorXc6Aj_tJVLXsspZYMjMt_i_XVhAoFwaqa3tU8xLsXLscQVdIUlantVi82GZVeexes-0DJT6kcUxQLApIgaEJuovTLx0r30-gZN5qKTR35wCK_4&origin=",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyZaRb9QtjOt3JZawOTyDPorXc6Aj_tJVLXsspZYMjMt_i_XVhAoFwaqa3tU8xLsXLscQVdIUlantVi82GZVeexes-0DJT6kcUxQLApIgaEJuovTLx0r30-gZN5qKTR35wCK_4&origin=",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 23.0,
+      "title": "Kembalinya Bintang Super yang Penuh Kemenangan",
+      "duration": "24m",
+      "synopsis": "SI-VIS menghadapi Kokytos di Mirage. Dengan kembalinya Siren, penampilan terbaik dalam sejarah SI-VIS dimulai!",
+      "thumbnail": "https://image.tmdb.org/t/p/original/5Wg4w2k75drHw46fGopAG6gBapw.jpg",
+      "url": "https://www.mp4upload.com/embed-qt26g5wu9wlg.html",
+      "embedUrl": "https://www.mp4upload.com/embed-qt26g5wu9wlg.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/882l7brgpf9e",
+          "embedUrl": "https://www.mp4upload.com/embed-882l7brgpf9e.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/5hfxzpjz1bis",
+          "embedUrl": "https://www.mp4upload.com/embed-5hfxzpjz1bis.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/bjr5zkzhzwxq",
+          "embedUrl": "https://www.mp4upload.com/embed-bjr5zkzhzwxq.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/qt26g5wu9wlg",
+          "embedUrl": "https://www.mp4upload.com/embed-qt26g5wu9wlg.html",
+          "bitrate": "",
+          "label": "360p SD"
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/9f63-1774157913753.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/9f63-1774157913753.mp4",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzvijJbcYkd-F4MTFcCHm-u9Uyupy9tFMI7DQcX2q88Cggk6-M3LODlsBkAv2LA50ge6nhqioacFNsqdoCUvvOlVqjoQ3VzckkiDxj7pOfDEn6jNVH4iz1UIFkLmQqMlW0UZXg&origin=",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzvijJbcYkd-F4MTFcCHm-u9Uyupy9tFMI7DQcX2q88Cggk6-M3LODlsBkAv2LA50ge6nhqioacFNsqdoCUvvOlVqjoQ3VzckkiDxj7pOfDEn6jNVH4iz1UIFkLmQqMlW0UZXg&origin=",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 24.0,
+      "title": "Grand Final Awal",
+      "duration": "24m",
+      "synopsis": "Konser langsung yang menentukan nasib Bumi akan dilanjutkan ke encore.",
+      "thumbnail": "https://image.tmdb.org/t/p/original/kHHQFFfcjnJRAJDlDLNqZMkjfKL.jpg",
+      "url": "https://www.mp4upload.com/embed-q5zk5h5l2kcl.html",
+      "embedUrl": "https://www.mp4upload.com/embed-q5zk5h5l2kcl.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/q5zk5h5l2kcl",
+          "embedUrl": "https://www.mp4upload.com/embed-q5zk5h5l2kcl.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/cn18nwqex4ch",
+          "embedUrl": "https://www.mp4upload.com/embed-cn18nwqex4ch.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/1lee7ggmk1dc",
+          "embedUrl": "https://www.mp4upload.com/embed-1lee7ggmk1dc.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/1wky2sdrqtc7",
+          "embedUrl": "https://www.mp4upload.com/embed-1wky2sdrqtc7.html",
+          "label": "360p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[NontonAnime] storage.animekita.org 720p HD",
+          "quality": "720p HD",
+          "url": "https://storage.animekita.org/ro/8d37-1774765423735.mp4",
+          "embedUrl": "https://storage.animekita.org/ro/8d37-1774765423735.mp4",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Samehadaku] Server 1 720p",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxqiHqOTPdnAI0ysMVrM0Y8ThOXHLNtfg1vK3ydjFB3gSlxZTLaFMIHO_4hUF0lYZ0v59B_mlfRVAd3E77hiXYwwqeBj4mf0WUhBvNdH9VzO6YbD3L2RVw4sMjpGyHWpv6AZMs2&origin=",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqiHqOTPdnAI0ysMVrM0Y8ThOXHLNtfg1vK3ydjFB3gSlxZTLaFMIHO_4hUF0lYZ0v59B_mlfRVAd3E77hiXYwwqeBj4mf0WUhBvNdH9VzO6YbD3L2RVw4sMjpGyHWpv6AZMs2&origin=",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
     }
-   ]
-  },
-  {
-   "number": 2,
-   "title": "Bintang yang Dimakan Sepenuhnya",
-   "duration": "24m",
-   "synopsis": "Yosuke tewas dalam pertempuran dengan Mirage, dan Kyoya hancur. Soji menyuruhnya kembali ke kampung halamannya.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/lbraPv7NKGTryozZYOheV6UecUQ.jpg",
-   "url": "https://www.mp4upload.com/embed-0ubiil1v1qmg.html",
-   "embedUrl": "https://www.mp4upload.com/embed-0ubiil1v1qmg.html",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/f2f9-1760279403605.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/f2f9-1760279403605.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dx15N8J8B6njqdDuhy4LfmVndQVNpgbFhbg8PVvxtwqWiFTEYqjkgfMM20LCT7Iu57aKa0ExjM8KKuzNJQNwDEefS8Oif9LAdtF-gaPtQ-fzcjjLsj7dUW3_A98pYGddcVcXTmv",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx15N8J8B6njqdDuhy4LfmVndQVNpgbFhbg8PVvxtwqWiFTEYqjkgfMM20LCT7Iu57aKa0ExjM8KKuzNJQNwDEefS8Oif9LAdtF-gaPtQ-fzcjjLsj7dUW3_A98pYGddcVcXTmv"
-    }
-   ]
-  },
-  {
-   "number": 3,
-   "title": "Selamat datang di Surga Neraka",
-   "duration": "24m",
-   "synopsis": "Kyoya berjuang untuk mencapai level anggota lainnya. Saat panggung debutnya akan dimulai, Mirage muncul.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/7kt3I6qeAjSnkz1OHOzPHD2SLsa.jpg",
-   "url": "https://www.mp4upload.com/embed-shhkokchkn33.html",
-   "embedUrl": "https://www.mp4upload.com/embed-shhkokchkn33.html",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/4ce0-1760858870217.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/4ce0-1760858870217.mp4"
-    }
-   ]
-  },
-  {
-   "number": 4,
-   "title": "Tim Baru dengan Jalan Berbatu di Depan",
-   "duration": "24m",
-   "synopsis": "Terlepas dari segalanya, Kyoya menjalani kehidupan sekolah yang memuaskan. Suatu hari, Rui mendekati Kyoya dengan permohonan putus asa.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/5XQSNnEM5GjLOGihcwSPdRhTnMg.jpg",
-   "url": "https://www.mp4upload.com/embed-vfqqigjuav5r.html",
-   "embedUrl": "https://www.mp4upload.com/embed-vfqqigjuav5r.html",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/98a0-1761469796845.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/98a0-1761469796845.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dxPQEb2QHvdpxnxzQTYKo8Kw_7ximJwfYpQMytcCc2wiRHswbA6OtRSlhEFMDl-omI-bDAI0oj33vFgHMJx5DNdGsmASdRpUh-wrqbibbojcSruF6DXJ8GpXYFL3J0NNEzweHpW",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxPQEb2QHvdpxnxzQTYKo8Kw_7ximJwfYpQMytcCc2wiRHswbA6OtRSlhEFMDl-omI-bDAI0oj33vFgHMJx5DNdGsmASdRpUh-wrqbibbojcSruF6DXJ8GpXYFL3J0NNEzweHpW"
-    }
-   ]
-  },
-  {
-   "number": 5,
-   "title": "Hari Ketika Lima Menjadi Satu",
-   "duration": "24m",
-   "synopsis": "Perkemahan SI-VIS awalnya canggung, namun akhirnya, mereka mulai terbuka. Lalu, Siren memberi mereka tantangan.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/32bmi9tkHTsBi9ZfyAqj9czglZe.jpg",
-   "url": "https://www.mp4upload.com/embed-4ov2bdp9b52s.html",
-   "embedUrl": "https://www.mp4upload.com/embed-4ov2bdp9b52s.html",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/296b-1762064641185.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/296b-1762064641185.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dwOYvsiATqB4Gk6sRaBiXBlaDIscb8wCvM86rvnJl21hvJtUrAsv1TUjMxYRSgg6g6Ks0DeyzIfXSXevSCf5Q1QCnc9tiWz___Fes5X449rm_lFXk3RBmvtFzwqcv-nun4rwFGv",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwOYvsiATqB4Gk6sRaBiXBlaDIscb8wCvM86rvnJl21hvJtUrAsv1TUjMxYRSgg6g6Ks0DeyzIfXSXevSCf5Q1QCnc9tiWz___Fes5X449rm_lFXk3RBmvtFzwqcv-nun4rwFGv"
-    }
-   ]
-  },
-  {
-   "number": 6,
-   "title": "Memegang Lagu Ini dan Keberanian di Hatiku",
-   "duration": "24m",
-   "synopsis": "SI-VIS berencana untuk melawan Mirage dalam skala yang belum pernah terjadi sebelumnya dengan konser perilisan album baru.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/dTwEUOY4WnWFFo7KaUQ91eISfNX.jpg",
-   "url": "https://www.mp4upload.com/embed-i81qfylbx95e.html",
-   "embedUrl": "https://www.mp4upload.com/embed-i81qfylbx95e.html",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/0ea7-1762669124927.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/0ea7-1762669124927.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dw4Hh9kz0SbyqusNrYTb0eeBC5_UK5myS04_Mw185_XKBRdtgBiNV_R9cfUH5yx0Lsr_uGfaHUFMf9XnB5XEberAkTY7JAxrbFSMv395pqHXOpNUj00j96zLc_pgu0zOwspUyE",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw4Hh9kz0SbyqusNrYTb0eeBC5_UK5myS04_Mw185_XKBRdtgBiNV_R9cfUH5yx0Lsr_uGfaHUFMf9XnB5XEberAkTY7JAxrbFSMv395pqHXOpNUj00j96zLc_pgu0zOwspUyE"
-    }
-   ]
-  },
-  {
-   "number": 7,
-   "title": "Pertemuan Irasional",
-   "duration": "24m",
-   "synopsis": "Kyoya mengundang Nagi ke festival sekolah saat berkencan. Lalu, kita mengetahui tentang adik laki-laki June.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/rfq440Bp29QfJfoqx6wtv8Gfsde.jpg",
-   "url": "https://www.mp4upload.com/embed-pkzcrdt33t15.html",
-   "embedUrl": "https://www.mp4upload.com/embed-pkzcrdt33t15.html",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/aed3-1763273949012.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/aed3-1763273949012.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dwyu10dtL2ViLPzuGFoD4TAxQTBDz0l6-PHE3Ll6zCWwReqbyf0BU3-bgDfcRIHqUj7BvILS87VYWC3kALx0TBU5OBR0rzktoI1qV4xqWApP_Imrdeei6B5OBhIXux6FjXuacWv",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwyu10dtL2ViLPzuGFoD4TAxQTBDz0l6-PHE3Ll6zCWwReqbyf0BU3-bgDfcRIHqUj7BvILS87VYWC3kALx0TBU5OBR0rzktoI1qV4xqWApP_Imrdeei6B5OBhIXux6FjXuacWv"
-    }
-   ]
-  },
-  {
-   "number": 8,
-   "title": "Terang dan Gelap Setelah Festival",
-   "duration": "24m",
-   "synopsis": "Kyoya, μ, dan Soji bersaing memperebutkan poin di festival tersebut. Tergerak oleh suara June, Krios mempertanyakan tindakannya.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/p6o91qRbndivEvwBD7vGMKHHnMV.jpg",
-   "url": "https://www.mp4upload.com/embed-0ovoirjd5n44.html",
-   "embedUrl": "https://www.mp4upload.com/embed-0ovoirjd5n44.html",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/9589-1763878068279.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/9589-1763878068279.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dyxK4PbxClrbYrEgxFX5ttuATLji0DGGCrBuFsAt8f3AYTeUuK0hP3ImQKE80cnJhqmBPwqzU4NYdKK5T08vjkJ1tVHoNt9kZsub-8SgiC9e6MXd84f5d-fnSLILDnmYCz3IMw",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyxK4PbxClrbYrEgxFX5ttuATLji0DGGCrBuFsAt8f3AYTeUuK0hP3ImQKE80cnJhqmBPwqzU4NYdKK5T08vjkJ1tVHoNt9kZsub-8SgiC9e6MXd84f5d-fnSLILDnmYCz3IMw"
-    }
-   ]
-  },
-  {
-   "number": 9,
-   "title": "Aku Ingin Melihat Senyuman Lembutmu Lagi",
-   "duration": "24m",
-   "synopsis": "Mirage telah muncul di Akademi Saegusa! Namun saat mengetahui identitas XENOS, June diliputi kebencian.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/pEtZiznbaetHGkJJEHEBeayi2O6.jpg",
-   "url": "https://www.mp4upload.com/embed-4fboqc8ivvdv.html",
-   "embedUrl": "https://www.mp4upload.com/embed-4fboqc8ivvdv.html",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/5ff5-1764501811072.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/5ff5-1764501811072.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dxJ2C5CtlLRcTVR3PrO1chL5u6rn32l5_TjBM8lT6p7_JMslTlQwf3xdpAZWZ7CeAE-bSbOMFqkle-oRB2YtDzFwDHjSRJpcfXnuX6f8QlGtCl1uDJ9WwUWaBI-0bMojjugBDo",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxJ2C5CtlLRcTVR3PrO1chL5u6rn32l5_TjBM8lT6p7_JMslTlQwf3xdpAZWZ7CeAE-bSbOMFqkle-oRB2YtDzFwDHjSRJpcfXnuX6f8QlGtCl1uDJ9WwUWaBI-0bMojjugBDo"
-    }
-   ]
-  },
-  {
-   "number": 10,
-   "title": "SI-VIS Keenam",
-   "duration": "24m",
-   "synopsis": "Rui mulai melatih Nagi, tapi Kyoya kesal saat mengetahui Nagi dijadwalkan menjadi anggota SI-VIS baru.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/nppOvBqK5T7PHjiD62KRGMbrX40.jpg",
-   "url": "https://www.mp4upload.com/embed-e3uapr7dgby9.html",
-   "embedUrl": "https://www.mp4upload.com/embed-e3uapr7dgby9.html",
-   "servers": [
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/30fb-1765096815834.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/30fb-1765096815834.mp4"
-    }
-   ]
-  },
-  {
-   "number": 11,
-   "title": "Seorang Diva dan Ksatria",
-   "duration": "24m",
-   "synopsis": "SI-VIS pergi berlibur ke pulau milik Seina. Di sana, Kyoya menemukan teks yang mengingatkannya pada Yosuke.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/iHzgC5bE0VLEOQIqNfBDXbzh68K.jpg",
-   "url": "https://www.mp4upload.com/embed-3srvpnx2p2mh.html",
-   "embedUrl": "https://www.mp4upload.com/embed-3srvpnx2p2mh.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/3srvpnx2p2mh",
-     "embedUrl": "https://www.mp4upload.com/embed-3srvpnx2p2mh.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/eoe3wodt10ub",
-     "embedUrl": "https://www.mp4upload.com/embed-eoe3wodt10ub.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/e6t372dc52yp",
-     "embedUrl": "https://www.mp4upload.com/embed-e6t372dc52yp.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/urpwpem9np1i",
-     "embedUrl": "https://www.mp4upload.com/embed-urpwpem9np1i.html"
-    },
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/be5f-1765822623290.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/be5f-1765822623290.mp4"
-    }
-   ]
-  },
-  {
-   "number": 12,
-   "title": "Keputusasaan Terakhir yang Tersisa",
-   "duration": "24m",
-   "synopsis": "Mirage muncul di kampung halaman Kyoya, dan serangan Lukos membuat SI-VIS terpojok.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/eRQoiv4wEIAKh3edkbG3bOls14P.jpg",
-   "url": "https://www.mp4upload.com/embed-4bavqgzhc73v.html",
-   "embedUrl": "https://www.mp4upload.com/embed-4bavqgzhc73v.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/4bavqgzhc73v",
-     "embedUrl": "https://www.mp4upload.com/embed-4bavqgzhc73v.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/w743hxan8q7l",
-     "embedUrl": "https://www.mp4upload.com/embed-w743hxan8q7l.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/o9qfw5y3bvwb",
-     "embedUrl": "https://www.mp4upload.com/embed-o9qfw5y3bvwb.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/4o26ob49jn4f",
-     "embedUrl": "https://www.mp4upload.com/embed-4o26ob49jn4f.html"
-    },
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/f5e2-1766297446116.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/f5e2-1766297446116.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dznMF3diZzLedLcHTeWWZBs3vPLl8HBMnvoU5pvJKimpFDvcix5h8RZJhU-NF1O6yZd7G_2aP_LcrRE-Vrj4qU06OTRXiHEGvrrKdJIs5I97WpCwwK5wX8tDaRgazLduy-BnJv_",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dznMF3diZzLedLcHTeWWZBs3vPLl8HBMnvoU5pvJKimpFDvcix5h8RZJhU-NF1O6yZd7G_2aP_LcrRE-Vrj4qU06OTRXiHEGvrrKdJIs5I97WpCwwK5wX8tDaRgazLduy-BnJv_"
-    }
-   ]
-  },
-  {
-   "number": 13,
-   "title": "Kekecewaan dan Tekad",
-   "duration": "24m",
-   "synopsis": "SI-VIS mulai berlatih selama Sirene tidak ada. Sementara itu, sesosok misterius mengawasi dari jauh.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/t684Fus9ttB606inHcgQetwZVh.jpg",
-   "url": "https://www.mp4upload.com/embed-7qay3fpvw4ze.html",
-   "embedUrl": "https://www.mp4upload.com/embed-7qay3fpvw4ze.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/7qay3fpvw4ze",
-     "embedUrl": "https://www.mp4upload.com/embed-7qay3fpvw4ze.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/a51w4uht9mur",
-     "embedUrl": "https://www.mp4upload.com/embed-a51w4uht9mur.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/lfzbrhx0856t",
-     "embedUrl": "https://www.mp4upload.com/embed-lfzbrhx0856t.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/o8gla8nd3cw2",
-     "embedUrl": "https://www.mp4upload.com/embed-o8gla8nd3cw2.html"
-    },
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/4afb-1767508043764.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/4afb-1767508043764.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dw8sjLm_QBD0x0Ss20GqzRsjlb1mvAIWcIz_eHJLWa7QZkPlTuO82D1O3TZZT92-9ldrh0QpehA9-rLSC1hCdzTyettNn5nVUakJIzNN0XMnqmpEa_x3q3lkX3dS_kT4dpToa0",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw8sjLm_QBD0x0Ss20GqzRsjlb1mvAIWcIz_eHJLWa7QZkPlTuO82D1O3TZZT92-9ldrh0QpehA9-rLSC1hCdzTyettNn5nVUakJIzNN0XMnqmpEa_x3q3lkX3dS_kT4dpToa0"
-    }
-   ]
-  },
-  {
-   "number": 14,
-   "title": "Hidup Kembali, Temanku",
-   "duration": "24m",
-   "synopsis": "Soji mengunjungi Kyoya di kampung halamannya untuk membawanya kembali. Sementara itu, Krios bersemangat untuk membalaskan dendam Lukos.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/h535VccOmtRBdhK26eOwtepBpa.jpg",
-   "url": "https://www.mp4upload.com/embed-zjhydy7uoq6b.html",
-   "embedUrl": "https://www.mp4upload.com/embed-zjhydy7uoq6b.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/zjhydy7uoq6b",
-     "embedUrl": "https://www.mp4upload.com/embed-zjhydy7uoq6b.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/jq7gaktpoqjp",
-     "embedUrl": "https://www.mp4upload.com/embed-jq7gaktpoqjp.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/vzdhin1ew1sk",
-     "embedUrl": "https://www.mp4upload.com/embed-vzdhin1ew1sk.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/9cndpdxcuffg",
-     "embedUrl": "https://www.mp4upload.com/embed-9cndpdxcuffg.html"
-    },
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/3f75-1768126326105.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/3f75-1768126326105.mp4"
-    }
-   ]
-  },
-  {
-   "number": 15,
-   "title": "Karena saya SI-VIS",
-   "duration": "24m",
-   "synopsis": "Mirage tiba-tiba muncul di Tokyo. Tanpa Kyoya dan Soji, SI-VIS melakukan serangan balik dengan konser gerilya.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/7lWNW08qaoet0Lk1aaQI1Mg8K4Q.jpg",
-   "url": "https://www.mp4upload.com/embed-f48h1euujfy7.html",
-   "embedUrl": "https://www.mp4upload.com/embed-f48h1euujfy7.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/f48h1euujfy7",
-     "embedUrl": "https://www.mp4upload.com/embed-f48h1euujfy7.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/9q8ucj53ygux",
-     "embedUrl": "https://www.mp4upload.com/embed-9q8ucj53ygux.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/zdq7m81hbtth",
-     "embedUrl": "https://www.mp4upload.com/embed-zdq7m81hbtth.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/dpqt5sna1qh7",
-     "embedUrl": "https://www.mp4upload.com/embed-dpqt5sna1qh7.html"
-    },
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/0139-1769322945311.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/0139-1769322945311.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dxtG-HZoZEsO5lSUrsXKmeHBVwbKn2pwA7CxFZ6DUSQKLsghOoQ83Qdixrbe58z1z1vvP1V9kbXkHmiXSycYxEvWLmGLm5twCEgnJoYbRlCGi9BhqWvAxpOdArh4uWFEO7tTKuK",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxtG-HZoZEsO5lSUrsXKmeHBVwbKn2pwA7CxFZ6DUSQKLsghOoQ83Qdixrbe58z1z1vvP1V9kbXkHmiXSycYxEvWLmGLm5twCEgnJoYbRlCGi9BhqWvAxpOdArh4uWFEO7tTKuK"
-    }
-   ]
-  },
-  {
-   "number": 16,
-   "title": "Selamat datang di Labirin",
-   "duration": "24m",
-   "synopsis": "Kyoya mencoba membantu Siren, dan Nagi berlatih keras untuk maju. Kemudian, rahasia mengejutkan terungkap di Harmonia.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/1pOn3wNyh5h0xHHRX8h6hrALX6U.jpg",
-   "url": "https://www.mp4upload.com/embed-4qnanyz29b2j.html",
-   "embedUrl": "https://www.mp4upload.com/embed-4qnanyz29b2j.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/4qnanyz29b2j",
-     "embedUrl": "https://www.mp4upload.com/embed-4qnanyz29b2j.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/vw004g72nc6y",
-     "embedUrl": "https://www.mp4upload.com/embed-vw004g72nc6y.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/7qcvbuntp8t8",
-     "embedUrl": "https://www.mp4upload.com/embed-7qcvbuntp8t8.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/j7olg13vb8h9",
-     "embedUrl": "https://www.mp4upload.com/embed-j7olg13vb8h9.html"
-    },
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/6d33-1769322737489.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/6d33-1769322737489.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dxh4bb6tq-P8Tnp--m75s3j-6v_fnwrM7W26SHsF91EWjehpkhfJtGoA5qUWoH3HqP79PO6Ca06LdvlbNrcZVl4OkhHmm8feBJaXl6DoXEf22ywmIh5KCYD2DuhndhDMsIbMCW3",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxh4bb6tq-P8Tnp--m75s3j-6v_fnwrM7W26SHsF91EWjehpkhfJtGoA5qUWoH3HqP79PO6Ca06LdvlbNrcZVl4OkhHmm8feBJaXl6DoXEf22ywmIh5KCYD2DuhndhDMsIbMCW3"
-    }
-   ]
-  },
-  {
-   "number": 17,
-   "title": "Keinginan dan Lagu Akan Didengar",
-   "duration": "24m",
-   "synopsis": "Nagi dan μ terjebak dalam labirin misterius. Anggota SI-VIS yang terpisah berjuang keras satu sama lain.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/t0FaiSyflaF2IcAoH7TxA5jV9f3.jpg",
-   "url": "https://www.mp4upload.com/embed-xr62w8yrpz32.html",
-   "embedUrl": "https://www.mp4upload.com/embed-xr62w8yrpz32.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/xr62w8yrpz32",
-     "embedUrl": "https://www.mp4upload.com/embed-xr62w8yrpz32.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/bu3n0ycq824n",
-     "embedUrl": "https://www.mp4upload.com/embed-bu3n0ycq824n.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/tupllyuz44vf",
-     "embedUrl": "https://www.mp4upload.com/embed-tupllyuz44vf.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/rrbtm0grmt5h",
-     "embedUrl": "https://www.mp4upload.com/embed-rrbtm0grmt5h.html"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/qUq4e5gM",
-     "embedUrl": "https://pixeldrain.com/api/file/qUq4e5gM"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/rYy3A6Ez",
-     "embedUrl": "https://pixeldrain.com/api/file/rYy3A6Ez"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/v5eAhfPW",
-     "embedUrl": "https://pixeldrain.com/api/file/v5eAhfPW"
-    },
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/4163-1769926045065.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/4163-1769926045065.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dx91ZmVNj_BlxzbI8dMLtq02er7MFizJU1SfBo7P5S_IarEdQOLa4tWG_Ps5My3_sZE_XfomAbpE-cJrn6LTBJSTH8YBBohyntGQcSXdyl1D8Q-NupQgWTLJwcTWjuW-91LfIY",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx91ZmVNj_BlxzbI8dMLtq02er7MFizJU1SfBo7P5S_IarEdQOLa4tWG_Ps5My3_sZE_XfomAbpE-cJrn6LTBJSTH8YBBohyntGQcSXdyl1D8Q-NupQgWTLJwcTWjuW-91LfIY"
-    }
-   ]
-  },
-  {
-   "number": 18,
-   "title": "Membawa Keputusasaan ke Bumi, dan…",
-   "duration": "24m",
-   "synopsis": "Musuh paling tangguh, Apollo, dan SI-VIS memulai pertempuran yang akan menentukan nasib mereka.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/pytaz0METAb8mHPYeslhcXJjT93.jpg",
-   "url": "https://www.mp4upload.com/embed-x2j5jqusazsq.html",
-   "embedUrl": "https://www.mp4upload.com/embed-x2j5jqusazsq.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/x2j5jqusazsq",
-     "embedUrl": "https://www.mp4upload.com/embed-x2j5jqusazsq.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/uza701epj3lz",
-     "embedUrl": "https://www.mp4upload.com/embed-uza701epj3lz.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/pk8xoy3g0ojv",
-     "embedUrl": "https://www.mp4upload.com/embed-pk8xoy3g0ojv.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/3mionmf8p36o",
-     "embedUrl": "https://www.mp4upload.com/embed-3mionmf8p36o.html"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/Tskc9vgs",
-     "embedUrl": "https://pixeldrain.com/api/file/Tskc9vgs"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/MDDX8fhc",
-     "embedUrl": "https://pixeldrain.com/api/file/MDDX8fhc"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/WtBWyiN6",
-     "embedUrl": "https://pixeldrain.com/api/file/WtBWyiN6"
-    },
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/3337-1770538085203.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/3337-1770538085203.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dz9J9QNPGh_R8kvtl0PLa-oFunHAWuCvbEQplzPr0e7cSqFsQIjaNJJwbEDm0KRXNaP73DRyAP8_rHuoJBDiAeXrmW2byAu1J_3OKvVw-4mIZHBaJRT7PZcLwrE0E4jpSkV0SEw",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dz9J9QNPGh_R8kvtl0PLa-oFunHAWuCvbEQplzPr0e7cSqFsQIjaNJJwbEDm0KRXNaP73DRyAP8_rHuoJBDiAeXrmW2byAu1J_3OKvVw-4mIZHBaJRT7PZcLwrE0E4jpSkV0SEw"
-    }
-   ]
-  },
-  {
-   "number": 19,
-   "title": "Mempercepat Keruntuhan",
-   "duration": "24m",
-   "synopsis": "Di tengah kekacauan tersebut, SI-VIS mencoba berkumpul kembali. Sementara itu, perubahan besar sedang terjadi di dalam XENOS.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/pVpOrrLhJdH7fFXywzYxfabOVE1.jpg",
-   "url": "https://www.mp4upload.com/embed-hxxghunv9qd9.html",
-   "embedUrl": "https://www.mp4upload.com/embed-hxxghunv9qd9.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/hxxghunv9qd9",
-     "embedUrl": "https://www.mp4upload.com/embed-hxxghunv9qd9.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/o2kr6vwyoq86",
-     "embedUrl": "https://www.mp4upload.com/embed-o2kr6vwyoq86.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/csa5lmts4oev",
-     "embedUrl": "https://www.mp4upload.com/embed-csa5lmts4oev.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/0p07wqpeqypi",
-     "embedUrl": "https://www.mp4upload.com/embed-0p07wqpeqypi.html"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/oXhnw38Z",
-     "embedUrl": "https://pixeldrain.com/api/file/oXhnw38Z"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/RBiS8iTk",
-     "embedUrl": "https://pixeldrain.com/api/file/RBiS8iTk"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/rVmoc5Vk",
-     "embedUrl": "https://pixeldrain.com/api/file/rVmoc5Vk"
-    },
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/cf83-1771135946912.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/cf83-1771135946912.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dyN1bITzXtuvmy77ugmvIDQdv4dDADO_gEqk4GqsUmMl0yGavtsAtQd0oywn45tplsOVqCdBNc7NIdp8wueIzthJQAOMtTvK7krtoXfeZAA8Y8YLbKgbiMGLAVmyi4UYbn7Ce0",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyN1bITzXtuvmy77ugmvIDQdv4dDADO_gEqk4GqsUmMl0yGavtsAtQd0oywn45tplsOVqCdBNc7NIdp8wueIzthJQAOMtTvK7krtoXfeZAA8Y8YLbKgbiMGLAVmyi4UYbn7Ce0"
-    }
-   ]
-  },
-  {
-   "number": 20,
-   "title": "Masa Depan Setelah Balas Dendam",
-   "duration": "24m",
-   "synopsis": "SI-VIS bersiap meninggalkan Bumi untuk mengambil Nagi kembali. Sementara itu, Nagi mengetahui tentang sang diva.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/8mj3Otg6RDENNCs1lcpS6Ka5vAU.jpg",
-   "url": "https://www.mp4upload.com/embed-z80vx1yv4jk5.html",
-   "embedUrl": "https://www.mp4upload.com/embed-z80vx1yv4jk5.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/z80vx1yv4jk5",
-     "embedUrl": "https://www.mp4upload.com/embed-z80vx1yv4jk5.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/cmkojn782eic",
-     "embedUrl": "https://www.mp4upload.com/embed-cmkojn782eic.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/oirc36nlzwsy",
-     "embedUrl": "https://www.mp4upload.com/embed-oirc36nlzwsy.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/ld7nh0p8q4i9",
-     "embedUrl": "https://www.mp4upload.com/embed-ld7nh0p8q4i9.html"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/WNmqV3LG",
-     "embedUrl": "https://pixeldrain.com/api/file/WNmqV3LG"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/nd6pvT7g",
-     "embedUrl": "https://pixeldrain.com/api/file/nd6pvT7g"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/xefbf2zf",
-     "embedUrl": "https://pixeldrain.com/api/file/xefbf2zf"
-    },
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/2d02-1771742356080.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/2d02-1771742356080.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dy5MMg5_rSVoTVi3-BaHAff7pwtXMB2AevAN9WWSw8N56ZzsLNgB50H5hAxNQ-uyUAm2WzXmQ69_srRlpFhPuUFASWO_v68p5GJeKYTtybfrecDwa189391tyTrzkduA4AGtio",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy5MMg5_rSVoTVi3-BaHAff7pwtXMB2AevAN9WWSw8N56ZzsLNgB50H5hAxNQ-uyUAm2WzXmQ69_srRlpFhPuUFASWO_v68p5GJeKYTtybfrecDwa189391tyTrzkduA4AGtio"
-    }
-   ]
-  },
-  {
-   "number": 21,
-   "title": "Terkuat Karena Ketidaksempurnaan",
-   "duration": "24m",
-   "synopsis": "Samael menantang SI-VIS untuk bertarung memperebutkan Nagi dan beberapa Mirage di bumi.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/chA9xv4FghJ6PU09oMLRnKBWZXj.jpg",
-   "url": "https://www.mp4upload.com/embed-e87kx3ci6dku.html",
-   "embedUrl": "https://www.mp4upload.com/embed-e87kx3ci6dku.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/e87kx3ci6dku",
-     "embedUrl": "https://www.mp4upload.com/embed-e87kx3ci6dku.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/nsnzrc8peces",
-     "embedUrl": "https://www.mp4upload.com/embed-nsnzrc8peces.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/aiijw1bcdevr",
-     "embedUrl": "https://www.mp4upload.com/embed-aiijw1bcdevr.html"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/XXUzncyp",
-     "embedUrl": "https://pixeldrain.com/api/file/XXUzncyp"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/BKNLoAY1",
-     "embedUrl": "https://pixeldrain.com/api/file/BKNLoAY1"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/rWy9Zon8",
-     "embedUrl": "https://pixeldrain.com/api/file/rWy9Zon8"
-    },
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/3980-1772345355497.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/3980-1772345355497.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dy437t2WEXJEmpLZcPBmLqkLGv26Ctig9GykaNBo9m9LYz2bsKxne6PxEe6NyHBhwIbT2Ix3aDCbAaMaJXMBXoeezeORVABRh5qgOiYBnK1KQjQfPe_8py76ZSPyMkh_1eWL3wM",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dy437t2WEXJEmpLZcPBmLqkLGv26Ctig9GykaNBo9m9LYz2bsKxne6PxEe6NyHBhwIbT2Ix3aDCbAaMaJXMBXoeezeORVABRh5qgOiYBnK1KQjQfPe_8py76ZSPyMkh_1eWL3wM"
-    }
-   ]
-  },
-  {
-   "number": 22,
-   "title": "Seorang Diva di dalam Sangkar",
-   "duration": "24m",
-   "synopsis": "Apollo melancarkan serangan terakhir ke Bumi menggunakan Nagi. Kyoya berdiri untuk menyelamatkannya.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/8DO0xjXyoij2ssHgxWMUyH36UUx.jpg",
-   "url": "https://www.mp4upload.com/embed-jit14xt4x9l7.html",
-   "embedUrl": "https://www.mp4upload.com/embed-jit14xt4x9l7.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/jit14xt4x9l7",
-     "embedUrl": "https://www.mp4upload.com/embed-jit14xt4x9l7.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/9zxmlenn9tw2",
-     "embedUrl": "https://www.mp4upload.com/embed-9zxmlenn9tw2.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/367rmzwh7q6z",
-     "embedUrl": "https://www.mp4upload.com/embed-367rmzwh7q6z.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/pk42j30pn03m",
-     "embedUrl": "https://www.mp4upload.com/embed-pk42j30pn03m.html"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/FYrz3pWy",
-     "embedUrl": "https://pixeldrain.com/api/file/FYrz3pWy"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/Y5c63tZT",
-     "embedUrl": "https://pixeldrain.com/api/file/Y5c63tZT"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/giHGVvKg",
-     "embedUrl": "https://pixeldrain.com/api/file/giHGVvKg"
-    },
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/5902-1773557006600.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/5902-1773557006600.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dyZaRb9QtjOt3JZawOTyDPorXc6Aj_tJVLXsspZYMjMt_i_XVhAoFwaqa3tU8xLsXLscQVdIUlantVi82GZVeexes-0DJT6kcUxQLApIgaEJuovTLx0r30-gZN5qKTR35wCK_4&origin=",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyZaRb9QtjOt3JZawOTyDPorXc6Aj_tJVLXsspZYMjMt_i_XVhAoFwaqa3tU8xLsXLscQVdIUlantVi82GZVeexes-0DJT6kcUxQLApIgaEJuovTLx0r30-gZN5qKTR35wCK_4&origin="
-    }
-   ]
-  },
-  {
-   "number": 23,
-   "title": "Kembalinya Bintang Super yang Penuh Kemenangan",
-   "duration": "24m",
-   "synopsis": "SI-VIS menghadapi Kokytos di Mirage. Dengan kembalinya Siren, penampilan terbaik dalam sejarah SI-VIS dimulai!",
-   "thumbnail": "https://image.tmdb.org/t/p/original/5Wg4w2k75drHw46fGopAG6gBapw.jpg",
-   "url": "https://www.mp4upload.com/embed-882l7brgpf9e.html",
-   "embedUrl": "https://www.mp4upload.com/embed-882l7brgpf9e.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/882l7brgpf9e",
-     "embedUrl": "https://www.mp4upload.com/embed-882l7brgpf9e.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/5hfxzpjz1bis",
-     "embedUrl": "https://www.mp4upload.com/embed-5hfxzpjz1bis.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/bjr5zkzhzwxq",
-     "embedUrl": "https://www.mp4upload.com/embed-bjr5zkzhzwxq.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/qt26g5wu9wlg",
-     "embedUrl": "https://www.mp4upload.com/embed-qt26g5wu9wlg.html"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/C37xJ49P",
-     "embedUrl": "https://pixeldrain.com/api/file/C37xJ49P"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/us8hQorp",
-     "embedUrl": "https://pixeldrain.com/api/file/us8hQorp"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/4K1d9t5A",
-     "embedUrl": "https://pixeldrain.com/api/file/4K1d9t5A"
-    },
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/9f63-1774157913753.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/9f63-1774157913753.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dzvijJbcYkd-F4MTFcCHm-u9Uyupy9tFMI7DQcX2q88Cggk6-M3LODlsBkAv2LA50ge6nhqioacFNsqdoCUvvOlVqjoQ3VzckkiDxj7pOfDEn6jNVH4iz1UIFkLmQqMlW0UZXg&origin=",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzvijJbcYkd-F4MTFcCHm-u9Uyupy9tFMI7DQcX2q88Cggk6-M3LODlsBkAv2LA50ge6nhqioacFNsqdoCUvvOlVqjoQ3VzckkiDxj7pOfDEn6jNVH4iz1UIFkLmQqMlW0UZXg&origin="
-    }
-   ]
-  },
-  {
-   "number": 24,
-   "title": "Grand Final Awal",
-   "duration": "24m",
-   "synopsis": "Konser langsung yang menentukan nasib Bumi akan dilanjutkan ke encore.",
-   "thumbnail": "https://image.tmdb.org/t/p/original/kHHQFFfcjnJRAJDlDLNqZMkjfKL.jpg",
-   "url": "https://www.mp4upload.com/embed-q5zk5h5l2kcl.html",
-   "embedUrl": "https://www.mp4upload.com/embed-q5zk5h5l2kcl.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/q5zk5h5l2kcl",
-     "embedUrl": "https://www.mp4upload.com/embed-q5zk5h5l2kcl.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/cn18nwqex4ch",
-     "embedUrl": "https://www.mp4upload.com/embed-cn18nwqex4ch.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/1lee7ggmk1dc",
-     "embedUrl": "https://www.mp4upload.com/embed-1lee7ggmk1dc.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/1wky2sdrqtc7",
-     "embedUrl": "https://www.mp4upload.com/embed-1wky2sdrqtc7.html"
-    },
-    {
-     "serverName": "[NontonAnime] storage.animekita.org 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://storage.animekita.org/ro/8d37-1774765423735.mp4",
-     "embedUrl": "https://storage.animekita.org/ro/8d37-1774765423735.mp4"
-    },
-    {
-     "serverName": "[Samehadaku] Server 1 720p",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dxqiHqOTPdnAI0ysMVrM0Y8ThOXHLNtfg1vK3ydjFB3gSlxZTLaFMIHO_4hUF0lYZ0v59B_mlfRVAd3E77hiXYwwqeBj4mf0WUhBvNdH9VzO6YbD3L2RVw4sMjpGyHWpv6AZMs2&origin=",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqiHqOTPdnAI0ysMVrM0Y8ThOXHLNtfg1vK3ydjFB3gSlxZTLaFMIHO_4hUF0lYZ0v59B_mlfRVAd3E77hiXYwwqeBj4mf0WUhBvNdH9VzO6YbD3L2RVw4sMjpGyHWpv6AZMs2&origin="
-    }
-   ]
-  }
- ],
- "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196553-D3VP02WhYXsX.jpg",
- "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/196553-00b9nxWpYofj.jpg",
- "anilistId": 196553,
- "malId": 62126
+  ],
+  "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/196553-00b9nxWpYofj.jpg",
+  "anilistId": 196553,
+  "malId": 62126,
+  "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196553-D3VP02WhYXsX.jpg"
 }

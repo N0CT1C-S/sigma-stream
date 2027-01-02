@@ -1,0 +1,75 @@
+{
+ "id": "uzumaki",
+ "title": "Uzumaki",
+ "total": 4,
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Episode 1",
+   "duration": "24m",
+   "synopsis": "Uzumaki — Episode 1.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/537/1343897.jpg",
+   "url": "https://playerwish.com/e/fq0xv9l057hl",
+   "embedUrl": "https://playerwish.com/e/fq0xv9l057hl",
+   "servers": [
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://playerwish.com/e/fq0xv9l057hl",
+     "embedUrl": "https://playerwish.com/e/fq0xv9l057hl"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Episode 2",
+   "duration": "24m",
+   "synopsis": "Uzumaki — Episode 2.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/539/1348795.jpg",
+   "url": "https://playerwish.com/e/aqkms4y2413o",
+   "embedUrl": "https://playerwish.com/e/aqkms4y2413o",
+   "servers": [
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://playerwish.com/e/aqkms4y2413o",
+     "embedUrl": "https://playerwish.com/e/aqkms4y2413o"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Episode 3",
+   "duration": "24m",
+   "synopsis": "Uzumaki — Episode 3.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/539/1348796.jpg",
+   "url": "https://playerwish.com/e/xxqxptcz3311",
+   "embedUrl": "https://playerwish.com/e/xxqxptcz3311",
+   "servers": [
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://playerwish.com/e/xxqxptcz3311",
+     "embedUrl": "https://playerwish.com/e/xxqxptcz3311"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Episode 4",
+   "duration": "24m",
+   "synopsis": "Uzumaki — Episode 4.",
+   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/542/1355143.jpg",
+   "url": "https://playerwish.com/e/ey0zymb0poyk",
+   "embedUrl": "https://playerwish.com/e/ey0zymb0poyk",
+   "servers": [
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://playerwish.com/e/ey0zymb0poyk",
+     "embedUrl": "https://playerwish.com/e/ey0zymb0poyk"
+    }
+   ]
+  }
+ ]
+}

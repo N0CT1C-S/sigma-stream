@@ -1,10 +1,13 @@
 [
   {
+    "anilistId": 145064,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/145064-esDtAY2He7sk.jpg",
+    "englishTitle": "JUJUTSU KAISEN Season 2",
     "genres": [
       "Action",
       "Drama",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "jujutsu-kaisen-season-2",
@@ -21,11 +24,12 @@
     "totalEpisodes": 23,
     "trailerUrl": "https://www.youtube.com/watch?v=O6qVieflwqs",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "JUJUTSU KAISEN Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 182255,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/182255-wyHvp6zJbWsO.jpg",
+    "englishTitle": "Frieren: Beyond Journey’s End Season 2",
     "genres": [
       "Adventure",
       "Drama",
@@ -47,15 +51,17 @@
     "totalEpisodes": 10,
     "trailerUrl": "https://www.youtube.com/watch?v=RH-FcW94z00",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Frieren: Beyond Journey’s End Season 2"
+    "year": 2026
   },
   {
-    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185874-IdGyh1EBG91I.jpg",
+    "anilistId": 185874,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185874-1fOE8qTR5aaH.jpg",
+    "englishTitle": "BLEACH: Thousand-Year Blood War - The Calamity",
     "genres": [
       "Action",
       "Adventure",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "bleach-sennen-kessen-hen-kashin-tan",
@@ -73,11 +79,13 @@
     "totalEpisodes": 10,
     "trailerUrl": "https://www.youtube.com/watch?v=IJONbpfIlUg",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "BLEACH: Thousand-Year Blood War - The Calamity"
+    "year": 2026
   },
   {
+    "airingSchedule": "Minggu • 19:00 WIB",
+    "anilistId": 21,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21-wf37VakJmZqs.jpg",
+    "englishTitle": "ONE PIECE",
     "genres": [
       "Action",
       "Adventure",
@@ -91,6 +99,8 @@
     "japaneseTitle": "ONE PIECE",
     "malId": 21,
     "maturity": "13+",
+    "nextAiringAt": 1806840000,
+    "nextEpisodeNumber": 1181,
     "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21-ELSYx3yMPcKM.jpg",
     "rating": "8.7",
     "status": "Ongoing",
@@ -99,17 +109,16 @@
     "title": "One Piece",
     "totalEpisodes": 1180,
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "ONE PIECE",
-    "airingSchedule": "Minggu • 19:00 WIB",
-    "nextEpisodeNumber": 1181,
-    "nextAiringAt": 1806840000
+    "year": 2026
   },
   {
+    "anilistId": 195604,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195604-lQpCzTziSA17.jpg",
+    "englishTitle": "Black Clover Season 2",
     "genres": [
       "Action",
-      "Fantasy"
+      "Fantasy",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "black-clover-2nd-season",
@@ -126,11 +135,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=4MYo8FfiXMA",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Black Clover Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 177937,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/177937-jty4x7qBWG5n.jpg",
+    "englishTitle": "SPY x FAMILY Season 3",
     "genres": [
       "Action",
       "Comedy",
@@ -153,11 +163,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=9-JreaprnO0",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "SPY x FAMILY Season 3"
+    "year": 2026
   },
   {
+    "anilistId": 153288,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/153288-JNsWuMPMAuJL.jpg",
+    "englishTitle": "Kaiju No. 8",
     "genres": [
       "Action",
       "Sci-Fi"
@@ -178,17 +189,20 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=7n_mFVPeApw",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Kaiju No. 8"
+    "year": 2026
   },
   {
-    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199007-8R1HsnflnHJE.jpg",
+    "anilistId": 199007,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199007-seU9pV28B6HZ.jpg",
+    "englishTitle": "#I'm Looking For a Zombie",
     "genres": [
       "Action",
       "Comedy",
       "Horror",
       "Mystery",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "zombie-sagashitemasu",
@@ -206,14 +220,16 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=Q72YGjPWpRc",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "#I'm Looking For a Zombie"
+    "year": 2026
   },
   {
-    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/131573-2222300371.jpg",
+    "anilistId": 131573,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/131573-3veuVz5p0z2I.jpg",
+    "englishTitle": "JUJUTSU KAISEN 0",
     "genres": [
       "Action",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "jujutsu-kaisen-0-movie",
@@ -221,7 +237,7 @@
     "japaneseTitle": "劇場版 呪術廻戦 0",
     "malId": 48561,
     "maturity": "13+",
-    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131573-rPlmo13313.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131573-rpl82vDEDRm6.jpg",
     "rating": "8.4",
     "status": "Completed",
     "studio": "MAPPA",
@@ -230,11 +246,12 @@
     "totalEpisodes": 1,
     "trailerUrl": "https://www.youtube.com/watch?v=e8YBesRKq_U",
     "type": "Movie",
-    "year": 2021,
-    "englishTitle": "JUJUTSU KAISEN 0"
+    "year": 2021
   },
   {
+    "anilistId": 134732,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/134732-yNshcZ5co1Lp.jpg",
+    "englishTitle": "Aoashi",
     "genres": [
       "Drama",
       "Sports"
@@ -255,11 +272,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=Eo3bKRWsfZQ",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Aoashi"
+    "year": 2026
   },
   {
-    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189123-aGJ7pIDUo2Xs.jpg",
+    "anilistId": 189123,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189123-TSz1rlMLc0yX.jpg",
+    "englishTitle": "Blue Box Season 2",
     "genres": [
       "Romance",
       "Slice of Life",
@@ -281,11 +299,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=hJ6Y8PAOUk8",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Blue Box Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 189258,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189258-VBSFkellCUVf.jpg",
+    "englishTitle": "Blue Miburo Season 2",
     "genres": [
       "Drama"
     ],
@@ -305,11 +324,12 @@
     "totalEpisodes": 14,
     "trailerUrl": "https://www.youtube.com/watch?v=7hWWDxF0hyo",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Blue Miburo Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 187990,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187990-iDUZ4BGtmEct.jpg",
+    "englishTitle": "Battle Spirits [Re] Zekkai No Ku",
     "genres": [
       "Action",
       "Fantasy"
@@ -330,17 +350,19 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=cXd4pKTx2pI",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Battle Spirits [Re] Zekkai No Ku"
+    "year": 2026
   },
   {
+    "anilistId": 187538,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187538-287evzCezNl0.jpg",
+    "englishTitle": "BLACK TORCH",
     "genres": [
       "Action",
       "Adventure",
       "Fantasy",
       "Sci-Fi",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "black-torch",
@@ -358,11 +380,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=2clp09dITKY",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "BLACK TORCH"
+    "year": 2026
   },
   {
+    "anilistId": 198727,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198727-BL0JTpg0G8tq.jpg",
+    "englishTitle": "Chitose Is in the Ramune Bottle 2nd Cour",
     "genres": [
       "Comedy",
       "Romance"
@@ -382,11 +405,12 @@
     "totalEpisodes": 11,
     "trailerUrl": "https://www.youtube.com/watch?v=8RHh2AyKRfY",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Chitose Is in the Ramune Bottle 2nd Cour"
+    "year": 2026
   },
   {
+    "anilistId": 200294,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/200294-PPEwId1xfGNO.jpg",
+    "englishTitle": "Super Psychic Policeman Chojo",
     "genres": [
       "Comedy",
       "Slice of Life"
@@ -407,15 +431,18 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=rYpXoCdTNQI",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Super Psychic Policeman Chojo"
+    "year": 2026
   },
   {
+    "airingSchedule": "Jumat • 19:00 WIB",
+    "anilistId": 203275,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
+    "englishTitle": "Devils' Crest",
     "genres": [
       "Action",
       "Adventure",
-      "Fantasy"
+      "Fantasy",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "demons-crest",
@@ -423,24 +450,24 @@
     "japaneseTitle": "デモンズ・クレスト",
     "malId": 63045,
     "maturity": "13+",
-    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/b203275-YyNHygkzIjMC.jpg",
+    "nextAiringAt": 1799409600,
+    "nextEpisodeNumber": 11,
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
     "rank": 11,
     "rating": "5.2",
     "status": "Ongoing",
     "studio": "Production I.G",
     "synopsis": "Siswa kelas enam Yuuma Ashihara dan saudara kembarnya, Sawa, sedang memainkan Sihir Aktual, sebuah MMORPG realitas virtual baru, ketika tiba-tiba mulai menyatu dengan dunia nyata. Di tengah semua kekacauan dan kebingungan, menjadi jelas bahwa kematian mengintai di setiap sudut, termasuk ketika Yuuma bertemu dengan teman sekelasnya, Sumika. Sebelumnya, dia adalah salah satu gadis paling lucu di kelasnya, tapi dia kemudian mengalami metamorfosis yang mengerikan—menjadi salah satu monster yang mengerikan di game! Dari penulis Sword Art Online dan Accel World hadir sebuah kisah di luar VR dan AR, di mana game dan realitas adalah satu dan sama…dan tetap hidup hanyalah sebuah permulaan! (Sumber: Yen Press)",
     "title": "Demons’ Crest",
-    "totalEpisodes": 10,
+    "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=z_aHrTag3Ig",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Devils' Crest",
-    "airingSchedule": "Jumat • 19:00 WIB",
-    "nextEpisodeNumber": 11,
-    "nextAiringAt": 1799409600
+    "year": 2026
   },
   {
-    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213658-D3BPJaqawLxS.png",
+    "anilistId": 213658,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213658-0Skb2xoQPoLd.jpg",
+    "englishTitle": "Ace of the Diamond act II -Second Season-",
     "genres": [
       "Sports"
     ],
@@ -460,18 +487,21 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=kLbI4teuPTc",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Ace of the Diamond act II -Second Season-"
+    "year": 2026
   },
   {
+    "anilistId": 173172,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/173172-tkPQqLzfnxYN.jpg",
+    "englishTitle": "Dorohedoro Season 2",
     "genres": [
       "Action",
       "Adventure",
       "Comedy",
       "Fantasy",
       "Horror",
-      "Mystery"
+      "Mystery",
+      "Dark Fantasy",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "dorohedoro-season-2",
@@ -489,11 +519,12 @@
     "totalEpisodes": 11,
     "trailerUrl": "https://www.youtube.com/watch?v=GHjCjHAKo9c",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Dorohedoro Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 207191,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/207191-xYgpkCDnXc5m.jpg",
+    "englishTitle": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
     "genres": [
       "Fantasy",
       "Romance"
@@ -514,16 +545,18 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=hGRtocAh3iw",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!"
+    "year": 2026
   },
   {
+    "anilistId": 178083,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg",
+    "englishTitle": "Tokyo Revengers: War of the Three Titans Arc",
     "genres": [
       "Action",
       "Drama",
       "Romance",
-      "Supernatural"
+      "Supernatural",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "tokyo-revengers-santen-sensou-hen",
@@ -540,11 +573,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=Nm21TTXUkf4",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Tokyo Revengers: War of the Three Titans Arc"
+    "year": 2026
   },
   {
+    "anilistId": 205909,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/205909-hGeuFYrdhf9S.jpg",
+    "englishTitle": "Firefly Wedding",
     "genres": [
       "Drama",
       "Romance"
@@ -565,11 +599,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=Ex9LrBK-7hk",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Firefly Wedding"
+    "year": 2026
   },
   {
+    "anilistId": 191656,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/191656-JQILdzh3FQxN.jpg",
+    "englishTitle": "Even the Student Council Has Its Holes!",
     "genres": [
       "Comedy",
       "Ecchi",
@@ -591,11 +626,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=VTRVLnzhl90",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Even the Student Council Has Its Holes!"
+    "year": 2026
   },
   {
+    "anilistId": 212888,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/212888-ZsnNegBCKXQq.jpg",
+    "englishTitle": "Overgeared",
     "genres": [
       "Action",
       "Adventure",
@@ -618,18 +654,20 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=e1Km0FqUZl0",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Overgeared"
+    "year": 2026
   },
   {
+    "anilistId": 190327,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/190327-bXr8tFZUdxOw.jpg",
+    "englishTitle": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
     "genres": [
       "Action",
       "Adventure",
       "Drama",
       "Mystery",
       "Sports",
-      "Supernatural"
+      "Supernatural",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "steel-ball-run-jojo-no-kimyou-na-bouken",
@@ -647,11 +685,13 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=b51C8AbRDGU",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE"
+    "year": 2026
   },
   {
+    "airingSchedule": "Minggu • 21:15 WIB",
+    "anilistId": 206814,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206814-ARuwrZJAGONN.jpg",
+    "englishTitle": "Dragon Ball Super: Beerus",
     "genres": [
       "Action",
       "Adventure",
@@ -663,6 +703,8 @@
     "japaneseTitle": "Dragon Ball Super: Beerus",
     "malId": 63367,
     "maturity": "13+",
+    "nextAiringAt": 1799590500,
+    "nextEpisodeNumber": 13,
     "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
     "rank": 21,
     "rating": "8.5",
@@ -673,14 +715,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=CFgEL7ei8VE",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Dragon Ball Super: Beerus",
-    "airingSchedule": "Minggu • 21:15 WIB",
-    "nextEpisodeNumber": 13,
-    "nextAiringAt": 1799590500
+    "year": 2026
   },
   {
+    "anilistId": 180136,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180136-gtMTCRlOD4OE.jpg",
+    "englishTitle": "The Exiled Heavy Knight Knows How to Game the System",
     "genres": [
       "Action",
       "Fantasy"
@@ -701,14 +741,16 @@
     "totalEpisodes": 26,
     "trailerUrl": "https://www.youtube.com/watch?v=uC13b3_8riU",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Exiled Heavy Knight Knows How to Game the System"
+    "year": 2026
   },
   {
+    "anilistId": 195516,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195516-B5M0cPaQbQXI.jpg",
+    "englishTitle": "The Apothecary Diaries Season 3",
     "genres": [
       "Drama",
-      "Mystery"
+      "Mystery",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "kusuriya-no-hitorigoto-3rd-season",
@@ -726,11 +768,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=YvNvvUeCztE",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Apothecary Diaries Season 3"
+    "year": 2026
   },
   {
+    "anilistId": 204389,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204389-PFtzs8KcRzCz.jpg",
+    "englishTitle": "A Wild Last Boss Appeared! Season 2",
     "genres": [
       "Action",
       "Adventure",
@@ -752,11 +795,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=LyDMSUR6_Q8",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "A Wild Last Boss Appeared! Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 180894,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/180894-msSUHJ5Qejvf.jpg",
+    "englishTitle": "Romelia War Chronicle",
     "genres": [
       "Adventure",
       "Drama",
@@ -778,11 +822,11 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=PxXPcoo8uGM",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Romelia War Chronicle"
+    "year": 2026
   },
   {
-    "banner": "https://otakudesu.blog/wp-content/uploads/2026/10/156338.jpg",
+    "anilistId": 187402,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187402-bRt4OO90jcmt.jpg",
     "genres": [
       "Action",
       "Adventure",
@@ -793,8 +837,9 @@
     "id": "tensei-shita-daiseijo-wa-seijo-de-aru-koto-wo-hitakakusu",
     "isSigmaOriginal": true,
     "japaneseTitle": "転生した大聖女は、聖女であることをひた隠す",
+    "malId": 61153,
     "maturity": "13+",
-    "poster": "https://otakudesu.blog/wp-content/uploads/2026/10/156338.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187402-ReKkLwFmMV3q.jpg",
     "rank": 27,
     "rating": "8.5",
     "status": "Ongoing",
@@ -802,11 +847,14 @@
     "synopsis": "Fia, seorang gadis yang memiliki cita-cita untuk menjadi seorang ksatria. Sayangnya, Dia tidak memiliki ilmu pedang. Walau begitu, ia tetap bertekad untuk meraih mimpinya tersebut. Namun suatu hari, Fia yang berada di ambang kematian justru kembali mengingat kehidupan sebelumnya saat ia menjadi seorang Saint Agung 300 tahun lalu. Saat itu, Fia dibunuh oleh Raja Iblis. Kembali ke masa kini, Fia yang telah memiliki ingatan sebagai seorang Saint Agung justru dihadapkan dalam situasi sulit. Pasalnya, jika sang Raja Iblis tahu bahwa Fia terlahir kembali sebagai Saint maka nyawanya berada dalam ancaman. Maka dari itu, ia menyembunyikan fakta tersebut. Walau begitu, sifatnya yang tidak bisa melihat orang terluka justru sering menggunakan kekuatan Saint miliknya. Sekarang, mampukah ia tetap menyembunyikan identitas aslinya tersebut.",
     "title": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
     "totalEpisodes": 13,
+    "trailerUrl": "https://www.youtube.com/watch?v=9oBywQ403ZA",
     "type": "Series",
     "year": 2026
   },
   {
+    "anilistId": 195571,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195571-UkdB06UpyL8k.jpg",
+    "englishTitle": "The Vermilion Mask",
     "genres": [
       "Action",
       "Drama",
@@ -828,15 +876,18 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=iX4N-Z5Hbxw",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Vermilion Mask"
+    "year": 2026
   },
   {
+    "anilistId": 204650,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204650-MpownoVlYv69.jpg",
+    "englishTitle": "TOUGEN ANKI: Nikko Kegon Falls Arc",
     "genres": [
       "Action",
       "Mystery",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "tougen-anki-nikko-kegon-no-taki-hen",
@@ -854,11 +905,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=upBWYExYoYc",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "TOUGEN ANKI: Nikko Kegon Falls Arc"
+    "year": 2026
   },
   {
+    "anilistId": 212503,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
+    "englishTitle": "The Iceblade Sorcerer Shall Rule the World II",
     "genres": [
       "Action",
       "Adventure",
@@ -880,11 +932,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=oxkxyAcKv2g",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Iceblade Sorcerer Shall Rule the World II"
+    "year": 2026
   },
   {
+    "anilistId": 199594,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199594-iw8KRAiBp3sO.jpg",
+    "englishTitle": "TETSURYO! Meet With Tetsudou Musume",
     "genres": [
       "Slice of Life"
     ],
@@ -904,11 +957,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=GixEiC7k9_4",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "TETSURYO! Meet With Tetsudou Musume"
+    "year": 2026
   },
   {
+    "anilistId": 212144,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/212144-yWQxEpmoIJCn.jpg",
+    "englishTitle": "With Vengeance, Sincerely, Your Broken Saintess Season 2",
     "genres": [
       "Fantasy",
       "Romance"
@@ -919,7 +973,7 @@
     "japaneseTitle": "Kizu darake Seijo yori Houfuku wo Komete Season 2",
     "malId": 64180,
     "maturity": "13+",
-    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/b212144-9qJMcEdy4Xbo.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b212144-9qJMcEdy4Xbo.jpg",
     "rank": 32,
     "rating": "8.5",
     "status": "Completed",
@@ -929,10 +983,10 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=vnOrtJ4vRmw",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "With Vengeance, Sincerely, Your Broken Saintess Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 213805,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213805-DKKoBepaY2bj.jpg",
     "genres": [
       "Studio KAI",
@@ -961,7 +1015,8 @@
     "year": 2026
   },
   {
-    "banner": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793318950-5584-153740.jpg",
+    "anilistId": 190054,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/190054-C8vrENMGNdnu.jpg",
     "genres": [
       "Kubota Takehiro",
       "Glovision",
@@ -972,8 +1027,9 @@
     "id": "watashi-no-shiawase-na-kekkon-special",
     "isSigmaOriginal": true,
     "japaneseTitle": "Watashi no Shiawase na Kekkon Special",
+    "malId": 61440,
     "maturity": "13+",
-    "poster": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793318950-5584-153740.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx190054-8h0AuqQjwcCL.png",
     "rank": 34,
     "rating": "8.5",
     "status": "Completed",
@@ -981,11 +1037,14 @@
     "synopsis": "Nonton Watashi no Shiawase na Kekkon Special Subtitle Indonesia.",
     "title": "Watashi no Shiawase na Kekkon Special",
     "totalEpisodes": 13,
+    "trailerUrl": "https://www.youtube.com/watch?v=SZc3Lp1_iS4",
     "type": "Series",
     "year": 2026
   },
   {
+    "anilistId": 213068,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213068-EQba2gbIKAy5.jpg",
+    "englishTitle": "Dandivine",
     "genres": [
       "Action",
       "Mecha"
@@ -1006,15 +1065,17 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=ihJfkOT_0wU",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Dandivine"
+    "year": 2026
   },
   {
+    "anilistId": 178025,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178025-WvcXi1J2SGRa.jpg",
+    "englishTitle": "Gachiakuta",
     "genres": [
       "Action",
       "Drama",
-      "Fantasy"
+      "Fantasy",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "gachiakuta",
@@ -1032,11 +1093,12 @@
     "totalEpisodes": 24,
     "trailerUrl": "https://www.youtube.com/watch?v=VpMwWDgZqtI",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Gachiakuta"
+    "year": 2026
   },
   {
+    "anilistId": 185542,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185542-v15vqOvUWSF5.jpg",
+    "englishTitle": "Skeleton Knight in Another World Season 2",
     "genres": [
       "Action",
       "Adventure",
@@ -1059,11 +1121,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=Enu3fyOdkoM",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Skeleton Knight in Another World Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 166521,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/166521-iFDMb3DoBnKt.jpg",
+    "englishTitle": "Golden Kamuy Final Season",
     "genres": [
       "Action",
       "Adventure",
@@ -1075,7 +1138,7 @@
     "japaneseTitle": "Golden Kamuy: Saishuushou",
     "malId": 55772,
     "maturity": "13+",
-    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/b166521-yvCHzltGGU2X.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b166521-yvCHzltGGU2X.jpg",
     "rank": 38,
     "rating": "8.5",
     "status": "Completed",
@@ -1085,11 +1148,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=NOOSjng2xxg",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Golden Kamuy Final Season"
+    "year": 2026
   },
   {
+    "anilistId": 176287,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176287-evl3ehXyZ80q.jpg",
+    "englishTitle": "Baki Hanma VS Kengan Ashura",
     "genres": [
       "Action",
       "Sports"
@@ -1110,15 +1174,17 @@
     "totalEpisodes": 1,
     "trailerUrl": "https://www.youtube.com/watch?v=-zXiDV8uNnI",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Baki Hanma VS Kengan Ashura"
+    "year": 2026
   },
   {
+    "anilistId": 172463,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/172463-3J2o3qQZadFJ.jpg",
+    "englishTitle": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
     "genres": [
       "Action",
       "Drama",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "jujutsu-kaisen-shimetsu-kaiyuu-zenpen",
@@ -1136,11 +1202,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=ruX3rIj3--w",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "JUJUTSU KAISEN Season 3: The Culling Game Part 1"
+    "year": 2026
   },
   {
+    "anilistId": 178754,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178754-pzQw3EJ0DYO9.jpg",
+    "englishTitle": "Kaiju No. 8 Season 2",
     "genres": [
       "Action",
       "Sci-Fi"
@@ -1161,11 +1228,12 @@
     "totalEpisodes": 11,
     "trailerUrl": "https://www.youtube.com/watch?v=86pUz-brRJQ",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Kaiju No. 8 Season 2"
+    "year": 2026
   },
   {
-    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/435-xN9wghZ2oUDd.jpg",
+    "anilistId": 178868,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178868-l7VyM7j7LRtH.jpg",
+    "englishTitle": "Magic Knight Rayearth",
     "genres": [
       "Action",
       "Adventure",
@@ -1181,7 +1249,7 @@
     "japaneseTitle": "Magic Knight Rayearth (2026)",
     "malId": 435,
     "maturity": "13+",
-    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx435-WO3USrR2jB5u.png",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178868-mfp0HIHNJNAm.jpg",
     "rank": 43,
     "rating": "8.5",
     "status": "Completed",
@@ -1189,13 +1257,14 @@
     "synopsis": "Tiga gadis muda, Hikaru, Umi, dan Fuu, dipindahkan ke dunia magis bernama Cephiro selama kunjungan lapangan ke Menara Tokyo. Mereka segera disambut oleh Master Mage Clef, yang menjelaskan kepada mereka bahwa mereka telah dipanggil untuk menjadi Ksatria Sihir Legendaris dan menyelamatkan Cephiro. Gadis-gadis tersebut kurang antusias dengan ide ini, dan hanya ingin kembali ke rumah. Clef lebih lanjut menjelaskan bahwa mereka harus mencari tiga Dewa Rune untuk membantu mereka bertarung. Dia menganugerahkan baju besi dan kekuatan magis kepada mereka masing-masing. Mereka mengetahui dari Clef bahwa Imam Besar Zagato telah menculik Pilar Cephiro, Putri Emeraude. Pilar Cephiro memiliki tanggung jawab untuk menjaga Cephiro tetap hidup dan seimbang dengan doanya. Tanpa Putri Emeraude, Cephiro akan hancur. Hikaru, Umi, dan Fuu harus melawan antek Zagato dan menemukan Dewa Rune jika mereka ingin kembali ke rumah. Mereka segera mengetahui bahwa persahabatan dan kesetiaan adalah satu-satunya hal yang dapat mereka andalkan dalam diri Cephiro yang sedang hancur. (Sumber: Jaringan Berita Anime)",
     "title": "Magic Knight Rayearth (2026)",
     "totalEpisodes": 10,
-    "type": "Series",
-    "year": 2026,
     "trailerUrl": "https://www.youtube.com/watch?v=67GqhfLw3ys",
-    "englishTitle": "Magic Knight Rayearth"
+    "type": "Series",
+    "year": 2026
   },
   {
+    "anilistId": 186742,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/186742-nZP1PcuUpcGg.jpg",
+    "englishTitle": "A Certain Dark Item",
     "genres": [
       "Action",
       "Sci-Fi"
@@ -1216,11 +1285,13 @@
     "totalEpisodes": 11,
     "trailerUrl": "https://www.youtube.com/watch?v=NNHxQJgZdbQ",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "A Certain Dark Item"
+    "year": 2026
   },
   {
-    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
+    "airingSchedule": "Sabtu • 16:25 WIB",
+    "anilistId": 212799,
+    "banner": "https://media.kitsu.app/anime/51015/cover_image/large-049f766d2a5d0d8e9a7bd97eb6cee573.jpeg",
+    "englishTitle": "The Seven Knights of the Marronnier Kingdom",
     "genres": [
       "Drama",
       "Fantasy",
@@ -1232,6 +1303,8 @@
     "japaneseTitle": "Marronnier Oukoku no Shichinin no Kishi",
     "malId": 64326,
     "maturity": "13+",
+    "nextAiringAt": 1799486700,
+    "nextEpisodeNumber": 13,
     "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
     "rank": 45,
     "rating": "8.5",
@@ -1242,14 +1315,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=wk26nTxUzPY",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Seven Knights of the Marronnier Kingdom",
-    "airingSchedule": "Sabtu • 16:25 WIB",
-    "nextEpisodeNumber": 13,
-    "nextAiringAt": 1799486700
+    "year": 2026
   },
   {
+    "anilistId": 209562,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/209562-dvyIvOOVgDNp.jpg",
+    "englishTitle": "VERTEX FORCE",
     "genres": [
       "Action",
       "Mecha"
@@ -1270,11 +1341,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=JqjXaJysS5w",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "VERTEX FORCE"
+    "year": 2026
   },
   {
+    "anilistId": 209872,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/209872-Qczb4k9Mw0pq.jpg",
+    "englishTitle": "Ranma1/2 (2024) Season 3",
     "genres": [
       "Action",
       "Comedy",
@@ -1296,11 +1368,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=dbe8esPSfYI",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Ranma1/2 (2024) Season 3"
+    "year": 2026
   },
   {
+    "anilistId": 202250,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202250-mpm2cvr92Au2.jpg",
+    "englishTitle": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
     "genres": [
       "Action",
       "Adventure",
@@ -1322,11 +1395,11 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=kXqx3rFSkxc",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!"
+    "year": 2026
   },
   {
-    "banner": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376040-7103-159256.jpg",
+    "anilistId": 202079,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/202079-oeULOdC1R1AR.jpg",
     "genres": [
       "LIDENFILMS"
     ],
@@ -1334,8 +1407,9 @@
     "id": "ojisan-wa-kawaii-mono-ga-osuki",
     "isSigmaOriginal": true,
     "japaneseTitle": "Ojisan wa Kawaii Mono ga Osuki.",
+    "malId": 62907,
     "maturity": "13+",
-    "poster": "https://i1.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376040-7103-159256.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202079-nwBpDUms0Bab.png",
     "rank": 50,
     "rating": "8.5",
     "status": "Ongoing",
@@ -1343,11 +1417,13 @@
     "synopsis": "Nonton Ojisan wa Kawaii Mono ga Osuki. Subtitle Indonesia.",
     "title": "Ojisan wa Kawaii Mono ga Osuki.",
     "totalEpisodes": 12,
+    "trailerUrl": "https://www.youtube.com/watch?v=YKgjylmYeoA",
     "type": "Series",
     "year": 2026
   },
   {
-    "banner": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376088-7038-160053.jpg",
+    "anilistId": 186541,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
     "genres": [
       "Studio A-CAT",
       "Aniplex",
@@ -1366,8 +1442,9 @@
     "id": "mezametara-saikyou-soubi-to-uchuusenmochi-datta-node-ikkodate-mezashite-youhei-toshite-jiyuu-ni-ikitai",
     "isSigmaOriginal": true,
     "japaneseTitle": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
+    "malId": 60948,
     "maturity": "13+",
-    "poster": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376088-7038-160053.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186541-caYpLsLmbCh7.jpg",
     "rank": 51,
     "rating": "8.5",
     "status": "Ongoing",
@@ -1375,11 +1452,14 @@
     "synopsis": "Nonton Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai Subtitle Indonesia.",
     "title": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
     "totalEpisodes": 13,
+    "trailerUrl": "https://www.youtube.com/watch?v=Z9ofT53sz2U",
     "type": "Series",
     "year": 2026
   },
   {
+    "anilistId": 205896,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205896-ElrV8oVAsuax.jpg",
+    "englishTitle": "Full Clearing Another World under a Goddess with Zero Believers",
     "genres": [
       "Adventure",
       "Fantasy"
@@ -1400,11 +1480,11 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=qlMB8vSpLzc",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Full Clearing Another World under a Goddess with Zero Believers"
+    "year": 2026
   },
   {
-    "banner": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793366393-7604-159886.jpg",
+    "anilistId": 200455,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/200455-rlIXyuk0jHE3.jpg",
     "genres": [
       "AT-X",
       "BS Asahi",
@@ -1421,8 +1501,9 @@
     "id": "yowaki-max-reijou-nanoni-ratsuwan-konyakusha-sama-no-kake-ni-notte-shimatta",
     "isSigmaOriginal": true,
     "japaneseTitle": "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+    "malId": 62753,
     "maturity": "13+",
-    "poster": "https://i2.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793366393-7604-159886.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200455-P3XStRQMJ7Di.png",
     "rank": 53,
     "rating": "8.5",
     "status": "Ongoing",
@@ -1430,11 +1511,14 @@
     "synopsis": "Nonton Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta Subtitle Indonesia.",
     "title": "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
     "totalEpisodes": 12,
+    "trailerUrl": "https://www.youtube.com/watch?v=e41RGxVwJRs",
     "type": "Series",
     "year": 2026
   },
   {
+    "anilistId": 185756,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185756-xPCl0RyQ7fXD.jpg",
+    "englishTitle": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
     "genres": [
       "Adventure",
       "Fantasy"
@@ -1455,11 +1539,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=8_Lxr7vO9l0",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3"
+    "year": 2026
   },
   {
+    "anilistId": 209499,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209499-S0sWFrCpft85.jpg",
+    "englishTitle": "TANK CHAIR",
     "genres": [
       "Action",
       "Sci-Fi"
@@ -1480,11 +1565,13 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=ihAvU833DHA",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "TANK CHAIR"
+    "year": 2026
   },
   {
+    "airingSchedule": "Minggu • 22:00 WIB",
+    "anilistId": 209463,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209463-Yxk2q10RXgg8.jpg",
+    "englishTitle": "From Far Away",
     "genres": [
       "Adventure",
       "Fantasy",
@@ -1496,6 +1583,8 @@
     "japaneseTitle": "彼方から",
     "malId": 63753,
     "maturity": "13+",
+    "nextAiringAt": 1798988400,
+    "nextEpisodeNumber": 13,
     "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209463-Yxk2q10RXgg8.jpg",
     "rank": 56,
     "rating": "6.33",
@@ -1506,19 +1595,18 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=dLRKywRu3iM",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "From Far Away",
-    "airingSchedule": "Minggu • 22:00 WIB",
-    "nextEpisodeNumber": 13,
-    "nextAiringAt": 1798988400
+    "year": 2026
   },
   {
+    "anilistId": 160803,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx160803-Rcr3IvhE7q9c.png",
+    "englishTitle": "MAGICAL GIRL RAISING PROJECT restart",
     "genres": [
       "Action",
       "Fantasy",
       "Mahou Shoujo",
-      "Thriller"
+      "Thriller",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "mahou-shoujo-ikusei-keikaku-restart",
@@ -1536,11 +1624,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=34ubb-j0kbI",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "MAGICAL GIRL RAISING PROJECT restart"
+    "year": 2026
   },
   {
+    "anilistId": 209219,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
+    "englishTitle": "So What's Wrong with Getting Reborn as a Goblin?",
     "genres": [
       "Action",
       "Adventure",
@@ -1565,11 +1654,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=ynr8tFWrK4c",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "So What's Wrong with Getting Reborn as a Goblin?"
+    "year": 2026
   },
   {
+    "anilistId": 204011,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204011-hBOwte9MzykA.jpg",
+    "englishTitle": "PSYREN",
     "genres": [
       "Action",
       "Adventure",
@@ -1591,14 +1681,16 @@
     "totalEpisodes": 10,
     "trailerUrl": "https://www.youtube.com/watch?v=fmUpSXFbSK0",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "PSYREN"
+    "year": 2026
   },
   {
+    "anilistId": 199426,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg",
+    "englishTitle": "HOTEL INHUMANS Season 2",
     "genres": [
       "Action",
-      "Drama"
+      "Drama",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "hotel-inhumans-2nd-season",
@@ -1615,11 +1707,11 @@
     "title": "Hotel Inhumans 2nd Season",
     "totalEpisodes": 13,
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "HOTEL INHUMANS Season 2"
+    "year": 2026
   },
   {
-    "banner": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376252-5317-159223.jpg",
+    "anilistId": 206949,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206949-c5hfhixdgvy5.jpg",
     "genres": [
       "BS NTV",
       "Hobby Japan",
@@ -1636,8 +1728,9 @@
     "id": "kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku",
     "isSigmaOriginal": true,
     "japaneseTitle": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
+    "malId": 63382,
     "maturity": "13+",
-    "poster": "https://i0.wp.com/samehadaku.or.at/wp-content/uploads/2026/10/1793376252-5317-159223.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206949-4HYI3YuP0eLI.png",
     "rank": 61,
     "rating": "8.5",
     "status": "Ongoing",
@@ -1645,11 +1738,14 @@
     "synopsis": "Nonton Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku Subtitle Indonesia.",
     "title": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
     "totalEpisodes": 12,
+    "trailerUrl": "https://www.youtube.com/watch?v=gxG4vntLtbk",
     "type": "Series",
     "year": 2026
   },
   {
+    "anilistId": 209502,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/209502-TATgyznMxQOe.jpg",
+    "englishTitle": "The Cold Sato-san is Only Sweet to Me",
     "genres": [
       "Comedy",
       "Romance"
@@ -1670,11 +1766,13 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=8XgKVzuLmJw",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Cold Sato-san is Only Sweet to Me"
+    "year": 2026
   },
   {
+    "airingSchedule": "Selasa • 21:30 WIB",
+    "anilistId": 187316,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187316-jucYCojVTjSY.jpg",
+    "englishTitle": "Suikoden",
     "genres": [
       "Action",
       "Adventure",
@@ -1686,6 +1784,8 @@
     "japaneseTitle": "幻想水滸伝",
     "malId": 61140,
     "maturity": "13+",
+    "nextAiringAt": 1799159400,
+    "nextEpisodeNumber": 13,
     "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187316-jucYCojVTjSY.jpg",
     "rank": 63,
     "rating": "8.5",
@@ -1696,14 +1796,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=m4T9VcBD0vo",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Suikoden",
-    "airingSchedule": "Selasa • 21:30 WIB",
-    "nextEpisodeNumber": 13,
-    "nextAiringAt": 1799159400
+    "year": 2026
   },
   {
+    "anilistId": 211778,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/211778-ZbXEhqfFkj62.jpg",
+    "englishTitle": "The World's Strongest Witch",
     "genres": [
       "Action",
       "Comedy",
@@ -1725,11 +1823,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=snJZD9vxfHY",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The World's Strongest Witch"
+    "year": 2026
   },
   {
-    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/176314-nj2hmqbGQ9HJ.jpg",
+    "anilistId": 152682,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/152682-5Lr6NRpiWh43.jpg",
+    "englishTitle": "Sasaki and Peeps",
     "genres": [
       "Comedy",
       "Fantasy",
@@ -1741,7 +1840,7 @@
     "japaneseTitle": "佐々木とピーちゃん Season2",
     "malId": 52482,
     "maturity": "13+",
-    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176314-lpvca6vjmkeO.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152682-p91VzQq75uZV.jpg",
     "rank": 65,
     "rating": "6.7",
     "status": "Completed",
@@ -1751,17 +1850,19 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=_rb5fEQscrc",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Sasaki and Peeps"
+    "year": 2026
   },
   {
+    "anilistId": 152677,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
+    "englishTitle": "The Detective Is Already Dead Season 2",
     "genres": [
       "Comedy",
       "Drama",
       "Mystery",
       "Romance",
-      "Supernatural"
+      "Supernatural",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "tantei-wa-mou-shindeiru-season-2",
@@ -1779,11 +1880,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=8AnNxEp733c",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Detective Is Already Dead Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 139587,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/139587-XFbotQOPcLC4.jpg",
+    "englishTitle": "Reincarnated as a Sword",
     "genres": [
       "Action",
       "Adventure",
@@ -1805,11 +1907,11 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=TDN4Rh7VvkU",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Reincarnated as a Sword"
+    "year": 2026
   },
   {
-    "banner": "https://otakudesu.blog/wp-content/uploads/2026/10/159518.jpg",
+    "anilistId": 199068,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199068-2afNaytl50Ko.png",
     "genres": [
       "School",
       "Shounen",
@@ -1819,8 +1921,9 @@
     "id": "shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen",
     "isSigmaOriginal": true,
     "japaneseTitle": "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦",
+    "malId": 62534,
     "maturity": "13+",
-    "poster": "https://otakudesu.blog/wp-content/uploads/2026/10/159518.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199068-2afNaytl50Ko.png",
     "rank": 68,
     "rating": "8.5",
     "status": "Ongoing",
@@ -1828,11 +1931,14 @@
     "synopsis": "Mengisahkan Ryouma Echizen, seorang pemain tenis muda asal Jepang. Sebelumnya, Ryouma telah mengikuti pelatihan bersama Tim Nasional Jepang U-17. Sayangnya, ia dikeluarkan dari kamp tersebut karena melanggar aturan yang berlaku. Setelah kejadian tersebut, Ryouma memutuskan untuk tetap ikut si kejuaraan World Cup U-17 mewakili Amerika Serikat. Keputusan ini ia ambil setelah mendapatkan undangan dari sang kakak. Di kejuaraan ini nantinya, Ryouma akan berhadapan dengan negara asalnya sendiri. Mampukah dirinya menjuarai turnamen tersebut?",
     "title": "Shin Tennis no Oujisama: U-17 World Cup – Kesshou Member Ketteisen",
     "totalEpisodes": 13,
+    "trailerUrl": "https://www.youtube.com/watch?v=bsNeADDQFD4",
     "type": "Series",
     "year": 2026
   },
   {
+    "anilistId": 172192,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/172192-jibcmb7wdbzk.jpg",
+    "englishTitle": "A Returner's Magic Should be Special Season 2",
     "genres": [
       "Action",
       "Adventure",
@@ -1854,11 +1960,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=YBWOrQCB9r0",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "A Returner's Magic Should be Special Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 206401,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206401-sKPZQks8FxNL.jpg",
+    "englishTitle": "FX Fighter Kurumi-chan",
     "genres": [
       "Drama",
       "Slice of Life"
@@ -1879,11 +1986,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=7rxIZ3z0S4s",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "FX Fighter Kurumi-chan"
+    "year": 2026
   },
   {
+    "anilistId": 169581,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/169581-cdooqY7Jqy3x.jpg",
+    "englishTitle": "Magical Explorer",
     "genres": [
       "Action",
       "Adventure",
@@ -1907,11 +2015,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=XqrBfyUNYZs",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Magical Explorer"
+    "year": 2026
   },
   {
-    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203490-YQXiymUiDQNA.jpg",
+    "anilistId": 203490,
+    "banner": "https://media.kitsu.app/anime/50797/cover_image/large-1694d732586ca15feeecbf4b6281a999.jpeg",
+    "englishTitle": "Please Excuse My Younger Brothers",
     "genres": [
       "Comedy",
       "Romance",
@@ -1933,11 +2042,12 @@
     "totalEpisodes": 24,
     "trailerUrl": "https://www.youtube.com/watch?v=P927_ZvgUUg",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Please Excuse My Younger Brothers"
+    "year": 2026
   },
   {
+    "anilistId": 207809,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207809-cpS7CAyjN7iP.jpg",
+    "englishTitle": "Red River",
     "genres": [
       "Action",
       "Adventure",
@@ -1961,11 +2071,12 @@
     "totalEpisodes": 24,
     "trailerUrl": "https://www.youtube.com/watch?v=qpFcQ1Bek08",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Red River"
+    "year": 2026
   },
   {
-    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/207329-9IqRSKIsM3TC.jpg",
+    "anilistId": 207329,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/207329-LxklpeDTlJew.jpg",
+    "englishTitle": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
     "genres": [
       "Adventure",
       "Comedy",
@@ -1978,7 +2089,7 @@
     "japaneseTitle": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
     "malId": 63431,
     "maturity": "13+",
-    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/b207329-6VPeZIDfF4Sr.png",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
     "rank": 77,
     "rating": "7.08",
     "status": "Completed",
@@ -1988,11 +2099,13 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=BJXBr_aFF8s",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life"
+    "year": 2026
   },
   {
+    "airingSchedule": "Sabtu • 07:30 WIB",
+    "anilistId": 216557,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/216557-FdbwnWM2oskW.jpg",
+    "englishTitle": "KERORO☆",
     "genres": [
       "Comedy",
       "Sci-Fi"
@@ -2003,6 +2116,8 @@
     "japaneseTitle": "ケロロ軍曹☆",
     "malId": 63157,
     "maturity": "13+",
+    "nextAiringAt": 1799454600,
+    "nextEpisodeNumber": 13,
     "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216557-b72dAqbVEDO7.jpg",
     "rank": 81,
     "rating": "8.5",
@@ -2010,17 +2125,15 @@
     "studio": "Bandai Namco Pictures",
     "synopsis": "Menceritakan Keroro, seorang Sersan dari Bangsa Keron. Ia memiliki tugas untuk menyelidiki Bumi. Di sana, penyamaran Keroro justru terbongkar oleh Fuyuki Hinata dan Natsumi Hinata. Setelah berhasil membongkar penyamaran Keroro, mereka berdua mengambil Keroball yang merupakan sebuah bola kekuatan. Setelah kejadian tersebut, Keroro ditinggalkan oleh markas pusat guna mundur dari misi pengintaianBumi. Kini, Kerorosendirian di sebuahtempat yang asingbaginya.",
     "title": "Keroro Gunsou☆ (2026)",
-    "totalEpisodes": 12,
+    "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=iMyre5xXDzE",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "KERORO☆",
-    "airingSchedule": "Sabtu • 07:30 WIB",
-    "nextEpisodeNumber": 13,
-    "nextAiringAt": 1799454600
+    "year": 2026
   },
   {
+    "anilistId": 210031,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/210031-M4bt0rAmWk5Q.jpg",
+    "englishTitle": "You and I Are Polar Opposites Season 2",
     "genres": [
       "Comedy",
       "Drama",
@@ -2043,11 +2156,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=HW7enBbU_hk",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "You and I Are Polar Opposites Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 171110,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/171110-lgtmKokpevUM.jpg",
+    "englishTitle": "Ascendance of a Bookworm: Adopted Daughter of an Archduke",
     "genres": [
       "Drama",
       "Fantasy",
@@ -2069,11 +2183,12 @@
     "totalEpisodes": 24,
     "trailerUrl": "https://www.youtube.com/watch?v=rtPF6rjrdSU",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Ascendance of a Bookworm: Adopted Daughter of an Archduke"
+    "year": 2026
   },
   {
+    "anilistId": 182616,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/182616-kmIqMEUsLYrO.jpg",
+    "englishTitle": "The Elusive Samurai Season 2",
     "genres": [
       "Action",
       "Adventure"
@@ -2094,11 +2209,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=5xV6uMwR-Xo",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Elusive Samurai Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 189046,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189046-MDk2CaVuRWpb.jpg",
+    "englishTitle": "Re:ZERO -Starting Life in Another World- Season 4",
     "genres": [
       "Action",
       "Adventure",
@@ -2106,7 +2222,8 @@
       "Fantasy",
       "Psychological",
       "Romance",
-      "Thriller"
+      "Thriller",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "re-zero-kara-hajimeru-isekai-seikatsu-season-4",
@@ -2124,15 +2241,17 @@
     "totalEpisodes": 19,
     "trailerUrl": "https://www.youtube.com/watch?v=i8EjBP85cCc",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Re:ZERO -Starting Life in Another World- Season 4"
+    "year": 2026
   },
   {
+    "anilistId": 198946,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/198946-mtAaOmyKraEE.jpg",
+    "englishTitle": "Clevatess Season 2",
     "genres": [
       "Action",
       "Drama",
-      "Fantasy"
+      "Fantasy",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "clevatess-ii-majuu-no-ou-to-itsuwari-no-yuusha-denshou",
@@ -2150,15 +2269,17 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=0N1-8XY_3Rs",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Clevatess Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 187260,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187260-HMkLPy3ZvzW1.jpg",
+    "englishTitle": "I Want to Love You Till Your Dying Day",
     "genres": [
       "Drama",
       "Fantasy",
-      "Romance"
+      "Romance",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "kimi-ga-shinu-made-koi-wo-shitai",
@@ -2176,14 +2297,16 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=zJLbfK_9ZmQ",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "I Want to Love You Till Your Dying Day"
+    "year": 2026
   },
   {
+    "anilistId": 197754,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/197754-cMWxeRdhYrFW.jpg",
+    "englishTitle": "LIAR GAME",
     "genres": [
       "Drama",
-      "Psychological"
+      "Psychological",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "liar-game",
@@ -2201,11 +2324,12 @@
     "totalEpisodes": 26,
     "trailerUrl": "https://www.youtube.com/watch?v=FIPOXj00ysQ",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "LIAR GAME"
+    "year": 2026
   },
   {
+    "anilistId": 103303,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/103303-K73aVOqkCPqL.jpg",
+    "englishTitle": "Sparks of Tomorrow",
     "genres": [
       "Adventure",
       "Comedy",
@@ -2227,11 +2351,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=-W2vs2etG9o",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Sparks of Tomorrow"
+    "year": 2026
   },
   {
+    "anilistId": 178789,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178789-9nHWmoRLlcLu.jpg",
+    "englishTitle": "Mushoku Tensei: Jobless Reincarnation Season 3",
     "genres": [
       "Adventure",
       "Drama",
@@ -2254,11 +2379,12 @@
     "totalEpisodes": 14,
     "trailerUrl": "https://www.youtube.com/watch?v=ODxfIvSgWuo",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Mushoku Tensei: Jobless Reincarnation Season 3"
+    "year": 2026
   },
   {
+    "anilistId": 188388,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/188388-kCSxLPMY2JkD.jpg",
+    "englishTitle": "DIGIMON BEATBREAK",
     "genres": [
       "Action",
       "Adventure",
@@ -2281,16 +2407,18 @@
     "totalEpisodes": 49,
     "trailerUrl": "https://www.youtube.com/watch?v=naNctHU5MQE",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "DIGIMON BEATBREAK"
+    "year": 2026
   },
   {
+    "anilistId": 196012,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/196012-BbzGv8DuqVah.jpg",
+    "englishTitle": "MAO",
     "genres": [
       "Drama",
       "Mystery",
       "Romance",
-      "Supernatural"
+      "Supernatural",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "mao",
@@ -2308,11 +2436,12 @@
     "totalEpisodes": 26,
     "trailerUrl": "https://www.youtube.com/watch?v=eVfpoS0rjw0",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "MAO"
+    "year": 2026
   },
   {
+    "anilistId": 184492,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/184492-JsZazzn4Acqf.jpg",
+    "englishTitle": "Welcome to Demon School! Iruma-kun Season 4",
     "genres": [
       "Comedy",
       "Fantasy",
@@ -2334,11 +2463,12 @@
     "totalEpisodes": 24,
     "trailerUrl": "https://www.youtube.com/watch?v=6Lo1DUCY9nY",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Welcome to Demon School! Iruma-kun Season 4"
+    "year": 2026
   },
   {
+    "anilistId": 209983,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/209983-fJysbFB72IM9.jpg",
+    "englishTitle": "HELL MODE: The Hardcore Gamer Dominates in Another World with Garbage Balancing Season 2",
     "genres": [
       "Action",
       "Adventure",
@@ -2360,11 +2490,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=hr_7R76pUC8",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "HELL MODE: The Hardcore Gamer Dominates in Another World with Garbage Balancing Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 182205,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/182205-fRUoKv6f2JAq.jpg",
+    "englishTitle": "That Time I Got Reincarnated as a Slime Season 4",
     "genres": [
       "Action",
       "Adventure",
@@ -2387,11 +2518,12 @@
     "totalEpisodes": 24,
     "trailerUrl": "https://www.youtube.com/watch?v=ikxIrDr72iA",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "That Time I Got Reincarnated as a Slime Season 4"
+    "year": 2026
   },
   {
+    "anilistId": 207141,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/207141-MvHAS2YVfJzL.jpg",
+    "englishTitle": "Chainsmoker Cat",
     "genres": [
       "Comedy",
       "Ecchi",
@@ -2413,11 +2545,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=KYGgyQtSAdI",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Chainsmoker Cat"
+    "year": 2026
   },
   {
+    "anilistId": 142074,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/142074-X972q2Mdi8y0.jpg",
+    "englishTitle": "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs",
     "genres": [
       "Action",
       "Fantasy",
@@ -2440,11 +2573,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=8G9dunL-zPI",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs"
+    "year": 2026
   },
   {
+    "anilistId": 194829,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/194829-mAQpjlKYA8c2.jpg",
+    "englishTitle": "From Old Country Bumpkin to Master Swordsman II",
     "genres": [
       "Action",
       "Adventure",
@@ -2467,11 +2601,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=N_0FPI1a9Nw",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "From Old Country Bumpkin to Master Swordsman II"
+    "year": 2026
   },
   {
+    "anilistId": 199111,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199111-Z8y9awn2Zb6v.jpg",
+    "englishTitle": "Grand Blue Dreaming Season 3",
     "genres": [
       "Comedy",
       "Slice of Life",
@@ -2493,14 +2628,16 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=KJw6ZZaMOWA",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Grand Blue Dreaming Season 3"
+    "year": 2026
   },
   {
+    "anilistId": 199408,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199408-ouNGkjrw0ohT.jpg",
+    "englishTitle": "A Livid Lady’s Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires",
     "genres": [
       "Drama",
-      "Fantasy"
+      "Fantasy",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "buchigire-reijou-wa-houfuku-wo-chikaimashita",
@@ -2518,11 +2655,11 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=yC4TghEG8q8",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "A Livid Lady’s Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires"
+    "year": 2026
   },
   {
-    "banner": "https://otakudesu.blog/wp-content/uploads/2026/07/Tenkou-saki-no-Seiso-Karen-na-Bishoujo-ga-Mukashi-Danshi-to-Omotte-Issho-ni-Asonda-Osananajimi-Datta-Ken.jpg",
+    "anilistId": 169583,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/169583-wB0yHc7e8Kjk.jpg",
     "genres": [
       "Comedy",
       "Romance",
@@ -2532,8 +2669,9 @@
     "id": "tenkou-saki-no-seiso-karen-na-bishoujo-ga-mukashi-danshi-to-omotte-issho-ni-asonda-osananajimi-datta-ken",
     "isSigmaOriginal": true,
     "japaneseTitle": "転校先の清楚可憐な美少女が、昔男子と思って一緒に遊んだ幼馴染だった件",
+    "malId": 56735,
     "maturity": "13+",
-    "poster": "https://otakudesu.blog/wp-content/uploads/2026/07/Tenkou-saki-no-Seiso-Karen-na-Bishoujo-ga-Mukashi-Danshi-to-Omotte-Issho-ni-Asonda-Osananajimi-Datta-Ken.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169583-0ZTdBGrKNIbe.jpg",
     "rank": 101,
     "rating": "7.00",
     "status": "Ongoing",
@@ -2541,11 +2679,14 @@
     "synopsis": "Waktu kecil dulu, Hayato memiliki seorang teman bernama Nikaido Haruki. Sebelum berpisah dengan Haruki, Hayato membuat janji agar mereka bisa bersama di masa depan nanti. Tujuh tahun berlalu, Hayato pindah ke sebuah sekolah di Tokyo. Kepindahannya ini tidak lepas dari urusan orangtuanya. Di sana, Hayato akhirnya kembali bertemu dengan Haruki. Menariknya, penampilan Haruki sangatlah berbeda jika ia hanya berduaan dengan Hayato. Senyum kecil dan sifat santainya tersebut tidak akan bisa dilihat oleh orang lain kecuali Hayato sendiri.",
     "title": "Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",
     "totalEpisodes": 12,
+    "trailerUrl": "https://www.youtube.com/watch?v=UTsFnJgDJz8",
     "type": "Series",
     "year": 2026
   },
   {
+    "anilistId": 169582,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/169582-D5p5iRI5XqML.jpg",
+    "englishTitle": "The Insipid Prince's Furtive Grab for the Throne",
     "genres": [
       "Action",
       "Comedy",
@@ -2569,11 +2710,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=tcaxQBQMTEk",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Insipid Prince's Furtive Grab for the Throne"
+    "year": 2026
   },
   {
+    "anilistId": 202269,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/202269-u0PTTsiKwrVL.jpg",
+    "englishTitle": "Love Unseen Beneath the Clear Night Sky",
     "genres": [
       "Drama",
       "Romance"
@@ -2594,11 +2736,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=OPZ7TOGxWqI",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Love Unseen Beneath the Clear Night Sky"
+    "year": 2026
   },
   {
+    "anilistId": 198409,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198409-EiWJXfYnvfu4.png",
+    "englishTitle": "The World's Strongest Rearguard",
     "genres": [
       "Action",
       "Adventure",
@@ -2620,11 +2763,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=vdJo_3uZ92s",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The World's Strongest Rearguard"
+    "year": 2026
   },
   {
+    "anilistId": 196974,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/196974-wOXpVEgXm7aR.jpg",
+    "englishTitle": "The Classroom of the Black Cat and a Witch",
     "genres": [
       "Action",
       "Comedy",
@@ -2646,11 +2790,11 @@
     "totalEpisodes": 24,
     "trailerUrl": "https://www.youtube.com/watch?v=uJhshLlQs60",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Classroom of the Black Cat and a Witch"
+    "year": 2026
   },
   {
-    "banner": "https://otakudesu.blog/wp-content/uploads/2026/07/158341-1.jpg",
+    "anilistId": 188139,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/188139-pS4GAV0Am2Wi.jpg",
     "genres": [
       "Fantasy",
       "Romance",
@@ -2660,8 +2804,9 @@
     "id": "futsutsuka-na-akujo-dewa-gozaimasu-ga",
     "isSigmaOriginal": true,
     "japaneseTitle": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～",
+    "malId": 61240,
     "maturity": "13+",
-    "poster": "https://otakudesu.blog/wp-content/uploads/2026/07/158341-1.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188139-1qIJfWxym8FX.jpg",
     "rank": 107,
     "rating": "7.53",
     "status": "Completed",
@@ -2669,11 +2814,14 @@
     "synopsis": "Guna mencari permaisuri berikutnya, lima keluarga bangsawan mengirim putri mereka masing-masing ke Hinamiya, salah satu istana bagi calon permaisuri. Rerin, putri dari keluarga Huang memiliki paras yang cantik dan juga pintar namun tubuhnya sangat lemah. Sementara itu, ada Keigetsu dari keluarga Shu yang di kenal sangat jahat. Pada suara malam, di sebuah festival Reirin dan Keigetsu bertukar tubuh. Ketika terbangun, Reirin menyadari bahwa ia kini berada di tubuh yang sangat sehat. Sementara itu, Keigetsu justru merasa sangat lemah mengingat tubuh dari Reirin memang kurang sehat. Karena kejadian ini, kehidupan mereka berdua mengalami perubahan yang begitu drastis.",
     "title": "Futsutsuka na Akujo dewa Gozaimasu ga",
     "totalEpisodes": 11,
+    "trailerUrl": "https://www.youtube.com/watch?v=nR_vqhD2rGM",
     "type": "Series",
     "year": 2026
   },
   {
+    "anilistId": 185875,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185875-kHVsTIJKPVRJ.jpg",
+    "englishTitle": "Magical Girl Lyrical Nanoha EXCEEDS Gun Blaze Vengeance",
     "genres": [
       "Action",
       "Comedy",
@@ -2697,11 +2845,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=4IcEbMCW-FU",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Magical Girl Lyrical Nanoha EXCEEDS Gun Blaze Vengeance"
+    "year": 2026
   },
   {
+    "anilistId": 190569,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/190569-fQrApHKs9PIz.jpg",
+    "englishTitle": "Jaadugar: A Witch in Mongolia",
     "genres": [
       "Adventure",
       "Drama"
@@ -2722,11 +2871,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=GBHYXPp1lt8",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Jaadugar: A Witch in Mongolia"
+    "year": 2026
   },
   {
+    "anilistId": 202102,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/202102-RBgWbaATyuDt.jpg",
+    "englishTitle": "NEEDY GIRL OVERDOSE",
     "genres": [
       "Adventure",
       "Drama",
@@ -2749,17 +2899,20 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=dxiVApAjPDg",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "NEEDY GIRL OVERDOSE"
+    "year": 2026
   },
   {
+    "anilistId": 187989,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187989-ouxLKb1rZgKw.jpg",
+    "englishTitle": "Scum of the Brave",
     "genres": [
       "Action",
       "Comedy",
       "Drama",
       "Fantasy",
-      "Sci-Fi"
+      "Sci-Fi",
+      "Dark Fantasy",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "yuusha-no-kuzu",
@@ -2777,14 +2930,16 @@
     "totalEpisodes": 24,
     "trailerUrl": "https://www.youtube.com/watch?v=Lh-0y-O7GIg",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Scum of the Brave"
+    "year": 2026
   },
   {
+    "anilistId": 179950,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/179950-j8dYIqYi8KLC.jpg",
+    "englishTitle": "Petals of Reincarnation",
     "genres": [
       "Action",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "reincarnation-no-kaben",
@@ -2802,11 +2957,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=PmcTPE2SrE8",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Petals of Reincarnation"
+    "year": 2026
   },
   {
+    "anilistId": 199221,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199221-b3W0FfJd4zMy.jpg",
+    "englishTitle": "Dr. STONE SCIENCE FUTURE Cour 3",
     "genres": [
       "Action",
       "Adventure",
@@ -2829,11 +2985,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=Ox8hatPxyiQ",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Dr. STONE SCIENCE FUTURE Cour 3"
+    "year": 2026
   },
   {
+    "anilistId": 199588,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199588-I4HoR4YjnpqD.jpg",
+    "englishTitle": "Gals Can't Be Kind to Otaku!?",
     "genres": [
       "Comedy",
       "Romance"
@@ -2854,11 +3011,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=pdWQUnshA4M",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Gals Can't Be Kind to Otaku!?"
+    "year": 2026
   },
   {
+    "anilistId": 194317,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/194317-p7wkLgp4yKrz.jpg",
+    "englishTitle": "The Beginning After the End Season 2",
     "genres": [
       "Action",
       "Adventure",
@@ -2880,11 +3038,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=embD4ae1ufk",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Beginning After the End Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 196029,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/196029-7awWJNlMM0BQ.jpg",
+    "englishTitle": "Kusunoki's Garden of Gods",
     "genres": [
       "Comedy",
       "Fantasy",
@@ -2906,15 +3065,17 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=3FxoxWjrrVg",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Kusunoki's Garden of Gods"
+    "year": 2026
   },
   {
+    "anilistId": 202381,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202381-bxgyUXGtGtZj.jpg",
+    "englishTitle": "Killed again, Mr. Detective.",
     "genres": [
       "Mystery",
       "Psychological",
-      "Supernatural"
+      "Supernatural",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "mata-korosarete-shimatta-no-desu-ne-tantei-sama",
@@ -2932,11 +3093,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=McRzL3kzw3o",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Killed again, Mr. Detective."
+    "year": 2026
   },
   {
+    "anilistId": 179813,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/179813-RZI6o4qilPyH.jpg",
+    "englishTitle": "Rooster Fighter",
     "genres": [
       "Action",
       "Adventure",
@@ -2959,11 +3121,11 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=5hRrvJ08ZSs",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Rooster Fighter"
+    "year": 2026
   },
   {
-    "banner": "https://otakudesu.blog/wp-content/uploads/2026/04/Ichijouma-Mankitsugurashi-Sub.jpg",
+    "anilistId": 195734,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195734-ZWNh9PToiW12.jpg",
     "genres": [
       "Comedy"
     ],
@@ -2971,8 +3133,9 @@
     "id": "ichijouma-mankitsugurashi",
     "isSigmaOriginal": true,
     "japaneseTitle": "一畳間まんきつ暮らし！",
+    "malId": 62018,
     "maturity": "13+",
-    "poster": "https://otakudesu.blog/wp-content/uploads/2026/04/Ichijouma-Mankitsugurashi-Sub.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195734-submxAA36thQ.jpg",
     "rank": 119,
     "rating": "8.5",
     "status": "Ongoing",
@@ -2980,11 +3143,14 @@
     "synopsis": "Menceritakan Meiko Morita, seorang siswi SMA yang tinggal di daerah Akita. Suatu hari, ia terpilih menjadi siswa pindahan khusus di Akademi Putri Amamiya. Ini merupakan sekolah elit dan tidak sembarangan orang bisa masuk. Karena sekolahnya berada di Tokyo, Meiko harus meninggalkan kampung halamannya dan menghadapi ibu kota yang begitu keras. Sesampainya di Tokyo, Meiko justru menempati sebuah kafe yang ternyata telah beralih fungsi menjadi asrama. Kini, Meiko harus hidup di ruangan bekas warnet yang sangat sempit. Mampukah dirinya melakukan hal tersebut?",
     "title": "Ichijouma Mankitsugurashi!",
     "totalEpisodes": 11,
+    "trailerUrl": "https://www.youtube.com/watch?v=4P2dc6mphS4",
     "type": "Series",
     "year": 2026
   },
   {
+    "anilistId": 198374,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/198374-cnzGgIW2KzHr.jpg",
+    "englishTitle": "A Misanthrope Teaches a Class for Demi-Humans",
     "genres": [
       "Comedy",
       "Drama",
@@ -3008,16 +3174,18 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=rb0okw_1ExM",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "A Misanthrope Teaches a Class for Demi-Humans"
+    "year": 2026
   },
   {
+    "anilistId": 179062,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/179062-ZnxW4uWEsV3H.jpg",
+    "englishTitle": "Fire Force Season 3 Part 2",
     "genres": [
       "Action",
       "Drama",
       "Sci-Fi",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "enen-no-shouboutai-san-no-shou-part-2",
@@ -3035,11 +3203,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=-oo17kCYzIA",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Fire Force Season 3 Part 2"
+    "year": 2026
   },
   {
+    "anilistId": 177679,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/177679-9prv8e9LblMw.jpg",
+    "englishTitle": "The Darwin Incident",
     "genres": [
       "Sci-Fi",
       "Thriller"
@@ -3060,11 +3229,11 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=zRann2zoXx0",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Darwin Incident"
+    "year": 2026
   },
   {
-    "banner": "https://otakudesu.blog/wp-content/uploads/2026/01/152828.jpg",
+    "anilistId": 195515,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195515-JYI8JvJvDSZp.jpg",
     "genres": [
       "Adventure",
       "Comedy",
@@ -3077,8 +3246,9 @@
     "id": "yuusha-party-ni-kawaii-ko-ga-ita-node-kokuhaku-shitemita",
     "isSigmaOriginal": true,
     "japaneseTitle": "勇者パーティーにかわいい子がいたので、告白してみた。",
+    "malId": 61983,
     "maturity": "13+",
-    "poster": "https://otakudesu.blog/wp-content/uploads/2026/01/152828.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195515-p1nD71Hmr4ly.jpg",
     "rank": 123,
     "rating": "7.01",
     "status": "Ongoing",
@@ -3086,11 +3256,14 @@
     "synopsis": "Youki dulunya adalah seorang manusia di dunia lain dan kini menjadi iblis. Ia kini berada dalam posisi paling sulit yakni menjadi bawahan Raja Iblis dan mendapatkan tugas untuk mengalahkan para pahlawan. Suatu hari, ia yang sedang berhadapan dengan Party Pahlawan justru terkejut dengan kehadiran seorang gadis cantik bernama Cecilia. Ia adalah pendeta dari Party Pahlawan dan merupakan primadona di dunia tersebut. Tanpa basa-basi, Youki menyatakan cintanya kepada Cecilia. Namun, apakah pernyataan tersebut akan diterima oleh sang Pendeta?",
     "title": "Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita.",
     "totalEpisodes": 13,
+    "trailerUrl": "https://www.youtube.com/watch?v=EIlO6O5W2Ag",
     "type": "Series",
     "year": 2026
   },
   {
+    "anilistId": 180082,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/180082-EoMpR2lHsD73.jpg",
+    "englishTitle": "Chitose Is in the Ramune Bottle",
     "genres": [
       "Comedy",
       "Romance"
@@ -3111,11 +3284,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=wC7FYPFHLeQ",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Chitose Is in the Ramune Bottle"
+    "year": 2026
   },
   {
+    "anilistId": 195322,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195322-LBvpKyDllb8T.jpg",
+    "englishTitle": "My Hero Academia: Vigilantes Season 2",
     "genres": [
       "Action",
       "Adventure",
@@ -3138,11 +3312,11 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=i-8-xFFIOoM",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "My Hero Academia: Vigilantes Season 2"
+    "year": 2026
   },
   {
-    "banner": "https://otakudesu.blog/wp-content/uploads/2026/01/153326.jpg",
+    "anilistId": 176370,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/176370-rTxiCqbzG0DQ.jpg",
     "genres": [
       "Comedy",
       "Fantasy",
@@ -3153,20 +3327,24 @@
     "id": "himesama-goumon-no-jikan-desu-season-2",
     "isSigmaOriginal": true,
     "japaneseTitle": "姫様“拷問”の時間です 第2期",
+    "malId": 58524,
     "maturity": "13+",
-    "poster": "https://otakudesu.blog/wp-content/uploads/2026/01/153326.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176370-hz2H4TUeyGgt.png",
     "rank": 126,
     "rating": "7.34",
     "status": "Ongoing",
     "studio": "PINE JAM",
     "synopsis": "Nonton Himesama “Goumon” no Jikan desu Season 2 Subtitle Indonesia.",
     "title": "Himesama “Goumon” no Jikan desu Season 2",
-    "totalEpisodes": 12,
+    "totalEpisodes": 13,
+    "trailerUrl": "https://www.youtube.com/watch?v=cC-6G5daQBo",
     "type": "Series",
     "year": 2026
   },
   {
+    "anilistId": 184951,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/184951-Rx1mZZfKa9IU.jpg",
+    "englishTitle": "You and I Are Polar Opposites",
     "genres": [
       "Comedy",
       "Romance",
@@ -3188,11 +3366,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=b5vpRUDkhT0",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "You and I Are Polar Opposites"
+    "year": 2026
   },
   {
+    "anilistId": 177385,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/177385-lzz3yIhQhQdB.jpg",
+    "englishTitle": "Journal with Witch",
     "genres": [
       "Drama",
       "Slice of Life"
@@ -3213,16 +3392,19 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=Cbm6m_WfmqI",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Journal with Witch"
+    "year": 2026
   },
   {
+    "anilistId": 166613,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/166613-drS86exJlIjG.jpg",
+    "englishTitle": "Hell’s Paradise Season 2",
     "genres": [
       "Action",
       "Adventure",
       "Mystery",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "jigokuraku-season-2",
@@ -3240,11 +3422,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=JLe_NUnAZVs",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Hell’s Paradise Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 162669,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/162669-SvOE44IccAT0.jpg",
+    "englishTitle": "To Your Eternity Season 3",
     "genres": [
       "Adventure",
       "Drama",
@@ -3268,16 +3451,18 @@
     "totalEpisodes": 22,
     "trailerUrl": "https://www.youtube.com/watch?v=JmT51BjIJ5w",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "To Your Eternity Season 3"
+    "year": 2026
   },
   {
+    "anilistId": 183660,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/183660-RmcBY27wn8A4.jpg",
+    "englishTitle": "Kaya-chan Isn't Scary",
     "genres": [
       "Comedy",
       "Horror",
       "Slice of Life",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "kaya-chan-wa-kowakunai",
@@ -3295,11 +3480,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=un9g38-wbHw",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Kaya-chan Isn't Scary"
+    "year": 2026
   },
   {
+    "anilistId": 192507,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/192507-nv0NJmhQYTgz.jpg",
+    "englishTitle": "In the Clear Moonlit Dusk",
     "genres": [
       "Romance",
       "Slice of Life"
@@ -3320,11 +3506,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=VzJSWjCCn8M",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "In the Clear Moonlit Dusk"
+    "year": 2026
   },
   {
+    "anilistId": 196553,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/196553-00b9nxWpYofj.jpg",
+    "englishTitle": "SI-VIS: The Sound of Heroes",
     "genres": [
       "Action",
       "Drama",
@@ -3348,17 +3535,19 @@
     "totalEpisodes": 24,
     "trailerUrl": "https://www.youtube.com/watch?v=ssg6MbJ9Ejo",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "SI-VIS: The Sound of Heroes"
+    "year": 2026
   },
   {
+    "anilistId": 166617,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/166617-P4w3p0H4lE1O.jpg",
+    "englishTitle": "Fate/strange Fake",
     "genres": [
       "Action",
       "Adventure",
       "Fantasy",
       "Mystery",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "fate-strange-fake",
@@ -3376,14 +3565,16 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=k1G8EvZg_BY",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Fate/strange Fake"
+    "year": 2026
   },
   {
+    "anilistId": 187901,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187901-03I5T8QVX1FG.jpg",
+    "englishTitle": "Dead Account",
     "genres": [
       "Action",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "dead-account",
@@ -3401,11 +3592,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=ynnk0CIyu10",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Dead Account"
+    "year": 2026
   },
   {
+    "anilistId": 163144,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/163144-EyR6TQyQVbx5.jpg",
+    "englishTitle": "TRIGUN STARGAZE",
     "genres": [
       "Action",
       "Comedy",
@@ -3428,11 +3620,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=JBYLkW--zmI",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "TRIGUN STARGAZE"
+    "year": 2026
   },
   {
+    "anilistId": 187941,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187941-wdkhGnf4LUH0.jpg",
+    "englishTitle": "Reincarnated as a Dragon Hatchling",
     "genres": [
       "Action",
       "Adventure",
@@ -3454,11 +3647,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=VPLmZd3ByAM",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Reincarnated as a Dragon Hatchling"
+    "year": 2026
   },
   {
+    "anilistId": 181443,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/181443-Euz60QKDzsLs.jpg",
+    "englishTitle": "DARK MOON: THE BLOOD ALTAR",
     "genres": [
       "Supernatural"
     ],
@@ -3478,11 +3672,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=uPlPWMb-GO0",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "DARK MOON: THE BLOOD ALTAR"
+    "year": 2026
   },
   {
+    "anilistId": 185262,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185262-6EExIkvGk1dI.jpg",
+    "englishTitle": "HELL MODE: The Hardcore Gamer Dominates in Another World with Garbage Balancing",
     "genres": [
       "Action",
       "Adventure",
@@ -3504,11 +3699,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=CjO1Bo297N4",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "HELL MODE: The Hardcore Gamer Dominates in Another World with Garbage Balancing"
+    "year": 2026
   },
   {
+    "anilistId": 178005,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178005-X4Tr7p0sCQbx.jpg",
+    "englishTitle": "Tamon's B-Side",
     "genres": [
       "Comedy",
       "Music",
@@ -3530,11 +3726,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=WM3fJbNObSA",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Tamon's B-Side"
+    "year": 2026
   },
   {
+    "anilistId": 183270,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/183270-LO0vGZ0mCJgW.jpg",
+    "englishTitle": "The Holy Grail of Eris",
     "genres": [
       "Drama",
       "Fantasy",
@@ -3558,23 +3755,25 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=Xl9PRzU1MVw",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Holy Grail of Eris"
+    "year": 2026
   },
   {
-    "banner": "https://otakudesu.blog/wp-content/uploads/2026/01/Omae-Gotoki-ga-Maou-ni-Kateru-to-Omouna.jpg",
+    "anilistId": 191718,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/191718-PjYwTxKsdQva.jpg",
     "genres": [
       "Action",
       "Adventure",
       "Fantasy",
-      "Girls Love"
+      "Girls Love",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "omae-gotoki-ga-maou-ni-kateru-to-omouna",
     "isSigmaOriginal": true,
     "japaneseTitle": "「お前ごときが魔王に勝てると思うな」と勇者パーティを追放されたので、王都で気ままに暮らしたい",
+    "malId": 61587,
     "maturity": "13+",
-    "poster": "https://otakudesu.blog/wp-content/uploads/2026/01/Omae-Gotoki-ga-Maou-ni-Kateru-to-Omouna.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191718-FeR6bnlkqF0J.png",
     "rank": 144,
     "rating": "8.5",
     "status": "Ongoing",
@@ -3582,11 +3781,14 @@
     "synopsis": "Mengisahkan Flum yang kini telah bergabung dengan Party Pahlawan sesuai ramalam. Walau bergabung dengan sebuah party besar, nyatanya bakal Flum tidak ada. Hal yang ia miliki yakni kemampuan Reverse atau Pembalikan. Tentu, tanpa kemampuan bertarung, Flum hanya menjadi beban untuk partynya. Walau begitu, ia tetap memilih untuk tidak menyerah dan terus melatih kemampuannya. Di sisi lain, ada Sean yang setiap harinya menganggu Flum dan membuatnya dijual pada pedagang budak. Merasa bahwa hidupnya tidaklah baik-baik saja, Flum dihadapkan pada dua pilihan yakni dimakan oleh monster atau melawan menggunakan sebuah pedang terkutuk.",
     "title": "Omae Gotoki ga Maou ni Kateru to Omouna",
     "totalEpisodes": 12,
+    "trailerUrl": "https://www.youtube.com/watch?v=LdHck8lxAj8",
     "type": "Series",
     "year": 2026
   },
   {
-    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185753-fKim5yXjaE9I.png",
+    "anilistId": 185753,
+    "banner": "https://media.kitsu.app/anime/49441/cover_image/large-5dc525d12f96ee5022f27d6b3b220467.jpeg",
+    "englishTitle": "MF GHOST Season 3",
     "genres": [
       "Sports"
     ],
@@ -3606,15 +3808,18 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=HJuYJpMJdGs",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "MF GHOST Season 3"
+    "year": 2026
   },
   {
+    "anilistId": 167152,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/167152-6QxZG8Dmf1EL.jpg",
+    "englishTitle": "Sentenced to Be a Hero",
     "genres": [
       "Action",
       "Drama",
-      "Fantasy"
+      "Fantasy",
+      "Dark Fantasy",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "yuusha-kei-ni-shosu-choubatsu-yuusha-9004-tai-keimu-kiroku",
@@ -3632,16 +3837,18 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=GcRs1JC7xeg",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Sentenced to Be a Hero"
+    "year": 2026
   },
   {
+    "anilistId": 191967,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/191967-4CuO4alxzNMR.jpg",
+    "englishTitle": "Hell Teacher: Jigoku Sensei Nube (2025) Part 2",
     "genres": [
       "Action",
       "Comedy",
       "Horror",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "jigoku-sensei-nube-2025-part-2",
@@ -3659,11 +3866,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=qWHY5_G_BG0",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Hell Teacher: Jigoku Sensei Nube (2025) Part 2"
+    "year": 2026
   },
   {
+    "anilistId": 182771,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/182771-93HQnmbLFYbE.jpg",
+    "englishTitle": "A Gentle Noble's Vacation Recommendation",
     "genres": [
       "Adventure",
       "Fantasy",
@@ -3685,11 +3893,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=LKlXRCtlOVY",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "A Gentle Noble's Vacation Recommendation"
+    "year": 2026
   },
   {
+    "anilistId": 185116,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185116-eQ55D57Wj1oJ.jpg",
+    "englishTitle": "GNOSIA",
     "genres": [
       "Drama",
       "Mystery",
@@ -3711,11 +3920,12 @@
     "totalEpisodes": 21,
     "trailerUrl": "https://www.youtube.com/watch?v=Rm4ipMdFpeA",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "GNOSIA"
+    "year": 2026
   },
   {
+    "anilistId": 189275,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189275-WreT2tChg3a0.jpg",
+    "englishTitle": "Medalist Season 2",
     "genres": [
       "Drama",
       "Psychological",
@@ -3737,11 +3947,12 @@
     "totalEpisodes": 9,
     "trailerUrl": "https://www.youtube.com/watch?v=GTaqXo7scOY",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Medalist Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 186524,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186524-JSsyFR3FqTO8.jpg",
+    "englishTitle": "Li'l Miss Vampire Can't Suck Right",
     "genres": [
       "Comedy",
       "Slice of Life",
@@ -3763,11 +3974,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=y9e0wTKaAXI",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Li'l Miss Vampire Can't Suck Right"
+    "year": 2026
   },
   {
+    "anilistId": 183965,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/183965-4VoNIzRuWoE9.jpg",
+    "englishTitle": "Yano-kun's Ordinary Days",
     "genres": [
       "Comedy",
       "Romance",
@@ -3789,11 +4001,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=AVcXFW1fqAk",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Yano-kun's Ordinary Days"
+    "year": 2026
   },
   {
+    "anilistId": 184591,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/184591-ZD4xr3QagPf2.jpg",
+    "englishTitle": "There's No Freaking Way I'll Be Your Lover! Unless…",
     "genres": [
       "Comedy",
       "Romance"
@@ -3814,11 +4027,12 @@
     "totalEpisodes": 5,
     "trailerUrl": "https://www.youtube.com/watch?v=nEj2X9x9M7Q",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "There's No Freaking Way I'll Be Your Lover! Unless…"
+    "year": 2026
   },
   {
+    "anilistId": 194884,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/194884-PwYRWyOUEwZI.jpg",
+    "englishTitle": "Kaguya-sama: Love Is War -Stairway to Adulthood-",
     "genres": [
       "Comedy",
       "Psychological",
@@ -3841,11 +4055,12 @@
     "totalEpisodes": 2,
     "trailerUrl": "https://www.youtube.com/watch?v=LyHTqu5Yg7I",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Kaguya-sama: Love Is War -Stairway to Adulthood-"
+    "year": 2026
   },
   {
+    "anilistId": 186161,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/186161-KYfFUJEVLB1W.jpg",
+    "englishTitle": "With You, Our Love Will Make It Through",
     "genres": [
       "Drama",
       "Fantasy",
@@ -3867,11 +4082,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=NmmfDtxCWeQ",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "With You, Our Love Will Make It Through"
+    "year": 2026
   },
   {
+    "anilistId": 173523,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/173523-m3DvdxCNwX9N.jpg",
+    "englishTitle": "A Mangaka's Weirdly Wonderful Workplace",
     "genres": [
       "Comedy",
       "Slice of Life"
@@ -3892,11 +4108,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=B3oDeY86E9Q",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "A Mangaka's Weirdly Wonderful Workplace"
+    "year": 2026
   },
   {
+    "anilistId": 165530,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/165530-i4Wdldb0zmBf.jpg",
+    "englishTitle": "The Fated Magical Princess: Who Made Me a Princess",
     "genres": [
       "Comedy",
       "Fantasy",
@@ -3918,11 +4135,12 @@
     "totalEpisodes": 16,
     "trailerUrl": "https://www.youtube.com/watch?v=50ctpFeiICk",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Fated Magical Princess: Who Made Me a Princess"
+    "year": 2026
   },
   {
-    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/153800-bgkLxE9SHmUi.jpg",
+    "anilistId": 204747,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204747-2HiX5aLxLNWT.jpg",
+    "englishTitle": "One-Punch Man Season 3",
     "genres": [
       "Action",
       "Comedy",
@@ -3935,7 +4153,7 @@
     "japaneseTitle": "ワンパンマン 3",
     "malId": 52807,
     "maturity": "13+",
-    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx153800-8SpzdHOaZCoU.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204747-INMrngH10Kwq.png",
     "rank": 159,
     "rating": "8.2",
     "status": "Completed",
@@ -3945,11 +4163,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=_YTSMopxyqY",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "One-Punch Man Season 3"
+    "year": 2026
   },
   {
+    "anilistId": 190840,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx190840-CvKAz6aWHB21.png",
+    "englishTitle": "Kingdom",
     "genres": [
       "Action",
       "Drama"
@@ -3970,17 +4189,19 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=xXLf0iAXw_s",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Kingdom"
+    "year": 2026
   },
   {
+    "anilistId": 195600,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195600-UxHvDXwzJxlP.jpg",
+    "englishTitle": "Daemons of the Shadow Realm",
     "genres": [
       "Action",
       "Adventure",
       "Comedy",
       "Fantasy",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "yomi-no-tsugai",
@@ -3998,11 +4219,12 @@
     "totalEpisodes": 24,
     "trailerUrl": "https://www.youtube.com/watch?v=XCyj9KKKjUI",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Daemons of the Shadow Realm"
+    "year": 2026
   },
   {
+    "anilistId": 135865,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/135865-Ws3e7BhBkFxd.jpg",
+    "englishTitle": "Saga of Tanya the Evil",
     "genres": [
       "Action",
       "Fantasy"
@@ -4023,11 +4245,11 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=JwaruTPKq9I",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Saga of Tanya the Evil"
+    "year": 2026
   },
   {
-    "banner": "https://otakudesu.blog/wp-content/uploads/2026/09/KokoOre-Sub-Indo.jpg",
+    "anilistId": 199748,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199748-H2JAicBqBq3b.jpg",
     "genres": [
       "Action",
       "Adventure",
@@ -4037,8 +4259,9 @@
     "id": "koko-wa-ore-ni-makasete-saki-ni-ike-to-itte-kara-10-nen-ga-tattara-densetsu-ni-natteita",
     "isSigmaOriginal": true,
     "japaneseTitle": "ここは俺に任せて先に行けと言ってから10年がたったら伝説になっていた。",
+    "malId": 62617,
     "maturity": "13+",
-    "poster": "https://otakudesu.blog/wp-content/uploads/2026/09/KokoOre-Sub-Indo.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199748-PAFk9pGSUmFL.png",
     "rank": 164,
     "rating": "6.18",
     "status": "Completed",
@@ -4046,11 +4269,14 @@
     "synopsis": "Mengisahkan Luck, seorang penyihir dengan Rank S yang berasal di party pahlawan. Suatu hari, ia terlibat dalam pertempuran sengit bersama Eric dan juga Goran guna mengalahkan Raja Iblis Majinou. Di dalam tekanan yang hebat, Luck memilih mengalahkan musuh tersebut sendirian. Di dimensi tersebut, Luck berhasil mengalahkan sang Raja Iblis dan kini ia kembali ke tempat asalnya. Menariknya, Luck kembali di waktu 10 tahun setelahnya dan kini dirinya dianggap sebagai salah satu pahlawan yang relah mengorbankan diri demi dunia. Mengingat Luck yang tidak terlalu suka dengan gelar tersebut, ia memilih menyembunyikan identitas aslinya dan mengubah namanya menjadi Lock. Bersama dengan mantan rekan-rekannya, ia pun menjalani kehidupan barunya.",
     "title": "Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10-nen ga Tattara Densetsu ni Natteita.",
     "totalEpisodes": 12,
+    "trailerUrl": "https://www.youtube.com/watch?v=_9FRdFYJOdg",
     "type": "Series",
     "year": 2026
   },
   {
+    "anilistId": 196219,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/196219-2F64WTRfqRU9.jpg",
+    "englishTitle": "The Oblivious Saint Can't Contain Her Power",
     "genres": [
       "Drama",
       "Fantasy",
@@ -4072,11 +4298,11 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=R82wqxOXPIM",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Oblivious Saint Can't Contain Her Power"
+    "year": 2026
   },
   {
-    "banner": "https://otakudesu.blog/wp-content/uploads/2026/09/Tai-Ari-deshita.-Ojousama-wa-Kakutou-Game-nante-Shinai-Sub-Indo.jpg",
+    "anilistId": 128757,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/128757-kBnCRYXdyw58.jpg",
     "genres": [
       "Comedy",
       "Girls Love",
@@ -4088,8 +4314,9 @@
     "id": "tai-ari-deshita-ojousama-wa-kakutou-game-nante-shinai",
     "isSigmaOriginal": true,
     "japaneseTitle": "対ありでした。 ～お嬢さまは格闘ゲームなんてしない～",
+    "malId": 46488,
     "maturity": "13+",
-    "poster": "https://otakudesu.blog/wp-content/uploads/2026/09/Tai-Ari-deshita.-Ojousama-wa-Kakutou-Game-nante-Shinai-Sub-Indo.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx128757-Iqc6hTjEYIz4.png",
     "rank": 166,
     "rating": "7.48",
     "status": "Completed",
@@ -4097,11 +4324,14 @@
     "synopsis": "Menceritakan Aya Mitsuki, seorang gadis biasa yang masuk ke sebuah sekolah khusus wanita. Di sana, ia sangat mengagumi Mio Yorue. Ia adalah sosok wanita paling dikagumi disekolahnya serta menjadi pusat perhatian. Namun, siapa sangka dibalik sosok Mio yang sangat anggun dan juga berwibawa, ternyata dirinya menyimpan sebuah rahasia. Saat itu, Aya tidak sengaja melihat Mio yang tengah memainkan sebuah game aksi di ruang kelas. Kejadian ini akhirnya membuat mereka saling dekat satu sama lain.",
     "title": "Tai-Ari deshita. Ojousama wa Kakutou Game nante Shinai",
     "totalEpisodes": 12,
+    "trailerUrl": "https://www.youtube.com/watch?v=5PAsOIcot7I",
     "type": "Series",
     "year": 2026
   },
   {
+    "anilistId": 196187,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/196187-Z9dV6uotmKjM.jpg",
+    "englishTitle": "Smoking Behind the Supermarket with You",
     "genres": [
       "Comedy",
       "Romance",
@@ -4123,11 +4353,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=aOOwNK6Ul6E",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Smoking Behind the Supermarket with You"
+    "year": 2026
   },
   {
+    "anilistId": 201514,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/201514-8dAOB0Xw124G.jpg",
+    "englishTitle": "Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School",
     "genres": [
       "Comedy",
       "Romance"
@@ -4148,11 +4379,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=JoRr4dfpXIU",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School"
+    "year": 2026
   },
   {
+    "anilistId": 206521,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206521-zCIAGsiIkh6G.jpg",
+    "englishTitle": "The World Is Dancing",
     "genres": [
       "Drama"
     ],
@@ -4172,11 +4404,11 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=h2zytdkjAU8",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The World Is Dancing"
+    "year": 2026
   },
   {
-    "banner": "https://otakudesu.blog/wp-content/uploads/2026/10/Otome-Kaijuu-Carameliser-Sub-Indo.jpg",
+    "anilistId": 204466,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204466-cpbNGN9qHrGP.jpg",
     "genres": [
       "Romance",
       "School",
@@ -4187,8 +4419,9 @@
     "id": "otome-kaijuu-caram-liser",
     "isSigmaOriginal": true,
     "japaneseTitle": "乙女怪獣キャラメリゼ",
+    "malId": 63150,
     "maturity": "13+",
-    "poster": "https://otakudesu.blog/wp-content/uploads/2026/10/Otome-Kaijuu-Carameliser-Sub-Indo.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204466-vXMvIs4VOoQd.png",
     "rank": 170,
     "rating": "7.49",
     "status": "Completed",
@@ -4196,11 +4429,14 @@
     "synopsis": "Kuroe Akaishi, seorang siswi SMA yang memiliki penyakit misterius dan tidak diketahui secara pasti penyebabnya. Karena hal itu juga, Akaishi memiliki kepribadian yang suka menyendiri dan memilih menghindari interaksi dengan orang lain. Namun, karena sebuah pertemuan yang secara tak sengaja dengan Arata Minami membuat Akaishi jatuh cinta padanya. Walau begitu, hal ini tidaklah mudah mengingat Arata merupakan cowok paling populer di kelasnya. Kini, Akaishi dihadapkan dengan situasi yang cukup sulit. Mampukah dirinya menjaga batas kewarasan antara akal sehat dan juga asmara?",
     "title": "Otome Kaijuu Caraméliser",
     "totalEpisodes": 12,
+    "trailerUrl": "https://www.youtube.com/watch?v=ECtHlHde3EQ",
     "type": "Series",
     "year": 2026
   },
   {
+    "anilistId": 177637,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/177637-2Ok4Pq0SpvHp.jpg",
+    "englishTitle": "Goodbye, Lara",
     "genres": [
       "Drama",
       "Fantasy",
@@ -4222,11 +4458,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=gjq7xyVdv5I",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Goodbye, Lara"
+    "year": 2026
   },
   {
+    "anilistId": 194219,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/194219-t8ID9kSIpXxf.jpg",
+    "englishTitle": "The Ogre's Bride",
     "genres": [
       "Drama",
       "Fantasy",
@@ -4238,7 +4475,7 @@
     "japaneseTitle": "鬼の花嫁",
     "malId": 61814,
     "maturity": "13+",
-    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/b194219-56EhyK775lga.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b194219-56EhyK775lga.jpg",
     "rank": 172,
     "rating": "6.82",
     "status": "Completed",
@@ -4248,11 +4485,11 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=1hYWc5MCIPk",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Ogre's Bride"
+    "year": 2026
   },
   {
-    "banner": "https://otakudesu.blog/wp-content/uploads/2026/09/Hyakkano-Season-3-Sub-Indo.jpg",
+    "anilistId": 200637,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/200637-q9mehOFbbCgT.jpg",
     "genres": [
       "Comedy",
       "Harem",
@@ -4265,8 +4502,9 @@
     "id": "hyakkano-kimi-no-koto-ga-daidaidaidaidaisuki-na-100-nin-no-kanojo-season-3",
     "isSigmaOriginal": true,
     "japaneseTitle": "君のことが大大大大大好きな100人の彼女 3期",
+    "malId": 62811,
     "maturity": "13+",
-    "poster": "https://otakudesu.blog/wp-content/uploads/2026/09/Hyakkano-Season-3-Sub-Indo.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200637-QLR5uv9SbQ69.jpg",
     "rank": 173,
     "rating": "8.08",
     "status": "Completed",
@@ -4274,11 +4512,14 @@
     "synopsis": "Musim ke-3 dari anime Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo (Hyakkano). Tonton juga cerita sebelumnya:1. Hyakkano2.",
     "title": "Hyakkano: Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo Season 3",
     "totalEpisodes": 12,
+    "trailerUrl": "https://www.youtube.com/watch?v=kvbOPdDfPio",
     "type": "Series",
     "year": 2026
   },
   {
+    "anilistId": 196218,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/196218-lX0y9T76KQkC.jpg",
+    "englishTitle": "The Frontier Lord Begins with Zero Subjects",
     "genres": [
       "Action",
       "Comedy",
@@ -4303,11 +4544,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=5JpTU6wj_-g",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Frontier Lord Begins with Zero Subjects"
+    "year": 2026
   },
   {
+    "anilistId": 209669,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/209669-pX2iiPUsKtXq.jpg",
+    "englishTitle": "Hana-Kimi Season 2",
     "genres": [
       "Comedy",
       "Drama",
@@ -4330,11 +4572,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=dN7LV-oVFBg",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Hana-Kimi Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 197715,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/197715-X8YkpOGY968a.jpg",
+    "englishTitle": "The Villager of Level 999",
     "genres": [
       "Action",
       "Adventure",
@@ -4357,11 +4600,11 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=YfWJLXcN7hI",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Villager of Level 999"
+    "year": 2026
   },
   {
-    "banner": "https://otakudesu.blog/wp-content/uploads/2026/09/Rakudai-Kenja-no-Gakuin-Musou-Sub-Indo.jpg",
+    "anilistId": 208044,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/208044-JtlSTlmp5SmP.jpg",
     "genres": [
       "Action",
       "Adventure",
@@ -4373,8 +4616,9 @@
     "id": "rakudai-kenja-no-gakuin-musou-nidome-no-tensei-s-rank-cheat-majutsushi-boukenroku",
     "isSigmaOriginal": true,
     "japaneseTitle": "落第賢者の学院無双～二度目の転生、Sランクチート魔術師冒険録～",
+    "malId": 63508,
     "maturity": "13+",
-    "poster": "https://otakudesu.blog/wp-content/uploads/2026/09/Rakudai-Kenja-no-Gakuin-Musou-Sub-Indo.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208044-Pm2UhvApQFUh.jpg",
     "rank": 177,
     "rating": "6.20",
     "status": "Completed",
@@ -4382,11 +4626,14 @@
     "synopsis": "Setelah berhasil mengalahkan Raja Iblis, Ephtal dan 3 rekan lainnya mendapatkan gelar bangsawan dari kerajaan. Setelah meraih gelar tersebut, Ephtal mengajarkan berbagai ilmu sihir kepada anak-anak di tempatnya. Sayangnya, umur Ephtal yang sudah terlalu tua memaksanya meninggalkan dunia dan kini kembali bereinkarnasi. Kini, Ephtal kembali berniat untuk mempelajari sihir hingga ke puncaknya. Walau begitu, hal ini tidak mudah mengingat kekuatan sihir di dunia ini mulai menurun. Mampukah dirinya mencapai kekuatan seperti dulu lagi?",
     "title": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",
     "totalEpisodes": 12,
+    "trailerUrl": "https://www.youtube.com/watch?v=QOeItd-RrVs",
     "type": "Series",
     "year": 2026
   },
   {
+    "anilistId": 186863,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/186863-hRsC2yxvILTx.jpg",
+    "englishTitle": "The Cat and the Dragon",
     "genres": [
       "Adventure",
       "Fantasy"
@@ -4407,11 +4654,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=xi4rGcyeYr8",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Cat and the Dragon"
+    "year": 2026
   },
   {
+    "anilistId": 206951,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206951-P1BNNpbqN4zG.jpg",
+    "englishTitle": "My Ribdiculous Reincarnation",
     "genres": [
       "Comedy",
       "Fantasy"
@@ -4432,11 +4680,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=suKjfBsH3UM",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "My Ribdiculous Reincarnation"
+    "year": 2026
   },
   {
+    "anilistId": 196144,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/196144-oWeLz0DOjhYV.jpg",
+    "englishTitle": "SNOWBALL EARTH",
     "genres": [
       "Action",
       "Mecha",
@@ -4458,11 +4707,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=0vTK8SWTgws",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "SNOWBALL EARTH"
+    "year": 2026
   },
   {
+    "anilistId": 199547,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199547-7230SVo56b42.jpg",
+    "englishTitle": "MARRIAGETOXIN",
     "genres": [
       "Action",
       "Comedy",
@@ -4485,11 +4735,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=t0Ruh2QBpqg",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "MARRIAGETOXIN"
+    "year": 2026
   },
   {
+    "anilistId": 206914,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206914-owssGq2CGhRZ.jpg",
+    "englishTitle": "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
     "genres": [
       "Action",
       "Drama",
@@ -4511,11 +4762,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=PvjwzkcaT2Y",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "NIPPON SANGOKU: The Three Nations of the Crimson Sun"
+    "year": 2026
   },
   {
+    "anilistId": 186744,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/186744-9w7jadRZWwYR.jpg",
+    "englishTitle": "Even a Replica Can Fall in Love",
     "genres": [
       "Drama",
       "Romance",
@@ -4537,11 +4789,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=WsT7OO91jXo",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Even a Replica Can Fall in Love"
+    "year": 2026
   },
   {
+    "anilistId": 186497,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/186497-naXtQFMHJaR1.jpg",
+    "englishTitle": "The Ramparts of Ice",
     "genres": [
       "Comedy",
       "Drama",
@@ -4564,11 +4817,12 @@
     "totalEpisodes": 14,
     "trailerUrl": "https://www.youtube.com/watch?v=a7ah5by0Ffw",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "The Ramparts of Ice"
+    "year": 2026
   },
   {
+    "anilistId": 158036,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/158036-gWgQ6wMNsqW7.jpg",
+    "englishTitle": "Eren the Southpaw",
     "genres": [
       "Drama"
     ],
@@ -4588,11 +4842,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=EsQudPqDOQQ",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Eren the Southpaw"
+    "year": 2026
   },
   {
+    "anilistId": 192800,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/192800-1EhTN0zOxQsW.jpg",
+    "englishTitle": "Heroine? Saint? No, I’m an All-Works Maid (And Proud of It)!",
     "genres": [
       "Comedy",
       "Fantasy"
@@ -4613,11 +4868,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=I9V_HpMr3_8",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Heroine? Saint? No, I’m an All-Works Maid (And Proud of It)!"
+    "year": 2026
   },
   {
+    "anilistId": 198376,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/198376-1b4DxjIUwMIY.jpg",
+    "englishTitle": "BanG Dream! YUME∞MITA",
     "genres": [
       "Comedy",
       "Drama",
@@ -4640,11 +4896,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=sMcHl3g6aS4",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "BanG Dream! YUME∞MITA"
+    "year": 2026
   },
   {
+    "anilistId": 182300,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/182300-d1znfWKzn1bT.jpg",
+    "englishTitle": "Wistoria: Wand and Sword Season 2",
     "genres": [
       "Action",
       "Adventure",
@@ -4667,11 +4924,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=57OL0uTIBVg",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Wistoria: Wand and Sword Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 182578,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/182578-p3J3Cs24qe9J.jpg",
+    "englishTitle": "Mission: Yozakura Family Season 2",
     "genres": [
       "Action",
       "Comedy",
@@ -4693,11 +4951,12 @@
     "totalEpisodes": 23,
     "trailerUrl": "https://www.youtube.com/watch?v=dirydQCBa6o",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Mission: Yozakura Family Season 2"
+    "year": 2026
   },
   {
+    "anilistId": 190143,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/190143-0Ffw9Tb9Sjdo.jpg",
+    "englishTitle": "Agents of the Four Seasons: Dance of Spring",
     "genres": [
       "Drama",
       "Fantasy",
@@ -4719,11 +4978,12 @@
     "totalEpisodes": 14,
     "trailerUrl": "https://www.youtube.com/watch?v=3NdlPDtfZU4",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Agents of the Four Seasons: Dance of Spring"
+    "year": 2026
   },
   {
+    "anilistId": 185211,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185211-2wkjFD6tz7l3.jpg",
+    "englishTitle": "Yowayowa Sensei",
     "genres": [
       "Comedy",
       "Ecchi",
@@ -4745,11 +5005,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=UfkutRs8RHM",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Yowayowa Sensei"
+    "year": 2026
   },
   {
+    "anilistId": 21403,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21403-3CvHjmnIays3.jpg",
+    "englishTitle": "Sword Art Online the Movie: Ordinal Scale",
     "genres": [
       "Action",
       "Adventure",
@@ -4772,17 +5033,20 @@
     "totalEpisodes": 1,
     "trailerUrl": "https://www.youtube.com/watch?v=32FLqOWjUfI",
     "type": "Movie",
-    "year": 2026,
-    "englishTitle": "Sword Art Online the Movie: Ordinal Scale"
+    "year": 2026
   },
   {
+    "anilistId": 21425,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21425-Ra8S7DlQHiXb.jpg",
+    "englishTitle": "Black Butler: Book of the Atlantic",
     "genres": [
       "Action",
       "Comedy",
       "Fantasy",
       "Mystery",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "kuroshitsuji-movie-book-of-the-atlantic",
@@ -4799,16 +5063,19 @@
     "totalEpisodes": 1,
     "trailerUrl": "https://www.youtube.com/watch?v=SRV1Hhx6a4Y",
     "type": "Movie",
-    "year": 2026,
-    "englishTitle": "Black Butler: Book of the Atlantic"
+    "year": 2026
   },
   {
+    "anilistId": 179054,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/179054-h88Gux77VioM.jpg",
+    "englishTitle": "Black Butler: Emerald Witch Arc",
     "genres": [
       "Action",
       "Fantasy",
       "Mystery",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "kuroshitsuji-midori-no-majo-hen",
@@ -4825,17 +5092,20 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=Vag2bbe70Y0",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Black Butler: Emerald Witch Arc"
+    "year": 2026
   },
   {
+    "anilistId": 166715,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/166715-0sYIhm6yOOPJ.jpg",
+    "englishTitle": "Black Butler: Public School Arc",
     "genres": [
       "Action",
       "Comedy",
       "Fantasy",
       "Mystery",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "kuroshitsuji-kishuku-gakkou-hen",
@@ -4852,11 +5122,12 @@
     "totalEpisodes": 11,
     "trailerUrl": "https://www.youtube.com/watch?v=N1SqCDrwPLc",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Black Butler: Public School Arc"
+    "year": 2026
   },
   {
+    "anilistId": 111733,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx111733-0nvIm7cJ7BGq.jpg",
+    "englishTitle": "Another World",
     "genres": [
       "Sci-Fi"
     ],
@@ -4873,19 +5144,22 @@
     "synopsis": "Spin-off dari anime movie Hello World, bercerita tentang pertemuan antara Naomi Katagaki dengan Ruri Ichigyou semasa SMA.",
     "title": "Another World",
     "totalEpisodes": 3,
-    "type": "Series",
-    "year": 2026,
     "trailerUrl": "https://www.youtube.com/watch?v=9Reb_TuaUCM",
-    "englishTitle": "Another World"
+    "type": "Series",
+    "year": 2026
   },
   {
+    "anilistId": 6707,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/6707-44Od4mQqKm2f.jpg",
+    "englishTitle": "Black Butler II",
     "genres": [
       "Action",
       "Comedy",
       "Fantasy",
       "Mystery",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "kuroshitsuji-ii",
@@ -4901,11 +5175,12 @@
     "title": "Kuroshitsuji II",
     "totalEpisodes": 18,
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Black Butler II"
+    "year": 2026
   },
   {
+    "anilistId": 177506,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/177506-LOunaLIruTgy.jpg",
+    "englishTitle": "Possibly the Greatest Alchemist of All Time",
     "genres": [
       "Adventure",
       "Fantasy"
@@ -4925,15 +5200,17 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=1_KLp1C_lAQ",
     "type": "Series",
-    "year": 2025,
-    "englishTitle": "Possibly the Greatest Alchemist of All Time"
+    "year": 2025
   },
   {
+    "anilistId": 113415,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/113415-jQBSkxWAAk83.jpg",
+    "englishTitle": "JUJUTSU KAISEN",
     "genres": [
       "Action",
       "Drama",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "jujutsu-kaisen",
@@ -4950,17 +5227,20 @@
     "totalEpisodes": 24,
     "trailerUrl": "https://www.youtube.com/watch?v=RIyb52EMx8c",
     "type": "Series",
-    "year": 2020,
-    "englishTitle": "JUJUTSU KAISEN"
+    "year": 2020
   },
   {
-    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/4898-qqGPkf0qkMDh.jpg",
+    "anilistId": 21425,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21425-Ra8S7DlQHiXb.jpg",
+    "englishTitle": "Black Butler",
     "genres": [
       "Action",
       "Comedy",
       "Fantasy",
       "Mystery",
-      "Supernatural"
+      "Supernatural",
+      "Dark Fantasy",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "kuroshitsuji",
@@ -4968,7 +5248,7 @@
     "japaneseTitle": "黒執事",
     "malId": 4898,
     "maturity": "13+",
-    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx4898-mW4gabZvwmLC.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21425-HHZEaefKU8Jt.png",
     "rating": "7.30",
     "status": "Completed",
     "studio": "A-1 Pictures",
@@ -4977,11 +5257,12 @@
     "totalEpisodes": 25,
     "trailerUrl": "https://www.youtube.com/watch?v=EoipHZFNXv0",
     "type": "Series",
-    "year": 2008,
-    "englishTitle": "Black Butler"
+    "year": 2008
   },
   {
+    "anilistId": 19815,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/19815-BqbuD0wyBS3P.jpg",
+    "englishTitle": "No Game, No Life",
     "genres": [
       "Adventure",
       "Comedy",
@@ -4994,7 +5275,7 @@
     "japaneseTitle": "ノーゲーム・ノーライフ",
     "malId": 19815,
     "maturity": "13+",
-    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/b19815-sEOQ9yQaPKlk.jpg",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b19815-sEOQ9yQaPKlk.jpg",
     "rating": "7.70",
     "status": "Completed",
     "studio": "MADHOUSE",
@@ -5003,11 +5284,12 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=TqMCYf1FibU",
     "type": "Series",
-    "year": 2014,
-    "englishTitle": "No Game, No Life"
+    "year": 2014
   },
   {
+    "anilistId": 21875,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21875-WWkiWSnNcdbt.jpg",
+    "englishTitle": "No Game, No Life Zero",
     "genres": [
       "Action",
       "Adventure",
@@ -5030,11 +5312,12 @@
     "totalEpisodes": 1,
     "trailerUrl": "https://www.youtube.com/watch?v=0i1AxFdlu0M",
     "type": "Movie",
-    "year": 2017,
-    "englishTitle": "No Game, No Life Zero"
+    "year": 2017
   },
   {
+    "anilistId": 21087,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21087-sHb9zUZFsHe1.jpg",
+    "englishTitle": "One-Punch Man",
     "genres": [
       "Action",
       "Comedy",
@@ -5056,10 +5339,10 @@
     "totalEpisodes": 24,
     "trailerUrl": "https://www.youtube.com/watch?v=RzmFKUDOUgw",
     "type": "Series",
-    "year": 2015,
-    "englishTitle": "One-Punch Man"
+    "year": 2015
   },
   {
+    "anilistId": 114466,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/114466-b7gWJOZxyPyB.jpg",
     "genres": [
       "Psychological"
@@ -5070,7 +5353,7 @@
     "japaneseTitle": "DREAMLAND",
     "malId": 51051,
     "maturity": "13+",
-    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/b114466-Em9HW2bfLpBm.png",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b114466-Em9HW2bfLpBm.png",
     "rating": "5.8",
     "status": "Completed",
     "studio": "Unknown Studio",
@@ -5081,11 +5364,14 @@
     "year": 2026
   },
   {
+    "anilistId": 151807,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/151807-37yfQA3ym8PA.jpg",
+    "englishTitle": "Solo Leveling",
     "genres": [
       "Action",
       "Adventure",
-      "Fantasy"
+      "Fantasy",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "ore-dake-level-up-na-ken",
@@ -5102,15 +5388,17 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=HkIKAnwLZCw",
     "type": "Series",
-    "year": 2024,
-    "englishTitle": "Solo Leveling"
+    "year": 2024
   },
   {
+    "anilistId": 176496,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/176496-5oY4k2NRqlYs.jpg",
+    "englishTitle": "Solo Leveling Season 2: Arise from the Shadow",
     "genres": [
       "Action",
       "Adventure",
-      "Fantasy"
+      "Fantasy",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "ore-dake-level-up-na-ken-season-2-arise-from-the-shadow",
@@ -5127,11 +5415,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=byJ7pxxhaDY",
     "type": "Series",
-    "year": 2025,
-    "englishTitle": "Solo Leveling Season 2: Arise from the Shadow"
+    "year": 2025
   },
   {
+    "anilistId": 144176,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/144176-pI0FHoCJ5Rxc.jpg",
+    "englishTitle": "Gods' Games We Play",
     "genres": [
       "Comedy",
       "Drama",
@@ -5154,11 +5443,12 @@
     "totalEpisodes": 13,
     "trailerUrl": "https://www.youtube.com/watch?v=dtWHRG3FzQ8",
     "type": "Series",
-    "year": 2024,
-    "englishTitle": "Gods' Games We Play"
+    "year": 2024
   },
   {
+    "anilistId": 155657,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/155657-lidTkLw8dgWc.jpg",
+    "englishTitle": "Train to the End of the World",
     "genres": [
       "Adventure",
       "Comedy",
@@ -5180,15 +5470,17 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=f244r8O8HgY",
     "type": "Series",
-    "year": 2024,
-    "englishTitle": "Train to the End of the World"
+    "year": 2024
   },
   {
+    "anilistId": 156415,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/156415-9pgnWbRE3ERY.jpg",
+    "englishTitle": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability",
     "genres": [
       "Action",
       "Adventure",
-      "Fantasy"
+      "Fantasy",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "tensei-shitara-dainana-ouji-datta-node-kimama-ni-majutsu-wo-kiwamemasu",
@@ -5205,16 +5497,18 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=aK8Gtxw-9bE",
     "type": "Series",
-    "year": 2024,
-    "englishTitle": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability"
+    "year": 2024
   },
   {
+    "anilistId": 178090,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178090-EgKftuHoDJB7.jpg",
+    "englishTitle": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability Season 2",
     "genres": [
       "Action",
       "Adventure",
       "Fantasy",
-      "Slice of Life"
+      "Slice of Life",
+      "Dark Fantasy"
     ],
     "hasVideo": true,
     "id": "tensei-shitara-dainana-ouji-datta-node-kimama-ni-majutsu-wo-kiwamemasu-2nd-season",
@@ -5231,13 +5525,15 @@
     "totalEpisodes": 12,
     "trailerUrl": "https://www.youtube.com/watch?v=_wN2sC9Pq1c",
     "type": "Series",
-    "year": 2025,
-    "englishTitle": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability Season 2"
+    "year": 2025
   },
   {
+    "anilistId": 198369,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/198369-MmvnBvHzuB3D.jpg",
+    "englishTitle": "Detective Conan: Fallen Angel of the Highway",
     "genres": [
-      "Mystery"
+      "Mystery",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "meitantei-conan-movie-29-highway-no-datenshi",
@@ -5254,15 +5550,17 @@
     "totalEpisodes": 1,
     "trailerUrl": "https://www.youtube.com/watch?v=CsxkouRl7Yo",
     "type": "Movie",
-    "year": 2026,
-    "englishTitle": "Detective Conan: Fallen Angel of the Highway"
+    "year": 2026
   },
   {
+    "anilistId": 195539,
     "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195539-lO5SUdp4SOrq.jpg",
+    "englishTitle": "Cyberpunk: Edgerunners 2",
     "genres": [
       "Action",
       "Drama",
-      "Sci-Fi"
+      "Sci-Fi",
+      "Thriller"
     ],
     "hasVideo": true,
     "id": "cyberpunk-edgerunners-2",
@@ -5279,7 +5577,512 @@
     "totalEpisodes": 10,
     "trailerUrl": "https://www.youtube.com/watch?v=AtJMSUpG9GQ",
     "type": "Series",
-    "year": 2026,
-    "englishTitle": "Cyberpunk: Edgerunners 2"
+    "year": 2026
+  },
+  {
+    "anilistId": 177689,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/177689-hbCQDYraujAG.jpg",
+    "englishTitle": "The Summer Hikaru Died",
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Psychological",
+      "Supernatural",
+      "Thriller",
+      "Dark Fantasy"
+    ],
+    "hasVideo": true,
+    "id": "hikaru-ga-shinda-natsu",
+    "isSigmaOriginal": true,
+    "japaneseTitle": "光が死んだ夏",
+    "malId": 58913,
+    "maturity": "13+",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177689-d0mB5nYgdnhi.jpg",
+    "rating": "8.1",
+    "status": "Completed",
+    "studio": "CygamesPictures",
+    "synopsis": "Two best friends living in a rural Japanese village: Yoshiki and Hikaru. Growing up together, they were inseparable… until the day Hikaru came back from the mountains, and was no longer himself. “Something” has taken over Hikaru’s body, memories, feelings… and everything they know begins to unravel.\n\n(Source: Netflix)",
+    "title": "Hikaru ga Shinda Natsu",
+    "totalEpisodes": 9,
+    "trailerUrl": "https://www.youtube.com/watch?v=sFaO07LwAVg",
+    "type": "Series",
+    "year": 2025
+  },
+  {
+    "anilistId": 161476,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/161476-jg6L0f8n19ak.jpg",
+    "englishTitle": "ISHURA",
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Dark Fantasy"
+    ],
+    "hasVideo": true,
+    "id": "ishura",
+    "isSigmaOriginal": true,
+    "japaneseTitle": "異修羅",
+    "malId": 54449,
+    "maturity": "13+",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx161476-ukTxAPHib1Fg.jpg",
+    "rating": "6.5",
+    "status": "Completed",
+    "studio": "Passione",
+    "synopsis": "In a world where the Demon King has died, a host of demigods capable of felling him have inherited the world: a master fencer who can figure out how to take out their opponent with a single glance; a lancer so swift they can break the sound barrier; a wyvern rogue who fights with three legendary weapons at once; an all-powerful wizard who can speak thoughts into being; and an angelic assassin who deals instant death. Eager to attain the title of “One True Hero,” these champions each pursue challenges against formidable foes and spark conflicts themselves. The battle to determine the mightiest of the mighty begins.\n\n(Source: Yen Press)",
+    "title": "Ishura",
+    "totalEpisodes": 12,
+    "trailerUrl": "https://www.youtube.com/watch?v=k0-cO3zve7A",
+    "type": "Series",
+    "year": 2024
+  },
+  {
+    "anilistId": 176234,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176234-Wx2rAYr7YSD8.jpg",
+    "englishTitle": "ISHURA Season 2",
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Dark Fantasy",
+      "Thriller"
+    ],
+    "hasVideo": true,
+    "id": "ishura-2nd-season",
+    "isSigmaOriginal": true,
+    "japaneseTitle": "異修羅 第2期",
+    "malId": 58484,
+    "maturity": "13+",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176234-Wx2rAYr7YSD8.jpg",
+    "rating": "7.0",
+    "status": "Completed",
+    "studio": "Passione",
+    "synopsis": "The second season of ISHURA.",
+    "title": "Ishura 2nd Season",
+    "totalEpisodes": 12,
+    "trailerUrl": "https://www.youtube.com/watch?v=zzw4HxHkJus",
+    "type": "Series",
+    "year": 2025
+  },
+  {
+    "anilistId": 111314,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/111314-OWfOEbP2ZsSJ.jpg",
+    "englishTitle": "Uzumaki",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Mystery",
+      "Psychological",
+      "Supernatural",
+      "Dark Fantasy",
+      "Thriller"
+    ],
+    "hasVideo": true,
+    "id": "uzumaki",
+    "isSigmaOriginal": true,
+    "japaneseTitle": "うずまき",
+    "malId": 40333,
+    "maturity": "13+",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx111314-ui2D6cvpNumy.jpg",
+    "rating": "5.4",
+    "status": "Completed",
+    "studio": "Akatsuki, Fugaku",
+    "synopsis": "Kurozu-cho, a small fogbound town on the coast of Japan, is cursed. According to Shuichi Saito, the withdrawn boyfriend of teenager Kirie Goshima, their town is haunted not by a person or being but by a pattern: uzumaki, the spiral, the hypnotic secret shape of the world. It manifests itself in small ways: seashells, ferns, whirlpools in water, whirlwinds in air. And in large ways: the spiral marks on people's bodies, the insane obsessions of Shuichi's father, the voice from the cochlea in your inner ear. As the madness spreads, the inhabitants of Kurouzu-cho are pulled ever deeper, as if into a whirlpool from which there is no return...\n\n(Source: VIZ Media)",
+    "title": "Uzumaki",
+    "totalEpisodes": 4,
+    "trailerUrl": "https://www.youtube.com/watch?v=2ivmweJQaco",
+    "type": "Series",
+    "year": 2024
+  },
+  {
+    "anilistId": 185880,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/185880-HiXONnk2jzSc.jpg",
+    "englishTitle": "Blue Exorcist -The Blue Night Saga-",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Supernatural",
+      "Dark Fantasy"
+    ],
+    "hasVideo": true,
+    "id": "ao-no-exorcist-yosuga-hen",
+    "isSigmaOriginal": true,
+    "japaneseTitle": "青の祓魔師 終夜篇",
+    "malId": 59226,
+    "maturity": "13+",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185880-efBIcDBzPiHP.jpg",
+    "rating": "8.0",
+    "status": "Completed",
+    "studio": "Studio VOLN",
+    "synopsis": "Yukio parts ways with Rin and makes his way to the Illuminati. In order to face Yukio, who is seeking strength and the truth, Rin decides that he must learn the secret of their birth.\nWith Mephisto’s guidance, he embarks on a journey to the past.\n\nRin traces the footsteps of their adoptive father, Shirou Fujimoto, and birth mother, Yuri Egin.\nBut the path they took in life was harsher than Rin could have ever imagined….\n\nWhy were children born between the Demon God Satan and a human? What was the Blue Night? And when Rin learns everything, what will be his answer?\n\n(Source: Official Site)",
+    "title": "Ao no Exorcist: Yosuga-hen",
+    "totalEpisodes": 12,
+    "trailerUrl": "https://www.youtube.com/watch?v=OJEcRFdvfss",
+    "type": "Series",
+    "year": 2025
+  },
+  {
+    "anilistId": 143598,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/143598-WWxsc0g9pVB2.jpg",
+    "englishTitle": "Sword of the Demon Hunter: Kijin Gentosho",
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Mystery",
+      "Slice of Life",
+      "Dark Fantasy",
+      "Thriller"
+    ],
+    "hasVideo": true,
+    "id": "kijin-gentoushou",
+    "isSigmaOriginal": true,
+    "japaneseTitle": "鬼人幻燈抄",
+    "malId": 49778,
+    "maturity": "13+",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx143598-FCvAhQJLllSP.png",
+    "rating": "7.0",
+    "status": "Completed",
+    "studio": "Yokohama Animation Lab",
+    "synopsis": "In the Edo period, there was a shrine maiden called \"Itsukihime\" in the mountain village of Kadono. Jinta, a young man who acts as the shrine maiden's guardian despite being a stranger, encounters a mysterious demon who speaks of the far future in the forest where he went to defeat it. From Edo to the Heisei era, this huge Japanese fantasy series follows a demon man who travels through time while continuously questioning the meaning of wielding a sword.\n\n(Source: Crunchyroll News, edited)\n\nNotes:\n\n• The first episode has a runtime of ~1 hour.",
+    "title": "Kijin Gentoushou",
+    "totalEpisodes": 24,
+    "trailerUrl": "https://www.youtube.com/watch?v=xJUaomEmQgs",
+    "type": "Series",
+    "year": 2025
+  },
+  {
+    "anilistId": 163134,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/163134-CqaXjXVivwJ5.jpg",
+    "englishTitle": "Re:ZERO -Starting Life in Another World- Season 3",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Psychological",
+      "Romance",
+      "Thriller",
+      "Dark Fantasy"
+    ],
+    "hasVideo": true,
+    "id": "re-zero-kara-hajimeru-isekai-seikatsu-3rd-season",
+    "isSigmaOriginal": true,
+    "japaneseTitle": "Re:ゼロから始める異世界生活 3rd season",
+    "malId": 54857,
+    "maturity": "13+",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx163134-yieRFbvUOH9a.jpg",
+    "rating": "8.4",
+    "status": "Completed",
+    "studio": "WHITE FOX",
+    "synopsis": "A year has passed since Subaru’s victory at the Sanctuary. He savors a life of fulfillment while Emilia’s camp stands united for the royal selection—until a fateful letter arrives. Anastasia, a royal selection candidate, has invited Emilia to the Watergate City of Priestella. But as the party begins its journey, crisis stirs beneath the surface and Subaru meets a cruel fate once again.\n\n(Source: Crunchyroll)\n\nNote: The first episode has an extended runtime of ~90 minutes, and received an early premiere at Anime Expo on July 5, 2024.",
+    "title": "Re:Zero kara Hajimeru Isekai Seikatsu 3rd Season",
+    "totalEpisodes": 16,
+    "trailerUrl": "https://www.youtube.com/watch?v=qMJNdQFPaHk",
+    "type": "Series",
+    "year": 2024
+  },
+  {
+    "anilistId": 179678,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/179678-3a0lkZVFIrlw.jpg",
+    "englishTitle": "Hell Teacher: Jigoku Sensei Nube (2025)",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Horror",
+      "Supernatural",
+      "Dark Fantasy",
+      "Thriller"
+    ],
+    "hasVideo": true,
+    "id": "jigoku-sensei-nube-2025",
+    "isSigmaOriginal": true,
+    "japaneseTitle": "地獄先生ぬ～べ～ (2025)",
+    "malId": 59342,
+    "maturity": "13+",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx179678-1isykDVghv8Q.png",
+    "rating": "6.4",
+    "status": "Completed",
+    "studio": "Studio KAI",
+    "synopsis": "The story follows Meisuke Nueno, aka \"Nube,\" a psychic teacher with a demon hand, as he battles evil spirits and monsters to protect his students in this saga that employs elements of Japanese mythology and folklore to tell a fan-pleasing action story.\n\nKnown for its occult and horror elements on school ghost stories and urban legends, Nube captivated readers across generations with his heroic efforts to save his students from supernatural threats.",
+    "title": "Jigoku Sensei Nube (2025)",
+    "totalEpisodes": 13,
+    "trailerUrl": "https://www.youtube.com/watch?v=IIXbiYuXpbw",
+    "type": "Series",
+    "year": 2025
+  },
+  {
+    "anilistId": 180746,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/180746-AyfiOMkuHegF.jpg",
+    "englishTitle": "SHIBOYUGI: Playing Death Games to Put Food on the Table",
+    "genres": [
+      "Action",
+      "Drama",
+      "Mystery",
+      "Psychological",
+      "Thriller"
+    ],
+    "hasVideo": true,
+    "id": "shibou-yuugi-de-meshi-wo-kuu",
+    "isSigmaOriginal": true,
+    "japaneseTitle": "死亡遊戯で飯を食う。",
+    "malId": 59711,
+    "maturity": "13+",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180746-eqDiHbzoHMFh.jpg",
+    "rating": "7.1",
+    "status": "Completed",
+    "studio": "Studio DEEN",
+    "synopsis": "At just seventeen, Yuki is a professional death game player. She’s survived enough rounds to know that survival is calculation, not luck—and that failure is final. For most players, the games are a nightmare with no escape. For Yuki, they’re simply business. Yet in a world where rooms turn into graves and every choice could be her last, even experience offers no protection.\n\n(Source: Crunchyroll)\n\nNote: The first episode aired with a runtime of ~47 minutes as opposed to the standard 24 minute long episode.",
+    "title": "Shibou Yuugi de Meshi wo Kuu.",
+    "totalEpisodes": 11,
+    "trailerUrl": "https://www.youtube.com/watch?v=rqp_JkzslnM",
+    "type": "Series",
+    "year": 2026
+  },
+  {
+    "anilistId": 209961,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/209961-88hLnRWbwZiI.jpg",
+    "englishTitle": "SHIBOYUGI: Playing Death Games to Put Food on the Table 44: CLOUDY BEACH",
+    "genres": [
+      "Action",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "hasVideo": true,
+    "id": "shibou-yuugi-de-meshi-wo-kuu-44-cloudy-beach",
+    "isSigmaOriginal": true,
+    "japaneseTitle": "死亡遊戯で飯を食う。44:CLOUDY BEACH",
+    "malId": 63819,
+    "maturity": "13+",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209961-EKMAWTp299Kt.jpg",
+    "rating": "7.0",
+    "status": "Completed",
+    "studio": "Studio DEEN",
+    "synopsis": "Theatrical follow-up to Shibou Yuugi de Meshi wo Kuu.\n\nThis is a story about a deranged world.\n\nPlayer name: Yuuki. Occupation: Professional death game player.\n\nHaving overcome the jinx known as the \"Wall of Thirty,\" which drastically reduces the survival rates of players, Yuuki continues her journey.\n\nGames where death is always close at hand. Her next challenge is on a remote island in the middle of the ocean. There, eight players have gathered. Among them are seasoned veterans whom Yuuki knows.\n\nThe game – \"Cloudy Beach.\"\n\nBeyond the wall, only those who have crossed the wall remain. Today, once again, she will play death games to put food on the table.\n\n(Source: Official Site, translated)",
+    "title": "Shibou Yuugi de Meshi wo Kuu. 44: Cloudy Beach",
+    "totalEpisodes": 1,
+    "trailerUrl": "https://www.youtube.com/watch?v=oaHLU_d2qbI",
+    "type": "Movie",
+    "year": 2026
+  },
+  {
+    "anilistId": 174070,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174070-mrec0spMuATz.jpg",
+    "englishTitle": "Tasuketsu -Fate of the Majority-",
+    "genres": [
+      "Action",
+      "Mystery",
+      "Thriller"
+    ],
+    "hasVideo": true,
+    "id": "tasuuketsu",
+    "isSigmaOriginal": true,
+    "japaneseTitle": "多数欠",
+    "malId": 57945,
+    "maturity": "13+",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174070-mrec0spMuATz.jpg",
+    "rating": "4.7",
+    "status": "Completed",
+    "studio": "Satelight",
+    "synopsis": "Saneatsu Narita finds himself in a game of survival as half of the human population disappears each night!\n\nThe game began suddenly. It was \"Tasuketsu\",  a brutal survival game in which the majority is eliminated. In order to fight back against the immensely powerful emperor masterminding the game, young men and women create their own futures using the mysterious special ability known as \"Special Right.\"\n\n(Source: Crunchyroll, edited)",
+    "title": "Tasuuketsu",
+    "totalEpisodes": 24,
+    "trailerUrl": "https://www.youtube.com/watch?v=FfTW2ImkJl8",
+    "type": "Series",
+    "year": 2024
+  },
+  {
+    "anilistId": 146066,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/146066-gxjPUB1ofAO4.jpg",
+    "englishTitle": "Classroom of the Elite Season 3",
+    "genres": [
+      "Drama",
+      "Psychological",
+      "Thriller"
+    ],
+    "hasVideo": true,
+    "id": "youkoso-jitsuryoku-shijou-shugi-no-kyoushitsu-e-3rd-season",
+    "isSigmaOriginal": true,
+    "japaneseTitle": "ようこそ実力至上主義の教室へ 3rd Season",
+    "malId": 51180,
+    "maturity": "13+",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx146066-zzKl6P6OeEjy.jpg",
+    "rating": "7.8",
+    "status": "Completed",
+    "studio": "Lerche",
+    "synopsis": "The third semester kicks off in high gear with a special boot camp deep in the mountains. Forcibly separated into groups along grade and gender lines, the first, second and third years alike must work together to survive the rugged terrain. Even worse? The leader of the group that comes in last will be expelled. Can Class D make it back to campus intact, or is this where they finally say goodbye to one of their own?\n\n(Source: Seven Seas Entertainment)",
+    "title": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 3rd Season",
+    "totalEpisodes": 13,
+    "trailerUrl": "https://www.youtube.com/watch?v=Z11Ozjk0ufY",
+    "type": "Series",
+    "year": 2024
+  },
+  {
+    "anilistId": 180923,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b180923-6Rd1rrEgU6y0.jpg",
+    "englishTitle": "Lockdown Zone: Level X",
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "hasVideo": true,
+    "id": "kankin-kuiki-level-x",
+    "isSigmaOriginal": true,
+    "japaneseTitle": "監禁区域レベルX",
+    "malId": 59505,
+    "maturity": "13+",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b180923-6Rd1rrEgU6y0.jpg",
+    "rating": "6.0",
+    "status": "Completed",
+    "studio": "Imagica Infos, Imageworks Studio",
+    "synopsis": "Ryoka is awakened by flurry of text messages from her mother! Panicked and rushed, Mom is clearly concerned for Ryoka's safety, but she is not too keen on letting her daughter know why. Her reasoning being that nothing could really properly describe what is happening!\n\nThe world might be ending! And there might be a massive new life-form on the roof of their apartment building!\n\n(Source: Denpa)",
+    "title": "Kankin Kuiki Level X",
+    "totalEpisodes": 4,
+    "trailerUrl": "https://www.youtube.com/watch?v=6wpx2C6ujAg",
+    "type": "Series",
+    "year": 2024
+  },
+  {
+    "anilistId": 171627,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/171627-7esVHhgw69rn.jpg",
+    "englishTitle": "Chainsaw Man – The Movie: Reze Arc",
+    "genres": [
+      "Action",
+      "Drama",
+      "Horror",
+      "Romance",
+      "Supernatural",
+      "Dark Fantasy",
+      "Thriller"
+    ],
+    "hasVideo": true,
+    "id": "chainsaw-man-movie-reze-hen",
+    "isSigmaOriginal": true,
+    "japaneseTitle": "チェンソーマン レゼ篇",
+    "malId": 57555,
+    "maturity": "13+",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171627-ZN9D7P46yHnw.png",
+    "rating": "9.0",
+    "status": "Completed",
+    "studio": "MAPPA",
+    "synopsis": "Denji became “Chainsaw Man”, a boy with a devil’s heart, and is now part of Special Division 4’s devil hunters. After a date with Makima, the woman of his dreams, Denji takes shelter from the rain. There he meets Reze, a girl who works in a café.\n\n(Source: MAPPA CHANNEL)",
+    "title": "Chainsaw Man Movie: Reze-hen",
+    "totalEpisodes": 1,
+    "trailerUrl": "https://www.youtube.com/watch?v=pv8A7eubPQQ",
+    "type": "Movie",
+    "year": 2025
+  },
+  {
+    "anilistId": 178869,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178869-ZFn0hKphaLtk.jpg",
+    "englishTitle": "Clevatess",
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Dark Fantasy"
+    ],
+    "hasVideo": true,
+    "id": "clevatess-majuu-no-ou-to-akago-to-shikabane-no-yuusha",
+    "isSigmaOriginal": true,
+    "japaneseTitle": "クレバテス-魔獣の王と赤子と屍の勇者-",
+    "malId": 59205,
+    "maturity": "13+",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178869-qiEz0gQD8H5N.png",
+    "rating": "7.7",
+    "status": "Completed",
+    "studio": "Lay-duce",
+    "synopsis": "The story centers on the titular Clevatess, the lord of Dark Beasts, who wields both uncanny intellect and destructive power. Frustrated by the 13 heroes tasked to destroy him, he has decided to be rid of humanity once and for all. However, he has been charged with one nuisance: he revived a hero he personally slayed and adopts an orphaned humanoid baby—the last hope to save a dying world. The world stands upon the brink of Armageddon, with the obligation of raising one child holding it all back. Now bound together, what fate awaits this unlikely trio?\n\n(Source: Anime News Network, Crunchyroll, edited)\n\nNote: The first episode aired with a runtime of ~46 minutes as opposed to the standard 24 minute long episode.",
+    "title": "Clevatess: Majuu no Ou to Akago to Shikabane no Yuusha",
+    "totalEpisodes": 12,
+    "trailerUrl": "https://www.youtube.com/watch?v=sX4o5OODMqQ",
+    "type": "Series",
+    "year": 2025
+  },
+  {
+    "anilistId": 174427,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg",
+    "englishTitle": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+    "genres": [
+      "Action",
+      "Ecchi",
+      "Supernatural",
+      "Thriller",
+      "Dark Fantasy"
+    ],
+    "hasVideo": true,
+    "id": "zombie-no-afureta-sekai-de-ore-dake-ga-osowarenai",
+    "isSigmaOriginal": true,
+    "japaneseTitle": "ゾンビのあふれた世界で俺だけが襲われない",
+    "malId": 57990,
+    "maturity": "13+",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg",
+    "rating": "8.5",
+    "status": "Ongoing",
+    "studio": "Acca effe, FRONTIER ENGINE",
+    "synopsis": "In an instant, the daily life of Takemura, an office worker who hates people, changed. Before he knew it, he found himself in a world full of zombies. But for some reason, he is the only one who is not attacked by the zombies.\n\n\"Helping people? Why would I do that? I'm going to live in this world as I please.\" In a post-apocalyptic world where civilization is on the verge of collapse, Takemura has unexpectedly gained great power. As the only person that the zombies won't touch, will he be a hero, or is he just another......?\n\n(Source: Frontier Works, translated)",
+    "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+    "totalEpisodes": 1,
+    "trailerUrl": "https://www.youtube.com/watch?v=ky1EjKvGMrA",
+    "type": "Series",
+    "year": 2027
+  },
+  {
+    "anilistId": 173263,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx173263-c3geIX7XVEcH.jpg",
+    "englishTitle": "Tohai - Ura Rate Mahjong Tohai Roku",
+    "genres": [
+      "Drama",
+      "Psychological",
+      "Sports",
+      "Thriller"
+    ],
+    "hasVideo": true,
+    "id": "touhai-ura-rate-mahjong-touhai-roku",
+    "isSigmaOriginal": true,
+    "japaneseTitle": "凍牌～裏レート麻雀闘牌録～",
+    "malId": 57796,
+    "maturity": "13+",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx173263-c3geIX7XVEcH.jpg",
+    "rating": "6.1",
+    "status": "Completed",
+    "studio": "East Fish Studio",
+    "synopsis": "Money, women, organs. Kei, a high school boy, frequents the underground mahjong parlor teeming with desires, earning him the moniker 'K of Ice' in the underworld due to his cold-hearted strategy and stylish gameplay. Rumors also circulate that he keeps a girl at his home.\n\n(Source: Pony Canyon)",
+    "title": "Touhai: Ura Rate Mahjong Touhai Roku",
+    "totalEpisodes": 20,
+    "trailerUrl": "https://www.youtube.com/watch?v=NZewbQawPD8",
+    "type": "Series",
+    "year": 2024
+  },
+  {
+    "anilistId": 175914,
+    "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/175914-K0Hw6bg3Tf5i.jpg",
+    "englishTitle": "Call of the Night Season 2",
+    "genres": [
+      "Comedy",
+      "Psychological",
+      "Romance",
+      "Slice of Life",
+      "Supernatural",
+      "Dark Fantasy",
+      "Thriller"
+    ],
+    "hasVideo": true,
+    "id": "yofukashi-no-uta-season-2",
+    "isSigmaOriginal": true,
+    "japaneseTitle": "よふかしのうた Season 2",
+    "malId": 58390,
+    "maturity": "13+",
+    "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx175914-VsbL90WzuqoM.jpg",
+    "rating": "8.4",
+    "status": "Completed",
+    "studio": "LIDENFILMS",
+    "synopsis": "Kou overcomes his confusion about becoming a vampire and decides to \"like\" Nazuna, while Nazuna resolves to make Kou \"fall in love\" with her. Without understanding what \"love\" even is, the two of them spend their nights together in a frenzy. Meanwhile, Detective Uguisu Anko is closing in with her plot to kill vampires, not just Nazuna. A vampire's weakness is \"anything they were attached to when they were human\" and so they all try to get rid of this weakness before it's too late. But, Nazuna has no memory of her human life. What is Nazuna's hidden past? Why did Anko start killing vampires? And what is the \"secret\" that Nazuna and Anko share? For Kou, Nazuna, Anko, a fun \"late night\" doesn't end here... a new \"night\" begins!\n\n(Source: HIDIVE)",
+    "title": "Yofukashi no Uta Season 2",
+    "totalEpisodes": 12,
+    "trailerUrl": "https://www.youtube.com/watch?v=m3yAIWZQ6gM",
+    "type": "Series",
+    "year": 2025
   }
 ]

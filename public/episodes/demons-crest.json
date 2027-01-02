@@ -1,7 +1,7 @@
 {
  "id": "demons-crest",
  "title": "Demons’ Crest",
- "total": 10,
+ "total": 13,
  "episodes": [
   {
    "number": 1,
@@ -164,7 +164,7 @@
    "title": "7 Demons’ Crest Episode 7 Subtitle Indonesia Sub December 11, 2026",
    "duration": "24m",
    "synopsis": "Demons’ Crest — 7 Demons’ Crest Episode 7 Subtitle Indonesia Sub December 11, 2026",
-   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
+   "thumbnail": "/thumbs/demons-crest/ep-7.jpg",
    "url": "https://www.blogger.com/video.g?token=AD6v5dwS4u0npBDsO7jnv3qzOyErZX97OpreF0Zv3PZlxVgKhOzvbtmV9-pp7-wHXjXRwZVaUVMYq8s4LdAR9xQ7DaAWQcOeDzspHDL42NVOH3mQeXdkJDsKRplBJ5MPkJE3fudh2qQ",
    "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwS4u0npBDsO7jnv3qzOyErZX97OpreF0Zv3PZlxVgKhOzvbtmV9-pp7-wHXjXRwZVaUVMYq8s4LdAR9xQ7DaAWQcOeDzspHDL42NVOH3mQeXdkJDsKRplBJ5MPkJE3fudh2qQ",
    "servers": [
@@ -181,7 +181,7 @@
    "title": "8 Demons’ Crest Episode 8 Subtitle Indonesia Sub December 18, 2026",
    "duration": "24m",
    "synopsis": "Demons’ Crest — 8 Demons’ Crest Episode 8 Subtitle Indonesia Sub December 18, 2026",
-   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
+   "thumbnail": "/thumbs/demons-crest/ep-8.jpg",
    "url": "https://www.blogger.com/video.g?token=AD6v5dwauGxOuMRnxMEHGbaWTms-Erp_YlaQVN_DFeFUKfShWC5IddmhFtWfuP9IgNZ5zj3Y_NUWv2OC62jRUENjVlmXv6R6rPf0CCbEVzJS2tNF_nu5EsHAbe7mUeHf7QRtl5lfqa4",
    "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwauGxOuMRnxMEHGbaWTms-Erp_YlaQVN_DFeFUKfShWC5IddmhFtWfuP9IgNZ5zj3Y_NUWv2OC62jRUENjVlmXv6R6rPf0CCbEVzJS2tNF_nu5EsHAbe7mUeHf7QRtl5lfqa4",
    "servers": [
@@ -198,7 +198,7 @@
    "title": "9 Demons’ Crest Episode 9 Subtitle Indonesia Sub December 25, 2026",
    "duration": "24m",
    "synopsis": "Demons’ Crest — 9 Demons’ Crest Episode 9 Subtitle Indonesia Sub December 25, 2026",
-   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
+   "thumbnail": "/thumbs/demons-crest/ep-9.jpg",
    "url": "https://www.blogger.com/video.g?token=AD6v5dwbL9UFBnXVxD9Y_7U1egPv7a4wOiE0OCIXdhjbMd2WBMWrnyhp4mK4rDp7T2Y4DsQ2G476bdpJ5yhQ-rEhfA9FNJiMU9uyPtgLdju3H6b9veX4rS8WqeDYPcgQcBL-TJm2Dpe6",
    "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwbL9UFBnXVxD9Y_7U1egPv7a4wOiE0OCIXdhjbMd2WBMWrnyhp4mK4rDp7T2Y4DsQ2G476bdpJ5yhQ-rEhfA9FNJiMU9uyPtgLdju3H6b9veX4rS8WqeDYPcgQcBL-TJm2Dpe6",
    "servers": [
@@ -215,55 +215,68 @@
    "title": "Episode 10",
    "duration": "24m",
    "synopsis": "Demons’ Crest — Episode 10.",
-   "thumbnail": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
-   "url": "https://pixeldrain.com/api/file/A85LW1QM",
-   "embedUrl": "https://pixeldrain.com/api/file/A85LW1QM",
+   "thumbnail": "/thumbs/demons-crest/ep-10.jpg",
+   "url": "https://www.blogger.com/video.g?token=AD6v5dxqytehRNiwqo6Udi-Ksm5XKXRe3YN2gs3hKhxuKT8paKjhdTM4Qk8ScGyd2WLwGsNCFsGOn_syouQohARjZAqUF5u4Tlz523lV-JALiAjsot-B-_dDchujdsfYzyHV8TdjRY2c",
+   "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqytehRNiwqo6Udi-Ksm5XKXRe3YN2gs3hKhxuKT8paKjhdTM4Qk8ScGyd2WLwGsNCFsGOn_syouQohARjZAqUF5u4Tlz523lV-JALiAjsot-B-_dDchujdsfYzyHV8TdjRY2c",
    "servers": [
-    {
-     "serverName": "[Alqanime] Pixeldrain 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/A85LW1QM",
-     "embedUrl": "https://pixeldrain.com/api/file/A85LW1QM"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/NBDMkVKA",
-     "embedUrl": "https://pixeldrain.com/api/file/NBDMkVKA"
-    },
     {
      "serverName": "[Samehadaku] Server 1 720p",
      "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
      "url": "https://www.blogger.com/video.g?token=AD6v5dxqytehRNiwqo6Udi-Ksm5XKXRe3YN2gs3hKhxuKT8paKjhdTM4Qk8ScGyd2WLwGsNCFsGOn_syouQohARjZAqUF5u4Tlz523lV-JALiAjsot-B-_dDchujdsfYzyHV8TdjRY2c",
      "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxqytehRNiwqo6Udi-Ksm5XKXRe3YN2gs3hKhxuKT8paKjhdTM4Qk8ScGyd2WLwGsNCFsGOn_syouQohARjZAqUF5u4Tlz523lV-JALiAjsot-B-_dDchujdsfYzyHV8TdjRY2c"
-    },
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "11 Black Clover 2nd Season Episode 11 Subtitle Indonesia Sub December 12, 2026",
+   "duration": "24m",
+   "synopsis": "Demons’ Crest — 11 Black Clover 2nd Season Episode 11 Subtitle Indonesia Sub December 12, 2026",
+   "thumbnail": "/thumbs/demons-crest/ep-11.jpg",
+   "url": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH",
+   "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH",
+   "servers": [
     {
-     "serverName": "[Alqanime] Pixeldrain 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/FoandebV",
-     "embedUrl": "https://pixeldrain.com/api/file/FoandebV"
-    },
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH",
+     "embedUrl": "https://draft.blogger.com/video.g?token=AD6v5dwz05fYHlVMOch_b98WlpZKEW6Hx_uFOxZQDJrNAyh1GJIOq80DoJ6OP3l-1Flk4AvIU_vwM-HX-dFjE_as5jOF3Npx9_yyVuzNWVALel_JtVwE39V40N3A6pCWzEXOL96ynipH"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "12 Black Clover 2nd Season Episode 12 Subtitle Indonesia Sub December 19, 2026",
+   "duration": "24m",
+   "synopsis": "Demons’ Crest — 12 Black Clover 2nd Season Episode 12 Subtitle Indonesia Sub December 19, 2026",
+   "thumbnail": "/thumbs/demons-crest/ep-12.jpg",
+   "url": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF",
+   "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF",
+   "servers": [
     {
-     "serverName": "[Alqanime] Pixeldrain 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/xa9xKwFM",
-     "embedUrl": "https://pixeldrain.com/api/file/xa9xKwFM"
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzMvbtuLQsJ8PuzIAl-IfTVaffdaE8saeRpiY0-HmrEnKQY_TotscgNL3eHu3zrw9xxtZtCYDDPVpAqIDKB7VoMSn1F_Okzd8zDBwiavBXbfmjfzr5m1MtHGQ1Z846MgfEj_oSF"
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "title": "13 Black Clover 2nd Season Episode 13 Subtitle Indonesia Sub December 26, 2026",
+   "duration": "24m",
+   "synopsis": "Demons’ Crest — 13 Black Clover 2nd Season Episode 13 Subtitle Indonesia Sub December 26, 2026",
+   "thumbnail": "/thumbs/demons-crest/ep-13.jpg",
+   "url": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv",
+   "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv",
+   "servers": [
+    {
+     "serverName": "[Samehadaku] Server 1 720p",
+     "quality": "720p HD",
+     "url": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv",
+     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwLm7HEmqJYnuMWrwL3tnDIScCAg6N-P36gJ3FUpYWR7lN5c2rlm9Yqii5P6emnvE4mZ6cKU3gm6nTME4K2qvJH_hKUPtWG9k-A1o-uPM-bFxRRCwhRFTGW5YiXWAobApZLDRQv"
     }
    ]
   }
- ],
- "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
- "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
- "anilistId": 203275,
- "malId": 63045
+ ]
 }

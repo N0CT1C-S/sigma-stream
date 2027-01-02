@@ -429,6 +429,52 @@ function cleanEpisodeTitle(
   return fallbackTitle || `Episode ${epNum}`;
 }
 
+function getEpisodeFallbackThumbnail(
+  mediaId: string,
+  epNumber: number,
+  mediaTitle?: string,
+  epIndex = 0
+): string {
+  const palettes: Array<[string, string, string]> = [
+    ['#0f172a', '#581c87', '#ec4899'],
+    ['#0c0a09', '#78350f', '#f59e0b'],
+    ['#030712', '#1e3a8a', '#38bdf8'],
+    ['#05130d', '#064e3b', '#34d399'],
+    ['#150505', '#7f1d1d', '#f87171'],
+    ['#0a0a12', '#312e81', '#818cf8'],
+    ['#121212', '#3f3f46', '#d4d4d8'],
+    ['#140810', '#831843', '#f472b6'],
+  ];
+  const key = `${mediaId}:${epNumber}:${epIndex}`;
+  let hash = 2166136261;
+  for (let i = 0; i < key.length; i += 1) {
+    hash ^= key.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  const [c0, c1, accent] = palettes[Math.abs(hash) % palettes.length];
+  const title = (mediaTitle || mediaId.replace(/-/g, ' '))
+    .replace(/[<>&"']/g, '')
+    .slice(0, 32);
+  const epLabel = Number.isFinite(epNumber) ? epNumber : epIndex + 1;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${c0}"/>
+      <stop offset="100%" stop-color="${c1}"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <circle cx="520" cy="80" r="170" fill="${accent}" opacity="0.16"/>
+  <circle cx="90" cy="310" r="140" fill="${accent}" opacity="0.10"/>
+  <text x="430" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="190" fill="#ffffff" opacity="0.14">${epLabel}</text>
+  <rect x="28" y="26" rx="14" width="128" height="44" fill="#000000" opacity="0.55" stroke="${accent}" stroke-width="2"/>
+  <text x="92" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="22" fill="#ffffff">EP ${epLabel}</text>
+  <text x="28" y="320" font-family="Arial, sans-serif" font-weight="800" font-size="26" fill="#ffffff">${title}</text>
+  <rect x="28" y="336" width="88" height="5" fill="${accent}"/>
+</svg>`;
+  return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+}
+
 function normalizeExternalCatalogEntry(entry: ExternalCatalogEntry): MediaItem {
   const safeType: 'Series' | 'Movie' = entry.type === 'Movie' ? 'Movie' : 'Series';
   const rawStatus = String(entry.status || "").toLowerCase();
@@ -458,7 +504,7 @@ function normalizeExternalCatalogEntry(entry: ExternalCatalogEntry): MediaItem {
                 title: `Episode ${epNum}`,
                 duration: safeType === 'Movie' ? '1j 45m' : '24m',
                 synopsis: `${entry.title} — Episode ${epNum}.`,
-                thumbnail: entry.banner || entry.poster || '',
+                thumbnail: '',
                 sources: [],
               };
             }),
@@ -633,7 +679,7 @@ function mergeExternalEpisodesIntoMedia(
             (jsonEp?.synopsis || '').trim() ||
             baseEp?.synopsis ||
             `${item.title} — Episode ${epNum}.`,
-          thumbnail: ((jsonEp?.thumbnail || '').includes('/thumbnail.jpg') ? '' : (jsonEp?.thumbnail || '').trim()) || baseEp?.thumbnail || item.banner || '',
+          thumbnail: ((jsonEp?.thumbnail || '').includes('/thumbnail.jpg') ? '' : (jsonEp?.thumbnail || '').trim()) || baseEp?.thumbnail || getEpisodeFallbackThumbnail(item.id, epNum, item.title),
           sources,
         });
       }
@@ -1111,7 +1157,7 @@ const INITIAL_CATALOG: MediaItem[] = [
 
 const HISTORY_KEY = 'sigma_stream_history';
 const MYLIST_KEY = 'sigma_stream_mylist';
-const ARTWORK_CACHE_KEY = 'sigma_stream_artwork_cache_v3';
+const ARTWORK_CACHE_KEY = 'sigma_stream_artwork_cache_v4';
 const DEFAULT_GENRES = [
   'Semua',
   'Action',
@@ -1151,9 +1197,11 @@ function applyArtworkMap(
       trailerUrl: apiData.trailerUrl || item.trailerUrl,
       seasons: item.seasons.map((s) => ({
         ...s,
-        episodes: s.episodes.map((ep) => ({
+        episodes: s.episodes.map((ep, epIndex) => ({
           ...ep,
-          thumbnail: ep.thumbnail || realBanner,
+          thumbnail:
+            ep.thumbnail ||
+            getEpisodeFallbackThumbnail(item.id, ep.number, item.title, epIndex),
         })),
       })),
     };
@@ -1508,18 +1556,31 @@ interface ArtworkImageProps {
   src: string;
   alt: string;
   malId?: number;
+  fallbackSrc?: string;
   className?: string;
 }
 
-function ArtworkImage({ src, alt, malId, className = '' }: ArtworkImageProps) {
-  const [resolvedSrc, setResolvedSrc] = useState<string>(src);
+function ArtworkImage({ src, alt, malId, fallbackSrc, className = '' }: ArtworkImageProps) {
+  const [resolvedSrc, setResolvedSrc] = useState<string>(src || fallbackSrc || '');
   const [failed, setFailed] = useState<boolean>(false);
+  const triedFallbackRef = useRef<boolean>(false);
   const triedJikanRef = useRef<boolean>(false);
-  const attemptJikanFallback = async () => {
+
+  const attemptFallback = async () => {
+    if (
+      fallbackSrc &&
+      fallbackSrc !== resolvedSrc &&
+      !triedFallbackRef.current
+    ) {
+      triedFallbackRef.current = true;
+      setResolvedSrc(fallbackSrc);
+      setFailed(false);
+      return;
+    }
     if (!triedJikanRef.current && malId && malId > 0) {
       triedJikanRef.current = true;
       const jikanImg = await fetchJikanArtworkThrottled(malId);
-      if (jikanImg) {
+      if (jikanImg && jikanImg !== resolvedSrc) {
         setResolvedSrc(jikanImg);
         setFailed(false);
         return;
@@ -1527,17 +1588,24 @@ function ArtworkImage({ src, alt, malId, className = '' }: ArtworkImageProps) {
     }
     setFailed(true);
   };
+
   useEffect(() => {
+    triedFallbackRef.current = false;
     triedJikanRef.current = false;
     if (src) {
       setResolvedSrc(src);
       setFailed(false);
+    } else if (fallbackSrc) {
+      setResolvedSrc(fallbackSrc);
+      setFailed(false);
     } else if (malId && malId > 0) {
-      attemptJikanFallback();
+      void attemptFallback();
     } else {
       setFailed(true);
     }
-  }, [src, malId]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [src, fallbackSrc, malId]);
+
   if (failed || !resolvedSrc) {
     return (
       <div className="w-full h-full flex flex-col items-center justify-center p-3 pt-10 text-center bg-gradient-to-br from-zinc-800 via-zinc-900 to-black">
@@ -1555,8 +1623,10 @@ function ArtworkImage({ src, alt, malId, className = '' }: ArtworkImageProps) {
       src={resolvedSrc}
       alt={alt}
       loading="lazy"
+      decoding="async"
+      referrerPolicy="no-referrer"
       onLoad={() => setFailed(false)}
-      onError={attemptJikanFallback}
+      onError={() => void attemptFallback()}
       className={className}
     />
   );
@@ -1661,6 +1731,7 @@ function NetflixCarouselRow({
                   <div className="aspect-[2/3] w-full overflow-hidden bg-zinc-900 relative">
                     <ArtworkImage
                       src={item.poster}
+                      fallbackSrc={item.banner}
                       alt={item.title}
                       malId={item.malId}
                       className="w-full h-full object-cover object-center transition-transform duration-500 group-hover/card:scale-110"
@@ -3593,6 +3664,7 @@ export default function App() {
                   <div className="aspect-[2/3] overflow-hidden bg-zinc-900">
                     <ArtworkImage
                       src={item.poster}
+                      fallbackSrc={item.banner}
                       alt={item.title}
                       malId={item.malId}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -3665,6 +3737,7 @@ export default function App() {
                   >
                     <ArtworkImage
                       src={slide.banner}
+                      fallbackSrc={slide.poster}
                       alt={slide.title}
                       malId={slide.malId}
                       className="w-full h-full object-cover object-center"
@@ -3906,6 +3979,7 @@ export default function App() {
                         <div className="relative aspect-video overflow-hidden bg-zinc-900">
                           <ArtworkImage
                             src={resolvedBanner}
+                            fallbackSrc={media.poster || hist.banner}
                             alt={hist.title}
                             malId={media.malId}
                             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -4291,6 +4365,7 @@ export default function App() {
                       <div className="relative w-24 aspect-video rounded-xl overflow-hidden bg-zinc-900 flex-none">
                         <ArtworkImage
                           src={media.banner || hist.banner}
+                          fallbackSrc={media.poster || hist.banner}
                           alt={hist.title}
                           malId={media.malId}
                           className="w-full h-full object-cover"
@@ -4356,6 +4431,7 @@ export default function App() {
             <div className="relative h-64 sm:h-96 w-full overflow-hidden">
               <ArtworkImage
                 src={detailItem.banner}
+                fallbackSrc={detailItem.poster}
                 alt={detailItem.title}
                 malId={detailItem.malId}
                 className="w-full h-full object-cover"
@@ -4499,6 +4575,12 @@ export default function App() {
                   {detailItem.seasons[selectedDetailSeasonIdx]?.episodes.map(
                     (ep, epIdx) => {
                       const hasOfficialMuse = ep.sources.some((s) => s.isOfficial);
+                      const episodeFallbackThumb = getEpisodeFallbackThumbnail(
+                        detailItem.id,
+                        ep.number,
+                        detailItem.title,
+                        epIdx
+                      );
                       return (
                         <div
                           key={ep.id}
@@ -4517,7 +4599,8 @@ export default function App() {
                           </span>
                           <div className="relative w-28 sm:w-36 aspect-video rounded-xl overflow-hidden bg-zinc-900 flex-none">
                             <ArtworkImage
-                              src={ep.thumbnail || detailItem.banner}
+                              src={ep.thumbnail || episodeFallbackThumb}
+                              fallbackSrc={episodeFallbackThumb}
                               alt={ep.title}
                               malId={detailItem.malId}
                               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"

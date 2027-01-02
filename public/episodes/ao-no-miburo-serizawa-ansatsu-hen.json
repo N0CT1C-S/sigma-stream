@@ -1,957 +1,741 @@
 {
- "id": "ao-no-miburo-serizawa-ansatsu-hen",
- "title": "Ao no Miburo: Serizawa Ansatsu-hen",
- "total": 14,
- "episodes": [
-  {
-   "number": 1,
-   "title": "Wild Brawl",
-   "duration": "24m",
-   "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 1.",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/604/1511242.jpg",
-   "url": "https://www.mp4upload.com/embed-9bgswwamfcqv.html",
-   "embedUrl": "https://www.mp4upload.com/embed-9bgswwamfcqv.html",
-   "servers": [
+  "id": "ao-no-miburo-serizawa-ansatsu-hen",
+  "title": "Ao no Miburo: Serizawa Ansatsu-hen",
+  "total": 14,
+  "episodes": [
     {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/9bgswwamfcqv",
-     "embedUrl": "https://www.mp4upload.com/embed-9bgswwamfcqv.html"
+      "number": 1.0,
+      "title": "Wild Brawl",
+      "duration": "24m",
+      "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 1.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/604/1511242.jpg",
+      "url": "https://www.mp4upload.com/embed-9bgswwamfcqv.html",
+      "embedUrl": "https://www.mp4upload.com/embed-9bgswwamfcqv.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/9bgswwamfcqv",
+          "embedUrl": "https://www.mp4upload.com/embed-9bgswwamfcqv.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/4a2328si1m9p",
+          "embedUrl": "https://www.mp4upload.com/embed-4a2328si1m9p.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/rout5fvlyn0h",
+          "embedUrl": "https://www.mp4upload.com/embed-rout5fvlyn0h.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/auwprbw4tbks",
+          "embedUrl": "https://www.mp4upload.com/embed-auwprbw4tbks.html",
+          "label": "360p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/vxc343k30omu",
+          "embedUrl": "https://www.mp4upload.com/embed-vxc343k30omu.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "Video",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxIxFpKeN7fbSeaVxJsLWLNFernHaDqvWN0G7Yr98WPQxj2M7p8FzE3VXFVWkVM91uyTaCk31MfnWugYNYxgON-3lMR18gRQsju-H_PBof7i09D0a1InuIWalT5n__85DEvGn2n",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxIxFpKeN7fbSeaVxJsLWLNFernHaDqvWN0G7Yr98WPQxj2M7p8FzE3VXFVWkVM91uyTaCk31MfnWugYNYxgON-3lMR18gRQsju-H_PBof7i09D0a1InuIWalT5n__85DEvGn2n",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/4a2328si1m9p",
-     "embedUrl": "https://www.mp4upload.com/embed-4a2328si1m9p.html"
+      "number": 2.0,
+      "title": "The Path of Humanity",
+      "duration": "24m",
+      "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 2.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/605/1513636.jpg",
+      "url": "https://www.mp4upload.com/embed-2er8nqvhoci5.html",
+      "embedUrl": "https://www.mp4upload.com/embed-2er8nqvhoci5.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/1p6un73dplq9",
+          "embedUrl": "https://www.mp4upload.com/embed-1p6un73dplq9.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/s9gaznpc4epb",
+          "embedUrl": "https://www.mp4upload.com/embed-s9gaznpc4epb.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/inp73es6f54y",
+          "embedUrl": "https://www.mp4upload.com/embed-inp73es6f54y.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/2er8nqvhoci5",
+          "embedUrl": "https://www.mp4upload.com/embed-2er8nqvhoci5.html",
+          "label": "360p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "Video",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwpCwAktqYhdkl-HaDY4SFaleeXQ7TF3ufV7khW9EK1i3v20r551cIwNcte_EP-Zk3OigM76wjQCIuFL50kw_QNiUzfiXklDf3LOJS6P1iGGS9valh95V0vNWYl2kYJFkah1q8h",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpCwAktqYhdkl-HaDY4SFaleeXQ7TF3ufV7khW9EK1i3v20r551cIwNcte_EP-Zk3OigM76wjQCIuFL50kw_QNiUzfiXklDf3LOJS6P1iGGS9valh95V0vNWYl2kYJFkah1q8h",
+          "bitrate": "",
+          "label": "720p HD"
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/rout5fvlyn0h",
-     "embedUrl": "https://www.mp4upload.com/embed-rout5fvlyn0h.html"
+      "number": 3.0,
+      "title": "A Lone Sheep",
+      "duration": "24m",
+      "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 3.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519338.jpg",
+      "url": "https://www.mp4upload.com/embed-uzic4pmaysmw.html",
+      "embedUrl": "https://www.mp4upload.com/embed-uzic4pmaysmw.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/uzic4pmaysmw",
+          "embedUrl": "https://www.mp4upload.com/embed-uzic4pmaysmw.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/ndjqs227amz9",
+          "embedUrl": "https://www.mp4upload.com/embed-ndjqs227amz9.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/7yp7ewx2d7ag",
+          "embedUrl": "https://www.mp4upload.com/embed-7yp7ewx2d7ag.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/gyadblbxqayy",
+          "embedUrl": "https://www.mp4upload.com/embed-gyadblbxqayy.html",
+          "bitrate": "",
+          "label": "360p SD"
+        },
+        {
+          "serverName": "[Auto] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/embed-dvhw9rlh4qzd.html",
+          "embedUrl": "https://www.mp4upload.com/embed-dvhw9rlh4qzd.html",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/auwprbw4tbks",
-     "embedUrl": "https://www.mp4upload.com/embed-auwprbw4tbks.html"
+      "number": 4.0,
+      "title": "Infamy",
+      "duration": "24m",
+      "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 4.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/609/1522697.jpg",
+      "url": "https://www.mp4upload.com/embed-uf7e1rzauyfy.html",
+      "embedUrl": "https://www.mp4upload.com/embed-uf7e1rzauyfy.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/uf7e1rzauyfy",
+          "embedUrl": "https://www.mp4upload.com/embed-uf7e1rzauyfy.html",
+          "bitrate": "",
+          "label": "1080p FHD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/2ac9frk9iuq2",
+          "embedUrl": "https://www.mp4upload.com/embed-2ac9frk9iuq2.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/n6cst0ewr38b",
+          "embedUrl": "https://www.mp4upload.com/embed-n6cst0ewr38b.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/rhb5ijgwq329",
+          "embedUrl": "https://www.mp4upload.com/embed-rhb5ijgwq329.html",
+          "bitrate": "",
+          "label": "360p SD"
+        },
+        {
+          "serverName": "Video",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwiJb8CwDQfThm3lruH4MOi0A8n5zSG5sDIJDBcIZ53441IN6fZ0u-WbDyqw5yK0qj7CXTnPjJB14lgHN6JFjJ_EqfDFOIjL5Y4NViqkViBChf49Euj2pg9Gn60bUJFQScaQaSB",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwiJb8CwDQfThm3lruH4MOi0A8n5zSG5sDIJDBcIZ53441IN6fZ0u-WbDyqw5yK0qj7CXTnPjJB14lgHN6JFjJ_EqfDFOIjL5Y4NViqkViBChf49Euj2pg9Gn60bUJFQScaQaSB",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
     },
     {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/vxc343k30omu",
-     "embedUrl": "https://www.mp4upload.com/embed-vxc343k30omu.html"
+      "number": 5.0,
+      "title": "Firefly Glow",
+      "duration": "24m",
+      "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 5.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/610/1525653.jpg",
+      "url": "https://www.mp4upload.com/embed-41ln0gezgn9y.html",
+      "embedUrl": "https://www.mp4upload.com/embed-41ln0gezgn9y.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/41ln0gezgn9y",
+          "embedUrl": "https://www.mp4upload.com/embed-41ln0gezgn9y.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/ilk0i5yybdg3",
+          "embedUrl": "https://www.mp4upload.com/embed-ilk0i5yybdg3.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/nmuckfvne31b",
+          "embedUrl": "https://www.mp4upload.com/embed-nmuckfvne31b.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/moh7vvsjc7e2",
+          "embedUrl": "https://www.mp4upload.com/embed-moh7vvsjc7e2.html",
+          "label": "360p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "Video",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwnsfQ0WDMIs_tWzf4r8Fyv-l1Lc-V-iH9FZIzmG1O1zIx35CDHzezstS0DoEoPXL2Vr_dXGNuK2DXMGxr4zwARh3M0_lS7SVQiC19A6rdfeIQ6r8zZCCZj9Sgm7RrSmmXZOZQ",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwnsfQ0WDMIs_tWzf4r8Fyv-l1Lc-V-iH9FZIzmG1O1zIx35CDHzezstS0DoEoPXL2Vr_dXGNuK2DXMGxr4zwARh3M0_lS7SVQiC19A6rdfeIQ6r8zZCCZj9Sgm7RrSmmXZOZQ",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
     },
     {
-     "serverName": "Video",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dxIxFpKeN7fbSeaVxJsLWLNFernHaDqvWN0G7Yr98WPQxj2M7p8FzE3VXFVWkVM91uyTaCk31MfnWugYNYxgON-3lMR18gRQsju-H_PBof7i09D0a1InuIWalT5n__85DEvGn2n",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxIxFpKeN7fbSeaVxJsLWLNFernHaDqvWN0G7Yr98WPQxj2M7p8FzE3VXFVWkVM91uyTaCk31MfnWugYNYxgON-3lMR18gRQsju-H_PBof7i09D0a1InuIWalT5n__85DEvGn2n"
+      "number": 6.0,
+      "title": "Discord",
+      "duration": "24m",
+      "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 6.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/611/1528491.jpg",
+      "url": "https://www.mp4upload.com/embed-qsukdpivc6cl.html",
+      "embedUrl": "https://www.mp4upload.com/embed-qsukdpivc6cl.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/s4k8wapquvzg",
+          "embedUrl": "https://www.mp4upload.com/embed-s4k8wapquvzg.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/d7bh83i4tf8n",
+          "embedUrl": "https://www.mp4upload.com/embed-d7bh83i4tf8n.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/a65rocx15psq",
+          "embedUrl": "https://www.mp4upload.com/embed-a65rocx15psq.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/qsukdpivc6cl",
+          "embedUrl": "https://www.mp4upload.com/embed-qsukdpivc6cl.html",
+          "bitrate": "",
+          "label": "360p SD"
+        },
+        {
+          "serverName": "Video",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dzwVVlV3iVFxb8Bn3b3IIVuugMIOgecsF8Ynl3c3_-2zcGxKIm5I1DzH4B2HnURK37v77SyK4bd5sdEkwkKk_e9zK5cbgnF_e3J9VUjwqs31B1TEgpaoje9jm7FAIu9tLjVV9I",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzwVVlV3iVFxb8Bn3b3IIVuugMIOgecsF8Ynl3c3_-2zcGxKIm5I1DzH4B2HnURK37v77SyK4bd5sdEkwkKk_e9zK5cbgnF_e3J9VUjwqs31B1TEgpaoje9jm7FAIu9tLjVV9I",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 7.0,
+      "title": "The Ultimate Duo",
+      "duration": "24m",
+      "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 7.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/613/1534444.jpg",
+      "url": "https://www.mp4upload.com/embed-zu5zuba4th14.html",
+      "embedUrl": "https://www.mp4upload.com/embed-zu5zuba4th14.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/0jghr7y541xr",
+          "embedUrl": "https://www.mp4upload.com/embed-0jghr7y541xr.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/ijwabxzqw20y",
+          "embedUrl": "https://www.mp4upload.com/embed-ijwabxzqw20y.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/i0g7osp211v4",
+          "embedUrl": "https://www.mp4upload.com/embed-i0g7osp211v4.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/zu5zuba4th14",
+          "embedUrl": "https://www.mp4upload.com/embed-zu5zuba4th14.html",
+          "label": "360p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "Video",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyiftBXBEReFiVHjDaPQ-Gh_ElT_poSVmUh0_YFKbqF_I7sIS2541hhnnYS_jiDO19KU_vCQVTvUA8gx8ppD_PR2Xz-h407NjyNYv1UoV9FlAwuY6JQV_4OjGRLx0MqYeUUSHA",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyiftBXBEReFiVHjDaPQ-Gh_ElT_poSVmUh0_YFKbqF_I7sIS2541hhnnYS_jiDO19KU_vCQVTvUA8gx8ppD_PR2Xz-h407NjyNYv1UoV9FlAwuY6JQV_4OjGRLx0MqYeUUSHA",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 8.0,
+      "title": "Near yet Far",
+      "duration": "24m",
+      "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 8.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/613/1534442.jpg",
+      "url": "https://www.mp4upload.com/embed-2x27soj25uqt.html",
+      "embedUrl": "https://www.mp4upload.com/embed-2x27soj25uqt.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/e32g1ycn125z",
+          "embedUrl": "https://www.mp4upload.com/embed-e32g1ycn125z.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/r8vy3pk0pcdm",
+          "embedUrl": "https://www.mp4upload.com/embed-r8vy3pk0pcdm.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/at41o6xgv5nx",
+          "embedUrl": "https://www.mp4upload.com/embed-at41o6xgv5nx.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/2x27soj25uqt",
+          "embedUrl": "https://www.mp4upload.com/embed-2x27soj25uqt.html",
+          "bitrate": "",
+          "label": "360p SD"
+        },
+        {
+          "serverName": "Video",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dw4BJexnJ1B75YRCJHxTLWV0uwfAzQRwGb2-4KdOXwnZi17hcWCb6AZ5BsfNEo9S-Ge-p5xBeRMZhL-ENudbf3iIKO4q6K8lQ4xZUbmGb8By9REc1rSE4bZCW-kLGTmv4tWMvd1",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw4BJexnJ1B75YRCJHxTLWV0uwfAzQRwGb2-4KdOXwnZi17hcWCb6AZ5BsfNEo9S-Ge-p5xBeRMZhL-ENudbf3iIKO4q6K8lQ4xZUbmGb8By9REc1rSE4bZCW-kLGTmv4tWMvd1",
+          "bitrate": "",
+          "label": "720p HD"
+        }
+      ]
+    },
+    {
+      "number": 9.0,
+      "title": "The Path of Asura",
+      "duration": "24m",
+      "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 9.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/614/1537405.jpg",
+      "url": "https://www.mp4upload.com/embed-s96ivhj9to4r.html",
+      "embedUrl": "https://www.mp4upload.com/embed-s96ivhj9to4r.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/qzo6hykgyr8i",
+          "embedUrl": "https://www.mp4upload.com/embed-qzo6hykgyr8i.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/u0bpjkjyr5y8",
+          "embedUrl": "https://www.mp4upload.com/embed-u0bpjkjyr5y8.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/rxkmicwmrrzi",
+          "embedUrl": "https://www.mp4upload.com/embed-rxkmicwmrrzi.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/s96ivhj9to4r",
+          "embedUrl": "https://www.mp4upload.com/embed-s96ivhj9to4r.html",
+          "label": "360p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "Video",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dx0oAMR0sHvnBlRVvT8sw20THtmwd0NizEFCmYemsIy8J-fkAFZBIhlT160kcinQrpyaOcMSXW0jQ-Rd8V3OkJjxKpaOzvEGWdBn4dVHhsB_aD5XB4D6X9RJeGFjFNHXPYRFFiY",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx0oAMR0sHvnBlRVvT8sw20THtmwd0NizEFCmYemsIy8J-fkAFZBIhlT160kcinQrpyaOcMSXW0jQ-Rd8V3OkJjxKpaOzvEGWdBn4dVHhsB_aD5XB4D6X9RJeGFjFNHXPYRFFiY",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 10.0,
+      "title": "The Arena",
+      "duration": "24m",
+      "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 10.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/615/1539687.jpg",
+      "url": "https://www.mp4upload.com/embed-exo5joa4rt3w.html",
+      "embedUrl": "https://www.mp4upload.com/embed-exo5joa4rt3w.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/ufqkwkmi2kxc",
+          "embedUrl": "https://www.mp4upload.com/embed-ufqkwkmi2kxc.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/v88mmvxw96i2",
+          "embedUrl": "https://www.mp4upload.com/embed-v88mmvxw96i2.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/9frnf01axmjs",
+          "embedUrl": "https://www.mp4upload.com/embed-9frnf01axmjs.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/exo5joa4rt3w",
+          "embedUrl": "https://www.mp4upload.com/embed-exo5joa4rt3w.html",
+          "bitrate": "",
+          "label": "360p SD"
+        },
+        {
+          "serverName": "Video",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dxEMlkHU66jW2nV8h9UvpAQil3iXEWp7GkQgbf0O9hX0QDDInAH6Xz3B3iXpamySvqdO9yD0jfZeWD_CYNOjyhvIIzW5GxWLVdXl4ss47BVqDU-2Pj_rFDYoB8TOGPyemLhSUw",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxEMlkHU66jW2nV8h9UvpAQil3iXEWp7GkQgbf0O9hX0QDDInAH6Xz3B3iXpamySvqdO9yD0jfZeWD_CYNOjyhvIIzW5GxWLVdXl4ss47BVqDU-2Pj_rFDYoB8TOGPyemLhSUw",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 11.0,
+      "title": "A Clumsy Strike",
+      "duration": "24m",
+      "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 11.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/616/1542070.jpg",
+      "url": "https://www.mp4upload.com/embed-a0frxte7an43.html",
+      "embedUrl": "https://www.mp4upload.com/embed-a0frxte7an43.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/4mijc9fvvstv",
+          "embedUrl": "https://www.mp4upload.com/embed-4mijc9fvvstv.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/mg7nvzxb4qm1",
+          "embedUrl": "https://www.mp4upload.com/embed-mg7nvzxb4qm1.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/d07mxv6j770u",
+          "embedUrl": "https://www.mp4upload.com/embed-d07mxv6j770u.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/a0frxte7an43",
+          "embedUrl": "https://www.mp4upload.com/embed-a0frxte7an43.html",
+          "label": "360p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "Video",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dyl7vUyG0imOg8ahjJk2z4PVBwDyxIs2T9z5yM8sk8BrBZlIjDJ5eLNKtdx2E2LFmwgMukpIiUMItAuJqowO6TXGPnMo-Hwfu53rg6XGUq6PIdzzSrkHyLb7nd0M6UvJY_4Od0i",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyl7vUyG0imOg8ahjJk2z4PVBwDyxIs2T9z5yM8sk8BrBZlIjDJ5eLNKtdx2E2LFmwgMukpIiUMItAuJqowO6TXGPnMo-Hwfu53rg6XGUq6PIdzzSrkHyLb7nd0M6UvJY_4Od0i",
+          "bitrate": "",
+          "label": "720p HD"
+        }
+      ]
+    },
+    {
+      "number": 12.0,
+      "title": "Serizawa Kamo",
+      "duration": "24m",
+      "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 12.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/617/1544610.jpg",
+      "url": "https://www.mp4upload.com/embed-pfuit5bp3tvt.html",
+      "embedUrl": "https://www.mp4upload.com/embed-pfuit5bp3tvt.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/99ewiezovysf",
+          "embedUrl": "https://www.mp4upload.com/embed-99ewiezovysf.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/qnyhpk4yinwc",
+          "embedUrl": "https://www.mp4upload.com/embed-qnyhpk4yinwc.html",
+          "bitrate": "",
+          "label": "720p HD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/h4746ce1bien",
+          "embedUrl": "https://www.mp4upload.com/embed-h4746ce1bien.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/pfuit5bp3tvt",
+          "embedUrl": "https://www.mp4upload.com/embed-pfuit5bp3tvt.html",
+          "bitrate": "",
+          "label": "360p SD"
+        },
+        {
+          "serverName": "Video",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwgJvadbaJbYiBl4cQKhVYrdjEIdhJUFmWe9DPkSv5HJotxhbbY3qiZubUYN-nQdlSRMfI-u6YZP3tsFJKpBZDBYvrdTYhmrZQyvAsbB4X7Oo8BPokg1XaAVP3u0Uqq2gYRT4o",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwgJvadbaJbYiBl4cQKhVYrdjEIdhJUFmWe9DPkSv5HJotxhbbY3qiZubUYN-nQdlSRMfI-u6YZP3tsFJKpBZDBYvrdTYhmrZQyvAsbB4X7Oo8BPokg1XaAVP3u0Uqq2gYRT4o",
+          "bitrate": "",
+          "label": "720p HD"
+        }
+      ]
+    },
+    {
+      "number": 13.0,
+      "title": "Blue Era",
+      "duration": "24m",
+      "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 13.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/618/1547335.jpg",
+      "url": "https://www.mp4upload.com/embed-0r370xz2zvcb.html",
+      "embedUrl": "https://www.mp4upload.com/embed-0r370xz2zvcb.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/4iqe2xjvat87",
+          "embedUrl": "https://www.mp4upload.com/embed-4iqe2xjvat87.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/30vzo17hf64b",
+          "embedUrl": "https://www.mp4upload.com/embed-30vzo17hf64b.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/71du90pv6i6d",
+          "embedUrl": "https://www.mp4upload.com/embed-71du90pv6i6d.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/0r370xz2zvcb",
+          "embedUrl": "https://www.mp4upload.com/embed-0r370xz2zvcb.html",
+          "bitrate": "",
+          "label": "360p SD"
+        },
+        {
+          "serverName": "Video",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dykDtiBvfPvRKFWJBzhGYLdQGeIveEwKVcuFmT_rgFsSU4UaOBRDujCVFb9XbkTV0BFmhb61RtZ4d1hzorWyZ_cLBWCK3HGJ5pFs_kYkGswG1kuykEpdHTMXe49l4I9WIWjC58",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dykDtiBvfPvRKFWJBzhGYLdQGeIveEwKVcuFmT_rgFsSU4UaOBRDujCVFb9XbkTV0BFmhb61RtZ4d1hzorWyZ_cLBWCK3HGJ5pFs_kYkGswG1kuykEpdHTMXe49l4I9WIWjC58",
+          "label": "720p HD",
+          "bitrate": ""
+        }
+      ]
+    },
+    {
+      "number": 14.0,
+      "title": "Song of Beginnings",
+      "duration": "24m",
+      "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 14.",
+      "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/619/1549113.jpg",
+      "url": "https://www.mp4upload.com/embed-1j0ulkzfthrs.html",
+      "embedUrl": "https://www.mp4upload.com/embed-1j0ulkzfthrs.html",
+      "servers": [
+        {
+          "serverName": "[Anoboy] MP4Upload 1080p FHD",
+          "quality": "1080p FHD",
+          "url": "https://www.mp4upload.com/1j0ulkzfthrs",
+          "embedUrl": "https://www.mp4upload.com/embed-1j0ulkzfthrs.html",
+          "label": "1080p FHD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 720p HD",
+          "quality": "720p HD",
+          "url": "https://www.mp4upload.com/6xfd6jjwwwnz",
+          "embedUrl": "https://www.mp4upload.com/embed-6xfd6jjwwwnz.html",
+          "label": "720p HD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/7rmelguo1jj5",
+          "embedUrl": "https://www.mp4upload.com/embed-7rmelguo1jj5.html",
+          "bitrate": "",
+          "label": "480p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 360p SD",
+          "quality": "360p SD",
+          "url": "https://www.mp4upload.com/ach92utrlhep",
+          "embedUrl": "https://www.mp4upload.com/embed-ach92utrlhep.html",
+          "bitrate": "",
+          "label": "360p SD"
+        },
+        {
+          "serverName": "[Anoboy] MP4Upload 480p SD",
+          "quality": "480p SD",
+          "url": "https://www.mp4upload.com/z5ux6yqv6z1r",
+          "embedUrl": "https://www.mp4upload.com/embed-z5ux6yqv6z1r.html",
+          "label": "480p SD",
+          "bitrate": ""
+        },
+        {
+          "serverName": "Video",
+          "quality": "720p HD",
+          "url": "https://www.blogger.com/video.g?token=AD6v5dwB92pV3Jbwy7H59eruWlw8ZM1tixcpKi67fuo4VlpQIICsemPHv8NZ5SpIpGY8c4rvRgzcGA5iyknRDrc4q2QEL5zkxYDOJfxBrN7ljp29JZQb0qVN3a7lPe4VmKLd4Bi7iwY",
+          "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwB92pV3Jbwy7H59eruWlw8ZM1tixcpKi67fuo4VlpQIICsemPHv8NZ5SpIpGY8c4rvRgzcGA5iyknRDrc4q2QEL5zkxYDOJfxBrN7ljp29JZQb0qVN3a7lPe4VmKLd4Bi7iwY",
+          "bitrate": "",
+          "label": "720p HD"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "number": 2,
-   "title": "The Path of Humanity",
-   "duration": "24m",
-   "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 2.",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/605/1513636.jpg",
-   "url": "https://www.mp4upload.com/embed-1p6un73dplq9.html",
-   "embedUrl": "https://www.mp4upload.com/embed-1p6un73dplq9.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/1p6un73dplq9",
-     "embedUrl": "https://www.mp4upload.com/embed-1p6un73dplq9.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/s9gaznpc4epb",
-     "embedUrl": "https://www.mp4upload.com/embed-s9gaznpc4epb.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/inp73es6f54y",
-     "embedUrl": "https://www.mp4upload.com/embed-inp73es6f54y.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/2er8nqvhoci5",
-     "embedUrl": "https://www.mp4upload.com/embed-2er8nqvhoci5.html"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/u1EqMBXZ",
-     "embedUrl": "https://pixeldrain.com/api/file/u1EqMBXZ"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/hkzZFgq9",
-     "embedUrl": "https://pixeldrain.com/api/file/hkzZFgq9"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/uXEchAMv",
-     "embedUrl": "https://pixeldrain.com/api/file/uXEchAMv"
-    },
-    {
-     "serverName": "Video",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dwpCwAktqYhdkl-HaDY4SFaleeXQ7TF3ufV7khW9EK1i3v20r551cIwNcte_EP-Zk3OigM76wjQCIuFL50kw_QNiUzfiXklDf3LOJS6P1iGGS9valh95V0vNWYl2kYJFkah1q8h",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwpCwAktqYhdkl-HaDY4SFaleeXQ7TF3ufV7khW9EK1i3v20r551cIwNcte_EP-Zk3OigM76wjQCIuFL50kw_QNiUzfiXklDf3LOJS6P1iGGS9valh95V0vNWYl2kYJFkah1q8h"
-    }
-   ]
-  },
-  {
-   "number": 3,
-   "title": "A Lone Sheep",
-   "duration": "24m",
-   "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 3.",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519338.jpg",
-   "url": "https://www.mp4upload.com/embed-uzic4pmaysmw.html",
-   "embedUrl": "https://www.mp4upload.com/embed-uzic4pmaysmw.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/uzic4pmaysmw",
-     "embedUrl": "https://www.mp4upload.com/embed-uzic4pmaysmw.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/ndjqs227amz9",
-     "embedUrl": "https://www.mp4upload.com/embed-ndjqs227amz9.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/7yp7ewx2d7ag",
-     "embedUrl": "https://www.mp4upload.com/embed-7yp7ewx2d7ag.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/gyadblbxqayy",
-     "embedUrl": "https://www.mp4upload.com/embed-gyadblbxqayy.html"
-    },
-    {
-     "serverName": "[Auto] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/embed-dvhw9rlh4qzd.html",
-     "embedUrl": "https://www.mp4upload.com/embed-dvhw9rlh4qzd.html"
-    }
-   ]
-  },
-  {
-   "number": 4,
-   "title": "Infamy",
-   "duration": "24m",
-   "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 4.",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/609/1522697.jpg",
-   "url": "https://www.mp4upload.com/embed-uf7e1rzauyfy.html",
-   "embedUrl": "https://www.mp4upload.com/embed-uf7e1rzauyfy.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/uf7e1rzauyfy",
-     "embedUrl": "https://www.mp4upload.com/embed-uf7e1rzauyfy.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/2ac9frk9iuq2",
-     "embedUrl": "https://www.mp4upload.com/embed-2ac9frk9iuq2.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/n6cst0ewr38b",
-     "embedUrl": "https://www.mp4upload.com/embed-n6cst0ewr38b.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/rhb5ijgwq329",
-     "embedUrl": "https://www.mp4upload.com/embed-rhb5ijgwq329.html"
-    },
-    {
-     "serverName": "Video",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dwiJb8CwDQfThm3lruH4MOi0A8n5zSG5sDIJDBcIZ53441IN6fZ0u-WbDyqw5yK0qj7CXTnPjJB14lgHN6JFjJ_EqfDFOIjL5Y4NViqkViBChf49Euj2pg9Gn60bUJFQScaQaSB",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwiJb8CwDQfThm3lruH4MOi0A8n5zSG5sDIJDBcIZ53441IN6fZ0u-WbDyqw5yK0qj7CXTnPjJB14lgHN6JFjJ_EqfDFOIjL5Y4NViqkViBChf49Euj2pg9Gn60bUJFQScaQaSB"
-    }
-   ]
-  },
-  {
-   "number": 5,
-   "title": "Firefly Glow",
-   "duration": "24m",
-   "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 5.",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/610/1525653.jpg",
-   "url": "https://www.mp4upload.com/embed-41ln0gezgn9y.html",
-   "embedUrl": "https://www.mp4upload.com/embed-41ln0gezgn9y.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/41ln0gezgn9y",
-     "embedUrl": "https://www.mp4upload.com/embed-41ln0gezgn9y.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/ilk0i5yybdg3",
-     "embedUrl": "https://www.mp4upload.com/embed-ilk0i5yybdg3.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/nmuckfvne31b",
-     "embedUrl": "https://www.mp4upload.com/embed-nmuckfvne31b.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/moh7vvsjc7e2",
-     "embedUrl": "https://www.mp4upload.com/embed-moh7vvsjc7e2.html"
-    },
-    {
-     "serverName": "Video",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dwnsfQ0WDMIs_tWzf4r8Fyv-l1Lc-V-iH9FZIzmG1O1zIx35CDHzezstS0DoEoPXL2Vr_dXGNuK2DXMGxr4zwARh3M0_lS7SVQiC19A6rdfeIQ6r8zZCCZj9Sgm7RrSmmXZOZQ",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwnsfQ0WDMIs_tWzf4r8Fyv-l1Lc-V-iH9FZIzmG1O1zIx35CDHzezstS0DoEoPXL2Vr_dXGNuK2DXMGxr4zwARh3M0_lS7SVQiC19A6rdfeIQ6r8zZCCZj9Sgm7RrSmmXZOZQ"
-    }
-   ]
-  },
-  {
-   "number": 6,
-   "title": "Discord",
-   "duration": "24m",
-   "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 6.",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/611/1528491.jpg",
-   "url": "https://www.mp4upload.com/embed-s4k8wapquvzg.html",
-   "embedUrl": "https://www.mp4upload.com/embed-s4k8wapquvzg.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/s4k8wapquvzg",
-     "embedUrl": "https://www.mp4upload.com/embed-s4k8wapquvzg.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/d7bh83i4tf8n",
-     "embedUrl": "https://www.mp4upload.com/embed-d7bh83i4tf8n.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/a65rocx15psq",
-     "embedUrl": "https://www.mp4upload.com/embed-a65rocx15psq.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/qsukdpivc6cl",
-     "embedUrl": "https://www.mp4upload.com/embed-qsukdpivc6cl.html"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/618cjGND",
-     "embedUrl": "https://pixeldrain.com/api/file/618cjGND"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/sbr3onJF",
-     "embedUrl": "https://pixeldrain.com/api/file/sbr3onJF"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/x26z9rJ4",
-     "embedUrl": "https://pixeldrain.com/api/file/x26z9rJ4"
-    },
-    {
-     "serverName": "Video",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dzwVVlV3iVFxb8Bn3b3IIVuugMIOgecsF8Ynl3c3_-2zcGxKIm5I1DzH4B2HnURK37v77SyK4bd5sdEkwkKk_e9zK5cbgnF_e3J9VUjwqs31B1TEgpaoje9jm7FAIu9tLjVV9I",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dzwVVlV3iVFxb8Bn3b3IIVuugMIOgecsF8Ynl3c3_-2zcGxKIm5I1DzH4B2HnURK37v77SyK4bd5sdEkwkKk_e9zK5cbgnF_e3J9VUjwqs31B1TEgpaoje9jm7FAIu9tLjVV9I"
-    }
-   ]
-  },
-  {
-   "number": 7,
-   "title": "The Ultimate Duo",
-   "duration": "24m",
-   "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 7.",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/613/1534444.jpg",
-   "url": "https://www.mp4upload.com/embed-0jghr7y541xr.html",
-   "embedUrl": "https://www.mp4upload.com/embed-0jghr7y541xr.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/0jghr7y541xr",
-     "embedUrl": "https://www.mp4upload.com/embed-0jghr7y541xr.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/ijwabxzqw20y",
-     "embedUrl": "https://www.mp4upload.com/embed-ijwabxzqw20y.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/i0g7osp211v4",
-     "embedUrl": "https://www.mp4upload.com/embed-i0g7osp211v4.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/zu5zuba4th14",
-     "embedUrl": "https://www.mp4upload.com/embed-zu5zuba4th14.html"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/gKvZ3HKY",
-     "embedUrl": "https://pixeldrain.com/api/file/gKvZ3HKY"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/KHNcSHjQ",
-     "embedUrl": "https://pixeldrain.com/api/file/KHNcSHjQ"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/Vanjdphu",
-     "embedUrl": "https://pixeldrain.com/api/file/Vanjdphu"
-    },
-    {
-     "serverName": "Video",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dyiftBXBEReFiVHjDaPQ-Gh_ElT_poSVmUh0_YFKbqF_I7sIS2541hhnnYS_jiDO19KU_vCQVTvUA8gx8ppD_PR2Xz-h407NjyNYv1UoV9FlAwuY6JQV_4OjGRLx0MqYeUUSHA",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyiftBXBEReFiVHjDaPQ-Gh_ElT_poSVmUh0_YFKbqF_I7sIS2541hhnnYS_jiDO19KU_vCQVTvUA8gx8ppD_PR2Xz-h407NjyNYv1UoV9FlAwuY6JQV_4OjGRLx0MqYeUUSHA"
-    }
-   ]
-  },
-  {
-   "number": 8,
-   "title": "Near yet Far",
-   "duration": "24m",
-   "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 8.",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/613/1534442.jpg",
-   "url": "https://www.mp4upload.com/embed-e32g1ycn125z.html",
-   "embedUrl": "https://www.mp4upload.com/embed-e32g1ycn125z.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/e32g1ycn125z",
-     "embedUrl": "https://www.mp4upload.com/embed-e32g1ycn125z.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/r8vy3pk0pcdm",
-     "embedUrl": "https://www.mp4upload.com/embed-r8vy3pk0pcdm.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/at41o6xgv5nx",
-     "embedUrl": "https://www.mp4upload.com/embed-at41o6xgv5nx.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/2x27soj25uqt",
-     "embedUrl": "https://www.mp4upload.com/embed-2x27soj25uqt.html"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/eLHHRdF8",
-     "embedUrl": "https://pixeldrain.com/api/file/eLHHRdF8"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/FtPeb4KT",
-     "embedUrl": "https://pixeldrain.com/api/file/FtPeb4KT"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/i6eJDptQ",
-     "embedUrl": "https://pixeldrain.com/api/file/i6eJDptQ"
-    },
-    {
-     "serverName": "Video",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dw4BJexnJ1B75YRCJHxTLWV0uwfAzQRwGb2-4KdOXwnZi17hcWCb6AZ5BsfNEo9S-Ge-p5xBeRMZhL-ENudbf3iIKO4q6K8lQ4xZUbmGb8By9REc1rSE4bZCW-kLGTmv4tWMvd1",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dw4BJexnJ1B75YRCJHxTLWV0uwfAzQRwGb2-4KdOXwnZi17hcWCb6AZ5BsfNEo9S-Ge-p5xBeRMZhL-ENudbf3iIKO4q6K8lQ4xZUbmGb8By9REc1rSE4bZCW-kLGTmv4tWMvd1"
-    }
-   ]
-  },
-  {
-   "number": 9,
-   "title": "The Path of Asura",
-   "duration": "24m",
-   "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 9.",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/614/1537405.jpg",
-   "url": "https://www.mp4upload.com/embed-qzo6hykgyr8i.html",
-   "embedUrl": "https://www.mp4upload.com/embed-qzo6hykgyr8i.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/qzo6hykgyr8i",
-     "embedUrl": "https://www.mp4upload.com/embed-qzo6hykgyr8i.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/u0bpjkjyr5y8",
-     "embedUrl": "https://www.mp4upload.com/embed-u0bpjkjyr5y8.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/rxkmicwmrrzi",
-     "embedUrl": "https://www.mp4upload.com/embed-rxkmicwmrrzi.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/s96ivhj9to4r",
-     "embedUrl": "https://www.mp4upload.com/embed-s96ivhj9to4r.html"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/Zh68WRUo",
-     "embedUrl": "https://pixeldrain.com/api/file/Zh68WRUo"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/k93N3Q4E",
-     "embedUrl": "https://pixeldrain.com/api/file/k93N3Q4E"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/J8phztpi",
-     "embedUrl": "https://pixeldrain.com/api/file/J8phztpi"
-    },
-    {
-     "serverName": "Video",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dx0oAMR0sHvnBlRVvT8sw20THtmwd0NizEFCmYemsIy8J-fkAFZBIhlT160kcinQrpyaOcMSXW0jQ-Rd8V3OkJjxKpaOzvEGWdBn4dVHhsB_aD5XB4D6X9RJeGFjFNHXPYRFFiY",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dx0oAMR0sHvnBlRVvT8sw20THtmwd0NizEFCmYemsIy8J-fkAFZBIhlT160kcinQrpyaOcMSXW0jQ-Rd8V3OkJjxKpaOzvEGWdBn4dVHhsB_aD5XB4D6X9RJeGFjFNHXPYRFFiY"
-    }
-   ]
-  },
-  {
-   "number": 10,
-   "title": "The Arena",
-   "duration": "24m",
-   "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 10.",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/615/1539687.jpg",
-   "url": "https://www.mp4upload.com/embed-ufqkwkmi2kxc.html",
-   "embedUrl": "https://www.mp4upload.com/embed-ufqkwkmi2kxc.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/ufqkwkmi2kxc",
-     "embedUrl": "https://www.mp4upload.com/embed-ufqkwkmi2kxc.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/v88mmvxw96i2",
-     "embedUrl": "https://www.mp4upload.com/embed-v88mmvxw96i2.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/9frnf01axmjs",
-     "embedUrl": "https://www.mp4upload.com/embed-9frnf01axmjs.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/exo5joa4rt3w",
-     "embedUrl": "https://www.mp4upload.com/embed-exo5joa4rt3w.html"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/DyW4o5qs",
-     "embedUrl": "https://pixeldrain.com/api/file/DyW4o5qs"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/Tq97XVgR",
-     "embedUrl": "https://pixeldrain.com/api/file/Tq97XVgR"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/vPYSzXv3",
-     "embedUrl": "https://pixeldrain.com/api/file/vPYSzXv3"
-    },
-    {
-     "serverName": "Video",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dxEMlkHU66jW2nV8h9UvpAQil3iXEWp7GkQgbf0O9hX0QDDInAH6Xz3B3iXpamySvqdO9yD0jfZeWD_CYNOjyhvIIzW5GxWLVdXl4ss47BVqDU-2Pj_rFDYoB8TOGPyemLhSUw",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dxEMlkHU66jW2nV8h9UvpAQil3iXEWp7GkQgbf0O9hX0QDDInAH6Xz3B3iXpamySvqdO9yD0jfZeWD_CYNOjyhvIIzW5GxWLVdXl4ss47BVqDU-2Pj_rFDYoB8TOGPyemLhSUw"
-    }
-   ]
-  },
-  {
-   "number": 11,
-   "title": "A Clumsy Strike",
-   "duration": "24m",
-   "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 11.",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/616/1542070.jpg",
-   "url": "https://www.mp4upload.com/embed-4mijc9fvvstv.html",
-   "embedUrl": "https://www.mp4upload.com/embed-4mijc9fvvstv.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/4mijc9fvvstv",
-     "embedUrl": "https://www.mp4upload.com/embed-4mijc9fvvstv.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/mg7nvzxb4qm1",
-     "embedUrl": "https://www.mp4upload.com/embed-mg7nvzxb4qm1.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/d07mxv6j770u",
-     "embedUrl": "https://www.mp4upload.com/embed-d07mxv6j770u.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/a0frxte7an43",
-     "embedUrl": "https://www.mp4upload.com/embed-a0frxte7an43.html"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/hrY4BxAZ",
-     "embedUrl": "https://pixeldrain.com/api/file/hrY4BxAZ"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/vPpXmWpz",
-     "embedUrl": "https://pixeldrain.com/api/file/vPpXmWpz"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/7nQ3YzLR",
-     "embedUrl": "https://pixeldrain.com/api/file/7nQ3YzLR"
-    },
-    {
-     "serverName": "Video",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dyl7vUyG0imOg8ahjJk2z4PVBwDyxIs2T9z5yM8sk8BrBZlIjDJ5eLNKtdx2E2LFmwgMukpIiUMItAuJqowO6TXGPnMo-Hwfu53rg6XGUq6PIdzzSrkHyLb7nd0M6UvJY_4Od0i",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dyl7vUyG0imOg8ahjJk2z4PVBwDyxIs2T9z5yM8sk8BrBZlIjDJ5eLNKtdx2E2LFmwgMukpIiUMItAuJqowO6TXGPnMo-Hwfu53rg6XGUq6PIdzzSrkHyLb7nd0M6UvJY_4Od0i"
-    }
-   ]
-  },
-  {
-   "number": 12,
-   "title": "Serizawa Kamo",
-   "duration": "24m",
-   "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 12.",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/617/1544610.jpg",
-   "url": "https://www.mp4upload.com/embed-99ewiezovysf.html",
-   "embedUrl": "https://www.mp4upload.com/embed-99ewiezovysf.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/99ewiezovysf",
-     "embedUrl": "https://www.mp4upload.com/embed-99ewiezovysf.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/qnyhpk4yinwc",
-     "embedUrl": "https://www.mp4upload.com/embed-qnyhpk4yinwc.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/h4746ce1bien",
-     "embedUrl": "https://www.mp4upload.com/embed-h4746ce1bien.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/pfuit5bp3tvt",
-     "embedUrl": "https://www.mp4upload.com/embed-pfuit5bp3tvt.html"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/SAF9GyWR",
-     "embedUrl": "https://pixeldrain.com/api/file/SAF9GyWR"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/Dy1wbHmi",
-     "embedUrl": "https://pixeldrain.com/api/file/Dy1wbHmi"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/5qz6KNjm",
-     "embedUrl": "https://pixeldrain.com/api/file/5qz6KNjm"
-    },
-    {
-     "serverName": "Video",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dwgJvadbaJbYiBl4cQKhVYrdjEIdhJUFmWe9DPkSv5HJotxhbbY3qiZubUYN-nQdlSRMfI-u6YZP3tsFJKpBZDBYvrdTYhmrZQyvAsbB4X7Oo8BPokg1XaAVP3u0Uqq2gYRT4o",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwgJvadbaJbYiBl4cQKhVYrdjEIdhJUFmWe9DPkSv5HJotxhbbY3qiZubUYN-nQdlSRMfI-u6YZP3tsFJKpBZDBYvrdTYhmrZQyvAsbB4X7Oo8BPokg1XaAVP3u0Uqq2gYRT4o"
-    }
-   ]
-  },
-  {
-   "number": 13,
-   "title": "Blue Era",
-   "duration": "24m",
-   "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 13.",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/618/1547335.jpg",
-   "url": "https://www.mp4upload.com/embed-4iqe2xjvat87.html",
-   "embedUrl": "https://www.mp4upload.com/embed-4iqe2xjvat87.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/4iqe2xjvat87",
-     "embedUrl": "https://www.mp4upload.com/embed-4iqe2xjvat87.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/30vzo17hf64b",
-     "embedUrl": "https://www.mp4upload.com/embed-30vzo17hf64b.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/71du90pv6i6d",
-     "embedUrl": "https://www.mp4upload.com/embed-71du90pv6i6d.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/0r370xz2zvcb",
-     "embedUrl": "https://www.mp4upload.com/embed-0r370xz2zvcb.html"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/BdqxSdBe",
-     "embedUrl": "https://pixeldrain.com/api/file/BdqxSdBe"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/zGSZ4od1",
-     "embedUrl": "https://pixeldrain.com/api/file/zGSZ4od1"
-    },
-    {
-     "serverName": "[Alqanime] Pixeldrain 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://pixeldrain.com/api/file/8nqyT2XW",
-     "embedUrl": "https://pixeldrain.com/api/file/8nqyT2XW"
-    },
-    {
-     "serverName": "Video",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dykDtiBvfPvRKFWJBzhGYLdQGeIveEwKVcuFmT_rgFsSU4UaOBRDujCVFb9XbkTV0BFmhb61RtZ4d1hzorWyZ_cLBWCK3HGJ5pFs_kYkGswG1kuykEpdHTMXe49l4I9WIWjC58",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dykDtiBvfPvRKFWJBzhGYLdQGeIveEwKVcuFmT_rgFsSU4UaOBRDujCVFb9XbkTV0BFmhb61RtZ4d1hzorWyZ_cLBWCK3HGJ5pFs_kYkGswG1kuykEpdHTMXe49l4I9WIWjC58"
-    }
-   ]
-  },
-  {
-   "number": 14,
-   "title": "Song of Beginnings",
-   "duration": "24m",
-   "synopsis": "Ao no Miburo: Serizawa Ansatsu-hen — Episode 14.",
-   "thumbnail": "https://static.tvmaze.com/uploads/images/original_untouched/619/1549113.jpg",
-   "url": "https://www.mp4upload.com/embed-1j0ulkzfthrs.html",
-   "embedUrl": "https://www.mp4upload.com/embed-1j0ulkzfthrs.html",
-   "servers": [
-    {
-     "serverName": "[Anoboy] MP4Upload 1080p FHD",
-     "quality": "1080p FHD",
-     "label": "1080p FHD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/1j0ulkzfthrs",
-     "embedUrl": "https://www.mp4upload.com/embed-1j0ulkzfthrs.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 720p HD",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/6xfd6jjwwwnz",
-     "embedUrl": "https://www.mp4upload.com/embed-6xfd6jjwwwnz.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/7rmelguo1jj5",
-     "embedUrl": "https://www.mp4upload.com/embed-7rmelguo1jj5.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 360p SD",
-     "quality": "360p SD",
-     "label": "360p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/ach92utrlhep",
-     "embedUrl": "https://www.mp4upload.com/embed-ach92utrlhep.html"
-    },
-    {
-     "serverName": "[Anoboy] MP4Upload 480p SD",
-     "quality": "480p SD",
-     "label": "480p SD",
-     "bitrate": "",
-     "url": "https://www.mp4upload.com/z5ux6yqv6z1r",
-     "embedUrl": "https://www.mp4upload.com/embed-z5ux6yqv6z1r.html"
-    },
-    {
-     "serverName": "Video",
-     "quality": "720p HD",
-     "label": "720p HD",
-     "bitrate": "",
-     "url": "https://www.blogger.com/video.g?token=AD6v5dwB92pV3Jbwy7H59eruWlw8ZM1tixcpKi67fuo4VlpQIICsemPHv8NZ5SpIpGY8c4rvRgzcGA5iyknRDrc4q2QEL5zkxYDOJfxBrN7ljp29JZQb0qVN3a7lPe4VmKLd4Bi7iwY",
-     "embedUrl": "https://www.blogger.com/video.g?token=AD6v5dwB92pV3Jbwy7H59eruWlw8ZM1tixcpKi67fuo4VlpQIICsemPHv8NZ5SpIpGY8c4rvRgzcGA5iyknRDrc4q2QEL5zkxYDOJfxBrN7ljp29JZQb0qVN3a7lPe4VmKLd4Bi7iwY"
-    }
-   ]
-  }
- ],
- "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189258-qhtrra5ebBm6.jpg",
- "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189258-VBSFkellCUVf.jpg",
- "anilistId": 189258,
- "malId": 61333
+  ],
+  "poster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189258-qhtrra5ebBm6.jpg",
+  "malId": 61333,
+  "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189258-VBSFkellCUVf.jpg",
+  "anilistId": 189258
 }

@@ -10,6 +10,15 @@ const catalog = JSON.parse(fs.readFileSync(REPO + '/public/catalog.json', 'utf8'
 const nnMap = JSON.parse(fs.readFileSync('/tmp/nn-map.json', 'utf8')).map;
 const nnIdx = JSON.parse(fs.readFileSync(PIPE + '/nnthumbs/index.json', 'utf8'));
 const tv = JSON.parse(fs.readFileSync(PIPE + '/tvmaze.json', 'utf8'));
+for (const extraPath of [PIPE + '/tvmaze-extra.json', REPO + '/scripts/pipeline/tvmaze-extra.json']) {
+  try {
+    const tvExtra = JSON.parse(fs.readFileSync(extraPath, 'utf8'));
+    for (const [id, data] of Object.entries(tvExtra)) {
+      if (!(tv[id]?.eps || []).some((e) => e.img)) tv[id] = data;
+    }
+    break;
+  } catch {}
+}
 const anoboy = JSON.parse(fs.readFileSync('/tmp/anoboy-verified.json', 'utf8'));
 const ep1000 = JSON.parse(fs.readFileSync('/tmp/anoboy-ep1000.json', 'utf8'));
 const extraMap = JSON.parse(fs.readFileSync('/tmp/extra-map.json', 'utf8'));
@@ -19,6 +28,8 @@ try { extra1080 = JSON.parse(fs.readFileSync(PIPE + '/extra1080.json', 'utf8'));
 
 let m4uThumbs = {};
 try { m4uThumbs = JSON.parse(fs.readFileSync(PIPE + '/m4u-thumbs.json', 'utf8')); } catch {}
+let deadThumbs = new Set();
+try { deadThumbs = new Set(JSON.parse(fs.readFileSync(REPO + '/scripts/pipeline/dead-thumbs.json', 'utf8'))); } catch {}
 
 let extraThumbs = {};
 try { extraThumbs = JSON.parse(fs.readFileSync(PIPE + '/extra-thumbs.json', 'utf8')); } catch {}
@@ -104,8 +115,11 @@ function makeSrc(url, quality, serverName) {
 }
 
 // ---------- gather episode metadata + thumbnails ----------
+function upgradeTvImage(img) {
+  return String(img || '').replace('/medium_landscape/', '/original_untouched/');
+}
 function resolveTv(id) {
-  const direct = (tv[id]?.eps || []).filter(e => e.img);
+  const direct = (tv[id]?.eps || []).filter(e => e.img).map(e => ({ ...e, img: upgradeTvImage(e.img) }));
   if (direct.length) return { eps: direct, season: null };
   const s = id.toLowerCase();
   let season = null;
@@ -123,7 +137,7 @@ function resolveTv(id) {
     else if (base.length > 12 && base.startsWith(k + '-')) keys.push(k);
   }
   for (const k of keys) {
-    const eps = (tv[k]?.eps || []).filter(e => e.img);
+    const eps = (tv[k]?.eps || []).filter(e => e.img).map(e => ({ ...e, img: upgradeTvImage(e.img) }));
     if (eps.length) return { eps, season };
   }
   return { eps: [], season };
@@ -321,18 +335,40 @@ for (const item of catalog) {
     const exact = Object.entries(bySeason).filter(([, a]) => a.length === nums.length);
     tvList = exact.length === 1 ? exact[0][1] : tvEps;
   }
-  const slug0 = (nnMap[id] || [])[0] || '';
+  const slugs = [...new Set([...(nnMap[id] || []), id])];
+  const isBadThumb = (u) => {
+    if (!u) return true;
+    if (u.startsWith('/thumbs/')) return true;
+    if (deadThumbs.has(u)) return true;
+    try {
+      const host = new URL(u).hostname;
+      if (/(^|\.)otakudesu\.blog$|(^|\.)upld\.zone\.id$|b-cdn\.net$|(^|\.)wp\.com$|(^|\.)ytimg\.com$|(^|\.)gstatic\.com$|(^|\.)beebom\.com$/.test(host)) return true;
+      if (/\/thumbnail\.jpg$/i.test(new URL(u).pathname)) return true;
+      if (host === 'image.tmdb.org' && !u.includes('/t/p/original/')) return true;
+      return false;
+    } catch {
+      return true;
+    }
+  };
 
   const episodes = nums.map((n, idx) => {
     const m = metaByNum.get(n) || {};
     const cands = [];
-    const add = (u) => { u = String(u || '').trim(); if (u && /^https?:\/\//i.test(u) && !cands.includes(u)) cands.push(u); };
-    if (slug0) add(nnIdx[slug0 + '#' + n]);
+    const add = (u) => {
+      u = String(u || '').trim();
+      if (!u || !/^https?:\/\//i.test(u) || isBadThumb(u) || cands.includes(u)) return;
+      if (/image\.tmdb\.org/.test(u)) u = u.replace(/\/t\/p\/[^/]+\//, '/t/p/original/');
+      if (/static\.tvmaze\.com/.test(u)) u = upgradeTvImage(u);
+      if (isBadThumb(u)) return;
+      if (!cands.includes(u)) cands.push(u);
+    };
+    for (const slug of slugs) if (nnIdx[slug + '#' + n]) { add(nnIdx[slug + '#' + n]); break; }
     add(m.thumbnail);
     const tvEp = tvList.find(e => e.n === n) || tvList[idx];
     if (tvEp) add(tvEp.img);
     if (m4uThumbs[id + '#' + n]) add(m4uThumbs[id + '#' + n]);
     if (extraThumbs[id + '#' + n]) add(extraThumbs[id + '#' + n]);
+    if (cands.length === 0) add(item.banner || item.poster || '');
     return { n, cands, meta: m };
   });
 
